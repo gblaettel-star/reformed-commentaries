@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4425"></script>
+<script src="display.js?v=4426"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -753,7 +753,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <div class="tts-lbl">Voice</div><p class="tts-help" id="tts-count" style="margin:0 0 .6rem"></p><div class="tts-voices" id="tts-voices"></div>
   <p class="tts-help">For a far more natural voice, download one on your iPhone: open <b>Settings</b>, then <b>Accessibility</b>, then <b>Spoken Content</b> (on newer iPhones it may be called <b>Read &amp; Speak</b>), then <b>Voices</b>, then <b>English</b>. Choose a voice marked <b>Premium</b> or <b>Enhanced</b> and download it. Then close this app fully, open it again, and choose that voice here. Tap a voice to hear a sample first: a voice that stays silent is not on the phone yet, so choose another.</p>
   <p class="tts-help">If a voice you downloaded is not listed, close this app fully and open it again. If it is still missing, your iPhone is not offering it to apps opened from the Home Screen or Safari; the voices listed are the ones it allows.</p>
-  <p class="tts-help">No sound at all? Turn the volume up with the side buttons while it is reading, and check that Bluetooth is not sending the sound to headphones or a speaker that is off.</p>
+  <p class="tts-help">No sound at all? First make sure the iPhone is not in silent mode (the switch or Action button on its side, or the bell in Control Centre): in silent mode it keeps this reading silent. Then turn the volume up with the side buttons while it is reading, and check that Bluetooth is not sending the sound to headphones or a speaker that is off.</p>
   <p class="tts-help">Reading stops if the screen locks, so the screen stays on while you listen.</p>
   <p class="tts-help">Still silent? Open the <a href="sound-test.html" style="color:var(--gold)">sound test</a>.</p>
 </div>
@@ -774,7 +774,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4425"></script>
+<script src="scripture-links.js?v=4426"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -3186,8 +3186,14 @@ function ttsBuild() {
       } else {
         var r = parseVerseRef(v.ref), words = '';
         if (r) for (var n = r[0]; n <= r[1]; n++) if (vtVerses[n] != null) { var d = document.createElement('div'); d.innerHTML = vtVerses[n]; words += d.textContent + ' '; }
-        var cm = el.querySelector('.vbv-commentary');
-        q.push({ el: el, where: el.querySelector('.vbv-ref') ? el.querySelector('.vbv-ref').textContent : '', text: ttsText(el.querySelector('.vbv-ref') || el).replace(/\s+—\s+/, '. ') + '. ' + words + (cm ? ' … ' + ttsText(cm) : '') });
+        // The verses first (shown by their heading and quotation), then each paragraph of the
+        // commentary on its own, so the page can follow the reading paragraph by paragraph.
+        var cm = el.querySelector('.vbv-commentary'), ref = el.querySelector('.vbv-ref');
+        var where = ref ? ref.textContent : '';
+        q.push({ el: el.querySelector('.vbv-quote') || ref || el, where: where, text: ttsText(ref || el).replace(/\s+—\s+/, '. ') + '. ' + words });
+        if (cm) Array.prototype.forEach.call(cm.children.length ? cm.children : [cm], function (pe) {
+          var t = ttsText(pe); if (t.trim()) q.push({ el: pe, where: where, text: t });
+        });
       }
     });
   } else {
@@ -3212,7 +3218,11 @@ function ttsMark() {
   if (!tts.statusMsg) document.getElementById('tts-where').textContent = b.where || (currentBook ? currentBook.title : '');
   if (Date.now() - tts.userScroll > 5000) {
     var r = b.el.getBoundingClientRect();
-    if (r.top < headerOffset() || r.top > window.innerHeight * 0.55) scrollToEl(b.el);
+    // Bring the part being read near the top whenever it starts above the screen or in its lower half.
+    if (r.top < headerOffset() || r.top > window.innerHeight * 0.45) {
+      var y = window.scrollY + r.top - headerOffset() - 12;
+      window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+    }
   }
 }
 function ttsSpeak() {
