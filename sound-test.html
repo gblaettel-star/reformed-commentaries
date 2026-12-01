@@ -33,6 +33,9 @@ button{display:block;width:100%;margin:.5rem 0;padding:.9rem;font:inherit;font-s
 <div class="step"><b>3.</b> The same, after starting silent sound first (gets round the silent switch on some iPhones).
 <button onclick="say(true)">Say a sentence (second way)</button></div>
 
+<div class="step"><b>4.</b> Each English voice on this phone. Tap one to hear it. A voice that stays silent is not downloaded yet.
+<div id="voices"></div></div>
+
 <div class="step"><b>Notes for the developer</b>
 <div id="log"></div></div>
 </main>
@@ -77,8 +80,25 @@ function info() {
   log('opened from Home Screen: ' + (window.navigator.standalone === true || matchMedia('(display-mode: standalone)').matches ? 'yes' : 'no'));
   log('voices: ' + v.length + ' in all, ' + en.length + ' English' + (en.length ? ': ' + en.slice(0, 12).map(function (x) { return x.name; }).join(', ') + (en.length > 12 ? ', …' : '') : ''));
 }
-setTimeout(info, 600);
-if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = function () { log('voices changed'); };
+function voices() {
+  var v = 'speechSynthesis' in window ? speechSynthesis.getVoices().filter(function (x) { return /^en/i.test(x.lang); }) : [];
+  var odd = /\b(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Ralph|Kathy|Grandma|Grandpa|Eddy|Flo|Reed|Rocko|Sandy|Shelley)\b/;
+  v = v.filter(function (x) { return !odd.test(x.name); });
+  document.getElementById('voices').innerHTML = v.map(function (x, i) {
+    var q = /premium/i.test(x.voiceURI + x.name) ? ' · Premium' : /enhanced/i.test(x.voiceURI + x.name) ? ' · Enhanced' : '';
+    return '<button onclick="tryVoice(' + i + ')">' + x.name + ' (' + x.lang + q + ')</button>';
+  }).join('') || '<p>No voices listed yet.</p>';
+  window._v = v;
+}
+function tryVoice(i) {
+  var x = window._v[i], u = new SpeechSynthesisUtterance('The Lord is my shepherd; I shall not want.');
+  u.voice = x; u.lang = x.lang; keep.push(u);
+  u.onstart = function () { log(x.name + ': started'); }; u.onend = function () { log(x.name + ': ended'); }; u.onerror = function (e) { log(x.name + ': error ' + e.error); };
+  log('voice ' + x.name + ' [' + x.voiceURI + ']');
+  speechSynthesis.cancel(); speechSynthesis.speak(u);
+}
+setTimeout(info, 600); setTimeout(voices, 700);
+if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = function () { log('voices changed'); voices(); };
 </script>
 </body>
 </html>

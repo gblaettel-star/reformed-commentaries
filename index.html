@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4423"></script>
+<script src="display.js?v=4424"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -751,7 +751,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <div class="vt-head"><span class="vt-title" style="font-size:1.3rem">Voice and speed</span><button class="vjump-close" onclick="ttsSheetClose()" aria-label="Close">&#10005;</button></div>
   <div class="tts-lbl">Speed</div><div class="tts-rates" id="tts-rates"></div>
   <div class="tts-lbl">Voice</div><p class="tts-help" id="tts-count" style="margin:0 0 .6rem"></p><div class="tts-voices" id="tts-voices"></div>
-  <p class="tts-help">For a far more natural voice, download one on your iPhone: open <b>Settings</b>, then <b>Accessibility</b>, then <b>Spoken Content</b> (on newer iPhones it may be called <b>Read &amp; Speak</b>), then <b>Voices</b>, then <b>English</b>. Choose a voice marked <b>Premium</b> or <b>Enhanced</b> and download it. Then close this app fully, open it again, and choose that voice here. Voices marked Premium are the most natural.</p>
+  <p class="tts-help">For a far more natural voice, download one on your iPhone: open <b>Settings</b>, then <b>Accessibility</b>, then <b>Spoken Content</b> (on newer iPhones it may be called <b>Read &amp; Speak</b>), then <b>Voices</b>, then <b>English</b>. Choose a voice marked <b>Premium</b> or <b>Enhanced</b> and download it. Then close this app fully, open it again, and choose that voice here. Tap a voice to hear a sample first: a voice that stays silent is not on the phone yet, so choose another.</p>
   <p class="tts-help">If a voice you downloaded is not listed, close this app fully and open it again. If it is still missing, your iPhone is not offering it to apps opened from the Home Screen or Safari; the voices listed are the ones it allows.</p>
   <p class="tts-help">No sound at all? Turn the volume up with the side buttons while it is reading, and check that Bluetooth is not sending the sound to headphones or a speaker that is off.</p>
   <p class="tts-help">Reading stops if the screen locks, so the screen stays on while you listen.</p>
@@ -774,7 +774,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4423"></script>
+<script src="scripture-links.js?v=4424"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -3139,8 +3139,10 @@ function ttsVoices() {
     .sort(function (a, b) { return (ttsQuality(b) - ttsQuality(a)) || ((b.lang.toLowerCase() === lang) - (a.lang.toLowerCase() === lang)) || a.name.localeCompare(b.name); });
 }
 function ttsPickVoice() {
-  var vs = ttsVoices(), want = null; try { want = localStorage.getItem('tts-voice'); } catch (e) {}
-  tts.voice = vs.find(function (v) { return v.voiceURI === want; }) || vs[0] || null;
+  // The phone's own default voice unless the reader has chosen one: iPhone lists voices that
+  // are not downloaded yet, and those "speak" in silence.
+  var vs = ttsVoices(), want = null; try { want = localStorage.getItem('tts-voice2'); } catch (e) {}
+  tts.voice = (want && vs.find(function (v) { return v.voiceURI === want; })) || null;
 }
 if (!ttsOk()) document.documentElement.classList.add('no-tts');
 if (ttsOk()) { speechSynthesis.onvoiceschanged = function () { ttsPickVoice(); if (document.getElementById('tts-sheet').classList.contains('open')) ttsSheetFill(); }; ttsPickVoice(); }
@@ -3241,8 +3243,8 @@ function ttsSpeak() {
 function ttsUtter(text) {
   var u = new SpeechSynthesisUtterance(text), want = !tts.noVoice && tts.voice && tts.voice.voiceURI;
   var v = want && speechSynthesis.getVoices().find(function (x) { return x.voiceURI === want; });
-  if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-US';
-  u.rate = ttsRate();
+  if (v) { u.voice = v; u.lang = v.lang; }
+  var r = ttsRate(); if (r !== 1) u.rate = r;
   return u;
 }
 // iPhone keeps web speech silent while the silent switch is on. Playing a silent sound from
@@ -3291,7 +3293,6 @@ function ttsWake(on) {
 function ttsToggle() { if (tts.on) ttsClose(); else ttsOpen(); }
 function ttsOpen() {
   if (!ttsOk() || !currentBook) return;
-  ttsUnlock(true);
   if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
   try { speechSynthesis.resume(); } catch (e) {}
   if (!tts.voice) ttsPickVoice();
@@ -3305,7 +3306,7 @@ function ttsOpen() {
 }
 function ttsPlayPause() {
   if (tts.playing) { ttsSetPlaying(false); tts.tok++; speechSynthesis.cancel(); }
-  else { ttsUnlock(true); try { speechSynthesis.resume(); } catch (e) {} ttsSetPlaying(true); ttsWatch(); ttsMark(); ttsSpeak(); }
+  else { try { speechSynthesis.resume(); } catch (e) {} ttsSetPlaying(true); ttsWatch(); ttsMark(); ttsSpeak(); }
 }
 function ttsSkip(d) {
   var n = Math.min(tts.q.length - 1, Math.max(0, tts.i + (d < 0 && tts.c > 0 ? 0 : d)));
@@ -3331,10 +3332,10 @@ function ttsSheetFill() {
     return '<button class="' + (x === r ? 'cur' : '') + '" onclick="ttsSetRate(' + x + ')">' + ttsRateLabel(x) + '</button>';
   }).join('');
   var vs = ttsVoices();
-  document.getElementById('tts-voices').innerHTML = vs.length ? vs.map(function (v, i) {
+  document.getElementById('tts-voices').innerHTML = '<button class="tts-voice' + (tts.voice ? '' : ' cur') + '" onclick="ttsSetVoice(-1)"><span>The phone’s own voice</span><small>Recommended</small></button>' + vs.map(function (v, i) {
     var q = ttsQuality(v), tag = q === 2 ? 'Premium' : q === 1 ? 'Enhanced' : '';
     return '<button class="tts-voice' + (tts.voice && v.voiceURI === tts.voice.voiceURI ? ' cur' : '') + '" onclick="ttsSetVoice(' + i + ')"><span>' + v.name.replace(/\s*\((Premium|Enhanced)\)/i, '') + ' <small>' + v.lang + '</small></span><small>' + tag + '</small></button>';
-  }).join('') : '<p class="tts-help">No voices found yet.</p>';
+  }).join('');
   var all = speechSynthesis.getVoices().length, good = vs.filter(function (v) { return ttsQuality(v); }).length;
   document.getElementById('tts-count').textContent = 'Your phone offers this app ' + vs.length + ' English voice' + (vs.length === 1 ? '' : 's') + (all ? '' : ' (none yet: try again in a moment)') + (vs.length ? (good ? ', ' + good + ' of them Premium or Enhanced.' : ', none of them Premium or Enhanced.') : '.');
 }
@@ -3343,11 +3344,11 @@ function ttsSheetClose() { document.getElementById('tts-backdrop').classList.rem
 function ttsRestartChunk() { if (tts.playing) { tts.tok++; speechSynthesis.cancel(); ttsSpeak(); } }
 function ttsSetRate(x) { try { localStorage.setItem('tts-rate', x); } catch (e) {} document.getElementById('tts-rate-btn').innerHTML = ttsRateLabel(x); ttsSheetFill(); ttsRestartChunk(); }
 function ttsSetVoice(i) {
-  var v = ttsVoices()[i]; if (!v) return; tts.voice = v;
-  try { localStorage.setItem('tts-voice', v.voiceURI); } catch (e) {}
+  var v = i < 0 ? null : ttsVoices()[i]; if (i >= 0 && !v) return; tts.voice = v;
+  try { if (v) localStorage.setItem('tts-voice2', v.voiceURI); else localStorage.removeItem('tts-voice2'); } catch (e) {}
   ttsSheetFill();
   if (tts.playing) ttsRestartChunk();
-  else { ttsUnlock(true); var u = ttsUtter('The Lord is my shepherd; I shall not want.'); tts.u = u; if (speechSynthesis.speaking) speechSynthesis.cancel(); speechSynthesis.speak(u); }
+  else { var u = ttsUtter('The Lord is my shepherd; I shall not want.'); tts.u = u; if (speechSynthesis.speaking) speechSynthesis.cancel(); speechSynthesis.speak(u); }
 }
 // The reader scrolling by hand pauses the follow-along for a few seconds.
 ['touchmove', 'wheel'].forEach(function (ev) { window.addEventListener(ev, function () { if (tts.playing) tts.userScroll = Date.now(); }, { passive: true }); });
