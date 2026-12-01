@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4418"></script>
+<script src="display.js?v=4419"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -550,16 +550,16 @@ footer:before{content:"✝";display:block;font-style:normal;color:var(--gold-sof
 #vtext-pill:hover{opacity:.65}
 #vtext-backdrop{position:fixed;inset:0;background:rgba(4,9,16,.55);z-index:110;opacity:0;pointer-events:none;transition:opacity .2s}
 #vtext-backdrop.open{opacity:1;pointer-events:auto}
-#vtext-sheet{position:fixed;left:0;right:0;bottom:0;z-index:120;max-width:720px;margin:0 auto;background:var(--ink-2);border-top:1px solid var(--hair);border-radius:18px 18px 0 0;padding:1rem 1.2rem calc(1.2rem + env(safe-area-inset-bottom));transform:translateY(102%);transition:transform .24s ease;max-height:62vh;display:flex;flex-direction:column}
+#vtext-sheet{position:fixed;left:0;right:0;bottom:0;z-index:120;max-width:720px;margin:0 auto;background:var(--ink-2);border-top:1px solid var(--hair);border-radius:18px 18px 0 0;padding:1rem 1.2rem calc(1.2rem + env(safe-area-inset-bottom));transform:translateY(102%);transition:transform .24s ease;max-height:70vh;display:flex;flex-direction:column}
 #vtext-sheet.open{transform:translateY(0);box-shadow:0 -20px 40px rgba(0,0,0,.45)}
 #vtext-sheet:before{content:"";display:block;width:2.4rem;height:3px;border-radius:2px;background:var(--hair);margin:-.3rem auto .7rem;flex:none}
 .vt-head{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex:none;margin-bottom:.5rem}
-.vt-title{font-family:var(--display);color:var(--gold);font-size:1.25rem;font-weight:500;letter-spacing:.02em}
-.vt-body{overflow-y:auto;-webkit-overflow-scrolling:touch;color:var(--parch);font-size:1.08rem;line-height:1.75;padding-bottom:.4rem}
+.vt-title{font-family:var(--display);color:var(--gold);font-size:calc(1.4rem * var(--ts,1));font-weight:500;letter-spacing:.02em}
+.vt-body{overflow-y:auto;-webkit-overflow-scrolling:touch;color:var(--parch);font-size:calc(1.25rem * var(--ts,1));line-height:1.7;padding-bottom:.4rem}
 .vt-body .vt-ctx{opacity:.42}
-.vt-gone{color:var(--muted);font-style:italic;font-size:.95rem;margin:.6rem 0 0}
+.vt-gone{color:var(--muted);font-style:italic;font-size:.85em;margin:.6rem 0 0}
 .vt-nav{display:flex;justify-content:space-between;gap:.5rem;flex:none;margin-top:.7rem;border-top:1px solid var(--hair-soft);padding-top:.6rem}
-.vt-nav button{background:none;border:none;color:var(--gold);font-family:var(--text);font-size:1rem;padding:.4rem .2rem;cursor:pointer;touch-action:manipulation}
+.vt-nav button{background:none;border:none;color:var(--gold);font-family:var(--text);font-size:calc(1.05rem * min(var(--ts,1), 1.4));padding:.4rem .2rem;cursor:pointer;touch-action:manipulation}
 .vt-nav button:disabled{opacity:.25;cursor:default}
 .vt-nav .vt-ctx-btn{color:var(--muted);font-style:italic}
 .vbv-ref.vt-tap,.section-hd-ref.vt-tap{cursor:pointer;-webkit-tap-highlight-color:transparent}
@@ -729,7 +729,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4418"></script>
+<script src="scripture-links.js?v=4419"></script>
 <script>
 const BOOKS = [
   // Old Testament
