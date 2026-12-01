@@ -52,6 +52,7 @@ REFS = [
     ('heidelberg', 'HC', 'The Heidelberg Catechism', 'Heidelberg', lambda e, i: e['id']),
     ('helvetic', 'WCF', 'The Second Helvetic Confession', 'Helvetic', lambda e, i: e['id']),
     ('calvin', 'INST', 'Calvin’s Institutes in Brief', 'Calvin', lambda e, i: e['id']),
+    ('mishnah', 'MISH', 'The Mishnah and the New Testament', 'Mishnah', lambda e, i: e['id']),
     ('bible-people', 'TERMS', 'People of the Bible', 'People', lambda e, i: 'term-' + e['anchor']),
     ('bible-world', 'TERMS', 'The Bible’s World', 'Bible’s World', lambda e, i: 'term-' + e['anchor']),
     ('grammar', 'TERMS', 'Grammar for Bible Readers', 'Grammar', lambda e, i: 'term-' + e['anchor']),

@@ -1,4 +1,4 @@
-const CACHE = 'commentaries-v4403';
+const CACHE = 'commentaries-v4404';
 // Book data lives in its own cache that survives version bumps, so a
 // "Download for offline" is not wiped every time the app is updated.
 const DATA_CACHE = 'commentaries-data';
@@ -22,6 +22,7 @@ const PAGES = [
   './heidelberg.html',
   './helvetic.html',
   './calvin.html',
+  './mishnah.html',
   './timeline.html', './grammar.html', './bible-world.html', './bible-people.html',
   './counselling.html', './seminaries.html',
   './manifest.json',
