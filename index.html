@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4416"></script>
+<script src="display.js?v=4417"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -701,7 +701,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4416"></script>
+<script src="scripture-links.js?v=4417"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1656,7 +1656,7 @@ function sxRun(keep) {
 // Filters: All, a Testament, Studies, Reference (with a second row for each of
 // its pages, as 'r:dictionary' and so on) and Monthly Prayer ('r:prayer').
 var SX_REFS = [['dictionary', 'Dictionary'], ['figures', 'Figures'], ['philosophers', 'Philosophers'], ['heresies', 'Heresies'],
-               ['councils', 'Councils'], ['creeds', 'Creeds'], ['solas', 'Solas'], ['timeline', 'Timeline'], ['westminster', 'Westminster'], ['confession1689', '1689'], ['heidelberg', 'Heidelberg'], ['helvetic', 'Helvetic'], ['calvin', 'Calvin'], ['mishnah', 'Mishnah'], ['grammar', 'Grammar'], ['bible-world', 'Bible’s World'], ['bible-people', 'People']];
+               ['councils', 'Councils'], ['creeds', 'Creeds'], ['solas', 'Solas'], ['timeline', 'Timeline'], ['westminster', 'Westminster'], ['confession1689', '1689'], ['heidelberg', 'Heidelberg'], ['baptist-catechism', 'Baptist Catechism'], ['helvetic', 'Helvetic'], ['calvin', 'Calvin'], ['mishnah', 'Mishnah'], ['josephus', 'Josephus'], ['early-church', 'Early Church'], ['grammar', 'Grammar'], ['bible-world', 'Bible’s World'], ['bible-people', 'People']];
 function sxInRef() { return sx.filter === 'REF' || (/^r:/.test(sx.filter) && sx.filter !== 'r:prayer'); }
 function sxChips() {
   var chip = function(f, on){
@@ -2122,9 +2122,21 @@ function buildHome() {
     + '<div class="row-name">The Mishnah and the New Testament</div>'
     + '<div class="row-sub">Key passages of Jewish tradition behind the Gospels, with the Talmud: what each shows and how sure we can be</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
+    + '<div class="book-row" onclick="window.location.href=\'josephus.html\'">'
+    + '<div class="row-name">Josephus and the New Testament</div>'
+    + '<div class="row-sub">The Jewish historian on the Herods, Pilate, the high priests, John the Baptist, James and the fall of Jerusalem</div>'
+    + '<div class="row-arrow">&#8250;</div></div>'
+    + '<div class="book-row" onclick="window.location.href=\'early-church.html\'">'
+    + '<div class="row-name">The Early Church after the Apostles</div>'
+    + '<div class="row-sub">The first Christian writers on worship, baptism, the Supper, Christ and martyrdom, and where they drift</div>'
+    + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'heidelberg.html\'">'
     + '<div class="row-name">The Heidelberg Catechism</div>'
     + '<div class="row-sub">Our only comfort in life and in death: all 129 questions in plain English</div>'
+    + '<div class="row-arrow">&#8250;</div></div>'
+    + '<div class="book-row" onclick="window.location.href=\'baptist-catechism.html\'">'
+    + '<div class="row-name">The Baptist Catechism</div>'
+    + '<div class="row-sub">The 1689 Confession taught to households: all 114 questions in plain English</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'solas.html\'">'
     + '<div class="row-name">The Five Solas</div>'
