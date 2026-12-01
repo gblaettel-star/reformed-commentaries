@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4424"></script>
+<script src="display.js?v=4425"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -774,7 +774,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4424"></script>
+<script src="scripture-links.js?v=4425"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -3127,7 +3127,7 @@ function glGoto(el){
 /* ── Listen: reads the chapter aloud, verse text then commentary, with the phone's own
    voices. Starts at the part at the top of the screen and follows along. Long text is
    spoken a few sentences at a time, since iPhone Safari cuts long utterances short. ── */
-var tts = { q: [], i: 0, c: 0, chunks: [], on: false, playing: false, tok: 0, lock: null, userScroll: 0, voice: null };
+var tts = { statusMsg: '', q: [], i: 0, c: 0, chunks: [], on: false, playing: false, tok: 0, lock: null, userScroll: 0, voice: null };
 var TTS_RATES = [0.8, 0.9, 1, 1.1, 1.25, 1.5];
 var TTS_ODD = /\b(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Ralph|Kathy|Grandma|Grandpa|Eddy|Flo|Reed|Rocko|Sandy|Shelley)\b/;
 function ttsOk() { return 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window; }
@@ -3209,7 +3209,7 @@ function ttsMark() {
   document.querySelectorAll('.tts-on').forEach(function (x) { x.classList.remove('tts-on'); });
   var b = tts.q[tts.i]; if (!b) return;
   b.el.classList.add('tts-on');
-  document.getElementById('tts-where').textContent = b.where || (currentBook ? currentBook.title : '');
+  if (!tts.statusMsg) document.getElementById('tts-where').textContent = b.where || (currentBook ? currentBook.title : '');
   if (Date.now() - tts.userScroll > 5000) {
     var r = b.el.getBoundingClientRect();
     if (r.top < headerOffset() || r.top > window.innerHeight * 0.55) scrollToEl(b.el);
@@ -3223,7 +3223,7 @@ function ttsSpeak() {
   if (!tts.chunks.length) { tts.chunks = ttsChunks(b.text); tts.c = 0; ttsMark(); }
   if (tts.c >= tts.chunks.length) { tts.i++; tts.chunks = []; ttsSpeak(); return; }
   var u = ttsUtter(tts.chunks[tts.c]);
-  u.onstart = function () { tts.started = true; tts.fails = 0; };
+  u.onstart = function () { if (!tts.started) ttsStatus(''); tts.started = true; tts.fails = 0; };
   u.onend = function () { if (tok !== tts.tok || !tts.playing) return; tts.c++; ttsSpeak(); };
   // A failure is retried (the second time without the chosen voice); if it keeps failing,
   // stop and say so, rather than racing silently through the chapter.
@@ -3233,7 +3233,7 @@ function ttsSpeak() {
     tts.fails = (tts.fails || 0) + 1;
     if (tts.fails === 1) { tts.noVoice = true; ttsSpeak(); return; }
     ttsSetPlaying(false);
-    document.getElementById('tts-where').textContent = 'Could not read aloud (' + (e.error || 'error') + ')';
+    ttsStatus('Could not read aloud (' + (e.error || 'error') + ')');
   };
   tts.u = u;   // iPhone Safari drops utterances nothing refers to, and then never says they ended
   speechSynthesis.speak(u);
@@ -3271,11 +3271,11 @@ function ttsWatch() {
   tts.started = false; tts.fails = 0; tts.noVoice = false;
   clearTimeout(tts.watch);
   tts.watch = setTimeout(function () {
-    if (tts.playing && !tts.started && !speechSynthesis.speaking) {
-      document.getElementById('tts-where').textContent = 'No sound? Turn the volume up, then tap play again';
+    if (tts.playing && !tts.started) {
+      ttsStatus('Not started (speaking ' + speechSynthesis.speaking + ', waiting ' + speechSynthesis.pending + ', paused ' + speechSynthesis.paused + ')');
       ttsSetPlaying(false);
     }
-  }, 3500);
+  }, 4000);
 }
 function ttsSetPlaying(on) {
   tts.playing = on;
@@ -3291,8 +3291,21 @@ function ttsWake(on) {
   } catch (e) {}
 }
 function ttsToggle() { if (tts.on) ttsClose(); else ttsOpen(); }
+// What the phone reports, shown in the bar (with the app version) until reading starts.
+function ttsStatus(m) {
+  var v = (document.getElementById('app-ver') || {}).textContent || '';
+  v = (v.match(/\d{3,}/) || [''])[0];
+  tts.statusMsg = m;
+  document.getElementById('tts-where').textContent = m ? m + (v ? ' · v' + v : '') : ((tts.q[tts.i] || {}).where || '');
+}
 function ttsOpen() {
+  try { ttsOpen2(); } catch (e) { document.getElementById('tts-bar').classList.add('on'); ttsStatus('Error: ' + (e && e.message)); }
+}
+function ttsOpen2() {
   if (!ttsOk() || !currentBook) return;
+  // iPhone allows speech only when it is asked for at once in the tap: ask first, think after.
+  var warm = new SpeechSynthesisUtterance(' '); tts.warm = warm;
+  if (!speechSynthesis.speaking && !speechSynthesis.pending) speechSynthesis.speak(warm);
   if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
   try { speechSynthesis.resume(); } catch (e) {}
   if (!tts.voice) ttsPickVoice();
@@ -3302,7 +3315,7 @@ function ttsOpen() {
   document.body.classList.add('tts-playing');
   document.getElementById('tts-btn').setAttribute('aria-pressed', 'true');
   document.getElementById('tts-rate-btn').innerHTML = ttsRateLabel(ttsRate());
-  ttsSetPlaying(true); tts.userScroll = 0; ttsWatch(); ttsSpeak();
+  ttsSetPlaying(true); tts.userScroll = 0; ttsWatch(); ttsSpeak(); ttsStatus('Starting…');
 }
 function ttsPlayPause() {
   if (tts.playing) { ttsSetPlaying(false); tts.tok++; speechSynthesis.cancel(); }
