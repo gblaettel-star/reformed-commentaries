@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sound Test — Soli Deo Gloria</title>
+<style>
+:root{--ink:#0b1524;--ink-2:#0f1c2f;--parch:#ece3cf;--muted:#8e9db0;--gold:#c8a95a;--hair:rgba(200,169,90,.3)}
+@media (prefers-color-scheme: light){:root{--ink:#fbf7ef;--ink-2:#f1e9da;--parch:#161616;--muted:#5a5a5a;--gold:#6b3f00;--hair:rgba(107,63,0,.3)}}
+html,body{margin:0;background:var(--ink);color:var(--parch);font-family:Georgia,serif;-webkit-text-size-adjust:100%}
+main{max-width:640px;margin:0 auto;padding:1.2rem 16px 3rem}
+a{color:var(--gold)}
+h1{font-weight:500;color:var(--gold);font-size:1.6rem;margin:.6rem 0 .4rem}
+p{line-height:1.6;font-size:1.05rem}
+.step{border-top:1px solid var(--hair);padding:.9rem 0}
+.step b{color:var(--gold)}
+button{display:block;width:100%;margin:.5rem 0;padding:.9rem;font:inherit;font-size:1.1rem;color:var(--gold);background:var(--ink-2);border:1px solid var(--hair);border-radius:10px;cursor:pointer;touch-action:manipulation}
+#log{white-space:pre-wrap;font-family:Menlo,monospace;font-size:.85rem;line-height:1.5;background:var(--ink-2);border:1px solid var(--hair);border-radius:10px;padding:.8rem;color:var(--muted);min-height:6rem}
+</style>
+</head>
+<body>
+<main>
+<a href="index.html">&#8592; Home</a>
+<h1>Sound test</h1>
+<p>Tap each button in turn and listen. Afterwards, take a screenshot of this page (with the notes at the bottom) and send it, so the problem can be found.</p>
+
+<div class="step"><b>1.</b> A short tone. Tests whether this page can make any sound at all.
+<button onclick="tone()">Play a tone</button></div>
+
+<div class="step"><b>2.</b> The phone’s voice, in the plainest way.
+<button onclick="say(false)">Say a sentence</button></div>
+
+<div class="step"><b>3.</b> The same, after starting silent sound first (gets round the silent switch on some iPhones).
+<button onclick="say(true)">Say a sentence (second way)</button></div>
+
+<div class="step"><b>Notes for the developer</b>
+<div id="log"></div></div>
+</main>
+<script>
+var logEl = document.getElementById('log'), t0 = Date.now(), keep = [];
+function log(m) { logEl.textContent += ((Date.now() - t0) / 1000).toFixed(1) + 's  ' + m + '\n'; }
+function wav(freq, secs) {
+  var rate = 8000, n = Math.floor(rate * secs), b = new Uint8Array(44 + n), d = new DataView(b.buffer);
+  [82,73,70,70].forEach(function (c, i) { b[i] = c; }); d.setUint32(4, 36 + n, true);
+  [87,65,86,69,102,109,116,32].forEach(function (c, i) { b[8 + i] = c; });
+  d.setUint32(16, 16, true); d.setUint16(20, 1, true); d.setUint16(22, 1, true); d.setUint32(24, rate, true); d.setUint32(28, rate, true); d.setUint16(32, 1, true); d.setUint16(34, 8, true);
+  [100,97,116,97].forEach(function (c, i) { b[36 + i] = c; }); d.setUint32(40, n, true);
+  for (var i = 0; i < n; i++) b[44 + i] = freq ? 128 + Math.round(60 * Math.sin(2 * Math.PI * freq * i / rate) * Math.min(1, (n - i) / 400)) : 128;
+  var s = ''; for (var j = 0; j < b.length; j++) s += String.fromCharCode(b[j]);
+  return 'data:audio/wav;base64,' + btoa(s);
+}
+function tone() {
+  var a = new Audio(wav(440, 0.8)); keep.push(a);
+  a.onplay = function () { log('tone: playing'); }; a.onended = function () { log('tone: ended'); }; a.onerror = function () { log('tone: error'); };
+  var p = a.play(); if (p && p.catch) p.catch(function (e) { log('tone: blocked (' + e.name + ')'); });
+}
+var silent = null;
+function say(trick) {
+  if (!('speechSynthesis' in window)) { log('speech: not available in this browser'); return; }
+  if (trick) {
+    if (!silent) { silent = new Audio(wav(0, 1)); silent.loop = true; }
+    var p = silent.play(); if (p && p.catch) p.catch(function (e) { log('silent sound: blocked (' + e.name + ')'); });
+  }
+  var u = new SpeechSynthesisUtterance('The Lord is my shepherd; I shall not want.');
+  keep.push(u);
+  u.onstart = function () { log('speech: started'); };
+  u.onend = function () { log('speech: ended'); if (silent) silent.pause(); };
+  u.onerror = function (e) { log('speech: error ' + e.error); };
+  log('speech: asked (' + (trick ? 'second way' : 'plain') + '); speaking=' + speechSynthesis.speaking + ' pending=' + speechSynthesis.pending + ' paused=' + speechSynthesis.paused);
+  speechSynthesis.speak(u);
+  setTimeout(function () { log('after 2s: speaking=' + speechSynthesis.speaking + ' pending=' + speechSynthesis.pending); }, 2000);
+}
+function info() {
+  var v = 'speechSynthesis' in window ? speechSynthesis.getVoices() : [];
+  var en = v.filter(function (x) { return /^en/i.test(x.lang); });
+  log('device: ' + navigator.userAgent.replace(/^Mozilla\/5\.0 /, ''));
+  log('opened from Home Screen: ' + (window.navigator.standalone === true || matchMedia('(display-mode: standalone)').matches ? 'yes' : 'no'));
+  log('voices: ' + v.length + ' in all, ' + en.length + ' English' + (en.length ? ': ' + en.slice(0, 12).map(function (x) { return x.name; }).join(', ') + (en.length > 12 ? ', …' : '') : ''));
+}
+setTimeout(info, 600);
+if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = function () { log('voices changed'); };
+</script>
+</body>
+</html>
