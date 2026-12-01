@@ -62,10 +62,10 @@
       // Things that float over the text (the "Back to" chips, toasts, the
       // verse-jump pill) are filled with the accent colour so they stand out
       // from the page, with the page colour as their text.
-      + h + ' body :is(#back-chip,#sx-back,#bm-toast,.refbm-toast,#vjump-pill),'
-      + h + ' body :is(#back-chip,#sx-back,#bm-toast,.refbm-toast,#vjump-pill) *'
+      + h + ' body :is(#back-chip,#sx-back,#bm-toast,.refbm-toast,#vjump-pill,#vtext-pill),'
+      + h + ' body :is(#back-chip,#sx-back,#bm-toast,.refbm-toast,#vjump-pill,#vtext-pill) *'
       + '{background-color:' + accent + '!important;color:' + bg + '!important;border-color:' + accent + '!important}'
-      + h + ' body :is(#back-chip,#sx-back,#bm-toast,.refbm-toast,#vjump-pill)'
+      + h + ' body :is(#back-chip,#sx-back,#bm-toast,.refbm-toast,#vjump-pill,#vtext-pill)'
       + '{box-shadow:0 3px 12px rgba(0,0,0,.35)!important;overflow:hidden}'
       // The bars at top and bottom and the panels that slide up are a shade
       // deeper than the page, with a clear edge, so they read as separate.

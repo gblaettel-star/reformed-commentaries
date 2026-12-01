@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4417"></script>
+<script src="display.js?v=4418"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -544,6 +544,26 @@ footer:before{content:"✝";display:block;font-style:normal;color:var(--gold-sof
 /* Back chip and verse tab: quiet */
 #back-chip{background:var(--ink-2);color:var(--gold);border:1px solid var(--hair);box-shadow:0 6px 18px rgba(0,0,0,.4);font-weight:400;font-style:italic;font-size:.95rem}
 #vjump-pill{background:var(--ink-2);border-color:var(--hair);box-shadow:none;width:1.05rem;opacity:.45}
+/* Verse-text tab, under the verse tab: shows the Bible words for the passage being read */
+#vtext-pill{position:fixed;left:env(safe-area-inset-left,0);top:calc(50% + 3.2rem);transform:translateY(-50%);z-index:90;display:none;align-items:center;justify-content:center;width:1.05rem;height:2.7rem;background:var(--ink-2);border:1px solid var(--hair);border-left:none;color:var(--gold);padding:0;border-radius:0 11px 11px 0;cursor:pointer;opacity:.45;touch-action:manipulation;-webkit-tap-highlight-color:transparent;font-family:var(--display);font-size:1.15rem;line-height:1}
+#vtext-pill::after{content:'';position:absolute;top:-6px;bottom:-11px;left:0;right:-16px}
+#vtext-pill:hover{opacity:.65}
+#vtext-backdrop{position:fixed;inset:0;background:rgba(4,9,16,.55);z-index:110;opacity:0;pointer-events:none;transition:opacity .2s}
+#vtext-backdrop.open{opacity:1;pointer-events:auto}
+#vtext-sheet{position:fixed;left:0;right:0;bottom:0;z-index:120;max-width:720px;margin:0 auto;background:var(--ink-2);border-top:1px solid var(--hair);border-radius:18px 18px 0 0;padding:1rem 1.2rem calc(1.2rem + env(safe-area-inset-bottom));transform:translateY(102%);transition:transform .24s ease;max-height:62vh;display:flex;flex-direction:column}
+#vtext-sheet.open{transform:translateY(0);box-shadow:0 -20px 40px rgba(0,0,0,.45)}
+#vtext-sheet:before{content:"";display:block;width:2.4rem;height:3px;border-radius:2px;background:var(--hair);margin:-.3rem auto .7rem;flex:none}
+.vt-head{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex:none;margin-bottom:.5rem}
+.vt-title{font-family:var(--display);color:var(--gold);font-size:1.25rem;font-weight:500;letter-spacing:.02em}
+.vt-body{overflow-y:auto;-webkit-overflow-scrolling:touch;color:var(--parch);font-size:1.08rem;line-height:1.75;padding-bottom:.4rem}
+.vt-body .vt-ctx{opacity:.42}
+.vt-gone{color:var(--muted);font-style:italic;font-size:.95rem;margin:.6rem 0 0}
+.vt-nav{display:flex;justify-content:space-between;gap:.5rem;flex:none;margin-top:.7rem;border-top:1px solid var(--hair-soft);padding-top:.6rem}
+.vt-nav button{background:none;border:none;color:var(--gold);font-family:var(--text);font-size:1rem;padding:.4rem .2rem;cursor:pointer;touch-action:manipulation}
+.vt-nav button:disabled{opacity:.25;cursor:default}
+.vt-nav .vt-ctx-btn{color:var(--muted);font-style:italic}
+.vbv-ref.vt-tap,.section-hd-ref.vt-tap{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.vbv-ref.vt-tap .vt-ref-txt{border-bottom:1px dotted var(--gold-soft)}
 
 /* ── Bookmarks: a ribbon beside each verse entry's copy button, and under a study unit's title ── */
 .bm-btn{background:none;border:none;margin:0;padding:.3rem;cursor:pointer;color:var(--gold);opacity:.28;line-height:0;border-radius:5px;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:opacity .15s}
@@ -691,6 +711,14 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   </div>
   <div id="pk-body"></div>
 </div>
+<button id="vtext-pill" onclick="openVerseText()" aria-label="Show the Bible text for this passage" title="Show the verses">&#8220;</button>
+<div id="vtext-backdrop" onclick="closeVerseText()"></div>
+<div id="vtext-sheet" role="dialog" aria-label="The verses">
+  <div class="vt-head"><span class="vt-title" id="vt-title"></span>
+    <button class="vjump-close" onclick="closeVerseText()" aria-label="Close">&#10005;</button></div>
+  <div class="vt-body" id="vt-body"></div>
+  <div class="vt-nav"><button id="vt-prev" onclick="vtStep(-1)">&#8249; Earlier</button><button class="vt-ctx-btn" id="vt-ctx" onclick="vtToggleCtx()"></button><button id="vt-next" onclick="vtStep(1)">Later &#8250;</button></div>
+</div>
 <div id="vjump-backdrop" onclick="closeVerseJump()"></div>
 <div id="vjump-sheet" role="dialog" aria-label="Jump to verse">
   <div class="vjump-head">
@@ -701,7 +729,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4417"></script>
+<script src="scripture-links.js?v=4418"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1115,6 +1143,82 @@ function refreshVersePill() {
   var pill = document.getElementById('vjump-pill');
   var inReader = document.getElementById('reader-screen').style.display !== 'none';
   pill.style.display = (verseEntries.length && inReader) ? 'flex' : 'none';
+  var ch = currentData && currentKeys && currentData[currentKeys[currentIdx]];
+  vtVerses = ch && ch.text && verseEntries.length ? splitVerses(ch.text) : null;
+  document.getElementById('vtext-pill').style.display = (vtVerses && inReader) ? 'flex' : 'none';
+  if (vtVerses) vtMarkRefs();
+}
+
+/* ── The verses being read: a sheet with the ESV words for the entry at the top
+   of the screen (or the one whose heading was tapped), the rest of its section
+   shown faintly around it for context. ── */
+var vtVerses = null, vtIdx = 0, vtCtx = false;
+function splitVerses(text) {
+  var out = {}, parts = String(text).split(/<sup>(\d+)<\/sup>/);
+  for (var i = 1; i < parts.length; i += 2) out[+parts[i]] = (out[+parts[i]] || '') + parts[i + 1];
+  return out;
+}
+function vtSectionOf(entry) {
+  var ch = currentData[currentKeys[currentIdx]], vbv = ch.verseByVerse || [], i = +entry.id.slice(2), r = null;
+  for (var j = i; j >= 0; j--) if (vbv[j].sectionBreak) { r = parseVerseRef(vbv[j].ref); break; }
+  return r && r[0] <= entry.start && r[1] >= entry.end ? r : null;
+}
+function vtVerseHtml(a, b, cls) {
+  var h = '';
+  for (var v = a; v <= b; v++) if (vtVerses[v] != null) h += '<sup>' + v + '</sup>' + vtVerses[v];
+  return h ? (cls ? '<span class="' + cls + '">' + h + '</span>' : h) : '';
+}
+function vtRender() {
+  var e = verseEntries[vtIdx]; if (!e) return;
+  var sec = vtSectionOf(e), body = '';
+  if (vtCtx && sec) body = vtVerseHtml(sec[0], e.start - 1, 'vt-ctx') + vtVerseHtml(e.start, e.end) + vtVerseHtml(e.end + 1, sec[1], 'vt-ctx');
+  else body = vtVerseHtml(e.start, e.end);
+  var gone = [];
+  for (var v = e.start; v <= e.end; v++) if (vtVerses[v] == null) gone.push(v);
+  if (gone.length) body += '<p class="vt-gone">' + (gone.length > 1 ? 'Verses ' + gone.join(' and ') + ' are' : 'Verse ' + gone[0] + ' is')
+    + ' not in the main ESV text, because the oldest manuscripts lack ' + (gone.length > 1 ? 'them' : 'it') + '; the commentary explains.</p>';
+  var bk = currentBook, k = currentKeys[currentIdx];
+  var head = (bk.id === 'psalms' ? 'Psalm ' : bk.title + ' ') + k + ':' + e.start + (e.end > e.start ? '\u2013' + e.end : '');
+  document.getElementById('vt-title').textContent = head;
+  document.getElementById('vt-body').innerHTML = body || '<em>The text for this verse is not available.</em>';
+  document.getElementById('vt-prev').disabled = vtIdx <= 0;
+  document.getElementById('vt-next').disabled = vtIdx >= verseEntries.length - 1;
+  var cb = document.getElementById('vt-ctx');
+  cb.style.visibility = sec && (sec[0] < e.start || sec[1] > e.end) ? 'visible' : 'hidden';
+  cb.textContent = vtCtx ? 'Just these verses' : 'Show vv. ' + (sec ? sec[0] + '\u2013' + sec[1] : '');
+  var first = document.querySelector('#vt-body > sup, #vt-body > span:not(.vt-ctx)');
+  var bx = document.getElementById('vt-body'); bx.scrollTop = 0;
+  if (vtCtx && first) { var m = bx.querySelector('#vt-body > sup'); if (m) bx.scrollTop = Math.max(0, m.offsetTop - bx.offsetTop - 30); }
+}
+function openVerseText(i) {
+  if (!vtVerses) return;
+  vtIdx = typeof i === 'number' ? i : currentEntryIndex();
+  vtRender();
+  document.getElementById('vtext-backdrop').classList.add('open');
+  document.getElementById('vtext-sheet').classList.add('open');
+}
+function closeVerseText() {
+  document.getElementById('vtext-backdrop').classList.remove('open');
+  document.getElementById('vtext-sheet').classList.remove('open');
+}
+function vtStep(d) {
+  var n = vtIdx + d; if (n < 0 || n >= verseEntries.length) return;
+  vtIdx = n; vtRender();
+  scrollToEl(document.getElementById(verseEntries[n].id));
+}
+function vtToggleCtx() { vtCtx = !vtCtx; vtRender(); }
+function vtIsOpen() { return document.getElementById('vtext-sheet').classList.contains('open'); }
+// Each verse heading ("vv. 9\u201310") opens the sheet at that entry.
+function vtMarkRefs() {
+  verseEntries.forEach(function (e, ei) {
+    var el = document.getElementById(e.id), r = el && el.querySelector(':scope > .vbv-ref');
+    if (!r || r.classList.contains('vt-tap')) return;
+    r.classList.add('vt-tap');
+    r.innerHTML = '<span class="vt-ref-txt">' + r.innerHTML + '</span>';
+    r.setAttribute('role', 'button'); r.setAttribute('tabindex', '0');
+    r.setAttribute('aria-label', 'Show the text of ' + r.textContent.trim());
+    r.addEventListener('click', function () { openVerseText(ei); });
+  });
 }
 
 // Instant, not smooth: jumps can span thousands of pixels, and a long
@@ -1151,6 +1255,7 @@ function openVerseJump() {
 }
 
 function closeVerseJump() {
+  closeVerseText();
   document.getElementById('vjump-backdrop').classList.remove('open');
   document.getElementById('vjump-sheet').classList.remove('open');
 }
@@ -1164,7 +1269,7 @@ function jumpToVerse(v) {
 
 function jumpToTop() { closeVerseJump(); window.scrollTo(0, 0); }
 
-function verseJumpOpen() { return document.getElementById('vjump-sheet').classList.contains('open'); }
+function verseJumpOpen() { return document.getElementById('vjump-sheet').classList.contains('open') || vtIsOpen(); }
 
 /* ── Passage picker: Book → Chapter → Verse in three taps. Additive: the
    chapter dropdown, arrows and verse tab all still work as before. ── */
@@ -1955,6 +2060,7 @@ function showHome() {
   document.getElementById('reader-screen').style.display = 'none';
   document.getElementById('reader-nav').style.display = 'none';
   document.getElementById('vjump-pill').style.display = 'none';
+  document.getElementById('vtext-pill').style.display = 'none';
   document.body.classList.remove('reading');
   closeVerseJump();
   pkClose();
