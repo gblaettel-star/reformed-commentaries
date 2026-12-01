@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4427"></script>
+<script src="display.js?v=4428"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -544,6 +544,13 @@ footer:before{content:"✝";display:block;font-style:normal;color:var(--gold-sof
 /* Back chip and verse tab: quiet */
 #back-chip{background:var(--ink-2);color:var(--gold);border:1px solid var(--hair);box-shadow:0 6px 18px rgba(0,0,0,.4);font-weight:400;font-style:italic;font-size:.95rem}
 #vjump-pill{background:var(--ink-2);border-color:var(--hair);box-shadow:none;width:1.05rem;opacity:.45}
+/* The text-size setting also enlarges the home screen and the panels for finding things
+   (passage picker, search results, word pop-up), not only the reading pages. */
+#home-screen,#pk-body,#sx-mode,#sx-chips,#sx-chips2,#sx-body,#gl-sheet>p,#gl-sheet>.gl-acts{zoom:var(--ts,1)}
+/* The search panel's rows stop growing at 160%, so it still fits a phone's width at the largest sizes. */
+#sx-chips,#sx-chips2,#sx-body{zoom:min(var(--ts,1),1.6)}
+#sx-mode{zoom:min(var(--ts,1),1.5)}
+.app-ver{white-space:normal!important}   /* may wrap at large text sizes */
 /* Verse-text tab, under the verse tab: shows the Bible words for the passage being read */
 #vtext-pill{position:fixed;left:env(safe-area-inset-left,0);top:calc(50% + 3.2rem);transform:translateY(-50%);z-index:90;display:none;align-items:center;justify-content:center;width:1.05rem;height:2.7rem;background:var(--ink-2);border:1px solid var(--hair);border-left:none;color:var(--gold);padding:0;border-radius:0 11px 11px 0;cursor:pointer;opacity:.45;touch-action:manipulation;-webkit-tap-highlight-color:transparent;font-family:var(--display);font-size:1.15rem;line-height:1}
 #vtext-pill::after{content:'';position:absolute;top:-6px;bottom:-11px;left:0;right:-16px}
@@ -730,7 +737,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4427"></script>
+<script src="scripture-links.js?v=4428"></script>
 <script>
 const BOOKS = [
   // Old Testament
