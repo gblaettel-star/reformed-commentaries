@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4434"></script>
+<script src="display.js?v=4435"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -498,14 +498,6 @@ summary .copy-btn{right:1.8rem;opacity:.18}
 .vbv-commentary details.aside>summary{font-family:inherit;text-transform:none;letter-spacing:0;font-size:.95em;font-weight:normal;color:var(--parch-2);line-height:1.5;padding:.7rem 1.6rem .7rem 0}
 .vbv-commentary details.aside>summary b{color:var(--gold);font-weight:600}
 .vbv-commentary details.aside>p{margin:.1rem 0 .9rem}
-/* Long notes (trial: Ephesians 5): the meaning and first paragraph show; the rest folds under "Read more". */
-.vbv-commentary details.more{margin:0;border:none!important;padding:0;background:none}
-.vbv-commentary details.more>summary{background:none;font-family:var(--text);font-style:italic;text-transform:none;letter-spacing:0;font-size:1rem;font-weight:normal;color:var(--gold);padding:.15rem 0 .9rem;border:none;display:inline-block}
-.vbv-commentary details.more>summary:after{content:none}
-.vbv-commentary details.more>summary .less{display:none}
-.vbv-commentary details.more[open]>summary{order:2}
-.vbv-commentary details.more[open]>summary .more-l{display:none}
-.vbv-commentary details.more[open]>summary .less{display:inline}
 .vbv-study{color:var(--muted)}
 .study-btn{border:1px solid var(--hair-soft);color:var(--parch-2);font-size:.86rem;padding:.15rem .75rem;font-style:italic}
 .study-btn:hover,.study-btn[aria-expanded="true"]{background:rgba(200,169,90,.07);border-color:var(--hair)}
@@ -750,7 +742,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4434"></script>
+<script src="scripture-links.js?v=4435"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -2566,7 +2558,6 @@ function render(idx) {
   addCopyButtons();
   bmDecorate();
   slDecorate();
-  foldNotes();
   studyTitleLinks(document.getElementById('content'));
   buildVerseIndex(ch);
   closeVerseJump();
@@ -2626,23 +2617,6 @@ function goTo(k)         { render(currentKeys.indexOf(+k)); }
 // "Where Christians differ" (with any "This commentary’s view" that follows) and textual notes
 // stand at the end of a note in closed boxes the reader can open. Search jumps open them.
 var ASIDE_TX = /^(Textual note[.:]|A textual note\.|A note on the text\.|A note for KJV readers\.|The textual question\.|Textual and translation note\.)$/;
-// Long verse notes: show the bold meaning and the first paragraph, and fold the rest under
-// "Read more" (nothing is removed). A trial on the chapters listed here.
-var FOLD_CHAPTERS = { 'ephesians:5': 1 };
-function foldNotes() {
-  if (!currentBook || !FOLD_CHAPTERS[currentBook.id + ':' + currentKeys[currentIdx]]) return;
-  document.querySelectorAll('#content .vbv-commentary').forEach(function (cm) {
-    var kids = Array.prototype.slice.call(cm.children);
-    if (kids.length < 4) return;   // short notes stay as they are
-    var rest = kids.slice(2), n = rest.filter(function (k) { return k.tagName === 'P' || k.classList.contains('aside'); }).length;
-    var d = document.createElement('details'); d.className = 'more';
-    var sm = document.createElement('summary');
-    sm.innerHTML = '<span class="more-l">Read more (' + n + ' more paragraph' + (n === 1 ? '' : 's') + ') &#8250;</span><span class="less">Show less</span>';
-    d.appendChild(sm);
-    rest.forEach(function (k) { d.appendChild(k); });
-    cm.appendChild(d);
-  });
-}
 function boxAsides(c) {
   var out = '', open = false;
   c.replace(/<p>([\s\S]*?)<\/p>|([^<]+|<(?!p>)[^>]*>)/g, function(m, inner) {
