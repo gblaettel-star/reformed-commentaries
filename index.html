@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4470"></script>
+<script src="display.js?v=4471"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -508,6 +508,11 @@ summary .copy-btn{right:1.8rem;opacity:.18}
 .vbv-entry .copy-btn{right:0;top:1.2rem}
 footer{font-family:var(--display);font-style:italic;color:var(--muted);font-size:1.05rem;letter-spacing:.04em;border-top:none;margin-top:1.5rem;padding:2rem 1rem 3rem}
 footer:before{content:"✝";display:block;font-style:normal;color:var(--gold-soft);margin-bottom:.7rem}
+/* Copy the whole book or study, for pasting into Pages, Word or Google Docs */
+.copy-all{display:block;margin:2.2rem auto .4rem;background:none;border:1px solid var(--hair,rgba(200,169,90,.26));color:var(--gold,#c9a84c);border-radius:999px;padding:.5rem 1.1rem;font:inherit;font-size:.92rem;font-style:italic;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.copy-all:hover{background:rgba(200,169,90,.07)}
+.copy-all.copied{color:#7bbf6a;border-color:rgba(123,191,106,.5)}
+.copy-all-note{text-align:center;color:var(--muted,#9fb3c8);font-size:.8rem;margin:0 1rem 1rem}
 #content button[onclick^="openBook"]{background:none!important;border:1px solid var(--hair)!important;border-radius:999px!important;color:var(--gold)!important;font-family:var(--text)!important;padding:.6rem 1.4rem!important}
 
 /* Bottom sheets (passage picker, verse jump, text size, terms) */
@@ -742,7 +747,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4470"></script>
+<script src="scripture-links.js?v=4471"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1079,6 +1084,109 @@ document.addEventListener('click', function(e) {
   var text = buildShareText(btn);
   if (text) copyShareText(text, btn);
 });
+
+// ── Copy a whole book or study ─────────────────────────────────
+// One button at the foot of every chapter copies the whole commentary on the
+// book (or the whole study) as formatted text, ready to paste into Pages,
+// Word or Google Docs. The full ESV chapter text is left out (only the quoted
+// verses stay), to keep within the ESV's quotation limits.
+function isBibleBook(b) { return b && (b.testament === 'OT' || b.testament === 'NT'); }
+function copyAllLabel() {
+  if (!currentBook) return '';
+  var t = document.createElement('div'); t.innerHTML = currentBook.title; var name = t.textContent;
+  return isBibleBook(currentBook) ? 'Copy the whole commentary on ' + name : 'Copy the whole study: ' + name;
+}
+function copyAllButton() {
+  if (!currentBook || !currentData) return '';
+  return '<button type="button" class="copy-all" onclick="copyWholeBook(this)">' + copyAllLabel() + '</button>'
+    + '<div class="copy-all-note">Every chapter, formatted, ready to paste into Pages, Word or Google Docs</div>';
+}
+function caClean(h) {
+  if (!h) return '';
+  return String(h)
+    .replace(/<a\b[^>]*>/gi, '').replace(/<\/a>/gi, '')                  // keep link text, drop the link
+    .replace(/<(button|svg|script|style)\b[\s\S]*?<\/\1>/gi, '')
+    .replace(/\s(class|id|style|onclick|data-[\w-]+)="[^"]*"/gi, '');
+}
+function caPara(h) { h = caClean(h); return /^\s*<(p|div|ul|ol|h\d|blockquote|table)\b/i.test(h) ? h : '<p>' + h + '</p>'; }
+function caQuote(q) {
+  q = q.replace(/^[“”"]+/, '').replace(/^(&ldquo;|&rdquo;)+/, '').replace(/[“”"]+$/, '').replace(/(&ldquo;|&rdquo;)+$/, '');
+  return '<blockquote><p><i>&ldquo;' + caClean(q) + '&rdquo;</i></p></blockquote>';
+}
+function bookToHtml() {
+  var b = currentBook, d = currentData, out = [], hasScripture = false;
+  out.push('<h1>' + b.title + '</h1>');
+  if (b.subtitle) out.push('<p><i>' + b.subtitle + '</i></p>');
+  currentKeys.forEach(function(k) {
+    var ch = d[k]; if (!ch) return;
+    var title = ch.title || ch.subtitle || '';
+    var ref = ch.ref || (k === 0 ? 'Introduction' : '');
+    out.push('<h2>' + (ref && title ? ref + ' &mdash; ' + title : (title || ref)) + '</h2>');
+    if (ch.essay) out.push(caClean(ch.essay).replace(/<h3>/gi, '<h3>'));
+    var intro = ch.overview || ch.intro || '';
+    if (intro) out.push('<h3>Overview</h3>' + caPara(intro));
+    (ch.verseByVerse || []).forEach(function(v) {
+      if (v.sectionBreak) {
+        out.push('<h3>' + v.ref + '</h3>');
+        if (v.sectionOverview) out.push(caPara(v.sectionOverview));
+        if (v.theology) out.push('<p><b>Theology.</b></p>' + caPara(v.theology));
+        if (v.examples) out.push('<p><b>Then and now.</b></p>' + caPara(v.examples));
+      } else {
+        out.push('<h4>' + v.ref + '</h4>');
+        if (v.quote) { hasScripture = true; out.push(caQuote(v.quote)); }
+        if (v.commentary) out.push(caPara(v.commentary));
+        if (v.note) out.push('<p><i>Note:</i> ' + caClean(v.note).replace(/^<p>|<\/p>$/g, '') + '</p>');
+        var par = (v.parallels || []).map(function(x){ return typeof x === 'string' ? x : x.ref; }).filter(Boolean);
+        if (par.length) out.push('<p><i>See also:</i> ' + par.join('; ') + '</p>');
+      }
+    });
+    (ch.sections || []).forEach(function(sec) {
+      out.push('<h4>' + (sec.title || '') + (sec.ref ? ' &mdash; ' + sec.ref : '') + '</h4>');
+      if (sec.commentary) out.push(caPara(sec.commentary));
+    });
+    if (ch.theology) out.push('<h3>Theology</h3>' + caPara(ch.theology));
+    var kv = typeof ch.keyVerse === 'string' ? { ref: '', quote: ch.keyVerse } : ch.keyVerse;
+    if (kv && kv.quote) { hasScripture = true; out.push('<h3>Key Verse' + (kv.ref ? ' &mdash; ' + kv.ref : '') + '</h3>' + caQuote(kv.quote) + (kv.note ? caPara(kv.note) : '')); }
+    if (ch.examples) out.push('<h3>Then and Now</h3>' + caPara(ch.examples));
+    if (ch.reflection) out.push('<h3>For Reflection</h3>' + caPara(ch.reflection));
+  });
+  out.push('<p>&mdash; Reformed Commentaries &middot; Soli Deo Gloria</p>');
+  if (hasScripture || isBibleBook(b)) out.push('<p><small>' + ESV_CITATION + '</small></p>');
+  return out.join('\n');
+}
+function copyWholeBook(btn) {
+  if (!currentBook || !currentData) return;
+  var html = bookToHtml();
+  var text = htmlToText(html.replace(/<\/(h1|h2|h3|h4|blockquote)>/gi, '</$1>\n\n'));
+  function done() {
+    var orig = btn.textContent;
+    btn.textContent = 'Copied. Now paste it into your document.'; btn.classList.add('copied');
+    setTimeout(function(){ btn.textContent = orig; btn.classList.remove('copied'); }, 3000);
+  }
+  function fallback() {
+    // Select a hidden formatted copy and copy it: keeps headings and italics where the newer API is missing
+    var box = document.createElement('div');
+    box.contentEditable = 'true'; box.innerHTML = html;
+    box.style.cssText = 'position:fixed;left:-9999px;top:0;opacity:0;white-space:normal';
+    document.body.appendChild(box);
+    var r = document.createRange(); r.selectNodeContents(box);
+    var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
+    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+    sel.removeAllRanges(); document.body.removeChild(box);
+    if (!ok) copyShareText(text, btn); else done();
+  }
+  try {
+    if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
+      var item = new ClipboardItem({
+        'text/html': new Blob([html], { type: 'text/html' }),
+        'text/plain': new Blob([text], { type: 'text/plain' })
+      });
+      navigator.clipboard.write([item]).then(done).catch(fallback);
+      return;
+    }
+  } catch (e) {}
+  fallback();
+}
 
 // ── Verse jump ─────────────────────────────────────────────────
 // Lets the reader return from their Bible at, say, verse 18 and land on the
@@ -2551,6 +2659,7 @@ function render(idx) {
     html += '<details><summary>For Reflection</summary><div class="accent-box"><p>' + ch.reflection + '</p></div></details>';
   }
 
+  html += copyAllButton();
   document.getElementById('content').innerHTML = html;
   var curCanon = (currentBook && ESV_BOOKS[currentBook.title.toLowerCase().replace(/[.\s ]/g, '')]) || null;
   var chMatch = /(?:chapter|psalm)\s+(\d+)\s*$/i.exec(ref || '');
