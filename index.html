@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4471"></script>
+<script src="display.js?v=4472"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -509,10 +509,10 @@ summary .copy-btn{right:1.8rem;opacity:.18}
 footer{font-family:var(--display);font-style:italic;color:var(--muted);font-size:1.05rem;letter-spacing:.04em;border-top:none;margin-top:1.5rem;padding:2rem 1rem 3rem}
 footer:before{content:"✝";display:block;font-style:normal;color:var(--gold-soft);margin-bottom:.7rem}
 /* Copy the whole book or study, for pasting into Pages, Word or Google Docs */
-.copy-all{display:block;margin:2.2rem auto .4rem;background:none;border:1px solid var(--hair,rgba(200,169,90,.26));color:var(--gold,#c9a84c);border-radius:999px;padding:.5rem 1.1rem;font:inherit;font-size:.92rem;font-style:italic;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.copy-all:hover{background:rgba(200,169,90,.07)}
-.copy-all.copied{color:#7bbf6a;border-color:rgba(123,191,106,.5)}
-.copy-all-note{text-align:center;color:var(--muted,#9fb3c8);font-size:.8rem;margin:0 1rem 1rem}
+.copy-all-wrap{text-align:right;margin:-.4rem 0 .2rem}
+.copy-all{display:inline-flex;align-items:center;gap:.35rem;background:none;border:0;padding:.2rem .1rem;color:var(--muted,#9fb3c8);opacity:.7;font:inherit;font-size:.74rem;letter-spacing:.02em;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.copy-all:hover{opacity:1;color:var(--gold,#c9a84c)}
+.copy-all.copied{opacity:1;color:#7bbf6a}
 #content button[onclick^="openBook"]{background:none!important;border:1px solid var(--hair)!important;border-radius:999px!important;color:var(--gold)!important;font-family:var(--text)!important;padding:.6rem 1.4rem!important}
 
 /* Bottom sheets (passage picker, verse jump, text size, terms) */
@@ -747,7 +747,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4471"></script>
+<script src="scripture-links.js?v=4472"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1098,8 +1098,10 @@ function copyAllLabel() {
 }
 function copyAllButton() {
   if (!currentBook || !currentData) return '';
-  return '<button type="button" class="copy-all" onclick="copyWholeBook(this)">' + copyAllLabel() + '</button>'
-    + '<div class="copy-all-note">Every chapter, formatted, ready to paste into Pages, Word or Google Docs</div>';
+  var short = isBibleBook(currentBook) ? 'Copy whole book' : 'Copy whole study';
+  return '<div class="copy-all-wrap"><button type="button" class="copy-all" onclick="copyWholeBook(this)" title="' + copyAllLabel().replace(/"/g, '&quot;') + ', formatted, ready to paste into Pages, Word or Google Docs" aria-label="' + copyAllLabel().replace(/"/g, '&quot;') + '">'
+    + '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>'
+    + '<span>' + short + '</span></button></div>';
 }
 function caClean(h) {
   if (!h) return '';
@@ -1159,9 +1161,9 @@ function copyWholeBook(btn) {
   var html = bookToHtml();
   var text = htmlToText(html.replace(/<\/(h1|h2|h3|h4|blockquote)>/gi, '</$1>\n\n'));
   function done() {
-    var orig = btn.textContent;
-    btn.textContent = 'Copied. Now paste it into your document.'; btn.classList.add('copied');
-    setTimeout(function(){ btn.textContent = orig; btn.classList.remove('copied'); }, 3000);
+    var lab = btn.querySelector('span') || btn, orig = lab.textContent;
+    lab.textContent = 'Copied. Paste it into your document'; btn.classList.add('copied');
+    setTimeout(function(){ lab.textContent = orig; btn.classList.remove('copied'); }, 3000);
   }
   function fallback() {
     // Select a hidden formatted copy and copy it: keeps headings and italics where the newer API is missing
@@ -2550,6 +2552,7 @@ function render(idx) {
   // Title block
   var title = ch.title || ch.subtitle || '';
   var ref   = ch.ref   || (k === 0 ? 'Introduction' : k === currentKeys[currentKeys.length-1] ? 'About' : '');
+  html += copyAllButton();
   if (title) html += '<h2>' + title + '</h2>';
   if (ref)   html += '<div class="ref">' + ref + '</div>';
   html += '<div id="gl-chips"><div class="gl-chips-label">Terms in this chapter</div><div class="gl-chips-row" id="gl-chips-row"></div></div>';
@@ -2659,7 +2662,6 @@ function render(idx) {
     html += '<details><summary>For Reflection</summary><div class="accent-box"><p>' + ch.reflection + '</p></div></details>';
   }
 
-  html += copyAllButton();
   document.getElementById('content').innerHTML = html;
   var curCanon = (currentBook && ESV_BOOKS[currentBook.title.toLowerCase().replace(/[.\s ]/g, '')]) || null;
   var chMatch = /(?:chapter|psalm)\s+(\d+)\s*$/i.exec(ref || '');
