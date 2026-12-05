@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4473"></script>
+<script src="display.js?v=4474"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -571,8 +571,8 @@ html,body{overflow-x:clip;overscroll-behavior-x:none}
 #vtext-sheet.open{transform:translateY(0);box-shadow:0 -20px 40px rgba(0,0,0,.45)}
 #vtext-sheet:before{content:"";display:block;width:2.4rem;height:3px;border-radius:2px;background:var(--hair);margin:-.3rem auto .7rem;flex:none}
 .vt-head{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex:none;margin-bottom:.5rem}
-.vt-title{font-family:var(--display);color:var(--gold);font-size:calc(1.4rem * var(--ts,1));font-weight:500;letter-spacing:.02em}
-.vt-body{overflow-y:auto;-webkit-overflow-scrolling:touch;color:var(--parch);font-size:calc(1.25rem * var(--ts,1));line-height:1.7;padding-bottom:.4rem}
+.vt-title{font-family:var(--display);color:var(--gold);font-size:calc(1.2rem * var(--ts,1));font-weight:500;letter-spacing:.02em}
+.vt-body{overflow-y:auto;-webkit-overflow-scrolling:touch;color:var(--parch);font-size:calc(1.06rem * var(--ts,1));line-height:1.7;padding-bottom:.4rem}
 .vt-body .vt-ctx{color:var(--parch-2)}
 .vt-body mark.vt-cur{background:rgba(200,169,90,.14);color:var(--parch);border-radius:3px;padding:.02em .1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .vt-gone{color:var(--muted);font-style:italic;font-size:.85em;margin:.6rem 0 0}
@@ -747,7 +747,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4473"></script>
+<script src="scripture-links.js?v=4474"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1323,8 +1323,8 @@ function vtRender() {
   cb.textContent = vtCtx ? 'Just these verses' : 'Show vv. ' + (sec ? sec[0] + '\u2013' + sec[1] : '');
   // Sized from the text-size setting directly (as well as by the stylesheet), so it always follows it.
   var ts = tsGet(), bx = document.getElementById('vt-body');
-  bx.style.fontSize = (1.25 * ts) + 'rem';
-  document.getElementById('vt-title').style.fontSize = (1.4 * ts) + 'rem';
+  bx.style.fontSize = (1.06 * ts) + 'rem';
+  document.getElementById('vt-title').style.fontSize = (1.2 * ts) + 'rem';
   bx.scrollTop = 0;
   var m = vtCtx && bx.querySelector('mark.vt-cur');
   if (m) bx.scrollTop = Math.max(0, m.offsetTop - bx.offsetTop - 30);
