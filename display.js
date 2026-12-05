@@ -5,6 +5,14 @@
    Text & Display panel on the home screen (index.html). */
 (function () {
   var root = document.documentElement;
+
+  // Every page stays still sideways: no left-right "wobble" when a finger drifts
+  // across the screen (iPhone and iPad). clip, not hidden, keeps sticky headers
+  // working; rows and tables that scroll sideways on purpose still do.
+  var steady = document.createElement('style');
+  steady.id = 'steady-x';
+  steady.textContent = 'html,body{overflow-x:clip;overscroll-behavior-x:none}body{touch-action:pan-y pinch-zoom}';
+  document.head.appendChild(steady);
   var THEMES = { night: '#0b1524', light: '#fbf7ef', sepia: '#ecdcbc', contrast: '#000000' };
   var FONT_URL = 'https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap';
 
