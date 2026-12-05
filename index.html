@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4477"></script>
+<script src="display.js?v=4478"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -462,6 +462,11 @@ h2{font-family:var(--display);font-weight:500;font-size:2.05rem;line-height:1.15
 .gl-chips-row{justify-content:center;gap:.25rem .9rem}
 .gl-chip{background:none;border:none;border-bottom:1px solid var(--hair);border-radius:0;padding:.1rem 0;color:var(--parch-2);font-style:italic;font-size:.98rem}
 .gl-chip:active{background:none;color:var(--gold)}
+/* Dictionary terms in the commentary: barely marked. A faint solid hairline (Scripture links are dotted) in
+   the text's own colour, so it suits every colour scheme; tap opens the definition. */
+.gl-term{cursor:pointer;text-decoration:underline solid;text-decoration-thickness:1px;text-underline-offset:.28em;
+  text-decoration-color:rgba(128,128,128,.3);text-decoration-color:color-mix(in srgb,currentColor 24%,transparent);-webkit-tap-highlight-color:transparent}
+.gl-term:active{text-decoration-color:currentColor}
 
 details{border:none;border-top:1px solid var(--hair);border-radius:0;margin-bottom:0}
 details:last-of-type{border-bottom:1px solid var(--hair)}
@@ -747,7 +752,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4477"></script>
+<script src="scripture-links.js?v=4478"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -3190,6 +3195,7 @@ function glBuild(){
                .sort(function(a, b){ return a.i - b.i; });
   }
   GL_FOUND = hits;
+  if (glInlineOn()) { glInline(root); wrap.classList.remove('on'); return; }
   if (!GL_FOUND.length) { wrap.classList.remove('on'); return; }
   GL_FOUND.forEach(function(f, i){
     var c = document.createElement('span');
@@ -3200,6 +3206,74 @@ function glBuild(){
   });
   wrap.classList.add('on');
 }
+/* Inline terms (trial: Hebrews 10). The first mention of each dictionary term in
+   each note or box is marked, so a reader dipping into any note finds it there.
+   Never inside quoted verses, headings, links or buttons. */
+var GL_INLINE = { hebrews: [10] };
+function glInlineOn(){
+  var k = currentKeys && currentKeys[currentIdx];
+  return !!(currentBook && GL_INLINE[currentBook.id] && GL_INLINE[currentBook.id].indexOf(k) >= 0);
+}
+function glInline(root){
+  var units = root.querySelectorAll('.essay, .detail-body, .section-hd-overview, .accent-box, .vbv-commentary');
+  var SKIP = /^(A|BUTTON|H1|H2|H3|H4|H5|SUP|SUMMARY|SCRIPT|STYLE|SVG)$/;
+  [].forEach.call(units, function(u){
+    if (u.parentNode && u.parentNode.closest && u.parentNode.closest('.essay, .detail-body, .accent-box, .vbv-commentary')) return;
+    var seen = {}, walker = document.createTreeWalker(u, NodeFilter.SHOW_TEXT, {
+      acceptNode: function(n){
+        for (var p = n.parentNode; p && p !== u; p = p.parentNode)
+          if (SKIP.test(p.nodeName) || (p.classList && (p.classList.contains('vbv-quote') || p.classList.contains('gl-term') || p.classList.contains('copy-btn')))) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }}), nodes = [], n;
+    while ((n = walker.nextNode())) nodes.push(n);
+    nodes.forEach(function(tn){
+      var txt = tn.data, norm = txt.replace(/’/g, "'"), m, last = 0, frag = null;
+      GL_RX.lastIndex = 0;
+      while ((m = GL_RX.exec(norm))) {
+        var t = GL_BY[m[1].toLowerCase()];
+        if (!t || seen[t.a]) continue;
+        seen[t.a] = 1;
+        frag = frag || document.createDocumentFragment();
+        frag.appendChild(document.createTextNode(txt.slice(last, m.index)));
+        var sp = document.createElement('span');
+        sp.className = 'gl-term'; sp.setAttribute('data-gl', t.a); sp.setAttribute('role', 'button'); sp.tabIndex = 0;
+        sp.textContent = txt.substr(m.index, m[1].length);
+        frag.appendChild(sp);
+        last = m.index + m[1].length;
+      }
+      if (frag) { frag.appendChild(document.createTextNode(txt.slice(last))); tn.parentNode.replaceChild(frag, tn); }
+    });
+  });
+}
+function glOpenTerm(a){
+  var t = null; GLOSS.forEach(function(x){ if (x.a === a) t = x; });
+  if (!t) return;
+  GL_FOUND = [{ t: t, el: null, ref: '' }];
+  glOpen(0);
+}
+document.addEventListener('click', function(e){
+  var g = e.target.closest && e.target.closest('.gl-term');
+  if (g) { e.preventDefault(); glOpenTerm(g.getAttribute('data-gl')); }
+});
+document.addEventListener('keydown', function(e){
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('gl-term')) { e.preventDefault(); glOpenTerm(e.target.getAttribute('data-gl')); }
+});
+/* Copying by hand from the reading page gives plain, neutral text: no colours
+   from the night scheme, no fonts, no underlines. */
+document.addEventListener('copy', function(e){
+  var sel = window.getSelection(), main = document.getElementById('content');
+  if (!sel || sel.isCollapsed || !main || !e.clipboardData) return;
+  var r = sel.getRangeAt(0);
+  if (!main.contains(r.commonAncestorContainer)) return;
+  var box = document.createElement('div');
+  box.appendChild(r.cloneContents());
+  [].forEach.call(box.querySelectorAll('button, svg, .copy-btn'), function(x){ x.remove(); });
+  [].forEach.call(box.querySelectorAll('.gl-term, a, span'), function(x){ x.replaceWith.apply(x, [].slice.call(x.childNodes)); });
+  [].forEach.call(box.querySelectorAll('*'), function(x){ x.removeAttribute('style'); x.removeAttribute('class'); x.removeAttribute('id'); });
+  e.clipboardData.setData('text/html', box.innerHTML);
+  e.clipboardData.setData('text/plain', sel.toString());
+  e.preventDefault();
+});
 function glOpen(i){
   var f = GL_FOUND[i]; if (!f) return;
   document.getElementById('gl-name').textContent = f.t.n;
