@@ -2731,5 +2731,320 @@
    "as you would christ"
   ],
   "r": 0.002
+ },
+ {
+  "n": "Sin",
+  "a": "sin",
+  "w": "chata (Hebrew) / hamartia (Greek): missing the mark; falling short of God’s standard; cosmic treason against the Creator",
+  "g": "Sin is any failure to love and obey God, in what we do, say, think or are. The most common words for it in the Bible mean “missing the mark”, falling short of the target God has set, but Scripture also calls it rebellion (deliberately crossing a line God has drawn) and iniquity (something bent out of shape). Paul sums it up: “all have sinned and fall short of the glory of God” (Romans 3:23).",
+  "m": [
+   "sin",
+   "sins"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Grace",
+  "a": "grace",
+  "w": "chen (Hebrew) / charis (Greek): undeserved favour, gift freely given",
+  "g": "Grace is God’s free and undeserved kindness to people who deserve the opposite. It is not a reward, not a wage and not a loan; it is a gift. Paul puts it sharply: “if it is by grace, it is no longer on the basis of works; otherwise grace would no longer be grace” (Romans 11:6). The moment you deserve it, it is no longer grace.",
+  "m": [
+   "grace"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Faith",
+  "a": "faith",
+  "w": "pistis (Greek): trust, reliance, conviction",
+  "g": "Faith is trusting God: relying on what he has said and on Christ as he is offered in the gospel. It is not a leap in the dark, and it is not positive thinking. It is resting your weight on someone you have good reason to trust. Hebrews defines it: “Now faith is the assurance of things hoped for, the conviction of things not seen” (Hebrews 11:1).",
+  "m": [
+   "faith"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Covenant",
+  "a": "covenant",
+  "w": "berith (Hebrew) / diatheke (Greek): binding agreement, solemn oath",
+  "g": "A covenant is a binding relationship sealed by a solemn promise. It is more than a contract. A contract trades goods or services; a covenant binds persons together, with promises, obligations and a sign. Marriage is the nearest everyday example.",
+  "m": [
+   "covenant",
+   "covenants"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Glory",
+  "a": "glory",
+  "w": "kabod (Hebrew) / doxa (Greek): weight, honour, radiant splendour",
+  "g": "Glory is the most important word you have probably never thought carefully about. The Hebrew kabod means weight, heaviness: the substance and significance of something. To glorify God is to acknowledge how weighty he is, how magnificent, how worthy of everything. And the glory of God is simply God being fully and openly himself, in all the blinding, beautiful fullness of who he is.",
+  "m": [
+   "glory"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Gospel",
+  "a": "gospel",
+  "w": "euangelion (Greek): good news; the announcement that the King has come, sin is dealt with, and the way home is open",
+  "g": "The gospel is the good news that God saves sinners through the life, death and resurrection of Jesus Christ. “Gospel” means good news: a report of something that has happened. That is its key point: it is not good advice about what you must do, but good news about what God has done.",
+  "m": [
+   "gospel"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Salvation",
+  "a": "salvation",
+  "w": "soteria (Greek): rescue, deliverance, the comprehensive work of God that saves sinners from sin, death, and judgment",
+  "g": "Salvation is the great word that gathers everything God has done for sinners into a single, magnificent whole. It is not one thing but many: a sweep of divine action that begins in eternity past and ends in eternity future, with every moment of the believer’s life held inside it.",
+  "m": [
+   "salvation"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Sacrifice",
+  "a": "sacrifice",
+  "w": "zebach / qorban (Hebrew): sacrifice, offering; something given to God, especially an animal killed to atone for sin",
+  "g": "A sacrifice is something offered to God. In the Old Testament this usually meant an animal killed on the altar, though grain, wine and incense were also offered. The Hebrew word qorban comes from a root meaning “to draw near”: sacrifice was the way a sinful people could come near a holy God.",
+  "m": [
+   "sacrifice",
+   "sacrifices"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Mercy",
+  "a": "mercy",
+  "w": "eleos (Greek) / racham (Hebrew): mercy, compassion; God’s kindness to the miserable and undeserving, withholding the punishment they deserve",
+  "g": "Mercy is God’s compassion toward people in misery, especially the misery their sin has brought on them. Grace and mercy are close cousins: grace gives us good we do not deserve; mercy holds back the punishment we do deserve and pities us in our trouble. The Hebrew word racham is related to the word for a mother’s womb: the tender feeling of a mother for her child.",
+  "m": [
+   "mercy"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Church",
+  "a": "church",
+  "w": "ekklesia (Greek): the called-out assembly; the body of Christ, the bride of the Lamb, a pillar and buttress of the truth",
+  "g": "The church is the people of God: everyone who belongs to Jesus Christ, gathered by him and joined to him and to one another. The Greek word, ekklesia, means an “assembly”, people called together. So the church is not a building, a weekly event or an organisation. It is people: not the good who made the grade, but sinners who were found.",
+  "m": [
+   "church"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Worship",
+  "a": "worship",
+  "w": "proskuneo (Greek): to bow down, to do homage (perhaps originally “to kiss toward”); the total response of a creature to the worth of God",
+  "g": "Worship is giving God the honour, love and obedience he deserves, because of who he is and what he has done. The English word comes from “worth-ship”: worship declares what is most worthy. The main Greek word means to bow down. It is not a style of music or a part of the service; it is the response of the whole person to God.",
+  "m": [
+   "worship"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Heaven",
+  "a": "heaven",
+  "w": "shamayim (Hebrew) / ouranos (Greek): heaven, the heavens; the place of God’s special presence, where believers go at death and which will be joined to earth at the end",
+  "g": "In Scripture, “heaven” can mean the sky, but above all it is the place where God’s presence and glory are fully displayed. Jesus taught us to pray, “Our Father in heaven” (Matthew 6:9). Christ ascended there and is seated at God’s right hand. When believers die, they go to be with him: “My desire is to depart and be with Christ, for that is far better” (Philippians 1:23).",
+  "m": [
+   "heaven"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Temple",
+  "a": "temple",
+  "w": "mishkan / hieron / naos: the dwelling place of God among His people, unfolding across history toward its final form",
+  "g": "The temple is one of the great threads running through the entire Bible, and it is not primarily a building. It is a question: where does God dwell with His people? The answer unfolds across Scripture in five distinct movements, each one more glorious than the last, each one pointing forward to what is finally and fully coming. To trace the temple is to trace the whole story of redemption.",
+  "m": [
+   "temple"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Angels",
+  "a": "angels",
+  "w": "malak (Hebrew) / angelos (Greek): messenger; a created spiritual being who serves and worships God",
+  "g": "Angels are not decorations. They are not the chubby cherubs of Renaissance paintings or the sentimental guardians of greeting cards. They are real, powerful, created spiritual beings: older than the earth, greater in strength than any human being, present throughout redemptive history as God’s messengers, warriors, and worshippers.",
+  "m": [
+   "angel",
+   "angels"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Love",
+  "a": "love",
+  "w": "agapē (Greek): love; in the New Testament its fullest meaning is set not by the word itself but by God’s self-giving love shown in Christ",
+  "g": "Love is the most used and most abused word in the English language. We love pizza, we love our children, we love sunny mornings and favourite songs, and we use the same word for all of it. The result is that when the Bible says “God is love” (1 John 4:8), we read it through a fog of sentiment and miss the staggering thing it is actually saying. The love of God is not a warm feeling.",
+  "m": [
+   "love"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Hope",
+  "a": "hope",
+  "w": "elpis (Greek): confident expectation of what is certain but not yet seen",
+  "g": "Hope, in the modern sense, is a wish with uncertain odds. “I hope it doesn’t rain.” “I hope things get better.” It is the language of crossed fingers. Biblical hope is the opposite. It is not wishful thinking but confident expectation: the settled certainty that what God has promised will come to pass, even though it has not yet arrived. The difference is not one of degree but of kind.",
+  "m": [
+   "hope"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Joy",
+  "a": "joy",
+  "w": "chara (Greek): deep, settled gladness rooted in who God is and what He has done",
+  "g": "Joy is not happiness. Happiness is the emotional weather of your circumstances: it rises when things go well and falls when they do not. Joy is something far deeper, far more durable, and far more mysterious. It is the settled gladness of a soul that knows it is loved by God, held by God, and headed toward God. It can coexist with grief, with pain, with confusion, and with tears.",
+  "m": [
+   "joy"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Peace",
+  "a": "peace",
+  "w": "shalom (Hebrew) / eirene (Greek): wholeness, right-orderedness, the flourishing of all things",
+  "g": "The Hebrew word shalom is so rich that “peace” barely contains it. It does not primarily mean the absence of conflict; it means the presence of everything that makes for wholeness, flourishing, and right-orderedness. It is the condition of a world where everything is as God intended it to be: relationships whole, bodies whole, creation whole, the human soul whole.",
+  "m": [
+   "peace"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Patience",
+  "a": "patience",
+  "w": "makrothumia (Greek): long-suffering, slow to anger; the capacity to bear with people and circumstances without breaking",
+  "g": "Patience is the virtue that refuses to give up on people. The Greek word is makrothumia: literally, long-tempered, the opposite of short-fused. It is the capacity to hold on, to keep bearing, to keep hoping, when everything in you wants to snap, withdraw, or write someone off.",
+  "m": [
+   "patience"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Truth",
+  "a": "truth",
+  "w": "emet (Hebrew) / aletheia (Greek): that which is real, reliable, and corresponds to God’s own nature and revelation",
+  "g": "Truth, in the biblical sense, is not merely accurate information. It is a quality of being, rooted in the character of God himself. “I am the way, and the truth, and the life” (John 14:6). Jesus does not say he teaches the truth or points to the truth. He says he is the truth. Truth is ultimately personal, not merely propositional: not only a set of correct statements but the self-disclosure of the living God.",
+  "m": [
+   "truth"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Praise",
+  "a": "praise",
+  "w": "ainos / epainos (Greek): the verbal, wholehearted acknowledgment of the worth and glory of God; the fitting response of all creation to its Maker and Redeemer",
+  "g": "Three times in the opening movement of Ephesians, Paul lands on the same refrain: “to the praise of his glorious grace” (1:6), “to the praise of his glory” (1:12, 14). It is the drumbeat beneath the entire doxology: the Father elects, the Son redeems, the Spirit seals, and all of it is aimed at the same destination: the praise of God’s glory.",
+  "m": [
+   "praise"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Prayer",
+  "a": "prayer",
+  "w": "proseuche (Greek): prayer directed toward God; the offering of the whole person (praise, confession, thanksgiving, petition) to the living God",
+  "g": "Prayer is talking to God: praising him, thanking him, confessing sin and asking him for what we and others need. Christians pray to the Father, through the Son, with the help of the Holy Spirit. Jesus assumes his followers will pray: “when you pray”, not “if” (Matthew 6:5).",
+  "m": [
+   "prayer",
+   "prayers"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Humility",
+  "a": "humility",
+  "w": "tapeinophrosyne (Greek): lowliness of mind; the accurate assessment of oneself before God that produces genuine other-centredness",
+  "g": "Humility is the most misunderstood virtue in the Christian life. We have confused it with low self-esteem, with the performance of self-deprecation, with the constant insistence that we are worthless. None of this is biblical humility. True humility is not the absence of confidence; it is confidence placed in the right object. It is not thinking less of yourself; it is, as the saying goes, thinking of yourself less.",
+  "m": [
+   "humility"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Obedience",
+  "a": "obedience",
+  "w": "hupakoe (Greek): a listening under; the response of faith that acts on what God has said",
+  "g": "Obedience is the inevitable fruit of genuine faith, and its absence is the most reliable diagnostic of faith that is not genuine. James makes the argument with surgical precision: “What good is it, my brothers, if someone says he has faith but does not have works? Can that faith save him?” (James 2:14). He is not introducing a contradiction to Paul; he is exposing a counterfeit.",
+  "m": [
+   "obedience"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Faithfulness",
+  "a": "faithfulness",
+  "w": "emunah (Hebrew) / pistis (Greek): steadfast reliability; being completely true to one’s word over time",
+  "g": "Faithfulness is love with a long memory. It is not the excitement of a new relationship or the warmth of a good feeling. It is the quiet, immovable commitment that holds when the feeling is gone, when the cost is high, when every earthly reason to walk away has presented itself.",
+  "m": [
+   "faithfulness"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Suffering",
+  "a": "suffering",
+  "w": "pathema (Greek): that which is endured; the experience of pain, loss, and hardship in a fallen world under the sovereign hand of God",
+  "g": "Suffering is the question that every human being eventually brings to God: not as an academic exercise but as a wound. Why? Why this? Why me? Why now? Why my child, my marriage, my health, my hope? The Bible does not answer these questions with a formula. It answers them with a person, a cross, and a promise.",
+  "m": [
+   "suffering",
+   "sufferings"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Scripture",
+  "a": "scripture",
+  "w": "graphe (Greek) / theopneustos: the writings; God-breathed; the inspired, authoritative, sufficient Word of God",
+  "g": "Scripture is the most important book in the world: not because of its age or its influence, though both are extraordinary, but because of its origin. “All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness, that the man of God may be complete, equipped for every good work” (2 Timothy 3:16–17). Theopneustos: God-breathed.",
+  "m": [
+   "scripture",
+   "scriptures"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Nations",
+  "a": "nations",
+  "w": "goyim (Hebrew) / ethne (Greek): the peoples of the earth; the Gentiles; the breadth of God’s redemptive purpose",
+  "g": "The nations are not an afterthought in Scripture. They are woven into the promise that launches the story of Israel. When God calls Abram, He says: “in you all the families of the earth shall be blessed” (Genesis 12:3). The election of one man was never meant to be the exclusion of all others; it was the beginning of a plan to reach all others.",
+  "m": [
+   "nations"
+  ],
+  "r": 1,
+  "c": 1
  }
 ]
