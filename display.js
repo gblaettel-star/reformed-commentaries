@@ -13,6 +13,19 @@
   steady.id = 'steady-x';
   steady.textContent = 'html,body{overflow-x:clip;overscroll-behavior-x:none}body{touch-action:pan-y pinch-zoom}';
   document.head.appendChild(steady);
+
+  // The top-left link on a reference page: if the reader came from a chapter,
+  // it reads "← Hebrews 10" and takes them back to the same place; if they came
+  // from the home screen it stays "← Home" and goes to the home screen.
+  document.addEventListener('DOMContentLoaded', function () {
+    var a = document.querySelector('a.home-link'), from = null;
+    try { from = sessionStorage.getItem('rc-from'); } catch (e) {}
+    if (!a || !from) return;
+    if (from === 'home') { a.href = 'index.html?home'; return; }
+    a.textContent = '\u2190 ' + from;
+    a.title = 'Back to ' + from;
+    a.setAttribute('aria-label', 'Back to ' + from);
+  });
   var THEMES = { night: '#0b1524', light: '#fbf7ef', sepia: '#ecdcbc', contrast: '#000000' };
   var FONT_URL = 'https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap';
 

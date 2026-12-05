@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4479"></script>
+<script src="display.js?v=4480"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -90,8 +90,8 @@ summary:hover{background:#22487a}
 .essay strong{color:var(--parch,#ece3cf)}
 /* All links inside the reading text look alike (Scripture, dictionary terms, people and places):
    a faint hairline in the text's own colour, so they suit every colour scheme and stay quiet. */
-.essay a{color:inherit;text-decoration:underline solid;text-decoration-thickness:1px;text-underline-offset:.28em;text-decoration-color:rgba(128,128,128,.3);text-decoration-color:color-mix(in srgb,currentColor 24%,transparent);border-bottom:none}
-.detail-body a:not([class]),.section-hd-overview a:not([class]),.vbv-commentary a:not([class]),.verse-entry a:not([class]){color:inherit;text-decoration:underline solid;text-decoration-thickness:1px;text-underline-offset:.28em;text-decoration-color:rgba(128,128,128,.3);text-decoration-color:color-mix(in srgb,currentColor 24%,transparent);border-bottom:none}
+.essay a{color:inherit;text-decoration:underline solid;text-decoration-thickness:1px;text-underline-offset:.28em;text-decoration-color:rgba(128,128,128,.2);text-decoration-color:color-mix(in srgb,currentColor 15%,transparent);border-bottom:none}
+.detail-body a:not([class]),.section-hd-overview a:not([class]),.vbv-commentary a:not([class]),.verse-entry a:not([class]){color:inherit;text-decoration:underline solid;text-decoration-thickness:1px;text-underline-offset:.28em;text-decoration-color:rgba(128,128,128,.2);text-decoration-color:color-mix(in srgb,currentColor 15%,transparent);border-bottom:none}
 .detail-body a:not([class]):visited,.section-hd-overview a:not([class]):visited,.vbv-commentary a:not([class]):visited,.verse-entry a:not([class]):visited{color:inherit}
 .essay .pos-jump{line-height:2.1;margin-bottom:.6rem}
 .essay .pos-jump strong{color:var(--gold,#c9a84c);margin-right:.3rem}
@@ -118,7 +118,7 @@ summary:hover{background:#22487a}
 .study-desc{color:#9fb3c8}
 .vbv-commentary p{margin-bottom:.7rem}
 .vbv-commentary p:last-child{margin-bottom:0}
-.scripture-link{color:inherit;text-decoration:underline solid;text-decoration-thickness:1px;text-underline-offset:.28em;text-decoration-color:rgba(128,128,128,.3);text-decoration-color:color-mix(in srgb,currentColor 24%,transparent);border-bottom:none}
+.scripture-link{color:inherit;text-decoration:underline solid;text-decoration-thickness:1px;text-underline-offset:.28em;text-decoration-color:rgba(128,128,128,.2);text-decoration-color:color-mix(in srgb,currentColor 15%,transparent);border-bottom:none}
 .study-link{color:inherit;text-decoration:underline;text-decoration-color:rgba(201,168,76,.55);text-decoration-thickness:1px;text-underline-offset:3px}
 .scripture-link:hover,.gl-term:hover,.essay a:hover{text-decoration-color:color-mix(in srgb,currentColor 60%,transparent)}
 .accent-box{background:#112840;border-left:3px solid #c9a84c;padding:1rem 1.2rem;line-height:1.8}
@@ -467,7 +467,7 @@ h2{font-family:var(--display);font-weight:500;font-size:2.05rem;line-height:1.15
 /* Dictionary terms in the commentary: barely marked. A faint solid hairline (Scripture links are dotted) in
    the text's own colour, so it suits every colour scheme; tap opens the definition. */
 .gl-term{cursor:pointer;text-decoration:underline solid;text-decoration-thickness:1px;text-underline-offset:.28em;
-  text-decoration-color:rgba(128,128,128,.3);text-decoration-color:color-mix(in srgb,currentColor 24%,transparent);-webkit-tap-highlight-color:transparent}
+  text-decoration-color:rgba(128,128,128,.2);text-decoration-color:color-mix(in srgb,currentColor 15%,transparent);-webkit-tap-highlight-color:transparent}
 .gl-term:active{text-decoration-color:currentColor}
 
 details{border:none;border-top:1px solid var(--hair);border-radius:0;margin-bottom:0}
@@ -754,7 +754,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4479"></script>
+<script src="scripture-links.js?v=4480"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -2196,6 +2196,21 @@ document.addEventListener('keydown', function(e) {
 
 // Remember scroll position within the current chapter (throttled), so a refresh lands in place.
 var scrollSaveTimer = null;
+/* Leaving for a reference page (Bible's World, the dictionary, a confession...):
+   remember where the reader was, so that page's top-left link reads "Back to
+   Hebrews 10" and brings them straight back to the same place, not "Home". */
+window.addEventListener('pagehide', function() {
+  try {
+    if (currentBook && currentData && document.getElementById('reader-screen').style.display !== 'none') {
+      var k = currentKeys[currentIdx];
+      localStorage.setItem(currentBook.id + '-' + k + '-scroll', window.scrollY);
+      var t = document.createElement('div'); t.innerHTML = currentBook.title;
+      var bible = currentBook.testament === 'OT' || currentBook.testament === 'NT';
+      var label = bible ? (currentBook.id === 'psalms' ? 'Psalm ' + k : t.textContent + (k ? ' ' + k : '')) : t.textContent;
+      sessionStorage.setItem('rc-from', label);
+    } else sessionStorage.setItem('rc-from', 'home');
+  } catch (e) {}
+});
 window.addEventListener('scroll', function() {
   if (!currentBook || document.getElementById('reader-screen').style.display === 'none') return;
   if (scrollSaveTimer) return;
@@ -3115,6 +3130,7 @@ buildHome();
     return;
   }
   var lastBook = localStorage.getItem('last-book');
+  if (/[?&]home\b/.test(location.search)) { history.replaceState(null, '', location.pathname); lastBook = null; }   // came from a page opened from the home screen
   if (lastBook && BOOKS.find(function(b) { return b.id === lastBook; })) {
     var savedChapter = localStorage.getItem(lastBook + '-pos');
     if (savedChapter !== null) {
