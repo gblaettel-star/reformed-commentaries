@@ -33,3 +33,7 @@ The real folder is `~/Documents/commentaries/unified.nosync`, and `unified` is a
 - The git store inside it is `.git.nosync`. `.git` is a one-line pointer to it.
 - If a command ever hangs on an offloaded file, list them with `find . -flags +dataless`.
   - Replace each one with `git show HEAD:<file> > <file>.tmp`, then `mv` it over the original.
+
+## Kept for later
+
+- `notes/dictionary-gaps.md`: words the commentary uses that the Theological Dictionary lacks or doesn't recognise. Garry wants to return to it.
