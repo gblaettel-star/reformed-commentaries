@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4472"></script>
+<script src="display.js?v=4473"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -747,7 +747,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4472"></script>
+<script src="scripture-links.js?v=4473"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1156,9 +1156,21 @@ function bookToHtml() {
   if (hasScripture || isBibleBook(b)) out.push('<p><small>' + ESV_CITATION + '</small></p>');
   return out.join('\n');
 }
+// Give the copied text the same size as the text on screen (it follows the
+// text-size setting); without this, Pages and Word fall back to large defaults.
+function caSized(html) {
+  var px = 17, el = document.querySelector('#content .essay p, #content p');
+  if (el) { var v = parseFloat(getComputedStyle(el).fontSize); if (v) px = v; }
+  px *= tsGet();   // the reading area is zoomed by the text-size setting
+  var pt = function(m){ return (Math.round(px * 0.75 * m * 2) / 2) + 'pt'; };
+  var size = { h1: 1.9, h2: 1.5, h3: 1.25, h4: 1.08, p: 1, blockquote: 1, li: 1 };
+  return html.replace(/<(h1|h2|h3|h4|p|blockquote|li)>/g, function(_, t){
+    return '<' + t + ' style="font-size:' + pt(size[t]) + '">';
+  }).replace(/<small>/g, '<small style="font-size:' + pt(0.8) + '">');
+}
 function copyWholeBook(btn) {
   if (!currentBook || !currentData) return;
-  var html = bookToHtml();
+  var html = caSized(bookToHtml());
   var text = htmlToText(html.replace(/<\/(h1|h2|h3|h4|blockquote)>/gi, '</$1>\n\n'));
   function done() {
     var lab = btn.querySelector('span') || btn, orig = lab.textContent;
