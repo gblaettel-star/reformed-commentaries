@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4474"></script>
+<script src="display.js?v=4475"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -747,7 +747,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4474"></script>
+<script src="scripture-links.js?v=4475"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1296,7 +1296,14 @@ function splitVerses(text) {
 function vtSectionOf(entry) {
   var ch = currentData[currentKeys[currentIdx]], vbv = ch.verseByVerse || [], i = +entry.id.slice(2), r = null;
   for (var j = i; j >= 0; j--) if (vbv[j].sectionBreak) { r = parseVerseRef(vbv[j].ref); break; }
-  return r && r[0] <= entry.start && r[1] >= entry.end ? r : null;
+  if (r && r[0] <= entry.start && r[1] >= entry.end && (r[0] < entry.start || r[1] > entry.end)) return r;
+  // No wider section (a note before the first heading, or one covering its whole section): offer the whole chapter
+  var vs = Object.keys(vtVerses || {}).map(Number).filter(function(n){ return n > 0; });
+  if (!vs.length) return null;
+  var c = [Math.min.apply(null, vs), Math.max.apply(null, vs)];
+  if (c[0] >= entry.start && c[1] <= entry.end) return null;   // the note already covers the whole chapter
+  c.chapter = true;
+  return c;
 }
 function vtVerseHtml(a, b, cls) {
   var h = '';
@@ -1320,7 +1327,7 @@ function vtRender() {
   document.getElementById('vt-next').disabled = vtIdx >= verseEntries.length - 1;
   var cb = document.getElementById('vt-ctx');
   cb.style.visibility = sec && (sec[0] < e.start || sec[1] > e.end) ? 'visible' : 'hidden';
-  cb.textContent = vtCtx ? 'Just these verses' : 'Show vv. ' + (sec ? sec[0] + '\u2013' + sec[1] : '');
+  cb.textContent = vtCtx ? 'Just these verses' : sec && sec.chapter ? 'Show the whole chapter' : 'Show vv. ' + (sec ? sec[0] + '\u2013' + sec[1] : '');
   // Sized from the text-size setting directly (as well as by the stylesheet), so it always follows it.
   var ts = tsGet(), bx = document.getElementById('vt-body');
   bx.style.fontSize = (1.06 * ts) + 'rem';
