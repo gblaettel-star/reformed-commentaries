@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4481"></script>
+<script src="display.js?v=4482"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -754,7 +754,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4481"></script>
+<script src="scripture-links.js?v=4482"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -3235,8 +3235,8 @@ function glBuild(){
   });
   wrap.classList.add('on');
 }
-/* Inline terms (trial: Hebrews 10). The first mention of each dictionary term in
-   each note or box is marked, so a reader dipping into any note finds it there.
+/* Inline terms (trial: Hebrews 10). Every mention of a dictionary term is marked,
+   very faintly, so the definition is there whenever the reader wants it.
    Never inside quoted verses, headings, links or buttons. */
 var GL_INLINE = { hebrews: [10] };
 function glInlineOn(){
@@ -3261,9 +3261,6 @@ function glInline(root){
       while ((m = GL_RX.exec(norm))) {
         var key = m[1].toLowerCase(), t = GL_BY[key], href = GL_LONG[key];
         if (!t && !href) continue;
-        var id = href || t.a;
-        if (seen[id]) continue;
-        seen[id] = 1;
         frag = frag || document.createDocumentFragment();
         frag.appendChild(document.createTextNode(txt.slice(last, m.index)));
         var sp;
