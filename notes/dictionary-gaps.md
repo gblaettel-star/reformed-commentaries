@@ -34,6 +34,13 @@ Ephesians or Pauline sense; these need broader entries (see B).
 
 ## B. No entry yet: candidates for new Theological Dictionary entries
 
+Batch 1 written and published 5 December 2026 (ten entries): Heart, Rest, Wisdom
+(with the fear of the Lord), Shepherd, Righteousness, Blessing and Curse, Justice,
+Soul, Bride of Christ, Pride. The working files (entry text, the script that checks
+every quotation against the app's ESV text, and the script that inserts entries)
+were in the session scratchpad under dict/; rebuild them if they are gone.
+Still to write: everything below that is not in that list.
+
 Doctrine:
 - Righteousness (2250), Justice of God (1813)
 - Blessing and Curse (1991 "curse")
