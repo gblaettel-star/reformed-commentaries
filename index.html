@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4478"></script>
+<script src="display.js?v=4479"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -88,9 +88,11 @@ summary:hover{background:#22487a}
 .essay .lede{font-size:1.12em;font-style:italic;color:var(--parch-2,#d9cdb3);margin-bottom:1.4rem}
 .essay h3{font-family:var(--display,Georgia),serif;font-weight:500;color:var(--gold,#c9a84c);font-size:1.45rem;letter-spacing:.01em;line-height:1.25;margin:2rem 0 .7rem;padding-top:1rem;border-top:1px solid var(--hair,rgba(200,169,90,.26))}
 .essay strong{color:var(--parch,#ece3cf)}
-.essay a{color:var(--gold,#c9a84c);text-decoration:none;border-bottom:1px solid var(--hair,rgba(200,169,90,.26))}
-.detail-body a:not([class]),.section-hd-overview a:not([class]),.vbv-commentary a:not([class]),.verse-entry a:not([class]){color:var(--gold,#c8a95a);text-decoration:none;border-bottom:1px solid var(--gold-soft,rgba(200,169,90,.55))}
-.detail-body a:not([class]):visited,.section-hd-overview a:not([class]):visited,.vbv-commentary a:not([class]):visited,.verse-entry a:not([class]):visited{color:var(--gold,#c8a95a)}
+/* All links inside the reading text look alike (Scripture, dictionary terms, people and places):
+   a faint hairline in the text's own colour, so they suit every colour scheme and stay quiet. */
+.essay a{color:inherit;text-decoration:underline solid;text-decoration-thickness:1px;text-underline-offset:.28em;text-decoration-color:rgba(128,128,128,.3);text-decoration-color:color-mix(in srgb,currentColor 24%,transparent);border-bottom:none}
+.detail-body a:not([class]),.section-hd-overview a:not([class]),.vbv-commentary a:not([class]),.verse-entry a:not([class]){color:inherit;text-decoration:underline solid;text-decoration-thickness:1px;text-underline-offset:.28em;text-decoration-color:rgba(128,128,128,.3);text-decoration-color:color-mix(in srgb,currentColor 24%,transparent);border-bottom:none}
+.detail-body a:not([class]):visited,.section-hd-overview a:not([class]):visited,.vbv-commentary a:not([class]):visited,.verse-entry a:not([class]):visited{color:inherit}
 .essay .pos-jump{line-height:2.1;margin-bottom:.6rem}
 .essay .pos-jump strong{color:var(--gold,#c9a84c);margin-right:.3rem}
 .essay .pos-top{font-size:.6em;border:none;margin-left:.4rem;vertical-align:middle}
@@ -116,9 +118,9 @@ summary:hover{background:#22487a}
 .study-desc{color:#9fb3c8}
 .vbv-commentary p{margin-bottom:.7rem}
 .vbv-commentary p:last-child{margin-bottom:0}
-.scripture-link{color:inherit;text-decoration:underline;text-decoration-color:rgba(201,168,76,.32);text-decoration-style:dotted;text-decoration-thickness:1px;text-underline-offset:3px}
+.scripture-link{color:inherit;text-decoration:underline solid;text-decoration-thickness:1px;text-underline-offset:.28em;text-decoration-color:rgba(128,128,128,.3);text-decoration-color:color-mix(in srgb,currentColor 24%,transparent);border-bottom:none}
 .study-link{color:inherit;text-decoration:underline;text-decoration-color:rgba(201,168,76,.55);text-decoration-thickness:1px;text-underline-offset:3px}
-.scripture-link:hover{text-decoration-color:#c9a84c}
+.scripture-link:hover,.gl-term:hover,.essay a:hover{text-decoration-color:color-mix(in srgb,currentColor 60%,transparent)}
 .accent-box{background:#112840;border-left:3px solid #c9a84c;padding:1rem 1.2rem;line-height:1.8}
 .accent-box p{margin-bottom:.7rem}
 .accent-box p:last-child{margin-bottom:0}
@@ -508,7 +510,7 @@ summary .copy-btn{right:1.8rem;opacity:.18}
 .study-btn:hover,.study-btn[aria-expanded="true"]{background:rgba(200,169,90,.07);border-color:var(--hair)}
 .study-panel{background:none;border-left:1px solid var(--hair);padding:.35rem 0 .35rem .9rem;color:var(--parch-2)}
 .study-lbl{font-family:var(--display);letter-spacing:.2em;color:var(--gold);font-size:.74rem}
-.scripture-link{text-decoration-color:rgba(200,169,90,.4)}
+
 .copy-btn{opacity:.28;color:var(--gold)}
 .vbv-entry .copy-btn{right:0;top:1.2rem}
 footer{font-family:var(--display);font-style:italic;color:var(--muted);font-size:1.05rem;letter-spacing:.04em;border-top:none;margin-top:1.5rem;padding:2rem 1rem 3rem}
@@ -752,7 +754,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4478"></script>
+<script src="scripture-links.js?v=4479"></script>
 <script>
 const BOOKS = [
   // Old Testament

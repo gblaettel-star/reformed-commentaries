@@ -121,7 +121,7 @@ function linkifyWestminster(root){
   if (!nodes.length) return;
   if (!document.getElementById('wcf-link-style')){
     var st = document.createElement('style'); st.id = 'wcf-link-style';
-    st.textContent = 'a.wcf-link{color:inherit;text-decoration:underline;text-decoration-color:rgba(201,168,76,.45);text-decoration-style:dotted;text-decoration-thickness:1px;text-underline-offset:3px}a.wcf-link:hover{text-decoration-color:#c9a84c}';
+    st.textContent = 'a.wcf-link{color:inherit;text-decoration:underline solid;text-decoration-thickness:1px;text-underline-offset:.28em;text-decoration-color:rgba(128,128,128,.3);text-decoration-color:color-mix(in srgb,currentColor 24%,transparent);border-bottom:none}a.wcf-link:hover{text-decoration-color:color-mix(in srgb,currentColor 60%,transparent)}';
     (document.head || document.documentElement).appendChild(st);
   }
   function roman(r){
@@ -253,7 +253,7 @@ function linkifyScripture(root, curBook, curChapter){
 // link style so it wins over each page's own rule, as before.
 function autoLinkifyScripture(){
   var st = document.createElement('style');
-  st.textContent = '.scripture-link{color:inherit;text-decoration:underline;text-decoration-color:rgba(201,168,76,.45);text-decoration-style:dotted;text-decoration-thickness:1px;text-underline-offset:3px}.scripture-link:hover{text-decoration-color:#c9a84c}';
+  st.textContent = '.scripture-link{color:inherit;text-decoration:underline solid;text-decoration-thickness:1px;text-underline-offset:.28em;text-decoration-color:rgba(128,128,128,.3);text-decoration-color:color-mix(in srgb,currentColor 24%,transparent);border-bottom:none}.scripture-link:hover{text-decoration-color:color-mix(in srgb,currentColor 60%,transparent)}';
   (document.head || document.documentElement).appendChild(st);
   var obs = null, t = null;
   function run(){
