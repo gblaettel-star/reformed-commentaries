@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4480"></script>
+<script src="display.js?v=4481"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -754,7 +754,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4480"></script>
+<script src="scripture-links.js?v=4481"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -3157,10 +3157,21 @@ if ('serviceWorker' in navigator) {
    at the TEACHING rather than at whichever mention happened to come first.
    The glossary is optional -- if it fails to load the app is unaffected. */
 var GLOSS = null, GL_RX = null, GL_BY = {}, GL_FOUND = [], GL_MAX = 12;
+/* The longer name wins: where a dictionary term sits inside a longer name that
+   has its own entry ("atonement" in "Day of Atonement"), the whole name is
+   linked to that entry instead. These are the only such names at present. */
+var GL_LONG = {
+  'day of atonement': 'bible-world.html#term-day-of-atonement',
+  "sabbath day's journey": 'bible-world.html#term-sabbath-days-journey',
+  'sabbath year': 'bible-world.html#term-sabbath-year',
+  'joshua the high priest': 'bible-people.html#term-joshua-the-high-priest',
+  'zechariah the prophet': 'bible-people.html#term-zechariah-the-prophet'
+};
 fetch('data/glossary.json').then(function(r){ return r.json(); }).then(function(j){
   GLOSS = j;
   var pats = [];
   j.forEach(function(t){ t.m.forEach(function(m){ GL_BY[m.toLowerCase()] = t; pats.push(m); }); });
+  Object.keys(GL_LONG).forEach(function(k){ pats.push(k); });
   pats.sort(function(a, b){ return b.length - a.length; });
   GL_RX = new RegExp('\\b(' + pats.map(function(p){
     return p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('|') + ')\\b', 'gi');
@@ -3248,13 +3259,16 @@ function glInline(root){
       var txt = tn.data, norm = txt.replace(/’/g, "'"), m, last = 0, frag = null;
       GL_RX.lastIndex = 0;
       while ((m = GL_RX.exec(norm))) {
-        var t = GL_BY[m[1].toLowerCase()];
-        if (!t || seen[t.a]) continue;
-        seen[t.a] = 1;
+        var key = m[1].toLowerCase(), t = GL_BY[key], href = GL_LONG[key];
+        if (!t && !href) continue;
+        var id = href || t.a;
+        if (seen[id]) continue;
+        seen[id] = 1;
         frag = frag || document.createDocumentFragment();
         frag.appendChild(document.createTextNode(txt.slice(last, m.index)));
-        var sp = document.createElement('span');
-        sp.className = 'gl-term'; sp.setAttribute('data-gl', t.a); sp.setAttribute('role', 'button'); sp.tabIndex = 0;
+        var sp;
+        if (href) { sp = document.createElement('a'); sp.href = href; }
+        else { sp = document.createElement('span'); sp.className = 'gl-term'; sp.setAttribute('data-gl', t.a); sp.setAttribute('role', 'button'); sp.tabIndex = 0; }
         sp.textContent = txt.substr(m.index, m[1].length);
         frag.appendChild(sp);
         last = m.index + m[1].length;
