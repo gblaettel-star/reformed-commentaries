@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4484"></script>
+<script src="display.js?v=4485"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -754,7 +754,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4484"></script>
+<script src="scripture-links.js?v=4485"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -2597,7 +2597,6 @@ function render(idx) {
   html += copyAllButton();
   if (title) html += '<h2>' + title + '</h2>';
   if (ref)   html += '<div class="ref">' + ref + '</div>';
-  html += '<div id="gl-chips"><div class="gl-chips-label">Terms in this chapter</div><div class="gl-chips-row" id="gl-chips-row"></div></div>';
 
   // A chapter written as one continuous article (the Evangelism study): open, no boxes
   if (ch.essay) html += '<article class="essay">' + ch.essay + '</article>';
@@ -3149,12 +3148,10 @@ if ('serviceWorker' in navigator) {
   navigator.serviceWorker.addEventListener('controllerchange', () => window.location.reload());
 }
 
-/* ── Terms in this chapter ───────────────────────────────────────────────
-   The commentary prose is never marked up: no inline links anywhere. Each
-   chapter instead lists the technical terms it deals with, as chips under the
-   heading. A chip opens a sheet with the definition; where the term is taught
-   in the verse track the sheet offers a jump to that entry, so the chip points
-   at the TEACHING rather than at whichever mention happened to come first.
+/* ── Dictionary terms in the text ─────────────────────────────────────────
+   Words with a Theological Dictionary entry are marked in the commentary with
+   a faint hairline; a tap opens the definition (see glInline below). This
+   replaced the "Terms in this chapter" row in December 2026.
    The glossary is optional -- if it fails to load the app is unaffected. */
 var GLOSS = null, GL_RX = null, GL_BY = {}, GL_FOUND = [], GL_MAX = 12;
 /* The longer name wins: where a dictionary term sits inside a longer name that
@@ -3164,6 +3161,7 @@ var GL_LONG = {
   'day of atonement': 'bible-world.html#term-day-of-atonement',
   "sabbath day's journey": 'bible-world.html#term-sabbath-days-journey',
   'sabbath year': 'bible-world.html#term-sabbath-year',
+  'chief priests': 'bible-world.html#term-chief-priests-and-high-priest',
   'joshua the high priest': 'bible-people.html#term-joshua-the-high-priest',
   'zechariah the prophet': 'bible-people.html#term-zechariah-the-prophet'
 };
@@ -3179,70 +3177,13 @@ fetch('data/glossary.json').then(function(r){ return r.json(); }).then(function(
 }).catch(function(){});
 
 function glBuild(){
-  var row = document.getElementById('gl-chips-row');
-  var wrap = document.getElementById('gl-chips');
-  if (!GLOSS || !row || !wrap) return;
-  row.innerHTML = ''; GL_FOUND = [];
   var root = document.getElementById('content');
-  if (!root) return;
-  var seen = {}, hits = [];
-  /* the verse track first, in order -- these carry a jump target */
-  [].slice.call(root.querySelectorAll('.vbv-entry')).forEach(function(en){
-    var c = en.querySelector('.vbv-commentary');       /* never the quoted verse */
-    if (!c) return;
-    var txt = (c.textContent || '').replace(/\u2019/g, "'"), m;   /* book apostrophes match "lord's supper" */
-    GL_RX.lastIndex = 0;
-    while ((m = GL_RX.exec(txt))) {
-      var t = GL_BY[m[1].toLowerCase()];
-      if (!t || t.c || seen[t.a]) continue;   /* everyday words (c) never fill the row */
-      seen[t.a] = 1;
-      var rf = en.querySelector('.vbv-ref');
-      hits.push({ t: t, el: en, ref: rf ? rf.textContent.trim() : '' });
-    }
-  });
-  /* then anything appearing only in a box -- no jump target rather than a wrong one */
-  ['.essay', '.detail-body', '.section-hd-overview', '.accent-box'].forEach(function(sel){
-    [].slice.call(root.querySelectorAll(sel)).forEach(function(bx){
-      var txt = (bx.textContent || '').replace(/\u2019/g, "'"), m;
-      GL_RX.lastIndex = 0;
-      while ((m = GL_RX.exec(txt))) {
-        var t = GL_BY[m[1].toLowerCase()];
-        if (!t || t.c || seen[t.a]) continue;
-        seen[t.a] = 1;
-        hits.push({ t: t, el: null, ref: '' });
-      }
-    });
-  });
-  /* Cap the row. Some chapters match dozens of terms (the dictionary began as
-     an Ephesians glossary, so Eph. 4 matches 54). Keep the RAREST, which are
-     the ones that actually say something about this chapter, then restore
-     reading order for display. */
-  if (hits.length > GL_MAX) {
-    hits.forEach(function(h, i){ h.i = i; });
-    hits = hits.slice().sort(function(a, b){ return (a.t.r || 0) - (b.t.r || 0); })
-               .slice(0, GL_MAX)
-               .sort(function(a, b){ return a.i - b.i; });
-  }
-  GL_FOUND = hits;
-  if (glInlineOn()) { glInline(root); wrap.classList.remove('on'); return; }
-  if (!GL_FOUND.length) { wrap.classList.remove('on'); return; }
-  GL_FOUND.forEach(function(f, i){
-    var c = document.createElement('span');
-    c.className = 'gl-chip';
-    c.textContent = f.t.n;
-    c.onclick = function(){ glOpen(i); };
-    row.appendChild(c);
-  });
-  wrap.classList.add('on');
+  if (!GLOSS || !GL_RX || !root) return;
+  glInline(root);
 }
-/* Inline terms (trial: Hebrews 10). Every mention of a dictionary term is marked
+/* Inline terms. Every mention of a dictionary term is marked
    (the everyday words such as sin, grace and faith once per note), very faintly, so the definition is there whenever the reader wants it.
    Never inside quoted verses, headings, links or buttons. */
-var GL_INLINE = { hebrews: [10] };
-function glInlineOn(){
-  var k = currentKeys && currentKeys[currentIdx];
-  return !!(currentBook && GL_INLINE[currentBook.id] && GL_INLINE[currentBook.id].indexOf(k) >= 0);
-}
 function glInline(root){
   var units = root.querySelectorAll('.essay, .detail-body, .section-hd-overview, .accent-box, .vbv-commentary');
   var SKIP = /^(A|BUTTON|H1|H2|H3|H4|H5|SUP|SUMMARY|SCRIPT|STYLE|SVG)$/;

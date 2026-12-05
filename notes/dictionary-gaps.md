@@ -3,10 +3,18 @@
 Garry asked to keep this list for later. Counts are mentions across all the
 commentary notes and studies (quoted Bible text left out).
 
-Inline term links are on trial in Hebrews 10 only. When they go everywhere,
-also remove the "Terms in this chapter" row from every chapter.
+Inline term links are on in every chapter (since 5 December 2026), and the
+"Terms in this chapter" row is gone.
 
-## A. Entry exists, but the word isn't recognised (quick: add match words in data/glossary.json)
+## A. Entry exists, but the word isn't recognised: DONE 5 December 2026
+
+Added: hardening/hardened, wrath, "the judgment"/judgment day, kingdom of heaven,
+predestination, martyrdom, hypocrisy, substitution, priest/priests (and "chief
+priests" to Bible's World). Not done, on purpose: bare "judgment" and "kingdom"
+(too often mean something else, e.g. Israel's kingdom), "inspiration" (mostly
+used loosely), and flesh, wisdom, blessing, whose entries are about a narrower
+Ephesians or Pauline sense; these need broader entries (see B).
+
 
 | Word in the text (mentions) | Existing entry |
 |---|---|

@@ -1041,9 +1041,18 @@
   "w": "pōrōsis tēs kardias / apēlgēkotes (Greek): hardening of the heart; having become callous; the progressive deadening of moral and spiritual sensitivity through persistent sin",
   "g": "“...due to their hardness of heart. They have become callous and have given themselves up to sensuality, greedy to practice every kind of impurity” (Ephesians 4:18–19).",
   "m": [
-   "hardness of heart"
+   "hardness of heart",
+   "hardened heart",
+   "hardened hearts",
+   "hard heart",
+   "hard hearts",
+   "harden",
+   "hardens",
+   "hardened",
+   "hardening"
   ],
-  "r": 0.0149
+  "r": 0.0149,
+  "c": 1
  },
  {
   "n": "Heavenly Places",
@@ -1091,7 +1100,10 @@
   "w": "hypokrites (Greek): an actor wearing a mask; one whose outward religion conceals an inward reality that is entirely different",
   "g": "The word “hypocrite” comes from the Greek theatre. A hypokrites was an actor: a person who wore a mask and played a part, presenting to the audience a face that was not their own.",
   "m": [
-   "hypocrites"
+   "hypocrites",
+   "hypocrite",
+   "hypocrisy",
+   "hypocritical"
   ],
   "r": 0.0218
  },
@@ -1162,7 +1174,9 @@
   "w": "basileia tou Theou (Greek): the reign of God; the sphere where God’s rule is acknowledged and His will is done",
   "g": "The kingdom of God is God’s rule as King, coming into the world through Jesus, to defeat evil, save his people and put everything right. It is not first of all a place but a reign: wherever God’s rule is welcomed and his will is done, his kingdom is there.",
   "m": [
-   "kingdom of god"
+   "kingdom of god",
+   "kingdom of heaven",
+   "kingdom of christ"
   ],
   "r": 0.0894
  },
@@ -1492,7 +1506,10 @@
   "w": "martys (Greek): witness; one who testifies to what they have seen and heard, and in later Christian use one who bears testimony to Christ at the cost of their life",
   "g": "The word “martyr” is the Greek word for witness. It did not begin as a word for death; it began as a word for testimony. A martyr was simply someone who bore witness, who testified to what they had seen and heard.",
   "m": [
-   "martyr"
+   "martyr",
+   "martyrs",
+   "martyrdom",
+   "martyred"
   ],
   "r": 0.0206
  },
@@ -1816,9 +1833,12 @@
   "w": "orge (Greek) / chemah (Hebrew): settled, holy indignation against all that is evil",
   "g": "The wrath of God is his settled, just anger against sin and evil, and the judgment that follows from it. It is not a bad temper, a loss of control, or the moody rage of a pagan god.",
   "m": [
-   "wrath of god"
+   "wrath of god",
+   "god's wrath",
+   "wrath"
   ],
-  "r": 0.0252
+  "r": 0.0252,
+  "c": 1
  },
  {
   "n": "Fear of God",
@@ -1887,7 +1907,10 @@
   "w": "proorizō (Greek): to mark out beforehand, to determine in advance; God’s sovereign appointment, before time, of his people for salvation and conformity to Christ",
   "g": "“He predestined us for adoption to himself as sons through Jesus Christ, according to the purpose of his will” (Ephesians 1:5). Predestination is not a doctrine invented by cold-hearted theologians to make God sound arbitrary.",
   "m": [
-   "predestined"
+   "predestined",
+   "predestination",
+   "predestine",
+   "predestinated"
   ],
   "r": 0.0149
  },
@@ -2200,7 +2223,8 @@
   "g": "Penal substitution is the teaching that on the cross Christ took our place (substitution) and bore the punishment for our sins (penal, from the Latin for penalty).",
   "m": [
    "penal substitution",
-   "substitutionary"
+   "substitutionary",
+   "substitution"
   ],
   "r": 0.0156
  },
@@ -2529,9 +2553,13 @@
   "g": "A priest stands between God and people. He represents the people before God, offers sacrifices for their sins, prays for them and blesses them in God’s name. “For every high priest chosen from among men is appointed to act on behalf of men in relation to God, to offer gifts and sacrifices for sins” (Hebrews 5:1).",
   "m": [
    "high priest",
-   "priesthood"
+   "priesthood",
+   "priest",
+   "priests",
+   "priestly"
   ],
-  "r": 0.1791
+  "r": 0.1791,
+  "c": 1
  },
  {
   "n": "Tabernacle",
@@ -2596,7 +2624,9 @@
    "final judgment",
    "last judgment",
    "day of judgment",
-   "judgment seat"
+   "judgment seat",
+   "the judgment",
+   "judgment day"
   ],
   "r": 0.0541
  },
