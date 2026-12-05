@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4475"></script>
+<script src="display.js?v=4476"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -747,7 +747,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4475"></script>
+<script src="scripture-links.js?v=4476"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1211,7 +1211,8 @@ var verseMax = 0;
 
 // "v. 3" / "vv. 16–17" → [3,3] / [16,17].  Anything else (e.g. "Matt. 6:9–10") → null.
 function parseVerseRef(ref) {
-  var m = String(ref).match(/^v{1,2}\.\s*(\d+)(?:\s*[–—-]\s*(\d+))?/);
+  ref = String(ref).replace(/&ndash;|&#8211;|&#x2013;/gi, '\u2013').replace(/&mdash;|&#8212;|&#x2014;/gi, '\u2014').replace(/&nbsp;/gi, ' ');
+  var m = ref.match(/^v{1,2}\.\s*(\d+)(?:\s*[–—-]\s*(\d+))?/);
   if (!m) return null;
   var a = +m[1], b = m[2] ? +m[2] : a;
   return b >= a ? [a, b] : null;
