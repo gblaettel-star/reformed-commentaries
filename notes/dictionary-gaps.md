@@ -78,14 +78,15 @@ Christian life (sins and practices):
 - Pride (1042), Envy (501), Greed (242), Lust (178)
 - Fasting (937), Lament (726), Vows and Oaths (636, 1008)
 
-## C. Better as Bible's World entries (things and places, not doctrines)
+## C. Better as Bible's World entries (things and places, not doctrines): DONE 8 December 2026
 
-- Exodus (2364), Exile (1803), Wilderness (1119), Zion (871), Promised Land (91)
-- Offerings: sin offering (210), peace offering (116), firstfruits (244); tithe (242)
-- Clean and unclean (1003), Leprosy (397), Nazirite (75)
-- DONE 8 December 2026, as a new "Tabernacle and Temple" group in Bible's World: tabernacle, temple, Holy Place and Most Holy Place, bronze altar, bronze basin, lampstand, bread of the Presence, altar of incense, veil, ark of the covenant, mercy seat and cherubim, high priest's garments
-- Still to do: the glory cloud (32)
-- Holy war and "devoted to destruction" (herem) (75)
+- "Tabernacle and Temple" group: tabernacle, temple, Holy Place and Most Holy Place, bronze altar,
+  bronze basin, lampstand, bread of the Presence, altar of incense, veil, ark of the covenant,
+  mercy seat and cherubim, high priest's garments, glory cloud
+- "Law, Worship and Purity" group: offerings and sacrifices, tithe, clean and unclean, leprosy, Nazirite
+- "Israel's Story and Land" group: the exodus, the wilderness, the promised land, holy war
+  ("devoted to destruction"), Zion, the exile
+- The broad words (wilderness, unclean, tithe, Zion...) link once per note; see GL_ONCE in index.html.
 
 ## Notes
 
