@@ -34,6 +34,46 @@ The real folder is `~/Documents/commentaries/unified.nosync`, and `unified` is a
 - If a command ever hangs on an offloaded file, list them with `find . -flags +dataless`.
   - Replace each one with `git show HEAD:<file> > <file>.tmp`, then `mv` it over the original.
 
+## Writing the commentary
+
+Garry's aim: the best commentary there is, explaining every verse clearly and in a way that can be defended.
+Every note should draw its reading from the text, give the strongest other view fairly, and land clearly on what it holds and why.
+
+**Positions.** `data/positions.json` (Positions at a Glance, with "The full case" sections) is the authority on every contested question.
+- Notes must agree with it. Only Garry changes a position: if a note seems to need one, ask him.
+- Keep only this one positions page.
+- The commentary is Reformed Baptist (1689 Confession). It openly differs from the 1689 in two places, and says so in the notes:
+  - the Sabbath is fulfilled in Christ, and the Lord's Day is a glad gift (1689 22.7–8);
+  - the man of lawlessness is a final individual, not the Pope (1689 26.4).
+- Decisions Garry has made (also in positions.json):
+  - Those not chosen are "left to act in their sin to their just condemnation" (1689 3.3), not Westminster 3.7's wording.
+  - Immersion is "the norm", not "necessary".
+  - Matthew 24:29–31 is Christ's visible return.
+  - No position on teaching pictures of Christ.
+  - Divorced elders: a past divorce does not by itself disqualify. A divorce on biblical grounds, or one before conversion, need not bar a man long proven faithful; a sinful divorce as a believer would.
+  - Conquest: the judgments were real and Jericho happened as told; phrases like "left none remaining" are summaries in the style of ancient war reports.
+  - Keep the Romans 11 lines in John 12, John 19 and Luke 20.
+
+**House rules.**
+- Quality first. Christ-exalting, plain, warm British English (honour, recognise), curly quotes, en dash in ranges.
+- Bible quotations are ESV and exact: check them against the chapter `text` in the app's own data files. Cite the verse the words actually come from.
+- Give other views their strongest case, as their best defenders would put it. Never a straw man.
+- Never remove the Greek and Hebrew explanations. Word claims must follow the lexicons, with no meanings read off a word's parts (e.g. not *parakaleō* "coming alongside", not *ekklēsia* "called-out ones").
+- Timothy Keller only as "Timothy Keller often pointed out that…".
+- Counselling: a pastor or biblical counsellor first, then a medical check.
+- Abuse: tell people to report it to the police.
+- Links must be discreet and work in every colour scheme.
+- Add only facts you are sure of. No invented quotations.
+- Give Garry honest opinions, and push back where warranted.
+
+**Checks already done (December 2026):**
+- every quotation checked against the verse it cites;
+- dates, distances and recurring facts made consistent;
+- an adversarial review of about 70 of the hardest passages;
+- every Greek and Hebrew word claim checked against the lexicons.
+
 ## Kept for later
+
+- A coverage check: read each chapter verse by verse beside its notes, and flag verses that are skipped, only summarised, or explained too thinly. Garry wants this; start it in a fresh session.
 
 - `notes/dictionary-gaps.md`: words the commentary uses that the Theological Dictionary lacks or doesn't recognise. Garry wants to return to it.
