@@ -1194,7 +1194,8 @@
   "w": "kyriakon deipnon (Greek): the Lord’s own meal; the ongoing ordinance of remembrance, proclamation, and communion",
   "g": "The Lord’s Supper (also called Communion, or the Breaking of Bread) is the meal of bread and wine that Jesus gave his church, in which believers remember his death, share in Christ by faith, and look forward to his return.",
   "m": [
-   "lord's supper"
+   "lord's supper",
+   "consubstantiation"
   ],
   "r": 0.0298
  },
@@ -4112,6 +4113,141 @@
   "m": [
    "syriac",
    "peshitta"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Purgatory",
+  "a": "purgatory",
+  "w": "Latin purgatorium: a place of cleansing, from purgare, to cleanse. Indulgence (Latin indulgentia, kindness, remission): in Catholic teaching, a remission of the temporal punishment still due to sins already forgiven",
+  "g": "Purgatory is the Roman Catholic teaching that those who die in God’s grace and friendship, but are not yet fully purified, are certainly saved, yet undergo a cleansing after death before they enter the joy of heaven. The Catechism calls it “this final purification of the elect, which is entirely different from the punishment of the damned” (Catechism 1031). The doctrine was defined by the Council of Florence (1439) and reaffirmed by the Council of Trent (1563), and the Catechism sets it out in paragraphs 1030 to 1032. Behind it lies a distinction between the guilt of sin, which God forgives, and the temporal punishment still due to it, which must be paid or purged either in this life or in purgatory. Medieval piety pictured fire and long ages of suffering; official teaching says little about the details, and many Catholic writers today describe purgatory less as a place than as a process, the soul’s painful but joyful purifying by the love of God. It is not a second chance: no one passes from hell to heaven through it, and everyone in purgatory will reach heaven. The Eastern Orthodox churches pray for the dead but have never accepted the Western definition.",
+  "m": [
+   "purgatory",
+   "indulgences",
+   "sale of indulgences",
+   "treasury of merit",
+   "prayers for the dead",
+   "prayer for the dead",
+   "praying for the dead"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Sacrifice of the Mass",
+  "a": "sacrifice-of-the-mass",
+  "w": "Latin missa, from the old closing words of the Latin service, Ite, missa est, “Go, you are dismissed”. Transubstantiation (Latin trans, across, and substantia, substance): the teaching that the whole substance of the bread and wine is changed into the body and blood of Christ. Greek ephapax: once for all",
+  "g": "In Roman Catholic teaching the Mass, the church’s celebration of the Eucharist, is a true sacrifice. The Council of Trent, in its twenty-second session (1562), taught that the Mass is truly propitiatory and may be offered for the sins of the living and of the dead in Christ. Catholic teaching insists that this is not a new sacrifice, nor a repetition of Calvary, which Hebrews would forbid. It is the one sacrifice of the cross made present and its fruits applied: the victim is the same, the priest is the same Christ acting through his ministers, and only the manner of offering differs. The Catechism, quoting Trent, says that in the Mass “the same Christ who offered himself once in a bloody manner on the altar of the cross is contained and is offered in an unbloody manner”, and that the sacrifice of Christ and the sacrifice of the Eucharist “are one single sacrifice” (Catechism 1367). The Mass is therefore offered by a priesthood ordained to offer it, on an altar.",
+  "m": [
+   "sacrifice of the mass",
+   "roman catholic mass",
+   "catholic doctrine of the mass",
+   "sacrificial nature of the mass",
+   "transubstantiation",
+   "unbloody manner",
+   "unbloody way"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Mortal and venial sin",
+  "a": "mortal-and-venial-sin",
+  "w": "Latin peccatum mortale: deadly sin; peccatum veniale: pardonable sin, from venia, pardon. Greek hamartia pros thanaton: sin leading to death (1 John 5:16). Heinous (old French haineus, hateful): grievous, especially wicked",
+  "g": "Roman Catholic teaching divides sins into two kinds. A mortal sin is one whose object is grave matter and which is committed with full knowledge and deliberate consent; it destroys charity (love for God) in the heart, cuts the sinner off from sanctifying grace and, unless repented, leads to the eternal death of hell. A venial sin is a lesser sin, in less serious matter, or without full knowledge or consent; it wounds and weakens charity but does not destroy it. The Catechism sets this out in paragraphs 1854 to 1864, and grave matter is defined chiefly by the Ten Commandments: murder, adultery, apostasy and the like. The chief proof text is John’s distinction: “If anyone sees his brother committing a sin not leading to death, he shall ask, and God will give him life” (1 John 5:16), and “All wrongdoing is sin, but there is sin that does not lead to death” (1 John 5:17). The distinction goes back in outline to Augustine and was worked out by medieval theologians, Thomas Aquinas above all.",
+  "m": [
+   "mortal sin",
+   "mortal sins",
+   "venial sins",
+   "mortal and venial",
+   "sacrament of penance",
+   "sin that leads to death",
+   "sin not leading to death"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Seventy weeks",
+  "a": "seventy-weeks",
+  "w": "Hebrew šāḇuʿîm šiḇʿîm: seventy weeks, literally seventy sevens; māšîaḥ nāḡîḏ: an anointed one, a prince (Daniel 9:25). Messiah, like Greek Christos, means anointed one",
+  "g": "In 539 or 538 BC, as Babylon fell to the Persians, the aged Daniel read in Jeremiah that the exile would last seventy years, and gave himself to prayer and confession. The angel Gabriel came with God’s answer, which looked far beyond the return from exile: “Seventy weeks are decreed about your people and your holy city, to finish the transgression, to put an end to sin, and to atone for iniquity, to bring in everlasting righteousness, to seal both vision and prophet, and to anoint a most holy place” (Daniel 9:24). The word for weeks means sevens, and most interpreters understand seventy sevens of years: 490 years. The period is divided into seven weeks, sixty-two weeks and a final week. From “the going out of the word to restore and build Jerusalem” an anointed one, a prince, will come; then “an anointed one shall be cut off and shall have nothing”, and the city and sanctuary will be destroyed (Daniel 9:26). In the last week “he shall make a strong covenant with many for one week, and for half of the week he shall put an end to sacrifice and offering” (Daniel 9:27). Few passages have been studied so closely, or read so differently.",
+  "m": [
+   "seventy weeks",
+   "seventy sevens",
+   "seventieth week",
+   "sixty-nine weeks",
+   "sixty-two weeks"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Twenty-four elders and four living creatures",
+  "a": "elders-and-living-creatures",
+  "w": "Greek presbyteroi: elders; zōa: living beings, living creatures (not thēria, the word for the beasts of chapter 13); Hebrew ḥayyôt: living creatures (Ezekiel 1:5); stephanoi: victors’ crowns",
+  "g": "In Revelation 4 John is taken up into the throne room of heaven. Around the throne he sees a circle of thrones: “Around the throne were twenty-four thrones, and seated on the thrones were twenty-four elders, clothed in white garments, with golden crowns on their heads” (Revelation 4:4). Nearer still are four living creatures, one like a lion, one like an ox, one with the face of a man and one like an eagle in flight, full of eyes, each with six wings, and “day and night they never cease to say, “Holy, holy, holy, is the Lord God Almighty, who was and is and is to come!”” (Revelation 4:8). Whenever they give glory, the elders fall down and cast their crowns before the throne, singing that God is worthy because he created all things. In chapter 5 the Lamb takes the scroll, and both groups fall down before him, “each holding a harp, and golden bowls full of incense, which are the prayers of the saints” (Revelation 5:8), and sing a new song to the Lamb who was slain. They appear again and again in the book, and last of all they fall down and say “Amen. Hallelujah!” over the fall of Babylon (Revelation 19:4).",
+  "m": [
+   "twenty-four elders",
+   "four living creatures",
+   "the living creatures",
+   "living creatures and elders",
+   "elders and living creatures"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Gog and Magog",
+  "a": "gog-and-magog",
+  "w": "Hebrew gôḡ: Gog, a ruler; māḡôḡ: Magog, his land or people; nəśîʾ rōʾš: chief prince (or “prince of Rosh”, Ezekiel 38:2)",
+  "g": "Ezekiel 38–39 describes one last enemy of God’s restored people: “Son of man, set your face toward Gog, of the land of Magog, the chief prince of Meshech and Tubal, and prophesy against him” (Ezekiel 38:2). Magog, Meshech and Tubal appear in Genesis among the sons of Japheth, peoples on the far northern edge of Israel’s world; Assyrian records place Meshech and Tubal (Mushku and Tabal) in what is now eastern Turkey. Gog himself is unknown. The name may echo Gyges, a king of Lydia in the 600s BC, but no one knows. He leads a coalition from every direction, Persia, Cush, Put, Gomer and Beth-togarmah, against a people living without walls. Yet it is God who brings him out like an animal: “I will turn you about and put hooks into your jaws” (Ezekiel 38:4). Then God himself fights: earthquake, panic, pestilence, and “torrential rains and hailstones, fire and sulfur” (Ezekiel 38:22). The enemy’s weapons serve as firewood for seven years, his dead are buried for seven months, and the birds are summoned to a feast. The purpose is God’s glory: “I will show my greatness and my holiness and make myself known in the eyes of many nations” (Ezekiel 38:23).",
+  "m": [
+   "gog and magog",
+   "gog",
+   "magog",
+   "land of magog"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Preterition (and reprobation)",
+  "a": "preterition",
+  "w": "Latin praeteritio: a passing by, from praeterire, to go past. Reprobation (Latin reprobare, to reject): God’s decree concerning the non-elect, both his passing them by and his appointing them to condemnation for their sin. Infralapsarian and supralapsarian (Latin lapsus, fall; infra, below or after; supra, above or before)",
+  "g": "Preterition is God’s passing by of those he has not chosen. If God chose some to eternal life, as Scripture teaches, then he did not choose others, and Reformed theology speaks of that carefully. The Westminster Confession says: “The rest of mankind God was pleased, according to the unsearchable counsel of his own will, whereby he extendeth or withholdeth mercy as he pleaseth, for the glory of his sovereign power over his creatures, to pass by; and to ordain them to dishonour and wrath for their sin, to the praise of his glorious justice” (3.7). There are two distinct parts in that sentence. The first is preterition: God passes some by, withholding the saving mercy he was under no obligation to give anyone. The second is condemnation: he appoints them to wrath, but “for their sin”. The first is an act of sovereign freedom; the second is an act of justice. God does not condemn anyone for not being elect, only for the sin that is truly theirs. Taken together, the two are often called reprobation.",
+  "m": [
+   "preterition",
+   "reprobation",
+   "the reprobate"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Amyraldianism",
+  "a": "amyraldianism",
+  "w": "From Moïse Amyraut (Latin Moses Amyraldus, 1596–1664). Hypothetical universalism: the view that Christ died for all people on condition that they believe, while God elects some and gives them faith; sometimes called four-point Calvinism",
+  "g": "Moïse Amyraut was a French Reformed pastor and professor at the Protestant Academy of Saumur, on the Loire. He had studied under the Scottish theologian John Cameron, and in 1634 he published a short treatise on predestination that set out the view now named after him. The Synod of Dort (1618–1619) had recently answered the Remonstrants, the followers of Arminius, by affirming that Christ died to save the elect effectually. Amyraut wanted to present Reformed teaching in a way that sounded less harsh to French Catholics, and believed he was returning to Calvin’s own way of speaking. His views caused a long controversy. When charged with error at the national Synod of Alençon in 1637, he was cleared, with a warning about his language. In Switzerland the Helvetic Consensus Formula (1675), drawn up by Johann Heinrich Heidegger with Francis Turretin, was written partly against the teaching of Saumur.",
+  "m": [
+   "amyraldians",
+   "amyraut"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Limbo of the fathers (and the descent into hell)",
+  "a": "limbo-of-the-fathers",
+  "w": "Latin limbus patrum: the border (or edge) of the fathers, the place where the Old Testament righteous were held to have waited; descendit ad inferos: he descended to the lower regions, the Apostles’ Creed’s “he descended into hell”; Greek hadēs, Hebrew šəʾôl: the realm of the dead",
+  "g": "Many church fathers, and later Roman Catholic teaching, held that the Old Testament saints did not go to heaven when they died. They had trusted God’s promise and were forgiven, but heaven was not yet opened, because Christ had not yet made atonement. So they waited in a place of rest at the edge of the underworld, without torment but without the vision of God, which medieval theologians called the limbo of the fathers. At his death, it was taught, Christ descended there and led them out to heaven, an event the Middle Ages called the harrowing of hell. The Catechism says that Christ went down into the realm of the dead not to deliver the damned but “to free the just who had gone before him” (Catechism 633). The texts offered are the parable of the rich man and Lazarus, where the poor man is “carried by the angels to Abraham’s side” (Luke 16:22), Christ who “led a host of captives” and “descended into the lower regions” (Ephesians 4:8–9), Christ who “proclaimed to the spirits in prison” (1 Peter 3:19), and the statement that the Old Testament saints did not receive what was promised, “that apart from us they should not be made perfect” (Hebrews 11:40). This limbo should not be confused with the limbo of unbaptised infants, a later speculation which the Catholic Church never defined and now treats with great reserve.",
+  "m": [
+   "limbo of the fathers",
+   "descended into hell",
+   "spirits in prison"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Household codes",
+  "a": "household-codes",
+  "w": "German Haustafeln, tables of household duties, from Luther’s “Table of Duties” in his Small Catechism; Greek oikonomia: household management; hypotassō: to submit, to take one’s ordered place",
+  "g": "The household codes are passages in the New Testament letters that set out the duties of the members of a household to one another: wives and husbands, children and fathers, slaves and masters. The fullest are Ephesians 5:21–6:9 and Colossians 3:18–4:1. First Peter 2:13–3:7 adds the duty of citizens to rulers and speaks to slaves, wives and husbands; Titus 2 and 1 Timothy contain similar instructions. In the ancient world a household was the basic unit of society and of the economy: a family, its slaves, its land and its trade, under the authority of the head of the house. So the codes are not about private life only; they are about how Christians lived in the main institution of their world.",
+  "m": [
+   "household code",
+   "household codes"
   ],
   "r": 1
  }
