@@ -39,7 +39,10 @@ Batch 1 written and published 5 December 2026 (ten entries): Heart, Rest, Wisdom
 Soul, Bride of Christ, Pride. The working files (entry text, the script that checks
 every quotation against the app's ESV text, and the script that inserts entries)
 were in the session scratchpad under dict/; rebuild them if they are gone.
-Still to write: everything below that is not in that list.
+Batch 2 written and published 8 December 2026 (ten entries): New Covenant, The Fall,
+Unbelief, Persecution, Fasting, Lament, Oaths and Vows, Envy, Vengeance, Jealousy of God.
+Word of God was left out: the existing Scripture entry covers it.
+Still to write: everything below that is not in those lists.
 
 Doctrine:
 - Righteousness (2250), Justice of God (1813)
