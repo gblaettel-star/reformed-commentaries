@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4518"></script>
+<script src="display.js?v=4519"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -754,7 +754,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4518"></script>
+<script src="scripture-links.js?v=4519"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -3173,6 +3173,39 @@ var GLOSS = null, GL_RX = null, GL_BY = {}, GL_FOUND = [], GL_MAX = 12;
    has its own entry ("atonement" in "Day of Atonement"), the whole name is
    linked to that entry instead. These are the only such names at present. */
 var GL_LONG = {
+  'assyria': 'bible-world.html#term-assyria',
+  'assyrian empire': 'bible-world.html#term-assyria',
+  'assyrians': 'bible-world.html#term-assyria',
+  'nineveh': 'bible-world.html#term-assyria',
+  'tiglath-pileser': 'bible-world.html#term-assyria',
+  'babylonian empire': 'bible-world.html#term-babylonian-empire',
+  'neo-babylonian empire': 'bible-world.html#term-babylonian-empire',
+  'neo-babylonian': 'bible-world.html#term-babylonian-empire',
+  'chaldeans': 'bible-world.html#term-babylonian-empire',
+  'marduk': 'bible-world.html#term-babylonian-empire',
+  'moabite stone': 'bible-world.html#term-moabite-stone',
+  'mesha inscription': 'bible-world.html#term-moabite-stone',
+  'black obelisk': 'bible-world.html#term-black-obelisk',
+  'qarqar': 'bible-world.html#term-black-obelisk',
+  'battle of qarqar': 'bible-world.html#term-black-obelisk',
+  'kurkh monolith': 'bible-world.html#term-black-obelisk',
+  'tel dan': 'bible-world.html#term-tel-dan-stele',
+  'tel dan stele': 'bible-world.html#term-tel-dan-stele',
+  'tel dan inscription': 'bible-world.html#term-tel-dan-stele',
+  'house of david inscription': 'bible-world.html#term-tel-dan-stele',
+  'sennacherib’s prism': 'bible-world.html#term-sennacherib-prism',
+  'taylor prism': 'bible-world.html#term-sennacherib-prism',
+  'lachish reliefs': 'bible-world.html#term-sennacherib-prism',
+  'siloam inscription': 'bible-world.html#term-siloam-tunnel',
+  'hezekiah’s tunnel': 'bible-world.html#term-siloam-tunnel',
+  'siloam tunnel': 'bible-world.html#term-siloam-tunnel',
+  'lachish letters': 'bible-world.html#term-lachish-letters',
+  'lachish ostraca': 'bible-world.html#term-lachish-letters',
+  'cyrus cylinder': 'bible-world.html#term-cyrus-cylinder',
+  'thiele': 'bible-world.html#term-dating-the-kings',
+  'edwin thiele': 'bible-world.html#term-dating-the-kings',
+  'co-regencies': 'bible-world.html#term-dating-the-kings',
+  'eponym lists': 'bible-world.html#term-dating-the-kings',
   'mount gerizim': 'bible-world.html#term-samaritans',
   'samaritan temple': 'bible-world.html#term-samaritans',
   'the nave': 'bible-world.html#term-holy-place-and-most-holy-place',
@@ -3242,7 +3275,7 @@ var GL_LONG = {
   'arameans': 'bible-world.html#term-neighbouring-nations',
   'chemosh': 'bible-world.html#term-neighbouring-nations',
   'milcom': 'bible-world.html#term-neighbouring-nations',
-  'mesha stele': 'bible-world.html#term-neighbouring-nations',
+  'mesha stele': 'bible-world.html#term-moabite-stone',
   'household gods': 'bible-world.html#term-household-gods',
   'teraphim': 'bible-world.html#term-household-gods',
   'nuzi': 'bible-world.html#term-household-gods',
@@ -3254,10 +3287,10 @@ var GL_LONG = {
   'cities of refuge': 'bible-world.html#term-cities-of-refuge',
   'avenger of blood': 'bible-world.html#term-cities-of-refuge',
   'horns of the altar': 'bible-world.html#term-cities-of-refuge',
-  'accession year': 'bible-world.html#term-regnal-years',
-  'accession-year': 'bible-world.html#term-regnal-years',
-  'co-regency': 'bible-world.html#term-regnal-years',
-  'coregency': 'bible-world.html#term-regnal-years',
+  'accession year': 'bible-world.html#term-dating-the-kings',
+  'accession-year': 'bible-world.html#term-dating-the-kings',
+  'co-regency': 'bible-world.html#term-dating-the-kings',
+  'coregency': 'bible-world.html#term-dating-the-kings',
   'regnal years': 'bible-world.html#term-regnal-years',
   'apostles’ creed': 'creeds.html#creed-Apostles__Creed',
   'tent of meeting': 'bible-world.html#term-tabernacle',
@@ -3375,7 +3408,7 @@ var GL_LONG = {
   'herem': 'bible-world.html#term-holy-war'
 };
 /* Broad words from Bible's World: linked once per note, not every time. */
-var GL_ONCE = {'mount gerizim':1, 'samaritan temple':1, 'the nave':1, 'drink offering':1, 'drink offerings':1, 'ashtoreth':1, 'astarte':1, 'dagon':1, 'canaanites':1, 'amorites':1, 'hittites':1, 'jebusites':1, 'perizzites':1, 'hivites':1, 'girgashites':1, 'sons of heth':1, 'seven nations':1, 'baal':1, 'baals':1, 'baal of peor':1, 'baal-peor':1, 'asherah':1, 'asherim':1, 'asherah poles':1, 'asherah pole':1, 'ashtaroth':1, 'ugarit':1, 'high places':1, 'high place':1, 'molech':1, 'topheth':1, 'valley of hinnom':1, 'valley of the son of hinnom':1, 'child sacrifice':1, 'suzerain treaty':1, 'suzerain-vassal treaty':1, 'vassal treaty':1, 'hittite treaties':1, 'treaty form':1, 'philistines':1, 'philistine':1, 'sea peoples':1, 'cherubim':1, 'cherub':1, 'the arabah':1, 'the negeb':1, 'the shephelah':1, 'shephelah':1, 'transjordan':1, 'chinnereth':1, 'salt sea':1, 'sea of the arabah':1, 'masoretic text':1, 'masoretes':1, 'standard hebrew text':1, 'samaritan pentateuch':1, 'leningrad codex':1, 'aleppo codex':1, 'casting lots':1, 'cast lots':1, 'casting of lots':1, 'moabites':1, 'ammonites':1, 'edomites':1, 'amalekites':1, 'midianites':1, 'arameans':1, 'chemosh':1, 'milcom':1, 'mesha stele':1, 'household gods':1, 'teraphim':1, 'nuzi':1, 'terebinth':1, 'terebinths':1, 'oaks of mamre':1, 'oak of moreh':1, 'city of refuge':1, 'cities of refuge':1, 'avenger of blood':1, 'horns of the altar':1, 'accession year':1, 'accession-year':1, 'co-regency':1, 'coregency':1, 'regnal years':1, 'apostles’ creed':1, 'tent of meeting':1, 'levitical town':1, 'levitical towns':1, 'levitical cities':1, 'kohathites':1, 'gershonites':1, 'merarites':1, 'greek translation':1, 'ancient greek translation':1, 'greek version':1, 'westminster confession of faith':1, 'westminster confession':1, 'westminster shorter catechism':1, 'shorter catechism':1, '1689 baptist confession':1, '1689 confession':1, 'london baptist confession':1, 'second london baptist confession':1, 'second london confession':1, 'baptist confession of 1689':1, 'heidelberg catechism':1, 'second helvetic confession':1, 'baptist catechism':1, 'belgic confession':1, 'canons of dort':1, 'nicene creed':1, 'athanasian creed':1, 'chalcedonian definition':1, 'augsburg confession':1, 'synod of dort':1, 'council of nicaea':1, 'council of nicea':1, 'council of chalcedon':1, 'council of trent':1, 'council of orange':1, 'westminster assembly':1, 'fourth lateran council':1, 'calvin’s institutes':1, "calvin's institutes":1, 'institutes of the christian religion':1, 'septuagint':1, 'greek old testament':1, 'qumran':1, 'some manuscripts':1, 'the exodus':1, 'the exile':1, 'babylonian exile':1, 'into exile':1, 'the wilderness':1, 'wilderness wanderings':1, 'zion':1, 'mount zion':1, 'promised land':1, 'land of canaan':1, 'burnt offering':1, 'burnt offerings':1, 'grain offering':1, 'peace offering':1, 'peace offerings':1, 'fellowship offering':1, 'sin offering':1, 'guilt offering':1, 'tithe':1, 'tithes':1, 'tithing':1, 'clean and unclean':1, 'ceremonially unclean':1, 'ritually unclean':1, 'unclean':1, 'leprosy':1, 'leper':1, 'lepers':1, 'leprous':1, 'nazirite':1, 'nazirites':1, 'pillar of cloud':1, 'pillar of fire':1, 'glory cloud':1, 'shekinah':1, 'holy war':1, 'devoted to destruction':1, 'herem':1};
+var GL_ONCE = {'assyria':1, 'assyrian empire':1, 'assyrians':1, 'nineveh':1, 'tiglath-pileser':1, 'babylonian empire':1, 'neo-babylonian empire':1, 'neo-babylonian':1, 'chaldeans':1, 'marduk':1, 'moabite stone':1, 'mesha inscription':1, 'black obelisk':1, 'qarqar':1, 'battle of qarqar':1, 'kurkh monolith':1, 'tel dan':1, 'tel dan stele':1, 'tel dan inscription':1, 'house of david inscription':1, 'sennacherib’s prism':1, 'taylor prism':1, 'lachish reliefs':1, 'siloam inscription':1, 'hezekiah’s tunnel':1, 'siloam tunnel':1, 'lachish letters':1, 'lachish ostraca':1, 'cyrus cylinder':1, 'thiele':1, 'edwin thiele':1, 'co-regencies':1, 'eponym lists':1, 'mount gerizim':1, 'samaritan temple':1, 'the nave':1, 'drink offering':1, 'drink offerings':1, 'ashtoreth':1, 'astarte':1, 'dagon':1, 'canaanites':1, 'amorites':1, 'hittites':1, 'jebusites':1, 'perizzites':1, 'hivites':1, 'girgashites':1, 'sons of heth':1, 'seven nations':1, 'baal':1, 'baals':1, 'baal of peor':1, 'baal-peor':1, 'asherah':1, 'asherim':1, 'asherah poles':1, 'asherah pole':1, 'ashtaroth':1, 'ugarit':1, 'high places':1, 'high place':1, 'molech':1, 'topheth':1, 'valley of hinnom':1, 'valley of the son of hinnom':1, 'child sacrifice':1, 'suzerain treaty':1, 'suzerain-vassal treaty':1, 'vassal treaty':1, 'hittite treaties':1, 'treaty form':1, 'philistines':1, 'philistine':1, 'sea peoples':1, 'cherubim':1, 'cherub':1, 'the arabah':1, 'the negeb':1, 'the shephelah':1, 'shephelah':1, 'transjordan':1, 'chinnereth':1, 'salt sea':1, 'sea of the arabah':1, 'masoretic text':1, 'masoretes':1, 'standard hebrew text':1, 'samaritan pentateuch':1, 'leningrad codex':1, 'aleppo codex':1, 'casting lots':1, 'cast lots':1, 'casting of lots':1, 'moabites':1, 'ammonites':1, 'edomites':1, 'amalekites':1, 'midianites':1, 'arameans':1, 'chemosh':1, 'milcom':1, 'mesha stele':1, 'household gods':1, 'teraphim':1, 'nuzi':1, 'terebinth':1, 'terebinths':1, 'oaks of mamre':1, 'oak of moreh':1, 'city of refuge':1, 'cities of refuge':1, 'avenger of blood':1, 'horns of the altar':1, 'accession year':1, 'accession-year':1, 'co-regency':1, 'coregency':1, 'regnal years':1, 'apostles’ creed':1, 'tent of meeting':1, 'levitical town':1, 'levitical towns':1, 'levitical cities':1, 'kohathites':1, 'gershonites':1, 'merarites':1, 'greek translation':1, 'ancient greek translation':1, 'greek version':1, 'westminster confession of faith':1, 'westminster confession':1, 'westminster shorter catechism':1, 'shorter catechism':1, '1689 baptist confession':1, '1689 confession':1, 'london baptist confession':1, 'second london baptist confession':1, 'second london confession':1, 'baptist confession of 1689':1, 'heidelberg catechism':1, 'second helvetic confession':1, 'baptist catechism':1, 'belgic confession':1, 'canons of dort':1, 'nicene creed':1, 'athanasian creed':1, 'chalcedonian definition':1, 'augsburg confession':1, 'synod of dort':1, 'council of nicaea':1, 'council of nicea':1, 'council of chalcedon':1, 'council of trent':1, 'council of orange':1, 'westminster assembly':1, 'fourth lateran council':1, 'calvin’s institutes':1, "calvin's institutes":1, 'institutes of the christian religion':1, 'septuagint':1, 'greek old testament':1, 'qumran':1, 'some manuscripts':1, 'the exodus':1, 'the exile':1, 'babylonian exile':1, 'into exile':1, 'the wilderness':1, 'wilderness wanderings':1, 'zion':1, 'mount zion':1, 'promised land':1, 'land of canaan':1, 'burnt offering':1, 'burnt offerings':1, 'grain offering':1, 'peace offering':1, 'peace offerings':1, 'fellowship offering':1, 'sin offering':1, 'guilt offering':1, 'tithe':1, 'tithes':1, 'tithing':1, 'clean and unclean':1, 'ceremonially unclean':1, 'ritually unclean':1, 'unclean':1, 'leprosy':1, 'leper':1, 'lepers':1, 'leprous':1, 'nazirite':1, 'nazirites':1, 'pillar of cloud':1, 'pillar of fire':1, 'glory cloud':1, 'shekinah':1, 'holy war':1, 'devoted to destruction':1, 'herem':1};
 fetch('data/glossary.json').then(function(r){ return r.json(); }).then(function(j){
   GLOSS = j;
   var pats = [];
