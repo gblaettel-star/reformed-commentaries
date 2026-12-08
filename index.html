@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4521"></script>
+<script src="display.js?v=4522"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -754,7 +754,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4521"></script>
+<script src="scripture-links.js?v=4522"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -3173,6 +3173,80 @@ var GLOSS = null, GL_RX = null, GL_BY = {}, GL_FOUND = [], GL_MAX = 12;
    has its own entry ("atonement" in "Day of Atonement"), the whole name is
    linked to that entry instead. These are the only such names at present. */
 var GL_LONG = {
+  'arius': 'heresies.html#heresy-Arianism',
+  'arianism': 'heresies.html#heresy-Arianism',
+  'arians': 'heresies.html#heresy-Arianism',
+  'pelagius': 'heresies.html#heresy-Pelagianism',
+  'pelagianism': 'heresies.html#heresy-Pelagianism',
+  'pelagian': 'heresies.html#heresy-Pelagianism',
+  'semi-pelagianism': 'heresies.html#heresy-Semi_Pelagianism',
+  'semi-pelagian': 'heresies.html#heresy-Semi_Pelagianism',
+  'marcion': 'heresies.html#heresy-Marcionism',
+  'marcionism': 'heresies.html#heresy-Marcionism',
+  'gnosticism': 'heresies.html#heresy-Gnosticism',
+  'gnostics': 'heresies.html#heresy-Gnosticism',
+  'gnostic': 'heresies.html#heresy-Gnosticism',
+  'docetism': 'heresies.html#heresy-Docetism',
+  'docetists': 'heresies.html#heresy-Docetism',
+  'modalism': 'heresies.html#heresy-Modalism',
+  'sabellius': 'heresies.html#heresy-Modalism',
+  'sabellianism': 'heresies.html#heresy-Modalism',
+  'nestorius': 'heresies.html#heresy-Nestorianism',
+  'nestorianism': 'heresies.html#heresy-Nestorianism',
+  'donatists': 'heresies.html#heresy-Donatism',
+  'donatism': 'heresies.html#heresy-Donatism',
+  'montanists': 'heresies.html#heresy-Montanism',
+  'montanism': 'heresies.html#heresy-Montanism',
+  'hyper-calvinism': 'heresies.html#heresy-Hyper_Calvinism',
+  'hyper-calvinist': 'heresies.html#heresy-Hyper_Calvinism',
+  'universalism': 'heresies.html#heresy-Universalism',
+  'prosperity gospel': 'heresies.html#heresy-Health_and_Wealth_Gospel',
+  'health and wealth': 'heresies.html#heresy-Health_and_Wealth_Gospel',
+  'socinians': 'heresies.html#heresy-Socinianism',
+  'socinianism': 'heresies.html#heresy-Socinianism',
+  'adoptionism': 'heresies.html#heresy-Adoptionism',
+  'apollinarianism': 'heresies.html#heresy-Apollinarianism',
+  'monophysitism': 'heresies.html#heresy-Monophysitism',
+  'apollinarius': 'heresies.html#heresy-Apollinarianism',
+  'origen': 'philosophers.html#phil-Origen_of_Alexandria',
+  'justin martyr': 'philosophers.html#phil-Justin_Martyr',
+  'thomas aquinas': 'philosophers.html#phil-Aquinas__Thomas',
+  'aquinas': 'philosophers.html#phil-Aquinas__Thomas',
+  'athanasius': 'figures.html#athanasius',
+  'augustine': 'figures.html#augustine',
+  'martin luther': 'figures.html#luther',
+  'luther': 'figures.html#luther',
+  'john calvin': 'figures.html#calvin',
+  'john owen': 'figures.html#owen',
+  'jonathan edwards': 'figures.html#edwards',
+  'spurgeon': 'figures.html#spurgeon',
+  'lloyd-jones': 'figures.html#lloyd-jones',
+  'j. i. packer': 'figures.html#packer',
+  'timothy keller': 'figures.html#keller',
+  'anselm': 'figures.html#anselm',
+  'tyndale': 'figures.html#tyndale',
+  'john knox': 'figures.html#knox',
+  'bunyan': 'figures.html#bunyan',
+  'whitefield': 'figures.html#whitefield',
+  'warfield': 'figures.html#warfield',
+  'machen': 'figures.html#machen',
+  'schaeffer': 'figures.html#schaeffer',
+  'cranmer': 'figures.html#cranmer',
+  'richard baxter': 'figures.html#baxter',
+  'bonhoeffer': 'figures.html#bonhoeffer',
+  'sproul': 'figures.html#sproul',
+  'zwingli': 'figures.html#zwingli',
+  'thomas watson': 'figures.html#watson',
+  'george müller': 'figures.html#muller',
+  'charles hodge': 'figures.html#hodge',
+  'hodge': 'figures.html#hodge',
+  'sinclair ferguson': 'figures.html#ferguson',
+  'william perkins': 'figures.html#perkins',
+  'thomas goodwin': 'figures.html#goodwin',
+  'samuel rutherford': 'figures.html#rutherford',
+  'hudson taylor': 'figures.html#taylor',
+  'd. l. moody': 'figures.html#moody',
+  'high priest joshua': 'bible-people.html#term-joshua-the-high-priest',
   'eleazar the priest': 'bible-people.html#term-eleazar',
   'eleazar son of aaron': 'bible-people.html#term-eleazar',
   'eleazar the son of aaron': 'bible-people.html#term-eleazar',
@@ -3436,7 +3510,7 @@ var GL_LONG = {
   'herem': 'bible-world.html#term-holy-war'
 };
 /* Broad words from Bible's World: linked once per note, not every time. */
-var GL_ONCE = {'eleazar the priest':1, 'eleazar son of aaron':1, 'eleazar the son of aaron':1, 'eleazar the high priest':1, 'laban':1, 'balak':1, 'sihon':1, 'og king of bashan':1, 'og the king of bashan':1, 'og, king of bashan':1, 'og of bashan':1, 'zadok the priest':1, 'zadok son of ahitub':1, 'zadok the son of ahitub':1, 'sons of zadok':1, 'house of zadok':1, 'abiathar':1, 'abishai':1, 'gehazi':1, 'athaliah':1, 'ben-hadad':1, 'omri':1, 'baasha':1, 'ahimaaz son of zadok':1, 'ahimaaz the son of zadok':1, 'jonathan son of abiathar':1, 'jonathan the son of abiathar':1, 'agag':1, 'assyria':1, 'assyrian empire':1, 'assyrians':1, 'nineveh':1, 'tiglath-pileser':1, 'babylonian empire':1, 'neo-babylonian empire':1, 'neo-babylonian':1, 'chaldeans':1, 'marduk':1, 'moabite stone':1, 'mesha inscription':1, 'black obelisk':1, 'qarqar':1, 'battle of qarqar':1, 'kurkh monolith':1, 'tel dan':1, 'tel dan stele':1, 'tel dan inscription':1, 'house of david inscription':1, 'sennacherib’s prism':1, 'taylor prism':1, 'lachish reliefs':1, 'siloam inscription':1, 'hezekiah’s tunnel':1, 'siloam tunnel':1, 'lachish letters':1, 'lachish ostraca':1, 'cyrus cylinder':1, 'thiele':1, 'edwin thiele':1, 'co-regencies':1, 'eponym lists':1, 'mount gerizim':1, 'samaritan temple':1, 'the nave':1, 'drink offering':1, 'drink offerings':1, 'ashtoreth':1, 'astarte':1, 'dagon':1, 'canaanites':1, 'amorites':1, 'hittites':1, 'jebusites':1, 'perizzites':1, 'hivites':1, 'girgashites':1, 'sons of heth':1, 'seven nations':1, 'baal':1, 'baals':1, 'baal of peor':1, 'baal-peor':1, 'asherah':1, 'asherim':1, 'asherah poles':1, 'asherah pole':1, 'ashtaroth':1, 'ugarit':1, 'high places':1, 'high place':1, 'molech':1, 'topheth':1, 'valley of hinnom':1, 'valley of the son of hinnom':1, 'child sacrifice':1, 'suzerain treaty':1, 'suzerain-vassal treaty':1, 'vassal treaty':1, 'hittite treaties':1, 'treaty form':1, 'philistines':1, 'philistine':1, 'sea peoples':1, 'cherubim':1, 'cherub':1, 'the arabah':1, 'the negeb':1, 'the shephelah':1, 'shephelah':1, 'transjordan':1, 'chinnereth':1, 'salt sea':1, 'sea of the arabah':1, 'masoretic text':1, 'masoretes':1, 'standard hebrew text':1, 'samaritan pentateuch':1, 'leningrad codex':1, 'aleppo codex':1, 'casting lots':1, 'cast lots':1, 'casting of lots':1, 'moabites':1, 'ammonites':1, 'edomites':1, 'amalekites':1, 'midianites':1, 'arameans':1, 'chemosh':1, 'milcom':1, 'mesha stele':1, 'household gods':1, 'teraphim':1, 'nuzi':1, 'terebinth':1, 'terebinths':1, 'oaks of mamre':1, 'oak of moreh':1, 'city of refuge':1, 'cities of refuge':1, 'avenger of blood':1, 'horns of the altar':1, 'accession year':1, 'accession-year':1, 'co-regency':1, 'coregency':1, 'regnal years':1, 'apostles’ creed':1, 'tent of meeting':1, 'levitical town':1, 'levitical towns':1, 'levitical cities':1, 'kohathites':1, 'gershonites':1, 'merarites':1, 'greek translation':1, 'ancient greek translation':1, 'greek version':1, 'westminster confession of faith':1, 'westminster confession':1, 'westminster shorter catechism':1, 'shorter catechism':1, '1689 baptist confession':1, '1689 confession':1, 'london baptist confession':1, 'second london baptist confession':1, 'second london confession':1, 'baptist confession of 1689':1, 'heidelberg catechism':1, 'second helvetic confession':1, 'baptist catechism':1, 'belgic confession':1, 'canons of dort':1, 'nicene creed':1, 'athanasian creed':1, 'chalcedonian definition':1, 'augsburg confession':1, 'synod of dort':1, 'council of nicaea':1, 'council of nicea':1, 'council of chalcedon':1, 'council of trent':1, 'council of orange':1, 'westminster assembly':1, 'fourth lateran council':1, 'calvin’s institutes':1, "calvin's institutes":1, 'institutes of the christian religion':1, 'septuagint':1, 'greek old testament':1, 'qumran':1, 'some manuscripts':1, 'the exodus':1, 'the exile':1, 'babylonian exile':1, 'into exile':1, 'the wilderness':1, 'wilderness wanderings':1, 'zion':1, 'mount zion':1, 'promised land':1, 'land of canaan':1, 'burnt offering':1, 'burnt offerings':1, 'grain offering':1, 'peace offering':1, 'peace offerings':1, 'fellowship offering':1, 'sin offering':1, 'guilt offering':1, 'tithe':1, 'tithes':1, 'tithing':1, 'clean and unclean':1, 'ceremonially unclean':1, 'ritually unclean':1, 'unclean':1, 'leprosy':1, 'leper':1, 'lepers':1, 'leprous':1, 'nazirite':1, 'nazirites':1, 'pillar of cloud':1, 'pillar of fire':1, 'glory cloud':1, 'shekinah':1, 'holy war':1, 'devoted to destruction':1, 'herem':1};
+var GL_ONCE = {'arius':1, 'arianism':1, 'arians':1, 'pelagius':1, 'pelagianism':1, 'pelagian':1, 'semi-pelagianism':1, 'semi-pelagian':1, 'marcion':1, 'marcionism':1, 'gnosticism':1, 'gnostics':1, 'gnostic':1, 'docetism':1, 'docetists':1, 'modalism':1, 'sabellius':1, 'sabellianism':1, 'nestorius':1, 'nestorianism':1, 'donatists':1, 'donatism':1, 'montanists':1, 'montanism':1, 'hyper-calvinism':1, 'hyper-calvinist':1, 'universalism':1, 'prosperity gospel':1, 'health and wealth':1, 'socinians':1, 'socinianism':1, 'adoptionism':1, 'apollinarianism':1, 'monophysitism':1, 'apollinarius':1, 'origen':1, 'justin martyr':1, 'thomas aquinas':1, 'aquinas':1, 'athanasius':1, 'augustine':1, 'martin luther':1, 'luther':1, 'john calvin':1, 'john owen':1, 'jonathan edwards':1, 'spurgeon':1, 'lloyd-jones':1, 'j. i. packer':1, 'timothy keller':1, 'anselm':1, 'tyndale':1, 'john knox':1, 'bunyan':1, 'whitefield':1, 'warfield':1, 'machen':1, 'schaeffer':1, 'cranmer':1, 'richard baxter':1, 'bonhoeffer':1, 'sproul':1, 'zwingli':1, 'thomas watson':1, 'george müller':1, 'charles hodge':1, 'hodge':1, 'sinclair ferguson':1, 'william perkins':1, 'thomas goodwin':1, 'samuel rutherford':1, 'hudson taylor':1, 'd. l. moody':1, 'high priest joshua':1, 'eleazar the priest':1, 'eleazar son of aaron':1, 'eleazar the son of aaron':1, 'eleazar the high priest':1, 'laban':1, 'balak':1, 'sihon':1, 'og king of bashan':1, 'og the king of bashan':1, 'og, king of bashan':1, 'og of bashan':1, 'zadok the priest':1, 'zadok son of ahitub':1, 'zadok the son of ahitub':1, 'sons of zadok':1, 'house of zadok':1, 'abiathar':1, 'abishai':1, 'gehazi':1, 'athaliah':1, 'ben-hadad':1, 'omri':1, 'baasha':1, 'ahimaaz son of zadok':1, 'ahimaaz the son of zadok':1, 'jonathan son of abiathar':1, 'jonathan the son of abiathar':1, 'agag':1, 'assyria':1, 'assyrian empire':1, 'assyrians':1, 'nineveh':1, 'tiglath-pileser':1, 'babylonian empire':1, 'neo-babylonian empire':1, 'neo-babylonian':1, 'chaldeans':1, 'marduk':1, 'moabite stone':1, 'mesha inscription':1, 'black obelisk':1, 'qarqar':1, 'battle of qarqar':1, 'kurkh monolith':1, 'tel dan':1, 'tel dan stele':1, 'tel dan inscription':1, 'house of david inscription':1, 'sennacherib’s prism':1, 'taylor prism':1, 'lachish reliefs':1, 'siloam inscription':1, 'hezekiah’s tunnel':1, 'siloam tunnel':1, 'lachish letters':1, 'lachish ostraca':1, 'cyrus cylinder':1, 'thiele':1, 'edwin thiele':1, 'co-regencies':1, 'eponym lists':1, 'mount gerizim':1, 'samaritan temple':1, 'the nave':1, 'drink offering':1, 'drink offerings':1, 'ashtoreth':1, 'astarte':1, 'dagon':1, 'canaanites':1, 'amorites':1, 'hittites':1, 'jebusites':1, 'perizzites':1, 'hivites':1, 'girgashites':1, 'sons of heth':1, 'seven nations':1, 'baal':1, 'baals':1, 'baal of peor':1, 'baal-peor':1, 'asherah':1, 'asherim':1, 'asherah poles':1, 'asherah pole':1, 'ashtaroth':1, 'ugarit':1, 'high places':1, 'high place':1, 'molech':1, 'topheth':1, 'valley of hinnom':1, 'valley of the son of hinnom':1, 'child sacrifice':1, 'suzerain treaty':1, 'suzerain-vassal treaty':1, 'vassal treaty':1, 'hittite treaties':1, 'treaty form':1, 'philistines':1, 'philistine':1, 'sea peoples':1, 'cherubim':1, 'cherub':1, 'the arabah':1, 'the negeb':1, 'the shephelah':1, 'shephelah':1, 'transjordan':1, 'chinnereth':1, 'salt sea':1, 'sea of the arabah':1, 'masoretic text':1, 'masoretes':1, 'standard hebrew text':1, 'samaritan pentateuch':1, 'leningrad codex':1, 'aleppo codex':1, 'casting lots':1, 'cast lots':1, 'casting of lots':1, 'moabites':1, 'ammonites':1, 'edomites':1, 'amalekites':1, 'midianites':1, 'arameans':1, 'chemosh':1, 'milcom':1, 'mesha stele':1, 'household gods':1, 'teraphim':1, 'nuzi':1, 'terebinth':1, 'terebinths':1, 'oaks of mamre':1, 'oak of moreh':1, 'city of refuge':1, 'cities of refuge':1, 'avenger of blood':1, 'horns of the altar':1, 'accession year':1, 'accession-year':1, 'co-regency':1, 'coregency':1, 'regnal years':1, 'apostles’ creed':1, 'tent of meeting':1, 'levitical town':1, 'levitical towns':1, 'levitical cities':1, 'kohathites':1, 'gershonites':1, 'merarites':1, 'greek translation':1, 'ancient greek translation':1, 'greek version':1, 'westminster confession of faith':1, 'westminster confession':1, 'westminster shorter catechism':1, 'shorter catechism':1, '1689 baptist confession':1, '1689 confession':1, 'london baptist confession':1, 'second london baptist confession':1, 'second london confession':1, 'baptist confession of 1689':1, 'heidelberg catechism':1, 'second helvetic confession':1, 'baptist catechism':1, 'belgic confession':1, 'canons of dort':1, 'nicene creed':1, 'athanasian creed':1, 'chalcedonian definition':1, 'augsburg confession':1, 'synod of dort':1, 'council of nicaea':1, 'council of nicea':1, 'council of chalcedon':1, 'council of trent':1, 'council of orange':1, 'westminster assembly':1, 'fourth lateran council':1, 'calvin’s institutes':1, "calvin's institutes":1, 'institutes of the christian religion':1, 'septuagint':1, 'greek old testament':1, 'qumran':1, 'some manuscripts':1, 'the exodus':1, 'the exile':1, 'babylonian exile':1, 'into exile':1, 'the wilderness':1, 'wilderness wanderings':1, 'zion':1, 'mount zion':1, 'promised land':1, 'land of canaan':1, 'burnt offering':1, 'burnt offerings':1, 'grain offering':1, 'peace offering':1, 'peace offerings':1, 'fellowship offering':1, 'sin offering':1, 'guilt offering':1, 'tithe':1, 'tithes':1, 'tithing':1, 'clean and unclean':1, 'ceremonially unclean':1, 'ritually unclean':1, 'unclean':1, 'leprosy':1, 'leper':1, 'lepers':1, 'leprous':1, 'nazirite':1, 'nazirites':1, 'pillar of cloud':1, 'pillar of fire':1, 'glory cloud':1, 'shekinah':1, 'holy war':1, 'devoted to destruction':1, 'herem':1};
 fetch('data/glossary.json').then(function(r){ return r.json(); }).then(function(j){
   GLOSS = j;
   var pats = [];
