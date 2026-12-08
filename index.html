@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4512"></script>
+<script src="display.js?v=4513"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -754,7 +754,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4512"></script>
+<script src="scripture-links.js?v=4513"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -3173,6 +3173,47 @@ var GLOSS = null, GL_RX = null, GL_BY = {}, GL_FOUND = [], GL_MAX = 12;
    has its own entry ("atonement" in "Day of Atonement"), the whole name is
    linked to that entry instead. These are the only such names at present. */
 var GL_LONG = {
+  'apostles’ creed': 'creeds.html#creed-Apostles__Creed',
+  'tent of meeting': 'bible-world.html#term-tabernacle',
+  'levitical town': 'bible-world.html#term-priests-and-levites',
+  'levitical towns': 'bible-world.html#term-priests-and-levites',
+  'levitical cities': 'bible-world.html#term-priests-and-levites',
+  'kohathites': 'bible-world.html#term-priests-and-levites',
+  'gershonites': 'bible-world.html#term-priests-and-levites',
+  'merarites': 'bible-world.html#term-priests-and-levites',
+  'greek translation': 'bible-world.html#term-septuagint',
+  'ancient greek translation': 'bible-world.html#term-septuagint',
+  'greek version': 'bible-world.html#term-septuagint',
+  'westminster confession of faith': 'westminster.html',
+  'westminster confession': 'westminster.html',
+  'westminster shorter catechism': 'creeds.html#creed-Westminster_Shorter_Catechism',
+  'shorter catechism': 'creeds.html#creed-Westminster_Shorter_Catechism',
+  '1689 baptist confession': 'confession1689.html',
+  '1689 confession': 'confession1689.html',
+  'london baptist confession': 'confession1689.html',
+  'second london baptist confession': 'confession1689.html',
+  'second london confession': 'confession1689.html',
+  'baptist confession of 1689': 'confession1689.html',
+  'heidelberg catechism': 'heidelberg.html',
+  'second helvetic confession': 'helvetic.html',
+  'baptist catechism': 'baptist-catechism.html',
+  'belgic confession': 'creeds.html#creed-Belgic_Confession',
+  'canons of dort': 'creeds.html#creed-Canons_of_Dort',
+  'nicene creed': 'creeds.html#creed-Nicene_Creed',
+  'athanasian creed': 'creeds.html#creed-Athanasian_Creed',
+  'chalcedonian definition': 'creeds.html#creed-Chalcedonian_Definition',
+  'augsburg confession': 'creeds.html#creed-Augsburg_Confession',
+  'synod of dort': 'councils.html#council-Synod_of_Dort',
+  'council of nicaea': 'councils.html#council-Council_of_Nicaea_I',
+  'council of nicea': 'councils.html#council-Council_of_Nicaea_I',
+  'council of chalcedon': 'councils.html#council-Council_of_Chalcedon',
+  'council of trent': 'councils.html#council-Council_of_Trent',
+  'council of orange': 'councils.html#council-Council_of_Orange_II',
+  'westminster assembly': 'councils.html#council-Westminster_Assembly',
+  'fourth lateran council': 'councils.html#council-Fourth_Lateran_Council',
+  'calvin’s institutes': 'calvin.html',
+  "calvin's institutes": 'calvin.html',
+  'institutes of the christian religion': 'calvin.html',
   'septuagint': 'bible-world.html#term-septuagint',
   'greek old testament': 'bible-world.html#term-septuagint',
   'the lxx': 'bible-world.html#term-septuagint',
@@ -3248,7 +3289,7 @@ var GL_LONG = {
   'herem': 'bible-world.html#term-holy-war'
 };
 /* Broad words from Bible's World: linked once per note, not every time. */
-var GL_ONCE = {'septuagint':1, 'greek old testament':1, 'qumran':1, 'some manuscripts':1, 'the exodus':1, 'the exile':1, 'babylonian exile':1, 'into exile':1, 'the wilderness':1, 'wilderness wanderings':1, 'zion':1, 'mount zion':1, 'promised land':1, 'land of canaan':1, 'burnt offering':1, 'burnt offerings':1, 'grain offering':1, 'peace offering':1, 'peace offerings':1, 'fellowship offering':1, 'sin offering':1, 'guilt offering':1, 'tithe':1, 'tithes':1, 'tithing':1, 'clean and unclean':1, 'ceremonially unclean':1, 'ritually unclean':1, 'unclean':1, 'leprosy':1, 'leper':1, 'lepers':1, 'leprous':1, 'nazirite':1, 'nazirites':1, 'pillar of cloud':1, 'pillar of fire':1, 'glory cloud':1, 'shekinah':1, 'holy war':1, 'devoted to destruction':1, 'herem':1};
+var GL_ONCE = {'apostles’ creed':1, 'tent of meeting':1, 'levitical town':1, 'levitical towns':1, 'levitical cities':1, 'kohathites':1, 'gershonites':1, 'merarites':1, 'greek translation':1, 'ancient greek translation':1, 'greek version':1, 'westminster confession of faith':1, 'westminster confession':1, 'westminster shorter catechism':1, 'shorter catechism':1, '1689 baptist confession':1, '1689 confession':1, 'london baptist confession':1, 'second london baptist confession':1, 'second london confession':1, 'baptist confession of 1689':1, 'heidelberg catechism':1, 'second helvetic confession':1, 'baptist catechism':1, 'belgic confession':1, 'canons of dort':1, 'nicene creed':1, 'athanasian creed':1, 'chalcedonian definition':1, 'augsburg confession':1, 'synod of dort':1, 'council of nicaea':1, 'council of nicea':1, 'council of chalcedon':1, 'council of trent':1, 'council of orange':1, 'westminster assembly':1, 'fourth lateran council':1, 'calvin’s institutes':1, "calvin's institutes":1, 'institutes of the christian religion':1, 'septuagint':1, 'greek old testament':1, 'qumran':1, 'some manuscripts':1, 'the exodus':1, 'the exile':1, 'babylonian exile':1, 'into exile':1, 'the wilderness':1, 'wilderness wanderings':1, 'zion':1, 'mount zion':1, 'promised land':1, 'land of canaan':1, 'burnt offering':1, 'burnt offerings':1, 'grain offering':1, 'peace offering':1, 'peace offerings':1, 'fellowship offering':1, 'sin offering':1, 'guilt offering':1, 'tithe':1, 'tithes':1, 'tithing':1, 'clean and unclean':1, 'ceremonially unclean':1, 'ritually unclean':1, 'unclean':1, 'leprosy':1, 'leper':1, 'lepers':1, 'leprous':1, 'nazirite':1, 'nazirites':1, 'pillar of cloud':1, 'pillar of fire':1, 'glory cloud':1, 'shekinah':1, 'holy war':1, 'devoted to destruction':1, 'herem':1};
 fetch('data/glossary.json').then(function(r){ return r.json(); }).then(function(j){
   GLOSS = j;
   var pats = [];
