@@ -1381,7 +1381,8 @@
   "w": "thlipsis (Greek): pressure, affliction, the crushing weight of suffering; the normal condition of God’s people in this age",
   "g": "Tribulation is not exceptional for the Christian. It is expected. “In the world you will have tribulation,” Jesus says, and He says it as a statement of fact, not a warning that might not apply to you (John 16:33).",
   "m": [
-   "tribulation"
+   "tribulation",
+   "great tribulation"
   ],
   "r": 0.0275
  },
@@ -1628,7 +1629,13 @@
   "w": "harpazo (Greek): to be caught up, seized, taken suddenly; the gathering of believers at Christ’s return",
   "g": "The rapture is one of the most discussed and most misunderstood events in Christian eschatology. The word itself does not appear in most English Bibles. It comes from the Latin rapiemur (from rapio), the Latin Vulgate’s translation of the Greek harpazo in 1 Thessalonians 4:17: “we who are alive, who are left, will be caught up together with them in the clouds to meet the Lord in the air.”",
   "m": [
-   "rapture"
+   "rapture",
+   "secret rapture",
+   "pretribulation",
+   "pre-tribulation",
+   "posttribulation",
+   "post-tribulation",
+   "raptured"
   ],
   "r": 0.0092
  },
@@ -2643,7 +2650,20 @@
   "m": [
    "millennium",
    "millennial",
-   "thousand years"
+   "thousand years",
+   "premillennial",
+   "premillennialism",
+   "premillennialist",
+   "premillennialists",
+   "historic premillennialism",
+   "amillennial",
+   "amillennialism",
+   "amillennialist",
+   "amillennialists",
+   "postmillennial",
+   "postmillennialism",
+   "postmillennialist",
+   "postmillennialists"
   ],
   "r": 0.1136
  },
@@ -3497,5 +3517,38 @@
   ],
   "r": 1,
   "c": 1
+ },
+ {
+  "n": "Cut off (from his people)",
+  "a": "cut-off",
+  "w": "kārat (Hebrew): to cut, to cut off; in the law of Moses, the penalty “that person shall be cut off from his people” (in Jewish tradition, karet), laid on sins against God’s holiness and his covenant",
+  "g": "Again and again the law of Moses says that a person who commits a certain sin “shall be cut off from his people” (Leviticus 7:20). It means that God removes that person from the covenant people he lives among. The sins are those that struck at the heart of Israel’s life with God: eating holy food while unclean, eating fat or blood (Leviticus 7:20–27), refusing circumcision (Genesis 17:14), eating leaven at Passover (Exodus 12:15), working on the Sabbath (Exodus 31:14), ignoring the Day of Atonement (Leviticus 23:29), forbidden sexual unions (Leviticus 18:29), and above all sin “with a high hand”, open defiance of the LORD (Numbers 15:30). The Hebrew verb kārat simply means “to cut”, the same word used for “cutting” a covenant. The man who despised the covenant would himself be cut off from it.",
+  "m": [
+   "cut off from his people",
+   "cut off from among his people",
+   "cut off from among their people",
+   "cut off from her people",
+   "cut off from israel",
+   "cut off from the congregation of israel",
+   "cut off from my presence",
+   "utterly cut off",
+   "karet"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Dispensationalism",
+  "a": "dispensationalism",
+  "w": "oikonomia (Greek): household management, stewardship, an arrangement; rendered “dispensation” in older English Bibles (Ephesians 1:10; 3:2, KJV), and giving its name to a way of reading the whole Bible",
+  "g": "Dispensationalism is a way of reading the whole Bible that keeps God’s plan for Israel and his plan for the church distinct. It began with John Nelson Darby, a leader of the Plymouth Brethren, in the 1830s, and spread widely through the Scofield Reference Bible (1909) and schools such as Dallas Theological Seminary. It divides history into a series of eras, or “dispensations”, in each of which God deals with people in a particular way (Scofield counted seven, from innocence in Eden to the coming kingdom). Most dispensationalists expect Christ to come first unseen, to take the church out of the world (the “secret rapture”), then to deal again with Israel during a seven-year tribulation, and then to return visibly and reign from Jerusalem for a thousand years. It is a form of premillennialism (see millennium).",
+  "m": [
+   "dispensationalism",
+   "dispensational",
+   "dispensationalist",
+   "dispensationalists",
+   "dispensational premillennialism",
+   "progressive dispensationalism"
+  ],
+  "r": 1
  }
 ]

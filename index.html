@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4511"></script>
+<script src="display.js?v=4512"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -754,7 +754,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4511"></script>
+<script src="scripture-links.js?v=4512"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -3173,6 +3173,18 @@ var GLOSS = null, GL_RX = null, GL_BY = {}, GL_FOUND = [], GL_MAX = 12;
    has its own entry ("atonement" in "Day of Atonement"), the whole name is
    linked to that entry instead. These are the only such names at present. */
 var GL_LONG = {
+  'septuagint': 'bible-world.html#term-septuagint',
+  'greek old testament': 'bible-world.html#term-septuagint',
+  'the lxx': 'bible-world.html#term-septuagint',
+  'dead sea scrolls': 'bible-world.html#term-dead-sea-scrolls',
+  'qumran': 'bible-world.html#term-dead-sea-scrolls',
+  'great isaiah scroll': 'bible-world.html#term-dead-sea-scrolls',
+  'some manuscripts': 'bible-world.html#term-manuscripts-and-copying',
+  'textual variant': 'bible-world.html#term-manuscripts-and-copying',
+  'scribal error': 'bible-world.html#term-manuscripts-and-copying',
+  'imperial cult': 'bible-world.html#term-emperor-worship',
+  'emperor worship': 'bible-world.html#term-emperor-worship',
+  'worship of the emperor': 'bible-world.html#term-emperor-worship',
   'day of atonement': 'bible-world.html#term-day-of-atonement',
   "sabbath day's journey": 'bible-world.html#term-sabbath-days-journey',
   'sabbath year': 'bible-world.html#term-sabbath-year',
@@ -3236,7 +3248,7 @@ var GL_LONG = {
   'herem': 'bible-world.html#term-holy-war'
 };
 /* Broad words from Bible's World: linked once per note, not every time. */
-var GL_ONCE = {'the exodus':1, 'the exile':1, 'babylonian exile':1, 'into exile':1, 'the wilderness':1, 'wilderness wanderings':1, 'zion':1, 'mount zion':1, 'promised land':1, 'land of canaan':1, 'burnt offering':1, 'burnt offerings':1, 'grain offering':1, 'peace offering':1, 'peace offerings':1, 'fellowship offering':1, 'sin offering':1, 'guilt offering':1, 'tithe':1, 'tithes':1, 'tithing':1, 'clean and unclean':1, 'ceremonially unclean':1, 'ritually unclean':1, 'unclean':1, 'leprosy':1, 'leper':1, 'lepers':1, 'leprous':1, 'nazirite':1, 'nazirites':1, 'pillar of cloud':1, 'pillar of fire':1, 'glory cloud':1, 'shekinah':1, 'holy war':1, 'devoted to destruction':1, 'herem':1};
+var GL_ONCE = {'septuagint':1, 'greek old testament':1, 'qumran':1, 'some manuscripts':1, 'the exodus':1, 'the exile':1, 'babylonian exile':1, 'into exile':1, 'the wilderness':1, 'wilderness wanderings':1, 'zion':1, 'mount zion':1, 'promised land':1, 'land of canaan':1, 'burnt offering':1, 'burnt offerings':1, 'grain offering':1, 'peace offering':1, 'peace offerings':1, 'fellowship offering':1, 'sin offering':1, 'guilt offering':1, 'tithe':1, 'tithes':1, 'tithing':1, 'clean and unclean':1, 'ceremonially unclean':1, 'ritually unclean':1, 'unclean':1, 'leprosy':1, 'leper':1, 'lepers':1, 'leprous':1, 'nazirite':1, 'nazirites':1, 'pillar of cloud':1, 'pillar of fire':1, 'glory cloud':1, 'shekinah':1, 'holy war':1, 'devoted to destruction':1, 'herem':1};
 fetch('data/glossary.json').then(function(r){ return r.json(); }).then(function(j){
   GLOSS = j;
   var pats = [];
