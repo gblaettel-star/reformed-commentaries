@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4552"></script>
+<script src="display.js?v=4553"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -97,6 +97,13 @@ summary:hover{background:#22487a}
 .essay .pos-jump strong{color:var(--gold,#c9a84c);margin-right:.3rem}
 .essay .pos-top{font-size:.6em;border:none;margin-left:.4rem;vertical-align:middle}
 .essay [id^="p-"]{scroll-margin-top:4.5rem}
+.essay details.pos-case{border:none!important;margin:-.6rem 0 1.3rem}
+.essay details.pos-case>summary{display:inline-block;padding:.1rem 1.4rem .1rem 0;font-family:inherit;font-weight:400;font-style:italic;letter-spacing:0;text-transform:none;font-size:.95rem;color:var(--gold,#c9a84c)}
+.essay details.pos-case>summary:after{right:0;font-size:1rem}
+.essay .pos-case-body{border-left:1px solid var(--hair,rgba(200,169,90,.26));padding:.4rem 0 .1rem 1rem;margin-top:.5rem}
+.essay .pc-label{font-family:var(--display,Georgia),serif;color:var(--gold,#c9a84c);letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;margin:.2rem 0 .4rem}
+.essay .pc-small{font-size:.95rem;color:var(--muted,#8e9db0)}
+.essay .pos-full{font-style:italic;white-space:nowrap}
 .detail-body p{margin-bottom:.9rem}
 .detail-body p:last-child{margin-bottom:0}
 .passage-text{padding:1rem;line-height:1.8;color:#d4c4a8;font-style:italic;border-top:1px solid #2a4a6c}
@@ -754,7 +761,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4552"></script>
+<script src="scripture-links.js?v=4553"></script>
 <script>
 const BOOKS = [
   // Old Testament
