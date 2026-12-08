@@ -20,12 +20,39 @@
   document.addEventListener('DOMContentLoaded', function () {
     var a = document.querySelector('a.home-link'), from = null;
     try { from = sessionStorage.getItem('rc-from'); } catch (e) {}
-    if (!a || !from) return;
-    if (from === 'home') { a.href = 'index.html?home'; return; }
-    a.textContent = '\u2190 ' + from;
-    a.title = 'Back to ' + from;
-    a.setAttribute('aria-label', 'Back to ' + from);
+    if (a && from === 'home') a.href = 'index.html?home';
+    else if (a && from) {
+      a.textContent = '\u2190 ' + from;
+      a.title = 'Back to ' + from;
+      a.setAttribute('aria-label', 'Back to ' + from);
+    }
+    if (a) addRefNav(from);
   });
+
+  // Two small buttons that stay in the bottom corner of every reference page,
+  // however far down the reader has scrolled or jumped: Back goes one step back
+  // (to the previous entry or page, and so on back to the chapter), Home goes to
+  // the home screen.
+  function addRefNav(from) {
+    var st = document.createElement('style');
+    st.textContent = '#refnav{position:fixed;left:calc(.6rem + env(safe-area-inset-left,0px));bottom:calc(.7rem + env(safe-area-inset-bottom,0px));z-index:120;display:flex;gap:.4rem}'
+      + '#refnav a{background:var(--ink-2,#13243a);color:var(--gold,#c9a84c);border:1px solid var(--hair,rgba(200,169,90,.3));border-radius:999px;padding:.32rem .7rem;font-family:var(--display,Georgia,serif);font-style:italic;font-size:.82rem;line-height:1.2;text-decoration:none;box-shadow:0 3px 10px rgba(0,0,0,.25);opacity:.88;-webkit-tap-highlight-color:transparent}'
+      + '@media print{#refnav{display:none}}';
+    document.head.appendChild(st);
+    var nav = document.createElement('nav');
+    nav.id = 'refnav'; nav.setAttribute('aria-label', 'Back and home');
+    var back = document.createElement('a'), home = document.createElement('a');
+    back.href = 'index.html'; back.textContent = '\u2039 Back'; back.setAttribute('aria-label', 'Back');
+    home.href = 'index.html?home'; home.textContent = '\u2302 Home'; home.setAttribute('aria-label', 'Home');
+    back.addEventListener('click', function (e) {
+      var same = false;
+      try { same = !!document.referrer && new URL(document.referrer).origin === location.origin; } catch (x) {}
+      if ((same || location.hash) && history.length > 1) { e.preventDefault(); history.back(); }
+      else if (!from || from === 'home') back.href = 'index.html?home';
+    });
+    nav.appendChild(back); nav.appendChild(home);
+    document.body.appendChild(nav);
+  }
   var THEMES = { night: '#0b1524', light: '#fbf7ef', sepia: '#ecdcbc', contrast: '#000000' };
   var FONT_URL = 'https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap';
 

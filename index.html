@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4487"></script>
+<script src="display.js?v=4488"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -464,7 +464,7 @@ h2{font-family:var(--display);font-weight:500;font-size:2.05rem;line-height:1.15
 .gl-chips-row{justify-content:center;gap:.25rem .9rem}
 .gl-chip{background:none;border:none;border-bottom:1px solid var(--hair);border-radius:0;padding:.1rem 0;color:var(--parch-2);font-style:italic;font-size:.98rem}
 .gl-chip:active{background:none;color:var(--gold)}
-/* Dictionary terms in the commentary: barely marked. A faint solid hairline (Scripture links are dotted) in
+/* Dictionary terms in the commentary: barely marked. A faint solid hairline, the same as every other link, in
    the text's own colour, so it suits every colour scheme; tap opens the definition. */
 .gl-term{cursor:pointer;text-decoration:underline solid;text-decoration-thickness:1px;text-underline-offset:.28em;
   text-decoration-color:rgba(128,128,128,.2);text-decoration-color:color-mix(in srgb,currentColor 15%,transparent);-webkit-tap-highlight-color:transparent}
@@ -754,7 +754,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4487"></script>
+<script src="scripture-links.js?v=4488"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1219,7 +1219,7 @@ var verseMax = 0;
 // "v. 3" / "vv. 16–17" → [3,3] / [16,17].  Anything else (e.g. "Matt. 6:9–10") → null.
 function parseVerseRef(ref) {
   ref = String(ref).replace(/&ndash;|&#8211;|&#x2013;/gi, '\u2013').replace(/&mdash;|&#8212;|&#x2014;/gi, '\u2014').replace(/&nbsp;/gi, ' ');
-  var m = ref.match(/^v{1,2}\.\s*(\d+)(?:\s*[–—-]\s*(\d+))?/);
+  var m = ref.match(/^v{1,2}\.\s*(\d+)[a-d]?(?:\s*[–—-]\s*(\d+))?/);   // "5b–6": half-verse letters
   if (!m) return null;
   var a = +m[1], b = m[2] ? +m[2] : a;
   return b >= a ? [a, b] : null;
@@ -2208,6 +2208,10 @@ window.addEventListener('pagehide', function() {
       var bible = currentBook.testament === 'OT' || currentBook.testament === 'NT';
       var label = bible ? (currentBook.id === 'psalms' ? 'Psalm ' + k : t.textContent + (k ? ' ' + k : '')) : t.textContent;
       sessionStorage.setItem('rc-from', label);
+      // keep the "Back to ..." chip (e.g. study -> chapter) for when the reader returns
+      var chip = document.getElementById('back-chip');
+      if (backPos && !backPos.search && chip.classList.contains('show')) sessionStorage.setItem('rc-backpos', JSON.stringify(backPos));
+      else sessionStorage.removeItem('rc-backpos');
     } else sessionStorage.setItem('rc-from', 'home');
   } catch (e) {}
 });
@@ -3142,6 +3146,16 @@ buildHome();
     showHome();
   }
 })();
+// Coming back from a reference page: bring back the "Back to ..." chip that was showing.
+try {
+  var rcbp = JSON.parse(sessionStorage.getItem('rc-backpos') || 'null');
+  sessionStorage.removeItem('rc-backpos');
+  if (rcbp && rcbp.id && !/[?&]home\b/.test(location.search)) {
+    backPos = rcbp;
+    document.getElementById('bc-go').innerHTML = '&#8592; Back to ' + rcbp.label;
+    document.getElementById('back-chip').classList.add('show');
+  }
+} catch (e) {}
 
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js');

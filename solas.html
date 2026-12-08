@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4487"></script>
+<script src="display.js?v=4488"></script>
 <title>The Five Solas — Soli Deo Gloria</title>
 <link rel="manifest" href="manifest.json">
 <style>
@@ -78,15 +78,15 @@ main{padding:1.5rem 2rem;max-width:780px;margin:0 auto}
 .still-text{line-height:1.8;font-size:.93rem;color:#d4c4a8}
 
 /* Scripture -> ESV links (matches the commentary) */
-.scripture-link{color:inherit;text-decoration:underline;text-decoration-color:rgba(201,168,76,.32);text-decoration-style:dotted;text-decoration-thickness:1px;text-underline-offset:3px}
-.scripture-link:hover{text-decoration-color:#c9a84c}
+.scripture-link{color:inherit;text-decoration:underline solid;text-decoration-thickness:1px;text-underline-offset:.28em;text-decoration-color:rgba(128,128,128,.2);text-decoration-color:color-mix(in srgb,currentColor 15%,transparent)}
+.scripture-link:hover{text-decoration-color:color-mix(in srgb,currentColor 60%,transparent)}
 </style>
 <link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">
-<link rel="stylesheet" href="sanctuary-pages.css?v=4487">
+<link rel="stylesheet" href="sanctuary-pages.css?v=4488">
 <meta name="theme-color" content="#0b1524">
 </head>
 <body>
@@ -113,7 +113,7 @@ main{padding:1.5rem 2rem;max-width:780px;margin:0 auto}
 
 <main id="mainContent"></main>
 
-<script src="scripture-links.js?v=4487"></script>
+<script src="scripture-links.js?v=4488"></script>
 <script>
 function jumpTo(id) {
   const el = document.getElementById(id);
@@ -280,8 +280,8 @@ function solaCard(s) {
 
 render();
 </script>
-<script src="share.js?v=4487" data-card-selector=".sola-card" data-scripture-selector=".scripture-text"></script>
+<script src="share.js?v=4488" data-card-selector=".sola-card" data-scripture-selector=".scripture-text"></script>
 <script>if (window.autoLinkifyScripture) autoLinkifyScripture();</script>
-<script src="search-land.js?v=4487"></script>
+<script src="search-land.js?v=4488"></script>
 </body>
 </html>
