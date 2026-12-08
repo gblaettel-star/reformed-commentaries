@@ -75,7 +75,8 @@ Christian life (sins and practices):
 - Exodus (2364), Exile (1803), Wilderness (1119), Zion (871), Promised Land (91)
 - Offerings: sin offering (210), peace offering (116), firstfruits (244); tithe (242)
 - Clean and unclean (1003), Leprosy (397), Nazirite (75)
-- Mercy seat (161), the veil or curtain (528), Ark of the covenant (38), the glory cloud (32)
+- DONE 8 December 2026, as a new "Tabernacle and Temple" group in Bible's World: tabernacle, temple, Holy Place and Most Holy Place, bronze altar, bronze basin, lampstand, bread of the Presence, altar of incense, veil, ark of the covenant, mercy seat and cherubim, high priest's garments
+- Still to do: the glory cloud (32)
 - Holy war and "devoted to destruction" (herem) (75)
 
 ## Notes
