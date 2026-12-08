@@ -2537,7 +2537,9 @@
   "w": "principle that worship is regulated by Scripture; God is to be worshipped only in the ways he has commanded in his word",
   "g": "The regulative principle of worship says that God must be worshipped only in the ways he has appointed in Scripture. Whatever God commands for worship, we do; what he does not command, we do not add.",
   "m": [
-   "regulative principle"
+   "regulative principle",
+   "normative principle",
+   "elements of worship"
   ],
   "r": 0.0054
  },
@@ -3837,6 +3839,149 @@
    "second causes",
    "compatibilism",
    "compatibilist"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Supersessionism",
+  "a": "supersessionism",
+  "w": "Supersede (Latin supersedere, to sit above, to take the place of): supersessionism is the view that the church has taken Israel’s place as the people of God; also called replacement theology. Fulfilment theology: the Reformed view that Israel’s promises are fulfilled in Christ and shared by one people of Jews and Gentiles",
+  "g": "Supersessionism, often called replacement theology, is the view that the church has superseded, or taken the place of, Israel as the people of God, so that the promises once made to Israel now belong to the church and the Jewish people as such have no further place in God’s purposes. The word is mostly used by its critics, and it covers very different positions: from a harsh teaching that God has cast off the Jews for rejecting Christ, to the mainstream Reformed teaching that Israel’s promises are fulfilled in Christ and shared by everyone, Jew or Gentile, who belongs to him. This entry sets out those positions and the case against them. On the opposite view, that Israel and the church are two peoples with two destinies, see dispensationalism.",
+  "m": [
+   "supersessionism",
+   "replacement theology"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Christian Zionism",
+  "a": "christian-zionism",
+  "w": "Zion: the hill of Jerusalem where the temple stood, and so Jerusalem and the people of God; Zionism: the movement, from the 1890s, for a Jewish national home in the land of Israel; Christian Zionism: Christian support for that state as the fulfilment of biblical promise",
+  "g": "Christian Zionism is the belief that the return of the Jewish people to the land of Israel, and the founding of the modern State of Israel in 1948, fulfil God’s promises in Scripture, and that Christians therefore have a biblical duty to support the state. It is held by many millions of Christians, especially in America, Africa and Latin America, and is closely, though not only, linked with dispensationalism. Its roots go back to some English Puritans of the seventeenth century, who hoped for the Jews’ return to their land as well as their conversion; it gained strength in the nineteenth century through Lord Shaftesbury and the teaching of J. N. Darby, and helped to shape British support for a Jewish homeland in the Balfour Declaration of 1917. Today it is represented by large organisations that lobby on Israel’s behalf.",
+  "m": [
+   "christian zionism",
+   "christian zionist",
+   "christian zionists"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Anabaptists",
+  "a": "anabaptists",
+  "w": "Anabaptist (Greek ana, again, and baptizō, to baptise): re-baptiser, a name given by their enemies; Mennonites: followers of Menno Simons (1496–1561)",
+  "g": "The Anabaptists were the radical wing of the Reformation. They took their stand on the New Testament against both Rome and the leading Reformers, holding that only believers should be baptised and that the church is a gathered company of disciples, separate from the state. The name means “re-baptisers”, and was given by their enemies: the Anabaptists themselves denied that they baptised anyone twice, since they did not count infant baptism as baptism at all. Their main surviving descendants are the Mennonites, named after the Dutch former priest Menno Simons, together with the Amish and the Hutterites, who live in community and share their goods.",
+  "m": [
+   "anabaptist",
+   "anabaptists",
+   "anabaptism",
+   "mennonite",
+   "mennonites",
+   "menno simons",
+   "hutterites",
+   "schleitheim"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Quakers",
+  "a": "quakers",
+  "w": "Quaker: a nickname, from the trembling of early Friends in worship, or from George Fox’s telling a magistrate to tremble at the word of the Lord; the Religious Society of Friends: their own name",
+  "g": "The Quakers, properly the Religious Society of Friends, began in England in the 1650s under the preaching of George Fox (1624–1691). After years of searching among the churches of his day, Fox became convinced that Christ himself speaks directly to every soul, and that true religion is not in creeds, clergy or outward ceremonies but in obeying the inward light of Christ. Thousands joined the movement during the upheavals of the Commonwealth. The nickname Quaker came from their trembling in worship, or, by Fox’s own account, from a magistrate at Derby whom he had told to tremble at the word of the Lord. Robert Barclay gave their teaching its classic form in his Apology (1676), and William Penn founded Pennsylvania in 1682 as a colony of religious freedom.",
+  "m": [
+   "quaker",
+   "quakers"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Tertullian",
+  "a": "tertullian",
+  "w": "Quintus Septimius Florens Tertullianus (c. 160–c. 225), of Carthage in North Africa; Latin trinitas: trinity, threeness; persona: person; substantia: substance",
+  "g": "Tertullian was a Christian writer of Carthage, in what is now Tunisia, who lived from about 160 to about 225. He was the first great theologian to write in Latin, and he gave the Western church much of its vocabulary. A convert from paganism, probably trained in law and rhetoric, he wrote with brilliance, wit and a fierce temper. He defended the faith against pagan persecutors and against heretics, and he wrote on prayer, baptism, repentance, modesty and Christian conduct. His most famous sayings are still quoted: “the blood of Christians is seed” (Apology 50), and “What has Athens to do with Jerusalem?” (Prescription against Heretics 7).",
+  "m": [
+   "tertullian"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Cessationism and continuationism",
+  "a": "cessationism",
+  "w": "Cessationism (Latin cessare, to cease): the view that the revelatory and sign gifts of the apostolic age have ceased; continuationism: the view that all the gifts of the Spirit continue until Christ returns; sign gifts: tongues, prophecy as new revelation, healings and miracles as signs attesting God’s messengers",
+  "g": "Every Christian agrees that the Holy Spirit is at work in the church today, giving new birth, faith, holiness and gifts for service. The debate is about certain gifts described in the New Testament, often called the sign gifts or revelatory gifts: speaking in tongues and their interpretation, prophecy, gifts of healing and the working of miracles. Cessationists hold that these gifts belonged to the apostolic age, to confirm the apostles and their message while the New Testament was being given, and that they ceased once the foundation was laid. Continuationists hold that all the gifts continue until Christ returns. Charismatics and Pentecostals are continuationists, but so are many Reformed and evangelical believers who are cautious about much charismatic practice. See also spiritual gifts and speaking in tongues.",
+  "m": [
+   "cessationism",
+   "cessationist",
+   "cessationists",
+   "continuationism",
+   "continuationist",
+   "continuationists",
+   "sign gifts",
+   "sign-gifts",
+   "sign gift",
+   "revelatory gifts"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Personification",
+  "a": "personification",
+  "w": "Personification (Latin persona, a person, and facere, to make): speaking of a thing or quality as if it were a person; Hebrew ḥokmāh: wisdom, a feminine noun, so pictured as a woman",
+  "g": "Personification is a figure of speech in which a thing, a place or a quality is spoken of as if it were a person, able to speak, act and feel. Scripture uses it often, especially in its poetry. “Steadfast love and faithfulness meet; righteousness and peace kiss each other” (Psalm 85:10). Cities are daughters and mothers; the trees clap their hands; sin reigns and pays wages (Romans 5:21; 6:23); at the opening of the fourth seal a rider comes whose “name was Death, and Hades followed him” (Revelation 6:8). Recognising personification is part of reading the Bible rightly: it makes a truth vivid without turning an attribute or a force into a separate being. The most famous examples are Lady Wisdom and the woman Folly in Proverbs 1–9.",
+  "m": [
+   "personification",
+   "personified",
+   "lady wisdom",
+   "woman folly"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Usury",
+  "a": "usury",
+  "w": "Usury (Latin usura, payment for the use of money): in older English, any interest charged on a loan; today, interest that is excessive or exploitative. Hebrew neshek: interest, literally “a bite”",
+  "g": "Usury once meant any charge for the use of borrowed money. For most of Christian history the church taught that all such charges were sinful. Today the word means interest that is excessive or exploitative, and lending at a fair rate is part of ordinary economic life. The shift reflects a long debate about what the Bible actually forbids, in which Calvin played a decisive part. The question is still practical: Christians borrow for houses, save in banks, invest, run businesses and sometimes see neighbours crushed by debt.",
+  "m": [
+   "usury",
+   "lending at interest",
+   "lend at interest",
+   "charging interest"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Prosperity gospel",
+  "a": "prosperity-gospel",
+  "w": "Prosperity gospel: the teaching that God wills health and wealth for every believer, obtained by faith, giving and confession; Word of Faith: its leading movement; positive confession: speaking aloud what one wants God to give, in the belief that faith-filled words bring it to pass",
+  "g": "The prosperity gospel teaches that God wills every believer to be healthy and wealthy, and that faith, giving and positive confession will bring these blessings. Its best-known form is the Word of Faith movement, shaped by E. W. Kenyon and spread by Kenneth Hagin, Kenneth Copeland and many others in America from the 1960s onward; Oral Roberts taught “seed faith”, giving to God in expectation of a greater return. Through television and travelling preachers, it has spread across the world, and is especially strong in parts of Africa, Latin America and Asia. Some versions are crude, promising money in return for donations; others are milder, offering a message of personal flourishing and positive thinking. This commentary also discusses it in its pages on false teaching.",
+  "m": [
+   "positive confession",
+   "word-of-faith",
+   "word of faith movement",
+   "word of faith teachers"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Seven deadly sins",
+  "a": "seven-deadly-sins",
+  "w": "Deadly or capital sins (Latin peccata capitalia, from caput, head): the “head” sins from which others spring; the traditional seven: pride, envy, anger, sloth, greed, gluttony and lust",
+  "g": "The seven deadly sins are a traditional Christian list of the root sins from which others grow: pride, envy, anger (or wrath), sloth, greed (or avarice), gluttony and lust. They are also called the capital sins, from the Latin for “head”, because they are heads or sources of other sins, not because they are necessarily the worst. The list is not found in the Bible. It grew out of the experience of early monks, was taught throughout the medieval church, and still shapes how many people think about sin. The Bible does contain a list of seven: “There are six things that the LORD hates, seven that are an abomination to him” (Proverbs 6:16). But that list is different, beginning with “haughty eyes” and ending with “one who sows discord among brothers” (Proverbs 6:17–19).",
+  "m": [
+   "seven deadly sins",
+   "deadly sins"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Divine council",
+  "a": "divine-council",
+  "w": "Hebrew ‘ădat-’ēl: the assembly or congregation of God (Psalm 82:1); sôd: council, intimate circle (Jeremiah 23:18); ’ĕlōhîm: God, or gods, mighty ones; bənê hā’ĕlōhîm: sons of God",
+  "g": "Several passages of the Old Testament picture God as a king on his throne, surrounded by a heavenly court of spiritual beings who serve him. Scholars call this the divine council or heavenly council. Micaiah the prophet saw it: “I saw the LORD sitting on his throne, and all the host of heaven standing beside him on his right hand and on his left” (1 Kings 22:19). Job begins in it: “Now there was a day when the sons of God came to present themselves before the LORD, and Satan also came among them” (Job 1:6). Isaiah saw the seraphim above the throne (Isaiah 6:1–3); Daniel saw thousands serving the Ancient of Days as “the court sat in judgment” (Daniel 7:10); and a psalm praises God as “a God greatly to be feared in the council of the holy ones” (Psalm 89:7). The true prophet is one who has “stood in the council of the LORD to see and to hear his word” (Jeremiah 23:18).",
+  "m": [
+   "divine council",
+   "heavenly council",
+   "heavenly court",
+   "council of the lord"
   ],
   "r": 1
  }
