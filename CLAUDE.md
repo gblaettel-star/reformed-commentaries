@@ -60,6 +60,8 @@ Every note should draw its reading from the text, give the strongest other view 
 - Give other views their strongest case, as their best defenders would put it. Never a straw man.
 - Never remove the Greek and Hebrew explanations. Word claims must follow the lexicons, with no meanings read off a word's parts (e.g. not *parakaleō* "coming alongside", not *ekklēsia* "called-out ones").
 - Timothy Keller only as "Timothy Keller often pointed out that…".
+- Never quote, cite or name N. T. Wright anywhere, not even as a holder of another view (Garry does not trust him, because of the New Perspective).
+  Describe the New Perspective by its ideas, or name E. P. Sanders and James Dunn.
 - Counselling: a pastor or biblical counsellor first, then a medical check.
 - Abuse: tell people to report it to the police.
 - Links must be discreet and work in every colour scheme.
