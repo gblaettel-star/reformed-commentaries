@@ -351,7 +351,10 @@
   "w": "pleonexia (Greek): greediness, wanting always more; the insatiable appetite for what belongs to another; named as idolatry in the New Testament",
   "g": "“But sexual immorality and all impurity or covetousness must not even be named among you, as is proper among saints” (Ephesians 5:3). Covetousness (pleonexia) means literally “the desire to have more.”",
   "m": [
-   "covetousness"
+   "covetousness",
+   "greed",
+   "greedy",
+   "greediness"
   ],
   "r": 0.0092
  },
@@ -941,7 +944,9 @@
   "w": "plērousthe en pneumati (Greek): be filled with the Spirit; a present passive imperative, which many take to stress an ongoing filling: receiving, and yielding to the Spirit’s influence rather than any substitute",
   "g": "“And do not get drunk with wine, for that is debauchery, but be filled with the Spirit” (Ephesians 5:18). This is the positive command that governs all the instructions that follow: addressing one another in psalms and hymns, singing to the Lord, giving thanks in everything, submitting to one another.",
   "m": [
-   "be filled with the spirit"
+   "be filled with the spirit",
+   "filled with the spirit",
+   "filled with the holy spirit"
   ],
   "r": 0.008
  },
@@ -3350,5 +3355,147 @@
    "godly jealousy"
   ],
   "r": 1
+ },
+ {
+  "n": "Foreknowledge",
+  "a": "foreknowledge",
+  "w": "prognōsis, proginōskō (Greek): knowing beforehand; in Scripture, especially God’s loving choice of his people before the foundation of the world",
+  "g": "God knows the future completely and certainly. He declares “the end from the beginning” (Isaiah 46:10), and nothing takes him by surprise. Even the cross happened “according to the definite plan and foreknowledge of God” (Acts 2:23), though the men who crucified Jesus were fully responsible for what they did.",
+  "m": [
+   "foreknowledge",
+   "foreknew",
+   "foreknown"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Firstborn",
+  "a": "firstborn",
+  "w": "bekor (Hebrew) / prōtotokos (Greek): the first son born, who had the place of honour and the double inheritance; used of Christ to mean supreme rank, not that he was created",
+  "g": "The firstborn son held a special place. He received a double share of the inheritance (Deuteronomy 21:17) and became head of the family. At the Passover God struck the firstborn of Egypt but spared the firstborn of Israel under the blood of the lamb, and from then on every firstborn son belonged to God and had to be redeemed (Exodus 13:13). God called the whole nation “my firstborn son” (Exodus 4:22): his specially loved and honoured child.",
+  "m": [
+   "firstborn",
+   "first-born"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Redeemer (Kinsman-Redeemer)",
+  "a": "redeemer",
+  "w": "go’el (Hebrew): the nearest relative, whose duty was to buy back, rescue or avenge a family member; applied to God and fulfilled in Christ",
+  "g": "In Israel, if someone became so poor that he had to sell his land, or even himself, his nearest relative had the right and duty to buy them back (Leviticus 25:25, 47–49). This relative was the <em>go’el</em>, the redeemer. He also protected the family name, and, if a relative was murdered, he was “the avenger of blood” (Numbers 35:19). The redeemer had to be a relative, able to pay, and willing to do it.",
+  "m": [
+   "redeemer",
+   "kinsman-redeemer",
+   "kinsman redeemer",
+   "guardian-redeemer",
+   "go'el",
+   "goel"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Angel of the Lord",
+  "a": "angel-of-the-lord",
+  "w": "mal’ak YHWH (Hebrew): “the messenger of the LORD”, a figure in the Old Testament who speaks as God and is called God, yet is distinct from him",
+  "g": "Many times in the Old Testament “the angel of the LORD” appears. He finds Hagar in the wilderness, and she says, “You are a God of seeing” (Genesis 16:13). He stops Abraham from sacrificing Isaac and speaks of “your son, your only son, from me” (Genesis 22:12). He appears to Moses in the burning bush (Exodus 3:2), and then the voice from the bush says, “I am the God of your father” (Exodus 3:6). He meets Gideon and the parents of Samson, and when asked his name he says, “Why do you ask my name, seeing it is wonderful?” (Judges 13:18). The people who meet him often fear that they will die, because they have seen God.",
+  "m": [
+   "angel of the lord",
+   "angel of the god",
+   "angel of god"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Servant of the Lord",
+  "a": "servant-of-the-lord",
+  "w": "ebed YHWH (Hebrew): the servant of the LORD; especially the figure in Isaiah 40–55 who brings justice to the nations and suffers for the sins of others",
+  "g": "In the Old Testament, “servant of the LORD” is a title of honour. Moses, Joshua and David are called God’s servants: those he chose and trusted to carry out his purposes. Israel as a nation is also called his servant (Isaiah 41:8).",
+  "m": [
+   "servant of the lord",
+   "suffering servant",
+   "servant songs",
+   "servant song"
+  ],
+  "r": 1
+ },
+ {
+  "n": "The Branch",
+  "a": "the-branch",
+  "w": "tsemach (Hebrew): “shoot, sprout, branch”; a prophetic title for the coming King from David’s line, who would grow from what looked dead",
+  "g": "By the time of the later prophets, the royal house of David was like a tree cut down. Its kings had been unfaithful, and the Babylonians had ended the kingdom. Isaiah foresaw: “There shall come forth a shoot from the stump of Jesse, and a branch from his roots shall bear fruit” (Isaiah 11:1). Out of what looked dead, God would bring new life.",
+  "m": [
+   "righteous branch",
+   "branch of the lord",
+   "my servant the branch",
+   "whose name is the branch",
+   "shoot from the stump"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Christ at God’s Right Hand",
+  "a": "right-hand-of-god",
+  "w": "the session of Christ (from Latin <em>sessio</em>, “sitting”): the risen Christ seated at the Father’s right hand, the place of supreme honour and authority, where he reigns and intercedes",
+  "g": "“The LORD says to my Lord: ‘Sit at my right hand, until I make your enemies your footstool’” (Psalm 110:1). No Old Testament verse is quoted or alluded to more often in the New Testament. Jesus used it to show that the Messiah is David’s Lord, not only his son. At his trial he told the high priest that they would see “the Son of Man seated at the right hand of Power” (Mark 14:62). On the day of Pentecost Peter preached that Jesus has been “exalted at the right hand of God” (Acts 2:33).",
+  "m": [
+   "right hand of god",
+   "right hand of the father",
+   "right hand of the majesty",
+   "session of christ",
+   "seated at the right hand",
+   "sat down at the right hand"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Blasphemy and the Unforgivable Sin",
+  "a": "blasphemy",
+  "w": "blasphēmia (Greek): slander, abusive speech; in Scripture especially speaking against God, mocking or insulting his name",
+  "g": "Blasphemy is speaking against God: cursing him, mocking his name, or claiming for oneself what belongs to him alone. The third commandment forbids taking his name in vain, and under the Law of Moses blasphemy was a capital crime (Leviticus 24:16). It is the opposite of worship, the tongue used against the one who made it.",
+  "m": [
+   "blasphemy",
+   "blasphemies",
+   "blaspheme",
+   "blasphemed",
+   "blasphemer",
+   "blasphemers",
+   "blasphemous",
+   "blaspheming",
+   "unforgivable sin",
+   "unpardonable sin"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Lust",
+  "a": "lust",
+  "w": "epithymia (Greek): strong desire; good when directed to good things, but usually in Scripture a desire for what God forbids, especially sexual desire outside marriage",
+  "g": "The Greek word for “lust” simply means strong desire. Jesus used it of himself: “I have earnestly desired to eat this Passover with you” (Luke 22:15). God made us with desires, including sexual desire, which is good within marriage. Lust is desire turned towards what God has forbidden, or desire that has become master.",
+  "m": [
+   "lust",
+   "lusts",
+   "lustful",
+   "lusting"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Mission and Evangelism",
+  "a": "mission-and-evangelism",
+  "w": "euangelizomai (Greek): to announce good news; mission (from Latin <em>mittere</em>, “to send”) is God’s sending of his people into the world with the gospel",
+  "g": "Mission begins with God. The Father sent the Son; the Father and the Son sent the Spirit; and Christ sends his church: “As the Father has sent me, even so I am sending you” (John 20:21). God’s purpose from the start was worldwide. He promised Abraham, “in you all the families of the earth shall be blessed” (Genesis 12:3), and the Bible ends with a multitude “from every nation, from all tribes and peoples and languages” (Revelation 7:9).",
+  "m": [
+   "great commission",
+   "evangelism",
+   "evangelise",
+   "evangelize",
+   "evangelistic",
+   "missionary",
+   "missionaries"
+  ],
+  "r": 1,
+  "c": 1
  }
 ]

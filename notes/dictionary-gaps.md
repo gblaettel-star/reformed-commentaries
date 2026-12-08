@@ -42,6 +42,11 @@ were in the session scratchpad under dict/; rebuild them if they are gone.
 Batch 2 written and published 8 December 2026 (ten entries): New Covenant, The Fall,
 Unbelief, Persecution, Fasting, Lament, Oaths and Vows, Envy, Vengeance, Jealousy of God.
 Word of God was left out: the existing Scripture entry covers it.
+Batch 3 written and published 8 December 2026 (ten entries): Foreknowledge, Firstborn,
+Redeemer (Kinsman-Redeemer), Angel of the Lord, Servant of the Lord, The Branch, Christ at
+God’s Right Hand, Blasphemy and the Unforgivable Sin, Lust, Mission and Evangelism.
+Filled with the Spirit and Greed already had entries (Be Filled with the Spirit, Covetousness);
+their words now link to them. Group B is complete.
 Still to write: everything below that is not in those lists.
 
 Doctrine:
