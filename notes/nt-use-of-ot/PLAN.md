@@ -1,0 +1,51 @@
+# The New Testament’s use of the Old: plan and handover
+
+**Goal (Garry’s):** a commentary that answers every essential question a serious reader brings to the text. This check takes every Old Testament quotation in the New Testament and makes sure the commentary explains it well **in both places**.
+
+## Status
+- **Matthew: done** (trial, December 2026, v4651). 66 quotations and central allusions; 45 already fine; 24 edits across Matthew and eight Old Testament books. Findings: `matthew-findings.md`.
+- **Next:** the other 26 books, in the order below.
+
+## The method (it worked; keep it)
+1. **Find.** For each book, finder agents follow `finder.md`. They only read and write a findings file (in the session’s scratchpad). About 30 quotations per finder.
+2. **Check the findings yourself** before writing. Finders sometimes overstate (see lessons).
+3. **Write.** One writer agent per book (or per findings file) follows `writer.md` and writes one edit file per data file. Each must pass `python3 notes/tools/apply.py FILE --dry`, and `python3 notes/tools/quotecheck.py FILE`.
+4. **Review every edit** with `python3 notes/tools/dump.py FILE`, fix anything weak, then publish:
+   `TRAILER="<the session’s attribution lines>" notes/tools/pubq.sh "Title" "Description" FILE...`
+   (pubq.sh pulls, applies, and runs publish.sh; if an edit fails it restores data/ and publishes nothing).
+5. Garry has asked to be consulted only where a decision touches his positions or where you are unsure what he would want. Otherwise decide, and report briefly.
+
+## Tools (`notes/tools/`)
+- `show.py BOOK CH ['REF']`: a chapter’s entries, or one entry’s paragraphs in raw HTML.
+- `verse.py book:ch:v`: the app’s ESV text of a verse.
+- `apply.py FILE --dry`: check an edit file (without `--dry` it writes; pubq.sh does that).
+- `quotecheck.py FILE`: checks every quotation in an edit file against the cited verse.
+- `dump.py FILE`: prints an edit file as plain text for review.
+- `pubq.sh`: publish edit files (see above).
+
+## Lessons from the Matthew trial
+- **The commonest gap** (about a third of quotations): the New Testament note says “fulfilled” without saying what the words meant first, so a careful reader cannot see why they fit Christ (Micah 5:2 spoken to a besieged Jerusalem; Psalm 118’s stone first the king; Psalm 22 first David’s lament).
+- **Old Testament notes** often don’t mention the New Testament verse that quotes them. One or two sentences fix it.
+- **Wording differences** readers notice (the Greek Old Testament, free blends, “Strike” becoming “I will strike”) need a sentence.
+- **Finders overstate sometimes.** One called the Psalm 23:4 echo at Matthew 4:16 wrong; it is the same Hebrew word, so the echo is fair. Check before fixing.
+- **Writers repeat themselves** across neighbouring entries (the same sentence at 27:43 and 27:46). Read the edits of one chapter together.
+- **Psalm 22** is read throughout as David’s own lament, fulfilled in his greater Son. Keep other psalm quotations in that line (the king’s words first, fulfilled in Christ) unless the psalm itself points beyond David (e.g. Psalm 110, which positions.json covers).
+- Cost: two finders and one writer for Matthew, roughly 460,000 tokens in all.
+
+## Order for the remaining books (heaviest first; suggested finder splits)
+1. **Romans** (about 60): chapters 1–8, 9–11, 12–16.
+2. **Hebrews** (about 35): 1–6, 7–13.
+3. **Acts** (about 40): 1–7, 8–28.
+4. **Mark** (about 30): one finder. Much overlaps Matthew; check the Mark notes agree with Matthew’s new lines.
+5. **Luke** (about 25): one finder. Same overlap check.
+6. **John** (about 15): one finder.
+7. **1 Corinthians** (about 17) and **2 Corinthians** (about 10): one finder.
+8. **Galatians** (about 10) and **Ephesians** (about 5): one finder.
+9. **1 Peter** (about 12), **James** (about 4) and **2 Peter**: one finder.
+10. **The rest:** Philippians, Colossians, 1–2 Thessalonians, 1–2 Timothy, Titus, Philemon, 1–3 John, Jude: one finder (few quotations; Jude’s Enoch is not Old Testament, but its note should say so).
+11. **Revelation:** almost no formal quotations but hundreds of allusions. Use a special brief: only the central allusions (e.g. Daniel 7, Ezekiel 1, Zechariah 12:10, Isaiah 65), and check against positions.json on the millennium and the return.
+
+The counts are rough. The finder counts properly.
+
+## When done
+Add a line to CLAUDE.md under “Checks already done”: “the New Testament’s use of the Old: every quotation explained in its first setting and in its New Testament use, in both notes.” Ask Garry first; CLAUDE.md is his file.
