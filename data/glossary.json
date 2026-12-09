@@ -231,9 +231,11 @@
   "w": "apostolos (Greek): one sent on a mission with the authority of the sender; the foundational office of the New Testament church",
   "g": "An apostle is more than a messenger. The Greek apostolos (“one sent”) carries the weight of the sender’s authority. In the ancient world, the apostle of a king was the king’s representative, speaking and acting with the full authority of the throne.",
   "m": [
-   "apostle"
+   "apostle",
+   "apostles"
   ],
-  "r": 0.1686
+  "r": 0.1686,
+  "c": 1
  },
  {
   "n": "Alienated from the Life of God",
@@ -281,9 +283,12 @@
   "w": "stauros (Greek): the cross; the Roman instrument of execution by which Jesus accomplished the redemption of the world",
   "g": "The crucifixion of Jesus Christ is the central event in human history. Not merely the most important event in religious history, not merely the most influential death in the story of Western civilisation, but the actual centre of all time, the point toward which everything before it was moving and from which everything after it derives its meaning.",
   "m": [
-   "crucifixion"
+   "crucifixion",
+   "the cross",
+   "crucified"
   ],
-  "r": 0.0894
+  "r": 0.0894,
+  "c": 1
  },
  {
   "n": "Children, Obey Your Parents",
@@ -477,9 +482,11 @@
   "w": "mathētēs (Greek): a learner, a follower; one who attaches himself to a teacher to learn his way of life",
   "g": "A disciple in the ancient world was not a student in the modern sense, someone who absorbs information, passes an exam and moves on. A disciple attached himself to a rabbi and followed him everywhere, watching how he lived, listening to how he spoke, learning not merely what he taught but who he was.",
   "m": [
-   "disciple"
+   "disciple",
+   "disciples"
   ],
-  "r": 0.0894
+  "r": 0.0894,
+  "c": 1
  },
  {
   "n": "Dead in Trespasses and Sins",
@@ -877,9 +884,11 @@
   "w": "Ruach (Hebrew) / Pneuma (Greek): the third person of the Trinity; the Spirit of God who indwells, empowers, and transforms",
   "g": "The Holy Spirit is the most neglected person of the Trinity, and the one whose absence is most felt. He is not a force, an influence, or an atmosphere. He is a person: the third person of the Triune God, fully divine, fully personal, who speaks, grieves, intercedes, and leads.",
   "m": [
-   "god the holy spirit"
+   "god the holy spirit",
+   "holy spirit"
   ],
-  "r": 0.0
+  "r": 0.0,
+  "c": 1
  },
  {
   "n": "God the Son",
@@ -1122,9 +1131,13 @@
   "g": "“For you may be sure of this, that everyone who is sexually immoral or impure, or who is covetous (that is, an idolater), has no inheritance in the kingdom of Christ and God” (Ephesians 5:5).",
   "m": [
    "idolatry",
-   "idolater"
+   "idolater",
+   "idol",
+   "idols",
+   "idolaters"
   ],
-  "r": 0.0917
+  "r": 0.0917,
+  "c": 1
  },
  {
   "n": "Imitators of God",
@@ -1948,9 +1961,11 @@
   "m": [
    "prophet",
    "seer",
-   "seers"
+   "seers",
+   "prophets"
   ],
-  "r": 0.2236
+  "r": 0.2236,
+  "c": 1
  },
  {
   "n": "Propitiation",
