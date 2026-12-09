@@ -6,7 +6,8 @@
 - **Matthew: done** (trial, December 2026, v4651). 66 quotations and central allusions; 45 already fine; 24 edits across Matthew and eight Old Testament books. Findings: `matthew-findings.md`.
 - **Romans: done** (December 2026, v4653). 64 quotations and central allusions; 40 already fine; 30 edits across Romans and seven Old Testament books. Findings: `romans-findings.md`.
 - **Hebrews: done** (December 2026, v4655). 50 quotations and central allusions; 33 already fine; 22 edits across Hebrews and five Old Testament books. Findings: `hebrews-findings.md`.
-- **Next:** Acts, then the rest in the order below.
+- **Acts: done** (December 2026, v4657). 44 quotations and central allusions; 37 already fine or nearly; 28 edits across Acts and seven Old Testament books. Findings: `acts-findings.md`.
+- **Next:** Mark, then the rest in the order below.
 
 ## The method (it worked; keep it)
 1. **Find.** For each book, finder agents follow `finder.md`. They only read and write a findings file (in the session’s scratchpad). About 30 quotations per finder.
@@ -35,9 +36,9 @@
 - Cost: two finders and one writer for Matthew, roughly 460,000 tokens in all.
 - **Romans** (three finders, two writers, about 780,000 tokens): most gaps were wording (Paul quotes the Greek Old Testament, and the note did not say so) rather than first settings. Where a long chain of quotations (3:10–18) first described the psalmists’ enemies, one sentence on the whole chain did the job. Two writers can run at once if their Romans chapters and Old Testament verses don’t overlap; give each its own edits folder.
 - **Hebrews** (two finders, two writers, about 720,000 tokens): one real error (the 1:6 textual note said the line is not in our English Bibles; the ESV has it at Deuteronomy 32:43), one note off the house line on Psalm 22 (2:12), the rest wording. Tell each writer which Old Testament chapters belong to the other, so they never edit the same entry.
+- **Acts** (two finders, one writer, about 480,000 tokens): Psalm 16 in Peter’s Greek, Psalm 118’s king at 4:11 and Amos 5 at 7:42–43 were the real gaps. An entry’s short `note` field (above the commentary) is out of apply.py’s reach: fix it with a small `*.raw.py` file that replaces the exact text in the data file, and pubq.sh runs it.
 
 ## Order for the remaining books (heaviest first; suggested finder splits)
-3. **Acts** (about 40): 1–7, 8–28.
 4. **Mark** (about 30): one finder. Much overlaps Matthew; check the Mark notes agree with Matthew’s new lines.
 5. **Luke** (about 25): one finder. Same overlap check.
 6. **John** (about 15): one finder.
