@@ -16,7 +16,7 @@
 - **Philippians to Jude: done** (December 2026, v4672). 42 quotations and central allusions; 32 already fine; 15 edits. Findings: `letters-findings.md`.
 - **Revelation: done** (December 2026, v4672). 30 central allusions; 19 already fine; 24 edits. “Root of David” (*rhiza*) now follows the lexicon (shoot, descendant), with “David’s Lord” resting on Matthew 22:41–45. Findings: `revelation-findings.md`.
 - **The whole New Testament is done.** About 490 quotations and central allusions checked; 250 edits across the New Testament and the Old Testament notes they quote. Garry added one position on the way: “Psalm 22” (positions.json).
-- **Still to do:** the CLAUDE.md line (see “When done”), once Garry agrees.
+- **CLAUDE.md:** the “Checks already done” line was added with Garry’s agreement.
 
 ## The method (it worked; keep it)
 1. **Find.** For each book, finder agents follow `finder.md`. They only read and write a findings file (in the session’s scratchpad). About 30 quotations per finder.

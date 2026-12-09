@@ -74,6 +74,7 @@ Every note should draw its reading from the text, give the strongest other view 
 - an adversarial review of about 70 of the hardest passages;
 - every Greek and Hebrew word claim checked against the lexicons.
 - a coverage check of all 66 books: every chapter read verse by verse beside its notes, and every skipped or thinly explained verse filled.
+- the New Testament’s use of the Old: every quotation explained in its first setting and in its New Testament use, in both notes.
 
 ## Kept for later
 
