@@ -26,4 +26,6 @@ About 1,110 boxes (`<strong>Where Christians differ`), in 66 books and a few stu
 12. The Twelve, and the studies (about 60).
 
 ## Status
-- Started 9 December 2026: pilot on Romans and Revelation.
+- **Pilot done** (v4677): Romans (62 boxes; 42 fine; 25 edits) and Revelation (70; 50 fine; 35 edits). Findings: `romans-findings.md`, `revelation-findings.md`.
+- **Lessons from the pilot:** the commonest faults are STRAW (“some say” where a named tradition holds the view, with its best text missing) and CROWDED (a box carrying two or three debates). Revelation repeated the same debate in several boxes: keep the fuller box once and point to it. Exegetical questions with no position need none; don’t send them to Garry unless they touch doctrine.
+- **Waiting on Garry:** “hyper-Calvinist” is used in two senses (positions.json “The free offer” vs “Those not chosen”; Romans 9:20–21 [11]). Recommended: keep it for denial of the free offer; call the other view equal ultimacy.
