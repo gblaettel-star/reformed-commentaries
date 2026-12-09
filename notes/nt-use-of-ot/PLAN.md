@@ -15,7 +15,7 @@
 - **1 Peter, James and 2 Peter: done** (December 2026, v4670). 31 quotations; 19 already fine; 16 edits in the three letters, Isaiah and Proverbs. Findings: `peter-james-findings.md`.
 - **Philippians to Jude: done** (December 2026, v4672). 42 quotations and central allusions; 32 already fine; 15 edits. Findings: `letters-findings.md`.
 - **Revelation: done** (December 2026, v4672). 30 central allusions; 19 already fine; 24 edits. “Root of David” (*rhiza*) now follows the lexicon (shoot, descendant), with “David’s Lord” resting on Matthew 22:41–45. Findings: `revelation-findings.md`.
-- **The whole New Testament is done.** About 430 quotations and central allusions checked; about 250 edits across the New Testament and the Old Testament notes they quote. Garry added one position on the way: “Psalm 22” (positions.json).
+- **The whole New Testament is done.** About 490 quotations and central allusions checked; 250 edits across the New Testament and the Old Testament notes they quote. Garry added one position on the way: “Psalm 22” (positions.json).
 - **Still to do:** the CLAUDE.md line (see “When done”), once Garry agrees.
 
 ## The method (it worked; keep it)
