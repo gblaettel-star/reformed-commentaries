@@ -73,10 +73,8 @@ Every note should draw its reading from the text, give the strongest other view 
 - dates, distances and recurring facts made consistent;
 - an adversarial review of about 70 of the hardest passages;
 - every Greek and Hebrew word claim checked against the lexicons.
+- a coverage check of all 66 books: every chapter read verse by verse beside its notes, and every skipped or thinly explained verse filled.
 
 ## Kept for later
-
-- A coverage check: read each chapter verse by verse beside its notes, and flag verses that are skipped, only summarised, or explained too thinly. Garry wants this.
-  - Romans done (December 2026): no verse skipped; 40 thin spots filled, mostly cruxes asked but not argued. Do the other books the same way.
 
 - `notes/dictionary-gaps.md`: words the commentary uses that the Theological Dictionary lacks or doesn't recognise. Garry wants to return to it.
