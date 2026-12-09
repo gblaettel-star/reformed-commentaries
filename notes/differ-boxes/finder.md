@@ -19,6 +19,9 @@ You only READ and REPORT. Do not edit any repository file, and do not commit or 
 3. **Agrees.** Does the box agree with positions.json, and with the commentary’s own decisions in CLAUDE.md? Flag POSITION for any disagreement, and for a contested question the box takes a view on that positions.json does not cover at all (list those separately: they go to Garry).
 4. **Consistent.** Does it contradict another paragraph of the same entry, or a box on the same question elsewhere in your books? Flag CLASH (quote both).
 5. **Needed and sound.** Is it a real debate among Christians (not a question nobody disputes)? Are its facts right (who holds what, dates, verses quoted exactly)? Is it clear and not overcrowded (one question, each view in a sentence or two, the view and its reason)? Flag NOT-A-DEBATE, FACT, or CROWDED.
+6. **Repeated.** Is the same debate given again in another box in your books? Flag REPEAT (name both): the fix keeps the fuller box and points to it from the other.
+
+Lessons from the pilot (Romans, Revelation): the commonest faults were STRAW (“some say” where a named tradition holds the view, and its best text missing) and CROWDED (two or three debates in one box). Exegetical questions with no position in positions.json need none: list them under For Garry only if they touch doctrine. List any use of “hyper-Calvinist” (its meaning is awaiting Garry’s decision: denial of the free offer, or the view that God causes sin as he causes faith).
 
 Be strict but fair. Most boxes will be fine: say so in one line. Do not ask for longer boxes: good boxes are short. Check quotations with verse.py only where a quotation looks wrong. Names: Timothy Keller only as “Timothy Keller often pointed out that…”; N. T. Wright only as a holder of a view the commentary does not take.
 
