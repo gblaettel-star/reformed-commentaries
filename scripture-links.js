@@ -238,7 +238,17 @@ function linkifyScripture(root, curBook, curChapter){
 
       if (!frag) frag = document.createDocumentFragment();
       if (start > last) frag.appendChild(document.createTextNode(text.slice(last, start)));
-      frag.appendChild(mkLink(m[0], canon, cv));
+      // "3:6, 14" or "vv. 5, 7": link each verse in the list on its own, so that
+      // "14" opens 3:14 rather than the whole list opening at 3:6.
+      var segs = m[0].split(/(,[\s\u00A0]?)/);
+      if (segs.length > 1 && /[:.]/.test(cv)){
+        var ch = cv.split(/[:.]/)[0];
+        frag.appendChild(mkLink(segs[0], canon, cv.split(',')[0]));
+        for (var si = 1; si + 1 < segs.length; si += 2){
+          frag.appendChild(document.createTextNode(segs[si]));
+          frag.appendChild(mkLink(segs[si + 1], canon, ch + ':' + segs[si + 1]));
+        }
+      } else frag.appendChild(mkLink(m[0], canon, cv));
       last = end; prevEnd = end;
     }
     if (frag){
