@@ -8,7 +8,8 @@
 - **Hebrews: done** (December 2026, v4655). 50 quotations and central allusions; 33 already fine; 22 edits across Hebrews and five Old Testament books. Findings: `hebrews-findings.md`.
 - **Acts: done** (December 2026, v4657). 44 quotations and central allusions; 37 already fine or nearly; 28 edits across Acts and seven Old Testament books. Findings: `acts-findings.md`.
 - **Mark: done** (December 2026, v4659). 31 quotations and central allusions; 24 already fine; 9 edits in Mark, Deuteronomy and Isaiah. Findings: `mark-findings.md`.
-- **Next:** Luke, then the rest in the order below.
+- **Luke: done** (December 2026, v4661). 39 quotations and central allusions; 29 already fine; 17 edits in Luke, Isaiah and Genesis. Findings: `luke-findings.md`.
+- **Next:** John, then the rest in the order below.
 
 ## The method (it worked; keep it)
 1. **Find.** For each book, finder agents follow `finder.md`. They only read and write a findings file (in the session’s scratchpad). About 30 quotations per finder.
@@ -41,7 +42,6 @@
 - **Mark** (one finder, one writer, about 290,000 tokens): the gaps were where Mark had not caught up with Matthew’s new lines (Psalm 22 at 15:34, Psalm 118’s king at 11:9 and 12:10). For Luke and John, have the finder compare each shared quotation with the revised Matthew and Mark notes.
 
 ## Order for the remaining books (heaviest first; suggested finder splits)
-5. **Luke** (about 25): one finder. Same overlap check.
 6. **John** (about 15): one finder.
 7. **1 Corinthians** (about 17) and **2 Corinthians** (about 10): one finder.
 8. **Galatians** (about 10) and **Ephesians** (about 5): one finder.
