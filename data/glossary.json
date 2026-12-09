@@ -1343,14 +1343,16 @@
   "r": 0.0241
  },
  {
-  "n": "Flesh (Pauline)",
+  "n": "Flesh",
   "a": "flesh",
-  "w": "sarx (Greek): flesh; in Paul’s contrast with the Spirit, not the physical body but the fallen self oriented away from God",
-  "g": "When Paul sets the “flesh” against the Spirit, he is not talking about the physical body, though elsewhere he can use the word of the body or of ordinary human life (Galatians 2:20). He is not a Greek dualist who thinks matter is evil and spirit is good. The body is God’s creation and will one day be resurrected.",
+  "w": "bāśār (Hebrew) / sarx (Greek): flesh; the body and bodily life, human beings in their frailty, family kinship, and in Paul’s contrast with the Spirit, fallen human nature turned away from God",
+  "g": "In the Old Testament bāśār is first the body’s flesh, and from there it comes to mean human beings, and living creatures, in their weakness and mortality. “All flesh is grass, and all its beauty is like the flower of the field” (Isaiah 40:6). God “remembered that they were but flesh, a wind that passes and comes not again” (Psalm 78:39). Set beside God, flesh is weakness: “What can flesh do to me?” (Psalm 56:4); “Cursed is the man who trusts in man and makes flesh his strength” (Jeremiah 17:5). This is not yet a word for sin. It describes what we are as creatures: dependent, passing and easily broken, in need of the God whose word “will stand forever” (Isaiah 40:8).",
   "m": [
-   "the flesh"
+   "the flesh",
+   "flesh"
   ],
-  "r": 0.1239
+  "r": 1,
+  "c": 1
  },
  {
   "n": "Forgiving One Another",
@@ -4265,5 +4267,133 @@
    "household codes"
   ],
   "r": 1
+ },
+ {
+  "n": "The World",
+  "a": "the-world",
+  "w": "kosmos (Greek): order, adornment; then the world, the universe, humanity, and in John and Paul the human world organised against God; aiōn (Greek): age, as in “this world” (Romans 12:2); tēbēl (Hebrew): the world, the inhabited earth",
+  "g": "The Bible speaks of “the world” in more than one sense, and much confusion comes from mixing them up. Sometimes it means the created universe, which God made and called “very good” (Genesis 1:31): “The earth is the LORD’s and the fullness thereof, the world and those who dwell therein” (Psalm 24:1). Sometimes it means the human race that God made and loves: “For God so loved the world, that he gave his only Son” (John 3:16). And often, especially in John and Paul, it means fallen humanity as a whole, organised in its thinking, desires and loyalties without God and against him. The Greek word kosmos first meant order or adornment (Peter uses it of outward “adorning”, 1 Peter 3:3), and came to mean the ordered world. John can move between these senses in a single verse: “He was in the world, and the world was made through him, yet the world did not know him” (John 1:10).",
+  "m": [
+   "the world",
+   "worldliness",
+   "worldly"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Blood",
+  "a": "blood",
+  "w": "dām (Hebrew) / haima (Greek): blood; in sacrifice, a life given up in death; “the blood of Christ” is his life laid down on the cross for sinners",
+  "g": "From the beginning the Bible treats blood as sacred, because it stands for life, and life belongs to God. When Cain killed his brother, God said, “The voice of your brother’s blood is crying to me from the ground” (Genesis 4:10). After the flood God gave Noah meat to eat, but not its blood: “But you shall not eat flesh with its life, that is, its blood” (Genesis 9:4). And he guarded human life with a solemn rule: “Whoever sheds the blood of man, by man shall his blood be shed, for God made man in his own image” (Genesis 9:6). To shed blood is to take a life, and innocent blood cries out for justice.",
+  "m": [
+   "blood of christ",
+   "christ's blood",
+   "blood of jesus",
+   "precious blood",
+   "blood of the covenant",
+   "blood of the lamb",
+   "shedding of blood",
+   "his blood"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Marriage",
+  "a": "marriage",
+  "w": "gamos (Greek): marriage, a wedding; in Hebrew a man “takes a wife”, and Malachi calls her “your wife by covenant” (berît, covenant): the lifelong union of one man and one woman",
+  "g": "Marriage was God’s idea before it was ours. After making the man, God said, “It is not good that the man should be alone; I will make him a helper fit for him” (Genesis 2:18). He made the woman and brought her to him, and Scripture draws the lesson for every generation: “Therefore a man shall leave his father and his mother and hold fast to his wife, and they shall become one flesh” (Genesis 2:24). Here are the marks of marriage: one man and one woman, a public leaving and a lifelong holding fast, and a union of the whole person, body included. It is the only place God gives for sexual union, and it is to “be held in honor among all” (Hebrews 13:4). It is a covenant made before God, not merely a contract or a feeling: Malachi rebuked men who abandoned “the wife of your youth”, “though she is your companion and your wife by covenant” (Malachi 2:14). Because marriage is a creation gift for all people, believers or not, it is not a sacrament, as Rome counts it; Christ gave his church two ordinances, baptism and the Lord’s Supper. See also Become One Flesh and Creation ordinances.",
+  "m": [
+   "marriage",
+   "marriages",
+   "divorce",
+   "remarriage"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Wealth and Poverty",
+  "a": "wealth-and-poverty",
+  "w": "‘ōsher (Hebrew) / ploutos (Greek): wealth, riches; ‘ānî and ’ebyôn (Hebrew): the poor and afflicted, the needy; ptōchos (Greek): poor, destitute; mamōnas (Greek, from Aramaic): money, wealth, possessions",
+  "g": "Scripture never calls wealth evil in itself. God made a good world and gives its fruits to his people: “it is he who gives you power to get wealth” (Deuteronomy 8:18). Abraham, Job and David were rich, and God “richly provides us with everything to enjoy” (1 Timothy 6:17). Yet the Bible warns about riches as sharply as about almost anything. “For the love of money is a root of all kinds of evils” (1 Timothy 6:10). Jesus said, “You cannot serve God and money” (Matthew 6:24), and “It is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God” (Mark 10:25). Wealth tempts us to trust what is uncertain, to forget God, and to think that life consists “in the abundance of his possessions” (Luke 12:15). The wise man’s prayer asks for neither extreme: “give me neither poverty nor riches; feed me with the food that is needful for me” (Proverbs 30:8). See also Covetousness.",
+  "m": [
+   "wealth and poverty",
+   "wealth",
+   "poverty",
+   "the poor",
+   "love of money"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Honour and Shame",
+  "a": "honour-and-shame",
+  "w": "bôsh (Hebrew): to be ashamed, to be put to shame; kābôd (Hebrew): honour, glory; aischynē (Greek): shame, disgrace; timē (Greek): honour, value, price",
+  "g": "Sin brings guilt, and it also brings shame. Guilt is a fact before God the Judge: I have done wrong and deserve punishment, whether I feel it or not. Shame is the experience of being exposed and found unworthy before eyes: God’s, other people’s, and our own. Guilt says, “I did wrong”; shame says, “I am wrong.” The Bible speaks of both, and its world thought much in terms of honour and shame, where a person’s standing before family and community mattered enormously. The words shame, disgrace and reproach run through the Psalms and the Prophets, and God says, “those who honor me I will honor” (1 Samuel 2:30). Some shame we bring on ourselves. Much is put on people by others, through cruelty, rejection, poverty or abuse.",
+  "m": [
+   "honour and shame",
+   "honor and shame",
+   "shame",
+   "ashamed"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Son of God",
+  "a": "son-of-god",
+  "w": "huios tou theou (Greek): “Son of God”; in the Old Testament used of Israel, of David’s royal heir, of angels and of Adam, and in its full sense of Jesus Christ, the eternal Son who shares the Father’s nature",
+  "g": "The phrase is used in several ways before Christ comes. God called Israel “my firstborn son” (Exodus 4:22) and said, “out of Egypt I called my son” (Hosea 11:1): the nation he had chosen, loved and rescued. He promised David that his royal heir would be his son: “I will be to him a father, and he shall be to me a son” (2 Samuel 7:14). In Psalm 2 the LORD says to his anointed king, “You are my Son; today I have begotten you” (Psalm 2:7). Angels are called “the sons of God” (Job 1:6; 38:7), heavenly beings in God’s court; whether the “sons of God” of Genesis 6:2 are angels is a question this commentary leaves open. Luke ends Jesus’ family line with “the son of Adam, the son of God” (Luke 3:38): Adam had no human father, and was made in God’s likeness as a son bears his father’s (Genesis 5:1–3). In Hebrew speech “son of” can describe belonging and likeness as well as birth.",
+  "m": [
+   "son of god"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Son of David",
+  "a": "son-of-david",
+  "w": "ben-dawid (Hebrew) / huios Dauid (Greek): “son of David”; a descendant of King David, and the title of the promised King from his line",
+  "g": "When David wanted to build a house for God, God promised instead to build a house for David: “I will raise up your offspring after you, who shall come from your body, and I will establish his kingdom” (2 Samuel 7:12). “I will establish the throne of his kingdom forever” (2 Samuel 7:13), and the heir would be God’s own son (2 Samuel 7:14; see Son of God). Solomon, “son of David, king of Israel” (Proverbs 1:1), was the first heir, but the promise reached far beyond him: “Your throne shall be established forever” (2 Samuel 7:16). Psalm 89 holds God to his oath: “I will not lie to David” (Psalm 89:35).",
+  "m": [
+   "son of david"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Parables",
+  "a": "parables",
+  "w": "māšāl (Hebrew) / parabolē (Greek): a comparison or figurative saying; used of proverbs, riddles, taunts and stories, and above all of the stories Jesus told about the kingdom of God",
+  "g": "The Hebrew word māšāl covers a wide range: a proverb (Solomon spoke “3,000 proverbs”, 1 Kings 4:32), a byword, a taunt, a riddle, an oracle, and a story with a point. Ezekiel was told to “propound a riddle, and speak a parable to the house of Israel” (Ezekiel 17:2). The best-known Old Testament parable is Nathan’s story of the rich man who took the poor man’s lamb, which led David to condemn himself before Nathan said, “You are the man!” (2 Samuel 12:7). Isaiah’s song of the vineyard does the same to Judah (Isaiah 5:1–7). The Greek Old Testament usually rendered māšāl with parabolē, the word the Gospels use, and it too is broad: in Luke 4:23 it is used of the proverb “Physician, heal yourself.”",
+  "m": [
+   "parable",
+   "parables"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "The Lord’s Discipline",
+  "a": "the-lords-discipline",
+  "w": "mûsār (Hebrew) / paideia (Greek): discipline, correction, training; the upbringing a father gives his children, used of God’s loving training of his people through correction and hardship",
+  "g": "Scripture often describes God’s dealings with his people as a father bringing up his children. After forty years in the wilderness Moses told Israel, “as a man disciplines his son, the LORD your God disciplines you” (Deuteronomy 8:5): the hunger, the manna and the long road had been humbling and teaching them (Deuteronomy 8:2–3). Proverbs says, “My son, do not despise the LORD’s discipline or be weary of his reproof, for the LORD reproves him whom he loves, as a father the son in whom he delights” (Proverbs 3:11–12). The Hebrew mûsār and the Greek paideia both belong to the raising of children: instruction, correction and training together. It is not only punishment for wrongdoing; it is everything a wise father does to form his child.",
+  "m": [
+   "the lord's discipline",
+   "discipline of the lord",
+   "god's discipline",
+   "the lord disciplines",
+   "god disciplines",
+   "disciplines us",
+   "disciplines his children",
+   "fatherly discipline",
+   "the father's discipline",
+   "chastening"
+  ],
+  "r": 1,
+  "c": 1
  }
 ]
