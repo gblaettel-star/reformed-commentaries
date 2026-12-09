@@ -12,7 +12,8 @@
 - **John: done** (December 2026, v4664). 25 quotations and central allusions; 18 already fine; 16 edits in John and four Old Testament books. The protected Romans 11 line at John 19:37–38 [7] was left untouched (a finder asked to adjust its emphasis; declined, as it already says the prophecy begins at the cross). Findings: `john-findings.md`.
 - **1 and 2 Corinthians: done** (December 2026, v4666). 41 quotations and central allusions; 29 already fine; 16 edits in both letters and five Old Testament books. Findings: `corinthians-findings.md`.
 - **Galatians and Ephesians: done** (December 2026, v4668). 25 quotations and central allusions; 16 already fine; 13 edits in both letters, Genesis and Isaiah. Findings: `galatians-ephesians-findings.md`.
-- **Next:** 1 Peter, James and 2 Peter, then the rest in the order below.
+- **1 Peter, James and 2 Peter: done** (December 2026, v4670). 31 quotations; 19 already fine; 16 edits in the three letters, Isaiah and Proverbs. Findings: `peter-james-findings.md`.
+- **Next:** the rest (Philippians to Jude), then Revelation, in the order below.
 
 ## The method (it worked; keep it)
 1. **Find.** For each book, finder agents follow `finder.md`. They only read and write a findings file (in the session’s scratchpad). About 30 quotations per finder.
@@ -45,7 +46,6 @@
 - **Mark** (one finder, one writer, about 290,000 tokens): the gaps were where Mark had not caught up with Matthew’s new lines (Psalm 22 at 15:34, Psalm 118’s king at 11:9 and 12:10). For Luke and John, have the finder compare each shared quotation with the revised Matthew and Mark notes.
 
 ## Order for the remaining books (heaviest first; suggested finder splits)
-9. **1 Peter** (about 12), **James** (about 4) and **2 Peter**: one finder.
 10. **The rest:** Philippians, Colossians, 1–2 Thessalonians, 1–2 Timothy, Titus, Philemon, 1–3 John, Jude: one finder (few quotations; Jude’s Enoch is not Old Testament, but its note should say so).
 11. **Revelation:** almost no formal quotations but hundreds of allusions. Use a special brief: only the central allusions (e.g. Daniel 7, Ezekiel 1, Zechariah 12:10, Isaiah 65), and check against positions.json on the millennium and the return.
 
