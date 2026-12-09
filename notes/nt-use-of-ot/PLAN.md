@@ -9,7 +9,8 @@
 - **Acts: done** (December 2026, v4657). 44 quotations and central allusions; 37 already fine or nearly; 28 edits across Acts and seven Old Testament books. Findings: `acts-findings.md`.
 - **Mark: done** (December 2026, v4659). 31 quotations and central allusions; 24 already fine; 9 edits in Mark, Deuteronomy and Isaiah. Findings: `mark-findings.md`.
 - **Luke: done** (December 2026, v4661). 39 quotations and central allusions; 29 already fine; 17 edits in Luke, Isaiah and Genesis. Findings: `luke-findings.md`.
-- **Next:** John, then the rest in the order below.
+- **John: done** (December 2026, v4664). 25 quotations and central allusions; 18 already fine; 16 edits in John and four Old Testament books. The protected Romans 11 line at John 19:37–38 [7] was left untouched (a finder asked to adjust its emphasis; declined, as it already says the prophecy begins at the cross). Findings: `john-findings.md`.
+- **Next:** 1 and 2 Corinthians, then the rest in the order below.
 
 ## The method (it worked; keep it)
 1. **Find.** For each book, finder agents follow `finder.md`. They only read and write a findings file (in the session’s scratchpad). About 30 quotations per finder.
@@ -42,7 +43,6 @@
 - **Mark** (one finder, one writer, about 290,000 tokens): the gaps were where Mark had not caught up with Matthew’s new lines (Psalm 22 at 15:34, Psalm 118’s king at 11:9 and 12:10). For Luke and John, have the finder compare each shared quotation with the revised Matthew and Mark notes.
 
 ## Order for the remaining books (heaviest first; suggested finder splits)
-6. **John** (about 15): one finder.
 7. **1 Corinthians** (about 17) and **2 Corinthians** (about 10): one finder.
 8. **Galatians** (about 10) and **Ephesians** (about 5): one finder.
 9. **1 Peter** (about 12), **James** (about 4) and **2 Peter**: one finder.
