@@ -51,8 +51,7 @@ Batch 4 written and published 9 December 2026, after a fresh scan of all the not
 widened): The World, Blood, Marriage, Wealth and Poverty, Honour and Shame, Son of God, Son of David,
 Parables, The Lord’s Discipline; "Flesh (Pauline)" widened into "Flesh" (same anchor). The same scan found
 common forms that were not linking (idols, prophets, apostles, disciples, Holy Spirit, the cross); their
-match words were added. Left from that scan for a later batch: preaching, healing and miracles,
-fellowship, anxiety.
+match words were added. Batch 5 (9 December 2026): Preaching, Healing and Miracles, Fellowship, Anxiety. The scan list is done.
 Still to write: everything below that is not in those lists.
 
 Doctrine:
