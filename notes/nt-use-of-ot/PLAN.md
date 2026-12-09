@@ -4,7 +4,8 @@
 
 ## Status
 - **Matthew: done** (trial, December 2026, v4651). 66 quotations and central allusions; 45 already fine; 24 edits across Matthew and eight Old Testament books. Findings: `matthew-findings.md`.
-- **Next:** the other 26 books, in the order below.
+- **Romans: done** (December 2026, v4653). 64 quotations and central allusions; 40 already fine; 30 edits across Romans and seven Old Testament books. Findings: `romans-findings.md`.
+- **Next:** Hebrews, then the rest in the order below.
 
 ## The method (it worked; keep it)
 1. **Find.** For each book, finder agents follow `finder.md`. They only read and write a findings file (in the session’s scratchpad). About 30 quotations per finder.
@@ -31,10 +32,10 @@
 - **Writers repeat themselves** across neighbouring entries (the same sentence at 27:43 and 27:46). Read the edits of one chapter together.
 - **Psalm 22** is read throughout as David’s own lament, fulfilled in his greater Son. Keep other psalm quotations in that line (the king’s words first, fulfilled in Christ) unless the psalm itself points beyond David (e.g. Psalm 110, which positions.json covers).
 - Cost: two finders and one writer for Matthew, roughly 460,000 tokens in all.
+- **Romans** (three finders, two writers, about 780,000 tokens): most gaps were wording (Paul quotes the Greek Old Testament, and the note did not say so) rather than first settings. Where a long chain of quotations (3:10–18) first described the psalmists’ enemies, one sentence on the whole chain did the job. Two writers can run at once if their Romans chapters and Old Testament verses don’t overlap; give each its own edits folder.
 
 ## Order for the remaining books (heaviest first; suggested finder splits)
-1. **Romans** (about 60): chapters 1–8, 9–11, 12–16.
-2. **Hebrews** (about 35): 1–6, 7–13.
+1. **Hebrews** (about 35): 1–6, 7–13.
 3. **Acts** (about 40): 1–7, 8–28.
 4. **Mark** (about 30): one finder. Much overlaps Matthew; check the Mark notes agree with Matthew’s new lines.
 5. **Luke** (about 25): one finder. Same overlap check.
