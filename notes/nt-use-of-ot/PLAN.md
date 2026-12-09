@@ -13,7 +13,10 @@
 - **1 and 2 Corinthians: done** (December 2026, v4666). 41 quotations and central allusions; 29 already fine; 16 edits in both letters and five Old Testament books. Findings: `corinthians-findings.md`.
 - **Galatians and Ephesians: done** (December 2026, v4668). 25 quotations and central allusions; 16 already fine; 13 edits in both letters, Genesis and Isaiah. Findings: `galatians-ephesians-findings.md`.
 - **1 Peter, James and 2 Peter: done** (December 2026, v4670). 31 quotations; 19 already fine; 16 edits in the three letters, Isaiah and Proverbs. Findings: `peter-james-findings.md`.
-- **Next:** the rest (Philippians to Jude), then Revelation, in the order below.
+- **Philippians to Jude: done** (December 2026, v4672). 42 quotations and central allusions; 32 already fine; 15 edits. Findings: `letters-findings.md`.
+- **Revelation: done** (December 2026, v4672). 30 central allusions; 19 already fine; 24 edits. “Root of David” (*rhiza*) now follows the lexicon (shoot, descendant), with “David’s Lord” resting on Matthew 22:41–45. Findings: `revelation-findings.md`.
+- **The whole New Testament is done.** About 430 quotations and central allusions checked; about 250 edits across the New Testament and the Old Testament notes they quote. Garry added one position on the way: “Psalm 22” (positions.json).
+- **Still to do:** the CLAUDE.md line (see “When done”), once Garry agrees.
 
 ## The method (it worked; keep it)
 1. **Find.** For each book, finder agents follow `finder.md`. They only read and write a findings file (in the session’s scratchpad). About 30 quotations per finder.
