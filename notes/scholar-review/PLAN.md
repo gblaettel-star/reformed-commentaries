@@ -17,3 +17,4 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | Philippians (trial) | Moisés Silva (BECNT); Frank Thielman (NIVAC); Dennis E. Johnson (REC) | 23 | v4701 | 10 Dec 2026 |
 | Matthew 1–7 | D. A. Carson (EBC); Leon Morris (Pillar); Daniel M. Doriani (REC) | 22 | v4703 | 10 Dec 2026 |
 | Matthew 8–13 | D. A. Carson (EBC); Leon Morris (Pillar); Daniel M. Doriani (REC); R. T. France (NICNT) for other views | 26 | v4704 | 10 Dec 2026 |
+| Matthew 14–20 | D. A. Carson (EBC); Leon Morris (Pillar); Daniel M. Doriani (REC); R. T. France (NICNT) for other views | 26 | v4705 | 10 Dec 2026 |
