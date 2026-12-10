@@ -80,3 +80,4 @@ Every note should draw its reading from the text, give the strongest other view 
 ## Kept for later
 
 - `notes/dictionary-gaps.md`: words the commentary uses that the Theological Dictionary lacks or doesn't recognise. Garry wants to return to it.
+- **Open task: scholar-lens review of the Old Testament.** The New Testament is done (v4730, 10 Dec 2026). Start with Genesis after Garry's allowance resets (Tuesday 15 Dec 2026), then go in canonical order. Method, ground rules and the "Books done" table are in `notes/scholar-review/PLAN.md`.

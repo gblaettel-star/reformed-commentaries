@@ -44,3 +44,5 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | Revelation 12–22 | G. K. Beale (NIGTC); Grant R. Osborne (BECNT) for the premillennial view; Robert H. Mounce (NICNT) | 35 | v4730 | 10 Dec 2026 |
 
 **New Testament complete (10 Dec 2026).**
+
+**Next (open task):** the Old Testament, in canonical order, starting with Genesis on or after Tuesday 15 Dec 2026, when Garry's allowance resets. Use the same method and log each stretch in the table above.
