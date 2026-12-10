@@ -26,3 +26,4 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | Luke 17–24 | Darrell L. Bock (BECNT); I. Howard Marshall (NIGTC) for other views; Philip G. Ryken (REC); R. T. France for the AD 70 view | 31 | v4712 | 10 Dec 2026 |
 | John 1–7 | D. A. Carson (Pillar); Andreas J. Köstenberger (BECNT); Leon Morris (NICNT) | 25 | v4713 | 10 Dec 2026 |
 | John 8–14 | D. A. Carson (Pillar); Andreas J. Köstenberger (BECNT); Leon Morris (NICNT) | 32 | v4715 | 10 Dec 2026 |
+| John 15–21 | D. A. Carson (Pillar); Andreas J. Köstenberger (BECNT); Leon Morris (NICNT) | 28 | v4716 | 10 Dec 2026 |
