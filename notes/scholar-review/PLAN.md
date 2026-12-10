@@ -4,6 +4,7 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 
 ## Ground rules
 - The scholars are a lens for finding weaknesses, not an endorsement. The notes never quote them, cite them or claim their support.
+- Where a reviewer clearly holds a different view on a real point, it may go in that verse’s “Where Christians differ” box (strongest case, then the commentary’s view). Name the scholar as its holder only when certain it is their published view.
 - Notes must still agree with data/positions.json; anything needing a position change goes to Garry.
 - Only real improvements (exegesis, flow of argument, Greek and Hebrew where it matters, setting, connections, overstated claims, drifting application). About 20–30 edits per book, so the review stays focused.
 - Each book: findings in `<book>-findings.md` here; edits reviewed against positions.json, then published with notes/tools/pubq.sh.
