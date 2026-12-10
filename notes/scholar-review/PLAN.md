@@ -41,3 +41,6 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | James and 1 Peter | Douglas J. Moo (Pillar); Dan G. McCartney (BECNT); Karen H. Jobes (BECNT); Thomas R. Schreiner (NAC); Peter H. Davids (NICNT) for other views | 44 | v4728 | 10 Dec 2026 |
 | 2 Peter, Jude, 1–3 John | Douglas J. Moo; Gene L. Green (BECNT); Richard Bauckham (WBC) for other views; Colin G. Kruse (Pillar); Robert W. Yarbrough (BECNT); I. Howard Marshall (NICNT) | 42 | v4728 | 10 Dec 2026 |
 | Revelation 1–11 | G. K. Beale (NIGTC); Grant R. Osborne (BECNT) for the futurist view; Robert H. Mounce (NICNT) | 37 | v4729 | 10 Dec 2026 |
+| Revelation 12–22 | G. K. Beale (NIGTC); Grant R. Osborne (BECNT) for the premillennial view; Robert H. Mounce (NICNT) | 35 | v4730 | 10 Dec 2026 |
+
+**New Testament complete (10 Dec 2026).**
