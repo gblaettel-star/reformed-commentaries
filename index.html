@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4731"></script>
+<script src="display.js?v=4732"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -764,7 +764,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4731"></script>
+<script src="scripture-links.js?v=4732"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1752,7 +1752,8 @@ function showVersion() {
       var mod = r.headers.get('last-modified');
       return r.text().then(function(txt){
         var live = (txt.match(/commentaries-v(\d+)/) || [])[1];
-        var when = mod ? new Date(mod).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+        var d = mod ? new Date(mod) : null;
+        var when = d ? d.toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) + ', ' + d.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' }) : '';
         if (!mine) mine = live;
         var line = 'Version ' + mine + (live === mine && when ? ' · ' + when : '');
         if (live && mine && live !== mine) line += ' · version ' + live + ' is ready — close and reopen the app';
