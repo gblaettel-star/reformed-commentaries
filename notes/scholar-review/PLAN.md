@@ -36,3 +36,4 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | Galatians | Douglas J. Moo (BECNT); Thomas R. Schreiner (ZECNT); F. F. Bruce (NIGTC) | 31 | v4723 | 10 Dec 2026 |
 | Colossians and Philemon | Douglas J. Moo (Pillar); Peter T. O'Brien (WBC); David W. Pao (ZECNT) | 41 | v4724 | 10 Dec 2026 |
 | 1–2 Thessalonians | Jeffrey A. D. Weima (BECNT); Gene L. Green (Pillar); Gordon D. Fee (NICNT) for other views | 48 | v4725 | 10 Dec 2026 |
+| Hebrews | Peter T. O'Brien (Pillar); William L. Lane (WBC); F. F. Bruce (NICNT) | 40 | v4726 | 10 Dec 2026 |
