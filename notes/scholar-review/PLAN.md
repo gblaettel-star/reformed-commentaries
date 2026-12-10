@@ -19,3 +19,4 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | Matthew 8–13 | D. A. Carson (EBC); Leon Morris (Pillar); Daniel M. Doriani (REC); R. T. France (NICNT) for other views | 26 | v4704 | 10 Dec 2026 |
 | Matthew 14–20 | D. A. Carson (EBC); Leon Morris (Pillar); Daniel M. Doriani (REC); R. T. France (NICNT) for other views | 26 | v4705 | 10 Dec 2026 |
 | Matthew 21–28 | D. A. Carson (EBC); Leon Morris (Pillar); Daniel M. Doriani (REC); R. T. France (NICNT) for the AD 70 view | 29 | v4706 | 10 Dec 2026 |
+| Mark 1–8 | William L. Lane (NICNT); James R. Edwards (Pillar); Robert H. Stein (BECNT) | 29 | v4707 | 10 Dec 2026 |
