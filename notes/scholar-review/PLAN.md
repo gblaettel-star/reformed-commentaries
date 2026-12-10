@@ -27,3 +27,4 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | John 1–7 | D. A. Carson (Pillar); Andreas J. Köstenberger (BECNT); Leon Morris (NICNT) | 25 | v4713 | 10 Dec 2026 |
 | John 8–14 | D. A. Carson (Pillar); Andreas J. Köstenberger (BECNT); Leon Morris (NICNT) | 32 | v4715 | 10 Dec 2026 |
 | John 15–21 | D. A. Carson (Pillar); Andreas J. Köstenberger (BECNT); Leon Morris (NICNT) | 28 | v4716 | 10 Dec 2026 |
+| Romans 1–8 | Douglas J. Moo (NICNT); Thomas R. Schreiner (BECNT); John Murray (NICNT) | 26 | v4717 | 10 Dec 2026 |
