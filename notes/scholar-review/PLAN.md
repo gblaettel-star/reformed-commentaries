@@ -22,3 +22,4 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | Mark 1–8 | William L. Lane (NICNT); James R. Edwards (Pillar); Robert H. Stein (BECNT) | 29 | v4707 | 10 Dec 2026 |
 | Mark 9–16 | William L. Lane (NICNT); James R. Edwards (Pillar); Robert H. Stein (BECNT) | 27 | v4708 | 10 Dec 2026 |
 | Luke 1–8 | Darrell L. Bock (BECNT); I. Howard Marshall (NIGTC) for other views; Philip G. Ryken (REC) | 27 | v4709 | 10 Dec 2026 |
+| Luke 9–16 | Darrell L. Bock (BECNT); I. Howard Marshall (NIGTC) for other views; Philip G. Ryken (REC) | 24 | v4711 | 10 Dec 2026 |
