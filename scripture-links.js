@@ -19,6 +19,14 @@
   // On phones the side margins of the zoomed areas stay the same width at every text size
   // (the zoom would otherwise widen them too), so large text keeps more words to a line.
   st.textContent += '@media(max-width:640px){[data-tsm]{padding-left:calc(var(--tsl) / max(var(--ts,1),1))!important;padding-right:calc(var(--tsr) / max(var(--ts,1),1))!important}}';
+  // Easier tapping: small controls get a larger invisible touch area (their look is unchanged),
+  // and the filter chips on the study pages grow with the text size, up to 150%.
+  st.textContent += '#refnav a,.home-link,.vjump-close,.gl-close{position:relative}'
+    + '#refnav a::after,.home-link::after,.vjump-close::after,.gl-close::after{content:"";position:absolute;inset:-8px}'
+    + '.filter-btn,.theme-btn,.month-chip{zoom:min(var(--ts,1),1.5);min-height:1.9rem}'
+    + '.index-toggle,.term-index-toggle{min-height:44px}'
+    + '.copy-btn::after,.refbm-btn::after{content:"";position:absolute;inset:-9px}'
+    + '#ts-range{height:2.75rem}';
   (document.head || document.documentElement).appendChild(st);
   function keepMargins() {
     document.querySelectorAll('main,.intro-banner,.page-scope').forEach(function (e) {
