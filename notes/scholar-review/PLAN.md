@@ -38,3 +38,5 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | 1–2 Thessalonians | Jeffrey A. D. Weima (BECNT); Gene L. Green (Pillar); Gordon D. Fee (NICNT) for other views | 48 | v4725 | 10 Dec 2026 |
 | Hebrews | Peter T. O'Brien (Pillar); William L. Lane (WBC); F. F. Bruce (NICNT) | 40 | v4726 | 10 Dec 2026 |
 | 1–2 Timothy and Titus | George W. Knight III (NIGTC); William D. Mounce (WBC); Philip H. Towner (NICNT) | 49 | v4727 | 10 Dec 2026 |
+| James and 1 Peter | Douglas J. Moo (Pillar); Dan G. McCartney (BECNT); Karen H. Jobes (BECNT); Thomas R. Schreiner (NAC); Peter H. Davids (NICNT) for other views | 44 | v4728 | 10 Dec 2026 |
+| 2 Peter, Jude, 1–3 John | Douglas J. Moo; Gene L. Green (BECNT); Richard Bauckham (WBC) for other views; Colin G. Kruse (Pillar); Robert W. Yarbrough (BECNT); I. Howard Marshall (NICNT) | 42 | v4728 | 10 Dec 2026 |
