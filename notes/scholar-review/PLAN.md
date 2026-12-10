@@ -1,0 +1,15 @@
+# Scholar-lens review, book by book
+
+Garry’s idea (10 December 2026): for each book, read every note the way two or three of the most highly regarded Reformed, conservative, evangelical commentators on that book would, judging from their published commentaries, and make the improvements they would press for.
+
+## Ground rules
+- The scholars are a lens for finding weaknesses, not an endorsement. The notes never quote them, cite them or claim their support.
+- Notes must still agree with data/positions.json; anything needing a position change goes to Garry.
+- Only real improvements (exegesis, flow of argument, Greek and Hebrew where it matters, setting, connections, overstated claims, drifting application). About 20–30 edits per book, so the review stays focused.
+- Each book: findings in `<book>-findings.md` here; edits reviewed against positions.json, then published with notes/tools/pubq.sh.
+
+## Books done
+
+| Book | Reviewers (lens) | Edits | Version | Date |
+|---|---|---|---|---|
+| Philippians (trial) | Moisés Silva (BECNT); Frank Thielman (NIVAC); Dennis E. Johnson (REC) | in progress | – | Dec 2026 |
