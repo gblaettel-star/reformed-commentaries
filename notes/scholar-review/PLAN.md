@@ -13,4 +13,4 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 
 | Book | Reviewers (lens) | Edits | Version | Date |
 |---|---|---|---|---|
-| Philippians (trial) | Moisés Silva (BECNT); Frank Thielman (NIVAC); Dennis E. Johnson (REC) | in progress | – | Dec 2026 |
+| Philippians (trial) | Moisés Silva (BECNT); Frank Thielman (NIVAC); Dennis E. Johnson (REC) | 23 | v4701 | 10 Dec 2026 |
