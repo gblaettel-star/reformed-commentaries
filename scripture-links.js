@@ -16,7 +16,21 @@
   // iPhone Safari otherwise "autosizes" text on its own, which fights the zoom below:
   // the reading text then barely grows while pop-ups (sized directly) grow in full.
   st.textContent = 'main,.intro-banner,.page-scope{zoom:var(--ts,1)}html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:100%}';
+  // On phones the side margins of the zoomed areas stay the same width at every text size
+  // (the zoom would otherwise widen them too), so large text keeps more words to a line.
+  st.textContent += '@media(max-width:640px){[data-tsm]{padding-left:calc(var(--tsl) / max(var(--ts,1),1))!important;padding-right:calc(var(--tsr) / max(var(--ts,1),1))!important}}';
   (document.head || document.documentElement).appendChild(st);
+  function keepMargins() {
+    document.querySelectorAll('main,.intro-banner,.page-scope').forEach(function (e) {
+      if (e.hasAttribute('data-tsm')) return;
+      var s = getComputedStyle(e);   // the page's own padding, before the rule above applies
+      e.style.setProperty('--tsl', s.paddingLeft);
+      e.style.setProperty('--tsr', s.paddingRight);
+      e.setAttribute('data-tsm', '');
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', keepMargins);
+  else keepMargins();
 })();
 
 var ESV_BOOKS = (function(){

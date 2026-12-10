@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4696"></script>
+<script src="display.js?v=4697"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -568,8 +568,7 @@ footer:before{content:"✝";display:block;font-style:normal;color:var(--gold-sof
 html,body{overflow-x:clip;overscroll-behavior-x:none}
 #reader-screen,#content{max-width:100%;overflow-x:clip}
 #content{touch-action:pan-y pinch-zoom}
-/* On phones the reading page's side margins stay the same width at every text size (the zoom would otherwise widen them too), so large text keeps more words to a line. */
-@media(max-width:640px){#content{padding-left:calc(1.15rem / max(var(--ts,1),1));padding-right:calc(1.15rem / max(var(--ts,1),1))}}
+/* The reading page's side margins on phones are kept steady by scripture-links.js. */
 /* The text-size setting also enlarges the home screen and the panels for finding things
    (passage picker, search results, word pop-up), not only the reading pages. */
 #home-screen,#pk-body,#sx-mode,#sx-chips,#sx-chips2,#sx-body,#gl-sheet>p,#gl-sheet>.gl-acts{zoom:var(--ts,1)}
@@ -765,7 +764,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4696"></script>
+<script src="scripture-links.js?v=4697"></script>
 <script>
 const BOOKS = [
   // Old Testament
