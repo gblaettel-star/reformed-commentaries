@@ -1,0 +1,227 @@
+# Heading fixes: headings that now name the phrase the paragraph explains first
+
+198 headings changed; 20 candidates left alone (2 more, Hebrews 10:29, were already fixed).
+
+## Changed
+
+- 1corinthians 1:vv. 10–11: No divisions. → That all of you agree, and that there be no divisions.
+- 1corinthians 2:vv. 6–7: Doomed to pass away. → This age … doomed to pass away.
+- 1corinthians 2:vv. 9–10: The depths of God. → Searches everything, even the depths of God.
+- 1corinthians 4:vv. 6–7: For your benefit. → Applied … for your benefit.
+- 1corinthians 7:vv. 32–33: How to please his wife. → Worldly things, how to please his wife.
+- 1corinthians 9:vv. 26–27: Disqualified. → After preaching to others I myself should be disqualified.
+- 1corinthians 13:vv. 9–10: We know in part and we prophesy in part. → For we know in part and we prophesy in part.
+- 1corinthians 14:vv. 1–2: Especially that you may prophesy. → Earnestly desire the spiritual gifts, especially that you may prophesy.
+- 1corinthians 14:vv. 1–2: Mysteries in the Spirit. → No one understands him, but he utters mysteries in the Spirit.
+- 1corinthians 14:vv. 4–5: Even more to prophesy. → I want you all to speak in tongues, but even more to prophesy.
+- 1corinthians 14:vv. 13–15: My mind is unfruitful. → My spirit prays but my mind is unfruitful.
+- 1corinthians 16:vv. 1–2: The collection for the saints. → Now concerning the collection for the saints.
+- 1john 3:v. 2: We shall be like him. → When he appears we shall be like him.
+- 1john 3:v. 10: Whoever does not practice righteousness is not of God. → By this it is evident … whoever does not practice righteousness is not of God.
+- 1john 4:v. 4: Greater than he who is in the world. → He who is in you is greater than he who is in the world.
+- 1john 4:v. 7: Let us love one another. → Beloved, let us love one another.
+- 1john 4:v. 7: Born of God and knows God. → Whoever loves has been born of God and knows God.
+- 1john 5:v. 1: Whoever has been born of him. → Everyone who loves the Father loves whoever has been born of him.
+- 1john 5:v. 9: Concerning his Son. → He has borne concerning his Son.
+- 1john 5:v. 10: Has the testimony in himself. → Whoever believes in the Son of God has the testimony in himself.
+- 1kings 2:vv. 36–46: The brook Kidron. → Cross the brook Kidron, know for certain that you shall die.
+- 1kings 14:vv. 1–3: Abijah the son of Jeroboam fell sick. → At that time Abijah the son of Jeroboam fell sick.
+- 1samuel 1:vv. 9–11: Prayed to the LORD and wept bitterly. → She was deeply distressed and prayed to the LORD and wept bitterly.
+- 1thessalonians 3:vv. 12–13: With all his saints. → At the coming of our Lord Jesus with all his saints.
+- 1timothy 2:vv. 9–10: Women should adorn themselves. → Likewise also that women should adorn themselves.
+- 1timothy 6:vv. 3–5: The sound words. → Does not agree with the sound words.
+- 1timothy 6:vv. 9–10: Wandered away. → It is through this craving that some have wandered away.
+- 2corinthians 2:vv. 6–7: Turn to forgive and comfort him. → Rather turn to forgive and comfort him.
+- 2corinthians 4:vv. 1–2: By the mercy of God. → Therefore, having this ministry by the mercy of God.
+- 2corinthians 7:v. 1: Body and spirit. → Every defilement of body and spirit.
+- 2corinthians 8:v. 8: That your love also is genuine. → To prove … that your love also is genuine.
+- 2corinthians 10:vv. 7–8: I will not be ashamed. → Even if I boast a little too much … I will not be ashamed.
+- 2corinthians 11:v. 3: Sincere and pure devotion. → Led astray from a sincere and pure devotion.
+- 2corinthians 11:vv. 16–18: I too will boast. → Since many boast according to the flesh, I too will boast.
+- 2corinthians 12:v. 1: Visions and revelations. → Visions and revelations of the Lord.
+- 2john 1:vv. 7–9: Watch yourselves. → Watch yourselves … what we have worked for.
+- 2thessalonians 3:vv. 1–2: Pray for us. → Finally, brothers, pray for us.
+- 2thessalonians 3:vv. 4–5: Confidence in the Lord. → We have confidence in the Lord.
+- 2timothy 1:vv. 3–4: Night and day. → Constantly in my prayers night and day.
+- 2timothy 1:vv. 6–7: Fan into flame. → For this reason I remind you to fan into flame.
+- 2timothy 1:vv. 9–10: Now has been manifested. → Now has been manifested through the appearing of our Savior Christ Jesus.
+- 2timothy 1:vv. 11–12: He is able to guard. → I am convinced that he is able to guard.
+- 2timothy 2:vv. 1–2: Be strengthened. → You then, my child, be strengthened.
+- 2timothy 2:vv. 5–7: According to the rules. → Not crowned unless he competes according to the rules.
+- 2timothy 2:v. 15: One approved. → Do your best to present yourself to God as one approved.
+- 2timothy 2:vv. 20–21: Cleanses himself. → Cleanses himself from what is dishonorable.
+- 2timothy 2:vv. 20–21: Useful to the master. → Set apart as holy, useful to the master.
+- 2timothy 2:vv. 23–26: Foolish, ignorant controversies. → Have nothing to do with foolish, ignorant controversies.
+- 2timothy 2:vv. 23–26: The snare of the devil. → Come to their senses and escape from the snare of the devil.
+- acts 5:v. 28: Not to teach in this name. → We strictly charged you not to teach in this name.
+- acts 7:vv. 39–40: Our fathers refused to obey him. → Our fathers refused to obey him, but thrust him aside.
+- acts 8:vv. 32–33: Justice was denied him. → In his humiliation justice was denied him.
+- acts 8:vv. 34–35: Beginning with this Scripture. → Philip opened his mouth, and beginning with this Scripture.
+- acts 15:vv. 6–7: God made a choice among you. → In the early days God made a choice among you.
+- acts 20:vv. 7–8: Until midnight. → Paul talked with them … until midnight.
+- acts 27:v. 15: Could not face the wind. → The ship was caught and could not face the wind.
+- acts 27:vv. 22–23: Take heart. → Yet now I urge you to take heart.
+- daniel 11:vv. 3–4: His kingdom shall be broken. → As soon as he has arisen, his kingdom shall be broken.
+- ecclesiastes 2:vv. 12–14: And yet. → And yet I perceived that the same event happens to all of them.
+- ephesians 2:vv. 8–9: Not your own doing. → And this is not your own doing.
+- ephesians 5:v. 28: As their own bodies. → In the same way husbands should love their wives as their own bodies.
+- exodus 2:vv. 21-22: I have been a sojourner in a foreign land. → Gershom … I have been a sojourner in a foreign land.
+- ezekiel 22:vv. 9–12: They commit lewdness in your midst. → Who eat on the mountains; they commit lewdness in your midst.
+- genesis 7:vv. 17–20: Bore up the ark. → Bore up the ark … the waters prevailed.
+- hebrews 1:v. 3: The radiance of the glory. → He is the radiance of the glory.
+- hebrews 2:v. 10: Perfect through suffering. → The founder of their salvation perfect through suffering.
+- hebrews 3:v. 13: The deceitfulness of sin. → Hardened by the deceitfulness of sin.
+- hebrews 5:v. 7: Prayers and supplications. → Offered up prayers and supplications.
+- hebrews 6:vv. 9–10: Serving the saints. → For his name in serving the saints.
+- hebrews 7:vv. 13–14: Descended from Judah. → It is evident that our Lord was descended from Judah.
+- hebrews 7:vv. 23–25: To the uttermost. → He is able to save to the uttermost.
+- hebrews 7:vv. 26–28: Such a high priest. → It was indeed fitting that we should have such a high priest.
+- hebrews 8:v. 6: Better promises. → Enacted on better promises.
+- hebrews 9:v. 15: The mediator of a new covenant. → Therefore he is the mediator of a new covenant.
+- hebrews 9:vv. 27–28: To bear the sins of many. → So Christ, having been offered once to bear the sins of many.
+- hebrews 9:vv. 27–28: Eagerly waiting. → To save those who are eagerly waiting for him.
+- hebrews 10:vv. 11–14: The same sacrifices. → Offering repeatedly the same sacrifices.
+- hebrews 10:v. 39: Preserve their souls. → Destroyed … preserve their souls.
+- hebrews 11:vv. 13–16: A better country. → They desire a better country.
+- hebrews 11:vv. 29–31: The Red Sea. → The people crossed the Red Sea.
+- hebrews 11:vv. 32–34: And what more shall I say? → And what more shall I say? For time would fail me.
+- hebrews 11:vv. 35–38: Refusing to accept release. → Some were tortured, refusing to accept release.
+- hebrews 12:v. 1: A cloud of witnesses. → Therefore, since we are surrounded by so great a cloud of witnesses.
+- hebrews 12:v. 1: Every weight. → Lay aside every weight.
+- hebrews 12:vv. 5–6: Every son whom he receives. → Chastises every son whom he receives.
+- hebrews 12:v. 14: Peace with everyone. → Strive for peace with everyone.
+- hebrews 13:v. 9: Diverse and strange teachings. → Do not be led away by diverse and strange teachings.
+- hebrews 13:v. 9: Not benefited. → Have not benefited those devoted to them.
+- hebrews 13:vv. 10–12: No right to eat. → Those who serve the tent have no right to eat.
+- hebrews 13:vv. 22–25: My word of exhortation. → Bear with my word of exhortation.
+- hosea 7:vv. 8–10: Yet they do not return. → Yet they do not return … for all this.
+- hosea 8:vv. 8–10: The king and princes shall soon writhe. → Though they hire allies among the nations … the king and princes shall soon writhe.
+- hosea 12:vv. 1–2: Will punish Jacob according to his ways. → The LORD has an indictment … will punish Jacob according to his ways.
+- hosea 13:vv. 15–16: The east wind, the wind of the LORD. → Though he may flourish among his brothers … the east wind, the wind of the LORD.
+- jeremiah 3:vv. 4–5: Behold, you have spoken. → My father, you are the friend of my youth … Behold, you have spoken.
+- jeremiah 45:vv. 1–3: Woe is me! → Woe is me! For the LORD has added sorrow to my pain.
+- jeremiah 49:vv. 28–30: Nebuchadnezzar king of Babylon has made a plan against you. → The people of the east … Nebuchadnezzar king of Babylon has made a plan against you.
+- job 3:v. 23: Whom God has hedged in. → Whose way is hidden, whom God has hedged in?
+- job 7:vv. 11–12: I will not restrain my mouth. → Therefore I will not restrain my mouth.
+- job 11:vv. 7–9: Higher than heaven. → The deep things of God … higher than heaven.
+- job 11:vv. 10–12: Will he not consider it? → He knows worthless men; when he sees iniquity, will he not consider it?
+- job 25:vv. 1–3: Is there any number to his armies? → Dominion and fear are with God … Is there any number to his armies?
+- job 39:vv. 13–18: She laughs at the horse and his rider. → God has made her forget wisdom … she laughs at the horse and his rider.
+- job 41:vv. 33–34: He is king over all the sons of pride. → He sees everything that is high; he is king over all the sons of pride.
+- joel 2:vv. 28–29: I will pour out my Spirit on all flesh. → Afterward … I will pour out my Spirit on all flesh.
+- john 5:vv. 3–4: A multitude of invalids. → A multitude of invalids — blind, lame, and paralyzed.
+- john 6:v. 39: Lose nothing. → Lose nothing of all that he has given me.
+- john 7:vv. 23–24: Right judgment. → Do not judge by appearances, but judge with right judgment.
+- john 7:vv. 37–38: As the Scripture has said. → As the Scripture has said … out of his heart.
+- john 8:vv. 33–34: A slave to sin. → Everyone who practices sin is a slave to sin.
+- john 8:vv. 55–56: Abraham rejoiced. → Abraham rejoiced that he would see my day.
+- john 14:vv. 11–12: Greater works than these. → Whoever believes in me … greater works than these.
+- john 16:vv. 23–24: You will ask nothing of me. → In that day you will ask nothing of me.
+- john 19:vv. 15–16: Delivered him over. → Delivered him over to them.
+- john 21:vv. 17–18: When you were young. → When you were young … you will stretch out your hands.
+- jude 1:vv. 1–2: Mercy, peace, and love. → Mercy, peace, and love be multiplied to you.
+- jude 1:v. 9: He did not presume. → He did not presume to pronounce a blasphemous judgment.
+- jude 1:v. 10: All that they do not understand. → Blaspheme all that they do not understand.
+- jude 1:v. 10: Like unreasoning animals. → Like unreasoning animals, understand instinctively.
+- jude 1:v. 12: Shepherds feeding themselves. → As they feast with you without fear, shepherds feeding themselves.
+- jude 1:v. 13: Reserved forever. → The gloom of utter darkness has been reserved forever.
+- jude 1:vv. 14–16: Ten thousands of his holy ones. → The Lord comes with ten thousands of his holy ones.
+- jude 1:vv. 17–19: Scoffers. → In the last time there will be scoffers.
+- lamentations 4:vv. 3–5: The children beg for food. → The children beg for food, but no one gives to them.
+- lamentations 4:vv. 21–22: To you also the cup shall pass. → Rejoice and be glad … to you also the cup shall pass.
+- luke 2:vv. 29–32: Letting your servant depart. → Lord, now you are letting your servant depart.
+- luke 3:v. 14: Soldiers also asked him. → Soldiers also asked him, “And we, what shall we do?”
+- luke 4:vv. 42–43: Sent for this purpose. → I was sent for this purpose.
+- luke 5:vv. 37–38: Fresh wineskins. → New wine must be put into fresh wineskins.
+- luke 9:vv. 51–53: For him to be taken up. → When the days drew near for him to be taken up.
+- luke 13:v. 17: Put to shame. → All his adversaries were put to shame.
+- luke 20:vv. 1–2: By what authority. → By what authority you do these things.
+- luke 21:vv. 25–26: Distress of nations. → Distress of nations in perplexity because of the roaring of the sea.
+- mark 2:v. 12: Before them all. → Immediately picked up his bed and went out before them all.
+- mark 3:v. 6: Counsel with the Herodians. → Immediately held counsel with the Herodians.
+- mark 5:vv. 27–29: Immediately the flow of blood dried up. → Immediately the flow of blood dried up … healed of her disease.
+- mark 6:vv. 17–18: It is not lawful. → John had been saying to Herod, “It is not lawful.”
+- mark 7:vv. 11–13: Corban. → But you say … Corban.
+- mark 9:vv. 28–29: Anything but prayer. → This kind cannot be driven out by anything but prayer.
+- mark 9:vv. 33–35: Last of all and servant of all. → If anyone would be first, he must be last of all and servant of all.
+- mark 12:vv. 32–34: Not far from the kingdom. → He answered wisely … not far from the kingdom.
+- mark 12:vv. 43–44: More than all. → Truly, I say to you … more than all.
+- mark 13:vv. 17–20: If the Lord had not cut short the days. → If the Lord had not cut short the days, no human being would be saved.
+- mark 14:vv. 22–24: He took a cup. → He took a cup, and when he had given thanks.
+- mark 14:vv. 43–46: Judas came. → Judas came, one of the twelve.
+- mark 15:vv. 11–14: Then what shall I do with the man you call the King of the Jews? → Pilate again said to them, “Then what shall I do with the man you call the King of the Jews?”
+- mark 15:vv. 31–32: That we may see and believe. → The Christ, the King of Israel … that we may see and believe.
+- matthew 10:v. 15: It will be more bearable on the day of judgment. → Truly, I say to you, it will be more bearable on the day of judgment.
+- matthew 13:vv. 1–2: Jesus went out of the house and sat beside the sea. → That same day Jesus went out of the house and sat beside the sea.
+- matthew 13:vv. 32–33: He told them another parable. → He told them another parable. “The kingdom of heaven is like leaven.”
+- matthew 18:vv. 7–8: And if your hand or your foot causes you to sin, cut it off and throw it away. → And if your hand or your foot causes you to sin, cut it off and throw it away … to enter life.
+- matthew 21:vv. 19–20: They marveled. → They marveled, saying, “How did the fig tree wither at once?”
+- matthew 24:vv. 13–14: This gospel of the kingdom will be proclaimed. → This gospel of the kingdom will be proclaimed throughout the whole world.
+- matthew 24:vv. 21–22: If those days had not been cut short. → If those days had not been cut short, no human being would be saved.
+- matthew 24:v. 36: That day and hour no one knows. → But concerning that day and hour no one knows.
+- matthew 25:vv. 1–2: Ten virgins. → Then the kingdom of heaven will be like ten virgins.
+- matthew 26:vv. 28–29: Until that day when I drink it new with you. → This fruit of the vine until that day when I drink it new with you.
+- micah 5:vv. 5–6: Seven shepherds and eight princes of men. → The Assyrian … seven shepherds and eight princes of men.
+- numbers 16:vv. 31–33: The ground under them split apart. → As soon as he had finished speaking … the ground under them split apart.
+- numbers 22:vv. 5–6: Balaam the son of Beor at Pethor. → Balaam the son of Beor at Pethor, which is near the River.
+- philemon 1:vv. 4–5: I thank my God always. → I thank my God always when I remember you.
+- philippians 1:vv. 7–8: With the affection of Christ Jesus. → How I yearn for you all with the affection of Christ Jesus.
+- philippians 1:v. 14: Without fear. → Much more bold to speak the word without fear.
+- philippians 2:vv. 3–4: But also to the interests of others. → Let each of you look … but also to the interests of others.
+- philippians 4:vv. 14–16: Except you only. → In the beginning of the gospel … except you only.
+- psalms 22:vv. 22–26: My vows I will perform. → My vows I will perform … the afflicted shall eat and be satisfied.
+- psalms 74:vv. 4–8: They burned all the meeting places of God in the land. → “We will utterly subdue them”; they burned all the meeting places of God in the land.
+- psalms 78:vv. 40–42: Provoked the Holy One of Israel. → They tested God again and again and provoked the Holy One of Israel.
+- psalms 89:vv. 17–18: You are the glory of their strength. → You are the glory of their strength; by your favor our horn is exalted.
+- psalms 116:vv. 3–4: The snares of death encompassed me. → The snares of death encompassed me; the pangs of Sheol laid hold on me.
+- psalms 119:vv. 54–56: Your statutes have been my songs. → Your statutes have been my songs in the house of my sojourning.
+- revelation 1:vv. 1–2: By sending his angel. → He made it known by sending his angel.
+- revelation 1:v. 7: He is coming with the clouds. → Behold, he is coming with the clouds.
+- revelation 2:v. 11: The second death. → Will not be hurt by the second death.
+- revelation 2:vv. 14–15: The Nicolaitans. → So also you have some who hold the teaching of the Nicolaitans.
+- revelation 9:vv. 3–4: Not to harm the grass. → They were told not to harm the grass.
+- revelation 12:vv. 5–6: A place prepared. → A place prepared by God.
+- revelation 12:vv. 10–12: Rejoice, O heavens. → Rejoice, O heavens and you who dwell in them!
+- revelation 13:vv. 3–4: The whole earth marveled. → The whole earth marveled as they followed the beast.
+- revelation 22:vv. 12–13: Each one. → Each one for what he has done.
+- revelation 20:vv. 1–3: An angel coming down from heaven. → Then I saw an angel coming down from heaven.
+- revelation 20:vv. 1–3: Released for a little while. → He must be released for a little while.
+- romans 5:vv. 3–4: In our sufferings. → Not only that, but we rejoice in our sufferings.
+- romans 6:vv. 5–6: Brought to nothing. → The body of sin might be brought to nothing.
+- romans 8:vv. 35–36: For your sake. → For your sake … regarded as sheep to be slaughtered.
+- romans 10:vv. 5–6: Who will ascend. → Do not say in your heart, “Who will ascend into heaven?”
+- romans 10:v. 17: From hearing. → So faith comes from hearing.
+- romans 13:vv. 1–2: Be subject. → Let every person be subject.
+- romans 13:vv. 6–7: You also pay taxes. → Because of this you also pay taxes.
+- romans 15:vv. 6–7: With one voice. → Together you may with one voice.
+- romans 16:vv. 17–18: Contrary to the doctrine that you have been taught. → Create obstacles contrary to the doctrine that you have been taught.
+- titus 1:vv. 1–3: Which accords with godliness. → Their knowledge of the truth, which accords with godliness.
+- titus 1:vv. 1–3: Manifested in his word through the preaching. → At the proper time manifested in his word through the preaching.
+- zechariah 1:vv. 1–3: I will return to you. → I will return to you, says the LORD of hosts.
+- zechariah 2:vv. 10–13: Many nations shall join themselves to the LORD. → Many nations shall join themselves to the LORD in that day, and shall be my people.
+- zechariah 8:vv. 1–3: Jerusalem shall be called the faithful city. → I have returned to Zion … Jerusalem shall be called the faithful city.
+- zechariah 8:vv. 11–13: There shall be a sowing of peace. → But now … there shall be a sowing of peace.
+- zephaniah 3:vv. 14–17: Let not your hands grow weak. → Fear not, O Zion; let not your hands grow weak.
+
+## Left alone
+
+- 1thessalonians 5:vv. 23–24: “Kept blameless.” (opens with “Be kept”): heading 'Kept blameless.' already covers 'be kept'
+- 2chronicles 15:vv. 16–19: “There was no more war.” (opens with “No more war until the thirty-fifth year”): opening repeats the heading phrase
+- 2timothy 4:v. 6: “Already being poured out.” (opens with “Poured out as a drink offering”): heading 'Already being poured out.' covers 'poured out as a drink offering'
+- acts 7:vv. 25–26: “Men, you are brothers.” (opens with “Why do you wrong each other?”): opening quotes a whole adjacent sentence; clear as it was
+- acts 21:vv. 21–22: “What then is to be done?” (opens with “They will certainly hear that you have come”): opening quotes a whole adjacent sentence; clear as it was
+- genesis 49:vv. 5–7: “Let my soul come not into their council.” (opens with “O my glory, be not joined to their company.”): opening quotes the parallel line of the same couplet
+- hebrews 10:vv. 32–34: “Compassion on those in prison.” (opens with “Had compassion”): heading 'Compassion on those in prison.' covers 'had compassion'
+- john 18:vv. 21–22: “Why do you ask me?” (opens with “Ask those who have heard me.”): opening quotes a whole adjacent sentence; clear as it was
+- luke 13:vv. 8–9: “Dig around it.” (opens with “Let it alone”): 'Let it alone' is a link back to the previous heading, not the thing explained
+- luke 18:vv. 18–19: “Why do you call me good?” (opens with “No one is good except God alone.”): opening quotes a whole adjacent sentence; clear as it was
+- mark 6:v. 3: “And brother of James and Joses and Judas and Simon?” (opens with “And are not his sisters here with us?”): opening quotes the very next words; the paragraph is about the brothers named in the heading
+- mark 10:vv. 17–18: “Why do you call me good?” (opens with “No one is good except God alone.”): opening quotes a whole adjacent sentence; clear as it was
+- mark 10:vv. 49–50: “Take heart.” (opens with “Get up; he is calling you.”): opening quotes a whole adjacent sentence; clear as it was
+- mark 12:vv. 28–31: “Hear, O Israel:” (opens with “The Lord our God, the Lord is one.”): opening quotes a whole adjacent sentence; clear as it was
+- mark 12:vv. 28–31: “The second is this:” (opens with “You shall love your neighbor as yourself.”): opening quotes a whole adjacent sentence; clear as it was
+- matthew 12:vv. 26–27: “And if Satan casts out Satan, he is divided against himself.” (opens with “How then will his kingdom stand?”): opening quotes a whole adjacent sentence; clear as it was
+- matthew 12:vv. 34–35: “You brood of vipers!” (opens with “How can you speak good, when you are evil?”): opening quotes a whole adjacent sentence; clear as it was
+- matthew 16:vv. 21–22: “Far be it from you, Lord!” (opens with “This shall never happen to you.”): opening quotes a whole adjacent sentence; clear as it was
+- romans 7:v. 13: “Did that which is good, then, bring death to me?” (opens with “By no means!”): opening quotes a whole adjacent sentence; clear as it was
+- romans 10:vv. 7–8: “But what does it say?” (opens with “The word is near you, in your mouth and in your heart,”): opening quotes a whole adjacent sentence; clear as it was
