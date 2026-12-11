@@ -21,6 +21,11 @@
   st.textContent += '@media(max-width:640px){[data-tsm]{padding-left:calc(var(--tsl) / max(var(--ts,1),1))!important;padding-right:calc(var(--tsr) / max(var(--ts,1),1))!important}}';
   // Easier tapping: small controls get a larger invisible touch area (their look is unchanged),
   // and the filter chips on the study pages grow with the text size, up to 150%.
+  // Long words break with a hyphen (British rules, from lang="en-GB") rather than
+  // leaving big gaps at the ends of lines on a phone. Greek, Hebrew and other
+  // italic words, and links, are never split.
+  st.textContent += 'main p,main li,main dd{-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:7 3 3;-webkit-hyphenate-limit-before:3;-webkit-hyphenate-limit-after:3;-webkit-hyphenate-limit-lines:2}'
+    + 'main p *,main li *,main dd *{-webkit-hyphens:manual;hyphens:manual}';
   st.textContent += '#refnav a,.home-link,.vjump-close,.gl-close{position:relative}'
     + '#refnav a::after,.home-link::after,.vjump-close::after,.gl-close::after{content:"";position:absolute;inset:-8px}'
     + '.filter-btn,.theme-btn,.month-chip{zoom:min(var(--ts,1),1.5);min-height:1.9rem}'
