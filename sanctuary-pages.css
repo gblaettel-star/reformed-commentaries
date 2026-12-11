@@ -90,7 +90,7 @@ footer:before{content:"✝";display:block;font-style:normal;color:var(--gold-sof
 /* Small phones (iPhone SE and mini are 375px wide): one modest margin at the
    page edge instead of margins nested three deep, so the text gets the width. */
 @media (max-width:600px){
-  main{padding-left:1rem;padding-right:1rem}
+  main{padding-left:1.6rem;padding-right:1.6rem}
   .term-header,.fig-header,.phil-header,.heresy-header,.council-header,.creed-header,.sola-header,.prayer-header,
   .term-body,.fig-body,.phil-body,.heresy-body,.council-body,.creed-body,.sola-body,.prayer-body{padding-left:0;padding-right:0}
   .wtl-box,.wtm-box,.fig-quote-wrap,.fig-work-wrap,.fig-why-wrap,.influence-wrap,.reformed-box,.key-work,.error-box,.proponents-wrap,.response-wrap,
