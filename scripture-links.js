@@ -328,8 +328,17 @@ var RefCard = (function(){
     if (ONE[id] && !cm[2]) return { canon: canon, id: id, ch: 1, v: +cm[1], href: href };
     return { canon: canon, id: id, ch: +cm[1], v: cm[2] ? +cm[2] : 0, href: href };
   }
+  // Quick first: the book already open on this page, else the copy the phone has
+  // saved, else the network. The card only shows Bible text, which never changes,
+  // so a saved copy is good enough and saves a second or two.
   function load(id){
-    if (!data[id]) data[id] = fetch('data/' + id + '.json').then(function(r){ if (!r.ok) throw 0; return r.json(); });
+    if (!data[id]) {
+      var net = function(){ return fetch('data/' + id + '.json').then(function(r){ if (!r.ok) throw 0; return r.json(); }); };
+      if (window.currentBook && window.currentData && currentBook.id === id) data[id] = Promise.resolve(currentData);
+      else if (window.caches) data[id] = caches.match('data/' + id + '.json').then(function(r){ return r ? r.json() : net(); }).catch(net);
+      else data[id] = net();
+      data[id].catch(function(){ delete data[id]; });
+    }
     return data[id];
   }
   var ONE = { obadiah: 1, philemon: 1, '2john': 1, '3john': 1, jude: 1 };
