@@ -53,6 +53,12 @@ Parables, The Lord’s Discipline; "Flesh (Pauline)" widened into "Flesh" (same 
 common forms that were not linking (idols, prophets, apostles, disciples, Holy Spirit, the cross); their
 match words were added. Batch 5 (9 December 2026): Preaching, Healing and Miracles, Fellowship, Anxiety. The scan list is done.
 Still to write: everything below that is not in those lists.
+Batch 6 (15 December 2026), after a fresh scan of the whole commentary: Creation, Death, Christian Freedom,
+Prophecy and Fulfilment, Creeds and Confessions, Governing Authorities, Slavery in the Bible, Contentment,
+Generosity and Giving, Singleness. New match words for existing entries: false teachers/teaching (False Prophets),
+gratitude/grateful (Thanksgiving), meekness/meek (Gentleness), headship (Husband Is Head of the Wife), gift of tongues.
+Covetousness: "means literally" wording fixed to the lexicon sense. Left for later: Bible’s World entries for manna,
+leaven and firstfruits; "pastor" (would need a broader entry than Elder).
 
 Doctrine:
 - Righteousness (2250), Justice of God (1813)

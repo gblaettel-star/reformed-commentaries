@@ -574,7 +574,9 @@
   "w": "prautēs (Greek): meekness, gentleness, humility; often described as strength under control, power under submission, not weakness",
   "g": "Gentleness has a reputation problem. In a culture that prizes forcefulness, assertiveness, and the projection of strength, gentleness is often mistaken for timidity, the virtue of the person who cannot stand up for themselves.",
   "m": [
-   "gentleness"
+   "gentleness",
+   "meekness",
+   "meek"
   ],
   "r": 0.0459
  },
@@ -744,7 +746,8 @@
   "w": "glōssa (Greek): tongue, language; a Spirit-given capacity to speak in a real human language the speaker had never learned",
   "g": "Speaking in tongues is one of the most discussed and most divisive gifts in the New Testament, and a great deal of the division comes from reading 1 Corinthians 14 without first reading Acts 2, and from imagining two quite different gifts where Scripture gives one.",
   "m": [
-   "speaking in tongues"
+   "speaking in tongues",
+   "gift of tongues"
   ],
   "r": 0.0046
  },
@@ -1038,7 +1041,8 @@
   "w": "kephalē tēs gynaikos (Greek): head of the wife; the husband’s God-given role of loving, sacrificial, Christ-patterned headship within marriage",
   "g": "“For the husband is the head of the wife even as Christ is the head of the church, his body, and is himself its Savior” (Ephesians 5:23). This is one of the most misunderstood and misapplied statements in Paul’s letters: misunderstood as a warrant for domination, when in fact it is one of the most demanding calls to servant-leadership ever written.",
   "m": [
-   "husband is head of the wife"
+   "husband is head of the wife",
+   "headship"
   ],
   "r": 0.0
  },
@@ -1390,7 +1394,10 @@
   "w": "pseudoprophetes (Greek): one who claims to speak for God but does not; a teacher whose message leads people away from the true Christ",
   "g": "Jesus warned about false prophets with an urgency that should sober every generation: “Beware of false prophets, who come to you in sheep’s clothing but inwardly are ravenous wolves.",
   "m": [
-   "false prophets"
+   "false prophets",
+   "false teachers",
+   "false teacher",
+   "false teaching"
   ],
   "r": 0.0138
  },
@@ -1724,7 +1731,9 @@
   "w": "eucharistia (Greek): gratitude, giving of thanks; the fitting response of the redeemed to God’s grace; the atmosphere of the Spirit-filled life and the antidote to the vices Paul names in Ephesians 5",
   "g": "“…but instead let there be thanksgiving” (Ephesians 5:4). Twice, in Ephesians 5:4 and 5:20, Paul directs the community toward thanksgiving. It is the positive counterpart to the vices he has named (filthiness, foolish talk, crude joking) and the characteristic expression of the Spirit-filled life.",
   "m": [
-   "thanksgiving"
+   "thanksgiving",
+   "gratitude",
+   "grateful"
   ],
   "r": 0.0459
  },
@@ -4443,6 +4452,166 @@
    "anxieties",
    "worry",
    "worries"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Creation",
+  "a": "creation",
+  "w": "bārāʾ (Hebrew): to create; in the Old Testament used only with God as its subject; ktisis (Greek): creation, both the act of creating and what has been created; ktizō (Greek): to create",
+  "g": "“In the beginning, God created the heavens and the earth” (Genesis 1:1). Creation is God’s free act of making all things out of nothing by his word, through his Son and by his Spirit, for his glory; the world is good, though fallen, and in Christ God will make all things new.",
+  "m": [
+   "creator",
+   "the creator",
+   "the creation",
+   "doctrine of creation",
+   "creation out of nothing",
+   "created out of nothing",
+   "creates out of nothing",
+   "ex nihilo",
+   "creatio ex nihilo"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Death",
+  "a": "death",
+  "w": "māwet (Hebrew): death, dying; šᵊʾôl (Hebrew): Sheol, the grave, the realm of the dead; thanatos (Greek): death, of the body and also of separation from God; koimaomai (Greek): to sleep, to fall asleep, used in the New Testament also of believers who have died",
+  "g": "“For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord” (Romans 6:23). Death came into the world through sin; Christ died and rose to destroy it, so that for believers it has lost its sting and become a falling asleep in him.",
+  "m": [
+   "death",
+   "deaths",
+   "physical death",
+   "spiritual death",
+   "second death"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Christian Freedom",
+  "a": "christian-freedom",
+  "w": "eleutheria (Greek): freedom, liberty, the state of being free; eleutheroō (Greek): to set free; dᵊrôr (Hebrew): release, liberty, as in the year of jubilee (Leviticus 25:10); Christian freedom, or Christian liberty, is the freedom Christ has won for his people",
+  "g": "“For freedom Christ has set us free; stand firm therefore, and do not submit again to a yoke of slavery” (Galatians 5:1). Christian freedom is liberty from guilt, the curse of the law and the power of sin, and from human rules God has not given; it is never licence, but freedom to serve in love.",
+  "m": [
+   "christian freedom",
+   "christian liberty",
+   "freedom in christ",
+   "liberty of conscience",
+   "weaker brother",
+   "weaker brothers",
+   "disputable matters",
+   "things indifferent",
+   "matters indifferent",
+   "adiaphora"
+  ],
+  "r": 1
+ },
+ {
+  "n": "Prophecy and Fulfilment",
+  "a": "prophecy-and-fulfilment",
+  "w": "prophēteia (Greek): prophecy, both the gift and the message spoken; plēroō (Greek): to fill, to make full, and so, of Scripture and prophecy, to fulfil, to bring to its intended completion; the Hebrew word for a prophet is treated under Prophet",
+  "g": "“For all the promises of God find their Yes in him” (2 Corinthians 1:20). Prophecy is God’s word through his prophets, both for their own day and about what was to come, and all of it finds its fulfilment in Christ, directly or as pattern and type.",
+  "m": [
+   "fulfilment",
+   "fulfilments",
+   "fulfilled prophecy",
+   "fulfilled prophecies",
+   "predictive prophecy",
+   "conditional prophecy",
+   "near and far fulfilment",
+   "double fulfilment"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Creeds and Confessions",
+  "a": "creeds-and-confessions",
+  "w": "credo (Latin): I believe, the first word of the Apostles’ Creed in Latin; homologia (Greek): confession, acknowledgement, what is publicly confessed (Hebrews 4:14); a creed is a short summary of the faith, a confession a fuller statement, and a catechism the same faith set out in questions and answers",
+  "g": "“Follow the pattern of the sound words that you have heard from me” (2 Timothy 1:13). Creeds, confessions and catechisms are summaries of what Scripture teaches, such as the Apostles’ and Nicene Creeds and the 1689 Baptist Confession; they serve the church, but always stand under Scripture.",
+  "m": [
+   "creeds",
+   "the creed",
+   "historic creeds",
+   "early creeds",
+   "catechism",
+   "catechisms",
+   "confessions of faith",
+   "historic confessions",
+   "reformed confessions",
+   "creeds and confessions"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Governing Authorities",
+  "a": "governing-authorities",
+  "w": "exousia (Greek): authority, the right and power to rule; in the plural, those who hold it, “the authorities”; hyperechō (Greek): to be over others, to hold a position of authority (“governing”, Romans 13:1); hypotassō (Greek): to be subject to, to submit to",
+  "g": "“Let every person be subject to the governing authorities. For there is no authority except from God, and those that exist have been instituted by God” (Romans 13:1). Believers submit to rulers in all lawful things and pray for them, but where the state commands sin they obey God rather than men, openly and peacefully.",
+  "m": [
+   "governing authorities",
+   "civil authorities",
+   "civil authority",
+   "civil government",
+   "the magistrate"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Slavery in the Bible",
+  "a": "slavery-in-the-bible",
+  "w": "ʿebed (Hebrew): slave, servant; used of a bondservant, of a king’s official, and of a worshipper of God; doulos (Greek): slave, bondservant; andrapodistēs (Greek): slave-dealer, kidnapper (“enslavers”, 1 Timothy 1:10)",
+  "g": "“Whoever steals a man and sells him, and anyone found in possession of him, shall be put to death” (Exodus 21:16). Scripture regulated a servitude it did not create while planting the truths that undermined it, and it condemns trading in people outright.",
+  "m": [
+   "slave trade",
+   "enslavers",
+   "chattel slavery",
+   "abolition of slavery",
+   "abolitionists"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Contentment",
+  "a": "contentment",
+  "w": "autarkeia (Greek): contentment, sufficiency, having enough (1 Timothy 6:6; 2 Corinthians 9:8); autarkēs (Greek): content, self-sufficient (Philippians 4:11); arkeō (Greek): to be enough; in the passive, to be content, satisfied (1 Timothy 6:8; Hebrews 13:5)",
+  "g": "“I have learned, in whatever situation I am, to be content” (Philippians 4:11). Contentment is a heart at rest in God’s fatherly care, learned in plenty and in need, and resting on his promise never to leave us.",
+  "m": [
+   "contentment"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Generosity and Giving",
+  "a": "generosity-and-giving",
+  "w": "haplotēs (Greek): sincerity, single-heartedness, and so generosity, open-handed giving (2 Corinthians 8:2; 9:11); charis (Greek): grace, favour, and also a gracious gift (“this act of grace”, 2 Corinthians 8:6); hilaros (Greek): cheerful, glad (2 Corinthians 9:7); nᵊdābâ (Hebrew): a freewill offering, a gift given willingly",
+  "g": "“Each one must give as he has decided in his heart, not reluctantly or under compulsion, for God loves a cheerful giver” (2 Corinthians 9:7). Christian giving is regular, proportionate, generous and glad, the response of those for whose sake Christ became poor.",
+  "m": [
+   "generosity",
+   "cheerful giver",
+   "christian giving",
+   "generous giving"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Singleness",
+  "a": "singleness",
+  "w": "agamos (Greek): unmarried, of a man or woman not now married (1 Corinthians 7:8, 32, 34); charisma (Greek): a gift of God’s grace (“each has his own gift from God”, 1 Corinthians 7:7); eunouchos (Greek): a eunuch, and figuratively one who abstains from marriage (Matthew 19:12); sārîs (Hebrew): a eunuch, also a court official",
+  "g": "“But each has his own gift from God, one of one kind and one of another” (1 Corinthians 7:7). Singleness and marriage are both gifts of God, and neither is holier; Jesus and Paul were single, and the church is to be a true family to the unmarried.",
+  "m": [
+   "singleness",
+   "single people",
+   "single christians",
+   "unmarried"
   ],
   "r": 1,
   "c": 1
