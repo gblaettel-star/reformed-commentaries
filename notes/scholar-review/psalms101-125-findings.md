@@ -1,0 +1,69 @@
+# Psalms 101–125: scholar-lens review (Kidner / Ross / VanGemeren / Leslie C. Allen (WBC) / Waltke–Houston as lens; Kraus and Zenger for other views)
+
+Edit files:
+- /tmp/claude-0/s/678602637162/scratchpad/lens/ps5.py: 26 edit operations (25 changes; the Psalm 102:25–28 Hebrews note takes two operations), BOOK='psalms'. Only Psalms 101–125 are touched; the introduction (chapter '0') and all other psalms are not.
+- /tmp/claude-0/s/678602637162/scratchpad/lens/ps5.raw.py: asserted raw changes in fields apply.py cannot reach: (1) the Psalm 102 overview’s setting, (2) the Psalm 110 key-verse note, (3) en dashes for hyphens in verse ranges in the `theology` fields of 101–124 and the entry `note` fields of 106, 109, 110 and 118 (27 fields; e.g. “vv. 1-11” → “vv. 1–11”, “Acts 2:34-35” → “Acts 2:34–35”). Paths are relative to the repo (`data/psalms.json`), as in earlier raw files.
+
+Test results:
+- `apply.py --dry`: ok 26 edits for psalms.
+- `quotecheck.py`: 23 cited quotes checked, 0 suspect.
+- Both files applied to a scratch copy (/tmp/claude-0/s/678602637162/scratchpad/lens/ps5/sim). Every assert passes and the JSON loads. Only chapters 101–124 differ (verse notes in 101–104, 106 (note field only), 109, 110, 113, 116–120; `theology` in most; the 102 overview; the 110 key verse); chapter '0' and 125–150 are unchanged (checked by script). The changed paragraphs were read back for flow (two small fixes made in 109:8).
+- ESV wording checked with verse.py: Mark 11:9–10; 12:10–11, 36–37; Luke 19:38, 40; 20:17–18, 42–43; John 12:13; Acts 1:16, 20; 2:34–35; 4:11; 2 Corinthians 4:10, 13–14; Romans 15:9–12; Hebrews 1:7–8, 10–14; 5:5–6; 7:3, 11, 16–17, 20–25, 28; 10:12; 1 Peter 2:6–8; Matthew 21:9, 42; 22:44; Genesis 2:7; 7:19; Exodus 17:11; 33:13; Leviticus 25:25; 2 Samuel 6:14, 17–18; 8:18; 15:2; 1 Kings 10:19; Ezra 7:9; Isaiah 8:14; Jeremiah 21:12; Daniel 2:34–35; Psalms 69:25; 102:23–25; 103:11, 14; 104:4; 109:8; 116:10; 117:2; 121:1–4.
+
+The repo was not touched. No lens scholar is quoted, cited or named (“some scholars”, “readers have long noticed”). The Mishnah (schools of Hillel and Shammai on the Hallel; the Levites on the fifteen steps) is cited by name, as the Talmud and Midrash already are in these psalms. Nothing new is said of Keller or N. T. Wright.
+
+## New Testament quotations: both settings, Greek stated exactly
+- **102:25–27, Hebrews 1:10–12.** The note said the Greek “makes verses 23–24 God’s reply”. Made exact: the Septuagint reads the letters of verse 23 as “He answered him” where the Hebrew has “He has broken”, and it adds the address “Lord” in verse 25, which the Hebrew lacks (Hebrews 1:10, “You, Lord…”). Added the first setting and the reason the argument does not hang on the Greek: in the Hebrew too the sufferer confesses that the God he prays to made and will outlast the heavens, and Hebrews’ claim is that the Son is that God; and the contrast with 104:4 just quoted (Hebrews 1:7): angels made wind and fire, the Son who “remains”. The overview’s “most likely comes from the end of the exile” is now “the title names no occasion, but the psalm probably comes from the late years of the exile” (raw).
+- **104:4, Hebrews 1:7.** The note gave only the two readings. Added: the word order allows either; in the psalm’s own setting (after the clouds and wind of verse 3) many take it as “winds his messengers”; *malʾāk* is used of human messengers and angels alike, and the Greek renders it “angels”; Hebrews reads the line the first way and sets the angels, made wind and fire, against the Son’s eternal throne (1:8); and the point holds on either reading, since the psalm counts angels, wind and fire among the servants and the Son is their Maker (1:10).
+- **109:8, Acts 1:20 (error).** The note said Peter quoted “this verse alongside Psalm 69:25, ‘Let another take his office’”, which put 109:8’s words on Psalm 69. Now quotes Acts 1:20 in full, notes that Psalm 69’s “their camp” has become “his camp”, and explains “office”: *pĕquddâ*, a charge or post of oversight, *episkopē* in the Greek, so Judas’s charge among the Twelve must be filled. Acts 1:16 (“spoke beforehand by the mouth of David”) was already in the box at 109:6–10.
+- **110:1, Mark 12:36; Acts 2:34–35; Hebrews 1:13.**
+  - *neʾum*: added that “says” is the prophets’ formula word (“declares the LORD”), used in the Psalms to introduce a word of the LORD only here, so David speaks as a prophet reporting an oracle (Acts 2:30).
+  - “My Lord”: added that the pointing *ʾădōnî* is the form used of human superiors, never a title of God (contrast *ʾădōnāy* in v. 5), and that Jesus’ question does not need it to be: David, the highest man in Israel, calls his own descendant his superior. Added Mark 12:36 (“in the Holy Spirit”) and the wording difference: Mark and Matthew “under your feet”, Luke and Acts the psalm’s “footstool”.
+  - “Sit”: in the psalm, enthronement beside God, sharing his rule; the “finished work” sense is now marked as what the New Testament draws out (Hebrews 10:12), not the psalm’s first meaning.
+  - Hebrews 1:13 added: the angels stand and serve (1:14); the Son is told to sit.
+  - Key-verse note: “No Old Testament verse is quoted more often” → “quoted or echoed more often”, the defensible form (raw).
+- **110:4, Hebrews 5:6; 7.** The Hebrews paragraph was two sentences. Now: Hebrews 5:5–6 pairs the verse with Psalm 2:7 (Son and priest); Hebrews 7 argues from the verse’s date (the oath came after the law, 7:11, 28), its oath (7:20–22), and its “forever”, reading Genesis’ silence about Melchizedek as a picture (7:3) of the one who “continues forever” and “always lives to make intercession” (7:24–25). This agrees with positions.json (Melchizedek a real, historical king-priest whose life God arranged to foreshadow Christ). First setting added: David came near the line (linen ephod, offerings, blessing, 2 Samuel 6:14, 17–18; “David’s sons were priests”, 8:18), and some scholars read verse 4 as a title Jerusalem’s kings inherited from Melchizedek’s city; but the law kept the altar for Aaron’s sons, and the oath’s “forever” looks past every king on David’s throne.
+- **116:10, 2 Corinthians 4:13.** The note already had the Greek and the ESV’s alternatives. Added that Paul quotes the Greek word for word and that his setting matches the psalm’s: the psalmist believed while “greatly afflicted” near death; Paul, carrying “the death of Jesus” (4:10), speaks because he believes in rescue from death itself (4:14).
+- **117:1, Romans 15:11.** Added that it is the third of four quotations Paul strings together from the Law, the Psalms and the Prophets (Deuteronomy 32:43; Psalm 18:49; Isaiah 11:10), and that Paul’s “Gentiles” and the psalm’s “nations” are one word in Hebrew and Greek.
+- **118:22–23, Mark 12:10–11; Luke 20:17–18; Acts 4:11; 1 Peter 2:7.** Matthew 21:42, Acts 4:10–11 and 1 Peter 2:7 were already quoted, with the first setting (the king as the stone). Added: all three Synoptics set it after the parable of the tenants, Mark gives vv. 22–23 exactly as the Greek; Luke’s added warning (20:18) joins the psalm to Isaiah 8:14 and the stone of Daniel 2:34–35; Peter joins Isaiah 28:16, the psalm and Isaiah 8:14 (1 Peter 2:6–8).
+- **118:26, the triumphal entry.** Added the royal sense each Gospel makes plain (Mark 11:10, “the coming kingdom of our father David”; Luke 19:38, “the King who comes”; John 12:13, “even the King of Israel”, with palm branches) and Jesus’ acceptance (Luke 19:40). Positions.json (Psalm 22 entry) puts Psalm 118 with the royal psalms: the king’s words first, fulfilled in Christ. The notes already read it so (“In the psalm the stone is the king… the New Testament sees the verse fulfilled completely in one person”); nothing needed changing.
+- **118:6, Hebrews 13:6.** Added that Hebrews quotes the Greek, whose “The Lord is my helper” is close to the Hebrew of verse 7.
+- Checked and kept: 102:1–2 (Hebrews 5:7, a link, not a quotation); 103:17 (Luke 1:50); 105:8–9 (Luke 1:72–73); 106:20 (Romans 1:23); 107:29 (Mark 4:39–41, as the Creator’s act); 111:9 (Luke 1:49, 68); 112:9 (2 Corinthians 9:9, with its own sound “Interpreters differ” paragraph); 113:7–8 (1 Samuel 2:8; Luke 1:52–53); 114 (Luke 9:31 *exodos*; 1 Corinthians 10:4); 115:13 (Revelation 11:18); 121:6 (Revelation 7:16); 122 (Hebrews 12:22; Galatians 4:26); 125:5 (Galatians 6:16).
+
+## The cursing psalms (109)
+- The one full box is at 69:22–28, in line with positions.json (“The cursing psalms”). Psalm 109’s box at vv. 6–10 is a different question (whose words vv. 6–19 are: David’s prayer, or his enemies’ curses quoted) and already points to 69:22–28 for whether a Christian may pray them. Its landing (the common reading, because nothing marks a quotation and Peter cites v. 8 as David’s words, Acts 1:16, 20) is sound and kept.
+- 109:11–15 “How should a Christian pray words like these?” now points to the full box at 69:22–28 instead of to vv. 6–10, so it reads as an application, not a second box.
+- 104:35 (“Let sinners be consumed”) now points to 69:22–28 as well as to the introduction.
+- The abuse paragraph at 109:11–15 already says to tell the police. Kept.
+
+## Psalm 119’s acrostic
+- “The psalm was built to be read a stanza at a time” overclaimed a purpose the psalm never states. Now: its eight-verse stanzas make natural units for daily reading.
+- Added a short, unclaiming answer to “why the alphabet?”: the psalm does not say; it may have helped memory, and it suits a poem that says all it can about God’s word, first letter to last; the form is a frame for prayer, not a code.
+- Checked and kept: the eight-verse stanzas, each verse beginning with its letter; “almost every verse” naming God’s word (not “every verse”); the waw stanza note (few Hebrew words begin with waw); *torah* as instruction; 119:122 “pledge” (Judah’s surety); the abuse limit on v. 71.
+
+## Songs of Ascents (120–125)
+- **120:1, the title.** Stated more fairly and exactly: the word means “goings up”, used of the steps of a stair (1 Kings 10:19) and of Ezra’s going up from Babylon (Ezra 7:9). The other views are now given properly: the fifteen steps between the temple courts, where the Mishnah says the Levites sang; the return from exile; and the step-like way many of these psalms take up a word from the line before (121:1–4). The title does not settle it; the pilgrim reading fits what the psalms say of themselves (122:1–4) best, without ruling out the others.
+- Checked and kept: “Of David” in 122 and 124 (the note at 122:1–2 already answers the “house of the LORD” objection, 1 Samuel 1:7; 2 Samuel 12:20); 123’s post-exilic setting is “probable rather than certain” (Nehemiah 2:19); 125’s perseverance box agrees with positions.json and points to Hebrews 6; 121:1 (KJV punctuation); 124:5 (*zêdônîm* found only here).
+
+## Other exegesis and word claims
+- **103:7.** “Moses asked, and was answered with verse 8” now cites what Moses asked: “please show me now your ways, that I may know you” (Exodus 33:13).
+- **103:14, *yēṣer*.** Added that “frame” comes from the verb used when the LORD God “formed the man of dust” (Genesis 2:7): a real word link, not a meaning read off the root.
+- **104:19–23.** Added, hedged, the well-known likeness of vv. 20–30 to the Egyptian hymn to the Aten (14th century BC): if the psalmist knew such a hymn, the difference is the point; there the sun is the god, here a servant that “knows its time for setting”.
+- **117:2, *gābar*.** “The Hebrew verb is used of a warrior who prevails” is now the lexical sense with its uses: to be strong, to prevail (the flood, Genesis 7:19; Israel in battle, Exodus 17:11), the root of the word for a mighty warrior, and the same verb in 103:11.
+- **101:8.** “Kings in Israel heard cases in the morning” now has its support (Jeremiah 21:12; compare 2 Samuel 15:2).
+- **113:3.** “By tradition 113 and 114 before the meal” made exact: the custom the Mishnah gives from the school of Hillel (Shammai’s stopped at 113).
+- Checked and kept: *beliyyaʿal* (101:3); *nesher* (103:5, hedged); *ga’al* (106:10; 107:2); *ṣalmāwet* (107:10); *yedîdîm* (108:6); *śāṭān* in 109 (human accuser; Revelation 12:10 behind); *nedābôt* (110:3); *ʾădōnāy* (110:5); *tsedaqah* (112:3); *shalom* and the sound of Jerusalem’s name (122:6); Hallelujah first at 104:35; the Cavendish Laboratory inscription (111:2); the seven penitential psalms (102); eleven Korah psalms (106:16–18). No Greek or Hebrew explanation was removed.
+
+## Checked against positions.json
+- Psalm 22 / royal psalms: 118 read as the king’s words first, fulfilled in Christ; 110 as speaking of David’s Lord directly (“By direct promise”). Agrees.
+- Melchizedek (real historical king-priest, foreshadowing Christ): 110:4 agrees; Hebrews 7:3 is presented as Hebrews reading Genesis’ silence as a picture.
+- The millennium (amillennial): the 110:1 box agrees.
+- The cursing psalms: 109 agrees, with the one full box at 69:22–28.
+- Psalm titles trustworthy: 101, 103, 108–110, 122, 124 read as David’s; untitled psalms’ settings now stated as probable (102 overview).
+- Six days: the 104:19–23 predation box agrees.
+- Biblical counselling and depression: 102:4 and 112:7–8 already have pastor or biblical counsellor first, then a medical check. Abuse: 105:15, 109:11–15, 119:71 already say report to the police or seek safety.
+- Israel today, the land: 105:7–11 and 122:6–9 agree, with the Romans 11 hope.
+
+## For Garry
+- No position change needed.
+- One point to be aware of, not changed: 106:47–48 holds that the closing prayer (“gather us from among the nations”) is older than the exile because Chronicles puts it in David’s song before the ark (1 Chronicles 16:35–36). Many scholars think the Chronicler drew a later psalm into his account. The note gives both and lands on the first; I left it, as it fits the commentary’s reading of Chronicles.

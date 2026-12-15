@@ -87,5 +87,6 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | Psalms 26–50 | Derek Kidner (TOTC); Allen P. Ross; Willem A. VanGemeren (EBC); Peter C. Craigie (WBC); Waltke and Houston; Kraus or Zenger for other views | 30 | v4776 | 15 Dec 2026 |
 | Psalms 51–75 | Derek Kidner (TOTC); Allen P. Ross; Willem A. VanGemeren (EBC); Marvin E. Tate (WBC); Waltke and Houston; Kraus or Zenger for other views | 30 | v4778 | 15 Dec 2026 |
 | Psalms 76–100 | Derek Kidner (TOTC); Allen P. Ross; Willem A. VanGemeren (EBC); Marvin E. Tate (WBC) | 27; Waltke and Houston; Kraus or Zenger for other views | v4779 | 15 Dec 2026 |
+| Psalms 101–125 | Derek Kidner (TOTC); Allen P. Ross; Willem A. VanGemeren (EBC); Leslie C. Allen (WBC) | 25; Waltke and Houston; Kraus or Zenger for other views | v4780 | 15 Dec 2026 |
 
 **Pentateuch complete (15 Dec 2026).**
