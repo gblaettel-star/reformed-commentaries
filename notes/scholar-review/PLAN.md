@@ -92,5 +92,6 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | Proverbs introduction and 1–15 | Bruce K. Waltke (NICOT); Derek Kidner (TOTC); Tremper Longman III; Duane A. Garrett (NAC); Michael V. Fox for other views | 26 | v4782 | 15 Dec 2026 |
 | Proverbs 16–31 | Bruce K. Waltke (NICOT); Derek Kidner (TOTC); Tremper Longman III; Duane A. Garrett (NAC); Michael V. Fox for other views | 28 | v4783 | 15 Dec 2026 |
 | Ecclesiastes | Michael A. Eaton (TOTC); Craig G. Bartholomew; Tremper Longman III (NICOT); Duane A. Garrett (NAC); Michael V. Fox for other views | 26 | v4784 | 15 Dec 2026 |
+| Song of Songs | G. Lloyd Carr (TOTC); Tremper Longman III (NICOT); Iain M. Duguid (TOTC); Duane A. Garrett; the allegorical tradition (Bernard, Durham, Spurgeon) for other views | 24 | v4785 | 15 Dec 2026 |
 
 **Pentateuch complete (15 Dec 2026).**
