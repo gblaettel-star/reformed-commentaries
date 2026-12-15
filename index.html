@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4798"></script>
+<script src="display.js?v=4799"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -104,6 +104,15 @@ summary:hover{background:#22487a}
 .essay .pc-label{font-family:var(--display,Georgia),serif;color:var(--gold,#c9a84c);letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;margin:.2rem 0 .4rem}
 .essay .pc-small{font-size:.95rem;color:var(--muted,#8e9db0)}
 .essay .pos-full{font-style:italic;white-space:nowrap}
+.essay .pos-entry{margin:0;padding:1.05rem 0 .35rem;border-top:1px solid var(--hair-soft,rgba(236,227,207,.085))}
+.essay .pos-entry:first-of-type{border-top:none}
+.essay h4.pos-title{letter-spacing:.01em;font-family:var(--display,Georgia),serif;font-weight:500;color:var(--gold,#c9a84c);font-size:1.22em;line-height:1.3;margin:0 0 .35rem;hyphens:none}
+.essay .pos-view{margin:0 0 .55rem}
+.essay .pos-others,.essay .pos-where{font-size:.92em;line-height:1.7;color:var(--muted,#8e9db0);margin:0 0 .45rem}
+.essay .pos-lbl{display:block;font-family:var(--display,Georgia),serif;font-style:normal;letter-spacing:.16em;text-transform:uppercase;font-size:.74em;color:var(--gold,#c9a84c);opacity:.85;margin:0 0 .05rem}
+.essay .pos-entry details.pos-case{margin:.1rem 0 .7rem}
+.essay .pos-lbl{background:none}
+.essay details.pos-case>summary .copy-btn{display:none}
 .detail-body p{margin-bottom:.9rem}
 .detail-body p:last-child{margin-bottom:0}
 .passage-text{padding:1rem;line-height:1.8;color:#d4c4a8;font-style:italic;border-top:1px solid #2a4a6c}
@@ -768,7 +777,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4798"></script>
+<script src="scripture-links.js?v=4799"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -841,7 +850,7 @@ const BOOKS = [
   { id:'revelation',   title:'Revelation',   subtitle:'The Lamb Who Conquers',               testament:'NT', chapters:22 },
   // Studies, grouped by topic (TOPIC_GROUPS below sets the order and headings)
   // The Bible
-  { id:'positions', title:'Positions at a Glance', subtitle:'Where this commentary stands on each question, and the main alternatives', testament:'SL', group:'about', chapters:13 },  // not listed with the studies; linked from the About section
+  { id:'positions', title:'Positions at a Glance', subtitle:'Where this commentary stands on each question, and the main alternatives', testament:'SL', group:'about', chapters:13 },  // not listed with the studies; its own row on the home page (Where We Stand) and a link in About
   { id:'big-story', title:'The Big Story of the Bible', subtitle:'From Eden to the New Jerusalem', testament:'SL', group:'bible', chapters:6 },
   { id:'how-we-got-our-bible',  title:'How We Got Our Bible',  subtitle:'Inspiration, Canon, Transmission, and Translation',   testament:'SL', group:'bible', chapters:7 },
   { id:'word-of-god', title:'The Word of God', subtitle:'What Scripture Is and Why It Is Enough', testament:'SL', group:'bible', chapters:8 },
@@ -2496,6 +2505,9 @@ function buildHome() {
     + '<span class="section-title">Go to a Passage</span>'
     + '<span class="section-count">66 books</span><span class="section-chevron">&#8250;</span></div>'
     + section('st', 'Studies by Topic', stHtml, false, st.length + ' studies')
+    + '<div class="section-toggle" onclick="openBook(\'positions\')">'
+    + '<span class="section-title">Where We Stand</span>'
+    + '<span class="section-count">at a glance</span><span class="section-chevron">&#8250;</span></div>'
     + section('ref', 'Reference', refHtml, false, (refHtml.match(/class="book-row"/g) || []).length + ' pages')
     + section('prayer', 'Monthly Prayer', prayerHtml, false, '12 prayers')
     + '</div>';
@@ -2796,12 +2808,12 @@ function render(idx) {
 }
 
 function prevBook() {
-  if (!currentBook) return null;
+  if (!currentBook || currentBook.group === 'about') return null;
   var idx = BOOKS.indexOf(currentBook);
   return idx > 0 ? BOOKS[idx - 1] : null;
 }
 function nextBook() {
-  if (!currentBook) return null;
+  if (!currentBook || currentBook.group === 'about') return null;
   var idx = BOOKS.indexOf(currentBook);
   return idx < BOOKS.length - 1 ? BOOKS[idx + 1] : null;
 }
