@@ -90,5 +90,6 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | Psalms 101–125 | Derek Kidner (TOTC); Allen P. Ross; Willem A. VanGemeren (EBC); Leslie C. Allen (WBC) | 25; Waltke and Houston; Kraus or Zenger for other views | v4780 | 15 Dec 2026 |
 | Psalms 126–150 | Derek Kidner (TOTC); Allen P. Ross; Willem A. VanGemeren (EBC); Leslie C. Allen (WBC); Waltke and Houston; Kraus or Zenger for other views | 30 | v4781 | 15 Dec 2026 |
 | Proverbs introduction and 1–15 | Bruce K. Waltke (NICOT); Derek Kidner (TOTC); Tremper Longman III; Duane A. Garrett (NAC); Michael V. Fox for other views | 26 | v4782 | 15 Dec 2026 |
+| Proverbs 16–31 | Bruce K. Waltke (NICOT); Derek Kidner (TOTC); Tremper Longman III; Duane A. Garrett (NAC); Michael V. Fox for other views | 28 | v4783 | 15 Dec 2026 |
 
 **Pentateuch complete (15 Dec 2026).**
