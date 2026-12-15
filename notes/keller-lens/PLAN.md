@@ -31,3 +31,7 @@ One reviewer per group of books drafts edit files (scratchpad), tested with appl
 | Hebrews–Revelation | 15 | v4805 | 15 Dec 2026 |
 | Acts | 10 | v4806 | 15 Dec 2026 |
 | Romans, 1–2 Corinthians | 12 | v4806 | 15 Dec 2026 |
+| Luke | 15 | v4807 | 15 Dec 2026 |
+| Galatians–Philemon | 13 | v4807 | 15 Dec 2026 |
+
+**New Testament complete (15 Dec 2026).**
