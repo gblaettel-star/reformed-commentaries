@@ -98,5 +98,6 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | Isaiah 36–51 | J. Alec Motyer; John N. Oswalt (NICOT); Edward J. Young (NICOT); Gary V. Smith (NAC); Childs, Blenkinsopp and Williamson for other views | 30 | v4789 | 15 Dec 2026 |
 | Isaiah 52–66 | J. Alec Motyer; John N. Oswalt (NICOT); Edward J. Young (NICOT); Gary V. Smith (NAC); Childs, Blenkinsopp and Williamson for other views | 31 | v4789 | 15 Dec 2026 |
 | Jeremiah 1–17 | J. A. Thompson (NICOT); Derek Kidner (BST); Philip Graham Ryken (REC); F. B. Huey (NAC); Holladay, Carroll and Brueggemann for other views | 26 | v4790 | 15 Dec 2026 |
+| Jeremiah 18–33 | J. A. Thompson (NICOT); Derek Kidner (BST); Philip Graham Ryken (REC); F. B. Huey (NAC); Holladay, Carroll and Brueggemann for other views | 27 | v4791 | 15 Dec 2026 |
 
 **Pentateuch complete (15 Dec 2026).**
