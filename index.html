@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4817"></script>
+<script src="display.js?v=4818"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -777,7 +777,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4817"></script>
+<script src="scripture-links.js?v=4818"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -2778,6 +2778,7 @@ function render(idx) {
   }
 
   document.getElementById('content').innerHTML = html;
+  posToc();
   var curCanon = (currentBook && ESV_BOOKS[currentBook.title.toLowerCase().replace(/[.\s ]/g, '')]) || null;
   var chMatch = /(?:chapter|psalm)\s+(\d+)\s*$/i.exec(ref || '');
   linkifyScripture(document.getElementById('content'), curCanon, chMatch ? chMatch[1] : null);
@@ -2864,6 +2865,17 @@ function boxAsides(c) {
   });
   if (open) out += '</details>';
   return out;
+}
+/* Where We Stand: at the top of each section, a list of its questions to jump to. Built from the page, so it never goes out of date. */
+function posToc() {
+  if (!currentBook || currentBook.id !== 'positions' || !currentIdx) return;
+  var c = document.getElementById('content'), es = c.querySelectorAll('.pos-entry'), top = c.querySelector('.essay .pos-jump');
+  if (!es.length || !top || c.querySelector('.pos-toc')) return;
+  var links = [].map.call(es, function(e){
+    var t = e.querySelector('.pos-title');
+    return '<a href="#' + e.id + '" onclick="document.getElementById(\'' + e.id + '\').scrollIntoView();return false">' + (t ? t.innerHTML : e.id) + '</a>';
+  });
+  top.insertAdjacentHTML('afterend', '<p class="pos-jump pos-toc"><strong>In this section (' + es.length + '):</strong> ' + links.join(' · ') + '</p>');
 }
 function posGo(k, id)    { goTo(k); setTimeout(function(){ var e = id && document.getElementById(id); if (e) e.scrollIntoView(); else window.scrollTo(0, 0); }, 60); }
 function navigate(dir) {
