@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4741"></script>
+<script src="display.js?v=4742"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -129,7 +129,8 @@ summary:hover{background:#22487a}
 .study-link{color:inherit;text-decoration:underline;text-decoration-color:rgba(201,168,76,.55);text-decoration-thickness:1px;text-underline-offset:3px}
 .scripture-link:hover,.gl-term:hover,.essay a:hover{text-decoration-color:color-mix(in srgb,currentColor 60%,transparent)}
 .accent-box{background:#112840;border-left:3px solid #c9a84c;padding:1rem 1.2rem;line-height:1.8}
-.big-picture{background:var(--ink-3,#13233a);border:1px solid var(--gold-soft,rgba(200,169,90,.55));border-left:3px solid var(--gold,#c8a95a);border-radius:10px;padding:1rem 1.15rem .4rem;margin:1.2rem 0 1.6rem;line-height:1.7}
+.big-picture>.copy-btn{right:.5rem;top:.55rem}
+.big-picture{position:relative;background:var(--ink-3,#13233a);border:1px solid var(--gold-soft,rgba(200,169,90,.55));border-left:3px solid var(--gold,#c8a95a);border-radius:10px;padding:1rem 1.15rem .4rem;margin:1.2rem 0 1.6rem;line-height:1.7}
 .big-picture .bp-hd{font-variant:small-caps;letter-spacing:.12em;color:var(--gold,#c8a95a);font-size:1.05em;margin-bottom:.5rem}
 .big-picture p{margin:0 0 .8rem}.big-picture ol,.big-picture ul{margin:0 0 .9rem;padding-left:1.3rem}.big-picture li{margin:.2rem 0 .45rem}
 .accent-box p{margin-bottom:.7rem}
@@ -767,7 +768,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4741"></script>
+<script src="scripture-links.js?v=4742"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1097,12 +1098,14 @@ function addCopyButtons() {
   // An article: one button for the whole chapter, one beside each heading for its section
   c.querySelectorAll('.essay').forEach(function(a){ if (!a.querySelector(':scope > .copy-btn')) a.insertAdjacentHTML('afterbegin', COPY_ICON); });
   c.querySelectorAll('.essay h3').forEach(function(h){ if (!h.querySelector('.copy-btn')) h.insertAdjacentHTML('beforeend', COPY_ICON); });
+  c.querySelectorAll('.big-picture').forEach(function(b){ if (!b.querySelector(':scope > .copy-btn')) b.insertAdjacentHTML('afterbegin', COPY_ICON); });
 }
 
 document.addEventListener('click', function(e) {
   var btn = e.target.closest && e.target.closest('.copy-btn');
   if (!btn) return;
   e.preventDefault(); e.stopPropagation();
+  if (btn.closest('.big-picture')) { copyBigPicture(btn); return; }
   var text = buildShareText(btn);
   if (text) copyShareText(text, btn);
 });
@@ -1190,6 +1193,32 @@ function caSized(html) {
   return html.replace(/<(h1|h2|h3|h4|p|blockquote|li)>/g, function(_, t){
     return '<' + t + ' style="font-size:' + pt(size[t]) + '">';
   }).replace(/<small>/g, '<small style="font-size:' + pt(0.8) + '">');
+}
+// The Big Picture box: copied formatted (bold, numbered and bulleted lists), ready
+// for a document or an email, with a plain-text copy for apps that want only text.
+function copyBigPicture(btn) {
+  var box = btn.closest('.big-picture').cloneNode(true);
+  box.querySelectorAll('.copy-btn,.bp-hd').forEach(function(b){ b.remove(); });
+  box.querySelectorAll('[class],[data-gl],[role],[tabindex]').forEach(function(e){ ['class','data-gl','role','tabindex'].forEach(function(a){ e.removeAttribute(a); }); });
+  var refEl = document.querySelector('#content .ref');
+  var title = (currentBook ? currentBook.title : '') + (refEl ? ' ' + refEl.textContent.replace(/^\s*chapter\s*/i, '').trim() : '') + ': The Big Picture';
+  var html = caSized('<h3>' + title + '</h3>' + box.innerHTML + '<p><small>Reformed Commentaries · Soli Deo Gloria. ' + ESV_CITATION + '</small></p>');
+  var t = box.cloneNode(true);
+  t.querySelectorAll('ol').forEach(function(ol){ [].forEach.call(ol.children, function(li, i){ li.insertAdjacentText('afterbegin', (i + 1) + '. '); }); });
+  t.querySelectorAll('ul > li').forEach(function(li){ li.insertAdjacentText('afterbegin', '• '); });
+  var text = title + '\n\n' + htmlToText(t.innerHTML.replace(/<\/li>/gi, '</li>\n').replace(/<\/(ol|ul)>/gi, '</$1>\n')).replace(/\n\n(?=\d+\. |• )/g, '\n')
+    + '\n\n— Reformed Commentaries · Soli Deo Gloria\n\n' + ESV_CITATION;
+  function done() { flashCopied(btn); }
+  try {
+    if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
+      navigator.clipboard.write([new ClipboardItem({
+        'text/html': new Blob([html], { type: 'text/html' }),
+        'text/plain': new Blob([text], { type: 'text/plain' })
+      })]).then(done).catch(function(){ copyShareText(text, btn); });
+      return;
+    }
+  } catch (e) {}
+  copyShareText(text, btn);
 }
 function copyWholeBook(btn) {
   if (!currentBook || !currentData) return;
