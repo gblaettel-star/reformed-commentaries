@@ -29,3 +29,5 @@ One reviewer per group of books drafts edit files (scratchpad), tested with appl
 | John | 11 | v4804 | 15 Dec 2026 |
 | Matthew | 8 | v4805 | 15 Dec 2026 |
 | Hebrews–Revelation | 15 | v4805 | 15 Dec 2026 |
+| Acts | 10 | v4806 | 15 Dec 2026 |
+| Romans, 1–2 Corinthians | 12 | v4806 | 15 Dec 2026 |
