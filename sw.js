@@ -1,4 +1,4 @@
-const CACHE = 'commentaries-v4757';
+const CACHE = 'commentaries-v4758';
 // Book data lives in its own cache that survives version bumps, so a
 // "Download for offline" is not wiped every time the app is updated.
 const DATA_CACHE = 'commentaries-data';
