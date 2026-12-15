@@ -58,3 +58,4 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | Exodus 19–40 | Douglas K. Stuart (NAC); T. Desmond Alexander (Apollos); John L. Mackay (Mentor); Brevard S. Childs for other views | 37 | v4747 | 15 Dec 2026 |
 | Leviticus introduction and 1–16 | Gordon J. Wenham (NICOT); Jay Sklar (TOTC); Allen P. Ross; Jacob Milgrom for other views | 32 | v4749 | 15 Dec 2026 |
 | Leviticus 17–27 | Gordon J. Wenham (NICOT); Jay Sklar (TOTC); Allen P. Ross; Jacob Milgrom for other views | 37 | v4748 | 15 Dec 2026 |
+| Numbers introduction and 1–19 | Gordon J. Wenham (TOTC); Timothy R. Ashley (NICOT); R. Dennis Cole (NAC); Iain M. Duguid; Jacob Milgrom for other views | 33 | v4751 | 15 Dec 2026 |
