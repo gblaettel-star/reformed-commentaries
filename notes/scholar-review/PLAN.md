@@ -104,6 +104,7 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | Ezekiel 1–16 | Daniel I. Block (NICOT); Iain M. Duguid (NIVAC); Christopher J. H. Wright (BST); John B. Taylor (TOTC); Zimmerli and Greenberg for other views | 29 | v4796 | 15 Dec 2026 |
 | Ezekiel 17–32 | Daniel I. Block (NICOT); Iain M. Duguid (NIVAC); Christopher J. H. Wright (BST); John B. Taylor (TOTC); Zimmerli and Greenberg for other views | 28 | v4796 | 15 Dec 2026 |
 | Ezekiel 33–48 | Daniel I. Block (NICOT); Iain M. Duguid (NIVAC); Christopher J. H. Wright (BST); John B. Taylor (TOTC); Zimmerli and Greenberg for other views | 28 | v4794 | 15 Dec 2026 |
+| Daniel 1–6 | Joyce G. Baldwin (TOTC); Iain M. Duguid (REC); Ernest C. Lucas (Apollos); Edward J. Young; Collins and Goldingay (late date) and Walvoord and Miller (dispensational) for other views | 34 | v4798 | 15 Dec 2026 |
 | Daniel 7–12 | Joyce G. Baldwin (TOTC); Iain M. Duguid (REC); Ernest C. Lucas (Apollos); Edward J. Young; Collins and Goldingay (late date) and Walvoord and Miller (dispensational) for other views | 29 | v4797 | 15 Dec 2026 |
 
 **Pentateuch complete (15 Dec 2026).**
