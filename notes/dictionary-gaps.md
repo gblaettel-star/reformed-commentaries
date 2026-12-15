@@ -57,8 +57,9 @@ Batch 6 (15 December 2026), after a fresh scan of the whole commentary: Creation
 Prophecy and Fulfilment, Creeds and Confessions, Governing Authorities, Slavery in the Bible, Contentment,
 Generosity and Giving, Singleness. New match words for existing entries: false teachers/teaching (False Prophets),
 gratitude/grateful (Thanksgiving), meekness/meek (Gentleness), headship (Husband Is Head of the Wife), gift of tongues.
-Covetousness: "means literally" wording fixed to the lexicon sense. Left for later: Bible’s World entries for manna,
-leaven and firstfruits; "pastor" (would need a broader entry than Elder).
+Covetousness: "means literally" wording fixed to the lexicon sense. Bible’s World (15 December 2026): new Manna entry;
+leaven and firstfruits (entries already there) now link, once per note. Left for later: "pastor" (would need a broader
+entry than Elder).
 
 Doctrine:
 - Righteousness (2250), Justice of God (1813)
