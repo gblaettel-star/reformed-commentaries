@@ -54,3 +54,5 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | Genesis 12–25 | Gordon J. Wenham (WBC); Kenneth A. Mathews (NAC); Victor P. Hamilton (NICOT); Bruce K. Waltke | 26 | v4744 | 15 Dec 2026 |
 | Genesis introduction and 1–11 | Gordon J. Wenham (WBC); Kenneth A. Mathews (NAC); Victor P. Hamilton (NICOT); Bruce K. Waltke and John H. Walton for other views | 35 | v4745 | 15 Dec 2026 |
 | Genesis 26–50 | Gordon J. Wenham (WBC); Kenneth A. Mathews (NAC); Victor P. Hamilton (NICOT); Bruce K. Waltke | 30 | v4746 | 15 Dec 2026 |
+| Exodus introduction and 1–18 | Douglas K. Stuart (NAC); T. Desmond Alexander (Apollos); John L. Mackay (Mentor); Brevard S. Childs for other views | 36 | v4747 | 15 Dec 2026 |
+| Exodus 19–40 | Douglas K. Stuart (NAC); T. Desmond Alexander (Apollos); John L. Mackay (Mentor); Brevard S. Childs for other views | 37 | v4747 | 15 Dec 2026 |
