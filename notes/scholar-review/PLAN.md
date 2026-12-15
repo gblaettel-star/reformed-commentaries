@@ -100,6 +100,7 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | Jeremiah 1–17 | J. A. Thompson (NICOT); Derek Kidner (BST); Philip Graham Ryken (REC); F. B. Huey (NAC); Holladay, Carroll and Brueggemann for other views | 26 | v4790 | 15 Dec 2026 |
 | Jeremiah 18–33 | J. A. Thompson (NICOT); Derek Kidner (BST); Philip Graham Ryken (REC); F. B. Huey (NAC); Holladay, Carroll and Brueggemann for other views | 27 | v4791 | 15 Dec 2026 |
 | Jeremiah 34–52 | J. A. Thompson (NICOT); Derek Kidner (BST); Philip Graham Ryken (REC); F. B. Huey (NAC); Holladay, Carroll and Brueggemann for other views | 31 | v4793 | 15 Dec 2026 |
+| Lamentations | Christopher J. H. Wright (BST); Iain W. Provan (NCBC); Robin A. Parry (Two Horizons); Paul R. House (WBC); Hillers, Dobbs-Allsopp and Westermann for other views | 30 | v4795 | 15 Dec 2026 |
 | Ezekiel 33–48 | Daniel I. Block (NICOT); Iain M. Duguid (NIVAC); Christopher J. H. Wright (BST); John B. Taylor (TOTC); Zimmerli and Greenberg for other views | 28 | v4794 | 15 Dec 2026 |
 
 **Pentateuch complete (15 Dec 2026).**
