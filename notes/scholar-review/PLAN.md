@@ -60,3 +60,4 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | Leviticus 17–27 | Gordon J. Wenham (NICOT); Jay Sklar (TOTC); Allen P. Ross; Jacob Milgrom for other views | 37 | v4748 | 15 Dec 2026 |
 | Numbers introduction and 1–19 | Gordon J. Wenham (TOTC); Timothy R. Ashley (NICOT); R. Dennis Cole (NAC); Iain M. Duguid; Jacob Milgrom for other views | 33 | v4751 | 15 Dec 2026 |
 | Numbers 20–36 | Gordon J. Wenham (TOTC); Timothy R. Ashley (NICOT); R. Dennis Cole (NAC); Iain M. Duguid; Jacob Milgrom for other views | 35 | v4752 | 15 Dec 2026 |
+| Deuteronomy introduction and 1–16 | Peter C. Craigie (NICOT); Daniel I. Block (NIVAC); Eugene H. Merrill (NAC); J. Gordon McConville for other views | 37 | v4753 | 15 Dec 2026 |
