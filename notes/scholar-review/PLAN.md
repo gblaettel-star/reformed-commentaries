@@ -83,6 +83,7 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | Esther | Karen H. Jobes (NIVAC); Joyce G. Baldwin (TOTC); Frederic W. Bush (WBC); Iain M. Duguid (REC); Jon D. Levenson for other views | 28 | v4771 | 15 Dec 2026 |
 | Job introduction and 1–21 | Francis I. Andersen (TOTC); John E. Hartley (NICOT); Christopher Ash; Robert L. Alden (NAC); David J. A. Clines (WBC) for other views | 27 | v4774 | 15 Dec 2026 |
 | Job 22–42 | Francis I. Andersen (TOTC); John E. Hartley (NICOT); Christopher Ash; Robert L. Alden (NAC); David J. A. Clines (WBC) for other views | 27 | v4775 | 15 Dec 2026 |
+| Psalms introduction and 1–25 | Derek Kidner (TOTC); Allen P. Ross; Willem A. VanGemeren (EBC); Peter C. Craigie (WBC); Waltke and Houston; Kraus or Zenger for other views | 33 | v4777 | 15 Dec 2026 |
 | Psalms 26–50 | Derek Kidner (TOTC); Allen P. Ross; Willem A. VanGemeren (EBC); Peter C. Craigie (WBC); Waltke and Houston; Kraus or Zenger for other views | 30 | v4776 | 15 Dec 2026 |
 
 **Pentateuch complete (15 Dec 2026).**
