@@ -75,6 +75,7 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | 1 Kings 12–22 | Iain W. Provan (NIBC); Paul R. House (NAC); Donald J. Wiseman (TOTC); Dale Ralph Davis | 27 | v4765 | 15 Dec 2026 |
 | 2 Kings introduction and 1–13 | Iain W. Provan (NIBC); Paul R. House (NAC); Donald J. Wiseman (TOTC); Dale Ralph Davis | 28 | v4767 | 15 Dec 2026 |
 | 2 Kings 14–25 | Iain W. Provan (NIBC); Paul R. House (NAC); Donald J. Wiseman (TOTC); Dale Ralph Davis | 28 | v4766 | 15 Dec 2026 |
+| 1 Chronicles | Martin J. Selman (TOTC); Andrew E. Hill (NIVAC); Roddy Braun (WBC); H. G. M. Williamson and Sara Japhet for other views | 31 | v4769 | 15 Dec 2026 |
 | 2 Chronicles introduction and 1–20 | Raymond B. Dillard (WBC); Martin J. Selman (TOTC); Andrew E. Hill (NIVAC); H. G. M. Williamson and Sara Japhet for other views | 31 | v4768 | 15 Dec 2026 |
 
 **Pentateuch complete (15 Dec 2026).**
