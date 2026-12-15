@@ -78,6 +78,7 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | 1 Chronicles | Martin J. Selman (TOTC); Andrew E. Hill (NIVAC); Roddy Braun (WBC); H. G. M. Williamson and Sara Japhet for other views | 31 | v4769 | 15 Dec 2026 |
 | 2 Chronicles introduction and 1–20 | Raymond B. Dillard (WBC); Martin J. Selman (TOTC); Andrew E. Hill (NIVAC); H. G. M. Williamson and Sara Japhet for other views | 31 | v4768 | 15 Dec 2026 |
 | 2 Chronicles 21–36 | Raymond B. Dillard (WBC); Martin J. Selman (TOTC); Andrew E. Hill (NIVAC); H. G. M. Williamson and Sara Japhet for other views | 24 | v4770 | 15 Dec 2026 |
+| Ezra | H. G. M. Williamson (WBC); Derek Kidner (TOTC); F. Charles Fensham (NICOT); Mervin Breneman (NAC) | 27 | v4773 | 15 Dec 2026 |
 | Nehemiah | H. G. M. Williamson (WBC); Derek Kidner (TOTC); F. Charles Fensham (NICOT); Mervin Breneman (NAC) | 24 | v4772 | 15 Dec 2026 |
 | Esther | Karen H. Jobes (NIVAC); Joyce G. Baldwin (TOTC); Frederic W. Bush (WBC); Iain M. Duguid (REC); Jon D. Levenson for other views | 28 | v4771 | 15 Dec 2026 |
 
