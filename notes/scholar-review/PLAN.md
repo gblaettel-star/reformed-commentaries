@@ -95,5 +95,7 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | Song of Songs | G. Lloyd Carr (TOTC); Tremper Longman III (NICOT); Iain M. Duguid (TOTC); Duane A. Garrett; the allegorical tradition (Bernard, Durham, Spurgeon) for other views | 24 | v4785 | 15 Dec 2026 |
 | Isaiah 1–16 | J. Alec Motyer; John N. Oswalt (NICOT); Edward J. Young (NICOT); Gary V. Smith (NAC); Childs, Blenkinsopp and Williamson for other views | 27 | v4788 | 15 Dec 2026 |
 | Isaiah 17–35 | J. Alec Motyer; John N. Oswalt (NICOT); Edward J. Young (NICOT); Gary V. Smith (NAC); Childs, Blenkinsopp and Williamson for other views | 34 | v4788 | 15 Dec 2026 |
+| Isaiah 36–51 | J. Alec Motyer; John N. Oswalt (NICOT); Edward J. Young (NICOT); Gary V. Smith (NAC); Childs, Blenkinsopp and Williamson for other views | 30 | v4789 | 15 Dec 2026 |
+| Isaiah 52–66 | J. Alec Motyer; John N. Oswalt (NICOT); Edward J. Young (NICOT); Gary V. Smith (NAC); Childs, Blenkinsopp and Williamson for other views | 31 | v4789 | 15 Dec 2026 |
 
 **Pentateuch complete (15 Dec 2026).**
