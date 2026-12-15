@@ -163,7 +163,7 @@ def main():
             ch = data[k]
             if not isinstance(ch, dict):
                 continue
-            add(b, k, -1, 'o', '', ch.get('overview') or ch.get('intro') or '')
+            add(b, k, -1, 'o', '', (ch.get('bigPicture') or '') + ' ' + (ch.get('overview') or ch.get('intro') or ''))
             for i, v in enumerate(ch.get('verseByVerse') or []):
                 lab = verses(v.get('ref')) or re.sub(r'\s+', ' ', plain(v.get('ref')))[:60].strip()
                 fields = SECTION_FIELDS if v.get('sectionBreak') else VERSE_FIELDS

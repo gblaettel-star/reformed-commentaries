@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4740"></script>
+<script src="display.js?v=4741"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -129,6 +129,9 @@ summary:hover{background:#22487a}
 .study-link{color:inherit;text-decoration:underline;text-decoration-color:rgba(201,168,76,.55);text-decoration-thickness:1px;text-underline-offset:3px}
 .scripture-link:hover,.gl-term:hover,.essay a:hover{text-decoration-color:color-mix(in srgb,currentColor 60%,transparent)}
 .accent-box{background:#112840;border-left:3px solid #c9a84c;padding:1rem 1.2rem;line-height:1.8}
+.big-picture{background:var(--ink-3,#13233a);border:1px solid var(--gold-soft,rgba(200,169,90,.55));border-left:3px solid var(--gold,#c8a95a);border-radius:10px;padding:1rem 1.15rem .4rem;margin:1.2rem 0 1.6rem;line-height:1.7}
+.big-picture .bp-hd{font-variant:small-caps;letter-spacing:.12em;color:var(--gold,#c8a95a);font-size:1.05em;margin-bottom:.5rem}
+.big-picture p{margin:0 0 .8rem}.big-picture ol,.big-picture ul{margin:0 0 .9rem;padding-left:1.3rem}.big-picture li{margin:.2rem 0 .45rem}
 .accent-box p{margin-bottom:.7rem}
 .accent-box p:last-child{margin-bottom:0}
 footer{text-align:center;padding:1.5rem;color:#a09070;font-size:.85rem;border-top:1px solid #2a4a6c;margin-top:2rem}
@@ -764,7 +767,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4740"></script>
+<script src="scripture-links.js?v=4741"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1144,6 +1147,7 @@ function bookToHtml() {
     var ref = ch.ref || (k === 0 ? 'Introduction' : '');
     out.push('<h2>' + (ref && title ? ref + ' &mdash; ' + title : (title || ref)) + '</h2>');
     if (ch.essay) out.push(caClean(ch.essay).replace(/<h3>/gi, '<h3>'));
+    if (ch.bigPicture) out.push('<h3>The Big Picture</h3>' + caClean(ch.bigPicture));
     var intro = ch.overview || ch.intro || '';
     if (intro) out.push('<h3>Overview</h3>' + caPara(intro));
     (ch.verseByVerse || []).forEach(function(v) {
@@ -2614,6 +2618,9 @@ function render(idx) {
   html += copyAllButton();
   if (title) html += '<h2>' + title + '</h2>';
   if (ref)   html += '<div class="ref">' + ref + '</div>';
+
+  // The Big Picture: a short shaded summary of the chapter's flow, above everything else
+  if (ch.bigPicture) html += '<section class="big-picture"><div class="bp-hd">The Big Picture</div>' + ch.bigPicture + '</section>';
 
   // A chapter written as one continuous article (the Evangelism study): open, no boxes
   if (ch.essay) html += '<article class="essay">' + ch.essay + '</article>';
