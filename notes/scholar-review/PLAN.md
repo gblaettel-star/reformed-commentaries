@@ -82,5 +82,6 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | Nehemiah | H. G. M. Williamson (WBC); Derek Kidner (TOTC); F. Charles Fensham (NICOT); Mervin Breneman (NAC) | 24 | v4772 | 15 Dec 2026 |
 | Esther | Karen H. Jobes (NIVAC); Joyce G. Baldwin (TOTC); Frederic W. Bush (WBC); Iain M. Duguid (REC); Jon D. Levenson for other views | 28 | v4771 | 15 Dec 2026 |
 | Job introduction and 1–21 | Francis I. Andersen (TOTC); John E. Hartley (NICOT); Christopher Ash; Robert L. Alden (NAC); David J. A. Clines (WBC) for other views | 27 | v4774 | 15 Dec 2026 |
+| Job 22–42 | Francis I. Andersen (TOTC); John E. Hartley (NICOT); Christopher Ash; Robert L. Alden (NAC); David J. A. Clines (WBC) for other views | 27 | v4775 | 15 Dec 2026 |
 
 **Pentateuch complete (15 Dec 2026).**
