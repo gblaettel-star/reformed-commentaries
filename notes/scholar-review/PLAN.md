@@ -66,5 +66,6 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | Joshua 13–24 | David M. Howard Jr. (NAC); Marten H. Woudstra (NICOT); Richard S. Hess (TOTC); Dale Ralph Davis | 33 | v4755 | 15 Dec 2026 |
 | Judges introduction and 1–12 | Daniel I. Block (NAC); Barry G. Webb (NICOT); Dale Ralph Davis; K. Lawson Younger Jr. (NIVAC) | 30 | v4758 | 15 Dec 2026 |
 | Judges 13–21 | Daniel I. Block (NAC); Barry G. Webb (NICOT); Dale Ralph Davis; K. Lawson Younger Jr. (NIVAC) | 28 | v4756 | 15 Dec 2026 |
+| Ruth | Robert L. Hubbard Jr. (NICOT); Daniel I. Block (NAC); Iain M. Duguid (REC); Frederic Bush (WBC) for other views | 23 | v4759 | 15 Dec 2026 |
 
 **Pentateuch complete (15 Dec 2026).**
