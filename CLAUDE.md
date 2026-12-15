@@ -59,7 +59,7 @@ Every note should draw its reading from the text, give the strongest other view 
 - Bible quotations are ESV and exact: check them against the chapter `text` in the app's own data files. Cite the verse the words actually come from.
 - Give other views their strongest case, as their best defenders would put it. Never a straw man.
 - Never remove the Greek and Hebrew explanations. Word claims must follow the lexicons, with no meanings read off a word's parts (e.g. not *parakaleō* "coming alongside", not *ekklēsia* "called-out ones").
-- Timothy Keller only as "Timothy Keller often pointed out that…".
+- Timothy Keller: name him where a thought is clearly his, as "Timothy Keller often pointed out that…" or a close variant ("as Timothy Keller often pointed out"). No quotations and no book titles; never credit him with a point he did not make. Don’t name him twice in one note.
 - N. T. Wright may be named only as a holder of a view this commentary does not take (e.g. the New Perspective, AD 70 readings).
   Never quote or cite him in support of the commentary’s own position.
 - Counselling: a pastor or biblical counsellor first, then a medical check.
