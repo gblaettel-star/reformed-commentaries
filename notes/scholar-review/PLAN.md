@@ -46,3 +46,9 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 **New Testament complete (10 Dec 2026).**
 
 **Next (open task):** the Old Testament, in canonical order, starting with Genesis on or after Tuesday 15 Dec 2026, when Garry's allowance resets. Use the same method and log each stretch in the table above.
+
+## Old Testament
+
+| Stretch | Reviewers | Edits | Version | Date |
+|---|---|---|---|---|
+| Genesis 12–25 | Gordon J. Wenham (WBC); Kenneth A. Mathews (NAC); Victor P. Hamilton (NICOT); Bruce K. Waltke | 26 | v4744 | 15 Dec 2026 |
