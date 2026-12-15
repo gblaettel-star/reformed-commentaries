@@ -27,3 +27,5 @@ One reviewer per group of books drafts edit files (scratchpad), tested with appl
 |---|---|---|---|
 | Mark | 5 | v4803 | 15 Dec 2026 |
 | John | 11 | v4804 | 15 Dec 2026 |
+| Matthew | 8 | v4805 | 15 Dec 2026 |
+| Hebrews–Revelation | 15 | v4805 | 15 Dec 2026 |
