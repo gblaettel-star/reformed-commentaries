@@ -63,5 +63,6 @@ Garry’s idea (10 December 2026): for each book, read every note the way two or
 | Deuteronomy introduction and 1–16 | Peter C. Craigie (NICOT); Daniel I. Block (NIVAC); Eugene H. Merrill (NAC); J. Gordon McConville for other views | 37 | v4753 | 15 Dec 2026 |
 | Deuteronomy 17–34 | Peter C. Craigie (NICOT); Daniel I. Block (NIVAC); Eugene H. Merrill (NAC); J. Gordon McConville for other views | 33 | v4754 | 15 Dec 2026 |
 | Joshua 13–24 | David M. Howard Jr. (NAC); Marten H. Woudstra (NICOT); Richard S. Hess (TOTC); Dale Ralph Davis | 33 | v4755 | 15 Dec 2026 |
+| Judges 13–21 | Daniel I. Block (NAC); Barry G. Webb (NICOT); Dale Ralph Davis; K. Lawson Younger Jr. (NIVAC) | 28 | v4756 | 15 Dec 2026 |
 
 **Pentateuch complete (15 Dec 2026).**
