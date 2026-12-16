@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4818"></script>
+<script src="display.js?v=4819"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -173,6 +173,8 @@ summary .copy-btn{right:.55rem;top:50%;transform:translateY(-50%)}
 .essay > .copy-btn{right:-.3rem;top:-.4rem}
 .essay h3{position:relative;padding-right:2.2rem}
 .essay h3 .copy-btn{right:-.3rem;top:1rem}
+.essay h4.pos-title{position:relative;padding-right:2.2rem}
+.essay h4.pos-title .copy-btn{right:-.3rem;top:-.1rem}
 .essay .lede{padding-right:1.6rem}
 .vbv-ref{padding-right:2rem}
 
@@ -777,7 +779,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4818"></script>
+<script src="scripture-links.js?v=4819"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1035,8 +1037,21 @@ function buildShareText(btn) {
   var entry = btn.closest('.vbv-entry');
   var sec   = btn.closest('.section-hd');
   var det   = btn.closest('details');
-  var essay = btn.closest('.essay'), eh = btn.closest('.essay h3');
-  if (essay) {
+  var essay = btn.closest('.essay'), eh = btn.closest('.essay h3'), pe = btn.closest('.pos-entry');
+  if (pe) {
+    // Where We Stand: one question, ready to send (title, view, other views, where to read, the full case)
+    var txt = function(el){ if (!el) return ''; var x = el.cloneNode(true); x.querySelectorAll('.copy-btn,.pos-lbl').forEach(function(b){ b.remove(); }); return htmlToText(x.innerHTML).trim(); };
+    var pt = pe.querySelector('.pos-title'), body = pe.querySelector('.pos-case-body');
+    lines.push('Where We Stand', '', txt(pt).toUpperCase(), '', txt(pe.querySelector('.pos-view')));
+    var po = txt(pe.querySelector('.pos-others')), pw = txt(pe.querySelector('.pos-where'));
+    if (po) lines.push('', 'Other views: ' + po);
+    if (pw) lines.push('', 'Read more: ' + pw);
+    if (body) {
+      lines.push('', 'THE FULL CASE');
+      [].forEach.call(body.children, function(n){ var t = txt(n); if (t) lines.push('', n.classList.contains('pc-label') ? t.toUpperCase() : t); });
+    }
+    hasScripture = true;
+  } else if (essay) {
     // the chapter title, then the section under this heading — or the whole article
     var t = document.querySelector('#content > h2');
     lines.push(shareHeader(t ? htmlToText(t.innerHTML) : ''));
@@ -1107,6 +1122,7 @@ function addCopyButtons() {
   // An article: one button for the whole chapter, one beside each heading for its section
   c.querySelectorAll('.essay').forEach(function(a){ if (!a.querySelector(':scope > .copy-btn')) a.insertAdjacentHTML('afterbegin', COPY_ICON); });
   c.querySelectorAll('.essay h3').forEach(function(h){ if (!h.querySelector('.copy-btn')) h.insertAdjacentHTML('beforeend', COPY_ICON); });
+  c.querySelectorAll('.essay h4.pos-title').forEach(function(h){ if (!h.querySelector('.copy-btn')) h.insertAdjacentHTML('beforeend', COPY_ICON); });
   c.querySelectorAll('.big-picture').forEach(function(b){ if (!b.querySelector(':scope > .copy-btn')) b.insertAdjacentHTML('afterbegin', COPY_ICON); });
 }
 
