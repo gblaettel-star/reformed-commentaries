@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4826"></script>
+<script src="display.js?v=4827"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -780,7 +780,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4826"></script>
+<script src="scripture-links.js?v=4827"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -2362,11 +2362,10 @@ function homeContinue() {
   var v = k !== null ? +(localStorage.getItem(id + '-' + k + '-verse') || 0) : 0;
   if (k !== null && +k > 0) where = (id === 'psalms' ? 'Psalm ' : b.title + ' ') + k + (v ? ':' + v : '');
   else if (k === '0') where = b.title + ' · Introduction';
-  var t = k !== null ? (localStorage.getItem(id + '-' + k + '-title') || '') : '';
-  el.innerHTML = '<button class="home-cont" onclick="continueReading(\'' + id + '\')">'
-    + '<span class="hc-body"><span class="hc-lbl">Continue reading</span><span class="hc-where">' + where + '</span>'
-    + (t ? '<span class="hc-title">' + t + '</span>' : '') + '</span>'
-    + '<span class="hc-arrow">&#8250;</span></button>';
+  // One plain row, like the others below it
+  el.innerHTML = '<div class="section-toggle home-cont-row" role="button" tabindex="0" onclick="continueReading(\'' + id + '\')">'
+    + '<span class="section-title">Continue reading</span>'
+    + '<span class="section-count">' + where + '</span><span class="section-chevron">&#8250;</span></div>';
 }
 // Back to the exact place last read: same book, chapter and scroll position.
 function continueReading(id) {
@@ -2528,9 +2527,9 @@ function buildHome() {
     + '<div class="row-arrow">&#8250;</div></div>';
   var html = '<div class="home-wrap">';
   // Continue where you left off (filled by homeContinue; hidden when empty)
-  html += '<div class="home-card home-start" id="home-cont-card"><div id="home-cont"></div></div>';
-  // Library: the whole Bible through the passage picker, then the studies and reference
-  html += '<div class="home-lbl">Library</div><div class="home-card">'
+  // Continue reading (a row, hidden when empty), then the whole library in one list
+  html += '<div class="home-card">'
+    + '<div id="home-cont-card"><div id="home-cont"></div></div>'
     + section('bm', 'Bookmarks', bmListHtml(), false, bmCountLabel())
     + '<div class="section-toggle" onclick="sxOpen()">'
     + '<span class="section-title">Search</span>'
