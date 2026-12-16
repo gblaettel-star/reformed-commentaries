@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4822"></script>
+<script src="display.js?v=4823"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -659,6 +659,17 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   .home-wrap{padding:1.3rem 1.1rem 0}
 }
 
+
+/* Studies by Topic: display table and shelves */
+.disp{padding:.9rem .2rem 1rem}.disp-lbl{font-family:var(--display);color:var(--gold);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;margin:0 0 .6rem .8rem}.disp-lbl span{letter-spacing:0;text-transform:none;font-style:italic;color:var(--muted)}
+.disp-card{border:1px solid var(--hair,rgba(200,169,90,.26));border-radius:10px;padding:.7rem .9rem;margin:.5rem .4rem;cursor:pointer;-webkit-tap-highlight-color:transparent}.disp-card:active{background:rgba(200,169,90,.06)}
+.disp-g{color:var(--muted);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}.disp-t{color:var(--gold);font-size:1.12rem;margin:.1rem 0}.disp-s{color:var(--muted);font-style:italic;font-size:.9rem}
+.shelf{border-top:1px solid var(--hair-soft)}.shelf-hd{padding:.85rem .4rem .8rem 1rem;cursor:pointer;-webkit-tap-highlight-color:transparent}.shelf-hd:active{background:rgba(200,169,90,.05)}
+.shelf-top{display:flex;align-items:baseline;gap:.6rem}.shelf-title{font-family:var(--display);color:var(--gold);font-size:1.08rem;flex:1}.shelf-n{color:var(--muted);font-style:italic;font-size:.9rem}
+.shelf-chev{color:var(--gold);transition:transform .2s;display:inline-block}.shelf.open .shelf-chev{transform:rotate(90deg)}
+.shelf-sub{display:none;color:var(--muted);font-style:italic;font-size:.9rem;margin-top:.15rem}.shelf.open .shelf-sub{display:block}
+.shelf-spines{color:var(--muted);font-size:.86rem;line-height:1.5;margin-top:.25rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.shelf.open .shelf-spines{display:none}
+.shelf-body{display:none}.shelf.open .shelf-body{display:block}
 </style>
 <link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
@@ -779,7 +790,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4822"></script>
+<script src="scripture-links.js?v=4823"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -2423,11 +2434,22 @@ function buildHome() {
   var ot = BOOKS.filter(b => b.testament === 'OT');
   var nt = BOOKS.filter(b => b.testament === 'NT');
   var st = BOOKS.filter(b => b.group);
-  var stHtml = TOPIC_GROUPS.map(function(g) {
+  // Like a good bookshop: a display table of three studies (different each visit),
+  // then one shelf per topic, showing its first titles; tap a shelf to open it.
+  var pool = st.filter(b => b.group !== 'about'), pick = [];
+  while (pick.length < 3 && pool.length) pick.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0]);
+  var stHtml = '<div class="disp"><div class="disp-lbl">On the display table <span>· changes each visit</span></div>'
+    + pick.map(function(b){ var g = TOPIC_GROUPS.find(function(x){ return x.id === b.group; });
+        return '<div class="disp-card" onclick="openBook(\'' + b.id + '\')"><div class="disp-g">' + (g ? g.title : '') + '</div><div class="disp-t">' + b.title + '</div><div class="disp-s">' + b.subtitle + '</div></div>'; }).join('')
+    + '</div>'
+    + TOPIC_GROUPS.map(function(g) {
     var list = st.filter(b => b.group === g.id);
     if (!list.length) return '';
-    return '<div class="group-hd"><div class="group-title">' + g.title + '</div>'
-      + '<div class="group-sub">' + g.sub + '</div></div>' + list.map(row).join('');
+    return '<div class="shelf"><div class="shelf-hd" role="button" tabindex="0" onclick="this.parentNode.classList.toggle(\'open\')">'
+      + '<div class="shelf-top"><span class="shelf-title">' + g.title + '</span><span class="shelf-n">' + list.length + '</span><span class="shelf-chev">&#8250;</span></div>'
+      + '<div class="shelf-sub">' + g.sub + '</div>'
+      + '<div class="shelf-spines">' + list.map(function(b){ return b.title; }).join(' · ') + '</div></div>'
+      + '<div class="shelf-body">' + list.map(row).join('') + '</div></div>';
   }).join('');
 
   var refHtml = ''
