@@ -10,7 +10,7 @@ Keep the Declaration (1776) and the Constitution (1787) apart. History and ideas
 agree with positions.json section 12 (Obeying the state, Resistance, The church and politics).
 Only facts we are sure of; exact ESV.
 
-Possible next units (Garry to choose):
+Units 2–6 written and published 16 Dec 2026 (Garry asked for all five):
 - Every person made in God's image (equality, rights, and the Declaration's "endowed by their Creator").
 - Sin and checks and balances (power divided because every heart is sinful), if Unit 1 is not enough.
 - Freedom of religion (the First Amendment, Roger Williams and the Baptists, the 1689 on liberty of conscience).
