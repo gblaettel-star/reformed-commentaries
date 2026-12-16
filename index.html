@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4823"></script>
+<script src="display.js?v=4824"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -660,10 +660,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
 }
 
 
-/* Studies by Topic: display table and shelves */
-.disp{padding:.9rem .2rem 1rem}.disp-lbl{font-family:var(--display);color:var(--gold);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;margin:0 0 .6rem .8rem}.disp-lbl span{letter-spacing:0;text-transform:none;font-style:italic;color:var(--muted)}
-.disp-card{border:1px solid var(--hair,rgba(200,169,90,.26));border-radius:10px;padding:.7rem .9rem;margin:.5rem .4rem;cursor:pointer;-webkit-tap-highlight-color:transparent}.disp-card:active{background:rgba(200,169,90,.06)}
-.disp-g{color:var(--muted);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}.disp-t{color:var(--gold);font-size:1.12rem;margin:.1rem 0}.disp-s{color:var(--muted);font-style:italic;font-size:.9rem}
+/* Studies by Topic: shelves */
 .shelf{border-top:1px solid var(--hair-soft)}.shelf-hd{padding:.85rem .4rem .8rem 1rem;cursor:pointer;-webkit-tap-highlight-color:transparent}.shelf-hd:active{background:rgba(200,169,90,.05)}
 .shelf-top{display:flex;align-items:baseline;gap:.6rem}.shelf-title{font-family:var(--display);color:var(--gold);font-size:1.08rem;flex:1}.shelf-n{color:var(--muted);font-style:italic;font-size:.9rem}
 .shelf-chev{color:var(--gold);transition:transform .2s;display:inline-block}.shelf.open .shelf-chev{transform:rotate(90deg)}
@@ -790,7 +787,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4823"></script>
+<script src="scripture-links.js?v=4824"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -2434,14 +2431,8 @@ function buildHome() {
   var ot = BOOKS.filter(b => b.testament === 'OT');
   var nt = BOOKS.filter(b => b.testament === 'NT');
   var st = BOOKS.filter(b => b.group);
-  // Like a good bookshop: a display table of three studies (different each visit),
-  // then one shelf per topic, showing its first titles; tap a shelf to open it.
-  var pool = st.filter(b => b.group !== 'about'), pick = [];
-  while (pick.length < 3 && pool.length) pick.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0]);
-  var stHtml = '<div class="disp"><div class="disp-lbl">On the display table <span>· changes each visit</span></div>'
-    + pick.map(function(b){ var g = TOPIC_GROUPS.find(function(x){ return x.id === b.group; });
-        return '<div class="disp-card" onclick="openBook(\'' + b.id + '\')"><div class="disp-g">' + (g ? g.title : '') + '</div><div class="disp-t">' + b.title + '</div><div class="disp-s">' + b.subtitle + '</div></div>'; }).join('')
-    + '</div>'
+  // One shelf per topic, showing its first titles; tap a shelf to open it.
+  var stHtml = ''
     + TOPIC_GROUPS.map(function(g) {
     var list = st.filter(b => b.group === g.id);
     if (!list.length) return '';
