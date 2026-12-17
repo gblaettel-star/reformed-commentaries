@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4833"></script>
+<script src="display.js?v=4834"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -798,7 +798,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4833"></script>
+<script src="scripture-links.js?v=4834"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1956,9 +1956,12 @@ function sxStudiesHtml(ws) {
 
 /* Voice search: speech to text with the browser's own speech recognition, where
    it has one (the button stays hidden where it does not). */
+// iPhone and iPad: voice recognition inside a web app works only now and then, so the
+// app's microphone is left out there and the keyboard's own microphone is suggested.
+var SX_IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+function sxMicOk() { return !SX_IOS && !!(window.SpeechRecognition || window.webkitSpeechRecognition); }
 function sxMicInit() {
-  var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-  document.getElementById('sx-mic').hidden = !SR;
+  document.getElementById('sx-mic').hidden = !sxMicOk();
 }
 function sxSay(t) { var el = document.getElementById('sx-say'); el.textContent = t || ''; el.classList.toggle('on', !!t); }
 /* Voice search. On the iPhone the listening does not always end by itself (and a
@@ -1990,7 +1993,7 @@ function sxMicStop() {
 }
 function sxMic() {
   var SR = window.SpeechRecognition || window.webkitSpeechRecognition, btn = document.getElementById('sx-mic'), q = document.getElementById('sx-q');
-  if (!SR) return;
+  if (!SR || !sxMicOk()) return;
   if (sx.rec) { sxMicStop(); return; }
   var rec = new SR(), heard = false; sx.micStopping = false;
   rec.lang = /^en/i.test(navigator.language || '') ? navigator.language : 'en-GB';
@@ -2244,7 +2247,7 @@ function sxDraw() {
       + '<b>Whole words</b> leaves out the longer words. <b>Exact phrase</b> finds the words together, in that order &mdash; '
       + 'or put a phrase in quotes: &ldquo;fruit of the Spirit&rdquo; grace. '
       + '<b>Definitions</b> shows only the articles written on that word, such as the Dictionary entry on &ldquo;flesh&rdquo;.<br><br>'
-      + 'You can also ask in plain words, such as &ldquo;How do I deal with worry?&rdquo;' + (window.SpeechRecognition || window.webkitSpeechRecognition ? ', or tap the microphone and say it' : '') + '.</div></div>';
+      + 'You can also ask in plain words, such as &ldquo;How do I deal with worry?&rdquo;' + (sxMicOk() ? ', or tap the microphone and say it.' : SX_IOS ? ' To ask by voice, tap the search box, then the microphone on your keyboard.' : '') + '</div></div>';
     return;
   }
   var m = sx.meta, groups = {}, order = [];
