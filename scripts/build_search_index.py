@@ -213,6 +213,9 @@ def main():
     sys.dont_write_bytecode = True
     import build_related
     write(os.path.join(OUT, 'related.json'), build_related.build())
+    # Search by meaning: fingerprints of chapters, studies and entries (scripts/build_semantic.py)
+    import build_semantic
+    build_semantic.build()
     keep.add('related.json')
     for old in os.listdir(OUT):
         if old not in keep:

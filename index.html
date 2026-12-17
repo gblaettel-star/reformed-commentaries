@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4837"></script>
+<script src="display.js?v=4838"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -798,7 +798,8 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4837"></script>
+<script src="scripture-links.js?v=4838"></script>
+<script src="semantic.js?v=4838"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1902,7 +1903,7 @@ var SX_FILLER = {};
  + 'scripture scriptures verse verses passage passages deal dealing cope coping handle handling get getting got know mean means meaning '
  + 'explain think thought someone something anything really much many way ways find look lot also okay please christian christians '
  + 'there any some feel feeling feelings stop going need want ok happen happens happened happening '
- + 'biblical biblically point points view views viewpoint perspective standpoint').split(' ').forEach(function(w){ SX_FILLER[w] = 1; });
+ + 'biblical biblically point points view views viewpoint perspective standpoint like').split(' ').forEach(function(w){ SX_FILLER[w] = 1; });
 var SX_SYN = {};
 [['worry worried worries worrying', 'worr anxi'], ['anxious anxiety anxieties', 'anxi worr'],
  ['afraid scared frightened fear fears fearful', 'fear afraid'], ['sad sadness depressed depression', 'depress sorrow despair'],
@@ -2182,6 +2183,7 @@ function sxRun(keep) {
     sx.bad = {}; sx.ok = {};
     sx.open = keep ? keep.open : {}; sx.more = keep ? keep.more : {}; sx.all = keep ? keep.all : false;
     for (var b in sx.open) if (sx.open[b]) sxLoad(+b);
+    if (sxWords(q).length >= 2 && window.Sem) semRun(q, seq);
     sxDraw(); document.getElementById('sx-body').scrollTop = keep ? keep.scroll : 0;
   }).catch(function(){
     if (seq !== sx.seq) return;
@@ -2193,6 +2195,56 @@ function sxRun(keep) {
 // its pages, as 'r:dictionary' and so on) and Monthly Prayer ('r:prayer').
 var SX_REFS = [['dictionary', 'Dictionary'], ['figures', 'Figures'], ['philosophers', 'Philosophers'], ['heresies', 'Heresies'],
                ['councils', 'Councils'], ['creeds', 'Creeds'], ['solas', 'Solas'], ['timeline', 'Timeline'], ['westminster', 'Westminster'], ['confession1689', '1689'], ['heidelberg', 'Heidelberg'], ['baptist-catechism', 'Baptist Catechism'], ['helvetic', 'Helvetic'], ['calvin', 'Calvin'], ['mishnah', 'Mishnah'], ['josephus', 'Josephus'], ['early-church', 'Early Church'], ['grammar', 'Grammar'], ['bible-world', 'Bible’s World'], ['bible-people', 'People']];
+/* Search by meaning (semantic.js): a question of two words or more is also compared,
+   by meaning, with every chapter, study unit and reference entry, and the closest
+   are shown first, "Closest in meaning". The model is fetched quietly after the app
+   opens, so it is usually ready; until it is, the box says it is understanding. */
+function semMap() {
+  if (sx.semMap) return sx.semMap;
+  var m = {}, F = sx.meta.fields, nb = sx.meta.books.length;
+  sx.meta.places.forEach(function(p, i){
+    var b = p[0] < nb ? sx.meta.books[p[0]] : 'r:' + sx.meta.refs[p[0] - nb][0];
+    m[b + '|' + p[1] + '|' + F[p[3]] + '|' + p[2]] = i;
+  });
+  return (sx.semMap = m);
+}
+function semRun(q, seq) {
+  var res = sx.res;
+  var t0 = setTimeout(function(){ if (sx.seq === seq && res && !res.sem) { res.sem = 'wait'; semPaint(); } }, 250);
+  Sem.search(q, 12).then(function(r){
+    clearTimeout(t0);
+    if (sx.seq !== seq) return;
+    var map = semMap(), out = [];
+    r.forEach(function(x){
+      var k = x.key, p = map[k[0] + '|' + k[1] + '|' + k[2] + '|' + k[3]];
+      if (p !== undefined && x.score >= 0.3 && out.length < 6) out.push({ p: p, t: k[5], s: x.score, b: k[0] });
+    });
+    sx.res.sem = out; semPaint();
+  }).catch(function(){ clearTimeout(t0); if (sx.seq === seq && sx.res) { sx.res.sem = null; semPaint(); } });
+}
+function semPaint() {
+  var el = document.getElementById('sx-sem');
+  if (el) el.outerHTML = semHtml();
+}
+function semKind(b) {
+  if (/^r:/.test(b)) { var r = sx.meta.refs.find(function(x){ return 'r:' + x[0] === b; }); return r ? r[1] : ''; }
+  var bk = BOOKS.find(function(x){ return x.id === b; });
+  return !bk ? '' : bk.id === 'positions' ? 'Where we stand' : PK_ABBR[bk.id] ? 'Bible chapter' : 'Study';
+}
+function semHtml() {
+  var s = sx.res && sx.res.sem;
+  if (!s || (s !== 'wait' && !s.length)) return '<div id="sx-sem"></div>';
+  if (s === 'wait') return '<div id="sx-sem" class="sx-hint" style="margin:0 0 .8rem">Understanding your question…</div>';
+  return '<div id="sx-sem" class="sx-studies"><div class="lbl">Closest in meaning</div>' + s.map(function(x){
+    return '<a class="sx-study" href="#" onclick="sxGo(' + x.p + ');return false"><b>' + sxEsc(x.t || '') + '</b><i>' + sxEsc(semKind(x.b)) + '</i></a>';
+  }).join('') + '</div>';
+}
+// Fetch the model quietly a few seconds after the app opens, so it is ready for the first question.
+window.addEventListener('load', function(){
+  setTimeout(function(){
+    if (window.Sem && navigator.onLine !== false && !(navigator.connection && navigator.connection.saveData)) Sem.warm().catch(function(){});
+  }, 6000);
+});
 function sxInRef() { return sx.filter === 'REF' || (/^r:/.test(sx.filter) && sx.filter !== 'r:prayer'); }
 function sxChips() {
   var chip = function(f, on){
@@ -2277,7 +2329,7 @@ function sxDraw() {
                                  : function(a, b){ return groups[b].length - groups[a].length || a - b; });
   var total = order.reduce(function(n, b){ return n + groups[b].length; }, 0);
   var h = '<div class="sx-in">' + (sx.res.smart ? '<div class="sx-hint" style="margin:0 0 .6rem">Searching for: <b>' + sxEsc(sx.res.key) + '</b></div>' : '')
-    + (sx.filter === 'POS' ? '' : sxDict(sx.res.key) + sxStudiesHtml(sx.res.ws));
+    + (sx.filter === 'all' ? semHtml() : '') + (sx.filter === 'POS' ? '' : sxDict(sx.res.key) + sxStudiesHtml(sx.res.ws));
   if (!total) {
     h += '<div class="sx-hint">Nothing found for &ldquo;' + sxEsc(sx.res.q) + '&rdquo;' + (sx.filter === 'DEF' ? ': no article has it as its title. Try All.' : sx.filter !== 'all' ? ' here &mdash; try All.' : '.') + '</div></div>';
     body.innerHTML = h; return;

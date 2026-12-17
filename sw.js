@@ -1,11 +1,13 @@
-const CACHE = 'commentaries-v4837';
+const CACHE = 'commentaries-v4838';
 // Book data lives in its own cache that survives version bumps, so a
 // "Download for offline" is not wiped every time the app is updated.
 const DATA_CACHE = 'commentaries-data';
+// 'sdg-semantic' (semantic.js) holds the search-by-meaning model; it is kept too.
 const PAGES = [
   './index.html',
   './share.js',
   './scripture-links.js',
+  './semantic.js',
   './display.js',
   './search-land.js',
   './sanctuary-pages.css',
@@ -42,7 +44,7 @@ self.addEventListener('install', e => {
 self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys().then(keys =>
-      Promise.all(keys.filter(k => k !== CACHE && k !== DATA_CACHE).map(k => caches.delete(k)))
+      Promise.all(keys.filter(k => k !== CACHE && k !== DATA_CACHE && k !== 'sdg-semantic').map(k => caches.delete(k)))
     )
   );
   self.clients.claim();
