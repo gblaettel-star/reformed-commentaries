@@ -285,6 +285,77 @@ function linkifyScripture(root, curBook, curChapter){
   });
 }
 
+// ── German (the German commentary: Elberfelder 1905, Swiss spelling) ─────
+// "Römer 8,28", "Hebr 2,3–4", "1. Mose 15,6", "V. 3", "VV. 5–7", and a series
+// "Röm 8,28; 9,1". Links carry the English book name in an esv.org-style address,
+// so the reference card can read them, and the class "de", so the card shows
+// the verse from the Elberfelder.
+var DE_BOOK_IDS = {"1mo":"genesis","1mose":"genesis","2mo":"exodus","2mose":"exodus","3mose":"leviticus","3mo":"leviticus","4mo":"numbers","4mose":"numbers","5mose":"deuteronomy","5mo":"deuteronomy","josua":"joshua","jos":"joshua","ri":"judges","richter":"judges","rt":"ruth","ruth":"ruth","1samuel":"1samuel","1sam":"1samuel","2samuel":"2samuel","2sam":"2samuel","1könige":"1kings","1kön":"1kings","2könige":"2kings","2kön":"2kings","1chronika":"1chronicles","1chr":"1chronicles","2chronika":"2chronicles","2chr":"2chronicles","esr":"ezra","esra":"ezra","nehemia":"nehemiah","neh":"nehemiah","est":"esther","esther":"esther","hi":"job","hiob":"job","psalm":"psalms","ps":"psalms","spr":"proverbs","sprüche":"proverbs","pred":"ecclesiastes","prediger":"ecclesiastes","hohelied":"songofsongs","hld":"songofsongs","jes":"isaiah","jesaja":"isaiah","jeremia":"jeremiah","jer":"jeremiah","klgl":"lamentations","klagelieder":"lamentations","hes":"ezekiel","hesekiel":"ezekiel","dan":"daniel","daniel":"daniel","hos":"hosea","hosea":"hosea","joel":"joel","am":"amos","amos":"amos","obd":"obadiah","obadja":"obadiah","jona":"jonah","micha":"micah","mi":"micah","nahum":"nahum","nah":"nahum","habakuk":"habakkuk","hab":"habakkuk","zephanja":"zephaniah","zeph":"zephaniah","hag":"haggai","haggai":"haggai","sacharja":"zechariah","sach":"zechariah","maleachi":"malachi","mal":"malachi","matthäus":"matthew","mt":"matthew","markus":"mark","mk":"mark","lk":"luke","lukas":"luke","joh":"john","johannes":"john","apostelgeschichte":"acts","apg":"acts","römer":"romans","röm":"romans","1kor":"1corinthians","1korinther":"1corinthians","2kor":"2corinthians","2korinther":"2corinthians","gal":"galatians","galater":"galatians","epheser":"ephesians","eph":"ephesians","phil":"philippians","philipper":"philippians","kolosser":"colossians","kol":"colossians","1thess":"1thessalonians","1thessalonicher":"1thessalonians","2thessalonicher":"2thessalonians","2thess":"2thessalonians","1tim":"1timothy","1timotheus":"1timothy","2timotheus":"2timothy","2tim":"2timothy","titus":"titus","tit":"titus","philemon":"philemon","phlm":"philemon","hebräer":"hebrews","hebr":"hebrews","jakobus":"james","jak":"james","1petrus":"1peter","1petr":"1peter","2petrus":"2peter","2petr":"2peter","1johannes":"1john","1joh":"1john","2joh":"2john","2johannes":"2john","3joh":"3john","3johannes":"3john","judas":"jude","jud":"jude","offenbarung":"revelation","offb":"revelation","psalmen":"psalms","phm":"philemon","offenbarungen":"revelation"};
+var DE_BOOK_NAMES = {"genesis":"1. Mose","exodus":"2. Mose","leviticus":"3. Mose","numbers":"4. Mose","deuteronomy":"5. Mose","joshua":"Josua","judges":"Richter","ruth":"Ruth","1samuel":"1. Samuel","2samuel":"2. Samuel","1kings":"1. Könige","2kings":"2. Könige","1chronicles":"1. Chronika","2chronicles":"2. Chronika","ezra":"Esra","nehemiah":"Nehemia","esther":"Esther","job":"Hiob","psalms":"Psalm","proverbs":"Sprüche","ecclesiastes":"Prediger","songofsongs":"Hohelied","isaiah":"Jesaja","jeremiah":"Jeremia","lamentations":"Klagelieder","ezekiel":"Hesekiel","daniel":"Daniel","hosea":"Hosea","joel":"Joel","amos":"Amos","obadiah":"Obadja","jonah":"Jona","micah":"Micha","nahum":"Nahum","habakkuk":"Habakuk","zephaniah":"Zephanja","haggai":"Haggai","zechariah":"Sacharja","malachi":"Maleachi","matthew":"Matthäus","mark":"Markus","luke":"Lukas","john":"Johannes","acts":"Apostelgeschichte","romans":"Römer","1corinthians":"1. Korinther","2corinthians":"2. Korinther","galatians":"Galater","ephesians":"Epheser","philippians":"Philipper","colossians":"Kolosser","1thessalonians":"1. Thessalonicher","2thessalonians":"2. Thessalonicher","1timothy":"1. Timotheus","2timothy":"2. Timotheus","titus":"Titus","philemon":"Philemon","hebrews":"Hebräer","james":"Jakobus","1peter":"1. Petrus","2peter":"2. Petrus","1john":"1. Johannes","2john":"2. Johannes","3john":"3. Johannes","jude":"Judas","revelation":"Offenbarung"}
+;
+var DE_BOOK_SHORT = {"genesis":"1Mo","exodus":"2Mo","leviticus":"3Mo","numbers":"4Mo","deuteronomy":"5Mo","joshua":"Jos","judges":"Ri","ruth":"Rt","1samuel":"1Sam","2samuel":"2Sam","1kings":"1Kön","2kings":"2Kön","1chronicles":"1Chr","2chronicles":"2Chr","ezra":"Esr","nehemiah":"Neh","esther":"Est","job":"Hi","psalms":"Ps","proverbs":"Spr","ecclesiastes":"Pred","songofsongs":"Hld","isaiah":"Jes","jeremiah":"Jer","lamentations":"Klgl","ezekiel":"Hes","daniel":"Dan","hosea":"Hos","joel":"Joel","amos":"Am","obadiah":"Obd","jonah":"Jona","micah":"Mi","nahum":"Nah","habakkuk":"Hab","zephaniah":"Zeph","haggai":"Hag","zechariah":"Sach","malachi":"Mal","matthew":"Mt","mark":"Mk","luke":"Lk","john":"Joh","acts":"Apg","romans":"Röm","1corinthians":"1Kor","2corinthians":"2Kor","galatians":"Gal","ephesians":"Eph","philippians":"Phil","colossians":"Kol","1thessalonians":"1Thess","2thessalonians":"2Thess","1timothy":"1Tim","2timothy":"2Tim","titus":"Tit","philemon":"Phlm","hebrews":"Hebr","james":"Jak","1peter":"1Petr","2peter":"2Petr","1john":"1Joh","2john":"2Joh","3john":"3Joh","jude":"Jud","revelation":"Offb"};
+function linkifyScriptureDe(root, curBook, curChapter){
+  if (!root || !document.createTreeWalker) return;
+  try { smartQuotes(root); } catch (e) {}
+  var SP = '[\\s\\u00A0]', VS = '\\d+(?:' + SP + '?[–-]' + SP + '?\\d+)?(?:\\.\\d+(?:[–-]\\d+)?)*';
+  var re = new RegExp(
+    '\\b(VV?\\.|Verse?n?)' + SP + '*(' + VS + ')(?![\\d,])' +                                             // 1,2: V. 3
+    '|((?:[1-3]\\.?' + SP + '?)?[A-ZÄÖÜ][a-zäöü]+\\.?)' + SP + '+(\\d{1,3})(?:,(' + VS + '))?(?![\\d,])' +   // 3,4,5: Römer 8,28
+    '|(\\d{1,3}),(' + VS + ')(?![\\d,])',                                                                // 6,7: 9,1 in a series
+    'g');
+  var sepOnly = /^[\s\u00A0;,]*$/;
+  var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+    acceptNode: function(n){
+      if (!/\d/.test(n.nodeValue || '')) return NodeFilter.FILTER_REJECT;
+      for (var p = n.parentNode; p && p !== root; p = p.parentNode)
+        if (p.nodeName === 'A' || (p.classList && p.classList.contains('passage-text'))) return NodeFilter.FILTER_REJECT;
+      return NodeFilter.FILTER_ACCEPT;
+    }
+  });
+  var nodes = []; while (walker.nextNode()) nodes.push(walker.currentNode);
+  function first(vs){ return vs.replace(/[\s\u00A0]/g, '').split('.')[0].replace(/–/g, '-'); }
+  function mk(label, canon, cv){
+    var a = document.createElement('a');
+    a.href = 'https://www.esv.org/' + canon.replace(/ /g, '+') + '+' + cv + '/';
+    a.target = '_blank'; a.rel = 'noopener'; a.className = 'scripture-link de';
+    a.textContent = label;
+    return a;
+  }
+  nodes.forEach(function(node){
+    var text = node.nodeValue, m, last = 0, frag = null, active = null, prevEnd = -1;
+    re.lastIndex = 0;
+    while ((m = re.exec(text))){
+      var start = m.index, end = start + m[0].length, canon = null, cv = null;
+      if (m[1]){
+        if (!curBook || !curChapter) continue;
+        canon = curBook; cv = curChapter + ':' + first(m[2]); active = curBook;
+      } else if (m[3]){
+        var key = m[3].toLowerCase().replace(/[.\s\u00A0]/g, ''), id = DE_BOOK_IDS[key];
+        // A short form ("Am", "Ri") stands for a book only with a verse ("Am 5,24")
+        if (!id || (!m[5] && key.length <= 3)){ re.lastIndex = start + 1; continue; }   // try again one letter on: "3. Judas 24" is Judas 24
+        canon = ESV_BOOKS[id]; if (!canon) continue;
+        cv = m[4] + (m[5] ? ':' + first(m[5]) : ''); active = canon;
+      } else if (m[6]){
+        if (/[\d,.]/.test(text.charAt(start - 1) || '')) continue;
+        var series = prevEnd >= 0 && active && sepOnly.test(text.slice(prevEnd, start));
+        // On its own, "10,32" is this book's chapter 10, verse 32, but not a number
+        // with a decimal comma: "4,5 Meter", "3,5 Millionen", "2,5 %".
+        if (!series && (!curBook || +m[6] > 150 || /^[\s\u00A0]*(%|[a-zäöü]|Mio|Mrd|Million|Milliard|Prozent|Meter|Kilometer|Zentimeter|Liter|Tonnen|Kilo|Gramm|Stunden|Tage|Wochen|Monate|Jahre|Franken|Euro|Dollar|Grad|Talent|Schekel|Denar|Elle)/.test(text.slice(end)))) continue;
+        canon = series ? active : curBook; cv = m[6] + ':' + first(m[7]);
+        if (!series) active = curBook;
+      } else continue;
+      if (!frag) frag = document.createDocumentFragment();
+      if (start > last) frag.appendChild(document.createTextNode(text.slice(last, start)));
+      frag.appendChild(mk(m[0], canon, cv));
+      last = end; prevEnd = end;
+    }
+    if (frag){
+      if (last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+      node.parentNode.replaceChild(frag, node);
+    }
+  });
+}
+
 // Auto mode for the study pages (formerly esv-links.js): links the whole page,
 // and re-links whenever the page re-renders (filters, search). Also injects the
 // link style so it wins over each page's own rule, as before.
@@ -321,17 +392,27 @@ var RefCard = (function(){
     var m = /esv\.org\/(.+?)\/?$/.exec(href || ''); if (!m) return null;
     var s = decodeURIComponent(m[1]), i = s.lastIndexOf('+'); if (i < 0) return null;
     var canon = ESV_BOOKS[s.slice(0, i).toLowerCase().replace(/[\s+.]/g, '')];
-    var cm = /^(\d+)(?::(\d+))?/.exec(s.slice(i + 1));
+    var cm = /^(\d+)(?::(\d+)(?:-(\d+))?)?/.exec(s.slice(i + 1));
     if (!canon || !cm) return null;
     var id = bookId(canon);
     // "Jude 24": a one-chapter book's lone number is the verse
     if (ONE[id] && !cm[2]) return { canon: canon, id: id, ch: 1, v: +cm[1], href: href };
-    return { canon: canon, id: id, ch: +cm[1], v: cm[2] ? +cm[2] : 0, href: href };
+    return { canon: canon, id: id, ch: +cm[1], v: cm[2] ? +cm[2] : 0, v2: cm[3] ? +cm[3] : 0, href: href };
   }
   // Quick first: the book already open on this page, else the copy the phone has
   // saved, else the network. The card only shows Bible text, which never changes,
   // so a saved copy is good enough and saves a second or two.
-  function load(id){
+  function load(id, de){
+    if (de) {
+      // The German Bible text (Elberfelder 1905), one file a book
+      var dk = 'de/bible/' + id;
+      if (!data[dk]) {
+        var u = 'data/de/bible/' + id + '.json', dnet = function(){ return fetch(u).then(function(r){ if (!r.ok) throw 0; return r.json(); }); };
+        data[dk] = window.caches ? caches.match(u).then(function(r){ return r ? r.json() : dnet(); }).catch(dnet) : dnet();
+        data[dk].catch(function(){ delete data[dk]; });
+      }
+      return data[dk];
+    }
     if (!data[id]) {
       var net = function(){ return fetch('data/' + id + '.json').then(function(r){ if (!r.ok) throw 0; return r.json(); }); };
       if (window.currentBook && window.currentData && currentBook.id === id) data[id] = Promise.resolve(currentData);
@@ -343,6 +424,12 @@ var RefCard = (function(){
   }
   var ONE = { obadiah: 1, philemon: 1, '2john': 1, '3john': 1, jude: 1 };
   function lbl(r, a, b){
+    if (r.de) {
+      var dn = (window.DE_BOOK_NAMES && DE_BOOK_NAMES[r.id]) || r.canon;
+      if (!a) return ONE[r.id] ? dn : dn + ' ' + r.ch;
+      var dv = a === b ? a : a + '–' + b;
+      return dn + ' ' + (ONE[r.id] ? dv : r.ch + ',' + dv);
+    }
     var name = r.canon === 'Psalms' ? 'Psalm' : r.canon;
     if (!a) return ONE[r.id] ? name : name + ' ' + r.ch;
     var vs = a === b ? a : a + '–' + b;
@@ -419,10 +506,25 @@ var RefCard = (function(){
     };
   }
   // Verse view: the commentary's quotation of the tapped verse(s).
+  function deVerses(text, a, b){
+    var parts = String(text || '').split(/<sup>(\d+)<\/sup>/), out = [];
+    for (var i = 1; i < parts.length; i += 2) { var n = +parts[i]; if (n >= a && n <= b) out.push((a === b ? '' : n + ' ') + plain(parts[i + 1])); }
+    return out.join(' ');
+  }
   function showVerse(){
     if (!cur || !cur.ch_) return;
     var r = cur, ch = r.ch_, e = r.e_;
     el.classList.remove('chapter');
+    if (r.de) {
+      if (!r.v) { showChapter(); el.querySelector('.rc-back').style.display = 'none'; return; }
+      var b2 = r.v2 && r.v2 > r.v ? Math.min(r.v2, r.v + 12) : r.v;
+      el.querySelector('.rc-back').style.display = '';
+      el.querySelector('.rc-ref').textContent = lbl(r, r.v, b2);
+      el.querySelector('.rc-text').innerHTML = esc(deVerses(ch.text, r.v, b2)) || '<span class="rc-wait">Vers nicht gefunden.</span>';
+      el.querySelector('.rc-text').scrollTop = 0;
+      cur.mode_ = 'verse';
+      return;
+    }
     var refEl = el.querySelector('.rc-ref'), txt = el.querySelector('.rc-text');
     if (r.v && e) {
       refEl.textContent = lbl(r, e.a, e.b);
@@ -439,7 +541,7 @@ var RefCard = (function(){
   // Chapter view: the whole chapter's ESV text, scrolled to the tapped verse(s).
   function showChapter(){
     if (!cur || !cur.ch_ || !cur.ch_.text) return;
-    var r = cur, e = r.e_, a = r.v ? (e ? e.a : r.v) : 0, b = r.v ? (e ? e.b : r.v) : 0;
+    var r = cur, e = r.e_, a = r.v ? (e ? e.a : r.v) : 0, b = r.v ? (e ? e.b : (r.de && r.v2 > r.v ? r.v2 : r.v)) : 0;
     var parts = String(r.ch_.text).split(/<sup>(\d+)<\/sup>/), h = parts[0];
     for (var i = 1; i < parts.length; i += 2) {
       var n = +parts[i], body = parts[i + 1] || '', on = a && n >= a && n <= b;
@@ -463,20 +565,27 @@ var RefCard = (function(){
     var refEl = el.querySelector('.rc-ref'), txt = el.querySelector('.rc-text'),
         btn = el.querySelector('.rc-go'), chb = el.querySelector('.rc-ch');
     refEl.textContent = lbl(r, r.v, r.v);
-    txt.innerHTML = '<span class="rc-wait">Loading&hellip;</span>';
+    var de = !!r.de;
+    el.setAttribute('lang', de ? 'de' : 'en');
+    el.querySelector('.rc-back').innerHTML = '&#8249; ' + (de ? 'Zurück' : 'Back');
+    el.querySelector('.rc-go span').textContent = de ? 'Kommentar' : 'Commentary';
+    el.querySelector('.rc-ch span').textContent = de ? 'Ganzes Kapitel' : 'Whole chapter';
+    el.querySelector('.rc-esv span').textContent = de ? 'ESV.org (englisch)' : 'ESV.org';
+    el.querySelector('.rc-back').style.display = '';
+    txt.innerHTML = '<span class="rc-wait">' + (de ? 'Wird geladen' : 'Loading') + '&hellip;</span>';
     btn.disabled = true; chb.disabled = true;
     el.querySelector('.rc-esv').href = r.href;
     document.getElementById('rc-bd').classList.add('open'); el.classList.add('open');
-    load(r.id).then(function(d){
+    load(r.id, de).then(function(d){
       if (cur !== r) return;
       var ch = d[r.ch];
       if (!ch) throw 0;
-      r.ch_ = ch; r.e_ = find(ch, r.v);
+      r.ch_ = ch; r.e_ = de ? null : find(ch, r.v);
       btn.disabled = false; chb.disabled = !ch.text;
       showVerse();
     }).catch(function(){
       if (cur !== r) return;
-      txt.innerHTML = '<span class="rc-wait">This passage isn’t in the commentary yet.</span>';
+      txt.innerHTML = '<span class="rc-wait">' + (de ? 'Dieser Text ist nicht verfügbar.' : 'This passage isn’t in the commentary yet.') + '</span>';
     });
   }
   function close(why){
@@ -522,6 +631,7 @@ var RefCard = (function(){
     if (!a) return;
     var r = parse(a.href);
     if (!r) return;           // unparseable: let the ESV link work as before
+    if (a.classList.contains('de')) r.de = true;
     ev.preventDefault();
     open(r);
   }, true);
