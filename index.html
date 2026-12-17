@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4832"></script>
+<script src="display.js?v=4833"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -712,7 +712,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
       <button class="sx-clear" id="sx-clear" onclick="sxClear()" aria-label="Clear">&#10005;</button>
       <button class="sx-mic" id="sx-mic" onclick="sxMic()" aria-label="Search by voice" title="Search by voice" hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></button></div>
   </div>
-  <div class="sx-say" id="sx-say" aria-live="polite" onclick="if (sx.rec) sxMicEnd(!!document.getElementById('sx-q').value.trim())"></div>
+  <div class="sx-say" id="sx-say" aria-live="polite" onclick="sxMicStop()"></div>
   <div class="sx-mode" id="sx-mode"></div>
   <div class="sx-chips" id="sx-chips"></div>
   <div class="sx-chips sx-chips2" id="sx-chips2" style="display:none"></div>
@@ -798,7 +798,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4832"></script>
+<script src="scripture-links.js?v=4833"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1966,18 +1966,33 @@ function sxSay(t) { var el = document.getElementById('sx-say'); el.textContent =
    microphone or on "Listening… tap to stop" ends it at once, a short pause after
    the words ends it, and it gives up by itself after 10 seconds. */
 function sxMicEnd(run) {
-  var rec = sx.rec; sx.rec = null;
+  var rec = sx.rec; sx.rec = null; sx.micStopping = false;
   clearTimeout(sx.micT1); clearTimeout(sx.micT2);
   document.getElementById('sx-mic').classList.remove('on');
   if (rec) { rec.onresult = rec.onerror = rec.onend = null; try { rec.abort(); } catch (e) {} }
   if (run) { sxSay(''); clearTimeout(sx.timer); sxRun(); }
-  else if (/^Listening/.test(document.getElementById('sx-say').textContent)) sxSay('');
+  else if (/^(Listening|One moment)/.test(document.getElementById('sx-say').textContent)) sxSay('');
+}
+// Asked to stop (a tap, or the 10-second limit): the iPhone often hands over the words
+// only now, after listening ends, so ask it to finish and wait a moment for them.
+var SX_MIC_NONE = 'No words came through. On the iPhone the keyboard’s own microphone is more reliable: tap the search box, then the microphone on the keyboard.';
+function sxMicStop() {
+  var rec = sx.rec, q = document.getElementById('sx-q');
+  if (!rec || sx.micStopping) return;
+  sx.micStopping = true; clearTimeout(sx.micT1); clearTimeout(sx.micT2);
+  sxSay('One moment…');
+  try { rec.stop(); } catch (e) {}
+  sx.micT1 = setTimeout(function(){
+    if (sx.rec !== rec) return;
+    var got = !!q.value.trim(); sxMicEnd(got);
+    if (!got) sxSay(SX_MIC_NONE);
+  }, 2500);
 }
 function sxMic() {
   var SR = window.SpeechRecognition || window.webkitSpeechRecognition, btn = document.getElementById('sx-mic'), q = document.getElementById('sx-q');
   if (!SR) return;
-  if (sx.rec) { sxMicEnd(!!q.value.trim()); return; }
-  var rec = new SR(), heard = false;
+  if (sx.rec) { sxMicStop(); return; }
+  var rec = new SR(), heard = false; sx.micStopping = false;
   rec.lang = /^en/i.test(navigator.language || '') ? navigator.language : 'en-GB';
   rec.interimResults = true; rec.maxAlternatives = 1; rec.continuous = false;
   rec.onresult = function(e){
@@ -1997,14 +2012,14 @@ function sxMic() {
       : e.error === 'no-speech' ? 'Nothing heard. Tap the microphone and try again.'
       : 'Voice search did not work here. You can tap the microphone on your keyboard instead.');
   };
-  rec.onend = function(){ if (sx.rec === rec) sxMicEnd(heard); };
+  rec.onend = function(){
+    if (sx.rec !== rec) return;
+    var got = heard && !!q.value.trim(); sxMicEnd(got);
+    if (!got) sxSay(SX_MIC_NONE);
+  };
   try { rec.start(); } catch (e) { sxSay('Voice search did not work here. You can tap the microphone on your keyboard instead.'); return; }
   sx.rec = rec; btn.classList.add('on'); sxSay('Listening… tap here to stop'); q.blur();
-  sx.micT1 = setTimeout(function(){
-    if (sx.rec !== rec) return;
-    var got = !!q.value.trim(); sxMicEnd(got);
-    if (!got) sxSay('Nothing heard. Tap the microphone and try again, or use the microphone on your keyboard.');
-  }, 10000);
+  sx.micT1 = setTimeout(function(){ if (sx.rec === rec) sxMicStop(); }, 10000);
 }
 document.addEventListener('visibilitychange', function(){ if (document.hidden && sx.rec) sxMicEnd(false); });
 
