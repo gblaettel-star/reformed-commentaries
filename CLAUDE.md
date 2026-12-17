@@ -83,13 +83,16 @@ Every note should draw its reading from the text, give the strongest other view 
 - **Done: scholar-lens review of the whole Bible.** NT v4715–4730 (10 Dec 2026); OT v4744–4800 (15 Dec 2026). Method and the "Books done" table are in `notes/scholar-review/PLAN.md`, findings beside it.
 - **Done: Timothy Keller lens on the New Testament** (v4802–4807, 15 Dec 2026): about 85 short additions, mostly in the commentary’s own voice. Rules, method and the "Books done" table are in `notes/keller-lens/PLAN.md`, findings beside it.
 - **Backlog: "The Big Picture" boxes across the Bible.** Garry's idea (15 Dec 2026). The template is Acts 7: the chapter field `bigPicture`, shown as a shaded box under the title, with its own copy button. It holds a main point that builds to Christ, the movements of the chapter, why it is in Scripture, "For preaching" (application kept clearly apart from the text's own argument, in plain Bible words that suit a non-Calvinist congregation), and an "In one line" summary. Keep the existing Overview as well; the box is the short version and the Overview the deeper study (trim the Overview's opening later only if the overlap grows heavy). Settle the template with Garry after he has preached Acts 7, then go one book at a time, starting with what he is preaching or reading next. Draft from the existing overview and notes so the box agrees with them and with positions.json, check every ESV quotation, and let Garry look over each book before it is published.
-- **Backlog: new studies to fill the library's gaps** (agreed with Garry, 17 Dec 2026). Each is now only a unit inside other studies. In this order:
-  1. The Resurrection of Jesus (the historical case, its meaning, our resurrection body) — next;
-  2. Deconstruction and false teaching today (prosperity gospel, progressive Christianity, deconstructing faith);
-  3. The Life, Parables and Miracles of Jesus;
-  4. World religions and cults, the doctrine side (Islam, Judaism, Jehovah’s Witnesses, Mormonism, Eastern religions);
-  5. Sanctification and adoption;
-  6. The Incarnation (also an Advent study);
-  7. Justice, race and the gospel;
+- **Backlog: new studies to fill the library's gaps** (agreed with Garry, 17 Dec 2026). Each is now only a unit inside other studies, or missing. In this order:
+  1. Contemporary False Teaching: Testing the Spirits in the 21st Century (prosperity gospel, progressive Christianity, God as life coach, universalism, hyper-grace, open theism, New Age and private "words") — being written now;
+  2. Deconstruction (its own, more pastoral study: honest doubt, church hurt, finding the way back);
+  3. The New Perspective on Paul (where it came from, what it claims, point-by-point beside the Reformed view, what it gets right and where it falls short; not filed under false teaching, and N. T. Wright named only as a holder of the view);
+  4. The Life, Parables and Miracles of Jesus, on the Knowing God shelf (link to the parables and miracles units in Reading the New Testament Well, don't repeat them);
+  5. The Resurrection of Jesus (the historical case, its meaning, our resurrection body);
+  6. World religions and cults, the doctrine side (Islam, Judaism, Jehovah’s Witnesses, Mormonism, Eastern religions);
+  7. Sanctification and adoption;
+  8. The Incarnation (also an Advent study);
+  9. Justice, race and the gospel;
   smaller: the Christian year; a one-page "Christian doctrine in brief" linking all the studies.
+- **Ideas Garry set aside for now** (17 Dec 2026): reading plans; personal highlights and notes. Audio stays off until a good voice is affordable (the free ones were too poor).
 - **Search by meaning** (semantic.js, semantic/, scripts/semantic_model.py, scripts/build_semantic.py): a small model (all-MiniLM-L6-v2) on the reader's phone. publish.sh refreshes the fingerprints of new or changed items; this needs numpy (on the Mac: `pip3 install numpy`), and without it the old fingerprints are kept and new items wait.
