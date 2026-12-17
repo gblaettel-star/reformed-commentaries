@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4829"></script>
+<script src="display.js?v=4830"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -401,6 +401,12 @@ body.sx-open{overflow:hidden}
 #sx-q::-webkit-search-cancel-button{display:none}
 .sx-clear{background:none;border:none;color:var(--muted);font-size:1rem;min-width:2.2rem;min-height:2.2rem;cursor:pointer;visibility:hidden}
 .sx-clear.on{visibility:visible}
+.sx-mic{background:none;border:none;color:var(--gold);min-width:2.4rem;min-height:2.4rem;border-radius:999px;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;-webkit-tap-highlight-color:transparent}
+.sx-mic[hidden]{display:none}.sx-mic.on{background:var(--gold);color:var(--ink,#0b1524);animation:sxPulse 1.2s ease-in-out infinite}
+@keyframes sxPulse{50%{box-shadow:0 0 0 .45rem rgba(200,169,90,.18)}}
+.sx-say{display:none;color:var(--muted);font-style:italic;font-size:.92rem;padding:.35rem 1.2rem 0}.sx-say.on{display:block}
+.sx-studies{margin:.2rem 1.1rem 1rem}.sx-studies .lbl{color:var(--gold);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:.3rem}
+.sx-study{display:block;padding:.6rem 0;border-bottom:1px solid var(--hair-soft);text-decoration:none;color:inherit}.sx-study b{display:block;font-weight:500;color:var(--parch)}.sx-study i{color:var(--muted);font-size:.9rem}
 .sx-mode{display:flex;margin:.6rem .9rem 0;border:1px solid var(--hair);border-radius:999px;overflow:hidden}
 .sx-mode button{flex:1;background:none;border:none;border-left:1px solid var(--hair);padding:.35rem .3rem;color:var(--parch-2);font-family:var(--text);font-size:.9rem;cursor:pointer;touch-action:manipulation;white-space:nowrap}
 .sx-mode button:first-child{border-left:none}
@@ -660,6 +666,11 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
 }
 
 
+/* Related studies at the foot of a unit or chapter */
+.rel-box{margin:2.4rem 0 1rem;padding-top:1.1rem;border-top:1px solid var(--hair,rgba(200,169,90,.26))}
+.rel-lbl{font-family:var(--display,Georgia),serif;color:var(--gold,#c9a84c);font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:.4rem}
+.rel-row{display:block;padding:.65rem 0;border-bottom:1px solid var(--hair-soft,rgba(200,169,90,.12));text-decoration:none;color:inherit;-webkit-tap-highlight-color:transparent}
+.rel-row:active{opacity:.7}.rel-t{display:block;color:var(--parch,#e8dcc8);font-size:1.05rem}.rel-s{display:block;color:var(--muted,#8e9db0);font-style:italic;font-size:.9rem;margin-top:.1rem}
 </style>
 <link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
@@ -692,9 +703,11 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
 <div id="sx" role="dialog" aria-label="Search">
   <div class="sx-head">
     <button onclick="sxClose()" aria-label="Close search">&#8249;</button>
-    <div class="sx-box"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><input id="sx-q" type="search" placeholder="Search the commentary" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-label="Search the commentary">
-      <button class="sx-clear" id="sx-clear" onclick="sxClear()" aria-label="Clear">&#10005;</button></div>
+    <div class="sx-box"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><input id="sx-q" type="search" placeholder="Search, or ask a question" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-label="Search the commentary">
+      <button class="sx-clear" id="sx-clear" onclick="sxClear()" aria-label="Clear">&#10005;</button>
+      <button class="sx-mic" id="sx-mic" onclick="sxMic()" aria-label="Search by voice" title="Search by voice" hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></button></div>
   </div>
+  <div class="sx-say" id="sx-say" aria-live="polite"></div>
   <div class="sx-mode" id="sx-mode"></div>
   <div class="sx-chips" id="sx-chips"></div>
   <div class="sx-chips sx-chips2" id="sx-chips2" style="display:none"></div>
@@ -780,7 +793,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4829"></script>
+<script src="scripture-links.js?v=4830"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1768,7 +1781,7 @@ function dlStart() {
   btn.disabled = true; bar.style.display = 'block';
   var rm0 = document.getElementById('dl-remove'); if (rm0) rm0.style.display = 'none';
   sxMeta().catch(function(){ return null; }).then(function(m){
-    if (m) files = files.concat(['search/places.json'], m.shards.map(function(s){ return 'search/w-' + s + '.json'; }), (m.refs || []).map(function(r){ return 'search/r-' + r[0] + '.json'; }),
+    if (m) files = files.concat(['search/places.json', 'search/related.json'], m.shards.map(function(s){ return 'search/w-' + s + '.json'; }), (m.refs || []).map(function(r){ return 'search/r-' + r[0] + '.json'; }),
       m.pairs ? m.pairs.shards.map(function(s){ return 'search/p-' + s + '.json'; }) : []);
     return caches.open(DL_CACHE);
   }).then(function(c){
@@ -1855,6 +1868,96 @@ function sdgGoto(id, c, v) {
    each folded shut until tapped. ── */
 var SX_STOP = {};
 ('a an and are as at be but by for from had has have he her hers him his i if in into is it its me my no not of on or our she so than that the their them then there these they this those to us was we were what when which who whom will with you your yours').split(' ').forEach(function(w){ SX_STOP[w] = 1; });
+/* Smart search.  A question in plain words ("How do I deal with worry?") is
+   searched by its key words, and an everyday word also finds the words the
+   commentary uses for it (worry → anxiety).  Each is a word start, as in All words. */
+var SX_FILLER = {};
+('how what why who where when which does do did doing done can could should would shall must may might is are was were be been being am '
+ + 'im ive id me my mine myself we our ours you your about say says said saying tell tells teach teaches teaching taught bible bibles '
+ + 'scripture scriptures verse verses passage passages deal dealing cope coping handle handling get getting got know mean means meaning '
+ + 'explain think thought someone something anything really much many way ways find look lot also okay please christian christians '
+ + 'there any some feel feeling feelings stop going need want ok happen happens happened happening').split(' ').forEach(function(w){ SX_FILLER[w] = 1; });
+var SX_SYN = {};
+[['worry worried worries worrying', 'worr anxi'], ['anxious anxiety anxieties', 'anxi worr'],
+ ['afraid scared frightened fear fears fearful', 'fear afraid'], ['sad sadness depressed depression', 'depress sorrow despair'],
+ ['grief grieving grieve mourning bereavement bereaved', 'grie mourn bereave'], ['lonely loneliness', 'lonel'],
+ ['angry anger', 'anger angry'], ['die dying died death dead', 'death dying'], ['afterlife heaven', 'heaven afterlife paradise'],
+ ['saved salvation', 'salvation saved'], ['forgive forgiveness forgiving forgiven', 'forgiv pardon'],
+ ['gay homosexual homosexuality lesbian', 'homosexual same gay'], ['drink drinking alcohol drunk drunkenness', 'alcohol drunk'],
+ ['money rich wealth finances financial', 'money wealth rich possession'], ['job career', 'work vocation job'],
+ ['suicide suicidal', 'suicid'], ['abuse abused abusive', 'abus'], ['porn pornography', 'pornograph lust'],
+ ['kids children child parenting parent parents', 'child parent'], ['doubt doubts doubting', 'doubt'], ['pray praying prayer prayers', 'pray'],
+ ['baptism baptise baptize baptised baptized', 'baptis baptiz'], ['communion eucharist', 'supper communion eucharist'],
+ ['sick sickness illness disease ill', 'sick illness disease heal'], ['ageing aging elderly', 'ageing aging elderly'],
+ ['divorce divorced', 'divorc'], ['marriage married marry', 'marri marry'], ['tired burnout exhausted exhaustion', 'weary burnout exhaust tired'],
+ ['guilt guilty shame ashamed', 'guilt shame asham'], ['temptation tempted tempt', 'tempt'], ['addiction addicted', 'addict'],
+ ['rapture', 'rapture tribulation'], ['evolution', 'evolution darwin'], ['predestination election chosen', 'predestin elect chosen']
+].forEach(function(e){ var to = e[1].split(' '); e[0].split(' ').forEach(function(w){ SX_SYN[w] = to; }); });
+// The key words of a query: a question loses its filler words (but never all of them).
+function sxKeyWords(q) {
+  var ws = sxWords(q), f = sxFold(q).trim();
+  var question = /\?\s*$/.test(f) || /^(how|what|why|who|where|when|which|is|are|can|could|should|does|do|did|will|was|tell|explain)\b/.test(f) || ws.length >= 4;
+  if (!question || sx.mode !== 'all') return { ws: ws, smart: false };
+  var keep = ws.filter(function(w){ return !SX_FILLER[w]; });
+  return keep.length ? { ws: keep, smart: keep.length < ws.length } : { ws: ws, smart: false };
+}
+// Studies whose title or subtitle speaks of the key words, best first
+function sxStudies(ws) {
+  var scored = [];
+  BOOKS.forEach(function(b){
+    if (!b.group || b.group === 'about') return;
+    var title = sxFold(b.title).match(/[a-z]+/g) || [], sub = sxFold(b.subtitle || '').match(/[a-z]+/g) || [];
+    var n = 0;
+    ws.forEach(function(w){
+      if (w.length < 3 || SX_FILLER[w]) return;
+      var alts = (SX_SYN[w] || []).concat([w]);
+      function has(hay) { return hay.some(function(h){ return alts.some(function(a){ return h.lastIndexOf(a, 0) === 0; }); }); }
+      n += has(title) ? 2 : has(sub) ? 1 : 0;   // a word in the title counts more than one in the subtitle
+    });
+    if (n) scored.push([n, b]);
+  });
+  scored.sort(function(a, b){ return b[0] - a[0]; });
+  var best = scored.length ? scored[0][0] : 0;
+  return scored.filter(function(x){ return x[0] === best; }).slice(0, 3).map(function(x){ return x[1]; });
+}
+function sxStudiesHtml(ws) {
+  if (sx.filter !== 'all' && sx.filter !== 'SL') return '';
+  var bs = sxStudies(ws);
+  if (!bs.length) return '';
+  return '<div class="sx-studies"><div class="lbl">' + (bs.length === 1 ? 'A study on this' : 'Studies on this') + '</div>' + bs.map(function(b){
+    return '<a class="sx-study" href="#" onclick="sxClose();openBook(\'' + b.id + '\');return false"><b>' + b.title + '</b><i>' + (b.subtitle || '') + '</i></a>';
+  }).join('') + '</div>';
+}
+
+/* Voice search: speech to text with the browser's own speech recognition, where
+   it has one (the button stays hidden where it does not). */
+function sxMicInit() {
+  var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  document.getElementById('sx-mic').hidden = !SR;
+}
+function sxSay(t) { var el = document.getElementById('sx-say'); el.textContent = t || ''; el.classList.toggle('on', !!t); }
+function sxMic() {
+  var SR = window.SpeechRecognition || window.webkitSpeechRecognition, btn = document.getElementById('sx-mic'), q = document.getElementById('sx-q');
+  if (!SR) return;
+  if (sx.rec) { sx.rec.stop(); return; }
+  var rec = new SR(), heard = false;
+  rec.lang = /^en/i.test(navigator.language || '') ? navigator.language : 'en-GB';
+  rec.interimResults = true; rec.maxAlternatives = 1; rec.continuous = false;
+  rec.onresult = function(e){
+    var t = ''; for (var i = 0; i < e.results.length; i++) t += e.results[i][0].transcript;
+    heard = true; q.value = t.replace(/\.$/, ''); sxInput();
+  };
+  rec.onerror = function(e){
+    sxSay(e.error === 'not-allowed' || e.error === 'service-not-allowed'
+      ? 'Voice search needs permission to use the microphone. You can also tap the microphone on your keyboard.'
+      : e.error === 'no-speech' ? 'Nothing heard. Tap the microphone and try again.'
+      : 'Voice search did not work here. You can tap the microphone on your keyboard instead.');
+  };
+  rec.onend = function(){ sx.rec = null; btn.classList.remove('on'); if (heard) { sxSay(''); clearTimeout(sx.timer); sxRun(); } else if (document.getElementById('sx-say').textContent === 'Listening…') sxSay(''); };
+  try { rec.start(); } catch (e) { sxSay('Voice search did not work here. You can tap the microphone on your keyboard instead.'); return; }
+  sx.rec = rec; btn.classList.add('on'); sxSay('Listening…'); q.blur();
+}
+
 var SX_FIELD = { es: '', n: ' · Note', st: ' · Theology', se: ' · Then & Now', o: ' · Overview', t: ' · Theology', e: ' · Then & Now', r: ' · For Reflection' };
 var sx = { meta: null, metaP: null, shards: {}, pshards: {}, books: {}, res: null, filter: 'all', mode: 'all', bad: {}, ok: {}, open: {}, more: {}, all: false, seq: 0, timer: null, scroll: 0 };
 
@@ -1905,7 +2008,15 @@ function sxQuery(q) {
     if (toks.length === 1) terms.push({ w: toks[0], exact: true });
     else terms.push({ toks: toks, ws: ws, keys: sxPairKeys(toks) });
   });
-  sxWords(rest).forEach(function(w){ terms.push({ w: w, exact: sx.mode === 'whole' }); });
+  var seen = {};
+  sxKeyWords(rest).ws.forEach(function(w){
+    var syn = sx.mode === 'all' && SX_SYN[w] ? SX_SYN[w].concat([w]).filter(function(a, i, all){ return all.indexOf(a) === i; }) : null;
+    // "drink alcohol": two words for one thing are searched as one
+    if (SX_SYN[w]) { var key = SX_SYN[w].join(' '); if (seen[key]) { if (syn && seen[key].syn.indexOf(w) < 0) seen[key].syn.push(w); return; } }
+    var t = { w: w, exact: sx.mode === 'whole', syn: syn };
+    if (SX_SYN[w]) seen[SX_SYN[w].join(' ')] = t;
+    terms.push(t);
+  });
   return terms;
 }
 function sxPairKeys(toks) {
@@ -1931,7 +2042,7 @@ function sxPairPlaces(key) {
 }
 // What to mark: the phrases whole and the words (as typed, or each word alone when a phrase spans several lines of markup)
 function sxRx(terms) {
-  return '(^|[^a-z])(' + terms.map(function(t){ return t.toks ? t.toks.join('[^a-z]+') : t.w + (t.exact ? '' : '[a-z]*'); }).join('|') + ')(?![a-z])';
+  return '(^|[^a-z])(' + terms.map(function(t){ return t.toks ? t.toks.join('[^a-z]+') : t.syn ? '(?:' + t.syn.join('|') + ')[a-z]*' : t.w + (t.exact ? '' : '[a-z]*'); }).join('|') + ')(?![a-z])';
 }
 function sxWordRx(terms) {
   var ws = [];
@@ -1947,13 +2058,14 @@ function sxOpen(restore) {
   // Opened from Where We Stand, search that page first; elsewhere, drop that filter.
   if (!restore) { var onPos = currentBook && currentBook.id === 'positions' && document.body.classList.contains('reading');
     if (onPos && sx.filter !== 'POS') sxFilterSet('POS'); else if (!onPos && sx.filter === 'POS') sxFilterSet('all'); }
-  sxModes(); sxChips();
+  sxModes(); sxChips(); sxMicInit();
   if (restore) { document.getElementById('sx-body').scrollTop = sx.scroll; return; }
   if (!sx.res) sxDraw();
   q.focus(); q.select();
   sxMeta().catch(function(){});
 }
 function sxClose() {
+  if (sx.rec) sx.rec.abort(); sxSay('');
   sx.scroll = document.getElementById('sx-body').scrollTop;
   document.getElementById('sx').classList.remove('open'); document.body.classList.remove('sx-open');
   document.getElementById('sx-q').blur();
@@ -1972,7 +2084,9 @@ function sxRun(keep) {
     var looks = [];
     terms.forEach(function(t){
       (t.toks ? t.ws : [t.w]).forEach(function(w){
-        looks.push(sxShard(w.slice(0, 2)).then(function(sh){ return sxPlaces(w, sh, t.toks ? true : t.exact); }));
+        if (t.syn) looks.push(Promise.all(t.syn.map(function(a){ return sxShard(a.slice(0, 2)).then(function(sh){ return sxPlaces(a, sh, false); }); }))
+          .then(function(ss){ var u = new Set(); ss.forEach(function(s){ s.forEach(function(p){ u.add(p); }); }); return u; }));
+        else looks.push(sxShard(w.slice(0, 2)).then(function(sh){ return sxPlaces(w, sh, t.toks ? true : t.exact); }));
       });
       if (t.toks && sx.meta.pairs) t.keys.forEach(function(k){ looks.push(sxPairPlaces(k)); });
     });
@@ -1984,7 +2098,9 @@ function sxRun(keep) {
     var hits = []; if (sets.length) sets[0].forEach(function(p){ if (sets.every(function(s){ return s.has(p); })) hits.push(p); });
     hits.sort(function(a, b){ return a - b; });
     var phrases = terms.filter(function(t){ return t.toks; });
-    sx.res = { q: q, hits: hits, rx: sxRx(terms), wrx: sxWordRx(terms),
+    var kw = sxKeyWords(q.replace(/["\u201c\u201d\u201e][^"\u201c\u201d\u201e]*["\u201c\u201d\u201e]?/g, ' '));
+    sx.res = { q: q, key: kw.smart ? kw.ws.join(' ') : q, ws: terms.filter(function(t){ return !t.toks; }).map(function(t){ return t.w; }), smart: kw.smart,
+               hits: hits, rx: sxRx(terms), wrx: sxWordRx(terms),
                check: phrases.map(function(t){ return sxRx([t]); }) };
     sx.bad = {}; sx.ok = {};
     sx.open = keep ? keep.open : {}; sx.more = keep ? keep.more : {}; sx.all = keep ? keep.all : false;
@@ -2062,7 +2178,8 @@ function sxDraw() {
       + '<b>All words</b> finds places with every word, in any order; &ldquo;adopt&rdquo; also finds adoption. '
       + '<b>Whole words</b> leaves out the longer words. <b>Exact phrase</b> finds the words together, in that order &mdash; '
       + 'or put a phrase in quotes: &ldquo;fruit of the Spirit&rdquo; grace. '
-      + '<b>Definitions</b> shows only the articles written on that word, such as the Dictionary entry on &ldquo;flesh&rdquo;.</div></div>';
+      + '<b>Definitions</b> shows only the articles written on that word, such as the Dictionary entry on &ldquo;flesh&rdquo;.<br><br>'
+      + 'You can also ask in plain words, such as &ldquo;How do I deal with worry?&rdquo;' + (window.SpeechRecognition || window.webkitSpeechRecognition ? ', or tap the microphone and say it' : '') + '.</div></div>';
     return;
   }
   var m = sx.meta, groups = {}, order = [];
@@ -2082,7 +2199,8 @@ function sxDraw() {
   order.sort(sx.filter === 'DEF' ? function(a, b){ return sxDefScore(groups[b][0]) - sxDefScore(groups[a][0]) || a - b; }
                                  : function(a, b){ return groups[b].length - groups[a].length || a - b; });
   var total = order.reduce(function(n, b){ return n + groups[b].length; }, 0);
-  var h = '<div class="sx-in">' + (sx.filter === 'POS' ? '' : sxDict(sx.res.q));
+  var h = '<div class="sx-in">' + (sx.res.smart ? '<div class="sx-hint" style="margin:0 0 .6rem">Searching for: <b>' + sxEsc(sx.res.key) + '</b></div>' : '')
+    + (sx.filter === 'POS' ? '' : sxDict(sx.res.key) + sxStudiesHtml(sx.res.ws));
   if (!total) {
     h += '<div class="sx-hint">Nothing found for &ldquo;' + sxEsc(sx.res.q) + '&rdquo;' + (sx.filter === 'DEF' ? ': no article has it as its title. Try All.' : sx.filter !== 'all' ? ' here &mdash; try All.' : '.') + '</div></div>';
     body.innerHTML = h; return;
@@ -2802,6 +2920,7 @@ function render(idx) {
     html += '<details><summary>For Reflection</summary><div class="accent-box"><p>' + ch.reflection + '</p></div></details>';
   }
 
+  html += relSlot();
   document.getElementById('content').innerHTML = html;
   posToc();
   var curCanon = (currentBook && ESV_BOOKS[currentBook.title.toLowerCase().replace(/[.\s ]/g, '')]) || null;
@@ -2892,6 +3011,35 @@ function boxAsides(c) {
   return out;
 }
 /* Where We Stand: at the top of each section, a list of its questions to jump to. Built from the page, so it never goes out of date. */
+/* Related studies, at the foot of each study unit, and "Studies on this chapter",
+   at the foot of a Bible chapter: search/related.json, made by scripts/build_related.py. */
+var REL = null, relP = null;
+function relLoad() {
+  if (!relP) relP = fetch('search/related.json').then(function(r){ if (!r.ok) throw 0; return r.json(); })
+    .then(function(d){ REL = d; return d; }, function(){ relP = null; return null; });
+  return relP;
+}
+function relHtml() {
+  if (!currentBook || !REL) return '';
+  var k = currentKeys[currentIdx], ids, lbl;
+  if (currentBook.group && currentBook.group !== 'about') { ids = REL.s[currentBook.id]; lbl = 'Related studies'; }
+  else if (PK_ABBR[currentBook.id] && +k > 0) { ids = REL.c[currentBook.id + ':' + k]; lbl = 'Studies that draw on this ' + (currentBook.id === 'psalms' ? 'psalm' : 'chapter'); }
+  var bs = (ids || []).map(function(id){ return BOOKS.find(function(b){ return b.id === id; }); }).filter(Boolean);
+  if (!bs.length) return '';
+  return '<nav class="rel-box" aria-label="' + lbl + '"><div class="rel-lbl">' + lbl + '</div>' + bs.map(function(b){
+    return '<a class="rel-row" href="#" onclick="openBook(\'' + b.id + '\');return false"><span class="rel-t">' + b.title + '</span>'
+      + (b.subtitle ? '<span class="rel-s">' + b.subtitle + '</span>' : '') + '</a>';
+  }).join('') + '</nav>';
+}
+function relSlot() {
+  if (REL) return relHtml();
+  var book = currentBook, idx = currentIdx;
+  relLoad().then(function(){
+    var el = document.getElementById('rel-slot');
+    if (el && currentBook === book && currentIdx === idx) el.outerHTML = relHtml();
+  });
+  return '<div id="rel-slot"></div>';
+}
 function posToc() {
   if (!currentBook || currentBook.id !== 'positions' || !currentIdx) return;
   var c = document.getElementById('content'), es = c.querySelectorAll('.pos-entry'), top = c.querySelector('.essay .pos-jump');

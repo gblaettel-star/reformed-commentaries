@@ -208,6 +208,12 @@ def main():
     write(os.path.join(OUT, 'places.json'),
           {'v': 1, 'pairs': {'bits': PAIR_BITS, 'shardBits': PAIR_SHARD_BITS, 'gap': MAX_GAP, 'shards': sorted(pshards)}, 'books': books, 'refs': [[p, t, sh] for p, _, t, sh, _ in REFS], 'fields': FIELDS, 'shards': sorted(shards), 'places': places})
     keep.add('places.json')
+    # "Related studies" and "Studies on this chapter" (scripts/build_related.py)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    sys.dont_write_bytecode = True
+    import build_related
+    write(os.path.join(OUT, 'related.json'), build_related.build())
+    keep.add('related.json')
     for old in os.listdir(OUT):
         if old not in keep:
             os.remove(os.path.join(OUT, old))
