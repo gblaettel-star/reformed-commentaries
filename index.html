@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4835"></script>
+<script src="display.js?v=4836"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -798,7 +798,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4835"></script>
+<script src="scripture-links.js?v=4836"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -2164,11 +2164,19 @@ function sxRun(keep) {
     sets = sets.filter(function(s){ return s; });
     sets.sort(function(a, b){ return a.size - b.size; });
     var hits = []; if (sets.length) sets[0].forEach(function(p){ if (sets.every(function(s){ return s.has(p); })) hits.push(p); });
+    var phrases = terms.filter(function(t){ return t.toks; }), partial = 0;
+    // No place has every word of a longer question ("How can I be sure I am saved"):
+    // show the places with as many of them as any place has, and say so.
+    if (!hits.length && sets.length > 1 && !phrases.length) {
+      var cnt = new Map(), best = 0;
+      sets.forEach(function(s){ s.forEach(function(p){ var c = (cnt.get(p) || 0) + 1; cnt.set(p, c); if (c > best) best = c; }); });
+      if (best > 1 || sets.length === 2) cnt.forEach(function(c, p){ if (c === best) hits.push(p); });
+      if (hits.length) partial = best;
+    }
     hits.sort(function(a, b){ return a - b; });
-    var phrases = terms.filter(function(t){ return t.toks; });
     var kw = sxKeyWords(q.replace(/["\u201c\u201d\u201e][^"\u201c\u201d\u201e]*["\u201c\u201d\u201e]?/g, ' '));
     sx.res = { q: q, key: kw.smart ? kw.ws.join(' ') : q, ws: terms.filter(function(t){ return !t.toks; }).map(function(t){ return t.w; }), smart: kw.smart,
-               hits: hits, rx: sxRx(terms), wrx: sxWordRx(terms),
+               hits: hits, partial: partial, of: sets.length, rx: sxRx(terms), wrx: sxWordRx(terms),
                check: phrases.map(function(t){ return sxRx([t]); }) };
     sx.bad = {}; sx.ok = {};
     sx.open = keep ? keep.open : {}; sx.more = keep ? keep.more : {}; sx.all = keep ? keep.all : false;
@@ -2273,6 +2281,8 @@ function sxDraw() {
     h += '<div class="sx-hint">Nothing found for &ldquo;' + sxEsc(sx.res.q) + '&rdquo;' + (sx.filter === 'DEF' ? ': no article has it as its title. Try All.' : sx.filter !== 'all' ? ' here &mdash; try All.' : '.') + '</div></div>';
     body.innerHTML = h; return;
   }
+  if (sx.res.partial) h += '<div class="sx-hint" style="margin:0 0 .5rem">No place has all these words together, so here are the places with '
+    + (sx.res.partial === 1 ? 'one of them' : sx.res.partial + ' of the ' + sx.res.of) + '.</div>';
   h += '<div class="sx-count">' + total + (total === 1 ? ' place' : ' places') + ' in '
     + (order.length === 1 ? sxEsc(sxTitle(order[0])) : order.length + ' books, studies and pages') + '</div>';
   var shown = sx.all ? order : order.slice(0, 8);
