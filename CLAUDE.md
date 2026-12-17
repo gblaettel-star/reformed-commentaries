@@ -89,8 +89,8 @@ Every note should draw its reading from the text, give the strongest other view 
   3. Done (on the Christ & Salvation shelf beside Justification): The New Perspective on Paul (where it came from, what it claims, point-by-point beside the Reformed view, what it gets right and where it falls short; not filed under false teaching, and N. T. Wright named only as a holder of the view);
   4. Done: The Life, Parables and Miracles of Jesus, on the Knowing God shelf (link to the parables and miracles units in Reading the New Testament Well, don't repeat them);
   5. Done, on the Christ & Salvation shelf: The Resurrection of Jesus (the historical case, its meaning, our resurrection body);
-  6. World religions and cults, the doctrine side (Islam, Judaism, Jehovah’s Witnesses, Mormonism, Eastern religions);
-  7. Sanctification and adoption;
+  6. Not needed: world religions and cults are already covered, one unit each, in the Evangelism study (Jehovah’s Witnesses, Mormons, Jewish, Muslim, Hindu, Sikh and Buddhist friends);
+  7. Sanctification and adoption (mostly covered already: Fighting Sin, From Death to Life units 5–6, God the Father unit 4; ask Garry before writing);
   8. The Incarnation (also an Advent study);
   9. Justice, race and the gospel;
   smaller: the Christian year; a one-page "Christian doctrine in brief" linking all the studies.
