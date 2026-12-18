@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4845"></script>
+<script src="display.js?v=4846"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -798,8 +798,8 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4845"></script>
-<script src="semantic.js?v=4845"></script>
+<script src="scripture-links.js?v=4846"></script>
+<script src="semantic.js?v=4846"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1046,7 +1046,7 @@ var CHECK_ICON = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" st
 /* German: books translated so far, read from data/de/<id>.json when the reader chooses German.
    The German Bible text is the Elberfelder 1905 (public domain), in Swiss spelling. */
 var LANG = (function(){ try { return localStorage.getItem('lang') === 'de' ? 'de' : 'en'; } catch (e) { return 'en'; } })();
-var DE_BOOKS = { hebrews: 1 };
+var DE_BOOKS = { acts: 1, hebrews: 1 };
 var curLang = 'en';   // the language of the book now open
 var ELB_CITATION = 'Bibeltext: Elberfelder Bibel 1905 (gemeinfrei), in Schweizer Rechtschreibung.';
 function isDe() { return curLang === 'de'; }
