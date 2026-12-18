@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4850"></script>
+<script src="display.js?v=4851"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -798,8 +798,8 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4850"></script>
-<script src="semantic.js?v=4850"></script>
+<script src="scripture-links.js?v=4851"></script>
+<script src="semantic.js?v=4851"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1775,7 +1775,7 @@ function tsClose() {
    persistent data cache (sw.js DATA_CACHE), which survives app updates. ── */
 var DL_CACHE = 'commentaries-data';
 var dlBusy = false, dlNote = '';
-function dlFiles() { return BOOKS.map(function(b){ return 'data/' + b.id + '.json'; }).concat(['data/glossary.json', 'data/study-links.json']); }
+function dlFiles() { return BOOKS.map(function(b){ return 'data/' + b.id + '.json'; }).concat(['data/glossary.json', 'data/study-links.json', 'data/hard-sayings.json', 'data/miracles.json']); }
 function dlToggle() {
   var b = document.getElementById('dl-body'), c = document.getElementById('dl-chevron');
   var open = !b.classList.contains('open');
@@ -2200,7 +2200,7 @@ function sxRun(keep) {
 // Filters: All, a Testament, Studies, Reference (with a second row for each of
 // its pages, as 'r:dictionary' and so on) and Monthly Prayer ('r:prayer').
 var SX_REFS = [['dictionary', 'Dictionary'], ['figures', 'Figures'], ['philosophers', 'Philosophers'], ['heresies', 'Heresies'],
-               ['councils', 'Councils'], ['creeds', 'Creeds'], ['solas', 'Solas'], ['timeline', 'Timeline'], ['westminster', 'Westminster'], ['confession1689', '1689'], ['heidelberg', 'Heidelberg'], ['baptist-catechism', 'Baptist Catechism'], ['helvetic', 'Helvetic'], ['calvin', 'Calvin'], ['mishnah', 'Mishnah'], ['josephus', 'Josephus'], ['early-church', 'Early Church'], ['grammar', 'Grammar'], ['bible-world', 'Bible’s World'], ['bible-people', 'People']];
+               ['councils', 'Councils'], ['creeds', 'Creeds'], ['solas', 'Solas'], ['timeline', 'Timeline'], ['westminster', 'Westminster'], ['confession1689', '1689'], ['heidelberg', 'Heidelberg'], ['baptist-catechism', 'Baptist Catechism'], ['helvetic', 'Helvetic'], ['calvin', 'Calvin'], ['mishnah', 'Mishnah'], ['josephus', 'Josephus'], ['early-church', 'Early Church'], ['grammar', 'Grammar'], ['hard-sayings', 'Hard Sayings'], ['miracles', 'Miracles'], ['bible-world', 'Bible’s World'], ['bible-people', 'People']];
 /* Search by meaning (semantic.js): a question of two words or more is also compared,
    by meaning, with every chapter, study unit and reference entry, and the closest
    are shown first, "Closest in meaning". The model is fetched quietly after the app
@@ -2702,6 +2702,14 @@ function buildHome() {
     + '<div class="book-row" onclick="window.location.href=\'bible-world.html\'">'
     + '<div class="row-name">The Bible&rsquo;s World</div>'
     + '<div class="row-sub">Money, time, feasts, groups, rulers and daily life in Bible times</div>'
+    + '<div class="row-arrow">&#8250;</div></div>'
+    + '<div class="book-row" onclick="window.location.href=\'hard-sayings.html\'">'
+    + '<div class="row-name">Hard Sayings of the Bible</div>'
+    + '<div class="row-sub">Puzzling words of Scripture, explained in their place</div>'
+    + '<div class="row-arrow">&#8250;</div></div>'
+    + '<div class="book-row" onclick="window.location.href=\'miracles.html\'">'
+    + '<div class="row-name">Miracles of the Bible</div>'
+    + '<div class="row-sub">God&rsquo;s mighty works in Bible order, and the counterfeits to test</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'grammar.html\'">'
     + '<div class="row-name">Grammar for Bible Readers</div>'
@@ -3474,6 +3482,14 @@ document.addEventListener('click', function (e) {
    first need; if it is missing, nothing shows. Each study appears once per
    chapter, on the first entry it overlaps, and an entry carries at most 3. ── */
 var SL_P = null, slSeq = 0;
+// Hard sayings (data/hard-sayings.json, from hard-sayings.html): book → chapter → [{v1, v2, a, n}].
+// Miracles (data/miracles.json, from miracles.html) the same, with k:1 for a counterfeit sign.
+var HS_P = {};
+function hsLoad(page) {
+  if (!HS_P[page]) HS_P[page] = fetch('data/' + page + '.json').then(function (r) { if (!r.ok) throw new Error('none'); return r.json(); })
+    .then(function (j) { return j && typeof j === 'object' ? j : {}; }).catch(function () { return {}; });
+  return HS_P[page];
+}
 function slLoad() {
   if (!SL_P) SL_P = fetch('data/study-links.json').then(function (r) { if (!r.ok) throw new Error('none'); return r.json(); })
     .then(function (j) { return j && typeof j === 'object' ? j : {}; }).catch(function () { return {}; });
@@ -3483,6 +3499,23 @@ function slDecorate() {
   var seq = ++slSeq;
   if (!currentBook || !PK_ABBR[currentBook.id] || !currentData) return;
   var id = currentBook.id, k = currentKeys[currentIdx];
+  if (!isDe()) ['hard-sayings', 'miracles'].forEach(function (page) { hsLoad(page).then(function (H) {
+    if (seq !== slSeq) return;
+    var list = H[id] && H[id][String(k)];
+    if (!Array.isArray(list) || !list.length) return;
+    var ch = currentData[k], shown = {};
+    document.querySelectorAll('#content .vbv-entry[id^="vs"]').forEach(function (el) {
+      var v = ch.verseByVerse && ch.verseByVerse[+el.id.slice(2)];
+      if (!v || v.sectionBreak) return;
+      var r = bmRange(v.ref); if (!r) return;
+      list.forEach(function (x) {
+        if (!x || shown[x.a] || !(+x.v1 <= r[1] && +(x.v2 || x.v1) >= r[0])) return;
+        shown[x.a] = 1;
+        var label = page === 'hard-sayings' ? 'Hard saying explained' : x.k ? 'Counterfeit sign' : 'About this miracle';
+        el.insertAdjacentHTML('beforeend', '<a class="rel-study" href="' + page + '.html#term-' + x.a + '">' + label + ': ' + x.n + ' &#8594;</a>');
+      });
+    });
+  }); });
   slLoad().then(function (L) {
     if (seq !== slSeq) return;   // another chapter has been drawn since
     var list = L[id] && L[id][String(k)];

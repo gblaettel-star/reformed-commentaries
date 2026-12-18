@@ -59,11 +59,13 @@ REFS = [
     ('bible-people', 'TERMS', 'People of the Bible', 'People', lambda e, i: 'term-' + e['anchor']),
     ('bible-world', 'TERMS', 'The Bible’s World', 'Bible’s World', lambda e, i: 'term-' + e['anchor']),
     ('grammar', 'TERMS', 'Grammar for Bible Readers', 'Grammar', lambda e, i: 'term-' + e['anchor']),
+    ('hard-sayings', 'TERMS', 'Hard Sayings of the Bible', 'Hard Sayings', lambda e, i: 'term-' + e['anchor']),
+    ('miracles', 'TERMS', 'Miracles of the Bible', 'Miracles', lambda e, i: 'term-' + e['anchor']),
     ('timeline', 'TIMELINE', 'Bible Timeline & Maps', 'Timeline', lambda e, i: 'tl-' + e['id']),
     ('prayer', 'MONTHS', 'Monthly Prayer', 'Prayer', lambda e, i: 'card-%d' % i),
 ]
 # Keys that hold ids and sorting codes rather than text the reader sees.
-REF_SKIP = {'anchor', 'letter', 'era', 'id', 'yearSort', 'icon', 'see', 'sort', 'her', 'map'}
+REF_SKIP = {'anchor', 'letter', 'book', 'order', 'kind', 'era', 'id', 'yearSort', 'icon', 'see', 'sort', 'her', 'map'}
 
 
 def plain(h):
@@ -214,6 +216,8 @@ def main():
     import build_related
     write(os.path.join(OUT, 'related.json'), build_related.build())
     # Search by meaning: fingerprints of chapters, studies and entries (scripts/build_semantic.py)
+    import build_hard_sayings
+    build_hard_sayings.build()
     import build_semantic
     build_semantic.build()
     keep.add('related.json')
