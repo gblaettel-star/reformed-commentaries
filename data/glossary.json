@@ -3529,7 +3529,11 @@
    "blasphemous",
    "blaspheming",
    "unforgivable sin",
-   "unpardonable sin"
+   "unpardonable sin",
+   "blasphemy against the holy spirit",
+   "blasphemy against the spirit",
+   "sin against the holy spirit",
+   "blasphemes against the holy spirit"
   ],
   "r": 1
  },
@@ -4653,6 +4657,57 @@
   "g": "The lake of fire is Revelation’s name for the final punishment of the devil, his allies and all who refuse God: what Jesus calls “the eternal fire prepared for the devil and his angels” (Matthew 25:41). John calls it “the second death” (Revelation 20:14). It is picture language, but for something real: conscious, unending punishment under God’s just anger.",
   "m": [
    "lake of fire"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Sea (in Prophecy)",
+  "a": "sea-in-prophecy",
+  "w": "yām (Hebrew), thalassa (Greek): sea; in prophetic and poetic writing often a picture of chaos, threat and the restless nations",
+  "g": "In the Bible’s poetry and prophecy the sea often pictures chaos and the restless, raging nations: “The waters that you saw … are peoples and multitudes and nations and languages” (Revelation 17:15). Beasts rise out of it (Daniel 7:3; Revelation 13:1), but God rules it, Jesus stills it, and in the new creation “the sea was no more” (Revelation 21:1).",
+  "m": [
+   "sea of glass",
+   "the sea was no more",
+   "rising out of the sea",
+   "came up out of the sea",
+   "tossing sea",
+   "roaring of the sea",
+   "roaring of the seas",
+   "the waters that you saw",
+   "waters are peoples"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "The One Who Conquers",
+  "a": "the-one-who-conquers",
+  "w": "nikaō (Greek): to conquer, overcome, prevail, be victorious",
+  "g": "Each of the seven letters in Revelation ends with a promise “to the one who conquers”. This is not a spiritual elite but every true believer: “everyone who has been born of God overcomes the world. And this is the victory that has overcome the world—our faith” (1 John 5:4). We conquer “by the blood of the Lamb” (Revelation 12:11), holding on to Christ, who has overcome the world.",
+  "m": [
+   "the one who conquers",
+   "one who conquers",
+   "who conquers",
+   "overcomer",
+   "overcomers",
+   "more than conquerors",
+   "overcomes the world",
+   "overcome the world"
+  ],
+  "r": 1,
+  "c": 1
+ },
+ {
+  "n": "Cowardice",
+  "a": "cowardice",
+  "w": "deilos (Greek): cowardly, timid; deilia: cowardice, timidity",
+  "g": "Cowardice in Scripture is not feeling afraid but letting fear decide: denying Christ to stay safe. “The cowardly” head the list in Revelation 21:8, but they are those whose fear led them away from Christ, not believers who trembled and held on. Peter denied Jesus and was restored.",
+  "m": [
+   "cowardice",
+   "cowardly",
+   "coward",
+   "cowards"
   ],
   "r": 1,
   "c": 1
