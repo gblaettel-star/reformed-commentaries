@@ -2,6 +2,7 @@
 """de_verse.py REF [REF…] — the Elberfelder 1905 text (Swiss spelling) of a reference.
 REF in German form: "Hebräer 1,3", "Hebr 1,1-3", "Psalm 110,1", "1. Mose 15,6", or app form "hebrews:1:3"."""
 import json, os, re, sys
+sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from de_books import DE, ALIAS
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))

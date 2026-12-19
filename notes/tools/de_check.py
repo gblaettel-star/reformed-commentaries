@@ -6,6 +6,7 @@ Reports: missing or extra fields, a changed number of notes, HTML tags that diff
 German reference that are not word for word in the Elberfelder 1905, and Greek or
 Hebrew words of the English that the German has lost."""
 import html, json, os, re, sys
+sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from de_books import ALIAS
 from de_verse import chapter
