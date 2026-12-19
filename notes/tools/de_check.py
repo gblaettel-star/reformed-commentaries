@@ -42,7 +42,7 @@ def quotes(text, path, out):
         if vm and CUR[1]:
             bid, ch, vv = CUR[0], CUR[1], vm.group(1)
         else:
-            rm = re.match(r'^(?:vgl\.\s*)?((?:[1-3]\.?\s?)?[A-Za-zÄÖÜäöü]+)\s+(\d+),([\d–\-.]+)', cite.strip())
+            rm = re.match(r'^(?:vgl\.\s*)?((?:[1-5]\.?\s?)?[A-Za-zÄÖÜäöü]+)\s+(\d+),([\d–\-.]+)', cite.strip())
             bm = re.match(r'^(?:vgl\.\s*)?(\d+),([\d–\-.]+)', cite.strip())   # "(10,38)": this book
             if rm and rm.group(1).lower() in ALIAS: bid, ch, vv = ALIAS[rm.group(1).lower()], int(rm.group(2)), rm.group(3)
             elif bm: bid, ch, vv = CUR[0], int(bm.group(1)), bm.group(2)
