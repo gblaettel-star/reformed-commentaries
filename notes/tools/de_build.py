@@ -32,7 +32,7 @@ def build(book, outdir, only=None):
         f = os.path.join(outdir, '%s-%s.json' % (book, k))
         if not os.path.exists(f): raise SystemExit('missing ' + f)
         d = json.load(open(f, encoding='utf-8'))
-        if 'text' in ech: d['text'] = bible[k]['text']
+        if 'text' in ech: d['text'] = bible[k]['text'] if k in bible else ech['text']
         if ech.get('ref') == 'Chapter ' + k and d.get('ref', '').strip() in ('', ech['ref']): d['ref'] = 'Kapitel ' + k
         if ech.get('ref') == 'Introduction' and d.get('ref', '').strip() in ('', 'Introduction'): d['ref'] = 'Einleitung'
         for i, (ev, dv) in enumerate(zip(ech.get('verseByVerse', []), d.get('verseByVerse', []))):
