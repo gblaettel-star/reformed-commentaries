@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4863"></script>
+<script src="display.js?v=4864"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -548,6 +548,8 @@ footer:before{content:"✝";display:block;font-style:normal;color:var(--gold-sof
 /* German / English switch on translated books: a small, quiet pill at the left of that row */
 .lang-sw{float:left;margin:-.4rem 0 .2rem;background:none;border:1px solid var(--hair);border-radius:999px;padding:.22rem .75rem;color:var(--gold);font:inherit;font-size:.78rem;letter-spacing:.02em;cursor:pointer;min-height:30px;-webkit-tap-highlight-color:transparent}
 .lang-sw:hover{border-color:var(--gold)}
+.de-stale{margin:.3rem 0 .9rem;padding:.45rem .7rem;border-left:2px solid var(--hair);font-size:.82rem;line-height:1.45;opacity:.8}
+.de-stale a{color:inherit;text-decoration:underline;text-decoration-color:var(--hair);text-underline-offset:2px;white-space:nowrap}
 .lang-sw ~ h2,.lang-sw ~ .ref{clear:both}
 .bible-src{font-size:.8rem;color:var(--muted);margin:0 0 .6rem;font-style:italic}
 .copy-all{display:inline-flex;align-items:center;gap:.35rem;background:none;border:0;padding:.2rem .1rem;color:var(--muted,#9fb3c8);opacity:.7;font:inherit;font-size:.74rem;letter-spacing:.02em;cursor:pointer;-webkit-tap-highlight-color:transparent}
@@ -798,8 +800,8 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4863"></script>
-<script src="semantic.js?v=4863"></script>
+<script src="scripture-links.js?v=4864"></script>
+<script src="semantic.js?v=4864"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1061,6 +1063,14 @@ function setLang(l) {
 }
 // The chapter as shown: the German one in a partly translated book read in German.
 function curChap(k) { return (curLang === 'de' && DE_PART && currentBook && DE_PART.id === currentBook.id && DE_PART.data[k]) || currentData[k]; }
+// German chapters whose English has since been revised (data/de/stale.json, written by publish.sh)
+var DE_STALE = {};
+function loadDeStale() { return fetch('data/de/stale.json').then(r => r.ok ? r.json() : {}).then(d => { DE_STALE = d || {}; }, () => {}); }
+function deStaleNote(k) {
+  if (!isDe() || !currentBook || !(DE_STALE[currentBook.id] || []).includes(+k)) return '';
+  return '<p class="de-stale">Die englische Fassung dieses Kapitels wurde seither überarbeitet; die deutsche wird nachgeführt. '
+    + '<a href="#" onclick="setLang(\'en\');return false" lang="en">Read the English</a></p>';
+}
 function deHas(id, k) { var v = DE_BOOKS[id]; return Array.isArray(v) ? v.indexOf(+k) >= 0 : !!v; }
 function langSwitch() {
   if (!currentBook || !currentKeys.length || !deHas(currentBook.id, currentKeys[currentIdx])) return '';
@@ -2866,8 +2876,9 @@ function openBook(id) {
   var de = LANG === 'de' && !!DE_BOOKS[id] && !part;
   DE_PART = null;
   var pre = (!de && typeof pk !== 'undefined' && pk.data && pk.data.id === id) ? pkLoad(id) : null;
+  var staleP = (LANG === 'de' && DE_BOOKS[id]) ? loadDeStale() : null;
   var partP = (part && LANG === 'de') ? fetch('data/de/' + id + '.json').then(r => r.json()).then(d => ({ id: id, data: d }), () => null) : Promise.resolve(null);
-  Promise.all([pre || fetch('data/' + (de ? 'de/' : '') + id + '.json').then(r => r.json()), partP])
+  Promise.all([pre || fetch('data/' + (de ? 'de/' : '') + id + '.json').then(r => r.json()), partP, staleP])
     .then(([data, dp]) => {
       DE_PART = dp;
       currentData = data;
@@ -2982,6 +2993,7 @@ function render(idx) {
   html += copyAllButton();
   if (title) html += '<h2>' + title + '</h2>';
   if (ref)   html += '<div class="ref">' + ref + '</div>';
+  html += deStaleNote(k);
 
   // The Big Picture: a short shaded summary of the chapter's flow, above everything else
   if (ch.bigPicture) html += '<section class="big-picture"><div class="bp-hd">' + T('The Big Picture', 'Das grosse Ganze') + '</div>' + ch.bigPicture + '</section>';

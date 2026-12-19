@@ -220,6 +220,11 @@ def main():
     build_hard_sayings.build()
     import build_semantic
     build_semantic.build()
+    # German chapters whose English has changed since translation (notes/tools/de_track.py)
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'notes', 'tools'))
+    import de_track
+    stale = de_track.stale_json()
+    print('German: %d chapter(s) behind the English' % sum(len(c) for c in stale.values()) if stale else 'German: up to date with the English')
     keep.add('related.json')
     for old in os.listdir(OUT):
         if old not in keep:

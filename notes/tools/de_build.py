@@ -52,6 +52,9 @@ def build(book, outdir, only=None):
     p = os.path.join(ROOT, 'data', 'de', book + '.json')
     with open(p, 'w', encoding='utf-8') as fh: json.dump(out, fh, ensure_ascii=False, indent=1)
     print('wrote', p, len(out), 'chapters')
+    # record which English each chapter was translated from (notes/tools/de_track.py)
+    import de_track
+    de_track.cmd_baseline(book, list(out))
 
 if __name__ == '__main__':
     build(sys.argv[1], sys.argv[2], sys.argv[3].split(',') if len(sys.argv) > 3 else None)
