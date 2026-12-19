@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4862"></script>
+<script src="display.js?v=4863"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -798,8 +798,8 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4862"></script>
-<script src="semantic.js?v=4862"></script>
+<script src="scripture-links.js?v=4863"></script>
+<script src="semantic.js?v=4863"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1046,8 +1046,11 @@ var CHECK_ICON = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" st
 /* German: books translated so far, read from data/de/<id>.json when the reader chooses German.
    The German Bible text is the Elberfelder 1905 (public domain), in Swiss spelling. */
 var LANG = (function(){ try { return localStorage.getItem('lang') === 'de' ? 'de' : 'en'; } catch (e) { return 'en'; } })();
-var DE_BOOKS = { acts: 1, hebrews: 1 };
-var curLang = 'en';   // the language of the book now open
+// A list in place of 1 means only those chapters are translated (data/de/<id>.json holds just them):
+// the rest of the book stays English, and the German switch shows only on those chapters.
+var DE_BOOKS = { acts: 1, hebrews: 1, exodus: [12], luke: [22] };
+var DE_PART = null;   // { id, data } for a partly translated book read in German
+var curLang = 'en';   // the language of the chapter now shown
 var ELB_CITATION = 'Bibeltext: Elberfelder Bibel 1905 (gemeinfrei), in Schweizer Rechtschreibung.';
 function isDe() { return curLang === 'de'; }
 function T(en, de) { return curLang === 'de' ? de : en; }
@@ -1056,8 +1059,11 @@ function setLang(l) {
   LANG = l; try { localStorage.setItem('lang', l); } catch (e) {}
   if (currentBook) openBook(currentBook.id);
 }
+// The chapter as shown: the German one in a partly translated book read in German.
+function curChap(k) { return (curLang === 'de' && DE_PART && currentBook && DE_PART.id === currentBook.id && DE_PART.data[k]) || currentData[k]; }
+function deHas(id, k) { var v = DE_BOOKS[id]; return Array.isArray(v) ? v.indexOf(+k) >= 0 : !!v; }
 function langSwitch() {
-  if (!currentBook || !DE_BOOKS[currentBook.id]) return '';
+  if (!currentBook || !currentKeys.length || !deHas(currentBook.id, currentKeys[currentIdx])) return '';
   return curLang === 'de'
     ? '<button type="button" class="lang-sw" lang="en" onclick="setLang(\'en\')">Read in English</button>'
     : '<button type="button" class="lang-sw" lang="de" onclick="setLang(\'de\')">Auf Deutsch lesen</button>';
@@ -1203,6 +1209,7 @@ function copyAllLabel() {
 }
 function copyAllButton() {
   if (!currentBook || !currentData) return '';
+  if (isDe() && Array.isArray(DE_BOOKS[currentBook.id])) return '';   // one German chapter in an English book: copy by section instead
   var short = isDe() ? 'Ganzes Buch kopieren' : isBibleBook(currentBook) ? 'Copy whole book' : 'Copy whole study';
   return '<div class="copy-all-wrap"><button type="button" class="copy-all" onclick="copyWholeBook(this)" title="' + copyAllLabel().replace(/"/g, '&quot;') + ', formatted, ready to paste into Pages, Word or Google Docs" aria-label="' + copyAllLabel().replace(/"/g, '&quot;') + '">'
     + '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>'
@@ -1411,7 +1418,7 @@ function refreshVersePill() {
   var pill = document.getElementById('vjump-pill');
   var inReader = document.getElementById('reader-screen').style.display !== 'none';
   pill.style.display = (verseEntries.length && inReader) ? 'flex' : 'none';
-  var ch = currentData && currentKeys && currentData[currentKeys[currentIdx]];
+  var ch = currentData && currentKeys && curChap(currentKeys[currentIdx]);
   vtVerses = ch && ch.text && verseEntries.length ? splitVerses(ch.text) : null;
   document.getElementById('vtext-pill').style.display = (vtVerses && inReader) ? 'flex' : 'none';
   if (vtVerses) vtMarkRefs();
@@ -1427,7 +1434,7 @@ function splitVerses(text) {
   return out;
 }
 function vtSectionOf(entry) {
-  var ch = currentData[currentKeys[currentIdx]], vbv = ch.verseByVerse || [], i = +entry.id.slice(2), r = null;
+  var ch = curChap(currentKeys[currentIdx]), vbv = ch.verseByVerse || [], i = +entry.id.slice(2), r = null;
   for (var j = i; j >= 0; j--) if (vbv[j].sectionBreak) { r = parseVerseRef(vbv[j].ref); break; }
   if (r && r[0] <= entry.start && r[1] >= entry.end && (r[0] < entry.start || r[1] > entry.end)) return r;
   // No wider section (a note before the first heading, or one covering its whole section): offer the whole chapter
@@ -2855,10 +2862,14 @@ function openBook(id) {
   document.title = currentBook.title;
   document.getElementById('content').innerHTML = '<p style="padding:2rem;color:#a09070;text-align:center">Loading&hellip;</p>';
 
-  var de = LANG === 'de' && !!DE_BOOKS[id];
+  var part = Array.isArray(DE_BOOKS[id]);
+  var de = LANG === 'de' && !!DE_BOOKS[id] && !part;
+  DE_PART = null;
   var pre = (!de && typeof pk !== 'undefined' && pk.data && pk.data.id === id) ? pkLoad(id) : null;
-  (pre || fetch('data/' + (de ? 'de/' : '') + id + '.json').then(r => r.json()))
-    .then(data => {
+  var partP = (part && LANG === 'de') ? fetch('data/de/' + id + '.json').then(r => r.json()).then(d => ({ id: id, data: d }), () => null) : Promise.resolve(null);
+  Promise.all([pre || fetch('data/' + (de ? 'de/' : '') + id + '.json').then(r => r.json()), partP])
+    .then(([data, dp]) => {
+      DE_PART = dp;
       currentData = data;
       curLang = de ? 'de' : 'en';
       document.getElementById('content').setAttribute('lang', de ? 'de' : 'en-GB');
@@ -2938,6 +2949,12 @@ function render(idx) {
   currentIdx = idx;
   var k = currentKeys[idx];
   var ch = currentData[k];
+  if (Array.isArray(DE_BOOKS[currentBook.id])) {   // a partly translated book: German only on its translated chapters
+    var dch = DE_PART && DE_PART.id === currentBook.id && DE_PART.data[k];
+    curLang = dch ? 'de' : 'en';
+    if (dch) ch = dch;
+    document.getElementById('content').setAttribute('lang', dch ? 'de' : 'en-GB');
+  }
   document.getElementById('unit-select').value = k;
   // Header label: "Romans 8" / "Psalm 23" / "Romans · Introduction" in the Bible;
   // the chapter list's own label in studies (where the native list is used).
@@ -3130,7 +3147,7 @@ function nextBook() {
 // Where the foot-of-screen arrows lead: "Jer 44", "Jer · Intro", or the next book's name.
 function pagerLabel(dir) {
   var i = currentIdx + dir, bible = !!PK_ABBR[currentBook.id];
-  if (isDe() && i >= 0 && i < currentKeys.length) { var dk = currentKeys[i], da = DE_BOOK_SHORT[currentBook.id]; return dk === 0 ? da + ' \u00b7 Einl.' : da + ' ' + dk; }
+  if (isDe() && i >= 0 && i < currentKeys.length && deHas(currentBook.id, currentKeys[i])) { var dk = currentKeys[i], da = DE_BOOK_SHORT[currentBook.id]; return dk === 0 ? da + ' \u00b7 Einl.' : da + ' ' + dk; }
   if (i < 0 || i >= currentKeys.length) {
     var b = dir < 0 ? prevBook() : nextBook();
     return b ? (PK_ABBR[b.id] || b.title) : '';
@@ -3284,7 +3301,7 @@ function bmVerseLabel(book, c, ref) {
 }
 function bmItemFor(btn) {
   if (!currentBook || !currentData) return null;
-  var k = currentKeys[currentIdx], ch = currentData[k];
+  var k = currentKeys[currentIdx], ch = curChap(k);
   if (btn.hasAttribute('data-i')) {
     var v = ch.verseByVerse && ch.verseByVerse[+btn.getAttribute('data-i')];
     if (!v) return null;
@@ -3304,7 +3321,7 @@ function bmSetBtn(btn, on, label) {
 // Ribbons on the page just drawn by render()
 function bmDecorate() {
   if (!currentBook || !currentData) return;
-  var k = currentKeys[currentIdx], ch = currentData[k], root = document.getElementById('content');
+  var k = currentKeys[currentIdx], ch = curChap(k), root = document.getElementById('content');
   if (PK_ABBR[currentBook.id]) {
     root.querySelectorAll('.vbv-entry[id^="vs"]').forEach(function (el) {
       var i = +el.id.slice(2), v = ch.verseByVerse && ch.verseByVerse[i];
