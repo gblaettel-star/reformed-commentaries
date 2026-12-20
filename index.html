@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4934"></script>
+<script src="display.js?v=4935"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -249,6 +249,8 @@ summary .copy-btn{right:.55rem;top:50%;transform:translateY(-50%)}
 /* ── Text size panel ── */
 #ts-btn{background:rgba(255,255,255,.025);border:1px solid rgba(201,168,76,.3);color:#c9a84c;border-radius:8px;cursor:pointer;flex-shrink:0;min-height:2.75rem;min-width:2.75rem;padding:0 .45rem;font-family:'Georgia',serif;font-size:1rem;touch-action:manipulation}
 #ts-btn small{font-size:.72em}
+#lang-btn{font-size:.8rem!important;font-weight:500!important;letter-spacing:.08em;flex-shrink:0}
+#lang-btn[hidden]{display:none}
 #ts-btn:hover{border-color:rgba(201,168,76,.65)}
 #ts-backdrop{position:fixed;inset:0;background:rgba(5,14,24,.35);z-index:110;opacity:0;pointer-events:none;transition:opacity .2s}
 #ts-backdrop.open{opacity:1;pointer-events:auto}
@@ -696,6 +698,7 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
     <button id="next-btn" onclick="navigate(1)" aria-label="Next chapter">&#8594;</button>
     <button id="sx-btn" onclick="sxOpen()" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
     <button id="ts-btn" onclick="tsOpen()" aria-label="Text and display" title="Text and display"><small>A</small>A</button>
+    <button id="lang-btn" onclick="langToggle()" hidden></button>
   </nav>
 </header>
 
@@ -800,8 +803,8 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4934"></script>
-<script src="semantic.js?v=4934"></script>
+<script src="scripture-links.js?v=4935"></script>
+<script src="semantic.js?v=4935"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1061,6 +1064,35 @@ function setLang(l) {
   LANG = l; try { localStorage.setItem('lang', l); } catch (e) {}
   if (currentBook) openBook(currentBook.id);
 }
+// The language button in the top bar: switch and come back to the same place in the chapter.
+// Both languages have the same notes in the same order, so the note at the top of the screen
+// (vs0, vs1, ...) is found again; elsewhere (overview, introduction) the same share of the page.
+var langAnchor = null;
+function langToggle() {
+  var top = (document.querySelector('header') || {}).offsetHeight || 0, a = null;
+  var es = document.querySelectorAll('#content .vbv-entry');
+  // the first note that starts in the upper part of the screen; failing that, the one the reader is in the middle of
+  for (var i = 0; i < es.length; i++) {
+    var r = es[i].getBoundingClientRect();
+    if (r.bottom <= top + 8) continue;
+    if (r.top >= top - 4) { if (r.top < innerHeight * 0.6) a = { id: es[i].id, off: r.top }; break; }
+    a = { id: es[i].id, off: r.top };
+  }
+  var h = document.documentElement.scrollHeight - innerHeight;
+  langAnchor = a || { frac: h > 0 ? scrollY / h : 0 };
+  setLang(curLang === 'de' ? 'en' : 'de');
+}
+function langBtnUpdate() {
+  var b = document.getElementById('lang-btn'); if (!b) return;
+  var on = !!(currentBook && currentKeys.length && deHas(currentBook.id, currentKeys[currentIdx]));
+  b.hidden = !on;
+  if (!on) return;
+  var de = curLang === 'de';
+  b.textContent = de ? 'EN' : 'DE';
+  b.setAttribute('lang', de ? 'en' : 'de');
+  b.setAttribute('aria-label', de ? 'Read in English' : 'Auf Deutsch lesen');
+  b.title = de ? 'Read in English' : 'Auf Deutsch lesen';
+}
 // The chapter as shown: the German one in a partly translated book read in German.
 function curChap(k) { return (curLang === 'de' && DE_PART && currentBook && DE_PART.id === currentBook.id && DE_PART.data[k]) || currentData[k]; }
 // German chapters whose English has since been revised (data/de/stale.json, written by publish.sh)
@@ -1075,8 +1107,8 @@ function deHas(id, k) { var v = DE_BOOKS[id]; return Array.isArray(v) ? v.indexO
 function langSwitch() {
   if (!currentBook || !currentKeys.length || !deHas(currentBook.id, currentKeys[currentIdx])) return '';
   return curLang === 'de'
-    ? '<button type="button" class="lang-sw" lang="en" onclick="setLang(\'en\')">Read in English</button>'
-    : '<button type="button" class="lang-sw" lang="de" onclick="setLang(\'de\')">Auf Deutsch lesen</button>';
+    ? '<button type="button" class="lang-sw" lang="en" onclick="langToggle()">Read in English</button>'
+    : '<button type="button" class="lang-sw" lang="de" onclick="langToggle()">Auf Deutsch lesen</button>';
 }
 var ESV_CITATION = 'Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved. The ESV text may not be quoted in any publication made available to the public by a Creative Commons license. The ESV may not be translated in whole or in part into any other language.';
 
@@ -3151,7 +3183,19 @@ function render(idx) {
   }
 
   if (!isDe()) glBuild();   // the dictionary is English only
-    if (pendingScrollRestore !== null) {
+  langBtnUpdate();
+  if (langAnchor) {
+    var la = langAnchor; langAnchor = null;
+    // Placed again as the page settles (late content can still push the note down), unless the reader has scrolled.
+    var laY = -1, laPut = function() {
+      if (laY >= 0 && Math.abs(scrollY - laY) > 2) return;
+      var e = la.id && document.getElementById(la.id);
+      if (e) window.scrollTo(0, Math.max(0, scrollY + e.getBoundingClientRect().top - la.off));
+      else { var hh = document.documentElement.scrollHeight - innerHeight; window.scrollTo(0, (la.frac || 0) * Math.max(0, hh)); }
+      laY = scrollY;
+    };
+    requestAnimationFrame(laPut); setTimeout(laPut, 250); setTimeout(laPut, 700); setTimeout(laPut, 1500);
+  } else if (pendingScrollRestore !== null) {
     var y = pendingScrollRestore; pendingScrollRestore = null;
     requestAnimationFrame(function() { window.scrollTo(0, y); });
   } else {
