@@ -486,6 +486,355 @@
    ]
   }
  },
+ "2corinthians": {
+  "0": {
+   "fields": {
+    "overview": "0c895f127e15",
+    "ref": "954624537485",
+    "title": "bdb84063bbff"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "keyVerse": "5ca06dab7790",
+    "overview": "2939799acda0",
+    "ref": "933a91057bc2",
+    "reflection": "61a554b9c7a2",
+    "title": "5d2fb879d03c"
+   },
+   "vbv": [
+    "8c6add3fac85",
+    "52969d6d5d31",
+    "bda6e0c943dd",
+    "5c47454f2224",
+    "440da8187796",
+    "43cf3acfc608",
+    "97d76d6bb554",
+    "ecbb74e83f10",
+    "d352889dcd0f",
+    "948dbc503b03",
+    "0e6d48ac1621",
+    "55dcb22184a3",
+    "11cb40a1cffd",
+    "a6eaf651a302",
+    "67b5a851d018",
+    "18af887c94c5",
+    "b5c4a3093c4a"
+   ]
+  },
+  "10": {
+   "fields": {
+    "keyVerse": "cdd0a87baa43",
+    "overview": "d8e1a893f940",
+    "ref": "5cbc0d121b2b",
+    "reflection": "39c798253791",
+    "title": "bed78f7c53a9"
+   },
+   "vbv": [
+    "6c3ca623f63a",
+    "f4ee01227859",
+    "8f013613dd88",
+    "a6c46f827f57",
+    "c3af1b849f2a",
+    "828b5a672459",
+    "81bbeff06977",
+    "8e60f9e00156",
+    "c70847f9183c",
+    "e02f30088083",
+    "43774f324630",
+    "9eb2bdf2b350",
+    "36fb56bd1836"
+   ]
+  },
+  "11": {
+   "fields": {
+    "keyVerse": "6bd2db5723d0",
+    "overview": "9d28d341bd25",
+    "ref": "898c1a271152",
+    "reflection": "485842a25903",
+    "title": "58d88f815bd2"
+   },
+   "vbv": [
+    "5b4758656f1b",
+    "72df86be79b5",
+    "2db7e5598bcc",
+    "ba7d2e2430ec",
+    "99d89de81257",
+    "904b1702726f",
+    "d53bf96096bd",
+    "64b7d0db45fa",
+    "0c44785a93a9",
+    "75b7dfdd21b8",
+    "d2c07b922f02",
+    "a803770e0c4b",
+    "8771060b6215",
+    "b2547b8289e5",
+    "b96f52c4c349",
+    "82df91c27486",
+    "f2fc12001f85",
+    "ddfb69727602",
+    "34bea1c9e6df",
+    "df45c0cbf0a1",
+    "63a54ab32e2d"
+   ]
+  },
+  "12": {
+   "fields": {
+    "keyVerse": "345aa7529f05",
+    "overview": "b1782658b2da",
+    "ref": "6031aad02c0d",
+    "reflection": "224db264f23a",
+    "title": "0690b4203692"
+   },
+   "vbv": [
+    "1bacb56be375",
+    "010f4735daac",
+    "bbc963e6c982",
+    "45e52cf87bcc",
+    "287c0f696640",
+    "c84dc242164a",
+    "7e6958fa054b",
+    "3760ec4a01b1",
+    "488145807f6c",
+    "66be3a48669b",
+    "0dfa3323d170",
+    "87458c3ce48f",
+    "6ba0a936ef65",
+    "70e683e708be",
+    "269764aa0911",
+    "3c944768e5ee"
+   ]
+  },
+  "13": {
+   "fields": {
+    "keyVerse": "0166a40bc400",
+    "overview": "09f9c2277b8f",
+    "ref": "811c76f7039d",
+    "reflection": "96751319060a",
+    "title": "10ca21088155"
+   },
+   "vbv": [
+    "0d2ba8b0a2b9",
+    "06a101e31eaa",
+    "6a7d6758dcfa",
+    "ae934f0122fa",
+    "db1da39f1466",
+    "c5de9e7a98c3",
+    "dec88928a473",
+    "de5c47372c19",
+    "f0b6a78bd4fe",
+    "aa3053193a4f",
+    "822b08919071",
+    "322205e9ad04",
+    "f35bb668c457"
+   ]
+  },
+  "2": {
+   "fields": {
+    "keyVerse": "c006aab99dfb",
+    "overview": "71e81a440d44",
+    "ref": "5e3c0d61c134",
+    "reflection": "7cb357e751d6",
+    "title": "33bb0587e821"
+   },
+   "vbv": [
+    "87668a7ad016",
+    "0f03ef501054",
+    "fcd9e4a51821",
+    "dbc3a7ae0028",
+    "8ec88669bb56",
+    "a2992f4e7c19",
+    "da6071e8dd76",
+    "fa3a278f950c",
+    "71afa08976fa",
+    "626c8812852d",
+    "0fdee999f08c",
+    "fc3047cbf096",
+    "ecc822c134dc"
+   ]
+  },
+  "3": {
+   "fields": {
+    "keyVerse": "b4d92884070c",
+    "overview": "ab0f8c1c1cc6",
+    "ref": "c47c637e4ef8",
+    "reflection": "9baacd6ec835",
+    "title": "d7e81336e52e"
+   },
+   "vbv": [
+    "742c4c47b04a",
+    "231825aa090b",
+    "2cb0a1a3ffd0",
+    "888afd8f2489",
+    "5b755a414186",
+    "4d5e1b879625",
+    "bc5877ef5c08",
+    "006a2e4e1caa",
+    "9c5dc65632c6",
+    "f2f4e7570024",
+    "95f13182c6ca",
+    "24d02e1f504a",
+    "3d27675631b6"
+   ]
+  },
+  "4": {
+   "fields": {
+    "keyVerse": "c34ce87701bd",
+    "overview": "315c9513f2c7",
+    "ref": "0347f38ce33c",
+    "reflection": "b3405a81b98f",
+    "title": "6f272f75d55e"
+   },
+   "vbv": [
+    "6779d45112b2",
+    "986ee3f4da75",
+    "b203c66bce82",
+    "31a60132846b",
+    "5190b19ab3f0",
+    "771eed38384a",
+    "977763742a5e",
+    "d11ffb506644",
+    "6b57f40169d0",
+    "73e0eec6b797",
+    "24d725792ccb",
+    "4e0f8dfeaadc",
+    "5d90ab79dc96",
+    "0d269a2b7479",
+    "05e3e5c83b2a",
+    "614ee9c0f806"
+   ]
+  },
+  "5": {
+   "fields": {
+    "keyVerse": "c63a4d097970",
+    "overview": "065b3b406407",
+    "ref": "fb6e33e31d49",
+    "reflection": "949d313b469f",
+    "title": "eddf4e87c565"
+   },
+   "vbv": [
+    "c65cea173cfc",
+    "d09c2953dbef",
+    "7e2db5a5fcb3",
+    "3eae5bedf09d",
+    "aaf11f8a3352",
+    "4bbdab0c4943",
+    "0787b2c94b56",
+    "bc66528719dc",
+    "730e24cf8db9",
+    "ff62915e87f4",
+    "c3a06bee7471",
+    "423d392b0238",
+    "84761a1d8a6d",
+    "028408616ccd",
+    "73d0f5c22db9",
+    "573b115418f7"
+   ]
+  },
+  "6": {
+   "fields": {
+    "keyVerse": "83936904bdb2",
+    "overview": "f027f2729340",
+    "ref": "300dd02f1717",
+    "reflection": "2d89f0323e50",
+    "title": "dd341f37225b"
+   },
+   "vbv": [
+    "98d3b019c863",
+    "eb83a5bad2b7",
+    "686f9989e2a7",
+    "24eb7e561759",
+    "e5d7384f29f8",
+    "2ca8e38d7af6",
+    "db75ca419dd4",
+    "f3f361888641",
+    "7edff22df6fa",
+    "74d5fbc1b7a9",
+    "d2a4e7bd5cda",
+    "cf42fc06aad9",
+    "d95dd415fdf4",
+    "ca8922e92c98",
+    "6cbe6f850134"
+   ]
+  },
+  "7": {
+   "fields": {
+    "keyVerse": "e7c6c244e336",
+    "overview": "bcc2955c54c7",
+    "ref": "a1ac0c3394b4",
+    "reflection": "7a894773f806",
+    "title": "0c5e9e5d1dfe"
+   },
+   "vbv": [
+    "f4f1e1c98217",
+    "9331953bb65c",
+    "6a8e33cff8a5",
+    "147e4caafc32",
+    "20d08b74bf26",
+    "968584b4bf88",
+    "73f227242fea",
+    "b59c703d7047",
+    "1ef95b9a21d2",
+    "1653c8f60586",
+    "675661b23af8",
+    "7745654eccf6"
+   ]
+  },
+  "8": {
+   "fields": {
+    "keyVerse": "b7a41a2a6536",
+    "overview": "4bb9c4a1ca81",
+    "ref": "636d427ab679",
+    "reflection": "004bd67b270f",
+    "title": "e0f4bbed730c"
+   },
+   "vbv": [
+    "481d7b21d57f",
+    "cff4ec5c9abf",
+    "9d75326315bc",
+    "11902fa19ae6",
+    "b2bc4f290167",
+    "852bae734046",
+    "eac2efdd8247",
+    "faa0be9527eb",
+    "46dd7a3b3010",
+    "9a1bfffa4252",
+    "74758396532f",
+    "b6e0384d78b7",
+    "83a9a04994fb",
+    "fdbabac1e210",
+    "c0bf0b966737",
+    "bdf2ed5be749",
+    "516d3f9cedcb",
+    "ca71e5588012"
+   ]
+  },
+  "9": {
+   "fields": {
+    "keyVerse": "3eb73f86aab1",
+    "overview": "fdfa000f8415",
+    "ref": "cf753dfb7075",
+    "reflection": "42efd16ae931",
+    "title": "1fcc2fb61baa"
+   },
+   "vbv": [
+    "1d4f29385075",
+    "efd984aea33f",
+    "c4153760ebb5",
+    "b0019928145a",
+    "085c42cffd14",
+    "ff3b9fe74f1e",
+    "057586a71e33",
+    "af805a3197c3",
+    "f27f726ab94c",
+    "9d82a7f78aa7",
+    "386d035a893a",
+    "85c4a6bf1c2b",
+    "38683a8178b1"
+   ]
+  }
+ },
  "acts": {
   "0": {
    "fields": {
