@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=4936"></script>
+<script src="display.js?v=4937"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -547,12 +547,8 @@ footer{font-family:var(--display);font-style:italic;color:var(--muted);font-size
 footer:before{content:"✝";display:block;font-style:normal;color:var(--gold-soft);margin-bottom:.7rem}
 /* Copy the whole book or study, for pasting into Pages, Word or Google Docs */
 .copy-all-wrap{text-align:right;margin:-.4rem 0 .2rem}
-/* German / English switch on translated books: a small, quiet pill at the left of that row */
-.lang-sw{float:left;margin:-.4rem 0 .2rem;background:none;border:1px solid var(--hair);border-radius:999px;padding:.22rem .75rem;color:var(--gold);font:inherit;font-size:.78rem;letter-spacing:.02em;cursor:pointer;min-height:30px;-webkit-tap-highlight-color:transparent}
-.lang-sw:hover{border-color:var(--gold)}
 .de-stale{margin:.3rem 0 .9rem;padding:.45rem .7rem;border-left:2px solid var(--hair);font-size:.82rem;line-height:1.45;opacity:.8}
 .de-stale a{color:inherit;text-decoration:underline;text-decoration-color:var(--hair);text-underline-offset:2px;white-space:nowrap}
-.lang-sw ~ h2,.lang-sw ~ .ref{clear:both}
 .bible-src{font-size:.8rem;color:var(--muted);margin:0 0 .6rem;font-style:italic}
 .copy-all{display:inline-flex;align-items:center;gap:.35rem;background:none;border:0;padding:.2rem .1rem;color:var(--muted,#9fb3c8);opacity:.7;font:inherit;font-size:.74rem;letter-spacing:.02em;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .copy-all:hover{opacity:1;color:var(--gold,#c9a84c)}
@@ -803,8 +799,8 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=4936"></script>
-<script src="semantic.js?v=4936"></script>
+<script src="scripture-links.js?v=4937"></script>
+<script src="semantic.js?v=4937"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1104,12 +1100,6 @@ function deStaleNote(k) {
     + '<a href="#" onclick="setLang(\'en\');return false" lang="en">Read the English</a></p>';
 }
 function deHas(id, k) { var v = DE_BOOKS[id]; return Array.isArray(v) ? v.indexOf(+k) >= 0 : !!v; }
-function langSwitch() {
-  if (!currentBook || !currentKeys.length || !deHas(currentBook.id, currentKeys[currentIdx])) return '';
-  return curLang === 'de'
-    ? '<button type="button" class="lang-sw" lang="en" onclick="langToggle()">Read in English</button>'
-    : '<button type="button" class="lang-sw" lang="de" onclick="langToggle()">Auf Deutsch lesen</button>';
-}
 var ESV_CITATION = 'Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved. The ESV text may not be quoted in any publication made available to the public by a Creative Commons license. The ESV may not be translated in whole or in part into any other language.';
 
 // Convert an innerHTML fragment to clean shareable plain text (works even when collapsed/hidden).
@@ -3035,7 +3025,6 @@ function render(idx) {
   // Title block
   var title = ch.title || ch.subtitle || '';
   var ref   = ch.ref   || (k === 0 ? T('Introduction', 'Einleitung') : k === currentKeys[currentKeys.length-1] ? 'About' : '');
-  html += langSwitch();
   html += copyAllButton();
   if (title) html += '<h2>' + title + '</h2>';
   if (ref)   html += '<div class="ref">' + ref + '</div>';
