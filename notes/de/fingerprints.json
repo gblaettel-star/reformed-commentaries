@@ -1862,6 +1862,184 @@
    ]
   }
  },
+ "galatians": {
+  "0": {
+   "fields": {
+    "overview": "01d79981ccb9",
+    "ref": "954624537485",
+    "title": "b1bda184f9c8"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "keyVerse": "237a2a3c0953",
+    "overview": "1c3a6a90c97f",
+    "ref": "933a91057bc2",
+    "reflection": "efb57d05c2a0",
+    "title": "780ad7b65030"
+   },
+   "vbv": [
+    "64c8b1e5692e",
+    "dcf490adccf6",
+    "be3545fd26cf",
+    "baf61acd9626",
+    "4dc6717b1b32",
+    "98e089a53633",
+    "9b7ee22ed955",
+    "4ce6a5c0399d",
+    "ce9dc3d6f4fa",
+    "14e706f420a6",
+    "f1f70c24cc57",
+    "fc362d761b61",
+    "a94d8bf88e37",
+    "dbf5b8100e1a",
+    "6916e9644a8f",
+    "c7d477d89c38"
+   ]
+  },
+  "2": {
+   "fields": {
+    "keyVerse": "ebd123260390",
+    "overview": "55d3822eb66b",
+    "ref": "5e3c0d61c134",
+    "reflection": "0285a499bd64",
+    "title": "e686c8b9110d"
+   },
+   "vbv": [
+    "72c7bc567e4f",
+    "8145de31d0aa",
+    "71d962d2da2b",
+    "468799f2b7fe",
+    "356455503953",
+    "f54d2a0f3f3c",
+    "fce446bd1d31",
+    "c3a750d2b3ee",
+    "02a596982378",
+    "11e7a5d676dd",
+    "2c85831b7e8c",
+    "2b7db261e8e5",
+    "07e6e1368553",
+    "efe7199591df"
+   ]
+  },
+  "3": {
+   "fields": {
+    "keyVerse": "d8d54a0d5d2c",
+    "overview": "bcca1829a576",
+    "ref": "c47c637e4ef8",
+    "reflection": "108e6342c433",
+    "title": "ede0b27cbf6b"
+   },
+   "vbv": [
+    "010052c57f6e",
+    "b3258c1b657b",
+    "6f5fc2c656ba",
+    "17f6f166ead8",
+    "030fe2171cdb",
+    "fccaf0731d58",
+    "1739f2d8991f",
+    "6890fe8f4fd2",
+    "ac79e9ecdd76",
+    "5a06000a78a5",
+    "b54557278fc3",
+    "de1e3d8a7d7f",
+    "fce5a41d48ee",
+    "5d8d09ce2354",
+    "d1ffe59b2590",
+    "e0f761a4f7f0",
+    "16cf934ccb6b",
+    "e9c4bd579211",
+    "c779336dfa33",
+    "68a40266590d",
+    "a9818173fd22",
+    "b099d8489713",
+    "a3bd30469acb"
+   ]
+  },
+  "4": {
+   "fields": {
+    "keyVerse": "cdb971353f6e",
+    "overview": "aa8ece88d4df",
+    "ref": "0347f38ce33c",
+    "reflection": "cf94dac595ad",
+    "title": "1bf53da9a399"
+   },
+   "vbv": [
+    "042b321f69cc",
+    "e22c52f90992",
+    "4fd57f1527d0",
+    "f0e83b955834",
+    "a63641609d7f",
+    "0230fcdb1974",
+    "4fe54a956054",
+    "f2518f30ba1f",
+    "bc928eb8569b",
+    "0462f2a8c5b0",
+    "0064d497acee",
+    "18ced4201417",
+    "c537f96cdce9",
+    "8b221c4bb17a",
+    "e473feae11cd",
+    "6df77dcc0ba2",
+    "d7c14ef44eb1",
+    "d55f3cc62f86",
+    "f1c81e24caa8"
+   ]
+  },
+  "5": {
+   "fields": {
+    "keyVerse": "46f2cee40edf",
+    "overview": "761ea2945648",
+    "ref": "fb6e33e31d49",
+    "reflection": "8de0625396a6",
+    "title": "bf4de106abcd"
+   },
+   "vbv": [
+    "3d0ffc8f2d89",
+    "6ffef3ea8cf3",
+    "9443599587cd",
+    "0d708cbb14e7",
+    "1aaa047374f9",
+    "034b59c9b157",
+    "32733b42a377",
+    "9c4757cff883",
+    "48296d760a2e",
+    "999b51706a99",
+    "fe8abdf1489c",
+    "977a1bb857b6",
+    "7fba68fefed6",
+    "1b051003b439",
+    "e6122435bfe9",
+    "5c18fdf4b1ec",
+    "ae83d8b96f6c"
+   ]
+  },
+  "6": {
+   "fields": {
+    "keyVerse": "5383f4cd883c",
+    "overview": "5eece7e0929a",
+    "ref": "300dd02f1717",
+    "reflection": "21cc61194529",
+    "title": "34b7320b2161"
+   },
+   "vbv": [
+    "ebdc714c9d06",
+    "1904fdfbc961",
+    "d54643c11243",
+    "a2b123dac4fa",
+    "ae3273561691",
+    "1d3c2369e439",
+    "91abeebb93c7",
+    "48a0a676050f",
+    "8daa4f354dfa",
+    "35d3c502a93a",
+    "c49933b39976",
+    "c74c213e7f54",
+    "dd695dc719f6"
+   ]
+  }
+ },
  "hebrews": {
   "0": {
    "fields": {
