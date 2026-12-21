@@ -5844,6 +5844,129 @@
    ]
   }
  },
+ "philippians": {
+  "0": {
+   "fields": {
+    "overview": "ea92bccb526a",
+    "ref": "954624537485",
+    "title": "131ef6514252"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "keyVerse": "142fe920b828",
+    "overview": "d9b5c211dd93",
+    "ref": "933a91057bc2",
+    "reflection": "f2623788eb44",
+    "title": "c3245f409201"
+   },
+   "vbv": [
+    "f87ae86af3b8",
+    "d73f026e2f4e",
+    "8040ae2b5644",
+    "a13bcc5a3e0c",
+    "0fd647998bff",
+    "5b17fdbc826c",
+    "7fd79611cfb5",
+    "c5b63d5adc91",
+    "8703160ab54e",
+    "1c56525b8723",
+    "b22bf6b86140",
+    "94faab1cbcca",
+    "8a27b1cf5a08",
+    "58c30abed428",
+    "30f2b5af388d",
+    "02ce9b570342",
+    "d89f86257cd8",
+    "85f4d0f88d33",
+    "149a2a9aee09"
+   ]
+  },
+  "2": {
+   "fields": {
+    "keyVerse": "db5399a2fc47",
+    "overview": "f1d9ea721058",
+    "ref": "5e3c0d61c134",
+    "reflection": "87ff0a30c30e",
+    "title": "7c40cf4fad9c"
+   },
+   "vbv": [
+    "4d4ae7022d94",
+    "8fc28ec28a1e",
+    "814359c5758a",
+    "2bc489deda54",
+    "581c1f283817",
+    "5f84acb52868",
+    "7871fd60fbd9",
+    "1ee1339f5b96",
+    "dada54cc7938",
+    "af671a7f9e2e",
+    "21404cd1c39b",
+    "1bf14c7ed1fb",
+    "714d912b03c9",
+    "c3c893134a1f",
+    "d8e39a30815b",
+    "7ebc74d56e1e",
+    "c871d63cfbf8",
+    "1a5e6ec40fe4",
+    "c6e63068b51f"
+   ]
+  },
+  "3": {
+   "fields": {
+    "keyVerse": "7737ce8545c2",
+    "overview": "5321a42ebc09",
+    "ref": "c47c637e4ef8",
+    "reflection": "480aad933016",
+    "title": "6ec6a2b2b535"
+   },
+   "vbv": [
+    "599063d1fbd5",
+    "01c4ba6f66b8",
+    "ea0ac319d582",
+    "e09fa8abf7e4",
+    "0b6f599ef69d",
+    "7089a64c6e72",
+    "b7d38e39705f",
+    "c82316fca03b",
+    "0eb08dd0a83d",
+    "f261c644b244",
+    "b843da7a4dbc",
+    "be558132006a",
+    "13208d863648",
+    "5bd7e119697a",
+    "107647423d11"
+   ]
+  },
+  "4": {
+   "fields": {
+    "keyVerse": "e575dbf02be0",
+    "overview": "c8d0f5b7ab83",
+    "ref": "0347f38ce33c",
+    "reflection": "1e5e2c97dcac",
+    "title": "cfeb6e24378e"
+   },
+   "vbv": [
+    "70a521875c62",
+    "2af100e8924b",
+    "249e513a0e55",
+    "924faf47c347",
+    "22ed9aa2b240",
+    "4ec7ceed5993",
+    "ad7c1139a6e0",
+    "907cf9d11717",
+    "d457839fdf75",
+    "d4f7f23522c5",
+    "78f8177d056d",
+    "f3c1d54cef0b",
+    "ce07aec5534d",
+    "e2ef4a2e0643",
+    "59bccc034b93",
+    "aee961e47344"
+   ]
+  }
+ },
  "romans": {
   "0": {
    "fields": {
