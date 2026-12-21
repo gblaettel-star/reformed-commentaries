@@ -339,8 +339,9 @@ function linkifyScriptureDe(root, curBook, curChapter){
         if (/[\d,.]/.test(text.charAt(start - 1) || '')) continue;
         var series = prevEnd >= 0 && active && sepOnly.test(text.slice(prevEnd, start));
         // On its own, "10,32" is this book's chapter 10, verse 32, but not a number
-        // with a decimal comma: "4,5 Meter", "3,5 Millionen", "2,5 %".
-        if (!series && (!curBook || +m[6] > 150 || /^[\s\u00A0]*(%|[a-zäöü]|Mio|Mrd|Million|Milliard|Prozent|Meter|Kilometer|Zentimeter|Liter|Tonnen|Kilo|Gramm|Stunden|Tage|Wochen|Monate|Jahre|Franken|Euro|Dollar|Grad|Talent|Schekel|Denar|Elle)/.test(text.slice(end)))) continue;
+        // with a decimal comma: "4,5 Meter", "3,5 Millionen", "2,5 %", "1,5 km". Only a unit marks a decimal:
+        // an ordinary word after it ("in 1,3 steht") leaves it a reference.
+        if (!series && (!curBook || +m[6] > 150 || /^[\s\u00A0]*(%|(?:mm|cm|km|m|kg|g|l|t|h|ha|Std)\b|Mio|Mrd|Million|Milliard|Prozent|Meter|Kilometer|Zentimeter|Millimeter|Liter|Tonnen|Kilo|Gramm|Stunden|Minuten|Tage|Wochen|Monate|Jahre|Franken|Euro|Dollar|Grad|Talent|Schekel|Denar|Elle|Hektar|Quadrat|Kubik|Mal\b|-mal)/.test(text.slice(end)))) continue;
         canon = series ? active : curBook; cv = m[6] + ':' + first(m[7]);
         if (!series) active = curBook;
       } else continue;
