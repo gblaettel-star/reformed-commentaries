@@ -1830,6 +1830,149 @@
    ]
   }
  },
+ "colossians": {
+  "0": {
+   "fields": {
+    "overview": "88cefbe9db1e",
+    "ref": "954624537485",
+    "title": "c38cefb032d3"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "keyVerse": "d98f80d7d971",
+    "overview": "3fa7ba56e77a",
+    "ref": "933a91057bc2",
+    "reflection": "9ef243c51b1c",
+    "title": "d508620e463b"
+   },
+   "vbv": [
+    "06da7036fcd2",
+    "2b2ef67c51ae",
+    "16d0634d61e4",
+    "44c111652ba3",
+    "395f1f39bc0f",
+    "935d931c5fbc",
+    "adef79ffa3ad",
+    "87851be71f10",
+    "1954d29ed546",
+    "edf9de73e729",
+    "2ea849c24dac",
+    "e08c77e24f02",
+    "ba6ea0179d4d",
+    "0b068b3989e5",
+    "06cf0e59ecc4",
+    "63014f87b92e",
+    "169bb9826594",
+    "045098972179",
+    "522df5775f03",
+    "a17fe437f752",
+    "3cf9b54231a6",
+    "d6d45a79066c",
+    "5623b8482bb4",
+    "542bea4a4b63",
+    "185a3666c7f5",
+    "d2f28be0f18a",
+    "a339ba73f938",
+    "628428e14c48",
+    "43623c272a9e",
+    "216e69994f7c"
+   ]
+  },
+  "2": {
+   "fields": {
+    "keyVerse": "6ecf8e85bbdc",
+    "overview": "c520a492814e",
+    "ref": "5e3c0d61c134",
+    "reflection": "9c63ccfbe157",
+    "title": "93778cfac078"
+   },
+   "vbv": [
+    "142fdcbc18b1",
+    "3e60afcd3016",
+    "8b213662308e",
+    "7fb0a0cdc62a",
+    "8fe34e741e52",
+    "4d03a538a048",
+    "83e1fa1b1aba",
+    "b489ed44277d",
+    "9449e220bc2e",
+    "a12e36b85173",
+    "0bac4185924e",
+    "05013144c61e",
+    "4bc0115e1fd3",
+    "7a8527f72cc4",
+    "15d6ef6889ac",
+    "b5e03fa69920",
+    "7807c5877cc4",
+    "25de0045355f",
+    "cf19f0215f01",
+    "1568039ebd3c"
+   ]
+  },
+  "3": {
+   "fields": {
+    "keyVerse": "4cf52bd836ba",
+    "overview": "331be8a2838e",
+    "ref": "c47c637e4ef8",
+    "reflection": "dc7719e76723",
+    "title": "7a8c80c00f14"
+   },
+   "vbv": [
+    "fc28b6887cd1",
+    "bfa38ee9b8c2",
+    "fdca8ee4c039",
+    "512fcd4ae145",
+    "85f1e897fdd1",
+    "35b015df7ca1",
+    "c651404af349",
+    "9831770e44e9",
+    "32150877c8b2",
+    "182a15a0ba4b",
+    "2d8d930a260c",
+    "7ebce97208ec",
+    "9878f9703c20",
+    "6ea5bc48f3cf",
+    "c1a948b57920",
+    "147233b68648",
+    "64646350f5f6",
+    "cd1819cd2eb5",
+    "8ac224ff33be",
+    "80b44f3a585a",
+    "5ecc7211b0b4",
+    "d4238f7a3169",
+    "626f36f776ec"
+   ]
+  },
+  "4": {
+   "fields": {
+    "keyVerse": "9022a670266a",
+    "overview": "9efdccc94a34",
+    "ref": "0347f38ce33c",
+    "reflection": "ea30043a3dd4",
+    "title": "1797ae292814"
+   },
+   "vbv": [
+    "fbe370906556",
+    "08fe3f220db9",
+    "eeca789b9a4b",
+    "ad0d3b2d3ccf",
+    "eef34004cfe5",
+    "d47b91a621e4",
+    "d0dbff93a553",
+    "7354c8b34a99",
+    "38d772526e69",
+    "3625758b0245",
+    "073ae2975d27",
+    "f8ba11a93e94",
+    "43914d11fd23",
+    "031dbb27eb21",
+    "22ef5671a11a",
+    "8d89686c04fd"
+   ]
+  }
+ },
  "ephesians": {
   "0": {
    "fields": {
