@@ -108,3 +108,16 @@ Most of the 98 suggestions repeated lessons 1–19, above all short sentences an
 - **Don't flatter our own side.** Not "most careful commentators" but "many commentators".
 - **Pastoral tests must be reliable.** "Conviction is specific, accusation vague" fails; the sure test is whether the feeling agrees with God's word and where it leads.
 - **Name the source of a saying** when it is known: "what is not assumed is not healed" is Gregory of Nazianzus.
+
+## Lessons from Garry's review of Romans 8, verses 5–39 (December 2026)
+
+23. **«…» is only for exact Elberfelder words.** Don't put a made-up prayer, a reader's imagined words, a heading, a gloss or another translation's wording in «…». de_check reads every «…» as a Bible quotation. Use ‹…›, a colon, or rephrase. If only part of a phrase is word for word (Colossians 1:18), quote only that part.
+24. **Old words that now mean something else.** «zuvorkommend» now sounds like politeness: for God's love that comes first, write «die allem vorausgeht». «Akt der Freundlichkeit» is an anglicism: write «Güte». Explain misleading archaic Elberfelder wording (such as «wenn anders») in our own sentence.
+25. **«allein» can mean "only" or "on his own".** "He suffered alone" is «hat allein gelitten», not «Christus allein hat gelitten».
+26. **Count the words in German.** If the English says "in three words", check the German has as many (for example, «um deinetwillen» is two words).
+
+**Lessons for the English:**
+- **Check which way a picture points.** A debt "settled" implies the creditor once had a rightful claim; the flesh never had one. A plane in the air is not certain to land.
+- **Don't let a pastoral test promise more than Scripture does.** Groaning, fear or anxiety prove nothing on their own; point to the promise (John 6:37) and to faith resting on Christ.
+- **Keep God the subject where the verse makes him so** (8:11: God raises us through his Spirit), and keep the Spirit a person distinct from the Son ("another Helper", John 14:16).
+- **Pastoral safety.** Where despair or a wish to die comes up, say first: tell someone today, and get emergency help at once if in danger; then pastor or biblical counsellor, then doctor.
