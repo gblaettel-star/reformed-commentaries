@@ -121,3 +121,9 @@ Most of the 98 suggestions repeated lessons 1–19, above all short sentences an
 - **Don't let a pastoral test promise more than Scripture does.** Groaning, fear or anxiety prove nothing on their own; point to the promise (John 6:37) and to faith resting on Christ.
 - **Keep God the subject where the verse makes him so** (8:11: God raises us through his Spirit), and keep the Spirit a person distinct from the Son ("another Helper", John 14:16).
 - **Pastoral safety.** Where despair or a wish to die comes up, say first: tell someone today, and get emergency help at once if in danger; then pastor or biblical counsellor, then doctor.
+
+## Lessons from the review of Romans 9 (December 2026)
+
+27. **Order and time.** «Gott erwählte Jakob vor Esau» reads as order in time; write «Jakob und nicht Esau».
+28. **Keep one word for one sense in a note.** «umkehren» is the remnant's repentance; for God reversing names write «ins Gegenteil wenden».
+29. **A heading that is the verse text keeps the Elberfelder wording** («Moses»), even where modern German differs. And don't put «…» around a phrase only because it resembles a nearby verse (Ephesians 4:6 reads «über allen», not «über allem»).
