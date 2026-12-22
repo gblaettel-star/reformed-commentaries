@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Deutsch prüfen – Kapitel kopieren</title>
+<style>
+:root{--bg:#fbf8f2;--fg:#2a2418;--muted:#7a6f5c;--line:#e2d9c6;--accent:#8a6a1f;--btn:#8a6a1f;--btnfg:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1826;--fg:#e8dcc8;--muted:#a09070;--line:#2a3548;--accent:#c9a84c;--btn:#c9a84c;--btnfg:#0f1826}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 Georgia,serif;-webkit-text-size-adjust:100%}
+header{background:var(--bg);border-bottom:1px solid var(--line);padding:.6rem .8rem;z-index:2}
+h1{font-size:1.05rem;margin:0 0 .5rem;font-weight:normal;color:var(--accent)}
+.row{display:flex;gap:.4rem;flex-wrap:wrap;align-items:center}
+select,button{font:inherit;font-size:1rem;min-height:44px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--fg);padding:.3rem .6rem}
+select{flex:1 1 6rem;min-width:0}
+#book{flex:1 1 100%}
+button{cursor:pointer}
+.part{flex:1 1 6rem}
+#copy{background:var(--btn);color:var(--btnfg);border-color:var(--btn);flex:1 1 100%;font-weight:bold}
+label{font-size:.9rem;color:var(--muted);display:flex;gap:.4rem;align-items:center;min-height:36px}
+#msg{font-size:.9rem;color:var(--accent);min-height:1.3em;margin-top:.2rem}
+main{padding:.8rem 1rem 3rem;max-width:46rem;margin:0 auto}
+#out{white-space:pre-wrap;word-wrap:break-word;font-size:.95rem}
+.hint{font-size:.85rem;color:var(--muted)}
+a{color:inherit}
+</style>
+</head>
+<body>
+<header>
+  <h1>Deutsch prüfen: Kapitel zum Kopieren</h1>
+  <div class="row">
+    <select id="book" aria-label="Buch"></select>
+    <button id="prev" aria-label="Voriges Kapitel">&#8592;</button>
+    <select id="chap" aria-label="Kapitel"></select>
+    <button id="next" aria-label="Nächstes Kapitel">&#8594;</button>
+    <button id="copy">Ganzes Kapitel kopieren</button>
+  </div>
+  <div class="row" id="parts"></div>
+  <label><input type="checkbox" id="withPrompt" checked> Anweisung für ChatGPT oben einfügen</label>
+  <div id="msg" aria-live="polite"></div>
+</header>
+<main>
+  <p class="hint">Nur der Kommentartext: ohne Bibeltext und ohne Parallelstellen. Die Zitate in «…» sind aus der Elberfelder 1905 und sollen so bleiben. <a href="index.html">Zurück zum Kommentar</a></p>
+  <div id="out"></div>
+</main>
+<script src="scripture-links.js?v=4949"></script>
+<script>
+var PROMPT = 'Bitte prüfe diesen deutschen Bibelkommentar auf Stil und Sprache. Er soll klingen, als hätte ihn ein guter deutschsprachiger Prediger geschrieben, nicht wie eine Übersetzung. Schweizer Rechtschreibung (ss statt ß). Gib mir nur eine Liste von Änderungen, jeweils «Statt: …» und «Besser: …», mit dem ganzen Satz, und nenne davor die Überschrift des Abschnitts (z. B. «V. 3–4»). Ändere nichts in «…» (das sind Bibelzitate aus der Elberfelder 1905), keine griechischen oder hebräischen Wörter, keine Bibelstellen und keine inhaltlichen oder theologischen Aussagen.';
+var LABELS = { title: 'Titel', subtitle: 'Untertitel', overview: 'Überblick', sectionOverview: 'Abschnitt im Überblick', commentary: 'Auslegung', note: 'Anmerkung', theology: 'Theologie', examples: 'Damals und heute', reflection: 'Zum Nachdenken', bigPicture: 'Das grosse Bild' };
+var SKIP = { text: 1, quote: 1, parallels: 1, sectionBreak: 1, type: 1 };
+var books = [], data = null, cur = null;
+
+function plain(html) {
+  var d = document.createElement('div');
+  d.innerHTML = String(html).replace(/<\/(p|li|h\d|div|blockquote)>/gi, '$&\n\n').replace(/<br\s*\/?>/gi, '\n').replace(/<li[^>]*>/gi, '<li>• ');
+  return d.textContent.replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+}
+function field(k, v, out) {
+  if (v == null || SKIP[k]) return;
+  if (typeof v === 'string') { if (v.trim()) out.push('[' + (LABELS[k] || k) + ']\n' + plain(v)); return; }
+  if (Array.isArray(v)) { v.forEach(function (x) { field(k, x, out); }); return; }
+  if (typeof v === 'object') Object.keys(v).forEach(function (kk) { if (kk !== 'ref') field(kk, v[kk], out); });
+}
+function chapterText(k) {
+  var c = data[k], out = [];
+  var name = (DE_BOOK_NAMES[cur] || cur) + (k === '0' ? ' – Einleitung' : ' ' + k);
+  out.push('=== ' + name + ' ===');
+  ['title', 'subtitle', 'bigPicture', 'overview'].forEach(function (f) { field(f, c[f], out); });
+  (c.verseByVerse || []).forEach(function (v) {
+    out.push('--- ' + plain(v.ref || '') + ' ---');
+    Object.keys(v).forEach(function (f) { if (f !== 'ref') field(f, v[f], out); });
+  });
+  ['theology', 'examples'].forEach(function (f) { field(f, c[f], out); });
+  if (c.keyVerse) { out.push('--- Schlüsselvers: ' + plain(c.keyVerse.ref || '') + ' ---'); field('note', c.keyVerse.note, out); }
+  field('reflection', c.reflection, out);
+  return out.join('\n\n');
+}
+// Long chapters in parts of at most about 25 000 characters, cut only between sections,
+// so each part fits comfortably into one ChatGPT message.
+var PART = 25000, parts = [];
+function makeParts(t) {
+  var blocks = t.split(/\n\n(?=--- )/), head = blocks.shift(), res = [], curp = head;
+  blocks.forEach(function (b) {
+    if (curp.length + b.length + 2 > PART && curp.length > 0) { res.push(curp); curp = b; }
+    else curp += '\n\n' + b;
+  });
+  res.push(curp);
+  return res;
+}
+function show() {
+  var k = document.getElementById('chap').value;
+  var t = chapterText(k);
+  document.getElementById('out').textContent = t;
+  parts = t.length > PART ? makeParts(t) : [];
+  var box = document.getElementById('parts'); box.innerHTML = '';
+  if (parts.length > 1) {
+    var name = t.split('\n')[0].replace(/=/g, '').trim();
+    var n = parts.length;
+    parts = parts.map(function (x, i) {
+      if (i === 0) return x.replace(/^=== (.*) ===/, '=== $1 (Teil 1 von ' + n + ') ===');
+      return '=== ' + name + ' (Teil ' + (i + 1) + ' von ' + n + ') ===\n\n' + x;
+    });
+    parts.forEach(function (x, i) {
+      var b = document.createElement('button'); b.className = 'part'; b.textContent = 'Teil ' + (i + 1) + ' von ' + parts.length;
+      b.onclick = function () { copyText(x, b); }; box.appendChild(b);
+    });
+  }
+  document.getElementById('msg').textContent = '';
+  try { localStorage.setItem('de-proof', cur + '.' + k); } catch (e) {}
+  window.scrollTo(0, 0);
+}
+function loadBook(id, want) {
+  cur = id;
+  document.getElementById('out').textContent = 'Lädt …';
+  fetch('data/de/' + id + '.json').then(function (r) { return r.json(); }).then(function (d) {
+    data = d;
+    var sel = document.getElementById('chap'); sel.innerHTML = '';
+    Object.keys(d).sort(function (a, b) { return a - b; }).forEach(function (k) {
+      var o = document.createElement('option'); o.value = k; o.textContent = k === '0' ? 'Einleitung' : 'Kapitel ' + k; sel.appendChild(o);
+    });
+    if (want && d[want]) sel.value = want;
+    show();
+  });
+}
+function step(n) {
+  var sel = document.getElementById('chap'), i = sel.selectedIndex + n;
+  if (i >= 0 && i < sel.options.length) { sel.selectedIndex = i; show(); }
+}
+function copy() { copyText(document.getElementById('out').textContent, null); }
+function copyText(t, btn) {
+  if (document.getElementById('withPrompt').checked) t = PROMPT + '\n\n' + t;
+  var done = function () {
+    document.getElementById('msg').textContent = (btn ? btn.textContent : 'Ganzes Kapitel') + ' kopiert (' + Math.round(t.length / 1000) + ' 000 Zeichen). Jetzt in ChatGPT einfügen.';
+    if (btn) btn.style.opacity = '.5';
+  };
+  var fallback = function () {
+    var ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, t.length);
+    try { document.execCommand('copy'); done(); } catch (e) { document.getElementById('msg').textContent = 'Kopieren ging nicht. Bitte den Text von Hand markieren.'; }
+    document.body.removeChild(ta);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(done, fallback); else fallback();
+}
+// The translated books: read from the app itself, so the list stays up to date.
+fetch('index.html').then(function (r) { return r.text(); }).then(function (h) {
+  var m = /var DE_BOOKS = (\{[^}]*\})/.exec(h), obj = {};
+  if (m) obj = Function('return ' + m[1])();
+  var order = Object.keys(DE_BOOK_NAMES);
+  books = Object.keys(obj).filter(function (id) { return obj[id] === 1; }).sort(function (a, b) { return order.indexOf(a) - order.indexOf(b); });
+  var bs = document.getElementById('book');
+  books.forEach(function (id) { var o = document.createElement('option'); o.value = id; o.textContent = DE_BOOK_NAMES[id] || id; bs.appendChild(o); });
+  var last = ''; try { last = localStorage.getItem('de-proof') || ''; } catch (e) {}
+  var p = last.split('.'), b = books.indexOf(p[0]) >= 0 ? p[0] : books[0];
+  bs.value = b; loadBook(b, p[1]);
+});
+document.getElementById('book').onchange = function () { loadBook(this.value); };
+document.getElementById('chap').onchange = show;
+document.getElementById('prev').onclick = function () { step(-1); };
+document.getElementById('next').onclick = function () { step(1); };
+document.getElementById('copy').onclick = copy;
+</script>
+</body>
+</html>
