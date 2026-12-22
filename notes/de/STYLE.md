@@ -50,3 +50,29 @@ Garry compared our German with a German reader's rewrite and preferred the rewri
   - Use the theological German a Swiss Reformed reader expects.
   - Decline correctly (der Hohepriester, ein Hoherpriester, des Hohenpriesters).
 - **When the chapter is complete, read the whole German through once more as a German copy-editor would.** Fix anything stiff or English-sounding, using the lessons above.
+
+## More lessons from Garry's review of Matthew 5 (December 2026)
+
+About three quarters of the German reader's 137 suggestions were already covered by the lessons above (short sentences, a person as subject, verbs). These were new:
+
+11. **No verbless fragments.** English notes often start with a fragment. German wants a full sentence.
+    - Not: «Wahrscheinlich ein Hang in der Nähe von Kapernaum.» But: «Vermutlich handelte es sich um einen Berghang in der Nähe von Kapernaum.»
+    - Not: «Keine Leiter, um sich Gottes Gunst zu verdienen, …» But: «Die Bergpredigt ist weder eine Leiter, auf der …»
+12. **No colon chains.** «X: Y; Z: W» is English shorthand. In German, make each step its own sentence.
+13. **Unpack compressed lists.** «bankrott, trauernd, ohne Anspruch, ausgehungert» becomes a sentence: «Er steht mit leeren Händen vor Gott, er trauert, erhebt keine Ansprüche und hungert nach Gerechtigkeit.»
+14. **Don't carry English images across word for word.** Find the German image or say it plainly.
+    - "a scorecard" → «Leistungskatalog», not «Punktetabelle»;
+    - "not a matter of temperature" → «Es kommt nicht auf die Stärke der Gefühle an»;
+    - "the campaign" (to clear one's name) → «der Kampf um deinen guten Ruf»;
+    - "keeps perfect books" → «Gott entgeht nichts».
+15. **Name the subject at the start of a note.** Write «Die Seligpreisungen …» or «Die Bergpredigt …», not a bare «Sie …».
+16. **Prefer the full noun.** «die Gegenwartsform», «die Passivform», «der Heilige Geist».
+
+**Further limits:**
+- **Christ's obedience is not just an example.** "He kept every line" means «erfüllt», never «vorgelebt».
+- **«Der Tröster»** means the Holy Spirit to a German reader (Luther's word). When the English calls Jesus the first Comforter, write «Sachwalter» or «Beistand», so the persons are not confused.
+- **Etymologies tied to English or Latin words** do not carry over to German words.
+  - «Seligpreisung» is a German word and does not come from *beatus*. Say that the Latin name comes from it.
+  - Keep "happy" from "hap" as a point about the English word.
+- **Recurring labels stay the same in every note.** Examples: «Besser, es auf sich beruhen zu lassen:», «Falsch, es auf sich beruhen zu lassen:», «Wo es gilt», «Wo es falsch wäre».
+- **When a German reader raises a content question,** check it against the English and data/positions.json before changing anything. Several of the review's questions were mistaken. For example, the overview does keep imputed and imparted righteousness apart.
