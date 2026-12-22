@@ -76,3 +76,19 @@ About three quarters of the German reader's 137 suggestions were already covered
   - Keep "happy" from "hap" as a point about the English word.
 - **Recurring labels stay the same in every note.** Examples: «Besser, es auf sich beruhen zu lassen:», «Falsch, es auf sich beruhen zu lassen:», «Wo es gilt», «Wo es falsch wäre».
 - **When a German reader raises a content question,** check it against the English and data/positions.json before changing anything. Several of the review's questions were mistaken. For example, the overview does keep imputed and imparted righteousness apart.
+
+## Lessons from Garry's review of 2 Thessalonians 2 (December 2026)
+
+Most of the 100 suggestions were already covered by the lessons above. These were new:
+
+17. **German words with other associations.**
+    - «ein dunkles Kapitel» means a shameful chapter of history. For a hard chapter, write «ein schwer verständliches Kapitel».
+    - «Fälscher» is someone who forges documents or money. For Christ's "counterfeit", write «der falsche Christus», «Nachahmung Christi» or «Zerrbild Christi». Keep «Fälscher» and «Fälschung» for real forgeries, such as a forged letter.
+    - «bekennende Gemeinde» recalls the Bekennende Kirche. For "the professing church", write «unter denen, die sich zum christlichen Glauben bekennen».
+    - «an der Leine» sounds flippant for evil held back by God. Write «kann die Grenzen nicht überschreiten, die Gott ihm gesetzt hat».
+18. **«jemandem etwas bestätigen» means confirming that it is true.** "God confirms them in the lie" is «Gott bestärkt sie in der Lüge», never «bestätigt ihnen die Lüge». Watch any verb whose German meaning shifts when its object changes.
+19. **Spell out what Greek grammar shows.** Not «Tempel (naos) ist …» but «Das griechische Wort für Tempel (*naos*) bezeichnet …».
+
+**A lesson for the English:** the German reader often caught places where the English states more than the text shows. Examples: Paul's feelings ("slightly exasperated"), the scene ("in a house"), "the priests never sat", and a reference cited for something it doesn't say (Acts 17:2 for converts from paganism; 1 Thessalonians 1:9 says it).
+- Report such places; don't silently soften them in the German.
+- Keep the three levels apart: what the text says, what follows from it, and what is a picture or reconstruction.
