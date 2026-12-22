@@ -92,3 +92,19 @@ Most of the 100 suggestions were already covered by the lessons above. These wer
 **A lesson for the English:** the German reader often caught places where the English states more than the text shows. Examples: Paul's feelings ("slightly exasperated"), the scene ("in a house"), "the priests never sat", and a reference cited for something it doesn't say (Acts 17:2 for converts from paganism; 1 Thessalonians 1:9 says it).
 - Report such places; don't silently soften them in the German.
 - Keep the three levels apart: what the text says, what follows from it, and what is a picture or reconstruction.
+
+## Lessons from Garry's review of Romans 8, verses 1–4 (December 2026)
+
+Most of the 98 suggestions repeated lessons 1–19, above all short sentences and full verbs. These were new:
+
+20. **Biblical words that sound harsh today.** «Züchtigung» stays where Scripture uses it (Hebrews 12), but in our own sentences say what it means: the Father's correction and training.
+21. **Pictures must stay true.** A German reader checks the image itself. For example, in level flight lift does not "overcome" gravity; it holds the aircraft up. Fix the picture, not only the wording.
+22. **Christ's humanity and sinlessness are not matters of degree.** Never «nah genug», «rein genug». Write «wahrhaft einer von uns» and «ganz ohne Sünde».
+
+**Lessons for the English** (the review found these, and they were fixed in both languages):
+- **Grammar proves less than we like to claim.** The Greek aorist does not by itself mean "once for all"; a singular noun or a passive verb does not settle an interpretation. Say what the context shows, and let the tense or form only support it.
+- **Quote the subject the verse gives.** Romans 8:3 says God condemned *sin* in Christ's flesh, and 8:11 says *God* raises us through his Spirit. Say that first, then draw the wider doctrine.
+- **Make each argument against the other view's real claim.** Those who read "the law of sin and death" as the Torah do not call the law evil.
+- **Don't flatter our own side.** Not "most careful commentators" but "many commentators".
+- **Pastoral tests must be reliable.** "Conviction is specific, accusation vague" fails; the sure test is whether the feeling agrees with God's word and where it leads.
+- **Name the source of a saying** when it is known: "what is not assumed is not healed" is Gregory of Nazianzus.
