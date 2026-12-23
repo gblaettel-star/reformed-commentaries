@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=5211"></script>
+<script src="display.js?v=5212"></script>
 <title>Miracles of the Bible — Soli Deo Gloria</title>
 <link rel="manifest" href="manifest.json">
 <style>
@@ -114,7 +114,7 @@ footer{text-align:center;padding:1.5rem;color:#a09070;font-size:.85rem;border-to
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">
-<link rel="stylesheet" href="sanctuary-pages.css?v=5211">
+<link rel="stylesheet" href="sanctuary-pages.css?v=5212">
 <meta name="theme-color" content="#0b1524">
 </head>
 <body>
@@ -143,7 +143,7 @@ footer{text-align:center;padding:1.5rem;color:#a09070;font-size:.85rem;border-to
 <span style="font-size:.78rem">Scripture quotations are from the ESV&reg; Bible (The Holy Bible, English Standard Version&reg;), copyright &copy; 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved.</span>
 </footer>
 
-<script src="scripture-links.js?v=5211"></script>
+<script src="scripture-links.js?v=5212"></script>
 <script>
 const TERMS = [
   {"letter": "Genesis", "name": "Enoch taken by God", "anchor": "genesis-5-24", "anchorWord": "Genesis 5:24 · God · also Hebrews 11:5", "ref": "Genesis 5:24", "kind": "god", "by": "God", "book": "genesis", "ch": 5, "v1": 24, "v2": 24, "order": 5024, "body": "<p><strong>What happened.</strong> Genesis 5 is a list of lives that each end “and he died”. One breaks the pattern: “Enoch walked with God, and he was not, for God took him” (Genesis 5:24). Hebrews explains: “By faith Enoch was taken up so that he should not see death” (Hebrews 11:5). Nothing spectacular is told of his life. He walked with God for three hundred years while raising sons and daughters.</p><p><strong>What it showed.</strong> In a world under death, God showed that death will not have the last word. Enoch pleased God by faith, and God took him to himself without his dying, as he later took Elijah (2 Kings 2:11). Most believers will die. But Christ went down into death and came out again, so that for those who belong to him death has become what it was for Enoch: being taken by God to be with him (Philippians 1:23).</p>", "verses": [], "wtl": [], "wtm": "God takes to himself those who walk with him by faith, and through Christ’s victory over death every believer will be with him."},
@@ -565,8 +565,8 @@ if ('serviceWorker' in navigator) {
   });
 }
 </script>
-<script src="share.js?v=5211" data-card-selector=".term-card" data-scripture-selector=".verse-text"></script>
-<script src="search-land.js?v=5211"></script>
+<script src="share.js?v=5212" data-card-selector=".term-card" data-scripture-selector=".verse-text"></script>
+<script src="search-land.js?v=5212"></script>
 <script>
 (function(){ function go(){ var m=/^#((?:term|letter)-.+)$/.exec(location.hash); if(!m) return; var el=document.getElementById(decodeURIComponent(m[1])); if(!el) return; var off=0; document.querySelectorAll('body *').forEach(function(x){ var p=getComputedStyle(x).position; if(p!=='fixed'&&p!=='sticky') return; var r=x.getBoundingClientRect(); if(r.top<innerHeight/3&&r.bottom<innerHeight/2&&r.bottom>off) off=r.bottom; }); window.scrollTo(0, el.getBoundingClientRect().top + window.pageYOffset - off - 12); }
   window.addEventListener('load', function(){ setTimeout(go, 60); setTimeout(go, 300); }); window.addEventListener('hashchange', function(){ setTimeout(go, 0); setTimeout(go, 250); }); })();
