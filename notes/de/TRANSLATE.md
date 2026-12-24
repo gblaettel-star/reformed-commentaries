@@ -1,0 +1,161 @@
+# Translating a book into German: right the first time
+
+For every new German book from 1 Timothy on (agreed with Garry, 24 December 2026). The first fifteen books were translated quickly and then needed a content review and two language passes. Those passes corrected about 32 000 passages. This guide puts what they found into the first draft, so that no later round is needed. Read `notes/de/STYLE.md` as well: it holds Garry's own lessons, and it binds you.
+
+## Why the first drafts needed so much correction
+The German was correct, but it was still English underneath: the same sentence order, the same images, the same punctuation. Nearly all the corrections are of six kinds.
+1. **Semicolons and colon chains.** By far the commonest correction. German wants a full stop, or a real connective: «denn», «darum», «doch», «aber», «dabei», «und zwar». One semicolon in a whole note is plenty.
+2. **«Nicht X, sondern Y» without a verb**, and other fragments. Write a full sentence with a person in it.
+3. **A thing as the subject where a person acts.** Name Paulus, Jesus, Gott, der Verfasser, du, wir, man. A verse or chapter does not "say", "show" or "give": «In V. 5 sagt Paulus …».
+4. **Verbs and nouns that don't belong together in German** («Interesse erzeugen» → «Interesse wecken»; «mit einer Beschwerde durchkommen»; «Unrecht tun», not «das Ungerechte tun»).
+5. **An English image carried over word for word** (what is «darunter», «dünn», «locker», «am anderen Ende»; an «Instinkt», «Reflex», «Akt», «Kontrolle»). Ask what is meant and say that.
+6. **A vague «es», «das», «dies», «sie» or «er»** that a German reader has to work out. Repeat the noun or the name.
+
+## How to work, note by note
+1. **Understand.** Read the whole English note. Ask of each paragraph: what is he saying to the reader, and why here? Look up every Bible quotation in the Elberfelder *before* you write, because the German sentence has to be built around the German verse.
+2. **Look away from the English and say it in German**, as a gifted Swiss Reformed preacher would explain it to someone across the table. Work paragraph by paragraph, not sentence by sentence. You may reorder, split and join sentences inside a paragraph. Keep the paragraphs, their bold openings and their order.
+3. **Read only your German, aloud in your head.** At every sentence ask: would a German-speaking preacher say exactly this, in exactly these words? If you have to think about it, the answer is no: say it afresh, don't patch it. Check that every «er/sie/es/das» is unmistakable. Listen to the rhythm: a run of very short sentences is as wrong as a long chain. Use the small words that make German live (doch, ja, eben, gerade, erst, schon, auch, selbst, dabei, dagegen), but only where they carry sense.
+4. **Go back to the English, sentence by sentence.** Is every point, argument, example, qualification («probably», «some», «may») and reference there? Is nothing added, softened or sharpened? Is the strongest other view still at full strength? Freedom of form never touches the content.
+Do steps 1–4 for one note before starting the next. Take all the time you need. Nobody will repair this after you.
+
+## Avoid (what the reviewers removed almost every time)
+| Not | But |
+|---|---|
+| «; er …», «; das …», «; darum …», «; aber …» | a new sentence |
+| «Nicht, dass …», «Nicht weil …» as a sentence of its own | «Das heisst nicht, dass …», «Er tut es nicht, weil …» |
+| «Dieses Kapitel zeigt …», «Die Kapitel 1–4 …» | «In diesem Kapitel zeigt uns Paulus …» |
+| «Das griechische Wort *x* ist …», bare «(*x*) ist …» | «Das griechische Wort *x* bedeutet / bezeichnet …», «Gemeint ist …» |
+| «ist nicht ein …» | «ist kein …» |
+| «Wie sähe es aus, wenn du …?» | «Wie könntest du …?», «Was würde sich ändern, wenn du …?» |
+| «Heilmittel», «der Weg zurück ist kurz» and similar labels | say who does what: «Dagegen hilft …», «Dann kehre um» |
+| «Akt», «Instinkt», «Kontrolle», «dünn», «locker», «darunter liegt» as images | the plain German word for what is meant |
+| «eine Barmherzigkeit», «eine Gnade» (English "a mercy") | «Darin zeigt sich Gottes Barmherzigkeit» |
+| «im Voraus», «genug, dass», «an beiden Enden» | «schon vorher», «so …, dass», say it plainly |
+| «für» where German says «wegen», «um … willen», «gegenüber», «an» | the German preposition |
+
+## From the corrections (− first draft, + what it should have been)
+− Viele von uns leben mit einer Lücke dazwischen, und das ist die leiseste Selbsttäuschung im christlichen Leben.
++ Bei vielen von uns klafft zwischen beidem eine Lücke. Das ist die unauffälligste Selbsttäuschung im christlichen Leben.
+
+− Das tat er, indem er die Sünde ihr Schlimmstes an ihm tun liess und dann auferstand, ohne dass sie ihn halten konnte.
++ Das tat er, indem er die Sünde mit aller Macht über sich herfallen liess und dann auferstand, ohne dass sie ihn festhalten konnte.
+
+− Und er wird nach dem Namen gerichtet werden, den abzuwägen er sich nicht die Mühe machte.
++ Und er wird nach dem Namen gerichtet werden, den er nicht einmal der Prüfung wert fand.
+
+− Achte auf den Wunsch, als gerecht zu gelten, während du das Ungerechte tust.
++ Achte auf den Wunsch, als gerecht zu gelten, während du Unrecht tust.
+
+− In Wahrheit heben seine Ankläger etwas auf, nämlich die Gnade.
++ Wenn hier jemand etwas aufhebt, dann sind es seine Ankläger, und was sie aufheben, ist die Gnade.
+
+− Er sagte, was wahr war, im Tempel, vor dem Hohen Rat und vor Pilatus, im Wissen, dass es ihn das Leben kosten würde.
++ Im Tempel, vor dem Hohen Rat und vor Pilatus sagte er die Wahrheit, obwohl er wusste, dass es ihn das Leben kosten würde.
+
+− Meist kommt es von jemandem, der in einer ruhigen Stunde beschlossen hat, was er in einer hitzigen tun wird.
++ Meist zeigt es jemand, der in einer ruhigen Stunde beschlossen hat, was er in einer hitzigen tun wird.
+
+− Wachsam sein heisst wach beten: aufmerksam für alles, wofür gebetet werden muss, in Erwartung von Gottes Antwort, auf der Hut vor der Versuchung.
++ Wachsam sein heisst wach beten. Wer so betet, achtet auf alles, wofür gebetet werden muss, erwartet Gottes Antwort und ist auf der Hut vor der Versuchung.
+
+− Sie hatten die Umrisse erfasst, aber fast nichts von dem, was es kosten würde.
++ Sie hatten die Umrisse erfasst, ahnten aber kaum, was ihr Ja sie kosten würde.
+
+− Das Reich wird als gute Nachricht verkündigt, und hinein kommen Menschen, die mit leeren Händen hineindrängen.
++ Das Reich wird als gute Nachricht verkündigt, und wer hineinkommt, drängt mit leeren Händen hinein.
+
+− Er bestätigt den Tod und macht die Auferstehung unverkennbar: Ein bekannter Leib lag in einem bekannten Grab, das versiegelt und bewacht war und dann leer aufgefunden wurde.
++ Er bestätigt den Tod und macht die Auferstehung unverkennbar. Man wusste, wessen Leib es war und in welchem Grab er lag. Das Grab war versiegelt und bewacht und wurde dann leer aufgefunden.
+
+− Was einen Christen aufrecht hält, ist das Bibellesen in unauffälligen Wochen.
++ Was einen Christen aufrecht hält, ist das Bibellesen in ganz gewöhnlichen Wochen.
+
+− Der Friede, den Jesus anbot, war wirklicher Friede, denn er selbst würde ihn verwirklichen.
++ Der Friede, den Jesus anbot, war wirklicher Friede, denn er selbst würde diesen Frieden schaffen.
+
+− Jetzt in die Knechtschaft zurückzukehren, unter welches System auch immer, ergibt deshalb keinen Sinn.
++ Darum wäre es widersinnig, jetzt in die Knechtschaft zurückzukehren, ganz gleich unter welches System.
+
+− Trennte er sich von ihnen. Aber nicht von Ephesus.
++ Trennte er sich von ihnen. Von Ephesus aber trennte er sich nicht.
+
+− Paulus kämpft hart für Gemeinden, die er nie gesehen hat.
++ Paulus setzt sich mit ganzer Kraft für Gemeinden ein, die er nie gesehen hat.
+
+− Wer in deinem Leben muss es hören, und wie sähe es aus, diese Botschaft als Gesandter zu überbringen?
++ Wer in deinem Umfeld muss es hören, und wie könntest du ihm diese Botschaft als Gesandter überbringen?
+
+− Unsere Version. / Der kurze Stich. / Paulus drängte ihn zurück.
++ Wie wir es sagen. / (name the thing) / Paulus drängte ihn zur Rückkehr.
+
+## Bible quotations: Elberfelder 1905, word for word
+- Every Bible quotation is taken **word for word from the Elberfelder Bible (1905), Swiss spelling**, never translated from the ESV. Look each one up: `python3 notes/tools/de_verse.py "Hebräer 1,3" "Psalm 110,1" "1. Mose 15,6"` (also `hebrews:1:3`).
+- Put the quotation in «…» followed by its reference in brackets: «Setze dich zu meiner Rechten» (Psalm 110,1). For verses of the chapter being explained: (V. 3). You may quote part of a verse, and use … for a gap, but the words inside «…» must be exactly the Elberfelder's. If the Elberfelder's wording does not fit your sentence, rebuild the sentence around it, or paraphrase without quotation marks.
+- The Elberfelder 1905 has «Jehova» for the LORD (YHWH) in the Old Testament. Keep it inside quotations exactly as printed. In your own prose, write «der HERR» for the LORD (YHWH), as German Bibles commonly do.
+- Where the English discusses the **ESV's** wording (e.g. "The ESV has 'messengers'"), check what the Elberfelder actually says and say that instead («Die Elberfelder hat …»), keeping the point accurate. If the point is about the underlying Hebrew or Greek, keep it about the Hebrew or Greek. Never claim the Elberfelder says something without looking it up. If the point only works for the ESV, you may say «Die englische Standardübersetzung ESV hat …».
+- References: German book names and chapter,verse with a **comma**: Hebräer 1,3; Hebräer 1,1–4; several verses Hebräer 2,9.14; several chapters Römer 8,28; 12,1. In running prose use the full names; in `parallels.ref` use the short forms. Names (full / short): 1. Mose/1Mo, 2. Mose/2Mo, 3. Mose/3Mo, 4. Mose/4Mo, 5. Mose/5Mo, Josua/Jos, Richter/Ri, Ruth/Rt, 1. Samuel/1Sam, 2. Samuel/2Sam, 1. Könige/1Kön, 2. Könige/2Kön, 1. Chronika/1Chr, 2. Chronika/2Chr, Esra/Esr, Nehemia/Neh, Esther/Est, Hiob/Hi, Psalm/Ps, Sprüche/Spr, Prediger/Pred, Hohelied/Hld, Jesaja/Jes, Jeremia/Jer, Klagelieder/Klgl, Hesekiel/Hes, Daniel/Dan, Hosea/Hos, Joel, Amos/Am, Obadja/Obd, Jona, Micha/Mi, Nahum/Nah, Habakuk/Hab, Zephanja/Zeph, Haggai/Hag, Sacharja/Sach, Maleachi/Mal, Matthäus/Mt, Markus/Mk, Lukas/Lk, Johannes/Joh, Apostelgeschichte/Apg, Römer/Röm, 1. Korinther/1Kor, 2. Korinther/2Kor, Galater/Gal, Epheser/Eph, Philipper/Phil, Kolosser/Kol, 1. Thessalonicher/1Thess, 2. Thessalonicher/2Thess, 1. Timotheus/1Tim, 2. Timotheus/2Tim, Titus/Tit, Philemon/Phlm, Hebräer/Hebr, Jakobus/Jak, 1. Petrus/1Petr, 2. Petrus/2Petr, 1. Johannes/1Joh, 2. Johannes/2Joh, 3. Johannes/3Joh, Judas/Jud, Offenbarung/Offb.
+- "v. 3" → «V. 3»; "vv. 3–5" → «V. 3–5». "see the note on 2:14" → «siehe die Anmerkung zu 2,14».
+- `verseByVerse[].ref`: "v. 1" → "V. 1"; "vv. 1–4 — God Has Spoken by His Son" → "V. 1–4 — Gott hat im Sohn geredet". `keyVerse.ref`: "Hebrews 1:1–2" → "Hebräer 1,1–2". `parallels[].ref`: "Heb 2:3" → "Hebr 2,3"; `parallels[].desc` is a short phrase from the verse: give the Elberfelder's words for it (looked up). Leave `parallels[].type` unchanged (English code word).
+
+- **The bold words that open a paragraph and repeat the verse** use the Elberfelder's words for that verse, and the paragraph then explains *those* words. Where the Elberfelder and the ESV differ in sense or rest on a different Greek text, explain the difference in a sentence, so that the reader who has just read the verse above is not lost. A point that only corrects an ESV wording the Elberfelder does not have can be turned to fit («Die Elberfelder übersetzt hier genau: …»); never lose the point itself.
+- «Weib», «Hurer», «Versammlung» and other old words belong inside quotations only. In your own sentences write Frau, wer in sexueller Unmoral lebt, Gemeinde.
+
+## Greek and Hebrew
+- **Never remove a Greek or Hebrew word or its explanation.** Keep every transliteration exactly as written (with its diacritics, in `<em>`). Translate the gloss into German following the standard lexicons (Bauer-Aland for Greek), never reading a meaning off a word's parts.
+
+## Spelling and typography (Swiss)
+- Swiss spelling: **never ß, always ss** (gross, Füsse, dass, Strasse). Otherwise standard German spelling (reformed 2006 rules).
+- Quotation marks: Swiss guillemets **«…»**, and **‹…›** inside a quotation. Never “ ” „ or straight quotes. Apostrophe ’ only where German needs one.
+- En dash in ranges (1,1–4; 30–33 n. Chr.). AD/BC → n. Chr./v. Chr.
+- Numbers: German style (10 000 or 10’000 for large numbers is fine; decimal comma).
+
+## Fixed wording (use these exactly)
+- Box labels at the start of a paragraph, inside `<strong>`: "Where Christians differ" → **Wo Christen verschiedener Meinung sind** (keep whatever follows the label, translated: `<strong>Wo Christen verschiedener Meinung sind: …</strong>`). "This commentary’s view" → **Die Sicht dieses Kommentars**. "Textual note" → **Anmerkung zum Text**. "Uncertain wording" → **Unsicherer Wortlaut**. "Then:" → **Damals:**; "Now:" → **Heute:**.
+- Timothy Keller: "Timothy Keller often pointed out that…" → «Wie Timothy Keller oft betonte, …» or «Timothy Keller wies oft darauf hin, dass …».
+- Confessions: the 1689 Confession → «das Baptistische Glaubensbekenntnis von 1689» (later «das Bekenntnis von 1689»); Westminster Confession → «das Westminster-Bekenntnis»; Heidelberg Catechism → «der Heidelberger Katechismus». Church fathers and Reformers by their usual German names (Augustinus, Calvin, Luther, Chrysostomus, Origenes).
+- Book titles stay in their original language.
+- More terms: covenant Bund; new covenant der neue Bund; high priest Hoherpriester (der Hohepriester, des Hohenpriesters); priesthood Priestertum; sacrifice Opfer; atonement Sühne; propitiation Sühnung; mercy seat Sühnedeckel; tabernacle Stiftshütte (or Zelt der Begegnung where the text says tent); sanctuary Heiligtum; Most Holy Place das Allerheiligste; the veil/curtain der Vorhang; Day of Atonement der Versöhnungstag; grace Gnade; faith Glaube; faithfulness Treue; justification Rechtfertigung; sanctification Heiligung; perseverance of the saints die Beharrlichkeit der Heiligen; assurance Heilsgewissheit; apostasy Abfall (vom Glauben); falling away abfallen; rest Ruhe; Sabbath rest Sabbatruhe; promise Verheissung; inheritance Erbe; the Law das Gesetz; Scripture die Schrift; Septuagint Septuaginta; elders Älteste; congregation/church Gemeinde (local), Kirche (historic/institutional); the Lord's Supper das Abendmahl; baptism Taufe; believer's baptism Gläubigentaufe; Reformed reformiert; Old/New Testament Altes/Neues Testament.
+- Addressing the reader: where the English speaks to the reader as "you", use **du** (warm, as in a good German devotional commentary); use «wir» where the English says "we".
+- Counselling advice stays as it is (pastor or biblical counsellor first, then a doctor). Abuse: report it to the police.
+
+
+## Misreadings the second reader caught (1 Timothy 1)
+Read each sentence for what a German could *also* understand by it.
+- «abtreiben» for drifting (from the faith) means having an abortion: «vom Kurs abkommen», «sich entfernen».
+- «sein Volk», «ihr Altar», «dort», «beide», «dem anderen»: a pronoun that can point to the wrong person or thing. Name it.
+- «immer mehr Mühe», «wer immer weitersegelt»: «immer» slides into "more and more" or "whoever". Write «jedes Mal mehr», «wer einfach weitersegelt».
+- «keine Art», «eine bestimmte Art von Mensch» (English "kind of"): «keine der Gruppen», «Menschen, die …».
+- «Er war alles, was …» (English "he was all that"): «Er war in allem so, wie …».
+- «einem Satz sein ganzes Gewicht anvertrauen»: one leans on it, «sich mit seinem ganzen Gewicht darauf stützen».
+- «die Antwort auf Vers 5», where the verse asks nothing; «eine Antwort ist, sich zu erinnern»: say what helps, or what the verse names.
+- Verse numbers: «Vers 5», «in den Versen 9–10» in running prose, «V. 5» in brackets.
+- A comma belongs before a long infinitive that is the subject: «Bewahrt zu werden, ist ebenso Gnade.»
+
+## The Pastoral Letters: words to keep the same
+| English | German |
+|---|---|
+| overseer / elder / pastor | Aufseher / Ältester / Pastor (the note explains that they are one office) |
+| deacon | Diakon (Elberfelder: «Diener») |
+| godliness (*eusebeia*) | Gottesfurcht in our own sentences; «Gottseligkeit» only in quotations, explained once in each chapter where it matters |
+| sound doctrine / sound words | gesunde Lehre / gesunde Worte |
+| false teachers / false teaching | Irrlehrer / Irrlehre |
+| the good deposit | das anvertraute Gut |
+| household of God | Haus Gottes (the building or the family), Gottes Hausgemeinschaft where the family is meant |
+| the trustworthy sayings | «Das Wort ist gewiss»; as a name «die Sätze, die Paulus mit «Das Wort ist gewiss» einleitet». Never «ein gewisses Wort», which means "some word or other" |
+| conscience; good, seared | Gewissen; gutes, gebrandmarktes |
+| self-control (*sōphrosynē*) | Besonnenheit (Elberfelder: «Sittsamkeit») |
+| above reproach | untadelig |
+| laying on of hands | Handauflegung |
+| contentment | Genügsamkeit |
+| mediator, ransom | Mittler, Lösegeld |
+| genealogies, myths | Geschlechtsregister, Fabeln (Mythen) |
+| the assembly, gathered worship | die versammelte Gemeinde, der Gottesdienst |
+| complementarian / egalitarian | komplementär / egalitär, explained the first time in a chapter |
+| the foremost of sinners | der erste (der grösste) der Sünder |
+
+## Checks, in this order
+1. `python3 -B notes/tools/de_check.py BOOK N FILE`: must end with 0 problems.
+2. `python3 -B notes/tools/de_style.py FILE`: lists long sentences, semicolons, fragments and the words above. Look at every one and rewrite unless it is really good German.
+3. **The German reader.** A second person, who has not seen the English, reads the chapter as a demanding German reader and rewrites whatever stops them. Then every changed sentence is compared with the English.
+4. **The last read.** A third person compares the finished chapter with the English sentence by sentence, checks grammar, references and terms, and reads the whole chapter through once more.
+Only then is it published.
