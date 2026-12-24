@@ -2,7 +2,7 @@
  "1corinthians": {
   "0": {
    "fields": {
-    "overview": "5a6839a0e4e7",
+    "overview": "e7997f6c0dc1",
     "ref": "954624537485",
     "title": "1400ca1a170c"
    },
@@ -813,7 +813,7 @@
  "1thessalonians": {
   "0": {
    "fields": {
-    "overview": "9fdad0595b64",
+    "overview": "18d359c8ed5a",
     "ref": "954624537485",
     "title": "893c755974e8"
    },
@@ -906,7 +906,7 @@
     "38f6591bb2f8",
     "f1222065427a",
     "03f910e673ed",
-    "985019e5235a",
+    "45c2571f2a20",
     "ccaa74735d42",
     "e4f3c6cf69e2",
     "897fd92ee7fe"
@@ -1101,7 +1101,7 @@
  "2corinthians": {
   "0": {
    "fields": {
-    "overview": "0c895f127e15",
+    "overview": "43dd2811416b",
     "ref": "954624537485",
     "title": "bdb84063bbff"
    },
@@ -1561,7 +1561,7 @@
  "2thessalonians": {
   "0": {
    "fields": {
-    "overview": "ff648d6734a7",
+    "overview": "67d6d405f31b",
     "ref": "954624537485",
     "title": "5d4255574bad"
    },
@@ -2775,7 +2775,7 @@
  "colossians": {
   "0": {
    "fields": {
-    "overview": "fabe729e7f94",
+    "overview": "256303f9d145",
     "ref": "954624537485",
     "title": "c38cefb032d3"
    },
@@ -3355,7 +3355,7 @@
   },
   "1": {
    "fields": {
-    "keyVerse": "3a1091e7c0f3",
+    "keyVerse": "454e850935a7",
     "overview": "43479a40cedd",
     "ref": "933a91057bc2",
     "reflection": "54136e49e859",
@@ -3364,14 +3364,14 @@
    "vbv": [
     "93bfdd902381",
     "09f07139930c",
-    "f912e9e6bbfb",
-    "74c1eb0249fa",
-    "83f0591c4ba7",
-    "f0e44b99e38f",
-    "7636f1f3e1a8",
-    "6d51a12046c6",
-    "9244f026720c",
-    "f1f1af9f7655"
+    "f9ca74c55cca",
+    "5ba678877b11",
+    "069509bbadbd",
+    "717b36526398",
+    "c785681dd6ca",
+    "4cadb4b42926",
+    "fe9c4cc5a0ba",
+    "5c67aa3b8d51"
    ]
   },
   "10": {
@@ -4585,7 +4585,7 @@
  "luke": {
   "0": {
    "fields": {
-    "overview": "7278517788ba",
+    "overview": "242b884c5ad0",
     "ref": "954624537485",
     "title": "763777aa83f5"
    },
@@ -5086,7 +5086,7 @@
     "ad1d82bccd8f",
     "58ed17acdea3",
     "a0ca0a7c09de",
-    "5c1ad795289e",
+    "32ae0ccd8c50",
     "d00b6bb12ea4",
     "f8ac0f72e9b3"
    ]
@@ -5690,7 +5690,7 @@
     "0c7331fd5df2",
     "ce3ccb3f6fab",
     "a2d1d9887ae1",
-    "1fd7441acd88",
+    "d637467d3788",
     "52612c1adc64",
     "7a590501d5ff",
     "72d44e920d82"
@@ -6106,7 +6106,7 @@
  "matthew": {
   "0": {
    "fields": {
-    "overview": "2f4e00b76197",
+    "overview": "63e9a72c3139",
     "ref": "954624537485",
     "title": "499aba264277"
    },
@@ -6616,7 +6616,7 @@
     "aa7a8ff3cda3",
     "d9e6b5088067",
     "ead0ad134d2e",
-    "eb0657d5edf9",
+    "d1d1c79fce96",
     "314c5192fdef"
    ]
   },
@@ -7142,7 +7142,7 @@
  "philippians": {
   "0": {
    "fields": {
-    "overview": "70348864248a",
+    "overview": "00d7672e3f58",
     "ref": "954624537485",
     "title": "131ef6514252"
    },
