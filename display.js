@@ -26,32 +26,100 @@
       a.title = 'Back to ' + from;
       a.setAttribute('aria-label', 'Back to ' + from);
     }
-    if (a) addRefNav(from);
+    if (a) {
+      var h1 = document.querySelector('header h1');
+      try { sessionStorage.setItem('ref-title', (h1 ? h1.textContent : document.title).trim()); } catch (e) {}
+      addRefNav(from);
+    }
   });
 
-  // Two small buttons that stay in the bottom corner of every reference page,
-  // however far down the reader has scrolled or jumped: Back goes one step back
-  // (to the previous entry or page, and so on back to the chapter), Home goes to
-  // the home screen.
+  // The bar at the foot of every page (its buttons on the home and reading pages are in index.html).
+  var bs = document.createElement('style');
+  bs.id = 'bar-css';
+  bs.textContent = [
+    ':root{--bar:calc(7rem + env(safe-area-inset-bottom,0px))}',
+    '#bar{position:fixed;left:0;right:0;bottom:0;z-index:100;background:var(--ink-2);border-top:1px solid var(--hair-soft);padding:.25rem calc(.5rem + env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) calc(.5rem + env(safe-area-inset-left,0px));transition:transform .22s;font-family:system-ui,-apple-system,sans-serif}',
+    '#bar.away{transform:translateY(100%)}',
+    '.bar-row{display:flex;max-width:34rem;margin:0 auto}',
+    '#bar button{background:none;border:0;border-radius:12px;color:var(--parch);font-family:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}',
+    '#bar-pas{height:3.1rem;gap:.4rem}',
+    '#pg-prev,#pg-next{flex:1 0 auto;min-width:0;padding:0 .2rem;font-size:1rem;white-space:nowrap;overflow:hidden}',
+    '#bar #pg-prev,#bar #pg-next{color:var(--muted)}',
+    '#pg-prev:disabled,#pg-next:disabled{visibility:hidden}',
+    'body:not(.reading) #pg-prev,body:not(.reading) #pg-next{display:none}',
+    '#bar #ch-wrap{flex:3 1 0}',
+    '#bar #lang-btn{flex:none;width:2.9rem;border:1px solid var(--hair);color:var(--gold);font-size:1rem;font-weight:600}',
+    '#bar #ch-btn{background:var(--ink-3);border:1px solid var(--hair-soft);font-size:1.12rem;font-weight:600;letter-spacing:0;padding:0 .5rem}',
+    '#bar #ch-btn.tight{font-size:.98rem}',
+    '#bar-nav{height:3.6rem}',
+    '#bar-nav button{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.25rem;font-size:.81rem;line-height:1.2;white-space:nowrap}',
+    '#bar-nav svg{width:1.45rem;height:1.45rem;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}',
+    '@media(max-width:350px){#pg-prev,#pg-next{font-size:.86rem;padding:0}#bar-nav button{font-size:.75rem}}',
+    '@media(prefers-reduced-motion:reduce){#bar{transition:none!important}}',
+    '@media print{#bar{display:none}}',
+    '@media(orientation:landscape) and (max-height:480px){:root{--bar:calc(3.5rem + env(safe-area-inset-bottom,0px))}#bar{display:flex;gap:1rem}.bar-row{margin:0;flex:1;max-width:none}#bar-nav{height:3.1rem}#bar-nav svg{display:none}}'
+  ].join('\n');
+  document.head.appendChild(bs);
+
+  // On a reference page (the dictionary, the timeline and so on): Back goes one step back, to the
+  // previous entry or page and so on back to the chapter; the rest open in index.html.
   function addRefNav(from) {
     var st = document.createElement('style');
-    st.textContent = '#refnav{position:fixed;left:calc(.6rem + env(safe-area-inset-left,0px));bottom:calc(.7rem + env(safe-area-inset-bottom,0px));z-index:120;display:flex;gap:.4rem}'
-      + '#refnav a{background:var(--ink-2,#13243a);color:var(--gold,#c9a84c);border:1px solid var(--hair,rgba(200,169,90,.3));border-radius:999px;padding:.32rem .7rem;font-family:var(--display,Georgia,serif);font-style:italic;font-size:.82rem;line-height:1.2;text-decoration:none;box-shadow:0 3px 10px rgba(0,0,0,.25);opacity:.88;-webkit-tap-highlight-color:transparent}'
-      + '@media print{#refnav{display:none}}';
+    st.textContent = 'body{padding:0 env(safe-area-inset-right,0px) var(--bar) env(safe-area-inset-left,0px)}'
+      + '#bar button.bar-go{flex:2.9 1 0;background:var(--ink-3,#33435a);border:1px solid var(--hair-soft);font-size:1.12rem;font-weight:600}'
+      + '#bar button.bar-back{flex:1 1 0;font-size:1.05rem;color:var(--muted)}'
+      + '#bar-note{position:fixed;left:1rem;right:1rem;bottom:calc(var(--bar) + 1rem);max-width:26rem;margin:0 auto;z-index:130;background:var(--parch);color:var(--ink);border-radius:12px;padding:.8rem 1rem;font:1rem/1.4 system-ui,sans-serif;opacity:0;pointer-events:none;transition:opacity .2s}#bar-note.on{opacity:1}'
+      + 'body #sx-back{bottom:calc(var(--bar) + .8rem)}body .refbm-toast,body .update-banner{bottom:calc(var(--bar) + 1rem)}';
     document.head.appendChild(st);
-    var nav = document.createElement('nav');
-    nav.id = 'refnav'; nav.setAttribute('aria-label', 'Back and home');
-    var back = document.createElement('a'), home = document.createElement('a');
-    back.href = 'index.html'; back.textContent = '\u2039 Back'; back.setAttribute('aria-label', 'Back');
-    home.href = 'index.html?home'; home.textContent = '\u2302 Home'; home.setAttribute('aria-label', 'Home');
-    back.addEventListener('click', function (e) {
-      var same = false;
+    var bar = document.createElement('div');
+    bar.id = 'bar'; bar.setAttribute('role', 'navigation'); bar.setAttribute('aria-label', 'Main');
+    var ic = function (d) { return '<svg viewBox="0 0 24 24" aria-hidden="true">' + d + '</svg>'; };
+    bar.innerHTML = '<div class="bar-row" id="bar-pas"><button class="bar-back" data-go="back">\u2039 Back</button>'
+      + '<button class="bar-go" data-go="?open=passage"></button><button id="lang-btn" data-go="lang"></button></div><div class="bar-row" id="bar-nav">'
+      + '<button data-go="?home">' + ic('<path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/>') + '<span data-en="Home" data-de="Start"></span></button>'
+      + '<button data-go="?open=studies">' + ic('<path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2zm0 0v14"/>') + '<span data-en="Studies" data-de="Studien"></span></button>'
+      + '<button data-go="?open=search">' + ic('<circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/>') + '<span data-en="Search" data-de="Suche"></span></button>'
+      + '<button data-go="?open=more">' + ic('<path d="M4 7h16M4 12h16M4 17h16"/>') + '<span data-en="More" data-de="Mehr"></span></button></div>';
+    // The language chosen here is the one chapters open in; these pages themselves are in English.
+    var lang = load('lang') === 'de' ? 'de' : 'en', note = null, noteT;
+    var words = function () {
+      var de = lang === 'de', b = bar.querySelector('#lang-btn');
+      bar.querySelector('.bar-go').textContent = de ? 'Bibelstelle w\u00e4hlen' : 'Go to a passage';
+      bar.querySelector('.bar-back').textContent = de ? '\u2039 Zur\u00fcck' : '\u2039 Back';
+      bar.querySelectorAll('[data-de]').forEach(function (s) { s.textContent = s.getAttribute(de ? 'data-de' : 'data-en'); });
+      b.textContent = de ? 'EN' : 'DE'; b.setAttribute('lang', de ? 'en' : 'de'); b.setAttribute('aria-label', de ? 'Read in English' : 'Auf Deutsch lesen');
+    };
+    var tell = function (s) {
+      if (!note) { note = document.createElement('div'); note.id = 'bar-note'; note.setAttribute('role', 'status'); document.body.appendChild(note); }
+      note.textContent = s; note.className = 'on'; clearTimeout(noteT); noteT = setTimeout(function () { note.className = ''; }, 4500);
+    };
+    words();
+    window.addEventListener('pageshow', function () { lang = load('lang') === 'de' ? 'de' : 'en'; words(); });
+    bar.addEventListener('click', function (e) {
+      var b = e.target.closest('button'), go = b && b.getAttribute('data-go'), same = false;
+      if (!go) return;
+      try { sessionStorage.setItem('ref-title', (document.querySelector('header h1') || document.querySelector('title')).textContent.trim()); } catch (x) {}
+      if (go === 'lang') {
+        lang = lang === 'de' ? 'en' : 'de'; save('lang', lang); words();
+        tell(lang === 'de' ? 'Diese Seite gibt es noch nicht auf Deutsch. Kapitel \u00f6ffnen sich auf Deutsch, wo es sie gibt.' : 'Chapters will open in English.');
+        return;
+      }
+      if (go !== 'back') { location.href = 'index.html' + go; return; }
       try { same = !!document.referrer && new URL(document.referrer).origin === location.origin; } catch (x) {}
-      if ((same || location.hash) && history.length > 1) { e.preventDefault(); history.back(); }
-      else if (!from || from === 'home') back.href = 'index.html?home';
+      if ((same || location.hash) && history.length > 1) history.back();
+      else location.href = !from || from === 'home' ? 'index.html?home' : 'index.html';
     });
-    nav.appendChild(back); nav.appendChild(home);
-    document.body.appendChild(nav);
+    document.body.appendChild(bar);
+    // It slides away while the reader reads down, and comes back on scrolling up a little.
+    var y0 = window.scrollY, run = 0, hand = false;
+    ['touchstart', 'wheel', 'keydown', 'pointerdown'].forEach(function (n) { window.addEventListener(n, function () { hand = true; }, { passive: true, capture: true }); });
+    window.addEventListener('scroll', function () {
+      var y = Math.max(0, window.scrollY), d = y - y0; y0 = y;
+      var end = y < 40 || y + innerHeight > root.scrollHeight - 60, jump = Math.abs(d) > innerHeight;
+      if (end || jump) { bar.classList.remove('away'); run = 0; if (jump) hand = false; return; }
+      run = d * run >= 0 ? run + d : d;
+      if (run > 50 && hand) bar.classList.add('away'); else if (run < -25) bar.classList.remove('away');
+    }, { passive: true });
   }
   var THEMES = { slate: '#1d2937', night: '#0b1524', light: '#fbf7ef', sepia: '#ecdcbc', contrast: '#000000' };
   var FONT_URL = 'https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap';
@@ -125,7 +193,7 @@
       + '{background-color:' + panel + '!important}'
       + h + ' body header{border-bottom:1px solid ' + line + '!important}'
       // The verse you are on, in the verse and chapter pickers, is filled in.
-      + h + ' body :is(#vjump-sheet,#pk-sheet) :is(.vjump-num.current,.pk-n.cur){background-color:' + accent + '!important;color:' + bg + '!important;border-color:' + accent + '!important;font-weight:700!important}'
+      + h + ' body :is(#vjump-sheet,#pk-sheet) :is(.vjump-num.current,.pk-n.cur,.pk-t.cur){background-color:' + accent + '!important;color:' + bg + '!important;border-color:' + accent + '!important;font-weight:700!important}'
       + h + ' body #bar{border-top:1px solid ' + line + '!important}'
       + h + ' body #bar,' + h + ' body #bar *{background-color:' + panel + '!important}'
       + h + ' body :is(#ch-btn,.pk-chip,.pk-n){border-color:' + line + '!important}'

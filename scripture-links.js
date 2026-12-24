@@ -26,8 +26,8 @@
   // italic words, and links, are never split.
   st.textContent += 'main p,main li,main dd{-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:7 3 3;-webkit-hyphenate-limit-before:3;-webkit-hyphenate-limit-after:3;-webkit-hyphenate-limit-lines:2}'
     + 'main p *,main li *,main dd *{-webkit-hyphens:manual;hyphens:manual}';
-  st.textContent += '#refnav a,.home-link,.vjump-close,.gl-close{position:relative}'
-    + '#refnav a::after,.home-link::after,.vjump-close::after,.gl-close::after{content:"";position:absolute;inset:-8px}'
+  st.textContent += '.home-link,.vjump-close,.gl-close{position:relative}'
+    + '.home-link::after,.vjump-close::after,.gl-close::after{content:"";position:absolute;inset:-8px}'
     + '.filter-btn,.theme-btn,.month-chip{zoom:min(var(--ts,1),1.5);min-height:1.9rem}'
     + '.index-toggle,.term-index-toggle{min-height:44px}'
     + '.copy-btn::after,.refbm-btn::after{content:"";position:absolute;inset:-9px}'

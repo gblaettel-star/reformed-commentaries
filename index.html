@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<script src="display.js?v=5630"></script>
+<script src="display.js?v=5631"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#1d2937">
 <link rel="manifest" href="manifest.json">
@@ -244,8 +244,6 @@ summary .copy-btn{right:.55rem;top:50%;transform:translateY(-50%)}
 /* ── Text size panel ── */
 #ts-btn{background:rgba(255,255,255,.025);border:1px solid rgba(201,168,76,.3);color:#c9a84c;border-radius:8px;cursor:pointer;flex-shrink:0;min-height:2.75rem;min-width:2.75rem;padding:0 .45rem;font-family:'Georgia',serif;font-size:1rem;touch-action:manipulation}
 #ts-btn small{font-size:.72em}
-#lang-btn{font-size:.8rem!important;font-weight:500!important;letter-spacing:.08em;flex-shrink:0}
-#lang-btn[hidden]{display:none}
 #ts-btn:hover{border-color:rgba(201,168,76,.65)}
 #ts-backdrop{position:fixed;inset:0;background:rgba(5,14,24,.35);z-index:110;opacity:0;pointer-events:none;transition:opacity .2s}
 #ts-backdrop.open{opacity:1;pointer-events:auto}
@@ -673,28 +671,11 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
 .rel-row:active{opacity:.7}.rel-t{display:block;color:var(--parch,#e8dcc8);font-size:1.05rem}.rel-s{display:block;color:var(--muted,#8e9db0);font-style:italic;font-size:.9rem;margin-top:.1rem}
 
 /* ── One-handed navigation (Dec 2026): a bar at the foot of the screen, big passage picker ── */
-:root{--bar:calc(7rem + env(safe-area-inset-bottom,0px))}
 body{padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) var(--bar) env(safe-area-inset-left,0px)}
 body.reading header{display:none}
-#bar{position:fixed;left:0;right:0;bottom:0;z-index:100;background:var(--ink-2);border-top:1px solid var(--hair-soft);padding:.25rem calc(.5rem + env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) calc(.5rem + env(safe-area-inset-left,0px));transition:transform .22s;font-family:system-ui,-apple-system,sans-serif}
-#bar.away{transform:translateY(100%)}
-.bar-row{display:flex;max-width:34rem;margin:0 auto}
-#bar button{background:none;border:0;border-radius:12px;color:var(--parch);font-family:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-#bar-pas{height:3.1rem;gap:.4rem}
-#pg-prev,#pg-next{flex:1 1 0;min-width:0;font-size:1rem;white-space:nowrap;overflow:hidden}
-#bar #pg-prev,#bar #pg-next{color:var(--muted)}
-#pg-prev:disabled,#pg-next:disabled{visibility:hidden}
-body:not(.reading) #pg-prev,body:not(.reading) #pg-next{display:none}
-#ch-wrap{flex:1.9 1 0}
-#bar #ch-btn{background:var(--ink-3);border:1px solid var(--hair-soft);font-size:1.12rem;font-weight:600;letter-spacing:0;padding:0 .5rem}
-#bar #ch-btn.tight{font-size:.98rem}
-#bar-nav{height:3.6rem}
-#bar-nav button{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.25rem;font-size:.81rem;line-height:1.2;white-space:nowrap}
-#bar-nav svg{width:1.45rem;height:1.45rem;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-#lang-btn{display:block;margin:1rem auto -.6rem;background:none;border:1px solid var(--hair);border-radius:999px;color:var(--gold);font-family:var(--text);font-size:1rem!important;letter-spacing:0!important;min-height:2.75rem;padding:.3rem 1.2rem;cursor:pointer;touch-action:manipulation}
-#lang-btn[hidden]{display:none}
-#back-chip{top:auto;bottom:calc(var(--bar) + .8rem);max-width:calc(100% - 2rem);background:var(--ink-3)}
-#bm-toast{bottom:calc(var(--bar) + 1rem)}
+#back-chip.away{transform:translate(-50%,calc(var(--bar) + 5rem))}
+#back-chip{transition:transform .22s;font-family:system-ui,-apple-system,sans-serif;font-style:normal;font-size:1rem;min-height:2.9rem;top:auto;bottom:calc(var(--bar) + .8rem);max-width:calc(100% - 2rem);background:var(--ink-3)}
+#bm-toast{bottom:calc(var(--bar) + 1rem);z-index:104}
 #mo-backdrop{position:fixed;inset:0;background:rgba(4,9,16,.55);z-index:110;opacity:0;pointer-events:none;transition:opacity .2s}
 #mo-backdrop.open{opacity:1;pointer-events:auto}
 #pk-sheet,#mo-sheet{position:fixed;left:0;right:0;bottom:0;z-index:120;max-width:40rem;margin:0 auto;display:flex;flex-direction:column;max-height:88vh;max-height:88dvh;overflow:hidden;padding:0;background:var(--ink);border-top:1px solid var(--hair-soft);border-radius:20px 20px 0 0;transform:translateY(102%);visibility:hidden;transition:transform .24s ease,visibility 0s .24s;font-family:system-ui,-apple-system,sans-serif}
@@ -705,9 +686,14 @@ body:not(.reading) #pg-prev,body:not(.reading) #pg-next{display:none}
 #pk-title{flex:none;font-family:inherit;font-size:1.2rem;font-weight:700;letter-spacing:0;text-transform:none;text-align:left;color:var(--parch);margin:0;padding:0 1.2rem .6rem}
 #pk-title[hidden]{display:none}
 #pk-body{flex:1 1 auto;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:0 .75rem .8rem;zoom:clamp(1,calc(var(--ts,1.2) / 1.2),1.5)}
-#pk-body .pk-b{display:block;width:100%;text-align:left;background:none;border:0;border-radius:12px;font-family:inherit;font-size:1.35rem;font-weight:600;color:var(--parch);min-height:3.4rem;padding:.3rem .7rem;white-space:normal;cursor:pointer;touch-action:manipulation}
+#pk-body .pk-b{display:block;width:100%;text-align:left;background:none;border:0;border-radius:12px;font-family:inherit;font-size:1.2rem;font-weight:600;color:var(--parch);min-height:3.2rem;padding:.3rem .6rem;white-space:normal;cursor:pointer;touch-action:manipulation}
+#pk-body .pk-books{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));grid-auto-flow:row dense;gap:.1rem .4rem}
+#pk-body[lang=de] .pk-b{font-size:1.1rem}
+#pk-body .pk-b small{font-size:.75rem;font-weight:400;color:var(--muted)}
+#pk-body .pk-b{-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}
+#pk-body .pk-b[aria-expanded=true]{color:var(--gold)}
 #pk-body .pk-b.here{background:var(--ink-2)}
-#pk-body .pk-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.5rem;padding:.3rem .2rem 1rem}
+#pk-body .pk-grid{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.5rem;padding:.3rem .2rem 1rem}
 #pk-body .pk-n{background:var(--ink-3);border:1px solid var(--hair-soft);border-radius:10px;color:var(--parch);font-family:inherit;font-size:1.2rem;font-weight:600;height:3.3rem;padding:0}
 #pk-body .pk-n.cur{background:var(--parch);color:var(--ink);border-color:var(--parch)}
 #pk-body .pk-intro{grid-column:1/-1;font-size:1.05rem;height:2.9rem}
@@ -715,6 +701,7 @@ body:not(.reading) #pg-prev,body:not(.reading) #pg-next{display:none}
 .pk-foot .pk-lbl{font-family:inherit;font-size:.85rem;letter-spacing:0;text-transform:none;text-align:left;color:var(--muted);margin:0 0 -.35rem}
 .pk-frow{display:flex;gap:.5rem}
 .pk-chip{flex:1 1 0;min-width:0;min-height:3rem;border:1px solid var(--hair-soft);border-radius:12px;background:var(--ink-3);color:var(--parch);font-family:inherit;font-size:1rem;font-weight:600;padding:0 .25rem;white-space:nowrap;cursor:pointer;touch-action:manipulation}
+#pk-sheet .pk-t.cur{background:var(--parch);color:var(--ink);border-color:var(--parch)}
 #pk-whole{flex-grow:1.7;background:var(--gold);color:var(--ink);border-color:var(--gold)}
 #mo-list{overflow-y:auto;overscroll-behavior:contain;padding:0 1.1rem .6rem}
 .mo-item{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--hair-soft);color:var(--parch);font-family:inherit;font-size:1.15rem;min-height:3.5rem;padding:.6rem .1rem;cursor:pointer;touch-action:manipulation}
@@ -725,10 +712,8 @@ body:not(.reading) #pg-prev,body:not(.reading) #pg-next{display:none}
 .sx-mode{margin-top:.6rem}
 #sx.typing .sx-head{padding-bottom:.6rem}
 .copy-btn,summary .copy-btn,.bm-btn{opacity:.62}
-@media(max-width:350px){#pg-prev,#pg-next{font-size:.86rem;padding:0}#bar-nav button{font-size:.75rem}}
-@media(prefers-reduced-motion:reduce){#bar,#pk-sheet,#mo-sheet{transition:none!important}}
-@media print{#bar{display:none}}
-@media(orientation:landscape) and (max-height:480px){:root{--bar:calc(3.500rem + env(safe-area-inset-bottom,0px))}#bar{display:flex;gap:1rem}.bar-row{margin:0;flex:1;max-width:none}#bar-nav{height:3.1rem}#bar-nav svg{display:none}}
+@media(prefers-reduced-motion:reduce){#pk-sheet,#mo-sheet{transition:none!important}}
+
 </style>
 <link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
@@ -744,7 +729,6 @@ body:not(.reading) #pg-prev,body:not(.reading) #pg-next{display:none}
 </div>
 
 <div id="reader-screen">
-  <button id="lang-btn" onclick="langToggle()" hidden></button>
   <main id="content"></main>
   <footer>Soli Deo Gloria &mdash; To God Alone Be Glory</footer>
 </div>
@@ -755,7 +739,7 @@ body:not(.reading) #pg-prev,body:not(.reading) #pg-next{display:none}
   <div class="sx-chips sx-chips2" id="sx-chips2" style="display:none"></div>
   <div id="sx-body"></div>
   <div class="sx-head">
-    <button onclick="sxClose()" aria-label="Close search">&#8249;</button>
+    <button onclick="refBack();sxClose()" aria-label="Close search">&#8249;</button>
     <div class="sx-box"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><input id="sx-q" type="search" placeholder="Search, or ask a question" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-label="Search the commentary">
       <button class="sx-clear" id="sx-clear" onclick="sxClear()" aria-label="Clear">&#10005;</button>
       <button class="sx-mic" id="sx-mic" onclick="sxMic()" aria-label="Search by voice" title="Search by voice" hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></button></div>
@@ -769,21 +753,22 @@ body:not(.reading) #pg-prev,body:not(.reading) #pg-next{display:none}
       <select id="unit-select" onchange="goTo(+this.value)" aria-label="Choose a chapter"></select>
     </div>
     <button id="pg-next" onclick="navigate(1)" aria-label="Next chapter"><span class="pg-lbl" id="pg-next-lbl"></span> <span aria-hidden="true">&#8250;</span></button>
+    <button id="lang-btn" onclick="langTap()">DE</button>
   </div>
   <div class="bar-row" id="bar-nav">
-    <button onclick="showHome()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg>Home</button>
-    <button onclick="barGo('st')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.500-5-2-8-2v14c3 0 6 .5 8 2 2-1.500 5-2 8-2V4c-3 0-6 .5-8 2zm0 0v14"/></svg>Studies</button>
-    <button id="bt-btn" onclick="openVerseText()" style="display:none"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h13v18H7a2 2 0 0 1-2-2V4.500M5 19a2 2 0 0 1 2-2h12M12 6v7M9.500 8.500h5"/></svg>Bible text</button>
-    <button onclick="sxOpen()"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>Search</button>
-    <button onclick="moOpen()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>More</button>
+    <button onclick="showHome()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg><span data-en="Home" data-de="Start">Home</span></button>
+    <button onclick="barGo('st')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.500-5-2-8-2v14c3 0 6 .5 8 2 2-1.500 5-2 8-2V4c-3 0-6 .5-8 2zm0 0v14"/></svg><span data-en="Studies" data-de="Studien">Studies</span></button>
+    <button id="bt-btn" onclick="openVerseText()" style="display:none"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h13v18H7a2 2 0 0 1-2-2V4.500M5 19a2 2 0 0 1 2-2h12M12 6v7M9.500 8.500h5"/></svg><span data-en="Bible text" data-de="Bibeltext">Bible text</span></button>
+    <button onclick="sxOpen()"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span data-en="Search" data-de="Suche">Search</span></button>
+    <button onclick="moOpen()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span data-en="More" data-de="Mehr">More</span></button>
   </div>
 </div>
 
-<div id="mo-backdrop" onclick="moClose()"></div>
+<div id="mo-backdrop" onclick="refBack();moClose()"></div>
 <div id="mo-sheet" role="dialog" aria-label="More">
   <div class="grab"></div>
   <div id="mo-list"></div>
-  <div class="pk-foot"><div class="pk-frow"><button class="pk-chip" onclick="moClose()">Close</button></div></div>
+  <div class="pk-foot"><div class="pk-frow"><button class="pk-chip" id="mo-x" onclick="refBack();moClose()">Close</button></div></div>
 </div>
 
 <div id="gl-backdrop" onclick="glClose()"></div>
@@ -799,10 +784,10 @@ body:not(.reading) #pg-prev,body:not(.reading) #pg-next{display:none}
 </div>
 <div id="bm-toast" role="status" aria-live="polite"></div>
 <div id="back-chip"><button id="bc-go" onclick="backChipGo()"></button><button class="bc-x" onclick="backChipHide()" aria-label="Dismiss">&#10005;</button></div>
-<div id="ts-backdrop" onclick="tsClose()"></div>
+<div id="ts-backdrop" onclick="refBack();tsClose()"></div>
 <div id="ts-sheet" role="dialog" aria-label="Text and display">
   <div class="pk-head"><span style="width:2.4rem"></span><span class="pk-title">Text &amp; Display</span>
-    <button class="vjump-close" onclick="tsClose()" aria-label="Close">&#10005;</button></div>
+    <button class="vjump-close" onclick="refBack();tsClose()" aria-label="Close">&#10005;</button></div>
   <div class="ts-row">
     <button class="ts-step minus" onclick="tsStep(-1)" aria-label="Smaller">A&minus;</button>
     <input type="range" id="ts-range" min="80" max="300" step="5" oninput="tsSet(this.value/100)" aria-label="Text size">
@@ -827,7 +812,7 @@ body:not(.reading) #pg-prev,body:not(.reading) #pg-next{display:none}
   </div>
   <button class="ts-reset" onclick="tsSet(1.2);dsSet({theme:'slate',font:'georgia',bold:false})">Back to the normal look</button>
 </div>
-<div id="pk-backdrop" onclick="pkClose()"></div>
+<div id="pk-backdrop" onclick="refBack();pkClose()"></div>
 <div id="pk-sheet" role="dialog" aria-label="Go to a passage">
   <div class="grab"></div>
   <h2 id="pk-title" hidden></h2>
@@ -851,8 +836,8 @@ body:not(.reading) #pg-prev,body:not(.reading) #pg-next{display:none}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=5630"></script>
-<script src="semantic.js?v=5630"></script>
+<script src="scripture-links.js?v=5631"></script>
+<script src="semantic.js?v=5631"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1110,7 +1095,7 @@ function T(en, de) { return curLang === 'de' ? de : en; }
 function bibleCitation() { return curLang === 'de' ? ELB_CITATION : ESV_CITATION; }
 function setLang(l) {
   LANG = l; try { localStorage.setItem('lang', l); } catch (e) {}
-  if (currentBook) openBook(currentBook.id);
+  if (currentBook) { trailQuiet = true; openBook(currentBook.id); }
 }
 // The language button in the top bar: switch and come back to the same place in the chapter.
 // Both languages have the same notes in the same order, so the note at the top of the screen
@@ -1128,13 +1113,18 @@ function placeNow() {
     var r = es[i].getBoundingClientRect();
     if (r.bottom <= top) continue;
     if (r.top <= top && es[i].id) scope = es[i];
+    var nx = es[i + 1];   // for a reader sitting exactly between two notes
     break;
   }
   var bs = placeBlocks(scope);
   for (i = 0; i < bs.length; i++) {
+    // the words inside a closed box can still report a size: they are not what the reader sees
+    var box = bs[i].parentNode.closest('details:not([open])');
+    if (box && !(bs[i].nodeName === 'SUMMARY' || bs[i].closest('summary'))) continue;
     r = bs[i].getBoundingClientRect();
     if (r.height && r.bottom > top) return { e: scope.id, n: i, off: Math.round(r.top), y: Math.round(scrollY) };
   }
+  if (nx && nx.id && (bs = placeBlocks(nx)[0])) return { e: nx.id, n: 0, off: Math.round(bs.getBoundingClientRect().top), y: Math.round(scrollY) };
   return scrollY;
 }
 function placeSave() {
@@ -1183,17 +1173,29 @@ function langToggle() {
   setLang(curLang === 'de' ? 'en' : 'de');
 }
 function langBtnUpdate() {
-  var b = document.getElementById('lang-btn'); if (!b) return;
-  var on = !!(currentBook && currentKeys.length && deHas(currentBook.id, currentKeys[currentIdx]));
-  b.hidden = !on;
-  if (!on) return;
-  var de = curLang === 'de';
-  b.textContent = de ? 'Read in English' : 'Auf Deutsch lesen';
-  b.setAttribute('lang', de ? 'en' : 'de');
+  var here = langHere(), de = (here ? curLang : LANG) === 'de', b = document.getElementById('lang-btn');
+  b.textContent = de ? 'EN' : 'DE';
   b.setAttribute('aria-label', de ? 'Read in English' : 'Auf Deutsch lesen');
-  b.title = de ? 'Read in English' : 'Auf Deutsch lesen';
+  b.setAttribute('lang', de ? 'en' : 'de');
+  document.querySelectorAll('#bar-nav [data-de]').forEach(function(s){ s.textContent = s.getAttribute(LANG === 'de' ? 'data-de' : 'data-en'); });
+  if (!document.body.classList.contains('reading')) barHomeLabel();
 }
-// The chapter as shown: the German one in a partly translated book read in German.
+// Is the chapter on the screen one that can be read in German?
+function langHere() { return document.body.classList.contains('reading') && currentBook && currentKeys && currentKeys.length && deHas(currentBook.id, currentKeys[currentIdx]); }
+// Words of the bar and its panels follow the language chosen, wherever the reader is.
+function L(en, de) { return LANG === 'de' ? de : en; }
+function barHomeLabel() { var h = document.getElementById('ch-label'); h.dataset.full = h.textContent = L('Go to a passage', 'Bibelstelle w\u00e4hlen'); h.dataset.short = ''; }
+// The language button, on every screen: turns this chapter over where it is in both languages;
+// elsewhere it sets the language in which chapters open from now on.
+function langTap() {
+  if (langHere()) { langToggle(); return; }
+  LANG = LANG === 'de' ? 'en' : 'de';
+  try { localStorage.setItem('lang', LANG); } catch (e) {}
+  langBtnUpdate();
+  bmToast(LANG === 'en' ? 'Chapters will open in English.'
+    : (document.body.classList.contains('reading') ? 'Dies gibt es noch nicht auf Deutsch. ' : '') + 'Kapitel \u00f6ffnen sich auf Deutsch, wo es sie gibt.');
+}
+
 function curChap(k) { return (curLang === 'de' && DE_PART && currentBook && DE_PART.id === currentBook.id && DE_PART.data[k]) || currentData[k]; }
 // German chapters whose English has since been revised (data/de/stale.json, written by publish.sh)
 var DE_STALE = {};
@@ -1720,7 +1722,7 @@ function pkIsOpen() { return document.getElementById('pk-sheet').classList.conta
 function pkRecent() { try { return JSON.parse(localStorage.getItem('pk-recent') || '[]'); } catch (e) { return []; } }
 function pkLabel(r) {
   var one = (BOOKS.find(function(b){ return b.id === r.b; }) || {}).chapters === 1;
-  return PK_ABBR[r.b] + ' ' + (one && r.v ? r.v : r.c + (r.v ? ':' + r.v : ''));
+  return (LANG === 'de' && DE_BOOK_SHORT[r.b] || PK_ABBR[r.b]) + ' ' + (one && r.v ? r.v : r.c + (r.v ? L(':', ',') + r.v : ''));
 }
 
 function pkShow() {
@@ -1736,35 +1738,41 @@ function pkOpen() {
 // The Bible book being read now, if any.
 function pkHere() { return currentBook && PK_ABBR[currentBook.id] && currentData && document.getElementById('reader-screen').style.display !== 'none' ? currentBook : null; }
 function pkClose() {
+  refFrom = false;
   document.getElementById('pk-backdrop').classList.remove('open');
   document.getElementById('pk-sheet').classList.remove('open');
 }
+function pkName(b) { return LANG === 'de' && (DE_BOOK_NAMES[b.id] || '').replace(/^(\d\.) /, '$1\u00a0') || b.title; }
 function pkTitle(s) { var h = document.getElementById('pk-title'); h.textContent = s; h.hidden = !s; }
 
 // Every book in Bible order; the chosen one unfolds its chapters in place.
 function pkBooks() {
   pk.step = 'books'; pkTitle('');
+  if (pk.book) pk.t = pk.book.testament;
+  if (!pk.t) { var r0 = pkRecent()[0], b0 = r0 && BOOKS.find(function(b){ return b.id === r0.b; }); pk.t = b0 ? b0.testament : 'NT'; }
   var here = pkHere(), now = here ? currentKeys[currentIdx] : null, h = '';
   pkBible().forEach(function(b){
+    if (b.testament !== pk.t) return;
     var on = pk.book && pk.book.id === b.id && b.chapters > 1;
-    h += '<button class="pk-b' + (here === b ? ' here' : '') + '" id="pk-b-' + b.id + '" aria-expanded="' + !!on + '" onclick="pkPickBook(\'' + b.id + '\')">' + b.title + '</button>';
+    h += '<button class="pk-b' + (here === b ? ' here' : '') + '" id="pk-b-' + b.id + '" aria-expanded="' + !!on + '" onclick="pkPickBook(\'' + b.id + '\')">' + pkName(b) + (LANG === 'de' && !DE_BOOKS[b.id] ? ' <small>EN</small>' : '') + '</button>';
     if (!on) return;
-    h += '<div class="pk-grid" id="pk-open"><button class="pk-n pk-intro' + (here === b && now === 0 ? ' cur' : '') + '" onclick="pkGo(\'' + b.id + '\',0,0)">Introduction</button>';
+    h += '<div class="pk-grid" id="pk-open"><button class="pk-n pk-intro' + (here === b && now === 0 ? ' cur' : '') + '" onclick="pkGo(\'' + b.id + '\',0,0)">' + L('Introduction', 'Einleitung') + '</button>';
     for (var c = 1; c <= b.chapters; c++)
       h += '<button class="pk-n' + (here === b && c === now ? ' cur' : '') + '" onclick="pkPickChapter(' + c + ')">' + c + '</button>';
     h += '</div>';
   });
-  document.getElementById('pk-body').innerHTML = h;
+  document.getElementById('pk-body').lang = L('en-GB', 'de');
+  document.getElementById('pk-body').innerHTML = '<div class="pk-books">' + h + '</div>';
   var rh = '', n = 0;
   pkRecent().forEach(function(r, i){
     if (n >= 3 || (here && r.b === here.id && r.c === now)) return;
     n++; rh += '<button class="pk-chip" onclick="pkRecentGo(' + i + ')">' + pkLabel(r) + '</button>';
   });
-  document.getElementById('pk-foot').innerHTML = (rh ? '<div class="pk-lbl">Recent</div><div class="pk-frow">' + rh + '</div>' : '')
-    + '<div class="pk-frow"><button class="pk-chip" onclick="pkClose()">Close</button>'
-    + '<button class="pk-chip" onclick="pkJump(\'genesis\')" aria-label="Old Testament">Old</button>'
-    + '<button class="pk-chip" onclick="pkJump(\'matthew\')" aria-label="New Testament">New</button>'
-    + (here && now ? '<button class="pk-chip" onclick="pkVersesHere()">Verse</button>' : '') + '</div>';
+  document.getElementById('pk-foot').innerHTML = (rh ? '<div class="pk-lbl">' + L('Recent', 'Zuletzt') + '</div><div class="pk-frow">' + rh + '</div>' : '')
+    + '<div class="pk-frow">' + [['OT', L('Old Testament', 'Altes Testament')], ['NT', L('New Testament', 'Neues Testament')]].map(function(x){
+        return '<button class="pk-chip pk-t' + (pk.t === x[0] ? ' cur' : '') + '" aria-pressed="' + (pk.t === x[0]) + '" onclick="pkTest(\'' + x[0] + '\')">' + x[1] + '</button>'; }).join('') + '</div>'
+    + '<div class="pk-frow"><button class="pk-chip" onclick="refBack();pkClose()">' + L('Close', 'Schliessen') + '</button>'
+    + (here && now ? '<button class="pk-chip" onclick="pkVersesHere()">' + L('Verse in this chapter', 'Vers in diesem Kapitel') + '</button>' : '') + '</div>';
   if (pk.book) pkLoad(pk.book.id);   // warm the book while the reader chooses a chapter
 }
 // Scroll the list so the open book and its chapters are in the thumb's reach.
@@ -1779,9 +1787,11 @@ function pkPlace() {
   if (cy - by > lt.height - 70) by = cy - lt.height / 2;   // and always the chapter being read
   l.scrollTop += by / z;
 }
-function pkJump(id) {
-  var l = document.getElementById('pk-body'), r = l.getBoundingClientRect();
-  l.scrollTop += (document.getElementById('pk-b-' + id).getBoundingClientRect().top - r.top) / (r.height / l.clientHeight || 1);
+// The other Testament's books, from the top (or where the book being read is).
+function pkTest(t) {
+  var here = pkHere();
+  pk.t = t; pk.book = here && here.testament === t ? here : null;
+  pkBooks(); pkPlace();
 }
 
 function pkPickBook(id) {
@@ -1818,11 +1828,11 @@ function pkPickChapter(c) { pk.ch = c; pkVerses(); }
 
 function pkVerses() {
   pk.step = 'verses';
-  var title = (pk.book.id === 'psalms' ? 'Psalm ' : pk.book.title + ' ') + pk.ch;
-  pkTitle(title + ': choose a verse');
-  document.getElementById('pk-foot').innerHTML = '<div class="pk-frow"><button class="pk-chip" onclick="pkClose()">Close</button>'
-    + '<button class="pk-chip" onclick="pkToBooks()">&#8249; Books</button>'
-    + '<button class="pk-chip" id="pk-whole" onclick="pkGo(\'' + pk.book.id + '\',' + pk.ch + ',0)">Whole chapter</button></div>';
+  var title = (pk.book.id === 'psalms' ? 'Psalm ' : pkName(pk.book) + ' ') + pk.ch;
+  pkTitle(title + L(': choose a verse', ': Vers w\u00e4hlen'));
+  document.getElementById('pk-foot').innerHTML = '<div class="pk-frow"><button class="pk-chip" onclick="refBack();pkClose()">' + L('Close', 'Schliessen') + '</button>'
+    + '<button class="pk-chip" onclick="pkToBooks()">&#8249; ' + L('Books', 'B\u00fccher') + '</button>'
+    + '<button class="pk-chip" id="pk-whole" onclick="pkGo(\'' + pk.book.id + '\',' + pk.ch + ',0)">' + L('Whole chapter', 'Ganzes Kapitel') + '</button></div>';
   var body = document.getElementById('pk-body');
   body.innerHTML = '<div class="pk-wait">Opening ' + title + '&hellip;</div>';
   var id = pk.book.id, c = pk.ch;
@@ -1832,7 +1842,7 @@ function pkVerses() {
     if (!max) { pkGo(id, c, 0); return; }     // no verse-level entries: open the chapter
     var sameCh = currentBook && currentBook.id === id && currentKeys && currentKeys[currentIdx] === c && verseEntries.length;
     var curE = sameCh ? verseEntries[currentEntryIndex()] : null;
-    var h = '<div class="pk-grid">' + (pk.book.chapters === 1 ? '<button class="pk-n pk-intro" onclick="pkGo(\'' + id + '\',0,0)">Introduction</button>' : '');
+    var h = '<div class="pk-grid">' + (pk.book.chapters === 1 ? '<button class="pk-n pk-intro" onclick="pkGo(\'' + id + '\',0,0)">' + L('Introduction', 'Einleitung') + '</button>' : '');
     for (var v = 1; v <= max; v++)
       h += '<button class="pk-n' + (curE && v >= curE.start && v <= curE.end ? ' cur' : '') + '" onclick="pkGo(\'' + id + '\',' + c + ',' + v + ')">' + v + '</button>';
     body.innerHTML = h + '</div>'; body.scrollTop = 0;
@@ -1845,7 +1855,7 @@ function pkVerses() {
    and comes back on scrolling up a little, at the ends of a chapter and on the home screen. */
 var barY = 0, barRun = 0, barHold = true;   // held until the reader's own hand moves the page
 ['touchstart', 'wheel', 'keydown', 'pointerdown'].forEach(function(n) { window.addEventListener(n, function() { barHold = false; }, { passive: true, capture: true }); });
-function barShow(on) { document.getElementById('bar').classList.toggle('away', !on); barRun = 0; if (on) barHold = true; }
+function barShow(on) { document.getElementById('bar').classList.toggle('away', !on); document.getElementById('back-chip').classList.toggle('away', !on); barRun = 0; if (on) barHold = true; }
 window.addEventListener('scroll', function() {
   var y = Math.max(0, scrollY), d = y - barY; barY = y;
   if (!document.body.classList.contains('reading') || y < 40 || y + innerHeight > document.documentElement.scrollHeight - 60) { barShow(true); barHold = false; return; }
@@ -1862,22 +1872,34 @@ function barGo(sec) {
   body.style.maxHeight = 'none'; row.querySelector('.section-chevron').classList.add('open');
   window.scrollTo(0, scrollY + row.getBoundingClientRect().top - headerOffset());
 }
+/* The bar on a reference page opens these panels here (index.html?open=search). If the reader
+   closes the panel without choosing anything, they go back to the page they were on. */
+var refFrom = false;
+function refBack() { if (refFrom) { refFrom = false; history.back(); } }
+function refOpen(what) {
+  var n = 0, f = what === 'search' ? sxOpen : what === 'more' ? moOpen : pkOpen;
+  (function go() {   // a chapter still loading: wait a moment, so the picker opens at its book
+    if (what === 'passage' && document.body.classList.contains('reading') && !currentData && n++ < 20) { setTimeout(go, 100); return; }
+    trailSkip = true;   // the chapter behind the panel was not chosen: not a step on the trail
+    f(); refFrom = history.length > 1;
+  })();
+}
 function moOpen() {
   pkClose(); tsClose(); closeVerseJump();
-  var lb = document.getElementById('lang-btn'), de = !lb.hidden && document.body.classList.contains('reading');
-  var it = function(go, name, sub, lang) { return '<button class="mo-item"' + (lang ? ' lang="' + lang + '"' : '') + ' onclick="moClose();' + go + '"><b>' + name + '</b>' + (sub ? '<small>' + sub + '</small>' : '') + '</button>'; };
+  var it = function(go, name, sub, lang) { return '<button class="mo-item"' + (lang ? ' lang="' + lang + '"' : '') + ' onclick="var k=refFrom;moClose();refFrom=k&&' + (go === 'tsOpen()') + ';' + go + '"><b>' + name + '</b>' + (sub ? '<small>' + sub + '</small>' : '') + '</button>'; };
+  document.getElementById('mo-x').textContent = L('Close', 'Schliessen');
   document.getElementById('mo-list').innerHTML =
-    it('tsOpen()', 'Text &amp; display', 'Size, lettering and colours')
-    + (de ? it('langToggle()', lb.textContent, '', lb.getAttribute('lang')) : '')
-    + it("barGo('bm')", 'Bookmarks', bmCountLabel())
-    + it("barGo('ref')", 'Reference', 'Dictionary, people, timeline, creeds and more')
-    + it("openBook('positions')", 'Where We Stand', 'Our positions at a glance')
-    + it("barGo('prayer')", 'Monthly Prayer', '')
-    + it("showHome();dlToggle();window.scrollTo(0,document.body.scrollHeight)", 'Offline reading', 'Keep everything on this device');
+    it('tsOpen()', L('Text &amp; display', 'Text und Darstellung'), L('Size, lettering and colours', 'Gr\u00f6sse, Schrift und Farben'))
+    + it("barGo('bm')", L('Bookmarks', 'Lesezeichen'), LANG === 'de' ? '' : bmCountLabel())
+    + it("barGo('ref')", L('Reference', 'Nachschlagen (Englisch)'), L('Dictionary, people, timeline, creeds and more', 'W\u00f6rterbuch, Personen, Zeittafel, Bekenntnisse'))
+    + it("openBook('positions')", L('Where We Stand', 'Unsere Positionen (Englisch)'), L('Our positions at a glance', ''))
+    + it("barGo('prayer')", L('Monthly Prayer', 'Monatsgebet (Englisch)'), '')
+    + it("showHome();dlToggle();window.scrollTo(0,document.body.scrollHeight)", L('Offline reading', 'Offline lesen'), L('Keep everything on this device', 'Alles auf diesem Ger\u00e4t speichern'));
   document.getElementById('mo-backdrop').classList.add('open');
   document.getElementById('mo-sheet').classList.add('open');
 }
 function moClose() {
+  refFrom = false;
   document.getElementById('mo-backdrop').classList.remove('open');
   document.getElementById('mo-sheet').classList.remove('open');
 }
@@ -1888,7 +1910,7 @@ document.querySelectorAll('.grab').forEach(function(g) {
   ['pointerup', 'pointercancel'].forEach(function(n) { g.addEventListener(n, function(e) {
     if (y === null) return;
     var d = e.clientY - y; y = null; s.style.transition = ''; s.style.transform = '';
-    if (d > 60 && n === 'pointerup') { if (s.id === 'pk-sheet') pkClose(); else moClose(); }
+    if (d > 60 && n === 'pointerup') { refBack(); if (s.id === 'pk-sheet') pkClose(); else moClose(); }
   }); });
 });
 // The search box sits at the foot of the screen: keep it above the phone's keyboard.
@@ -1915,6 +1937,7 @@ function pkGo(id, c, v) {
     var idx = currentKeys.indexOf(c);
     if (idx < 0) idx = 0;
     if (idx !== currentIdx || !v) render(idx);
+    else { trailLeave(); trailArrive({ id: id, key: c }); }
     if (v) requestAnimationFrame(function(){ requestAnimationFrame(function(){ jumpToVerse(v); }); });
   };
   if (currentBook && currentBook.id === id && currentData && document.getElementById('reader-screen').style.display !== 'none') { land(); return; }
@@ -1988,7 +2011,7 @@ function dsSet(o) {
   syncHeaderOffset();
 }
 function tsOpen() {
-  pkClose(); closeVerseJump();
+  var k = refFrom; pkClose(); refFrom = k; closeVerseJump();
   tsSet(tsGet());
   dsSync();
   document.getElementById('ts-backdrop').classList.add('open');
@@ -2108,19 +2131,87 @@ function showVersion() {
 
 /* ── Following a Scripture reference into the commentary (from the reference
    card in scripture-links.js), with a one-tap way back to where you were. ── */
-var backPos = null;
+/* ── The trail ─────────────────────────────────────────────────────────────
+   Every time the reader goes somewhere (a link, the picker, search, a bookmark, a study, Home) the place
+   left is added to the trail; Back takes them there again, one step at a time, to the same line. The phone's
+   own Back does the same, because each step is also a step in the browser's history. Turning to the next or
+   previous chapter, or to the other language, is reading on, and adds nothing.
+   trail:     the places left, newest last: {home}, {search}, {page, label} (a reference page) or {id, key, y, label}
+   trailBase: how many of them were there when this page was loaded (these have no history step here)
+   trailCur:  what is on the screen: {home}, {id, key}, or null while a book is loading */
+var trail = [], trailBase = 0, trailCur = null, trailOn = false, trailQuiet = false, trailSkip = false, trailKey = '';
+function trailSave() {
+  try {
+    var s = JSON.stringify(trail);
+    sessionStorage.setItem('trail-' + trailKey, s); sessionStorage.setItem('trail-last', s);
+  } catch (e) {}
+}
+function trailLabel(id, k) {
+  var b = BOOKS.find(function(x){ return x.id === id; });
+  if (!PK_ABBR[id]) return b.title;
+  return (id === 'psalms' ? 'Psalm' : pkName(b)) + (k ? ' ' + k : L(' Introduction', ' Einleitung'));
+}
+function trailPush(p) {
+  trail.push(p);
+  try { history.pushState({ d: trail.length, s: trailKey, b: trailBase }, ''); } catch (e) {}
+  trailSave(); trailShow();
+}
+// The page is about to change: note the place being left.
+function trailLeave() {
+  var c = trailCur; trailCur = null;
+  if (trailSkip) { trailSkip = false; return; }
+  if (!trailOn || trailQuiet || !c) return;
+  trailPush(c.home ? { home: 1 } : { id: c.id, key: c.key, y: placeNow(), label: trailLabel(c.id, c.key) });
+}
+// The page has changed.
+function trailArrive(c) { trailCur = c; trailQuiet = false; trailShow(); }
+function trailShow() {
+  var p = trail[trail.length - 1], on = p && !p.home && !p.off && document.body.classList.contains('reading');
+  document.getElementById('back-chip').classList.toggle('show', !!on);
+  if (on) document.getElementById('bc-go').innerHTML = '&#8592; ' + (p.search ? L('Back to search', 'Zur\u00fcck zur Suche') : L('Back to ', 'Zur\u00fcck: ') + p.label);
+}
+function trailGo(p) {
+  trailSave();
+  if (p.search) { trailShow(); sxOpen(true); if (!sx.res && sx.psg) sxDraw(); return; }
+  trailQuiet = true;
+  if (p.home) { showHome(); return; }
+  pkAfterOpen = null; pendingScrollRestore = p.y;
+  if (currentBook && currentBook.id === p.id && currentData && document.body.classList.contains('reading')) render(currentKeys.indexOf(p.key));
+  else { try { localStorage.setItem(p.id + '-pos', p.key); } catch (e) {} openBook(p.id); }
+}
+window.addEventListener('popstate', function(e) {
+  var d = e.state && e.state.s === trailKey ? e.state.d : -1;
+  if (d < 0) return;
+  var open = document.querySelector('#sx.open,#pk-sheet.open,#mo-sheet.open,#ts-sheet.open,#vjump-sheet.open,#vtext-sheet.open,#gl-sheet.open');
+  if (open || (window.RefCard && RefCard.isOpen())) {   // the phone's Back closes a panel first
+    sxClose(); pkClose(); moClose(); tsClose(); closeVerseJump(); closeVerseText(); glClose(); if (window.RefCard) RefCard.close('back');
+    history.pushState({ d: trail.length, s: trailKey, b: trailBase }, ''); return;
+  }
+  if (d >= trail.length) { history.replaceState({ d: trail.length, s: trailKey, b: trailBase }, ''); return; }
+  var p = trail[d]; trail.length = d; trailBase = Math.min(trailBase, d); trailGo(p);
+});
+function trailHere() {
+  try { sessionStorage.setItem('trail-at-' + trailKey, JSON.stringify(document.body.classList.contains('reading') && currentData ? { id: currentBook.id, key: currentKeys[currentIdx], y: placeNow() } : { home: 1 })); } catch (e) {}
+}
+window.addEventListener('pagehide', trailHere);
+// After the first page is up: take over the trail this page was left with.
+function trailInit(from) {
+  var st = history.state, old = null;
+  try {
+    if (st && st.s) old = sessionStorage.getItem('trail-' + st.s);
+    else if (!from && !homeAsked) old = sessionStorage.getItem('trail-last');
+    trail = JSON.parse(old || '[]') || [];
+  } catch (e) { trail = []; }
+  if (st && st.s) { trailKey = st.s; trail.length = Math.min(trail.length, st.d); }
+  else trailKey = Date.now().toString(36);
+  if (from) trail = [{ page: 1, label: from }];
+  if (!(st && st.s)) trailBase = trail.length;
+  else trailBase = st.b || 0;
+  try { history.replaceState({ d: trail.length, s: trailKey, b: trailBase }, ''); } catch (e) {}
+  trailOn = true; trailSave(); trailShow();
+}
 function sdgGoto(id, c, v) {
-  var reading = currentBook && currentData && document.getElementById('reader-screen').style.display !== 'none';
-  if (reading) {
-    var k = currentKeys[currentIdx];
-    var label = PK_ABBR[currentBook.id] ? (currentBook.id === 'psalms' ? 'Psalm ' + k : currentBook.title + (k ? ' ' + k : ' Introduction')) : currentBook.title;
-    backPos = { id: currentBook.id, key: k, y: placeNow(), label: label };
-  }
   pkGo(id, c, v);
-  if (backPos && !(backPos.id === id && backPos.key === c && !v)) {
-    document.getElementById('bc-go').innerHTML = '&#8592; Back to ' + backPos.label;
-    document.getElementById('back-chip').classList.add('show');
-  }
 }
 /* ── Search. The index in search/ is built by scripts/build_search_index.py
    (publish.sh runs it); sxWords() must follow the same word rules. Results are
@@ -2358,7 +2449,7 @@ function sxWordRx(terms) {
 function sxIsOpen() { return document.getElementById('sx').classList.contains('open'); }
 function sxOpen(restore) {
   var el = document.getElementById('sx'), q = document.getElementById('sx-q');
-  backChipHide(); pkClose(); tsClose(); moClose(); closeVerseJump();
+  pkClose(); tsClose(); moClose(); closeVerseJump();
   el.classList.add('open'); document.body.classList.add('sx-open');
   // Opened from Where We Stand, search that page first; elsewhere, drop that filter.
   if (!restore) { var onPos = currentBook && currentBook.id === 'positions' && document.body.classList.contains('reading');
@@ -2370,6 +2461,7 @@ function sxOpen(restore) {
   sxMeta().catch(function(){});
 }
 function sxClose() {
+  refFrom = false;
   if (sx.rec) sxMicEnd(false); sxSay('');
   sx.scroll = document.getElementById('sx-body').scrollTop;
   document.getElementById('sx').classList.remove('open'); document.body.classList.remove('sx-open');
@@ -2416,9 +2508,7 @@ function sxPassageGo() {
   sx.psg = g; sx.res = null;
   sxClose();
   pkGo(g.id, g.c, g.v);
-  backPos = { search: true };
-  document.getElementById('bc-go').innerHTML = '&#8592; Back to search';
-  document.getElementById('back-chip').classList.add('show');
+  trailPush({ search: 1 });
 }
 function sxPassageHtml(g) {
   return '<div class="sx-in">' + (g.bad ? '<div class="sx-hint">' + g.bad + '</div>'
@@ -2722,9 +2812,7 @@ function sxGo(p) {
     pkAfterOpen = land;
     openBook(id);
   }
-  backPos = { search: true };
-  document.getElementById('bc-go').innerHTML = '&#8592; Back to results';
-  document.getElementById('back-chip').classList.add('show');
+  trailPush({ search: 1 });
 }
 // A Reference page is a page of its own: search-land.js there marks the words and
 // offers "Back to results", which comes back here and puts the results back (sxResume).
@@ -2796,26 +2884,15 @@ document.getElementById('sx-q').addEventListener('input', sxInput);
 document.getElementById('sx-q').addEventListener('keydown', function(e){ if (e.key !== 'Enter') return; var g = sx.asWords === this.value ? null : sxPassage(this.value); if (g && !g.bad) { e.preventDefault(); clearTimeout(sx.timer); sxPassageGo(); } else this.blur(); });
 document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && sxIsOpen()) sxClose(); });
 
-function backChipHide() { document.getElementById('back-chip').classList.remove('show'); }
+// The cross hides the chip for this step; the phone's own Back still works.
+function backChipHide() { var p = trail[trail.length - 1]; if (p) { p.off = 1; trailSave(); } trailShow(); }
 function backChipGo() {
-  var b = backPos; backChipHide(); backPos = null;
-  if (!b) return;
-  if (b.search) { sxOpen(true); return; }
-  if (currentBook && currentBook.id === b.id && currentData) {
-    pendingScrollRestore = b.y;
-    render(currentKeys.indexOf(b.key));
-  } else {
-    try { localStorage.setItem(b.id + '-pos', b.key); } catch (e) {}
-    pendingScrollRestore = b.y;
-    openBook(b.id);
-  }
+  if (!trail.length) return;
+  if (trail.length > trailBase || trail[trail.length - 1].page) { history.back(); return; }
+  var p = trail.pop(); trailBase = trail.length;
+  history.replaceState({ d: trail.length, s: trailKey, b: trailBase }, '');
+  trailGo(p);
 }
-
-
-
-document.addEventListener('keydown', function(e) {
-  if (e.key === 'Escape') closeVerseJump();
-});
 
 // Remember scroll position within the current chapter (throttled), so a refresh lands in place.
 var scrollSaveTimer = null;
@@ -2831,10 +2908,6 @@ window.addEventListener('pagehide', function() {
       var bible = currentBook.testament === 'OT' || currentBook.testament === 'NT';
       var label = bible ? (currentBook.id === 'psalms' ? 'Psalm ' + k : t.textContent + (k ? ' ' + k : '')) : t.textContent;
       sessionStorage.setItem('rc-from', label);
-      // keep the "Back to ..." chip (e.g. study -> chapter) for when the reader returns
-      var chip = document.getElementById('back-chip');
-      if (backPos && !backPos.search && chip.classList.contains('show')) sessionStorage.setItem('rc-backpos', JSON.stringify(backPos));
-      else sessionStorage.removeItem('rc-backpos');
     } else sessionStorage.setItem('rc-from', 'home');
   } catch (e) {}
 });
@@ -2854,6 +2927,7 @@ window.addEventListener('scroll', function() {
 // ── Home ─────────────────────────────────────────────────────────────────
 
 function showHome() {
+  trailLeave();
   document.getElementById('home-screen').style.display = '';
   document.getElementById('reader-screen').style.display = 'none';
   document.getElementById('bt-btn').style.display = 'none';
@@ -2861,11 +2935,9 @@ function showHome() {
   closeVerseJump();
   pkClose();
   tsClose();
-  backChipHide();
   if (window.RefCard) RefCard.close('went home');
   document.title = 'Soli Deo Gloria';
-  var hl = document.getElementById('ch-label'); hl.dataset.full = hl.textContent = 'Go to a passage'; hl.dataset.short = '';
-  document.getElementById('ch-wrap').classList.remove('native'); moClose(); barShow(true);
+  document.getElementById('ch-wrap').classList.remove('native'); moClose(); barShow(true); langBtnUpdate();
   homeContinue();
   bmUndoItem = null; bmHome();
   ['ot','nt','st','ref','prayer','bm'].forEach(function(id) {
@@ -2882,6 +2954,7 @@ function showHome() {
   if (dc) dc.classList.remove('open');
   if (ac) ac.classList.remove('open');
   window.scrollTo(0,0);
+  trailArrive({ home: 1 });
 }
 
 
@@ -2903,6 +2976,7 @@ function homeContinue() {
 }
 // Back to the exact place last read: same book, chapter and scroll position.
 function continueReading(id) {
+  trailLeave();
   var k = localStorage.getItem(id + '-pos');
   pendingScrollRestore = k !== null ? placeSaved(id, k) : null;
   if (currentBook && currentBook.id === id && currentData && k !== null && currentData[+k] !== undefined) {
@@ -3122,6 +3196,7 @@ function row(b) {
 // ── Reader ───────────────────────────────────────────────────────────────
 
 function openBook(id) {
+  trailLeave();
   currentBook = BOOKS.find(b => b.id === id);
   localStorage.setItem('last-book', id);
   document.getElementById('home-screen').style.display = 'none';
@@ -3215,6 +3290,7 @@ function studyLine(v){
 }
 function render(idx) {
   if (!currentData || idx < 0 || idx >= currentKeys.length) return;
+  trailLeave();
   currentIdx = idx; placeTurn++;
   var k = currentKeys[idx];
   var ch = currentData[k];
@@ -3411,6 +3487,7 @@ function render(idx) {
   } else {
     window.scrollTo(0,0);
   }
+  trailArrive({ id: currentBook.id, key: k });
 }
 
 function prevBook() {
@@ -3505,9 +3582,10 @@ function posToc() {
 }
 function posGo(k, id)    { goTo(k); setTimeout(function(){ var e = id && document.getElementById(id); if (e) e.scrollIntoView(); else window.scrollTo(0, 0); }, 60); }
 function navigate(dir) {
+  trailQuiet = true;
   var newIdx = currentIdx + dir;
-  if (newIdx < 0) { var pb = prevBook(); if (pb) openBook(pb.id); return; }
-  if (newIdx >= currentKeys.length) { var nb = nextBook(); if (nb) openBook(nb.id); return; }
+  if (newIdx < 0) { var pb = prevBook(); if (pb) openBook(pb.id); else trailQuiet = false; return; }
+  if (newIdx >= currentKeys.length) { var nb = nextBook(); if (nb) openBook(nb.id); else trailQuiet = false; return; }
   // Straight back to the chapter just left: to the same place in it, not its top.
   var was = leftPlace, k = currentKeys[newIdx];
   leftPlace = { id: currentBook.id, k: currentKeys[currentIdx], at: placeNow() };
@@ -3664,7 +3742,7 @@ var bmToastT = null;
 function bmToast(msg) {
   var t = document.getElementById('bm-toast'); if (!t) return;
   t.textContent = msg; t.classList.add('show');
-  clearTimeout(bmToastT); bmToastT = setTimeout(function () { t.classList.remove('show'); }, 2400);
+  clearTimeout(bmToastT); bmToastT = setTimeout(function () { t.classList.remove('show'); }, msg.length > 50 ? 4500 : 2400);
 }
 // Home screen list, newest first
 function bmDate(d) {
@@ -3861,38 +3939,44 @@ function slDecorate() {
 }
 // Open a study at a unit, with the usual chip back to this chapter.
 function slGo(s, u) {
-  if (currentBook && currentData) {
-    var k = currentKeys[currentIdx];
-    backPos = { id: currentBook.id, key: k, y: placeNow(),
-      label: currentBook.id === 'psalms' ? 'Psalm ' + k : currentBook.title + (k ? ' ' + k : ' Introduction') };
-  }
   try { localStorage.setItem(s + '-pos', u); } catch (e) {}
   pendingScrollRestore = null; pkAfterOpen = null;
   openBook(s);
-  if (backPos) {
-    document.getElementById('bc-go').innerHTML = '&#8592; Back to ' + backPos.label;
-    document.getElementById('back-chip').classList.add('show');
-  }
 }
 
 // ── Init ─────────────────────────────────────────────────────────────────
 buildHome();
 
 // On load, return to where the reader left off; fall back to the home screen.
+// Opened from a reference page (a verse link, or its bar): Back leads there again.
+var trailFrom = null, homeAsked = /[?&](home\b|open=studies)/.test(location.search);
+if (/[?&](go|open)=/.test(location.search) && !(history.state && history.state.s)) try { trailFrom = sessionStorage.getItem('ref-title'); } catch (e) {}
 (function restoreLast() {
   var go = /[?&]go=([a-z0-9]+)\.(\d+)\.(\d+)/.exec(location.search);
   if (go && BOOKS.find(function(b) { return b.id === go[1]; })) {
-    history.replaceState(null, '', location.pathname);
+    history.replaceState(history.state, '', location.pathname);
     showHome();
     pkGo(go[1], +go[2], +go[3]);
     return;
   }
   var lastBook = localStorage.getItem('last-book');
-  if (/[?&]home\b/.test(location.search)) { history.replaceState(null, '', location.pathname); lastBook = null; }   // came from a page opened from the home screen
+  var op = /[?&]open=(passage|studies|search|more)\b/.exec(location.search);
+  if (op) {
+    history.replaceState(history.state, '', location.pathname);
+    var rf = null; try { rf = sessionStorage.getItem('rc-from'); } catch (e) {}
+    if (op[1] === 'studies') { barGo('st'); return; }
+    if (rf === 'home' || !rf) lastBook = null;
+    setTimeout(function() { refOpen(op[1]); }, 0);
+  }
+  if (/[?&]home\b/.test(location.search)) { history.replaceState(history.state, '', location.pathname); lastBook = null; }   // came from a page opened from the home screen
+  var at = null;
+  try { at = history.state && history.state.s && JSON.parse(sessionStorage.getItem('trail-at-' + history.state.s)); } catch (e) {}
+  if (at && at.home) lastBook = null;
+  else if (at && at.id) { lastBook = at.id; localStorage.setItem(at.id + '-pos', at.key); }
   if (lastBook && BOOKS.find(function(b) { return b.id === lastBook; })) {
     var savedChapter = localStorage.getItem(lastBook + '-pos');
     if (savedChapter !== null) {
-      pendingScrollRestore = placeSaved(lastBook, savedChapter);
+      pendingScrollRestore = at && at.id ? at.y : placeSaved(lastBook, savedChapter);
     }
     showHome();        // prime home behind the reader so the back-button works
     openBook(lastBook);
@@ -3900,16 +3984,7 @@ buildHome();
     showHome();
   }
 })();
-// Coming back from a reference page: bring back the "Back to ..." chip that was showing.
-try {
-  var rcbp = JSON.parse(sessionStorage.getItem('rc-backpos') || 'null');
-  sessionStorage.removeItem('rc-backpos');
-  if (rcbp && rcbp.id && !/[?&]home\b/.test(location.search)) {
-    backPos = rcbp;
-    document.getElementById('bc-go').innerHTML = '&#8592; Back to ' + rcbp.label;
-    document.getElementById('back-chip').classList.add('show');
-  }
-} catch (e) {}
+trailInit(trailFrom);
 
 if ('serviceWorker' in navigator) {
   // A new version never interrupts the reader. Pages always load fresh, so it is there at the next
