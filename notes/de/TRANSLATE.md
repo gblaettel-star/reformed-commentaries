@@ -167,3 +167,12 @@ Only then is it published.
 - The last read is needed. In chapter 5, three of the second reader's own changes had left a stray pronoun or shifted a meaning. Whoever changes a sentence rereads the one before and the one after.
 - Greek words in italics must stand in italics in both languages, or de_check complains.
 - Section titles: «2,1–13 – Titel».
+
+## Learned from 2 Timothy to Revelation
+
+- Give a chapter to one translator, or to two for a long one, and tell the German reader which terms the two halves must share.
+- Put the English problems right in both languages *before* the German reader starts, so that nobody works on a text that will change.
+- Typical slips the last read caught, so look for them first: a pronoun left pointing to the wrong person after a sentence was split; a bare «(3,15)» after a reference to another book, which then reads as that book; «Darum» where only «Genau darum» or nothing is meant; a softened "some" or "probably"; a view stated so that it seems conceded («erkannten» for "saw"); words with a second meaning for a mourner or a victim («verloren», «dein Urteil»).
+- The Elberfelder's verse division, tense or Greek text can differ from the ESV's (Revelation 18,16; 20,9; 22,19). Turn the note to the verse the reader has just read, and keep its point.
+- Distances and sums: use a comparison a Swiss reader knows (Zürich–Moskau).
+- The same line often stands in several chapters. When you correct one, search the whole book for the others.
