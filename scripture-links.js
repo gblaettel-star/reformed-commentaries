@@ -9,8 +9,8 @@
 // Reading text size (set from the app's "Aa" panel; stored per device).
 // Scales the page's <main> only, so headers and buttons keep their size.
 (function(){
-  var v = 1;
-  try { v = parseFloat(localStorage.getItem('text-scale')) || 1; } catch (e) {}
+  var v = 1.2;   // the normal size
+  try { v = parseFloat(localStorage.getItem('text-scale')) || 1.2; } catch (e) {}
   document.documentElement.style.setProperty('--ts', v);
   var st = document.createElement('style');
   // iPhone Safari otherwise "autosizes" text on its own, which fights the zoom below:

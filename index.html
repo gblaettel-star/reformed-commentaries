@@ -2,10 +2,10 @@
 <html lang="en-GB">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=5629"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<script src="display.js?v=5630"></script>
 <title>Soli Deo Gloria</title>
-<meta name="theme-color" content="#0b1524">
+<meta name="theme-color" content="#1d2937">
 <link rel="manifest" href="manifest.json">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -181,13 +181,8 @@ summary .copy-btn{right:.55rem;top:50%;transform:translateY(-50%)}
 /* ── Verse jump (floating pill + sheet) ── */
 /* A slim tab hugging the left bezel, vertically centred — the left thumb's resting arc.
    Deliberately small and faint; ::after widens the hit area well past the visible tab. */
-#vjump-pill{position:fixed;left:env(safe-area-inset-left,0);top:50%;transform:translateY(-50%);z-index:90;display:none;align-items:center;justify-content:center;width:1.3rem;height:2.7rem;background:#12293f;border:1px solid rgba(201,168,76,.55);border-left:none;color:#c9a84c;padding:0;border-radius:0 11px 11px 0;cursor:pointer;box-shadow:2px 0 8px rgba(0,0,0,.35);opacity:.5;transition:opacity .15s;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-#vjump-pill::after{content:'';position:absolute;top:-11px;bottom:-11px;left:0;right:-16px}
 /* Deliberately stays faint at all times — never brightens on scroll, never
    inverts to solid gold on press. A gentle opacity nudge is the only feedback. */
-#vjump-pill:hover{opacity:.65}
-#vjump-pill:active{opacity:.75}
-#vjump-pill svg{display:block}
 
 #vjump-backdrop{position:fixed;inset:0;background:rgba(5,14,24,.6);z-index:110;opacity:0;pointer-events:none;transition:opacity .2s}
 #vjump-backdrop.open{opacity:1;pointer-events:auto}
@@ -274,6 +269,7 @@ summary .copy-btn{right:.55rem;top:50%;transform:translateY(-50%)}
 .ds-sw{display:block;width:100%;max-width:4.2rem;border-radius:8px;padding:.25rem 0;font-size:1.15rem;font-weight:600;font-family:Verdana,system-ui,sans-serif}
 /* Swatches and samples keep their own look whatever scheme is active (ids outrank display.js). */
 html body #ts-sheet .ds-sw.ds-sw-night{background:#0b1524!important;color:#ece3cf!important;border:1px solid #c8a95a!important}
+html body #ts-sheet .ds-sw.ds-sw-slate{background:#1d2937!important;color:#e8e6e1!important;border:1px solid #dcbf78!important}
 html body #ts-sheet .ds-sw.ds-sw-light{background:#fbf7ef!important;color:#161616!important;border:1px solid #8a7350!important}
 html body #ts-sheet .ds-sw.ds-sw-sepia{background:#ecdcbc!important;color:#3b2f22!important;border:1px solid #9c8158!important}
 html body #ts-sheet .ds-sw.ds-sw-contrast{background:#000!important;color:#ffe14d!important;border:1px solid #fff!important}
@@ -449,7 +445,7 @@ body.sx-open{overflow:hidden}
 .sx-more{display:block;width:100%;background:none;border:none;text-align:left;color:var(--gold);font-family:var(--text);font-style:italic;font-size:1rem;padding:0 .1rem .95rem;cursor:pointer}
 .sx-wait{color:var(--muted);font-style:italic;padding:0 .1rem .9rem}
 #sx-btn svg{display:block;margin:auto}
-body.reading #reader-screen{padding-bottom:calc(3.3rem + env(safe-area-inset-bottom))}
+
 
 /* Home: an index page — centred small-caps headings between hairlines,
    rows separated by hairlines, no filled cards */
@@ -590,26 +586,23 @@ footer:before{content:"✝";display:block;font-style:normal;color:var(--gold-sof
 
 /* Back chip and verse tab: quiet */
 #back-chip{background:var(--ink-2);color:var(--gold);border:1px solid var(--hair);box-shadow:0 6px 18px rgba(0,0,0,.4);font-weight:400;font-style:italic;font-size:.95rem}
-#vjump-pill{background:var(--ink-2);border-color:var(--hair);box-shadow:none;width:1.05rem;opacity:.45}
 /* The page never slides sideways (iPhone otherwise lets a chapter "wobble" left and right).
    clip, not hidden, so the sticky header keeps working; chip rows still scroll on their own. */
 html,body{overflow-x:clip;overscroll-behavior-x:none}
-#reader-screen,#content{max-width:100%;overflow-x:clip}
+#reader-screen{max-width:100%;overflow-x:clip}
+#content{overflow-x:clip}
 #content{touch-action:pan-y pinch-zoom}
 /* The reading page's side margins on phones are kept steady by scripture-links.js. */
 /* The text-size setting also enlarges the home screen and the panels for finding things
    (passage picker, search results, word pop-up), not only the reading pages. */
-#home-screen,#pk-body,#sx-mode,#sx-chips,#sx-chips2,#sx-body,#gl-sheet>p,#gl-sheet>.gl-acts{zoom:var(--ts,1)}
+#home-screen,#sx-mode,#sx-chips,#sx-chips2,#sx-body,#gl-sheet>p,#gl-sheet>.gl-acts{zoom:var(--ts,1)}
 /* Past 200% only the reading text keeps growing: the home screen and finding panels stop at 200%, so they still fit a phone. */
-#home-screen,#pk-body,#gl-sheet>p,#gl-sheet>.gl-acts{zoom:min(var(--ts,1),2)}
+#home-screen,#gl-sheet>p,#gl-sheet>.gl-acts{zoom:min(var(--ts,1),2)}
 /* The search panel's rows stop growing at 160%, so it still fits a phone's width at the largest sizes. */
 #sx-chips,#sx-chips2,#sx-body{zoom:min(var(--ts,1),1.6)}
 #sx-mode{zoom:min(var(--ts,1),1.5)}
 .app-ver{white-space:normal!important}   /* may wrap at large text sizes */
 /* Verse-text tab, under the verse tab: shows the Bible words for the passage being read */
-#vtext-pill{position:fixed;left:env(safe-area-inset-left,0);top:calc(50% + 3.2rem);transform:translateY(-50%);z-index:90;display:none;align-items:center;justify-content:center;width:1.05rem;height:2.7rem;background:var(--ink-2);border:1px solid var(--hair);border-left:none;color:var(--gold);padding:0;border-radius:0 11px 11px 0;cursor:pointer;opacity:.45;touch-action:manipulation;-webkit-tap-highlight-color:transparent;font-family:var(--display);font-size:1.15rem;line-height:1}
-#vtext-pill::after{content:'';position:absolute;top:-6px;bottom:-11px;left:0;right:-16px}
-#vtext-pill:hover{opacity:.65}
 #vtext-backdrop{position:fixed;inset:0;background:rgba(4,9,16,.55);z-index:110;opacity:0;pointer-events:none;transition:opacity .2s}
 #vtext-backdrop.open{opacity:1;pointer-events:auto}
 #vtext-sheet{position:fixed;left:0;right:0;bottom:0;z-index:120;max-width:720px;margin:0 auto;background:var(--ink-2);border-top:1px solid var(--hair);border-radius:18px 18px 0 0;padding:1rem 1.2rem calc(1.2rem + env(safe-area-inset-bottom));transform:translateY(102%);transition:transform .24s ease;max-height:70vh;display:flex;flex-direction:column}
@@ -678,6 +671,64 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
 .rel-lbl{font-family:var(--display,Georgia),serif;color:var(--gold,#c9a84c);font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:.4rem}
 .rel-row{display:block;padding:.65rem 0;border-bottom:1px solid var(--hair-soft,rgba(200,169,90,.12));text-decoration:none;color:inherit;-webkit-tap-highlight-color:transparent}
 .rel-row:active{opacity:.7}.rel-t{display:block;color:var(--parch,#e8dcc8);font-size:1.05rem}.rel-s{display:block;color:var(--muted,#8e9db0);font-style:italic;font-size:.9rem;margin-top:.1rem}
+
+/* ── One-handed navigation (Dec 2026): a bar at the foot of the screen, big passage picker ── */
+:root{--bar:calc(7rem + env(safe-area-inset-bottom,0px))}
+body{padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) var(--bar) env(safe-area-inset-left,0px)}
+body.reading header{display:none}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:100;background:var(--ink-2);border-top:1px solid var(--hair-soft);padding:.25rem calc(.5rem + env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) calc(.5rem + env(safe-area-inset-left,0px));transition:transform .22s;font-family:system-ui,-apple-system,sans-serif}
+#bar.away{transform:translateY(100%)}
+.bar-row{display:flex;max-width:34rem;margin:0 auto}
+#bar button{background:none;border:0;border-radius:12px;color:var(--parch);font-family:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#bar-pas{height:3.1rem;gap:.4rem}
+#pg-prev,#pg-next{flex:1 1 0;min-width:0;font-size:1rem;white-space:nowrap;overflow:hidden}
+#bar #pg-prev,#bar #pg-next{color:var(--muted)}
+#pg-prev:disabled,#pg-next:disabled{visibility:hidden}
+body:not(.reading) #pg-prev,body:not(.reading) #pg-next{display:none}
+#ch-wrap{flex:1.9 1 0}
+#bar #ch-btn{background:var(--ink-3);border:1px solid var(--hair-soft);font-size:1.12rem;font-weight:600;letter-spacing:0;padding:0 .5rem}
+#bar #ch-btn.tight{font-size:.98rem}
+#bar-nav{height:3.6rem}
+#bar-nav button{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.25rem;font-size:.81rem;line-height:1.2;white-space:nowrap}
+#bar-nav svg{width:1.45rem;height:1.45rem;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+#lang-btn{display:block;margin:1rem auto -.6rem;background:none;border:1px solid var(--hair);border-radius:999px;color:var(--gold);font-family:var(--text);font-size:1rem!important;letter-spacing:0!important;min-height:2.75rem;padding:.3rem 1.2rem;cursor:pointer;touch-action:manipulation}
+#lang-btn[hidden]{display:none}
+#back-chip{top:auto;bottom:calc(var(--bar) + .8rem);max-width:calc(100% - 2rem);background:var(--ink-3)}
+#bm-toast{bottom:calc(var(--bar) + 1rem)}
+#mo-backdrop{position:fixed;inset:0;background:rgba(4,9,16,.55);z-index:110;opacity:0;pointer-events:none;transition:opacity .2s}
+#mo-backdrop.open{opacity:1;pointer-events:auto}
+#pk-sheet,#mo-sheet{position:fixed;left:0;right:0;bottom:0;z-index:120;max-width:40rem;margin:0 auto;display:flex;flex-direction:column;max-height:88vh;max-height:88dvh;overflow:hidden;padding:0;background:var(--ink);border-top:1px solid var(--hair-soft);border-radius:20px 20px 0 0;transform:translateY(102%);visibility:hidden;transition:transform .24s ease,visibility 0s .24s;font-family:system-ui,-apple-system,sans-serif}
+#pk-sheet.open,#mo-sheet.open{transform:none;visibility:visible;transition:transform .24s ease;box-shadow:0 -20px 40px rgba(0,0,0,.35)}
+#pk-sheet:before{display:none}
+.grab{flex:none;padding:.7rem 0 .6rem;touch-action:none;cursor:grab}
+.grab:before{content:"";display:block;width:2.8rem;height:5px;border-radius:3px;background:var(--faint);margin:0 auto}
+#pk-title{flex:none;font-family:inherit;font-size:1.2rem;font-weight:700;letter-spacing:0;text-transform:none;text-align:left;color:var(--parch);margin:0;padding:0 1.2rem .6rem}
+#pk-title[hidden]{display:none}
+#pk-body{flex:1 1 auto;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:0 .75rem .8rem;zoom:clamp(1,calc(var(--ts,1.2) / 1.2),1.5)}
+#pk-body .pk-b{display:block;width:100%;text-align:left;background:none;border:0;border-radius:12px;font-family:inherit;font-size:1.35rem;font-weight:600;color:var(--parch);min-height:3.4rem;padding:.3rem .7rem;white-space:normal;cursor:pointer;touch-action:manipulation}
+#pk-body .pk-b.here{background:var(--ink-2)}
+#pk-body .pk-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.5rem;padding:.3rem .2rem 1rem}
+#pk-body .pk-n{background:var(--ink-3);border:1px solid var(--hair-soft);border-radius:10px;color:var(--parch);font-family:inherit;font-size:1.2rem;font-weight:600;height:3.3rem;padding:0}
+#pk-body .pk-n.cur{background:var(--parch);color:var(--ink);border-color:var(--parch)}
+#pk-body .pk-intro{grid-column:1/-1;font-size:1.05rem;height:2.9rem}
+.pk-foot{flex:none;display:grid;gap:.6rem;background:var(--ink-2);border-top:1px solid var(--hair-soft);padding:.6rem .75rem calc(.65rem + env(safe-area-inset-bottom,0px))}
+.pk-foot .pk-lbl{font-family:inherit;font-size:.85rem;letter-spacing:0;text-transform:none;text-align:left;color:var(--muted);margin:0 0 -.35rem}
+.pk-frow{display:flex;gap:.5rem}
+.pk-chip{flex:1 1 0;min-width:0;min-height:3rem;border:1px solid var(--hair-soft);border-radius:12px;background:var(--ink-3);color:var(--parch);font-family:inherit;font-size:1rem;font-weight:600;padding:0 .25rem;white-space:nowrap;cursor:pointer;touch-action:manipulation}
+#pk-whole{flex-grow:1.7;background:var(--gold);color:var(--ink);border-color:var(--gold)}
+#mo-list{overflow-y:auto;overscroll-behavior:contain;padding:0 1.1rem .6rem}
+.mo-item{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--hair-soft);color:var(--parch);font-family:inherit;font-size:1.15rem;min-height:3.5rem;padding:.6rem .1rem;cursor:pointer;touch-action:manipulation}
+.mo-item:last-child{border-bottom:0}.mo-item b{font-weight:600}.mo-item small{display:block;color:var(--muted);font-size:.95rem;margin-top:.1rem}
+.sx-head{border-bottom:0;border-top:1px solid var(--hair-soft);padding:.6rem .6rem calc(.6rem + env(safe-area-inset-bottom,0px))}
+#sx{padding-top:env(safe-area-inset-top,0px)}
+#sx-body{order:-1;padding-bottom:1rem}
+.sx-mode{margin-top:.6rem}
+#sx.typing .sx-head{padding-bottom:.6rem}
+.copy-btn,summary .copy-btn,.bm-btn{opacity:.62}
+@media(max-width:350px){#pg-prev,#pg-next{font-size:.86rem;padding:0}#bar-nav button{font-size:.75rem}}
+@media(prefers-reduced-motion:reduce){#bar,#pk-sheet,#mo-sheet{transition:none!important}}
+@media print{#bar{display:none}}
+@media(orientation:landscape) and (max-height:480px){:root{--bar:calc(3.500rem + env(safe-area-inset-bottom,0px))}#bar{display:flex;gap:1rem}.bar-row{margin:0;flex:1;max-width:none}#bar-nav{height:3.1rem}#bar-nav svg{display:none}}
 </style>
 <link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
@@ -686,18 +737,6 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
 
 <header>
   <h1 onclick="showHome()">Soli Deo Gloria</h1>
-  <nav id="reader-nav" style="display:none">
-    <button id="home-btn" onclick="showHome()" aria-label="Home" title="Home"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 11 12 4l8.5 7"/><path d="M6 9.5V20h12V9.5"/></svg></button>
-    <button id="prev-btn" onclick="navigate(-1)" aria-label="Previous chapter">&#8592;</button>
-    <div id="ch-wrap">
-      <button id="ch-btn" onclick="pkOpen()"><span id="ch-label"></span><svg viewBox="0 0 12 8" width="11" height="8" aria-hidden="true"><path d="M1 1.75 6 6.25 11 1.75" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <select id="unit-select" onchange="goTo(+this.value)" aria-label="Choose a chapter"></select>
-    </div>
-    <button id="next-btn" onclick="navigate(1)" aria-label="Next chapter">&#8594;</button>
-    <button id="sx-btn" onclick="sxOpen()" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
-    <button id="ts-btn" onclick="tsOpen()" aria-label="Text and display" title="Text and display"><small>A</small>A</button>
-    <button id="lang-btn" onclick="langToggle()" hidden></button>
-  </nav>
 </header>
 
 <div id="home-screen">
@@ -705,35 +744,47 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
 </div>
 
 <div id="reader-screen">
+  <button id="lang-btn" onclick="langToggle()" hidden></button>
   <main id="content"></main>
   <footer>Soli Deo Gloria &mdash; To God Alone Be Glory</footer>
 </div>
 <div id="sx" role="dialog" aria-label="Search">
+  <div class="sx-say" id="sx-say" aria-live="polite" onclick="sxMicStop()"></div>
+  <div class="sx-mode" id="sx-mode"></div>
+  <div class="sx-chips" id="sx-chips"></div>
+  <div class="sx-chips sx-chips2" id="sx-chips2" style="display:none"></div>
+  <div id="sx-body"></div>
   <div class="sx-head">
     <button onclick="sxClose()" aria-label="Close search">&#8249;</button>
     <div class="sx-box"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><input id="sx-q" type="search" placeholder="Search, or ask a question" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-label="Search the commentary">
       <button class="sx-clear" id="sx-clear" onclick="sxClear()" aria-label="Clear">&#10005;</button>
       <button class="sx-mic" id="sx-mic" onclick="sxMic()" aria-label="Search by voice" title="Search by voice" hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></button></div>
   </div>
-  <div class="sx-say" id="sx-say" aria-live="polite" onclick="sxMicStop()"></div>
-  <div class="sx-mode" id="sx-mode"></div>
-  <div class="sx-chips" id="sx-chips"></div>
-  <div class="sx-chips sx-chips2" id="sx-chips2" style="display:none"></div>
-  <div id="sx-body"></div>
 </div>
-<div id="pager">
-  <button id="pg-prev" onclick="navigate(-1)" aria-label="Previous chapter">&#8592; <span class="pg-lbl" id="pg-prev-lbl"></span></button>
-  <button id="pg-next" onclick="navigate(1)" aria-label="Next chapter"><span class="pg-lbl" id="pg-next-lbl"></span> &#8594;</button>
+<div id="bar" role="navigation" aria-label="Main">
+  <div class="bar-row" id="bar-pas">
+    <button id="pg-prev" onclick="navigate(-1)" aria-label="Previous chapter"><span aria-hidden="true">&#8249;</span> <span class="pg-lbl" id="pg-prev-lbl"></span></button>
+    <div id="ch-wrap">
+      <button id="ch-btn" onclick="pkOpen()"><span id="ch-label">Go to a passage</span></button>
+      <select id="unit-select" onchange="goTo(+this.value)" aria-label="Choose a chapter"></select>
+    </div>
+    <button id="pg-next" onclick="navigate(1)" aria-label="Next chapter"><span class="pg-lbl" id="pg-next-lbl"></span> <span aria-hidden="true">&#8250;</span></button>
+  </div>
+  <div class="bar-row" id="bar-nav">
+    <button onclick="showHome()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg>Home</button>
+    <button onclick="barGo('st')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.500-5-2-8-2v14c3 0 6 .5 8 2 2-1.500 5-2 8-2V4c-3 0-6 .5-8 2zm0 0v14"/></svg>Studies</button>
+    <button id="bt-btn" onclick="openVerseText()" style="display:none"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h13v18H7a2 2 0 0 1-2-2V4.500M5 19a2 2 0 0 1 2-2h12M12 6v7M9.500 8.500h5"/></svg>Bible text</button>
+    <button onclick="sxOpen()"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>Search</button>
+    <button onclick="moOpen()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>More</button>
+  </div>
 </div>
 
-<button id="vjump-pill" onclick="openVerseJump()" aria-label="Jump to verse" title="Jump to verse">
-  <svg viewBox="0 0 24 24" width="10" height="10" fill="currentColor" aria-hidden="true">
-    <rect x="3"  y="3"  width="5" height="5" rx="1"/><rect x="9.5" y="3"  width="5" height="5" rx="1"/><rect x="16" y="3"  width="5" height="5" rx="1"/>
-    <rect x="3"  y="9.5" width="5" height="5" rx="1"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><rect x="16" y="9.5" width="5" height="5" rx="1"/>
-    <rect x="3"  y="16" width="5" height="5" rx="1"/><rect x="9.5" y="16" width="5" height="5" rx="1"/><rect x="16" y="16" width="5" height="5" rx="1"/>
-  </svg>
-</button>
-
+<div id="mo-backdrop" onclick="moClose()"></div>
+<div id="mo-sheet" role="dialog" aria-label="More">
+  <div class="grab"></div>
+  <div id="mo-list"></div>
+  <div class="pk-foot"><div class="pk-frow"><button class="pk-chip" onclick="moClose()">Close</button></div></div>
+</div>
 
 <div id="gl-backdrop" onclick="glClose()"></div>
 <div id="gl-sheet" role="dialog" aria-label="Term">
@@ -760,30 +811,29 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <div class="ts-val" id="ts-val"></div>
   <div class="ts-sample">&ldquo;Your word is a lamp to my feet and a light to my path.&rdquo; &mdash; Psalm 119:105</div>
   <div class="ds-lbl">Typeface</div>
-  <div class="ds-opts" id="ds-font">
+  <div class="ds-opts ds-three" id="ds-font">
+    <button class="ds-opt" data-v="georgia" onclick="dsSet({font:'georgia'})"><span class="ds-a" style="font-family:Georgia,serif">Aa</span>Georgia</button>
     <button class="ds-opt" data-v="classic" onclick="dsSet({font:'classic'})"><span class="ds-a ds-a-classic">Aa</span>Classic</button>
-    <button class="ds-opt" data-v="clear" onclick="dsSet({font:'clear'})"><span class="ds-a ds-a-clear">Aa</span>Clear, easier to read</button>
+    <button class="ds-opt" data-v="clear" onclick="dsSet({font:'clear'})"><span class="ds-a ds-a-clear">Aa</span>Clear</button>
   </div>
   <button class="ds-toggle" id="ds-bold" onclick="dsSet({bold:!Display.get().bold})" aria-pressed="false"><span class="ds-box"></span>Heavier, bolder text</button>
   <div class="ds-lbl">Colours</div>
-  <div class="ds-opts ds-four" id="ds-theme">
+  <div class="ds-opts ds-three" id="ds-theme">
+    <button class="ds-opt" data-v="slate" onclick="dsSet({theme:'slate'})"><span class="ds-sw ds-sw-slate">Aa</span>Slate</button>
     <button class="ds-opt" data-v="night" onclick="dsSet({theme:'night'})"><span class="ds-sw ds-sw-night">Aa</span>Night</button>
     <button class="ds-opt" data-v="light" onclick="dsSet({theme:'light'})"><span class="ds-sw ds-sw-light">Aa</span>Light</button>
     <button class="ds-opt" data-v="sepia" onclick="dsSet({theme:'sepia'})"><span class="ds-sw ds-sw-sepia">Aa</span>Sepia</button>
     <button class="ds-opt" data-v="contrast" onclick="dsSet({theme:'contrast'})"><span class="ds-sw ds-sw-contrast">Aa</span>High contrast</button>
   </div>
-  <button class="ts-reset" onclick="tsSet(1);dsSet({theme:'night',font:'classic',bold:false})">Back to the normal look</button>
+  <button class="ts-reset" onclick="tsSet(1.2);dsSet({theme:'slate',font:'georgia',bold:false})">Back to the normal look</button>
 </div>
 <div id="pk-backdrop" onclick="pkClose()"></div>
 <div id="pk-sheet" role="dialog" aria-label="Go to a passage">
-  <div class="pk-head">
-    <button class="pk-back" id="pk-back" onclick="pkBack()">&#8249; Back</button>
-    <span class="pk-title" id="pk-title">Go to a Passage</span>
-    <button class="vjump-close" onclick="pkClose()" aria-label="Close">&#10005;</button>
-  </div>
+  <div class="grab"></div>
+  <h2 id="pk-title" hidden></h2>
   <div id="pk-body"></div>
+  <div class="pk-foot" id="pk-foot"></div>
 </div>
-<button id="vtext-pill" onclick="openVerseText()" aria-label="Show the Bible text for this passage" title="Show the verses">&#8220;</button>
 <div id="vtext-backdrop" onclick="closeVerseText()"></div>
 <div id="vtext-sheet" role="dialog" aria-label="The verses">
   <div class="vt-head"><span class="vt-title" id="vt-title"></span>
@@ -801,8 +851,8 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=5629"></script>
-<script src="semantic.js?v=5629"></script>
+<script src="scripture-links.js?v=5630"></script>
+<script src="semantic.js?v=5630"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1102,6 +1152,7 @@ var placeTurn = 0;
 function placePut(a) {
   var turn = ++placeTurn, y0 = -1, t0 = 0, box = document.getElementById('content');
   function find() {
+    if (a.el) return document.getElementById(a.el);
     var s = a.e === 'content' ? box : document.getElementById(a.e);
     return s ? placeBlocks(s)[a.n] || s : null;
   }
@@ -1110,7 +1161,6 @@ function placePut(a) {
     var el = find();
     if (!el) { if (y0 < 0) { window.scrollTo(0, a.y || 0); y0 = scrollY; } return; }
     var t = el.getBoundingClientRect().top;
-    if (y0 >= 0 && Math.abs(scrollY - y0) > 2 && Math.abs(t - t0) > 2) { placeTurn++; return; }
     if (y0 < 0) for (var d = el; d && d !== box; d = d.parentNode) if (d.nodeName === 'DETAILS') d.open = true;
     window.scrollTo(0, Math.max(0, scrollY + el.getBoundingClientRect().top - a.off));
     y0 = scrollY; t0 = el.getBoundingClientRect().top;
@@ -1138,7 +1188,7 @@ function langBtnUpdate() {
   b.hidden = !on;
   if (!on) return;
   var de = curLang === 'de';
-  b.textContent = de ? 'EN' : 'DE';
+  b.textContent = de ? 'Read in English' : 'Auf Deutsch lesen';
   b.setAttribute('lang', de ? 'en' : 'de');
   b.setAttribute('aria-label', de ? 'Read in English' : 'Auf Deutsch lesen');
   b.title = de ? 'Read in English' : 'Auf Deutsch lesen';
@@ -1515,12 +1565,10 @@ function currentEntryIndex() {
 }
 
 function refreshVersePill() {
-  var pill = document.getElementById('vjump-pill');
   var inReader = document.getElementById('reader-screen').style.display !== 'none';
-  pill.style.display = (verseEntries.length && inReader) ? 'flex' : 'none';
   var ch = currentData && currentKeys && curChap(currentKeys[currentIdx]);
   vtVerses = ch && ch.text && verseEntries.length ? splitVerses(ch.text) : null;
-  document.getElementById('vtext-pill').style.display = (vtVerses && inReader) ? 'flex' : 'none';
+  document.getElementById('bt-btn').style.display = (vtVerses && inReader) ? 'flex' : 'none';
   if (vtVerses) vtMarkRefs();
 }
 
@@ -1652,6 +1700,8 @@ function jumpToVerse(v) {
   closeVerseJump(); placeTurn++;
   if (ei === undefined) return;
   scrollToEl(document.getElementById(verseEntries[ei].id));
+  barShow(true);
+  placePut({ el: verseEntries[ei].id, off: headerOffset() });   // again as late lines above it settle
 }
 
 function jumpToTop() { closeVerseJump(); window.scrollTo(0, 0); }
@@ -1673,66 +1723,77 @@ function pkLabel(r) {
   return PK_ABBR[r.b] + ' ' + (one && r.v ? r.v : r.c + (r.v ? ':' + r.v : ''));
 }
 
-function pkOpen() {
-  closeVerseJump();
-  // Open where the reader already is: in a Bible book, start at its chapters.
-  if (currentBook && PK_ABBR[currentBook.id] && document.getElementById('reader-screen').style.display !== 'none') {
-    pk.book = currentBook; pk.data = { id: currentBook.id, d: currentData };
-    pkChapters();
-  } else {
-    pkBooks();
-  }
+function pkShow() {
   document.getElementById('pk-backdrop').classList.add('open');
   document.getElementById('pk-sheet').classList.add('open');
 }
+function pkOpen() {
+  closeVerseJump();
+  var here = pkHere();
+  if (here) { pk.book = here; pk.data = { id: here.id, d: currentData }; } else pk.book = null;
+  pkBooks(); pkShow(); pkPlace();
+}
+// The Bible book being read now, if any.
+function pkHere() { return currentBook && PK_ABBR[currentBook.id] && currentData && document.getElementById('reader-screen').style.display !== 'none' ? currentBook : null; }
 function pkClose() {
   document.getElementById('pk-backdrop').classList.remove('open');
   document.getElementById('pk-sheet').classList.remove('open');
 }
-function pkBack() { if (pk.step === 'verses' && pk.book.chapters > 1) pkChapters(); else pkBooks(); }
-function pkHead(title, back) {
-  document.getElementById('pk-title').textContent = title;
-  document.getElementById('pk-back').style.visibility = back ? 'visible' : 'hidden';
-  document.getElementById('pk-sheet').scrollTop = 0;
-}
+function pkTitle(s) { var h = document.getElementById('pk-title'); h.textContent = s; h.hidden = !s; }
 
+// Every book in Bible order; the chosen one unfolds its chapters in place.
 function pkBooks() {
-  pk.step = 'books'; pkHead('Choose a Book', false);
-  var h = '', rec = pkRecent();
-  if (rec.length) {
-    h += '<div class="pk-lbl">Recent</div><div class="pk-recent">'
-      + rec.map(function(r, i){ return '<button class="pk-rc" onclick="pkRecentGo(' + i + ')">' + pkLabel(r) + '</button>'; }).join('')
-      + '</div>';
-  }
-  var books = pkBible(), gi = 0, left = PK_GROUP[0][0], cls = [];
-  books.forEach(function(b){ if (left === 0) { gi++; left = PK_GROUP[gi][0]; } cls.push('g' + PK_GROUP[gi][1]); left--; });
-  ['OT', 'NT'].forEach(function(t){
-    h += '<div class="pk-lbl">' + (t === 'OT' ? 'Old Testament' : 'New Testament') + '</div><div class="pk-books">';
-    books.forEach(function(b, i){
-      if (b.testament !== t) return;
-      var cur = currentBook && currentBook.id === b.id ? ' cur' : '';
-      h += '<button class="pk-b ' + cls[i] + cur + '" onclick="pkPickBook(\'' + b.id + '\')" title="' + b.title + '">' + PK_ABBR[b.id] + '</button>';
-    });
+  pk.step = 'books'; pkTitle('');
+  var here = pkHere(), now = here ? currentKeys[currentIdx] : null, h = '';
+  pkBible().forEach(function(b){
+    var on = pk.book && pk.book.id === b.id && b.chapters > 1;
+    h += '<button class="pk-b' + (here === b ? ' here' : '') + '" id="pk-b-' + b.id + '" aria-expanded="' + !!on + '" onclick="pkPickBook(\'' + b.id + '\')">' + b.title + '</button>';
+    if (!on) return;
+    h += '<div class="pk-grid" id="pk-open"><button class="pk-n pk-intro' + (here === b && now === 0 ? ' cur' : '') + '" onclick="pkGo(\'' + b.id + '\',0,0)">Introduction</button>';
+    for (var c = 1; c <= b.chapters; c++)
+      h += '<button class="pk-n' + (here === b && c === now ? ' cur' : '') + '" onclick="pkPickChapter(' + c + ')">' + c + '</button>';
     h += '</div>';
   });
   document.getElementById('pk-body').innerHTML = h;
+  var rh = '', n = 0;
+  pkRecent().forEach(function(r, i){
+    if (n >= 3 || (here && r.b === here.id && r.c === now)) return;
+    n++; rh += '<button class="pk-chip" onclick="pkRecentGo(' + i + ')">' + pkLabel(r) + '</button>';
+  });
+  document.getElementById('pk-foot').innerHTML = (rh ? '<div class="pk-lbl">Recent</div><div class="pk-frow">' + rh + '</div>' : '')
+    + '<div class="pk-frow"><button class="pk-chip" onclick="pkClose()">Close</button>'
+    + '<button class="pk-chip" onclick="pkJump(\'genesis\')" aria-label="Old Testament">Old</button>'
+    + '<button class="pk-chip" onclick="pkJump(\'matthew\')" aria-label="New Testament">New</button>'
+    + (here && now ? '<button class="pk-chip" onclick="pkVersesHere()">Verse</button>' : '') + '</div>';
+  if (pk.book) pkLoad(pk.book.id);   // warm the book while the reader chooses a chapter
+}
+// Scroll the list so the open book and its chapters are in the thumb's reach.
+function pkPlace() {
+  var l = document.getElementById('pk-body');
+  if (!pk.book) { l.scrollTop = 0; return; }
+  var s = document.getElementById('pk-b-' + pk.book.id), g = document.getElementById('pk-open'), c = g && g.querySelector('.cur');
+  var lt = l.getBoundingClientRect(), z = lt.height / l.clientHeight || 1, y = function(e){ return e.getBoundingClientRect().top - lt.top; };
+  var sy = y(s), end = g ? y(g) + g.getBoundingClientRect().height : sy + 60, cy = c ? y(c) : sy;
+  var by = Math.min(sy, end - lt.height);                  // the whole grid if it fits, else from the book's name
+  if (end - sy > lt.height) by = sy;
+  if (cy - by > lt.height - 70) by = cy - lt.height / 2;   // and always the chapter being read
+  l.scrollTop += by / z;
+}
+function pkJump(id) {
+  var l = document.getElementById('pk-body'), r = l.getBoundingClientRect();
+  l.scrollTop += (document.getElementById('pk-b-' + id).getBoundingClientRect().top - r.top) / (r.height / l.clientHeight || 1);
 }
 
 function pkPickBook(id) {
-  pk.book = BOOKS.find(function(b){ return b.id === id; });
-  if (pk.book.chapters === 1) { pk.ch = 1; pkVerses(); return; }   // Obadiah, Philemon, 2–3 John, Jude
-  pkChapters();
+  var b = BOOKS.find(function(b){ return b.id === id; });
+  if (b.chapters === 1) { pk.book = b; pk.ch = 1; pkVerses(); return; }   // Obadiah, Philemon, 2–3 John, Jude
+  pk.book = pk.book && pk.book.id === id && document.getElementById('pk-open') ? null : b;
+  var l = document.getElementById('pk-body'), y = l.scrollTop;
+  pkBooks();
+  if (pk.book) pkPlace(); else l.scrollTop = y;
 }
-
-function pkChapters() {
-  pk.step = 'chapters'; pkHead(pk.book.title, true);
-  var here = currentBook && currentBook.id === pk.book.id && currentKeys ? currentKeys[currentIdx] : null;
-  var h = '<button class="pk-wide" onclick="pkGo(\'' + pk.book.id + '\',0,0)">Introduction to ' + pk.book.title + '</button><div class="pk-grid">';
-  for (var c = 1; c <= pk.book.chapters; c++)
-    h += '<button class="pk-n' + (c === here ? ' cur' : '') + '" onclick="pkPickChapter(' + c + ')">' + c + '</button>';
-  document.getElementById('pk-body').innerHTML = h + '</div>';
-  pkLoad(pk.book.id);   // warm the book while the reader chooses a chapter
-}
+function pkVersesHere() { pk.book = pkHere(); pk.data = { id: pk.book.id, d: currentData }; pk.ch = currentKeys[currentIdx]; pkVerses(); }
+function pkToBooks() { pkBooks(); pkPlace(); }
 
 function pkLoad(id) {
   if (pk.data && pk.data.id === id && pk.data.d) return Promise.resolve(pk.data.d);
@@ -1758,8 +1819,10 @@ function pkPickChapter(c) { pk.ch = c; pkVerses(); }
 function pkVerses() {
   pk.step = 'verses';
   var title = (pk.book.id === 'psalms' ? 'Psalm ' : pk.book.title + ' ') + pk.ch;
-  pkHead(title, pk.book.chapters > 1);
-  if (pk.book.chapters === 1) document.getElementById('pk-back').style.visibility = 'visible';
+  pkTitle(title + ': choose a verse');
+  document.getElementById('pk-foot').innerHTML = '<div class="pk-frow"><button class="pk-chip" onclick="pkClose()">Close</button>'
+    + '<button class="pk-chip" onclick="pkToBooks()">&#8249; Books</button>'
+    + '<button class="pk-chip" id="pk-whole" onclick="pkGo(\'' + pk.book.id + '\',' + pk.ch + ',0)">Whole chapter</button></div>';
   var body = document.getElementById('pk-body');
   body.innerHTML = '<div class="pk-wait">Opening ' + title + '&hellip;</div>';
   var id = pk.book.id, c = pk.ch;
@@ -1769,13 +1832,71 @@ function pkVerses() {
     if (!max) { pkGo(id, c, 0); return; }     // no verse-level entries: open the chapter
     var sameCh = currentBook && currentBook.id === id && currentKeys && currentKeys[currentIdx] === c && verseEntries.length;
     var curE = sameCh ? verseEntries[currentEntryIndex()] : null;
-    var h = (pk.book.chapters === 1 ? '<button class="pk-wide" onclick="pkGo(\'' + id + '\',0,0)">Introduction to ' + pk.book.title + '</button>' : '')
-      + '<button class="pk-wide" onclick="pkGo(\'' + id + '\',' + c + ',0)">&#8593; Top of ' + title + '</button><div class="pk-grid">';
+    var h = '<div class="pk-grid">' + (pk.book.chapters === 1 ? '<button class="pk-n pk-intro" onclick="pkGo(\'' + id + '\',0,0)">Introduction</button>' : '');
     for (var v = 1; v <= max; v++)
       h += '<button class="pk-n' + (curE && v >= curE.start && v <= curE.end ? ' cur' : '') + '" onclick="pkGo(\'' + id + '\',' + c + ',' + v + ')">' + v + '</button>';
-    body.innerHTML = h + '</div>';
+    body.innerHTML = h + '</div>'; body.scrollTop = 0;
+    var cu = body.querySelector('.cur'), bt = body.getBoundingClientRect(), d1 = cu ? cu.getBoundingClientRect().top - bt.top : 0;
+    if (d1 > bt.height - 70) body.scrollTop = d1 - bt.height / 2;
   }).catch(function(){ body.innerHTML = '<div class="pk-wait">Could not open ' + title + '.</div>'; });
 }
+
+/* ── The bar at the foot of the screen: it slides away as the reader reads down
+   and comes back on scrolling up a little, at the ends of a chapter and on the home screen. */
+var barY = 0, barRun = 0, barHold = true;   // held until the reader's own hand moves the page
+['touchstart', 'wheel', 'keydown', 'pointerdown'].forEach(function(n) { window.addEventListener(n, function() { barHold = false; }, { passive: true, capture: true }); });
+function barShow(on) { document.getElementById('bar').classList.toggle('away', !on); barRun = 0; if (on) barHold = true; }
+window.addEventListener('scroll', function() {
+  var y = Math.max(0, scrollY), d = y - barY; barY = y;
+  if (!document.body.classList.contains('reading') || y < 40 || y + innerHeight > document.documentElement.scrollHeight - 60) { barShow(true); barHold = false; return; }
+  if (Math.abs(d) > innerHeight) { barShow(true); return; }   // a jump, not reading
+  barRun = d * barRun >= 0 ? barRun + d : d;
+  if (barRun > 50 && !barHold) barShow(false);
+  else if (barRun < -25) { barShow(true); barHold = false; }
+}, { passive: true });
+// Home, with one of its lists open.
+function barGo(sec) {
+  showHome();
+  var body = document.getElementById('body-' + sec), row = document.getElementById('sec-' + sec);
+  if (!body || !row) return;
+  body.style.maxHeight = 'none'; row.querySelector('.section-chevron').classList.add('open');
+  window.scrollTo(0, scrollY + row.getBoundingClientRect().top - headerOffset());
+}
+function moOpen() {
+  pkClose(); tsClose(); closeVerseJump();
+  var lb = document.getElementById('lang-btn'), de = !lb.hidden && document.body.classList.contains('reading');
+  var it = function(go, name, sub, lang) { return '<button class="mo-item"' + (lang ? ' lang="' + lang + '"' : '') + ' onclick="moClose();' + go + '"><b>' + name + '</b>' + (sub ? '<small>' + sub + '</small>' : '') + '</button>'; };
+  document.getElementById('mo-list').innerHTML =
+    it('tsOpen()', 'Text &amp; display', 'Size, lettering and colours')
+    + (de ? it('langToggle()', lb.textContent, '', lb.getAttribute('lang')) : '')
+    + it("barGo('bm')", 'Bookmarks', bmCountLabel())
+    + it("barGo('ref')", 'Reference', 'Dictionary, people, timeline, creeds and more')
+    + it("openBook('positions')", 'Where We Stand', 'Our positions at a glance')
+    + it("barGo('prayer')", 'Monthly Prayer', '')
+    + it("showHome();dlToggle();window.scrollTo(0,document.body.scrollHeight)", 'Offline reading', 'Keep everything on this device');
+  document.getElementById('mo-backdrop').classList.add('open');
+  document.getElementById('mo-sheet').classList.add('open');
+}
+function moClose() {
+  document.getElementById('mo-backdrop').classList.remove('open');
+  document.getElementById('mo-sheet').classList.remove('open');
+}
+document.querySelectorAll('.grab').forEach(function(g) {
+  var y = null, s = g.parentNode;
+  g.addEventListener('pointerdown', function(e) { y = e.clientY; try { g.setPointerCapture(e.pointerId); } catch (x) {} s.style.transition = 'none'; });
+  g.addEventListener('pointermove', function(e) { if (y !== null) s.style.transform = 'translateY(' + Math.max(0, e.clientY - y) + 'px)'; });
+  ['pointerup', 'pointercancel'].forEach(function(n) { g.addEventListener(n, function(e) {
+    if (y === null) return;
+    var d = e.clientY - y; y = null; s.style.transition = ''; s.style.transform = '';
+    if (d > 60 && n === 'pointerup') { if (s.id === 'pk-sheet') pkClose(); else moClose(); }
+  }); });
+});
+// The search box sits at the foot of the screen: keep it above the phone's keyboard.
+if (window.visualViewport) ['resize', 'scroll'].forEach(function(n) { visualViewport.addEventListener(n, function() {
+  var s = document.getElementById('sx'), vv = visualViewport, up = innerHeight - vv.height > 80 && vv.scale < 1.02;
+  s.style.top = up ? vv.offsetTop + 'px' : ''; s.style.height = up ? vv.height + 'px' : ''; s.style.bottom = up ? 'auto' : '';
+  s.classList.toggle('typing', up);
+}); });
 
 function pkRecentGo(i) { var r = pkRecent()[i]; if (r) pkGo(r.b, r.c, r.v); }
 
@@ -1805,7 +1926,7 @@ var pkAfterOpen = null;
 
 /* ── Text size: a slider from 80% to 200% in 5% steps (25 sizes). Scales the
    reading area (<main>) through the --ts variable set in scripture-links.js. ── */
-function tsGet() { return parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--ts')) || 1; }
+function tsGet() { return parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--ts')) || 1.2; }
 function tsSet(v) {
   v = Math.min(3, Math.max(0.8, Math.round(v * 20) / 20));
   var y = window.scrollY, h = document.documentElement.scrollHeight;
@@ -1815,7 +1936,7 @@ function tsSet(v) {
   if (h > 0) window.scrollTo(0, y * document.documentElement.scrollHeight / h);
   var r = document.getElementById('ts-range'); if (r) r.value = Math.round(v * 100);
   var lab = document.getElementById('ts-val');
-  if (lab) lab.textContent = Math.round(v * 100) + '%' + (v === 1 ? ' · normal' : '');
+  if (lab) lab.textContent = Math.round(v * 100) + '%' + (v === 1.2 ? ' · normal' : '');
   var hv = document.getElementById('ts-home-val'); if (hv) hv.textContent = tsHomeLabel(v);
   syncHeaderOffset();
 }
@@ -1839,12 +1960,12 @@ function tsStep(d) { tsSet(tsGet() + d * 0.05); }
   ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(function (t) { r.addEventListener(t, function () { drag = false; }); });
 })();
 /* Typeface, heavier text and colour scheme (display.js applies them on every page). */
-var DS_NAMES = { night: 'Night', light: 'Light', sepia: 'Sepia', contrast: 'High contrast' };
+var DS_NAMES = { slate: 'Slate', night: 'Night', light: 'Light', sepia: 'Sepia', contrast: 'High contrast' };
 function tsHomeLabel(v) {
-  var d = window.Display ? Display.get() : { theme: 'night', font: 'classic', bold: false };
+  var d = window.Display ? Display.get() : { theme: 'slate', font: 'georgia', bold: false };
   var bits = [Math.round((v || tsGet()) * 100) + '%'];
-  if (d.theme !== 'night') bits.push(DS_NAMES[d.theme]);
-  if (d.font === 'clear') bits.push('Clear');
+  if (d.theme !== 'slate') bits.push(DS_NAMES[d.theme]);
+  if (d.font !== 'georgia') bits.push(d.font === 'clear' ? 'Clear' : 'Classic');
   if (d.bold) bits.push('Bold');
   return bits.join(' · ');
 }
@@ -2237,7 +2358,7 @@ function sxWordRx(terms) {
 function sxIsOpen() { return document.getElementById('sx').classList.contains('open'); }
 function sxOpen(restore) {
   var el = document.getElementById('sx'), q = document.getElementById('sx-q');
-  backChipHide(); pkClose(); tsClose(); closeVerseJump();
+  backChipHide(); pkClose(); tsClose(); moClose(); closeVerseJump();
   el.classList.add('open'); document.body.classList.add('sx-open');
   // Opened from Where We Stand, search that page first; elsewhere, drop that filter.
   if (!restore) { var onPos = currentBook && currentBook.id === 'positions' && document.body.classList.contains('reading');
@@ -2735,9 +2856,7 @@ window.addEventListener('scroll', function() {
 function showHome() {
   document.getElementById('home-screen').style.display = '';
   document.getElementById('reader-screen').style.display = 'none';
-  document.getElementById('reader-nav').style.display = 'none';
-  document.getElementById('vjump-pill').style.display = 'none';
-  document.getElementById('vtext-pill').style.display = 'none';
+  document.getElementById('bt-btn').style.display = 'none';
   document.body.classList.remove('reading');
   closeVerseJump();
   pkClose();
@@ -2745,6 +2864,8 @@ function showHome() {
   backChipHide();
   if (window.RefCard) RefCard.close('went home');
   document.title = 'Soli Deo Gloria';
+  var hl = document.getElementById('ch-label'); hl.dataset.full = hl.textContent = 'Go to a passage'; hl.dataset.short = '';
+  document.getElementById('ch-wrap').classList.remove('native'); moClose(); barShow(true);
   homeContinue();
   bmUndoItem = null; bmHome();
   ['ot','nt','st','ref','prayer','bm'].forEach(function(id) {
@@ -2787,7 +2908,6 @@ function continueReading(id) {
   if (currentBook && currentBook.id === id && currentData && k !== null && currentData[+k] !== undefined) {
     document.getElementById('home-screen').style.display = 'none';
     document.getElementById('reader-screen').style.display = 'block';
-    document.getElementById('reader-nav').style.display = 'flex';
     document.body.classList.add('reading');
     document.title = currentBook.title;
     render(currentKeys.indexOf(+k));
@@ -3006,7 +3126,6 @@ function openBook(id) {
   localStorage.setItem('last-book', id);
   document.getElementById('home-screen').style.display = 'none';
   document.getElementById('reader-screen').style.display = 'block';
-  document.getElementById('reader-nav').style.display = 'flex';
   document.body.classList.add('reading');
   document.title = currentBook.title;
   document.getElementById('content').innerHTML = '<p style="padding:2rem;color:#a09070;text-align:center">Loading&hellip;</p>';
@@ -3119,7 +3238,7 @@ function render(idx) {
   var abbr = isDe() ? DE_BOOK_SHORT[currentBook.id] || PK_ABBR[currentBook.id] : PK_ABBR[currentBook.id];
   el.dataset.short = bible ? (k === 0 ? abbr + ' \u00b7 ' + T('Intro', 'Einl.') : abbr + ' ' + k) : '';
   fitChLabel();
-  document.getElementById('ch-wrap').classList.toggle('native', !bible);
+  document.getElementById('ch-wrap').classList.toggle('native', !bible); barShow(true);
   localStorage.setItem(currentBook.id + '-pos', k);
   try { var tt = document.createElement('div'); tt.innerHTML = ch.title || ch.subtitle || ''; localStorage.setItem(currentBook.id + '-' + k + '-title', tt.textContent.replace(/</g, '')); } catch (e) {}
 
@@ -3258,10 +3377,8 @@ function render(idx) {
   refreshVersePill();
 
   // Prev/next button state
-  document.getElementById('prev-btn').disabled = (idx === 0 && !prevBook());
-  document.getElementById('next-btn').disabled = (idx === currentKeys.length - 1 && !nextBook());
-  document.getElementById('pg-prev').disabled = document.getElementById('prev-btn').disabled;
-  document.getElementById('pg-next').disabled = document.getElementById('next-btn').disabled;
+  document.getElementById('pg-prev').disabled = idx === 0 && !prevBook();
+  document.getElementById('pg-next').disabled = idx === currentKeys.length - 1 && !nextBook();
   document.getElementById('pg-prev-lbl').textContent = pagerLabel(-1);
   document.getElementById('pg-next-lbl').textContent = pagerLabel(1);
 
@@ -3313,9 +3430,9 @@ function pagerLabel(dir) {
   if (isDe() && i >= 0 && i < currentKeys.length && deHas(currentBook.id, currentKeys[i])) { var dk = currentKeys[i], da = DE_BOOK_SHORT[currentBook.id]; return dk === 0 ? da + ' \u00b7 Einl.' : da + ' ' + dk; }
   if (i < 0 || i >= currentKeys.length) {
     var b = dir < 0 ? prevBook() : nextBook();
-    return b ? (PK_ABBR[b.id] || b.title) : '';
+    return b ? (PK_ABBR[b.id] || (dir < 0 ? 'Back' : 'Next')) : '';
   }
-  if (!bible) return dir < 0 ? 'Previous' : 'Next';
+  if (!bible) return dir < 0 ? 'Back' : 'Next';
   var k = currentKeys[i], ref = currentData[k].ref || '';
   if (k === 0) return PK_ABBR[currentBook.id] + ' \u00b7 Intro';
   return /\d/.test(ref) ? PK_ABBR[currentBook.id] + ' ' + k : ref;
@@ -3619,7 +3736,6 @@ function bmGo(i) {
   if (currentBook && currentBook.id === it.b && currentData && currentData[it.c] !== undefined) {
     document.getElementById('home-screen').style.display = 'none';
     document.getElementById('reader-screen').style.display = 'block';
-    document.getElementById('reader-nav').style.display = 'flex';
     document.body.classList.add('reading');
     document.title = currentBook.title;
     render(currentKeys.indexOf(it.c)); land();
@@ -3803,7 +3919,7 @@ if ('serviceWorker' in navigator) {
   navigator.serviceWorker.addEventListener('controllerchange', function(){ if (swHad) swNew = true; swHad = true; });
   document.addEventListener('visibilitychange', function() {
     if (document.hidden) { swAway = Date.now(); return; }
-    var busy = document.querySelector('#sx.open,#pk-sheet.open,#vjump-sheet.open,#ts-sheet.open') || (window.RefCard && RefCard.isOpen());
+    var busy = document.querySelector('#sx.open,#pk-sheet.open,#mo-sheet.open,#vjump-sheet.open,#ts-sheet.open') || (window.RefCard && RefCard.isOpen());
     if (swNew && swAway && Date.now() - swAway > 600000 && !busy) { window.location.reload(); return; }
     if (swReg) swReg.update().catch(function(){});
   });

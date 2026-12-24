@@ -53,7 +53,7 @@
     nav.appendChild(back); nav.appendChild(home);
     document.body.appendChild(nav);
   }
-  var THEMES = { night: '#0b1524', light: '#fbf7ef', sepia: '#ecdcbc', contrast: '#000000' };
+  var THEMES = { slate: '#1d2937', night: '#0b1524', light: '#fbf7ef', sepia: '#ecdcbc', contrast: '#000000' };
   var FONT_URL = 'https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap';
 
   function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
@@ -70,14 +70,18 @@
 
   function themeColor(t) {
     var m = document.querySelector('meta[name="theme-color"]');
-    if (m) m.setAttribute('content', THEMES[t] || THEMES.night);
+    if (m) m.setAttribute('content', THEMES[t] || THEMES.slate);
   }
 
   function apply(theme, font, bold) {
-    if (theme && theme !== 'night' && THEMES[theme]) root.setAttribute('data-theme', theme);
+    if (!THEMES[theme]) theme = 'slate';
+    // Slate only changes the shared colours; Light, Sepia and High contrast force every element's.
+    if (theme === 'slate') root.setAttribute('data-base', 'slate'); else root.removeAttribute('data-base');
+    if (theme !== 'slate' && theme !== 'night') root.setAttribute('data-theme', theme);
     else root.removeAttribute('data-theme');
-    if (font === 'clear') { root.setAttribute('data-font', 'clear'); loadFont(); }
-    else root.removeAttribute('data-font');
+    if (font === 'clear') loadFont();
+    if (font === 'classic') root.removeAttribute('data-font');
+    else root.setAttribute('data-font', font === 'clear' ? 'clear' : 'georgia');
     if (bold) root.setAttribute('data-bold', ''); else root.removeAttribute('data-bold');
     themeColor(theme);
   }
@@ -110,10 +114,10 @@
       // Things that float over the text (the "Back to" chips, toasts, the
       // verse-jump pill) are filled with the accent colour so they stand out
       // from the page, with the page colour as their text.
-      + h + ' body :is(#back-chip,#sx-back,#bm-toast,.refbm-toast,#vjump-pill,#vtext-pill),'
-      + h + ' body :is(#back-chip,#sx-back,#bm-toast,.refbm-toast,#vjump-pill,#vtext-pill) *'
+      + h + ' body :is(#back-chip,#sx-back,#bm-toast,.refbm-toast),'
+      + h + ' body :is(#back-chip,#sx-back,#bm-toast,.refbm-toast) *'
       + '{background-color:' + accent + '!important;color:' + bg + '!important;border-color:' + accent + '!important}'
-      + h + ' body :is(#back-chip,#sx-back,#bm-toast,.refbm-toast,#vjump-pill,#vtext-pill)'
+      + h + ' body :is(#back-chip,#sx-back,#bm-toast,.refbm-toast)'
       + '{box-shadow:0 3px 12px rgba(0,0,0,.35)!important;overflow:hidden}'
       // The bars at top and bottom and the panels that slide up are a shade
       // deeper than the page, with a clear edge, so they read as separate.
@@ -122,11 +126,21 @@
       + h + ' body header{border-bottom:1px solid ' + line + '!important}'
       // The verse you are on, in the verse and chapter pickers, is filled in.
       + h + ' body :is(#vjump-sheet,#pk-sheet) :is(.vjump-num.current,.pk-n.cur){background-color:' + accent + '!important;color:' + bg + '!important;border-color:' + accent + '!important;font-weight:700!important}'
-      + h + ' body #pager{border-top:1px solid ' + line + '!important}'
+      + h + ' body #bar{border-top:1px solid ' + line + '!important}'
+      + h + ' body #bar,' + h + ' body #bar *{background-color:' + panel + '!important}'
+      + h + ' body :is(#ch-btn,.pk-chip,.pk-n){border-color:' + line + '!important}'
+      + h + ' body #pk-sheet #pk-whole{background-color:' + accent + '!important;color:' + bg + '!important}'
+      + h + ' body :is(.pk-sheet,.mo-sheet) .grab:before{background-color:' + line + '!important}'
       + h + ' body :is([id$=-sheet],#rc){border-top:2px solid ' + accent + '!important}';
   }
 
   var css =
+    'html[data-base=slate]{--ink:#1d2937;--ink-2:#273547;--ink-3:#33435a;--parch:#e8e6e1;--parch-2:#dad8d2;--muted:#b3bdca;--faint:#9aa7b8;--gold:#dcbf78;--gold-soft:rgba(220,191,120,.6);--hair:rgba(220,191,120,.3);--hair-soft:rgba(232,230,225,.13);background:#1d2937}'
+    + 'html[data-base=slate] body{background:#1d2937}'
+    + 'html[data-base=slate] :is(header,.sx-head){background:#1d2937}'
+    // Georgia: one sturdy book face for reading and titles.
+    + 'html[data-font=georgia]{--text:Georgia,"Times New Roman",serif;--display:Georgia,"Times New Roman",serif}'
+    +
     // Clear typeface: one sans-serif face everywhere, no long italic passages,
     // ordinary (lining) figures, a little more space between lines.
     'html[data-font=clear]{--text:"Atkinson Hyperlegible",Verdana,"Segoe UI",system-ui,sans-serif;--display:"Atkinson Hyperlegible",Verdana,"Segoe UI",system-ui,sans-serif}'
@@ -153,7 +167,7 @@
   window.Display = {
     get: function () {
       return {
-        theme: root.getAttribute('data-theme') || 'night',
+        theme: root.getAttribute('data-theme') || root.getAttribute('data-base') || 'night',
         font: root.getAttribute('data-font') || 'classic',
         bold: root.hasAttribute('data-bold')
       };
@@ -163,8 +177,8 @@
       if (o.theme !== undefined) c.theme = o.theme;
       if (o.font !== undefined) c.font = o.font;
       if (o.bold !== undefined) c.bold = !!o.bold;
-      save('display-theme', c.theme === 'night' ? null : c.theme);
-      save('display-font', c.font === 'clear' ? 'clear' : null);
+      save('display-theme', c.theme === 'slate' ? null : c.theme);
+      save('display-font', c.font === 'georgia' ? null : c.font);
       save('display-bold', c.bold ? '1' : null);
       apply(c.theme, c.font, c.bold);
     }
