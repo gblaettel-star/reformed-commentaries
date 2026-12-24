@@ -1204,6 +1204,32 @@
    ]
   }
  },
+ "2timothy": {
+  "1": {
+   "fields": {
+    "keyVerse": "1133ef0b7fc8",
+    "overview": "e26e31685b36",
+    "ref": "933a91057bc2",
+    "reflection": "be186d76416e",
+    "title": "1a5df386aea3"
+   },
+   "vbv": [
+    "e410c5148f13",
+    "5c0599da07ca",
+    "d2a678e603ed",
+    "344c7b937d8b",
+    "81322ae977b6",
+    "7171bf6df547",
+    "8c0fa84df552",
+    "4f30822947c1",
+    "7197b86f4a64",
+    "d4c6b6f85b60",
+    "bc9b159b55ba",
+    "732789e1d043",
+    "6023e79bfa27"
+   ]
+  }
+ },
  "acts": {
   "0": {
    "fields": {
