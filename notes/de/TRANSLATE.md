@@ -185,3 +185,10 @@ ChatGPT, asked for every weakness, made 123 suggestions on the German; an indepe
 - «heidnischer Verfasser» sounds like an unbeliever; for a Gentile believer write «nichtjüdisch».
 - The ESV is «die englische Bibelübersetzung ESV», not «Standardübersetzung».
 - Death is destroyed, but the devil is thrown into the lake of fire for ever (Revelation 20:10): never "destroyed" for both.
+
+## Learned from the outside check of Mark 12 (24 Dec 2026)
+
+204 suggestions, 16 worth taking (8 per cent), none serious. Of 75 questions on content, one was a mistake: the reflection made God's people the tenants, while the note rightly makes them the leaders. Check that the reflection questions agree with the notes.
+- An «Anmerkung» stands alone: begin it with the name, not with «Ihre», «Seine» or «Sie».
+- «in derselben Woche» does not fit the resurrection (the first day of the next week): «binnen einer Woche».
+- «die mittelalterlichen Päpste» means all of them; without the article, some.
