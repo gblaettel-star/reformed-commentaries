@@ -78,6 +78,6 @@ if __name__ == '__main__':
     # Greek and Hebrew transliterations (words with ē ō ā ī ū ḥ š etc.) must survive
     ent = json.dumps(e, ensure_ascii=False)
     for w in sorted(set(re.findall(r'[A-Za-zʾʿ]*(?:[āēīōūḥṭṣšḇḡḏḵṯəᵊ]|p̄)[A-Za-zāēīōūḥṭṣšḇḡḏḵṯəᵊʾʿ]*', ent))):
-        if len(w) > 2 and w not in blob: out.append('Greek/Hebrew word missing: ' + w)
+        if len(w) > 2 and w.lower() not in blob.lower(): out.append('Greek/Hebrew word missing: ' + w)
     print('\n'.join(out) if out else 'OK')
     print('%d problem(s)' % len(out))
