@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<script src="display.js?v=5641"></script>
+<script src="display.js?v=5642"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#1d2937">
 <link rel="manifest" href="manifest.json">
@@ -688,6 +688,8 @@ body.reading header{display:none}
 #pk-body{flex:1 1 auto;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:0 .75rem .8rem;zoom:clamp(1,calc(var(--ts,1.2) / 1.2),1.5)}
 #pk-body .pk-b{display:block;width:100%;text-align:left;background:none;border:0;border-radius:12px;font-family:inherit;font-size:1.2rem;font-weight:600;color:var(--parch);min-height:3.2rem;padding:.3rem .6rem;white-space:normal;cursor:pointer;touch-action:manipulation}
 #pk-body .pk-books{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));grid-auto-flow:row dense;gap:.1rem .4rem}
+#pk-body .pk-th{margin:0;padding:.7rem .75rem .35rem;font-family:inherit;font-size:.95rem;font-weight:400;letter-spacing:0;text-transform:none;text-align:left;color:var(--muted)}
+#pk-body #pk-th-OT{margin-top:.8rem;border-top:1px solid var(--hair-soft);padding-top:1rem}
 #pk-body[lang=de] .pk-b{font-size:1.1rem}
 #pk-body .pk-b small{font-size:.75rem;font-weight:400;color:var(--muted)}
 #pk-body .pk-b{-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}
@@ -836,8 +838,8 @@ body.reading header{display:none}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=5641"></script>
-<script src="semantic.js?v=5641"></script>
+<script src="scripture-links.js?v=5642"></script>
+<script src="semantic.js?v=5642"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1733,7 +1735,7 @@ function pkOpen() {
   closeVerseJump();
   var here = pkHere();
   if (here) { pk.book = here; pk.data = { id: here.id, d: currentData }; } else pk.book = null;
-  pkBooks(); pkShow(); pkPlace();
+  pkBooks(); pkShow(); pkPlace(); pkMark();
 }
 // The Bible book being read now, if any.
 function pkHere() { return currentBook && PK_ABBR[currentBook.id] && currentData && document.getElementById('reader-screen').style.display !== 'none' ? currentBook : null; }
@@ -1745,14 +1747,14 @@ function pkClose() {
 function pkName(b) { return LANG === 'de' && (DE_BOOK_NAMES[b.id] || '').replace(/^(\d\.) /, '$1\u00a0') || b.title; }
 function pkTitle(s) { var h = document.getElementById('pk-title'); h.textContent = s; h.hidden = !s; }
 
-// Every book in Bible order; the chosen one unfolds its chapters in place.
+// Every book in one list to scroll, the New Testament first; the chosen one unfolds its chapters in place.
 function pkBooks() {
   pk.step = 'books'; pkTitle('');
-  if (pk.book) pk.t = pk.book.testament;
-  if (!pk.t) { var r0 = pkRecent()[0], b0 = r0 && BOOKS.find(function(b){ return b.id === r0.b; }); pk.t = b0 ? b0.testament : 'NT'; }
   var here = pkHere(), now = here ? currentKeys[currentIdx] : null, h = '';
-  pkBible().forEach(function(b){
-    if (b.testament !== pk.t) return;
+  var all = pkBible(), of = function(t){ return all.filter(function(b){ return b.testament === t; }); };
+  of('NT').concat(of('OT')).forEach(function(b){
+    if (b.id === 'matthew') h += '<h3 class="pk-th" id="pk-th-NT">' + L('New Testament', 'Neues Testament') + '</h3><div class="pk-books">';
+    if (b.id === 'genesis') h += '</div><h3 class="pk-th" id="pk-th-OT">' + L('Old Testament', 'Altes Testament') + '</h3><div class="pk-books">';
     var on = pk.book && pk.book.id === b.id && b.chapters > 1;
     h += '<button class="pk-b' + (here === b ? ' here' : '') + '" id="pk-b-' + b.id + '" aria-expanded="' + !!on + '" onclick="pkPickBook(\'' + b.id + '\')">' + pkName(b) + (LANG === 'de' && !DE_BOOKS[b.id] ? ' <small>EN</small>' : '') + '</button>';
     if (!on) return;
@@ -1762,15 +1764,15 @@ function pkBooks() {
     h += '</div>';
   });
   document.getElementById('pk-body').lang = L('en-GB', 'de');
-  document.getElementById('pk-body').innerHTML = '<div class="pk-books">' + h + '</div>';
+  document.getElementById('pk-body').innerHTML = h + '</div>';
   var rh = '', n = 0;
   pkRecent().forEach(function(r, i){
     if (n >= 3 || (here && r.b === here.id && r.c === now)) return;
     n++; rh += '<button class="pk-chip" onclick="pkRecentGo(' + i + ')">' + pkLabel(r) + '</button>';
   });
   document.getElementById('pk-foot').innerHTML = (rh ? '<div class="pk-lbl">' + L('Recent', 'Zuletzt') + '</div><div class="pk-frow">' + rh + '</div>' : '')
-    + '<div class="pk-frow">' + [['OT', L('Old Testament', 'Altes Testament')], ['NT', L('New Testament', 'Neues Testament')]].map(function(x){
-        return '<button class="pk-chip pk-t' + (pk.t === x[0] ? ' cur' : '') + '" aria-pressed="' + (pk.t === x[0]) + '" onclick="pkTest(\'' + x[0] + '\')">' + x[1] + '</button>'; }).join('') + '</div>'
+    + '<div class="pk-frow">' + [['NT', L('New Testament', 'Neues Testament')], ['OT', L('Old Testament', 'Altes Testament')]].map(function(x){
+        return '<button class="pk-chip pk-t" id="pk-t-' + x[0] + '" onclick="pkTest(\'' + x[0] + '\')">' + x[1] + '</button>'; }).join('') + '</div>'
     + '<div class="pk-frow"><button class="pk-chip" onclick="refBack();pkClose()">' + L('Close', 'Schliessen') + '</button>'
     + (here && now ? '<button class="pk-chip" onclick="pkVersesHere()">' + L('Verse in this chapter', 'Vers in diesem Kapitel') + '</button>' : '') + '</div>';
   if (pk.book) pkLoad(pk.book.id);   // warm the book while the reader chooses a chapter
@@ -1787,12 +1789,21 @@ function pkPlace() {
   if (cy - by > lt.height - 70) by = cy - lt.height / 2;   // and always the chapter being read
   l.scrollTop += by / z;
 }
-// The other Testament's books, from the top (or where the book being read is).
-function pkTest(t) {
-  var here = pkHere();
-  pk.t = t; pk.book = here && here.testament === t ? here : null;
-  pkBooks(); pkPlace();
+// The two Testament buttons are shortcuts in the one list; the one on screen is filled in.
+function pkThTop(t) {
+  var l = document.getElementById('pk-body'), r = l.getBoundingClientRect();
+  return (document.getElementById('pk-th-' + t).getBoundingClientRect().top - r.top) / (r.height / l.clientHeight || 1);
 }
+function pkTest(t) { document.getElementById('pk-body').scrollTop += pkThTop(t); pkMark(); }
+function pkMark() {
+  if (!document.getElementById('pk-th-OT') || !document.getElementById('pk-t-OT')) return;
+  var ot = pkThTop('OT') < document.getElementById('pk-body').clientHeight / 2;
+  [['OT', ot], ['NT', !ot]].forEach(function(x){
+    var b = document.getElementById('pk-t-' + x[0]);
+    b.classList.toggle('cur', x[1]); b.setAttribute('aria-pressed', x[1]);
+  });
+}
+document.getElementById('pk-body').addEventListener('scroll', pkMark, { passive: true });
 
 function pkPickBook(id) {
   var b = BOOKS.find(function(b){ return b.id === id; });
@@ -1801,9 +1812,10 @@ function pkPickBook(id) {
   var l = document.getElementById('pk-body'), y = l.scrollTop;
   pkBooks();
   if (pk.book) pkPlace(); else l.scrollTop = y;
+  pkMark();
 }
 function pkVersesHere() { pk.book = pkHere(); pk.data = { id: pk.book.id, d: currentData }; pk.ch = currentKeys[currentIdx]; pkVerses(); }
-function pkToBooks() { pkBooks(); pkPlace(); }
+function pkToBooks() { pkBooks(); pkPlace(); pkMark(); }
 
 function pkLoad(id) {
   if (pk.data && pk.data.id === id && pk.data.d) return Promise.resolve(pk.data.d);
