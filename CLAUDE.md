@@ -78,6 +78,11 @@ Every note should draw its reading from the text, give the strongest other view 
 - every “Where Christians differ” box checked against the positions, with the strongest other view and one full box per debate.
 - a full review of the New Testament’s chapters: each one read afresh and corrected, and each German New Testament chapter given two independent language passes (the German book introductions have not had them yet).
 
+## The shelves of studies
+
+Garry asked for the studies to be filed by what they are really about (24 Dec 2026). There are 14 shelves: `TOPIC_GROUPS` in index.html sets their order, and the order of the lines in `BOOKS` sets the order within a shelf.
+God himself is on Knowing God; creation, man and sin have their own shelf, and so has Jesus Christ. A new study goes where its main subject belongs, beside its nearest neighbours.
+
 ## Kept for later
 
 - `notes/dictionary-gaps.md`: words the commentary uses that the Theological Dictionary lacks or doesn't recognise. Garry wants to return to it.
@@ -87,12 +92,12 @@ Every note should draw its reading from the text, give the strongest other view 
 - **Backlog: new studies to fill the library's gaps** (agreed with Garry, 17 Dec 2026). Each is now only a unit inside other studies, or missing. In this order:
   1. Contemporary False Teaching: Testing the Spirits in the 21st Century (prosperity gospel, progressive Christianity, God as life coach, universalism, hyper-grace, open theism, New Age and private "words") — done, v4839;
   2. Deconstruction (its own, more pastoral study: honest doubt, church hurt, finding the way back) — done, on the Growing in Christ shelf beside Doubt & Faith;
-  3. Done (on the Christ & Salvation shelf beside Justification): The New Perspective on Paul (where it came from, what it claims, point-by-point beside the Reformed view, what it gets right and where it falls short; not filed under false teaching, and N. T. Wright named only as a holder of the view);
-  4. Done: The Life, Parables and Miracles of Jesus, on the Knowing God shelf (link to the parables and miracles units in Reading the New Testament Well, don't repeat them);
-  5. Done, on the Christ & Salvation shelf: The Resurrection of Jesus (the historical case, its meaning, our resurrection body);
+  3. Done (on the Salvation shelf): The New Perspective on Paul (where it came from, what it claims, point-by-point beside the Reformed view, what it gets right and where it falls short; not filed under false teaching, and N. T. Wright named only as a holder of the view);
+  4. Done: The Life, Parables and Miracles of Jesus, on the Jesus Christ shelf (link to the parables and miracles units in Reading the New Testament Well, don't repeat them);
+  5. Done, on the Jesus Christ shelf: The Resurrection of Jesus (the historical case, its meaning, our resurrection body);
   6. Not needed: world religions and cults are already covered, one unit each, in the Evangelism study (Jehovah’s Witnesses, Mormons, Jewish, Muslim, Hindu, Sikh and Buddhist friends);
   7. Sanctification and adoption (mostly covered already: Fighting Sin, From Death to Life units 5–6, God the Father unit 4; ask Garry before writing);
-  8. Done, on the Christ & Salvation shelf: The Incarnation (an Advent study);
+  8. Done, on the Jesus Christ shelf: The Incarnation (an Advent study);
   9. Justice, race and the gospel;
   smaller: the Christian year; a one-page "Christian doctrine in brief" linking all the studies.
 - **Ideas Garry set aside for now** (17 Dec 2026): reading plans; personal highlights and notes. Audio stays off until a good voice is affordable (the free ones were too poor).
