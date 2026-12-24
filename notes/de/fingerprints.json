@@ -486,6 +486,40 @@
    ]
   }
  },
+ "1john": {
+  "0": {
+   "fields": {
+    "overview": "acf6ba737021",
+    "ref": "954624537485",
+    "title": "be96654f9db8"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "examples": "61f5483ff2bc",
+    "keyVerse": "4c2ca29fd421",
+    "overview": "5ca5394a8ac5",
+    "ref": "933a91057bc2",
+    "reflection": "83056951da1a",
+    "theology": "30f40b682e7d",
+    "title": "a5f658780635"
+   },
+   "vbv": [
+    "a6a3b72879a9",
+    "b335b9b427b2",
+    "8dc147c34706",
+    "e4aa1cfbc6cd",
+    "a1377275bbe0",
+    "976b0c858791",
+    "d54add4892ef",
+    "49707d575d70",
+    "aa873ab1a817",
+    "d95738437053",
+    "64d3adf62975"
+   ]
+  }
+ },
  "1peter": {
   "0": {
    "fields": {
