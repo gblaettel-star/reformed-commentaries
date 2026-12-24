@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<script src="display.js?v=5631"></script>
+<script src="display.js?v=5632"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#1d2937">
 <link rel="manifest" href="manifest.json">
@@ -836,8 +836,8 @@ body.reading header{display:none}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=5631"></script>
-<script src="semantic.js?v=5631"></script>
+<script src="scripture-links.js?v=5632"></script>
+<script src="semantic.js?v=5632"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1851,11 +1851,11 @@ function pkVerses() {
   }).catch(function(){ body.innerHTML = '<div class="pk-wait">Could not open ' + title + '.</div>'; });
 }
 
-/* ── The bar at the foot of the screen: it slides away as the reader reads down
-   and comes back on scrolling up a little, at the ends of a chapter and on the home screen. */
+/* ── The bar at the foot of the screen always stays. Only the "Back to ..." button above it slides away
+   as the reader reads down, and comes back on scrolling up a little and at the ends of a chapter. */
 var barY = 0, barRun = 0, barHold = true;   // held until the reader's own hand moves the page
 ['touchstart', 'wheel', 'keydown', 'pointerdown'].forEach(function(n) { window.addEventListener(n, function() { barHold = false; }, { passive: true, capture: true }); });
-function barShow(on) { document.getElementById('bar').classList.toggle('away', !on); document.getElementById('back-chip').classList.toggle('away', !on); barRun = 0; if (on) barHold = true; }
+function barShow(on) { document.getElementById('back-chip').classList.toggle('away', !on); barRun = 0; if (on) barHold = true; }
 window.addEventListener('scroll', function() {
   var y = Math.max(0, scrollY), d = y - barY; barY = y;
   if (!document.body.classList.contains('reading') || y < 40 || y + innerHeight > document.documentElement.scrollHeight - 60) { barShow(true); barHold = false; return; }
@@ -1892,7 +1892,7 @@ function moOpen() {
     it('tsOpen()', L('Text &amp; display', 'Text und Darstellung'), L('Size, lettering and colours', 'Gr\u00f6sse, Schrift und Farben'))
     + it("barGo('bm')", L('Bookmarks', 'Lesezeichen'), LANG === 'de' ? '' : bmCountLabel())
     + it("barGo('ref')", L('Reference', 'Nachschlagen (Englisch)'), L('Dictionary, people, timeline, creeds and more', 'W\u00f6rterbuch, Personen, Zeittafel, Bekenntnisse'))
-    + it("openBook('positions')", L('Where We Stand', 'Unsere Positionen (Englisch)'), L('Our positions at a glance', ''))
+    + it("trailPlain=true;openBook('positions')", L('Where We Stand', 'Unsere Positionen (Englisch)'), L('Our positions at a glance', ''))
     + it("barGo('prayer')", L('Monthly Prayer', 'Monatsgebet (Englisch)'), '')
     + it("showHome();dlToggle();window.scrollTo(0,document.body.scrollHeight)", L('Offline reading', 'Offline lesen'), L('Keep everything on this device', 'Alles auf diesem Ger\u00e4t speichern'));
   document.getElementById('mo-backdrop').classList.add('open');
@@ -1929,7 +1929,9 @@ function pkRemember(b, c, v) {
   try { localStorage.setItem('pk-recent', JSON.stringify(rec.slice(0, 6))); } catch (e) {}
 }
 
-function pkGo(id, c, v) {
+// link: the reader followed a link here, so "Back to ..." is offered; a passage they chose themselves gets none.
+function pkGo(id, c, v, link) {
+  trailPlain = !link;
   pkClose();
   pkRemember(id, c, v);
   var land = function() {
@@ -2139,7 +2141,7 @@ function showVersion() {
    trail:     the places left, newest last: {home}, {search}, {page, label} (a reference page) or {id, key, y, label}
    trailBase: how many of them were there when this page was loaded (these have no history step here)
    trailCur:  what is on the screen: {home}, {id, key}, or null while a book is loading */
-var trail = [], trailBase = 0, trailCur = null, trailOn = false, trailQuiet = false, trailSkip = false, trailKey = '';
+var trail = [], trailBase = 0, trailCur = null, trailOn = false, trailQuiet = false, trailSkip = false, trailPlain = false, trailKey = '';
 function trailSave() {
   try {
     var s = JSON.stringify(trail);
@@ -2158,10 +2160,12 @@ function trailPush(p) {
 }
 // The page is about to change: note the place being left.
 function trailLeave() {
-  var c = trailCur; trailCur = null;
+  var c = trailCur, plain = trailPlain; trailCur = null; trailPlain = false;
   if (trailSkip) { trailSkip = false; return; }
   if (!trailOn || trailQuiet || !c) return;
-  trailPush(c.home ? { home: 1 } : { id: c.id, key: c.key, y: placeNow(), label: trailLabel(c.id, c.key) });
+  var p = c.home ? { home: 1 } : { id: c.id, key: c.key, y: placeNow(), label: trailLabel(c.id, c.key) };
+  if (plain) p.off = 1;   // no button for this step; the phone's own Back still retraces it
+  trailPush(p);
 }
 // The page has changed.
 function trailArrive(c) { trailCur = c; trailQuiet = false; trailShow(); }
@@ -2204,14 +2208,14 @@ function trailInit(from) {
   } catch (e) { trail = []; }
   if (st && st.s) { trailKey = st.s; trail.length = Math.min(trail.length, st.d); }
   else trailKey = Date.now().toString(36);
-  if (from) trail = [{ page: 1, label: from }];
+  if (from) trail = [{ page: 1, label: from, off: trailOpen ? 1 : 0 }];
   if (!(st && st.s)) trailBase = trail.length;
   else trailBase = st.b || 0;
   try { history.replaceState({ d: trail.length, s: trailKey, b: trailBase }, ''); } catch (e) {}
   trailOn = true; trailSave(); trailShow();
 }
 function sdgGoto(id, c, v) {
-  pkGo(id, c, v);
+  pkGo(id, c, v, true);
 }
 /* ── Search. The index in search/ is built by scripts/build_search_index.py
    (publish.sh runs it); sxWords() must follow the same word rules. Results are
@@ -2508,7 +2512,6 @@ function sxPassageGo() {
   sx.psg = g; sx.res = null;
   sxClose();
   pkGo(g.id, g.c, g.v);
-  trailPush({ search: 1 });
 }
 function sxPassageHtml(g) {
   return '<div class="sx-in">' + (g.bad ? '<div class="sx-hint">' + g.bad + '</div>'
@@ -3463,7 +3466,7 @@ function render(idx) {
   var nb = nextBook();
   if (atEnd && nb) {
     document.getElementById('content').insertAdjacentHTML('beforeend',
-      '<div class="book-next"><button onclick="openBook(\'' + nb.id + '\')">'
+      '<div class="book-next"><button onclick="trailQuiet=true;openBook(\'' + nb.id + '\')">'
       + (isDe() ? 'Weiter zu ' + (DE_BOOK_NAMES[nb.id] || nb.title) + (DE_BOOKS[nb.id] ? '' : ' (auf Englisch)') : 'Continue to ' + nb.title) + ' &#8594;</button></div>');
   }
 
@@ -3949,14 +3952,14 @@ buildHome();
 
 // On load, return to where the reader left off; fall back to the home screen.
 // Opened from a reference page (a verse link, or its bar): Back leads there again.
-var trailFrom = null, homeAsked = /[?&](home\b|open=studies)/.test(location.search);
+var trailFrom = null, trailOpen = /[?&]open=/.test(location.search), homeAsked = /[?&](home\b|open=studies)/.test(location.search);
 if (/[?&](go|open)=/.test(location.search) && !(history.state && history.state.s)) try { trailFrom = sessionStorage.getItem('ref-title'); } catch (e) {}
 (function restoreLast() {
   var go = /[?&]go=([a-z0-9]+)\.(\d+)\.(\d+)/.exec(location.search);
   if (go && BOOKS.find(function(b) { return b.id === go[1]; })) {
     history.replaceState(history.state, '', location.pathname);
     showHome();
-    pkGo(go[1], +go[2], +go[3]);
+    pkGo(go[1], +go[2], +go[3], true);
     return;
   }
   var lastBook = localStorage.getItem('last-book');

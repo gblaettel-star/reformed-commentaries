@@ -39,7 +39,6 @@
   bs.textContent = [
     ':root{--bar:calc(7rem + env(safe-area-inset-bottom,0px))}',
     '#bar{position:fixed;left:0;right:0;bottom:0;z-index:100;background:var(--ink-2);border-top:1px solid var(--hair-soft);padding:.25rem calc(.5rem + env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) calc(.5rem + env(safe-area-inset-left,0px));transition:transform .22s;font-family:system-ui,-apple-system,sans-serif}',
-    '#bar.away{transform:translateY(100%)}',
     '.bar-row{display:flex;max-width:34rem;margin:0 auto}',
     '#bar button{background:none;border:0;border-radius:12px;color:var(--parch);font-family:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}',
     '#bar-pas{height:3.1rem;gap:.4rem}',
@@ -57,7 +56,7 @@
     '@media(max-width:350px){#pg-prev,#pg-next{font-size:.86rem;padding:0}#bar-nav button{font-size:.75rem}}',
     '@media(prefers-reduced-motion:reduce){#bar{transition:none!important}}',
     '@media print{#bar{display:none}}',
-    '@media(orientation:landscape) and (max-height:480px){:root{--bar:calc(3.5rem + env(safe-area-inset-bottom,0px))}#bar{display:flex;gap:1rem}.bar-row{margin:0;flex:1;max-width:none}#bar-nav{height:3.1rem}#bar-nav svg{display:none}}'
+    '@media(orientation:landscape) and (max-height:480px){:root{--bar:calc(3.5rem + env(safe-area-inset-bottom,0px))}#bar{display:flex;gap:1rem}.bar-row{margin:0;flex:1;max-width:none}#bar #bar-pas{flex:1.35}#bar-nav{height:3.1rem}#bar-nav svg{display:none}}'
   ].join('\n');
   document.head.appendChild(bs);
 
@@ -110,16 +109,6 @@
       else location.href = !from || from === 'home' ? 'index.html?home' : 'index.html';
     });
     document.body.appendChild(bar);
-    // It slides away while the reader reads down, and comes back on scrolling up a little.
-    var y0 = window.scrollY, run = 0, hand = false;
-    ['touchstart', 'wheel', 'keydown', 'pointerdown'].forEach(function (n) { window.addEventListener(n, function () { hand = true; }, { passive: true, capture: true }); });
-    window.addEventListener('scroll', function () {
-      var y = Math.max(0, window.scrollY), d = y - y0; y0 = y;
-      var end = y < 40 || y + innerHeight > root.scrollHeight - 60, jump = Math.abs(d) > innerHeight;
-      if (end || jump) { bar.classList.remove('away'); run = 0; if (jump) hand = false; return; }
-      run = d * run >= 0 ? run + d : d;
-      if (run > 50 && hand) bar.classList.add('away'); else if (run < -25) bar.classList.remove('away');
-    }, { passive: true });
   }
   var THEMES = { slate: '#1d2937', night: '#0b1524', light: '#fbf7ef', sepia: '#ecdcbc', contrast: '#000000' };
   var FONT_URL = 'https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap';
