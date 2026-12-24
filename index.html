@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="display.js?v=5598"></script>
+<script src="display.js?v=5599"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#0b1524">
 <link rel="manifest" href="manifest.json">
@@ -421,6 +421,8 @@ body.sx-open{overflow:hidden}
 .sx-chip.on{border-color:var(--gold);color:var(--gold)}
 #sx-body{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding-bottom:calc(2.5rem + env(safe-area-inset-bottom))}
 .sx-in{max-width:720px;margin:0 auto}
+.sx-goto{display:flex;justify-content:space-between;align-items:center;gap:1rem;width:calc(100% - 2rem);min-height:3.4rem;margin:.9rem 1rem .4rem;padding:.8rem 1.1rem;background:var(--ink-2);color:inherit;border:1px solid var(--gold);border-radius:12px;font:inherit;font-size:1.15rem;text-align:left;cursor:pointer;touch-action:manipulation}
+.sx-words{display:block;margin:.3rem auto;min-height:2.75rem;padding:.4rem 1rem;background:none;border:none;color:var(--muted);font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;touch-action:manipulation}
 .sx-hint{color:var(--muted);font-style:italic;text-align:center;line-height:1.6;padding:2.2rem 1.6rem}
 .sx-dict{margin:.6rem .9rem 1.1rem;border:1px solid var(--hair);border-radius:14px;padding:.9rem 1rem;background:rgba(200,169,90,.04)}
 .sx-dict .lbl{font-family:var(--display);letter-spacing:.24em;font-size:.7rem;color:var(--gold-soft);text-transform:uppercase}
@@ -799,8 +801,8 @@ html[data-theme] body .bm-btn[aria-pressed=true]{outline:none!important}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=5598"></script>
-<script src="semantic.js?v=5598"></script>
+<script src="scripture-links.js?v=5599"></script>
+<script src="semantic.js?v=5599"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1064,6 +1066,58 @@ function setLang(l) {
 // Both languages have the same notes in the same order, so the note at the top of the screen
 // (vs0, vs1, ...) is found again; elsewhere (overview, introduction) the same share of the page.
 var langAnchor = null;
+/* The reader's place: the paragraph at the top of the screen and how far it is from the edge,
+   so that it is found again however the page above it has settled. At the top of a chapter,
+   or where no paragraph is found, just the scroll position. */
+function placeBlocks(s) { return s.querySelectorAll('p,li,h2,h3,h4,blockquote'); }
+function placeNow() {
+  if (scrollY <= 60) return scrollY;
+  var top = ((document.querySelector('header') || {}).offsetHeight || 0) + 8, scope = document.getElementById('content');
+  var es = scope.querySelectorAll('.vbv-entry');
+  for (var i = 0; i < es.length; i++) {
+    var r = es[i].getBoundingClientRect();
+    if (r.bottom <= top) continue;
+    if (r.top <= top && es[i].id) scope = es[i];
+    break;
+  }
+  var bs = placeBlocks(scope);
+  for (i = 0; i < bs.length; i++) {
+    r = bs[i].getBoundingClientRect();
+    if (r.height && r.bottom > top) return { e: scope.id, n: i, off: Math.round(r.top), y: Math.round(scrollY) };
+  }
+  return scrollY;
+}
+function placeSave() {
+  var pre = currentBook.id + '-' + currentKeys[currentIdx], p = placeNow();
+  localStorage.setItem(pre + '-scroll', Math.round(scrollY));
+  if (typeof p === 'object') localStorage.setItem(pre + '-at', JSON.stringify(p)); else localStorage.removeItem(pre + '-at');
+}
+function placeSaved(id, k) {
+  try { var a = JSON.parse(localStorage.getItem(id + '-' + k + '-at')); if (a) return a; } catch (e) {}
+  var y = localStorage.getItem(id + '-' + k + '-scroll');
+  return y !== null ? parseInt(y, 10) : null;
+}
+// Put the text back at that place, and again as late content settles, unless the reader has moved on.
+var placeTurn = 0;
+function placePut(a) {
+  var turn = ++placeTurn, y0 = -1, t0 = 0, box = document.getElementById('content');
+  function find() {
+    var s = a.e === 'content' ? box : document.getElementById(a.e);
+    return s ? placeBlocks(s)[a.n] || s : null;
+  }
+  function put() {
+    if (turn !== placeTurn) return;
+    var el = find();
+    if (!el) { if (y0 < 0) { window.scrollTo(0, a.y || 0); y0 = scrollY; } return; }
+    var t = el.getBoundingClientRect().top;
+    if (y0 >= 0 && Math.abs(scrollY - y0) > 2 && Math.abs(t - t0) > 2) { placeTurn++; return; }
+    if (y0 < 0) for (var d = el; d && d !== box; d = d.parentNode) if (d.nodeName === 'DETAILS') d.open = true;
+    window.scrollTo(0, Math.max(0, scrollY + el.getBoundingClientRect().top - a.off));
+    y0 = scrollY; t0 = el.getBoundingClientRect().top;
+  }
+  requestAnimationFrame(put); [120, 300, 700, 1500, 2500].forEach(function(ms){ setTimeout(put, ms); });
+}
+['touchstart', 'wheel', 'keydown', 'pointerdown'].forEach(function(n){ window.addEventListener(n, function(){ placeTurn++; }, { passive: true, capture: true }); });
 function langToggle() {
   var top = (document.querySelector('header') || {}).offsetHeight || 0, a = null;
   var es = document.querySelectorAll('#content .vbv-entry');
@@ -1593,8 +1647,9 @@ function closeVerseJump() {
 }
 
 function jumpToVerse(v) {
+  if (verseMax && v > verseMax) v = verseMax;
   var ei = verseToEntry[v];
-  closeVerseJump();
+  closeVerseJump(); placeTurn++;
   if (ei === undefined) return;
   scrollToEl(document.getElementById(verseEntries[ei].id));
 }
@@ -1938,7 +1993,7 @@ function sdgGoto(id, c, v) {
   if (reading) {
     var k = currentKeys[currentIdx];
     var label = PK_ABBR[currentBook.id] ? (currentBook.id === 'psalms' ? 'Psalm ' + k : currentBook.title + (k ? ' ' + k : ' Introduction')) : currentBook.title;
-    backPos = { id: currentBook.id, key: k, y: window.scrollY, label: label };
+    backPos = { id: currentBook.id, key: k, y: placeNow(), label: label };
   }
   pkGo(id, c, v);
   if (backPos && !(backPos.id === id && backPos.key === c && !v)) {
@@ -2204,9 +2259,57 @@ function sxInput() {
   document.getElementById('sx-clear').classList.toggle('on', !!document.getElementById('sx-q').value);
   clearTimeout(sx.timer); sx.timer = setTimeout(sxRun, 220);
 }
+/* A Bible reference typed in the search box ("Rom 8:28", "1 Cor 13", "Röm 8,28", "Jude 5") is offered
+   as a place to go to. English and German names and abbreviations. Returns null for anything else. */
+var SX_BK = null;
+function sxBkKey(s) { return sxFold(s).replace(/[^a-z0-9]/g, ''); }
+function sxBooks() {
+  if (SX_BK) return SX_BK;
+  var map = {}, names = [];
+  function add(a, id) { a = sxBkKey(a); if (a && !map[a]) map[a] = id; }
+  pkBible().forEach(function(b){ add(b.title, b.id); add(b.id, b.id); add(PK_ABBR[b.id], b.id); names.push([sxBkKey(b.title), b.id]); });
+  for (var a in ESV_BOOKS) { var id = ESV_BOOKS[a] === 'Song of Solomon' ? 'songofsongs' : sxBkKey(ESV_BOOKS[a]); if (PK_ABBR[id]) add(a, id); }
+  pkBible().forEach(function(b){ add(DE_BOOK_NAMES[b.id] || '', b.id); add(DE_BOOK_SHORT[b.id] || '', b.id); names.push([sxBkKey(DE_BOOK_NAMES[b.id] || ''), b.id]); });
+  [['psalmen','psalms'],['hoheslied','songofsongs'],['canticles','songofsongs'],['kohelet','ecclesiastes'],['offb','revelation'],['revelations','revelation'],['apostelgeschichte','acts'],['apg','acts']].forEach(function(x){ add(x[0], x[1]); });
+  return (SX_BK = { map: map, names: names });
+}
+function sxPassage(q) {
+  var s = sxFold(q).replace(/[\u2013\u2014]/g, '-').replace(/\b(?:chapter|chap|ch|kapitel|kap)\b\.?/g, ' ').replace(/\s*\b(?:verses?|vers|vv?)\b\.?\s*/g, ':');
+  var m = /^\s*(?:([1-5])\s*\.?\s*|(i{1,3})\.?\s+)?([a-z][a-z .]*?)\s*\.?\s*(\d{1,3})(?:(?:\s*[:.,]\s*|\s+)(\d{1,3})\s?[a-d]?(?:\s*-\s*\d{1,3}(?:\s*[:.,]\s*\d{1,3})?\s?[a-d]?)?|\s*-\s*\d{1,3})?\s*$/.exec(s);
+  if (!m) return null;
+  var key = (m[1] || (m[2] ? m[2].length : '')) + sxBkKey(m[3]), bk = sxBooks(), id = bk.map[key];
+  if (!id && key.length > 3) {   // "philipp", "1 corinth": the start of just one book's name
+    var hit = {}; bk.names.forEach(function(n){ if (n[0].indexOf(key) === 0) hit[n[1]] = 1; });
+    hit = Object.keys(hit); if (hit.length === 1) id = hit[0];
+  }
+  if (!id) return null;
+  var b = BOOKS.find(function(x){ return x.id === id; }), c = +m[4], v = m[5] ? +m[5] : 0;
+  if (b.chapters === 1 && !v && c > 1) { v = c; c = 1; }
+  var de = LANG === 'de' && deHas(id, c), name = de ? DE_BOOK_NAMES[id] : id === 'psalms' ? 'Psalm' : b.title;
+  if (c < 1 || c > b.chapters) return { bad: b.title + (b.chapters === 1 ? ' has only one chapter.' : ' has ' + b.chapters + ' chapters.') };
+  return { id: id, c: c, v: v, label: name + ' ' + c + (v ? (de ? ',' : ':') + v : '') };
+}
+function sxPassageGo() {
+  var g = sxPassage(document.getElementById('sx-q').value);
+  if (!g || g.bad) return;
+  sx.psg = g; sx.res = null;
+  sxClose();
+  pkGo(g.id, g.c, g.v);
+  backPos = { search: true };
+  document.getElementById('bc-go').innerHTML = '&#8592; Back to search';
+  document.getElementById('back-chip').classList.add('show');
+}
+function sxPassageHtml(g) {
+  return '<div class="sx-in">' + (g.bad ? '<div class="sx-hint">' + g.bad + '</div>'
+    : '<button type="button" class="sx-goto" onclick="sxPassageGo()"><span>Go to <b>' + sxEsc(g.label) + '</b></span><span aria-hidden="true">&#8250;</span></button>')
+    + '<button type="button" class="sx-words" onclick="sx.asWords=document.getElementById(\'sx-q\').value;sxRun()">Search for the words instead</button></div>';
+}
 // keep: the open groups and scroll to put back, when coming back from a Reference page
 function sxRun(keep) {
   var q = document.getElementById('sx-q').value, seq = ++sx.seq, terms;
+  if (sx.asWords !== q) sx.asWords = null;
+  sx.psg = sx.asWords ? null : sxPassage(q);
+  if (sx.psg) { sx.res = null; sxDraw(); document.getElementById('sx-body').scrollTop = 0; return; }
   if (!sxWords(q).length) { sx.res = null; sxDraw(); return; }
   sxMeta().then(function(){
     terms = sxQuery(q);
@@ -2361,8 +2464,9 @@ function sxDict(q) {
 
 function sxDraw() {
   var body = document.getElementById('sx-body');
+  if (!sx.res && sx.psg) { body.innerHTML = sxPassageHtml(sx.psg); return; }
   if (!sx.res) {
-    body.innerHTML = '<div class="sx-in"><div class="sx-hint">Search every book and study, the Reference pages and the monthly prayers.<br>'
+    body.innerHTML = '<div class="sx-in"><div class="sx-hint">To go to a verse, type it: &ldquo;Rom 8:28&rdquo;.<br><br>Search every book and study, the Reference pages and the monthly prayers.<br>'
       + '<b>All words</b> finds places with every word, in any order; &ldquo;adopt&rdquo; also finds adoption. '
       + '<b>Whole words</b> leaves out the longer words. <b>Exact phrase</b> finds the words together, in that order &mdash; '
       + 'or put a phrase in quotes: &ldquo;fruit of the Spirit&rdquo; grace. '
@@ -2568,7 +2672,7 @@ function sxMark(root, rx) {
   return first;
 }
 document.getElementById('sx-q').addEventListener('input', sxInput);
-document.getElementById('sx-q').addEventListener('keydown', function(e){ if (e.key === 'Enter') this.blur(); });
+document.getElementById('sx-q').addEventListener('keydown', function(e){ if (e.key !== 'Enter') return; var g = sx.asWords === this.value ? null : sxPassage(this.value); if (g && !g.bad) { e.preventDefault(); clearTimeout(sx.timer); sxPassageGo(); } else this.blur(); });
 document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && sxIsOpen()) sxClose(); });
 
 function backChipHide() { document.getElementById('back-chip').classList.remove('show'); }
@@ -2601,7 +2705,7 @@ window.addEventListener('pagehide', function() {
   try {
     if (currentBook && currentData && document.getElementById('reader-screen').style.display !== 'none') {
       var k = currentKeys[currentIdx];
-      localStorage.setItem(currentBook.id + '-' + k + '-scroll', window.scrollY);
+      placeSave();
       var t = document.createElement('div'); t.innerHTML = currentBook.title;
       var bible = currentBook.testament === 'OT' || currentBook.testament === 'NT';
       var label = bible ? (currentBook.id === 'psalms' ? 'Psalm ' + k : t.textContent + (k ? ' ' + k : '')) : t.textContent;
@@ -2619,7 +2723,7 @@ window.addEventListener('scroll', function() {
   scrollSaveTimer = setTimeout(function() {
     scrollSaveTimer = null;
     if (document.getElementById('reader-screen').style.display === 'none') return;   // went home meanwhile
-    localStorage.setItem(currentBook.id + '-' + currentKeys[currentIdx] + '-scroll', window.scrollY);
+    placeSave();
     // and which verse is at the top, for the home screen's "Continue reading"
     var vs = (verseEntries.length && window.scrollY > 60) ? verseEntries[currentEntryIndex()].start : 0;
     localStorage.setItem(currentBook.id + '-' + currentKeys[currentIdx] + '-verse', vs);
@@ -2679,8 +2783,7 @@ function homeContinue() {
 // Back to the exact place last read: same book, chapter and scroll position.
 function continueReading(id) {
   var k = localStorage.getItem(id + '-pos');
-  var y = k !== null ? localStorage.getItem(id + '-' + k + '-scroll') : null;
-  pendingScrollRestore = y !== null ? parseInt(y, 10) : null;
+  pendingScrollRestore = k !== null ? placeSaved(id, k) : null;
   if (currentBook && currentBook.id === id && currentData && k !== null && currentData[+k] !== undefined) {
     document.getElementById('home-screen').style.display = 'none';
     document.getElementById('reader-screen').style.display = 'block';
@@ -2954,7 +3057,7 @@ function openBook(id) {
       var saved = localStorage.getItem(id + '-pos');
       var start = (saved !== null && data[+saved] !== undefined) ? +saved : currentKeys[0];
       render(currentKeys.indexOf(start));
-      if (pkAfterOpen) { var f = pkAfterOpen; pkAfterOpen = null; f(); }
+      if (pkAfterOpen) { placeTurn++; var f = pkAfterOpen; pkAfterOpen = null; f(); }
     })
     .catch(() => {
       if (de) { LANG = 'en'; openBook(id); return; }   // German not reachable (offline): read the English
@@ -2993,7 +3096,7 @@ function studyLine(v){
 }
 function render(idx) {
   if (!currentData || idx < 0 || idx >= currentKeys.length) return;
-  currentIdx = idx;
+  currentIdx = idx; placeTurn++;
   var k = currentKeys[idx];
   var ch = currentData[k];
   if (Array.isArray(DE_BOOKS[currentBook.id])) {   // a partly translated book: German only on its translated chapters
@@ -3186,7 +3289,8 @@ function render(idx) {
     requestAnimationFrame(laPut); setTimeout(laPut, 250); setTimeout(laPut, 700); setTimeout(laPut, 1500);
   } else if (pendingScrollRestore !== null) {
     var y = pendingScrollRestore; pendingScrollRestore = null;
-    requestAnimationFrame(function() { window.scrollTo(0, y); });
+    if (y && typeof y === 'object') placePut(y);
+    else requestAnimationFrame(function() { window.scrollTo(0, y); });
   } else {
     window.scrollTo(0,0);
   }
@@ -3287,8 +3391,13 @@ function navigate(dir) {
   var newIdx = currentIdx + dir;
   if (newIdx < 0) { var pb = prevBook(); if (pb) openBook(pb.id); return; }
   if (newIdx >= currentKeys.length) { var nb = nextBook(); if (nb) openBook(nb.id); return; }
+  // Straight back to the chapter just left: to the same place in it, not its top.
+  var was = leftPlace, k = currentKeys[newIdx];
+  leftPlace = { id: currentBook.id, k: currentKeys[currentIdx], at: placeNow() };
+  if (was && was.id === currentBook.id && was.k === k) pendingScrollRestore = was.at;
   render(newIdx);
 }
+var leftPlace = null;
 
 // ── Keyboard navigation ───────────────────────────────────────────────────
 document.addEventListener('keydown', function(e) {
@@ -3300,16 +3409,34 @@ document.addEventListener('keydown', function(e) {
 
 // ── Swipe navigation ──────────────────────────────────────────────────────
 (function() {
-  var startX = 0, startY = 0;
+  // Only a long, level, one-finger swipe turns to another chapter. Never while the page is
+  // zoomed in, being pinched or having text selected, nor from the very edge of the screen
+  // (the phone's own "back" swipe), nor on something that scrolls sideways itself.
+  var startX = 0, startY = 0, startT = 0, off = true;
+  function zoomed() { return !!(window.visualViewport && visualViewport.scale > 1.02); }
+  function slides(n) {
+    for (; n && n.nodeType === 1 && n !== document.body; n = n.parentNode) {
+      if (n.nodeName === 'INPUT') return true;
+      if (n.scrollWidth > n.clientWidth + 4 && /auto|scroll/.test(getComputedStyle(n).overflowX)) return true;
+    }
+    return false;
+  }
   document.addEventListener('touchstart', function(e) {
+    if (e.touches.length > 1) { off = true; return; }
+    var x = e.touches[0].clientX;
+    off = zoomed() || x < 24 || x > innerWidth - 24 || slides(e.target);
+    startT = Date.now();
     startX = e.touches[0].clientX;
     startY = e.touches[0].clientY;
   }, { passive: true });
+  document.addEventListener('touchcancel', function() { off = true; }, { passive: true });
   document.addEventListener('touchend', function(e) {
+    if (off || e.touches.length || zoomed() || Date.now() - startT > 800 || String(window.getSelection())) return;
+    if (document.getElementById('reader-screen').style.display === 'none') return;
     if (!currentBook || sxIsOpen() || verseJumpOpen() || pkIsOpen() || document.getElementById('ts-sheet').classList.contains('open') || (window.RefCard && RefCard.isOpen())) return;
     var dx = e.changedTouches[0].clientX - startX;
     var dy = e.changedTouches[0].clientY - startY;
-    if (Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > 60) {
+    if (Math.abs(dx) > 2.5 * Math.abs(dy) && Math.abs(dx) > Math.min(140, innerWidth * 0.33)) {
       navigate(dx < 0 ? 1 : -1);
     }
   }, { passive: true });
@@ -3620,7 +3747,7 @@ function slDecorate() {
 function slGo(s, u) {
   if (currentBook && currentData) {
     var k = currentKeys[currentIdx];
-    backPos = { id: currentBook.id, key: k, y: window.scrollY,
+    backPos = { id: currentBook.id, key: k, y: placeNow(),
       label: currentBook.id === 'psalms' ? 'Psalm ' + k : currentBook.title + (k ? ' ' + k : ' Introduction') };
   }
   try { localStorage.setItem(s + '-pos', u); } catch (e) {}
@@ -3649,8 +3776,7 @@ buildHome();
   if (lastBook && BOOKS.find(function(b) { return b.id === lastBook; })) {
     var savedChapter = localStorage.getItem(lastBook + '-pos');
     if (savedChapter !== null) {
-      var y = localStorage.getItem(lastBook + '-' + savedChapter + '-scroll');
-      pendingScrollRestore = y !== null ? parseInt(y, 10) : null;
+      pendingScrollRestore = placeSaved(lastBook, savedChapter);
     }
     showHome();        // prime home behind the reader so the back-button works
     openBook(lastBook);
@@ -3670,8 +3796,17 @@ try {
 } catch (e) {}
 
 if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('sw.js');
-  navigator.serviceWorker.addEventListener('controllerchange', () => window.location.reload());
+  // A new version never interrupts the reader. Pages always load fresh, so it is there at the next
+  // opening; an app left open is reloaded, at the same place, on returning to it after ten minutes away.
+  var swHad = !!navigator.serviceWorker.controller, swNew = false, swAway = 0, swReg = null;
+  navigator.serviceWorker.register('sw.js').then(function(r){ swReg = r; }).catch(function(){});
+  navigator.serviceWorker.addEventListener('controllerchange', function(){ if (swHad) swNew = true; swHad = true; });
+  document.addEventListener('visibilitychange', function() {
+    if (document.hidden) { swAway = Date.now(); return; }
+    var busy = document.querySelector('#sx.open,#pk-sheet.open,#vjump-sheet.open,#ts-sheet.open') || (window.RefCard && RefCard.isOpen());
+    if (swNew && swAway && Date.now() - swAway > 600000 && !busy) { window.location.reload(); return; }
+    if (swReg) swReg.update().catch(function(){});
+  });
 }
 
 /* ── Dictionary terms in the text ─────────────────────────────────────────
