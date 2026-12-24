@@ -159,3 +159,11 @@ Read each sentence for what a German could *also* understand by it.
 3. **The German reader.** A second person, who has not seen the English, reads the chapter as a demanding German reader and rewrites whatever stops them. Then every changed sentence is compared with the English.
 4. **The last read.** A third person compares the finished chapter with the English sentence by sentence, checks grammar, references and terms, and reads the whole chapter through once more.
 Only then is it published.
+
+## Learned in 1 Timothy
+
+- Write the special notes for a book before anyone translates: go through every verse in the Elberfelder beside the ESV and list each difference, the settled terms and the delicate passages. Most later corrections come from what was not on that list.
+- The translators find weak places in the English (a reference that does not prove the point, a claim stronger than the text). Collect them, check them, and correct both languages before publishing.
+- The last read is needed. In chapter 5, three of the second reader's own changes had left a stray pronoun or shifted a meaning. Whoever changes a sentence rereads the one before and the one after.
+- Greek words in italics must stand in italics in both languages, or de_check complains.
+- Section titles: «2,1–13 – Titel».
