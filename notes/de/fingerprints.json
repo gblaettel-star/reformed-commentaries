@@ -7296,6 +7296,23 @@
     "9f6babe30bc8"
    ]
   },
+  "10": {
+   "fields": {
+    "keyVerse": "cdace6666849",
+    "overview": "739e22249c23",
+    "ref": "5cbc0d121b2b",
+    "reflection": "1cb7bf395ab6",
+    "title": "ddd8b532646e"
+   },
+   "vbv": [
+    "2183b3f2fd29",
+    "d12e8f628770",
+    "6bbfbd98033c",
+    "63f76b35fa13",
+    "8d7c4db74f9d",
+    "4ee50d5753c2"
+   ]
+  },
   "2": {
    "fields": {
     "keyVerse": "d6ed7d0a5828",
@@ -7448,6 +7465,28 @@
     "8f8c3db87c9a",
     "23f7eb246a97",
     "e9584dbdaa52"
+   ]
+  },
+  "9": {
+   "fields": {
+    "keyVerse": "4e061691e1e1",
+    "overview": "4491cd23a72d",
+    "ref": "cf753dfb7075",
+    "reflection": "5fd755fe0e5a",
+    "title": "e7446f7b49d6"
+   },
+   "vbv": [
+    "372aba270001",
+    "6a666fecae07",
+    "d9e5ce9bd05f",
+    "e4c45c6982c9",
+    "e6d847e9fd07",
+    "92cb4bf8cad6",
+    "60517417cb45",
+    "45b56f6d89c8",
+    "277db58c9202",
+    "1e280ee24fdf",
+    "d93670adf98e"
    ]
   }
  },
