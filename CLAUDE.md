@@ -76,6 +76,7 @@ Every note should draw its reading from the text, give the strongest other view 
 - a coverage check of all 66 books: every chapter read verse by verse beside its notes, and every skipped or thinly explained verse filled.
 - the New Testament’s use of the Old: every quotation explained in its first setting and in its New Testament use, in both notes.
 - every “Where Christians differ” box checked against the positions, with the strongest other view and one full box per debate.
+- a full review of the New Testament’s chapters: each one read afresh and corrected, and each German New Testament chapter given two independent language passes (the German book introductions have not had them yet).
 
 ## Kept for later
 
@@ -95,5 +96,5 @@ Every note should draw its reading from the text, give the strongest other view 
   9. Justice, race and the gospel;
   smaller: the Christian year; a one-page "Christian doctrine in brief" linking all the studies.
 - **Ideas Garry set aside for now** (17 Dec 2026): reading plans; personal highlights and notes. Audio stays off until a good voice is affordable (the free ones were too poor).
-- **German translation** (agreed 19 Dec 2026: the New Testament book by book in canon order, then the Old Testament, then the studies; quality first). Matthew, Mark, Luke, John, Acts, Romans, 1 and 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 and 2 Thessalonians and Hebrews are whole (1 Timothy next); translators follow `notes/de/STYLE.md`, Garry's style lessons. Exodus 12 is a single chapter (`DE_BOOKS` in index.html). `notes/tools/de_track.py status` lists German notes whose English has changed since translation; `todo` and `apply` bring them up to date. publish.sh writes `data/de/stale.json`, and the app shows a quiet notice on those German chapters.
+- **German translation** (agreed 19 Dec 2026: the New Testament book by book in canon order, then the Old Testament, then the studies; quality first). Matthew, Mark, Luke, John, Acts, Romans, 1 and 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 and 2 Thessalonians and Hebrews are whole (next: 1 Timothy to Revelation, except Hebrews, in canon order, translated from the corrected English); translators follow `notes/de/STYLE.md`, Garry's style lessons. Exodus 12 is a single chapter (`DE_BOOKS` in index.html). `notes/tools/de_track.py status` lists German notes whose English has changed since translation; `todo` and `apply` bring them up to date. publish.sh writes `data/de/stale.json`, and the app shows a quiet notice on those German chapters.
 - **Search by meaning** (semantic.js, semantic/, scripts/semantic_model.py, scripts/build_semantic.py): a small model (all-MiniLM-L6-v2) on the reader's phone. publish.sh refreshes the fingerprints of new or changed items; this needs numpy (on the Mac: `pip3 install numpy`), and without it the old fingerprints are kept and new items wait.
