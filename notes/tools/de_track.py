@@ -157,7 +157,7 @@ def _fill_quotes(book, k, ech, dch):
     if isinstance(ekv, dict) and ekv.get('quote') and isinstance(dkv, dict) and not dkv.get('quote'):
         import re
         from de_books import ALIAS
-        m = re.match(r'^\s*(.+?)\s+(\d+),(\d+)(?:\s*[–-]\s*(\d+))?', dkv.get('ref', ''))
+        m = de_build.kv_ref(dkv.get('ref', ''))
         if not m or m.group(1).lower() not in ALIAS:
             raise SystemExit('%s %s: cannot read key verse %r' % (book, k, dkv.get('ref')))
         dkv['quote'] = de_build.verses(ALIAS[m.group(1).lower()], int(m.group(2)), int(m.group(3)), int(m.group(4) or m.group(3)))

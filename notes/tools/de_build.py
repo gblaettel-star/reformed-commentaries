@@ -23,6 +23,12 @@ def vrange(ref):
     m = re.match(r'^\s*VV?\.\s*(\d+)[a-d]?(?:\s*(?:[–—-]|&ndash;)\s*(\d+))?', ref, re.I)
     return (int(m.group(1)), int(m.group(2) or m.group(1))) if m else None
 
+def kv_ref(ref):
+    """The parts of a key-verse reference; a one-chapter book gives only the verse (Philemon 17)."""
+    ref = re.sub(r'^(\s*(?:Obadja|Philemon|[23]\. ?Johannes|Judas))\s+(\d+)(?!\s*,|\d)', r'\1 1,\2', ref)
+    return re.match(r'^\s*(.+?)\s+(\d+),(\d+)(?:\s*[–-]\s*(\d+))?', ref)
+
+
 def build(book, outdir, only=None):
     en = json.load(open(os.path.join(ROOT, 'data', book + '.json'), encoding='utf-8'))
     bible = json.load(open(os.path.join(ROOT, 'data', 'de', 'bible', book + '.json'), encoding='utf-8'))
@@ -42,7 +48,7 @@ def build(book, outdir, only=None):
             dv['quote'] = verses(book, int(k), *r)
         ekv, dkv = ech.get('keyVerse'), d.get('keyVerse')
         if isinstance(ekv, dict) and ekv.get('quote') and isinstance(dkv, dict):
-            m = re.match(r'^\s*(.+?)\s+(\d+),(\d+)(?:\s*[–-]\s*(\d+))?', dkv.get('ref', ''))
+            m = kv_ref(dkv.get('ref', ''))
             if not m or m.group(1).lower() not in ALIAS: raise SystemExit('%s %s: cannot read key verse %r' % (book, k, dkv.get('ref')))
             dkv['quote'] = verses(ALIAS[m.group(1).lower()], int(m.group(2)), int(m.group(3)), int(m.group(4) or m.group(3)))
         # keep the English key order
