@@ -1255,6 +1255,40 @@
    ]
   }
  },
+ "2peter": {
+  "0": {
+   "fields": {
+    "overview": "29de3cff790a",
+    "ref": "954624537485",
+    "title": "6ed6d979aa01"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "examples": "d3e7be46a3d5",
+    "keyVerse": "cc72f96e283d",
+    "overview": "5a2185df5a91",
+    "ref": "933a91057bc2",
+    "reflection": "9a54d397e082",
+    "theology": "84bb06af9e3a",
+    "title": "c5f98d9d60db"
+   },
+   "vbv": [
+    "c8cbdbd5aab0",
+    "27369d6086c4",
+    "c37a8d65fb18",
+    "bc62f067d7ed",
+    "8f4d54ad19ec",
+    "965c56187a39",
+    "e83bff9c2984",
+    "7a373c121d61",
+    "6ca65d2018e8",
+    "84548393462c",
+    "a0bdb7fcf352"
+   ]
+  }
+ },
  "2thessalonians": {
   "0": {
    "fields": {
