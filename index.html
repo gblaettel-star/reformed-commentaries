@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<script src="display.js?v=5648"></script>
+<script src="display.js?v=5649"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#1d2937">
 <link rel="manifest" href="manifest.json">
@@ -589,6 +589,12 @@ footer:before{content:"✝";display:block;font-style:normal;color:var(--gold-sof
 html,body{overflow-x:clip;overscroll-behavior-x:none}
 #reader-screen{max-width:100%;overflow-x:clip}
 #content{overflow-x:clip}
+/* Studies: section names that scroll the list (clip, not hidden, or the row could not stick) */
+.home-card,#body-st{overflow:clip}
+.st-nav{position:sticky;top:3.4rem;z-index:5;display:flex;flex-wrap:nowrap;justify-content:flex-start;gap:0;overflow-x:auto;touch-action:pan-x pan-y;scrollbar-width:none;background:var(--ink);border-bottom:1px solid var(--hair)}
+.st-nav::-webkit-scrollbar{display:none}
+.st-nav button{flex:none;background:none;cursor:pointer;min-height:2.75rem;padding:.3rem .8rem;border:0;border-bottom:2px solid transparent;border-radius:0;color:var(--muted);font-size:1rem;white-space:nowrap}
+.st-nav button.cur{color:var(--parch);border-bottom-color:var(--gold)}
 #content{touch-action:pan-y pinch-zoom}
 /* The reading page's side margins on phones are kept steady by scripture-links.js. */
 /* The text-size setting also enlarges the home screen and the panels for finding things
@@ -838,8 +844,8 @@ body.reading header{display:none}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=5648"></script>
-<script src="semantic.js?v=5648"></script>
+<script src="scripture-links.js?v=5649"></script>
+<script src="semantic.js?v=5649"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1066,20 +1072,20 @@ const BOOKS = [
 ];
 
 var TOPIC_GROUPS = [
-  { id:'bible', title:'The Bible', sub:'Where Scripture came from and how to read it' },
-  { id:'god', title:'Knowing God', sub:'Father, Son and Holy Spirit, and what God is like' },
-  { id:'creation', title:'Creation, Humanity &amp; Sin', sub:'The world God made, who we are, and what went wrong' },
-  { id:'christ', title:'Jesus Christ', sub:'Who he is, how he lived, and why he died and rose' },
-  { id:'salvation', title:'Salvation', sub:'How God saves sinners, from first to last' },
-  { id:'church', title:'The Church', sub:'Its life, its worship and its history' },
-  { id:'story', title:'God&#39;s Plan &amp; the Last Things', sub:'Covenants, the kingdom and the end times' },
-  { id:'growth', title:'Growing in Christ', sub:'First steps, prayer, wisdom, obedience and faith under strain' },
-  { id:'heart', title:'The Heart &amp; Its Struggles', sub:'Temptation, anger, pride, worry, envy and the peace of Christ' },
-  { id:'family', title:'Relationships, Marriage &amp; Family', sub:'Friendship, forgiveness, sexuality, marriage and children' },
-  { id:'seasons', title:'Seasons of Life', sub:'Faith for every age, from childhood to old age' },
-  { id:'care', title:'Suffering &amp; Soul Care', sub:'Pain, grief, counsel and hope' },
-  { id:'world', title:'Work, Society &amp; Culture', sub:'Work, money, government, ethics and the arts' },
-  { id:'witness', title:'Sharing &amp; Defending the Faith', sub:'Evangelism, missions, hard questions and false teaching' },
+  { id:'bible', nav:'The Bible', title:'The Bible', sub:'Where Scripture came from and how to read it' },
+  { id:'god', nav:'Knowing God', title:'Knowing God', sub:'Father, Son and Holy Spirit, and what God is like' },
+  { id:'creation', nav:'Creation &amp; Sin', title:'Creation, Humanity &amp; Sin', sub:'The world God made, who we are, and what went wrong' },
+  { id:'christ', nav:'Jesus Christ', title:'Jesus Christ', sub:'Who he is, how he lived, and why he died and rose' },
+  { id:'salvation', nav:'Salvation', title:'Salvation', sub:'How God saves sinners, from first to last' },
+  { id:'church', nav:'The Church', title:'The Church', sub:'Its life, its worship and its history' },
+  { id:'story', nav:'Last Things', title:'God&#39;s Plan &amp; the Last Things', sub:'Covenants, the kingdom and the end times' },
+  { id:'growth', nav:'Growing', title:'Growing in Christ', sub:'First steps, prayer, wisdom, obedience and faith under strain' },
+  { id:'heart', nav:'The Heart', title:'The Heart &amp; Its Struggles', sub:'Temptation, anger, pride, worry, envy and the peace of Christ' },
+  { id:'family', nav:'Family', title:'Relationships, Marriage &amp; Family', sub:'Friendship, forgiveness, sexuality, marriage and children' },
+  { id:'seasons', nav:'Seasons of Life', title:'Seasons of Life', sub:'Faith for every age, from childhood to old age' },
+  { id:'care', nav:'Soul Care', title:'Suffering &amp; Soul Care', sub:'Pain, grief, counsel and hope' },
+  { id:'world', nav:'Work &amp; Culture', title:'Work, Society &amp; Culture', sub:'Work, money, government, ethics and the arts' },
+  { id:'witness', nav:'Sharing the Faith', title:'Sharing &amp; Defending the Faith', sub:'Evangelism, missions, hard questions and false teaching' },
 ];
 
 var currentBook = null;
@@ -2183,7 +2189,7 @@ function trailLeave() {
   var c = trailCur, plain = trailPlain; trailCur = null; trailPlain = false;
   if (trailSkip) { trailSkip = false; return; }
   if (!trailOn || trailQuiet || !c) return;
-  var p = c.home ? { home: 1 } : { id: c.id, key: c.key, y: placeNow(), label: trailLabel(c.id, c.key) };
+  var p = c.home ? { home: 1, st: stPlace() } : { id: c.id, key: c.key, y: placeNow(), label: trailLabel(c.id, c.key) };
   if (plain) p.off = 1;   // no button for this step; the phone's own Back still retraces it
   trailPush(p);
 }
@@ -2198,7 +2204,7 @@ function trailGo(p) {
   trailSave();
   if (p.search) { trailShow(); sxOpen(true); if (!sx.res && sx.psg) sxDraw(); return; }
   trailQuiet = true;
-  if (p.home) { showHome(); return; }
+  if (p.home) { showHome(); stBack(p.st); return; }
   pkAfterOpen = null; pendingScrollRestore = p.y;
   if (currentBook && currentBook.id === p.id && currentData && document.body.classList.contains('reading')) render(currentKeys.indexOf(p.key));
   else { try { localStorage.setItem(p.id + '-pos', p.key); } catch (e) {} openBook(p.id); }
@@ -3048,6 +3054,54 @@ function toggleSection(id) {
   }
 }
 
+// Studies: the row of section names stays under the header and marks the section on screen
+// (the home screen is zoomed by the text size, so lengths set here are divided by that zoom)
+function stZoom() { return parseFloat(getComputedStyle(document.getElementById('home-screen')).zoom) || 1; }
+function stTop(n) {
+  var h = Math.floor(document.querySelector('header').offsetHeight / stZoom());
+  n.style.top = h + 'px'; return h;
+}
+function stJump(id) {
+  var h = document.getElementById('st-' + id), n = document.getElementById('st-nav');
+  if (!h || !n) return;
+  h.style.scrollMarginTop = (stTop(n) + n.offsetHeight - 2) + 'px';
+  h.scrollIntoView({ block: 'start' });
+}
+function stMark() {
+  var n = document.getElementById('st-nav');
+  if (!n || !n.offsetParent) return;
+  stTop(n);
+  var line = n.getBoundingClientRect().bottom + 40, cur = TOPIC_GROUPS[0].id;
+  TOPIC_GROUPS.forEach(function(g) {
+    var h = document.getElementById('st-' + g.id);
+    if (h && h.getBoundingClientRect().top <= line) cur = g.id;
+  });
+  if (n.dataset.cur === cur) return;
+  n.dataset.cur = cur;
+  n.querySelectorAll('button').forEach(function(b) {
+    var on = b.dataset.g === cur;
+    b.classList.toggle('cur', on);
+    if (on) { b.setAttribute('aria-current', 'true'); n.scrollLeft = b.offsetLeft - (n.clientWidth - b.offsetWidth) / 2; }
+    else b.removeAttribute('aria-current');
+  });
+}
+window.addEventListener('scroll', stMark, { passive: true });
+// How far the list's top is from the top of the screen, in screen pixels (browsers differ on zoomed boxes)
+function stY(b) {
+  var r = b.getBoundingClientRect(); return r.width ? r.top * stZoom() * b.offsetWidth / r.width : r.top;
+}
+// Back from a study returns to the same place in the open list (null: the list was closed)
+function stPlace() {
+  var b = document.getElementById('body-st'), o = document.querySelector('#sec-st .section-chevron.open');
+  return b && o && b.offsetParent ? Math.round(-stY(b)) : null;
+}
+function stBack(y) {
+  var b = document.getElementById('body-st');
+  if (!b || y === null || y === undefined) return;
+  b.style.maxHeight = 'none'; document.querySelector('#sec-st .section-chevron').classList.add('open');
+  window.scrollTo(0, scrollY + stY(b) + y);
+}
+
 function buildHome() {
   var ot = BOOKS.filter(b => b.testament === 'OT');
   var nt = BOOKS.filter(b => b.testament === 'NT');
@@ -3055,9 +3109,13 @@ function buildHome() {
   var stHtml = TOPIC_GROUPS.map(function(g) {
     var list = st.filter(b => b.group === g.id);
     if (!list.length) return '';
-    return '<div class="group-hd"><div class="group-title">' + g.title + '</div>'
+    return '<div class="group-hd" id="st-' + g.id + '"><div class="group-title">' + g.title + '</div>'
       + '<div class="group-sub">' + g.sub + '</div></div>' + list.map(row).join('');
   }).join('');
+  // Section names above the list: a tap scrolls there; every study stays in view below
+  stHtml = '<div class="st-nav" id="st-nav" role="navigation" aria-label="Sections">' + TOPIC_GROUPS.map(function(g) {
+    return '<button type="button" data-g="' + g.id + '" onclick="stJump(\'' + g.id + '\')">' + g.nav + '</button>';
+  }).join('') + '</div>' + stHtml;
 
   var refHtml = ''
     + '<div class="book-row" onclick="window.location.href=\'timeline.html\'">'
@@ -3174,7 +3232,7 @@ function buildHome() {
     + '<div class="section-toggle" onclick="pkOpen()">'
     + '<span class="section-title">Go to a Passage</span>'
     + '<span class="section-count">66 books</span><span class="section-chevron">&#8250;</span></div>'
-    + section('st', 'Studies by Topic', stHtml, false, st.length + ' studies')
+    + section('st', 'Studies by Topic', stHtml, false, st.filter(b => b.group !== 'about').length + ' studies')
     + '<div class="section-toggle" onclick="openBook(\'positions\')">'
     + '<span class="section-title">Where We Stand</span>'
     + '<span class="section-count">at a glance</span><span class="section-chevron">&#8250;</span></div>'
