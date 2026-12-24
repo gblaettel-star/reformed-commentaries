@@ -77,6 +77,7 @@ Every note should draw its reading from the text, give the strongest other view 
 - the New Testament’s use of the Old: every quotation explained in its first setting and in its New Testament use, in both notes.
 - every “Where Christians differ” box checked against the positions, with the strongest other view and one full box per debate.
 - a full review of the New Testament’s chapters: each one read afresh and corrected, and each German New Testament chapter and book introduction given two independent language passes.
+- a content check of the whole New Testament (24 Dec 2026): every chapter read again only for statements that contradict the Bible text, our own notes or the positions; about 540 corrected in both languages. The typical slips, and how to look for them, are in `notes/content-check.md`; read it before writing or checking notes.
 
 ## The shelves of studies
 
