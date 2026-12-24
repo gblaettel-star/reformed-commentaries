@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<script src="display.js?v=5651"></script>
+<script src="display.js?v=5652"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#1d2937">
 <link rel="manifest" href="manifest.json">
@@ -591,10 +591,9 @@ html,body{overflow-x:clip;overscroll-behavior-x:none}
 #content{overflow-x:clip}
 /* Studies: section names that scroll the list (clip, not hidden, or the row could not stick) */
 .home-card,#body-st{overflow:clip}
-.st-nav{position:sticky;top:3.4rem;z-index:5;display:flex;flex-wrap:nowrap;justify-content:flex-start;gap:0;overflow-x:auto;touch-action:pan-x pan-y;scrollbar-width:none;background:var(--ink);border-bottom:1px solid var(--hair)}
-.st-nav::-webkit-scrollbar{display:none}
-.st-nav button{flex:none;background:none;cursor:pointer;min-height:2.75rem;padding:.3rem .8rem;border:0;border-bottom:2px solid transparent;border-radius:0;color:var(--muted);font-size:1rem;white-space:nowrap}
-.st-nav button.cur{color:var(--parch);border-bottom-color:var(--gold)}
+.st-nav{position:sticky;top:3.4rem;z-index:5;display:flex;align-items:center;width:100%;min-height:3rem;padding:.3rem 1rem;background:var(--ink);border:0;border-bottom:1px solid var(--hair);color:var(--parch);font-size:1.1rem;text-align:left;cursor:pointer;touch-action:manipulation}
+.st-nav span{flex:1}
+.st-nav svg{width:1.2rem;height:1.2rem;fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 #content{touch-action:pan-y pinch-zoom}
 /* The reading page's side margins on phones are kept steady by scripture-links.js. */
 /* The text-size setting also enlarges the home screen and the panels for finding things
@@ -689,28 +688,30 @@ body.reading header{display:none}
 #pk-sheet:before{display:none}
 .grab{flex:none;padding:.7rem 0 .6rem;touch-action:none;cursor:grab}
 .grab:before{content:"";display:block;width:2.8rem;height:5px;border-radius:3px;background:var(--faint);margin:0 auto}
-#pk-title{flex:none;font-family:inherit;font-size:1.2rem;font-weight:700;letter-spacing:0;text-transform:none;text-align:left;color:var(--parch);margin:0;padding:0 1.2rem .6rem}
-#pk-title[hidden]{display:none}
-#pk-body{flex:1 1 auto;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:0 .75rem .8rem;zoom:clamp(1,calc(var(--ts,1.2) / 1.2),1.5)}
-#pk-body .pk-b{display:block;width:100%;text-align:left;background:none;border:0;border-radius:12px;font-family:inherit;font-size:1.2rem;font-weight:600;color:var(--parch);min-height:3.2rem;padding:.3rem .6rem;white-space:normal;cursor:pointer;touch-action:manipulation}
-#pk-body .pk-books{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));grid-auto-flow:row dense;gap:.1rem .4rem}
-#pk-body .pk-th{margin:0;padding:.7rem .75rem .35rem;font-family:inherit;font-size:.95rem;font-weight:400;letter-spacing:0;text-transform:none;text-align:left;color:var(--muted)}
-#pk-body #pk-th-OT{margin-top:.8rem;border-top:1px solid var(--hair-soft);padding-top:1rem}
-#pk-body[lang=de] .pk-b{font-size:1.1rem}
-#pk-body .pk-b small{font-size:.75rem;font-weight:400;color:var(--muted)}
-#pk-body .pk-b{-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}
-#pk-body .pk-b[aria-expanded=true]{color:var(--gold)}
-#pk-body .pk-b.here{background:var(--ink-2)}
-#pk-body .pk-grid{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.5rem;padding:.3rem .2rem 1rem}
-#pk-body .pk-n{background:var(--ink-3);border:1px solid var(--hair-soft);border-radius:10px;color:var(--parch);font-family:inherit;font-size:1.2rem;font-weight:600;height:3.3rem;padding:0}
-#pk-body .pk-n.cur{background:var(--parch);color:var(--ink);border-color:var(--parch)}
-#pk-body .pk-intro{grid-column:1/-1;font-size:1.05rem;height:2.9rem}
-.pk-foot{flex:none;display:grid;gap:.6rem;background:var(--ink-2);border-top:1px solid var(--hair-soft);padding:.6rem .75rem calc(.65rem + env(safe-area-inset-bottom,0px))}
-.pk-foot .pk-lbl{font-family:inherit;font-size:.85rem;letter-spacing:0;text-transform:none;text-align:left;color:var(--muted);margin:0 0 -.35rem}
+/* One plain column, large type, solid number tiles, an X at the top: nothing else in the way */
+#pk-sheet{height:94vh;height:94dvh;max-height:none}
+.pk-bar{flex:none;display:grid;grid-template-columns:3rem 1fr 3rem;align-items:center;padding:.8rem 1rem .7rem;border-bottom:1px solid var(--hair-soft)}
+.pk-x{width:3rem;height:3rem;border-radius:50%;border:1px solid var(--hair-soft);background:var(--ink-2);color:var(--parch);display:grid;place-items:center;padding:0;cursor:pointer;touch-action:manipulation}
+.pk-x svg{width:1.35rem;height:1.35rem;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+#pk-title{font-family:inherit;font-size:1.25rem;font-weight:700;letter-spacing:0;text-transform:none;text-align:center;color:var(--parch);margin:0;padding:.7rem .3rem;touch-action:none}
+#pk-body{flex:1 1 auto;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:.3rem 0 1.2rem;zoom:clamp(1,calc(var(--ts,1.2) / 1.2),1.5)}
+#pk-body .pk-b{display:block;width:100%;text-align:left;background:none;border:0;border-radius:0;font-family:inherit;font-size:1.35rem;font-weight:500;line-height:1.25;color:var(--parch);min-height:3.4rem;padding:.4rem 1.3rem;white-space:normal;cursor:pointer;touch-action:manipulation;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:break-word}
+#pk-body .pk-books{display:block}
+#pk-body .pk-th{margin:0;padding:.9rem 1.3rem .3rem;font-family:inherit;font-size:1rem;font-weight:400;letter-spacing:0;text-transform:none;text-align:left;color:var(--muted)}
+#pk-body #pk-th-OT{margin-top:1rem;border-top:1px solid var(--hair-soft);padding-top:1.3rem}
+#pk-body .pk-b small{font-size:.8rem;font-weight:400;color:var(--muted)}
+#pk-body .pk-b.here{background:var(--ink-3)}
+#pk-body .pk-b.here[aria-expanded=true]{background:none}
+#pk-body .pk-big{margin:0;padding:1.1rem 1.3rem .9rem;font-family:inherit;font-size:1.7rem;font-weight:700;letter-spacing:0;text-transform:none;text-align:left;color:var(--parch)}
+#pk-body .pk-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.45rem;padding:.2rem 1.2rem 1.1rem}
+#pk-body .pk-n{background:var(--ink-3);border:0;border-radius:10px;color:var(--parch);font-family:inherit;font-size:1.2rem;font-weight:600;height:3.4rem;padding:0}
+#pk-body .pk-n.cur{background:var(--parch);color:var(--ink)}
+#pk-body .pk-intro{grid-column:1/-1;font-size:1.1rem;height:3rem}
+.pk-foot{flex:none;display:grid;gap:.6rem;background:var(--ink-2);border-top:1px solid var(--hair-soft);padding:.8rem 1rem calc(.8rem + env(safe-area-inset-bottom,0px))}
+.pk-foot:empty{display:none}
+.pk-foot .pk-lbl{font-family:inherit;font-size:1rem;font-weight:600;letter-spacing:0;text-transform:none;text-align:left;color:var(--parch);margin:0 0 -.1rem .2rem}
 .pk-frow{display:flex;gap:.5rem}
 .pk-chip{flex:1 1 0;min-width:0;min-height:3rem;border:1px solid var(--hair-soft);border-radius:12px;background:var(--ink-3);color:var(--parch);font-family:inherit;font-size:1rem;font-weight:600;padding:0 .25rem;white-space:nowrap;cursor:pointer;touch-action:manipulation}
-#pk-sheet .pk-t.cur{background:var(--parch);color:var(--ink);border-color:var(--parch)}
-#pk-whole{flex-grow:1.7;background:var(--gold);color:var(--ink);border-color:var(--gold)}
 #mo-list{overflow-y:auto;overscroll-behavior:contain;padding:0 1.1rem .6rem}
 .mo-item{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--hair-soft);color:var(--parch);font-family:inherit;font-size:1.15rem;min-height:3.5rem;padding:.6rem .1rem;cursor:pointer;touch-action:manipulation}
 .mo-item:last-child{border-bottom:0}.mo-item b{font-weight:600}.mo-item small{display:block;color:var(--muted);font-size:.95rem;margin-top:.1rem}
@@ -822,8 +823,7 @@ body.reading header{display:none}
 </div>
 <div id="pk-backdrop" onclick="refBack();pkClose()"></div>
 <div id="pk-sheet" role="dialog" aria-label="Go to a passage">
-  <div class="grab"></div>
-  <h2 id="pk-title" hidden></h2>
+  <div class="pk-bar"><button class="pk-x" id="pk-x" type="button" onclick="pkX()"></button><h2 id="pk-title"></h2></div>
   <div id="pk-body"></div>
   <div class="pk-foot" id="pk-foot"></div>
 </div>
@@ -844,8 +844,8 @@ body.reading header{display:none}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=5651"></script>
-<script src="semantic.js?v=5651"></script>
+<script src="scripture-links.js?v=5652"></script>
+<script src="semantic.js?v=5652"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1072,20 +1072,20 @@ const BOOKS = [
 ];
 
 var TOPIC_GROUPS = [
-  { id:'bible', nav:'The Bible', title:'The Bible', sub:'Where Scripture came from and how to read it' },
-  { id:'god', nav:'Knowing God', title:'Knowing God', sub:'Father, Son and Holy Spirit, and what God is like' },
-  { id:'creation', nav:'Creation &amp; Sin', title:'Creation, Humanity &amp; Sin', sub:'The world God made, who we are, and what went wrong' },
-  { id:'christ', nav:'Jesus Christ', title:'Jesus Christ', sub:'Who he is, how he lived, and why he died and rose' },
-  { id:'salvation', nav:'Salvation', title:'Salvation', sub:'How God saves sinners, from first to last' },
-  { id:'church', nav:'The Church', title:'The Church', sub:'Its life, its worship and its history' },
-  { id:'story', nav:'Last Things', title:'God&#39;s Plan &amp; the Last Things', sub:'Covenants, the kingdom and the end times' },
-  { id:'growth', nav:'Growing', title:'Growing in Christ', sub:'First steps, prayer, wisdom, obedience and faith under strain' },
-  { id:'heart', nav:'The Heart', title:'The Heart &amp; Its Struggles', sub:'Temptation, anger, pride, worry, envy and the peace of Christ' },
-  { id:'family', nav:'Family', title:'Relationships, Marriage &amp; Family', sub:'Friendship, forgiveness, sexuality, marriage and children' },
-  { id:'seasons', nav:'Seasons of Life', title:'Seasons of Life', sub:'Faith for every age, from childhood to old age' },
-  { id:'care', nav:'Soul Care', title:'Suffering &amp; Soul Care', sub:'Pain, grief, counsel and hope' },
-  { id:'world', nav:'Work &amp; Culture', title:'Work, Society &amp; Culture', sub:'Work, money, government, ethics and the arts' },
-  { id:'witness', nav:'Sharing the Faith', title:'Sharing &amp; Defending the Faith', sub:'Evangelism, missions, hard questions and false teaching' },
+  { id:'bible', title:'The Bible', sub:'Where Scripture came from and how to read it' },
+  { id:'god', title:'Knowing God', sub:'Father, Son and Holy Spirit, and what God is like' },
+  { id:'creation', title:'Creation, Humanity &amp; Sin', sub:'The world God made, who we are, and what went wrong' },
+  { id:'christ', title:'Jesus Christ', sub:'Who he is, how he lived, and why he died and rose' },
+  { id:'salvation', title:'Salvation', sub:'How God saves sinners, from first to last' },
+  { id:'church', title:'The Church', sub:'Its life, its worship and its history' },
+  { id:'story', title:'God&#39;s Plan &amp; the Last Things', sub:'Covenants, the kingdom and the end times' },
+  { id:'growth', title:'Growing in Christ', sub:'First steps, prayer, wisdom, obedience and faith under strain' },
+  { id:'heart', title:'The Heart &amp; Its Struggles', sub:'Temptation, anger, pride, worry, envy and the peace of Christ' },
+  { id:'family', title:'Relationships, Marriage &amp; Family', sub:'Friendship, forgiveness, sexuality, marriage and children' },
+  { id:'seasons', title:'Seasons of Life', sub:'Faith for every age, from childhood to old age' },
+  { id:'care', title:'Suffering &amp; Soul Care', sub:'Pain, grief, counsel and hope' },
+  { id:'world', title:'Work, Society &amp; Culture', sub:'Work, money, government, ethics and the arts' },
+  { id:'witness', title:'Sharing &amp; Defending the Faith', sub:'Evangelism, missions, hard questions and false teaching' },
 ];
 
 var currentBook = null;
@@ -1749,7 +1749,7 @@ function pkOpen() {
   closeVerseJump();
   var here = pkHere();
   if (here) { pk.book = here; pk.data = { id: here.id, d: currentData }; } else pk.book = null;
-  pkBooks(); pkShow(); pkPlace(); pkMark();
+  pkBooks(); pkShow(); pkPlace();
 }
 // The Bible book being read now, if any.
 function pkHere() { return currentBook && PK_ABBR[currentBook.id] && currentData && document.getElementById('reader-screen').style.display !== 'none' ? currentBook : null; }
@@ -1759,11 +1759,18 @@ function pkClose() {
   document.getElementById('pk-sheet').classList.remove('open');
 }
 function pkName(b) { return LANG === 'de' && (DE_BOOK_NAMES[b.id] || '').replace(/^(\d\.) /, '$1\u00a0') || b.title; }
-function pkTitle(s) { var h = document.getElementById('pk-title'); h.textContent = s; h.hidden = !s; }
+// The line at the top: X closes; from the verses, the arrow goes back to the books.
+function pkTitle(s, back) {
+  document.getElementById('pk-title').textContent = s;
+  var x = document.getElementById('pk-x');
+  x.setAttribute('aria-label', back ? L('Back to the books', 'Zur\u00fcck zu den B\u00fcchern') : L('Close', 'Schliessen'));
+  x.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + (back ? 'M15 5l-7 7 7 7' : 'M6 6l12 12M18 6L6 18') + '"/></svg>';
+}
+function pkX() { if (pk.step === 'verses') pkToBooks(); else { refBack(); pkClose(); } }
 
 // Every book in one list to scroll, the New Testament first; the chosen one unfolds its chapters in place.
 function pkBooks() {
-  pk.step = 'books'; pkTitle('');
+  pk.step = 'books'; pkTitle(L('Books', 'B\u00fccher'));
   var here = pkHere(), now = here ? currentKeys[currentIdx] : null, h = '';
   var all = pkBible(), of = function(t){ return all.filter(function(b){ return b.testament === t; }); };
   of('NT').concat(of('OT')).forEach(function(b){
@@ -1784,11 +1791,7 @@ function pkBooks() {
     if (n >= 3 || (here && r.b === here.id && r.c === now)) return;
     n++; rh += '<button class="pk-chip" onclick="pkRecentGo(' + i + ')">' + pkLabel(r) + '</button>';
   });
-  document.getElementById('pk-foot').innerHTML = (rh ? '<div class="pk-lbl">' + L('Recent', 'Zuletzt') + '</div><div class="pk-frow">' + rh + '</div>' : '')
-    + '<div class="pk-frow">' + [['NT', L('New Testament', 'Neues Testament')], ['OT', L('Old Testament', 'Altes Testament')]].map(function(x){
-        return '<button class="pk-chip pk-t" id="pk-t-' + x[0] + '" onclick="pkTest(\'' + x[0] + '\')">' + x[1] + '</button>'; }).join('') + '</div>'
-    + '<div class="pk-frow"><button class="pk-chip" onclick="refBack();pkClose()">' + L('Close', 'Schliessen') + '</button>'
-    + (here && now ? '<button class="pk-chip" onclick="pkVersesHere()">' + L('Verse in this chapter', 'Vers in diesem Kapitel') + '</button>' : '') + '</div>';
+  document.getElementById('pk-foot').innerHTML = rh ? '<div class="pk-lbl">' + L('Recent', 'Zuletzt') + '</div><div class="pk-frow">' + rh + '</div>' : '';
   if (pk.book) pkLoad(pk.book.id);   // warm the book while the reader chooses a chapter
 }
 // Scroll the list so the open book and its chapters are in the thumb's reach.
@@ -1803,22 +1806,6 @@ function pkPlace() {
   if (cy - by > lt.height - 70) by = cy - lt.height / 2;   // and always the chapter being read
   l.scrollTop += by / z;
 }
-// The two Testament buttons are shortcuts in the one list; the one on screen is filled in.
-function pkThTop(t) {
-  var l = document.getElementById('pk-body'), r = l.getBoundingClientRect();
-  return (document.getElementById('pk-th-' + t).getBoundingClientRect().top - r.top) / (r.height / l.clientHeight || 1);
-}
-function pkTest(t) { document.getElementById('pk-body').scrollTop += pkThTop(t); pkMark(); }
-function pkMark() {
-  if (!document.getElementById('pk-th-OT') || !document.getElementById('pk-t-OT')) return;
-  var ot = pkThTop('OT') < document.getElementById('pk-body').clientHeight / 2;
-  [['OT', ot], ['NT', !ot]].forEach(function(x){
-    var b = document.getElementById('pk-t-' + x[0]);
-    b.classList.toggle('cur', x[1]); b.setAttribute('aria-pressed', x[1]);
-  });
-}
-document.getElementById('pk-body').addEventListener('scroll', pkMark, { passive: true });
-
 function pkPickBook(id) {
   var b = BOOKS.find(function(b){ return b.id === id; });
   if (b.chapters === 1) { pk.book = b; pk.ch = 1; pkVerses(); return; }   // Obadiah, Philemon, 2–3 John, Jude
@@ -1826,10 +1813,8 @@ function pkPickBook(id) {
   var l = document.getElementById('pk-body'), y = l.scrollTop;
   pkBooks();
   if (pk.book) pkPlace(); else l.scrollTop = y;
-  pkMark();
 }
-function pkVersesHere() { pk.book = pkHere(); pk.data = { id: pk.book.id, d: currentData }; pk.ch = currentKeys[currentIdx]; pkVerses(); }
-function pkToBooks() { pkBooks(); pkPlace(); pkMark(); }
+function pkToBooks() { pkBooks(); pkPlace(); }
 
 function pkLoad(id) {
   if (pk.data && pk.data.id === id && pk.data.d) return Promise.resolve(pk.data.d);
@@ -1855,10 +1840,8 @@ function pkPickChapter(c) { pk.ch = c; pkVerses(); }
 function pkVerses() {
   pk.step = 'verses';
   var title = (pk.book.id === 'psalms' ? 'Psalm ' : pkName(pk.book) + ' ') + pk.ch;
-  pkTitle(title + L(': choose a verse', ': Vers w\u00e4hlen'));
-  document.getElementById('pk-foot').innerHTML = '<div class="pk-frow"><button class="pk-chip" onclick="refBack();pkClose()">' + L('Close', 'Schliessen') + '</button>'
-    + '<button class="pk-chip" onclick="pkToBooks()">&#8249; ' + L('Books', 'B\u00fccher') + '</button>'
-    + '<button class="pk-chip" id="pk-whole" onclick="pkGo(\'' + pk.book.id + '\',' + pk.ch + ',0)">' + L('Whole chapter', 'Ganzes Kapitel') + '</button></div>';
+  pkTitle(L('Select verse', 'Vers w\u00e4hlen'), true);
+  document.getElementById('pk-foot').innerHTML = '';
   var body = document.getElementById('pk-body');
   body.innerHTML = '<div class="pk-wait">Opening ' + title + '&hellip;</div>';
   var id = pk.book.id, c = pk.ch;
@@ -1868,7 +1851,8 @@ function pkVerses() {
     if (!max) { pkGo(id, c, 0); return; }     // no verse-level entries: open the chapter
     var sameCh = currentBook && currentBook.id === id && currentKeys && currentKeys[currentIdx] === c && verseEntries.length;
     var curE = sameCh ? verseEntries[currentEntryIndex()] : null;
-    var h = '<div class="pk-grid">' + (pk.book.chapters === 1 ? '<button class="pk-n pk-intro" onclick="pkGo(\'' + id + '\',0,0)">' + L('Introduction', 'Einleitung') + '</button>' : '');
+    var h = '<h3 class="pk-big">' + title + '</h3><div class="pk-grid">' + (pk.book.chapters === 1 ? '<button class="pk-n pk-intro" onclick="pkGo(\'' + id + '\',0,0)">' + L('Introduction', 'Einleitung') + '</button>' : '')
+      + '<button class="pk-n pk-intro" id="pk-whole" onclick="pkGo(\'' + id + '\',' + c + ',0)">' + L('Whole chapter', 'Ganzes Kapitel') + '</button>';
     for (var v = 1; v <= max; v++)
       h += '<button class="pk-n' + (curE && v >= curE.start && v <= curE.end ? ' cur' : '') + '" onclick="pkGo(\'' + id + '\',' + c + ',' + v + ')">' + v + '</button>';
     body.innerHTML = h + '</div>'; body.scrollTop = 0;
@@ -1929,8 +1913,8 @@ function moClose() {
   document.getElementById('mo-backdrop').classList.remove('open');
   document.getElementById('mo-sheet').classList.remove('open');
 }
-document.querySelectorAll('.grab').forEach(function(g) {
-  var y = null, s = g.parentNode;
+document.querySelectorAll('.grab,#pk-title').forEach(function(g) {   // pull down to close
+  var y = null, s = g.closest('#pk-sheet,#mo-sheet');
   g.addEventListener('pointerdown', function(e) { y = e.clientY; try { g.setPointerCapture(e.pointerId); } catch (x) {} s.style.transition = 'none'; });
   g.addEventListener('pointermove', function(e) { if (y !== null) s.style.transform = 'translateY(' + Math.max(0, e.clientY - y) + 'px)'; });
   ['pointerup', 'pointercancel'].forEach(function(n) { g.addEventListener(n, function(e) {
@@ -3078,12 +3062,19 @@ function stMark() {
   });
   if (n.dataset.cur === cur) return;
   n.dataset.cur = cur;
-  n.querySelectorAll('button').forEach(function(b) {
-    var on = b.dataset.g === cur;
-    b.classList.toggle('cur', on);
-    if (on) { b.setAttribute('aria-current', 'true'); n.scrollLeft = b.offsetLeft - (n.clientWidth - b.offsetWidth) / 2; }
-    else b.removeAttribute('aria-current');
-  });
+  document.getElementById('st-cur').innerHTML = TOPIC_GROUPS.find(function(g) { return g.id === cur; }).title;
+}
+// All the sections, in the same panel as the Bible books. Choosing one scrolls the full list there.
+function stOpen() {
+  pk.step = 'studies'; pkTitle('Studies');
+  var cur = document.getElementById('st-nav').dataset.cur, l = document.getElementById('pk-body');
+  l.lang = 'en-GB';
+  l.innerHTML = TOPIC_GROUPS.map(function(g) {
+    return '<button class="pk-b' + (g.id === cur ? ' here' : '') + '" onclick="pkClose();stJump(\'' + g.id + '\')">' + g.title + '</button>';
+  }).join('');
+  document.getElementById('pk-foot').innerHTML = '';
+  pkShow(); l.scrollTop = 0;
+  var h = l.querySelector('.here'); if (h) h.scrollIntoView({ block: 'nearest' });
 }
 window.addEventListener('scroll', stMark, { passive: true });
 // How far the list's top is from the top of the screen, in screen pixels (browsers differ on zoomed boxes)
@@ -3112,10 +3103,9 @@ function buildHome() {
     return '<div class="group-hd" id="st-' + g.id + '"><div class="group-title">' + g.title + '</div>'
       + '<div class="group-sub">' + g.sub + '</div></div>' + list.map(row).join('');
   }).join('');
-  // Section names above the list: a tap scrolls there; every study stays in view below
-  stHtml = '<div class="st-nav" id="st-nav" role="navigation" aria-label="Sections">' + TOPIC_GROUPS.map(function(g) {
-    return '<button type="button" data-g="' + g.id + '" onclick="stJump(\'' + g.id + '\')">' + g.nav + '</button>';
-  }).join('') + '</div>' + stHtml;
+  // A line that stays at the top and names the section on screen; a tap lists all the sections
+  stHtml = '<button type="button" class="st-nav" id="st-nav" onclick="stOpen()" aria-label="Choose a section"><span id="st-cur"></span>'
+    + '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>' + stHtml;
 
   var refHtml = ''
     + '<div class="book-row" onclick="window.location.href=\'timeline.html\'">'
