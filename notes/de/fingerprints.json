@@ -7369,6 +7369,86 @@
     "5e90a4018670",
     "8acb0a1278e5"
    ]
+  },
+  "5": {
+   "fields": {
+    "keyVerse": "312e8b1ade53",
+    "overview": "9229270ec4fd",
+    "ref": "fb6e33e31d49",
+    "reflection": "b4ae68b4bc85",
+    "title": "8a7b74f5d182"
+   },
+   "vbv": [
+    "1afbac99917f",
+    "bb47e3961b82",
+    "5cbfee730cb5",
+    "bafc66e7c22d",
+    "d88657c61ad1",
+    "2d9a5adaccf4",
+    "33dbb0dfb986",
+    "104673b62a69"
+   ]
+  },
+  "6": {
+   "fields": {
+    "keyVerse": "789642f1db0f",
+    "overview": "03082fbc739a",
+    "ref": "300dd02f1717",
+    "reflection": "ce3f8d6b9016",
+    "title": "9e0c7987bacc"
+   },
+   "vbv": [
+    "2e325770416f",
+    "ba705541f8ae",
+    "4ef1da6ad981",
+    "696c552ae41d",
+    "b10404eb3eb1",
+    "bcb5fa9fa10a",
+    "b8822b0da4d5",
+    "77247e885b66",
+    "697426d195f2"
+   ]
+  },
+  "7": {
+   "fields": {
+    "keyVerse": "48509e8a1bf8",
+    "overview": "a4f879b7e234",
+    "ref": "a1ac0c3394b4",
+    "reflection": "ef755a7aa2c8",
+    "title": "b18f0bad72a4"
+   },
+   "vbv": [
+    "c5f0c7fe577c",
+    "83cdb05cc063",
+    "a0c44bce5899",
+    "c21a8d7a5046",
+    "6d0d3d938e67",
+    "fe5289acb08b",
+    "0c29ed5bf696",
+    "398775a5ae3a",
+    "c7e69e51707c",
+    "769bb4a1f1ce"
+   ]
+  },
+  "8": {
+   "fields": {
+    "keyVerse": "fd8c2208ce29",
+    "overview": "f2ad4214a8c4",
+    "ref": "636d427ab679",
+    "reflection": "61c3ffce1a9b",
+    "title": "d1632ec56b36"
+   },
+   "vbv": [
+    "ce9f04786779",
+    "a282386b9a69",
+    "e8b00fffeb70",
+    "3ab540bafef0",
+    "80b087b2f7a6",
+    "30bc4465d2e7",
+    "8f8c3db87c9a",
+    "23f7eb246a97",
+    "e9584dbdaa52"
+   ]
   }
  },
  "romans": {
