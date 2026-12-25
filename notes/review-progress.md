@@ -13,7 +13,7 @@ Do 1 and 3 in the same round, so that no book is gone through twice. Philippians
 
 | Book | Chapters | Notes | 1. Content | 2. ChatGPT | 3. German by the ten rules |
 |---|---|---|---|---|---|
-| Matthew | 28 | 573 | done | two files with Garry, answers awaited | done |
+| Matthew | 28 | 573 | done | done (both files, v5695) | done |
 | Mark | 16 | 295 | to do | to do | to do, except 3:28–30 |
 | Luke | 24 | 595 | to do | to do | to do, except 15:20 |
 | John | 21 | 474 | to do | to do | to do, except 11:35–36 |
