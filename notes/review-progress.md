@@ -7,17 +7,17 @@ Agreed with Garry, 25 December 2026. **Update this list in the same publish as t
 2. **ChatGPT**: Garry gives ChatGPT one file (two for a long book) with the book's hardest notes and brings the answer back; the findings are weighed and worked in. If it finds serious problems, the whole book is gone over again.
 3. **German**: every paragraph read by the ten rules at the head of `notes/de/STYLE.md`, and the weak ones written afresh. The first drafts were made under the older rules, which pushed too hard for short sentences.
 
-Do 1 and 3 in the same round, so that no book is gone through twice. Philippians is finished and is the model; Matthew is done too; Mark, Luke and John are done except for ChatGPT's answers; Acts is next, then the rest in canon order.
+Do 1 and 3 in the same round, so that no book is gone through twice. Philippians is finished and is the model; Matthew is done too; Mark, Luke and John are done except that ChatGPT's answers are being worked in; Acts is done except for ChatGPT's answer. Romans is next, then the rest in canon order.
 
 ## New Testament
 
 | Book | Chapters | Notes | 1. Content | 2. ChatGPT | 3. German by the ten rules |
 |---|---|---|---|---|---|
 | Matthew | 28 | 573 | done | done (both files, v5695) | done |
-| Mark | 16 | 295 | done (about 760 points) | file with 14 notes ready for Garry | done |
-| Luke | 24 | 595 | done | two files with 27 notes ready for Garry | done |
-| John | 21 | 474 | done (about 950 passages) | two files with 31 notes ready for Garry | done |
-| Acts | 28 | 582 | to do | to do | to do |
+| Mark | 16 | 295 | done (about 760 points) | answer received, being worked in | done |
+| Luke | 24 | 595 | done | answers received, being worked in | done |
+| John | 21 | 474 | done (about 950 passages) | answers received, being worked in; John 1–10 gets a second full pass, as ChatGPT advised | done |
+| Acts | 28 | 582 | done | two files ready for Garry | done |
 | Romans | 16 | 252 | to do | to do | to do, except 9:18–19 |
 | 1 Corinthians | 16 | 248 | to do | to do | to do |
 | 2 Corinthians | 13 | 171 | to do | to do | to do |
@@ -42,6 +42,10 @@ Do 1 and 3 in the same round, so that no book is gone through twice. Philippians
 | Revelation | 22 | 189 | to do | to do | to do |
 
 Single notes in other chapters were corrected in the trial (v5683–5684). That doesn't count as a review of the book.
+
+### Points to settle when these books come up
+- 1 Corinthians 14:29–31: the note says that weighed prophecy stands "below Scripture". That sits badly with Agabus's "Thus says the Holy Spirit" (Acts 21:11) and with our note on 1 Thessalonians 5:20–21.
+- Galatians 3 (note index 3) cites Acts 26:18 for lifelong sanctification; our Acts note takes the word there as the once-for-all setting apart.
 
 ## Old Testament
 - Content (English): to do, after the New Testament.
