@@ -35,3 +35,10 @@ A trial on 24 notes, with a second reader on eight of them, showed that most wea
 6. **Is our conclusion marked as ours?** “We understand it this way”, once, with the reason; never timid.
 7. **Does the hurting reader get help early, and is it safe?** Abuse: safety first; the police; a domestic abuse service for planning; elders should stand with her, but she needs no one’s permission and may go elsewhere if they are not safe.
 8. **Is the author’s own reason in the note?** It is often in the next verse, or in the setting of the quotation.
+9. **Does a later sentence undo an earlier safeguard?** Read each answer as someone would who opens only this verse on a phone: may I flee without denying Christ? may I grieve without having made an idol of the one I lost? may a generous Christian go hungry? (Philippians 1:21, 1:28 and 4:19 each gave the right answer and then took it back.)
+10. **Do we diagnose the reader?** Feelings prove little: anxiety is not self-reliance, dread is not the wish for approval, the thing you would miss most is not your god. Ask what directs his choices, as the author does.
+11. **Do we generalise without evidence?** “Most quarrels…”, “every century…”, “most Christians cannot…”, “no story ever told…”. Leave it out, or put the verse’s own point there.
+12. **Is the other view met where it really differs?** Wright also holds that the verdict comes from God; Wesley also allowed growth. Say what is common ground, then name the true point of dispute, and don’t give one man’s argument to all.
+13. **Does one word carry more than it can?** A rare form, a tense or a preposition seldom settles a doctrine. Say what the word allows, and let the context and the other passages decide.
+14. **Are the first hearers still in the picture?** “You all” quickly becomes a lonely reader. One short link to why the author said this to these people is often enough.
+15. **Is someone in danger told at once, in this note, what to do?** Suicide: tell someone you trust now; if you might act on it, call the emergency services and ask someone to stay with you. Not only a link to another note.
