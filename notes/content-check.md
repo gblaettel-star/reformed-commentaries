@@ -52,3 +52,12 @@ A trial on 24 notes, with a second reader on eight of them, showed that most wea
 20. **Have we claimed a custom, an event in Acts or a statistic that the sources don’t give?** (“Most rabbis…”, “no replacement was needed because…”)
 21. **Does our own view have a hard verse?** Name it openly, in the note where the reader will meet it.
 22. **Is a figure of speech doing the work of a reason?** An echo between two scenes is an echo; the proof has to come from a verse that says it.
+
+**Six more, from ChatGPT’s reviews of Mark, Luke and John (December 2026):**
+
+23. **Has the author already explained it?** Keep his own nearest explanation (John tells us what the living water is, 7:39) before bringing a parallel from elsewhere.
+24. **Does the claim run the right way?** “All who are given come” is not the same as “all who come were given for that reason”. Check which half the verse states.
+25. **Is each historical detail in its own century?** The Mishnah was written down about AD 200: say “later”, and don’t rest the point on it alone.
+26. **Would the advice still be safe if read word for word?** “Go and be reconciled” reaches the victim too: say in the same breath whom it does not mean.
+27. **Is the apologetic argument sound by itself?** “Nobody would invent this” and “paid in full” are heard often and prove less than they seem to. Use what the text and the evidence can bear.
+28. **After a repair, read the whole note again.** Look for a lost “but”, a “this” with nothing to point to, a point now made twice, and a summary that still says the old thing.
