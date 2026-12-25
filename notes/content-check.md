@@ -42,3 +42,13 @@ A trial on 24 notes, with a second reader on eight of them, showed that most wea
 13. **Does one word carry more than it can?** A rare form, a tense or a preposition seldom settles a doctrine. Say what the word allows, and let the context and the other passages decide.
 14. **Are the first hearers still in the picture?** “You all” quickly becomes a lonely reader. One short link to why the author said this to these people is often enough.
 15. **Is someone in danger told at once, in this note, what to do?** Suicide: tell someone you trust now; if you might act on it, call the emergency services and ask someone to stay with you. Not only a link to another note.
+
+**Seven more, from ChatGPT’s review of Matthew (December 2026):**
+
+16. **Does the note fill a silence?** A character’s private reason, how someone came to know something, what a guest had refused: if the passage doesn’t say, say so, or stay with what it does show.
+17. **Is our doctrine put into the story’s mouth?** Let the parable say what it says (the debt really was cancelled); then give our doctrine as ours, with the passage that teaches it.
+18. **Does an assurance send the fearful back to test themselves?** Not “if you worry about it, you haven’t done it”, but Christ’s own promise.
+19. **Would the other side’s best teachers sign our summary of their view?** Say what grace, faith or Scripture means to them. Don’t give Rome, Arminians or Baptists a cruder view than they hold.
+20. **Have we claimed a custom, an event in Acts or a statistic that the sources don’t give?** (“Most rabbis…”, “no replacement was needed because…”)
+21. **Does our own view have a hard verse?** Name it openly, in the note where the reader will meet it.
+22. **Is a figure of speech doing the work of a reason?** An echo between two scenes is an echo; the proof has to come from a verse that says it.
