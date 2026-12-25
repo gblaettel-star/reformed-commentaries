@@ -7,7 +7,7 @@ Agreed with Garry, 25 December 2026. **Update this list in the same publish as t
 2. **ChatGPT**: Garry gives ChatGPT one file (two for a long book) with the book's hardest notes and brings the answer back; the findings are weighed and worked in. If it finds serious problems, the whole book is gone over again.
 3. **German**: every paragraph read by the ten rules at the head of `notes/de/STYLE.md`, and the weak ones written afresh. The first drafts were made under the older rules, which pushed too hard for short sentences.
 
-Do 1 and 3 in the same round, so that no book is gone through twice. Philippians is finished and is the model; Matthew is done too; Mark, Luke and John are done; Acts is done except for ChatGPT's answer. Romans is under way (English reviewed, German to follow), then the rest in canon order.
+Do 1 and 3 in the same round, so that no book is gone through twice. Philippians is finished and is the model; Matthew is done too; Mark, Luke and John are done; Acts is done except for ChatGPT's answer. Romans is done except for ChatGPT's answer. 1 Corinthians is next, then the rest in canon order.
 
 ## New Testament
 
@@ -18,7 +18,7 @@ Do 1 and 3 in the same round, so that no book is gone through twice. Philippians
 | Luke | 24 | 595 | done | done (both files) | done |
 | John | 21 | 474 | done (about 950 passages) | done (both files); chapters 1–10 reviewed a second time, as ChatGPT advised | done |
 | Acts | 28 | 582 | done | two files with ChatGPT | done |
-| Romans | 16 | 252 | to do | to do | to do, except 9:18–19 |
+| Romans | 16 | 252 | done | two files with ChatGPT | done |
 | 1 Corinthians | 16 | 248 | to do | to do | to do |
 | 2 Corinthians | 13 | 171 | to do | to do | to do |
 | Galatians | 6 | 82 | to do | to do | to do |
@@ -44,7 +44,8 @@ Do 1 and 3 in the same round, so that no book is gone through twice. Philippians
 Single notes in other chapters were corrected in the trial (v5683–5684). That doesn't count as a review of the book.
 
 ### Points to settle when these books come up
-- 1 Corinthians 14:29–31: the note says that weighed prophecy stands "below Scripture". That sits badly with Agabus's "Thus says the Holy Spirit" (Acts 21:11) and with our note on 1 Thessalonians 5:20–21.
+- 1 Corinthians 8:11–12: own openly that "destroyed" is a hard word for our view of perseverance, as Romans 14:15 now does.
+- 1 Corinthians 14:29–31: the note says that weighed prophecy stands "below Scripture". That sits badly with Agabus's "Thus says the Holy Spirit" (Acts 21:11) and with our notes on 1 Thessalonians 5:20–21 and Romans 12:6.
 - Galatians 3 (note index 3) cites Acts 26:18 for lifelong sanctification; our Acts note takes the word there as the once-for-all setting apart.
 
 ## Old Testament
