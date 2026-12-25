@@ -61,3 +61,14 @@ A trial on 24 notes, with a second reader on eight of them, showed that most wea
 26. **Would the advice still be safe if read word for word?** “Go and be reconciled” reaches the victim too: say in the same breath whom it does not mean.
 27. **Is the apologetic argument sound by itself?** “Nobody would invent this” and “paid in full” are heard often and prove less than they seem to. Use what the text and the evidence can bear.
 28. **After a repair, read the whole note again.** Look for a lost “but”, a “this” with nothing to point to, a point now made twice, and a summary that still says the old thing.
+
+**Eight more, from ChatGPT’s reviews of Acts and our own work on 1 Corinthians (December 2026):**
+
+29. **Do we keep to the author’s sequence?** Say what he says happened, in his order. Don’t name the exact moment someone believed, or his motive, or his life story, where the author is silent; if we infer it, say “we understand”.
+30. **Does each argument rest on its proper source?** Word order, a tense, or a silence settles little. If the reason comes from another passage, cite that passage.
+31. **Would the other view explain the evidence just as well?** An Arminian also says that God acts first; so that point alone doesn’t show that grace can’t be resisted.
+32. **Does the opening settle what the closing box admits is disputed?** Overview, bold line, note and box have to say the same thing with the same confidence.
+33. **Can this verse carry the comfort we hang on it?** Don’t promise a feeling of assurance to every believer. Take the hope of reunion from 1 Thessalonians 4:17, not from 2 Samuel 12:23.
+34. **Is the history dressed up?** Working hours, social standing, “the first ever”, “no strategist would have chosen”: leave out what the text and sound sources don’t give. Count scenes only as Luke shows them.
+35. **Does the safeguard stand beside the hard line?** “Stay”, “forgive”, “don’t tell others”, “go to him”, “go without”: whom it doesn’t mean has to be said there, not two paragraphs later.
+36. **When did the sign gifts cease?** No verse gives a date. Say openly that ours is a conclusion from what the gifts were for (Ephesians 2:20; Hebrews 2:3–4), never from 1 Corinthians 13:10. Weighing tested the claim; a true prophecy was God’s own word.
