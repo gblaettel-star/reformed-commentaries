@@ -7,13 +7,13 @@ Agreed with Garry, 25 December 2026. **Update this list in the same publish as t
 2. **ChatGPT**: Garry gives ChatGPT one file (two for a long book) with the book's hardest notes and brings the answer back; the findings are weighed and worked in. If it finds serious problems, the whole book is gone over again.
 3. **German**: every paragraph read by the ten rules at the head of `notes/de/STYLE.md`, and the weak ones written afresh. The first drafts were made under the older rules, which pushed too hard for short sentences.
 
-Do 1 and 3 in the same round, so that no book is gone through twice. Philippians is finished and is the model; Matthew is next (Garry, 25 December 2026), then the rest in canon order.
+Do 1 and 3 in the same round, so that no book is gone through twice. Philippians is finished and is the model; Matthew is done too; Mark is next, then the rest in canon order.
 
 ## New Testament
 
 | Book | Chapters | Notes | 1. Content | 2. ChatGPT | 3. German by the ten rules |
 |---|---|---|---|---|---|
-| Matthew | 28 | 573 | ch. 1–21 done, 22–28 under way | to do (two files at the end) | ch. 1–21 done, 22–28 to follow |
+| Matthew | 28 | 573 | done | two files with Garry, answers awaited | done |
 | Mark | 16 | 295 | to do | to do | to do, except 3:28–30 |
 | Luke | 24 | 595 | to do | to do | to do, except 15:20 |
 | John | 21 | 474 | to do | to do | to do, except 11:35–36 |
