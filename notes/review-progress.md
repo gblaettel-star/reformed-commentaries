@@ -7,7 +7,7 @@ Agreed with Garry, 25 December 2026. **Update this list in the same publish as t
 2. **ChatGPT**: Garry gives ChatGPT one file (two for a long book) with the book's hardest notes and brings the answer back; the findings are weighed and worked in. If it finds serious problems, the whole book is gone over again.
 3. **German**: every paragraph read by the ten rules at the head of `notes/de/STYLE.md`, and the weak ones written afresh. The first drafts were made under the older rules, which pushed too hard for short sentences.
 
-Do 1 and 3 in the same round, so that no book is gone through twice. Philippians is finished and is the model; Matthew is done too; Mark is done except for ChatGPT's answer; Luke is next, then the rest in canon order.
+Do 1 and 3 in the same round, so that no book is gone through twice. Philippians is finished and is the model; Matthew is done too; Mark and Luke are done except for ChatGPT's answers; John is next, then the rest in canon order.
 
 ## New Testament
 
@@ -15,7 +15,7 @@ Do 1 and 3 in the same round, so that no book is gone through twice. Philippians
 |---|---|---|---|---|---|
 | Matthew | 28 | 573 | done | done (both files, v5695) | done |
 | Mark | 16 | 295 | done (about 760 points) | file with 14 notes ready for Garry | done |
-| Luke | 24 | 595 | to do | to do | to do, except 15:20 |
+| Luke | 24 | 595 | done | two files with 27 notes ready for Garry | done |
 | John | 21 | 474 | to do | to do | to do, except 11:35–36 |
 | Acts | 28 | 582 | to do | to do | to do |
 | Romans | 16 | 252 | to do | to do | to do, except 9:18–19 |
