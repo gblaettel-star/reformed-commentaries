@@ -22,3 +22,16 @@ In December 2026 every chapter of the New Testament was read again for one thing
 - Read slowly, and keep a log with a line for each passage. Read the summary fields as closely as the notes.
 - One reading finds about two thirds of the known mistakes in a test. A second, independent reading is worth it for chapters where the first finds nothing.
 - Correct only what is wrong. Leave the style alone.
+
+## The reasoning check (December 2026)
+
+A trial on 24 notes, with a second reader on eight of them, showed that most weak places are not wrong facts but steps in the argument. For each note ask:
+
+1. **Does the summary say more than the note can show?** Read the bold opening alone, as a phone reader does.
+2. **Could an informed opponent grant every reason we give and still hold his view?** Then the deciding reason is missing: supply it, or say less. (A Catholic also prays for recovery; an egalitarian also believes that God made marriage.)
+3. **Is a parallel being treated as the same thing?** A shared picture earns “like”, not “Jesus told this psalm as a story”.
+4. **Which words of the verse put that detail there?** No invented movements, motives or thoughts (“the visitor walks out”).
+5. **Does a true observation settle a different question from the one asked?** Look hard at “so”, “therefore”, “only”, “must”.
+6. **Is our conclusion marked as ours?** “We understand it this way”, once, with the reason; never timid.
+7. **Does the hurting reader get help early, and is it safe?** Abuse: safety first; the police; a domestic abuse service for planning; elders should stand with her, but she needs no one’s permission and may go elsewhere if they are not safe.
+8. **Is the author’s own reason in the note?** It is often in the next verse, or in the setting of the quotation.
