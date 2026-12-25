@@ -4,11 +4,78 @@ Every German translator reads this before starting. Garry is a native German spe
 The German should read as if a gifted German-speaking Reformed preacher had written it in German. It must never read like a translation.
 Keep every point, argument, nuance and fact of the English. Change the form freely.
 
+## The ten rules (read these first; December 2026)
+
+They come from ChatGPT's check of five of our German notes, weighed against the notes themselves. **Where an older lesson below seems to say something else, these rules win.** Keep the doctrine, arguments, examples, references, fixed terms and safety advice as they are; the words inside «…» stay exactly the Elberfelder's.
+
+1. **Keep the force of each claim.** Know what the text says, what we infer and what is only possible, and keep "probably" or "some" with the right claim when you retell the paragraph, also in the sentence that follows.
+   - Not: «Das lässt auf einen Vater schliessen, der die Strasse im Auge behalten hatte. Er hielt Ausschau nach …»
+   - But: «Vermutlich hatte der Vater immer wieder die Strasse hinuntergeschaut und nach einem Jungen Ausschau gehalten, der …»
+2. **Write the paragraph from its purpose.** Put the English aside and say what this reader needs to hear next. Then check every thought against the English.
+   - Not: «Wie wir diese Verheissung hören sollen, wenn jemand krank bleibt, fragt diese Anmerkung auch.»
+   - But: «Wie sollen wir diese Verheissung aber verstehen, wenn jemand krank bleibt?»
+3. **Give each act to its real subject.** Read subject and verb together without their modifiers. A refusal doesn't call anything by a name; people do.
+   - Not: «der verhärteten Weigerung, die das Wirken des Geistes in ihm ein Werk des Teufels nennt»
+   - But: «dass Menschen sich hartnäckig weigern, das Wirken des Geistes in Jesus anzuerkennen, und es ein Werk des Teufels nennen»
+4. **Test the nearest possible referent.** Read from the sentence before to the sentence after, and repeat the noun wherever the reader could follow the wrong person.
+   - Not: «Sag deinem Pastor oder einem Ältesten, dass du ernsthaft krank bist, und bitte sie, zu kommen.»
+   - But: «Sag deinem Pastor oder einem Ältesten, dass du ernsthaft krank bist. Bitte ihn, dafür zu sorgen, dass die Ältesten zu dir kommen.»
+5. **Choose the verb with its object.** Say the two together. Each word can be right and the phrase still foreign.
+   - Not: «Wenn die Angst immer wiederkehrt, so oft sie auch beantwortet wird»
+   - But: «Wenn du schon oft eine Antwort auf deine Frage bekommen hast und die Angst doch immer wiederkehrt»
+6. **Keep the scene in view.** One image, with the people in it. The action first, then what it means.
+   - Not: «Er wollte mitten in der Trauer stehen und sie an sich herankommen lassen.»
+   - But: «Er wollte mitten unter den Trauernden sein und ihren Schmerz an sich heranlassen.»
+7. **Let the logic decide where to breathe.** Short sentences are not a goal in themselves. Join a reason to the claim it supports; give a question, a discovery or a word of comfort its own sentence.
+   - Not: «Jesus erklärt nicht näher, worin diese Sünde besteht. Darum erschliessen wir es aus der Szene.»
+   - But: «Da Jesus nicht näher erklärt, worin diese Sünde besteht, schliessen wir aus dem Geschehen, was er damit meint.»
+8. **Put the technical detail where the listener can take it in.** Finish the sentence that carries the action; then explain the Greek or Hebrew and give the parallel. No long brackets in the middle of a scene.
+9. **Let warmth come from precision.** Name the very conclusion the frightened or grieving reader might draw.
+   - Not: «dann versuch nicht, sie anhand deiner Angst zu entscheiden, weder in die eine noch in die andere Richtung.»
+   - But: «dann such die Antwort nicht in deiner Angst. Sie beweist weder, dass Gott dich verhärtet hat, noch dass er es nicht getan hat.»
+10. **Listen for what the ending adds.** If the last sentence only repeats the one before, recast them together. If it gives a new reason, let that reason have the last stress.
+    - Not: «Das Laufen des Vaters ist keine Erlaubnis, wieder fortzugehen. Es ist der stärkste Grund, es nie wieder zu wollen.»
+    - But: «Dass der Vater uns entgegenläuft, ist keine Erlaubnis, wieder fortzugehen. Einen stärkeren Grund, nie wieder fortzuwollen, gibt es nicht.»
+
+**Before handing over:** read the German alone, once without the bold openings. Ask where the thought turns and what the last sentence contributes. Then compare the whole paragraph with the English and read the neighbouring sentences together. Report a possible mistake in the English separately. Leave a good sentence alone if you can't name a concrete problem.
+
+### Phrases to recognise
+Read them as examples of the *kind* of change, not as wording to repeat everywhere.
+
+| Translator | German author |
+|---|---|
+| Dieselbe Spannung steht schon im 2. Buch Mose. | Schon im 2. Buch Mose begegnet uns dieselbe Spannung. |
+| Die Verstocktheit des Pharao war seine eigene. | Der Pharao selbst verstockte sein Herz. |
+| die erweichende Gnade, die das Herz zum Schmelzen bringen würde | die Gnade, die ihr hartes Herz weich machen würde |
+| Was auch immer über den ewigen Ratschluss wahr ist | Was immer von Gottes ewigem Ratschluss zu sagen ist |
+| überwindet den Abstand selbst | kommt uns von sich aus entgegen |
+| der seine Würde ablegte und lief | der losläuft, ohne auf seine Würde zu achten |
+| bis du dich selbst in Ordnung gebracht hast | bis du dein Leben in Ordnung gebracht hast |
+| Wirklich empfangene Gnade verändert, was wir lieben. | Wo wir Gottes Gnade wirklich empfangen, ändert sich, was wir lieben. |
+| zeigt sich uns das Herz Gottes in sichtbarer Gestalt | sehen wir das Herz Gottes |
+| Viel menschliche Weisheit hat genau das geraten. | Viele haben genau das für weise gehalten. |
+| können wir es uns leisten, rückhaltlos zu lieben | können wir rückhaltlos lieben |
+| Geh nicht vorschnell über diesen Satz hinweg zur Ausnahme. | Bleib bei dieser Zusage stehen, bevor du nach der Ausnahme fragst. |
+| sagte ihnen die Warnung ins Gesicht | warnte sie ganz offen |
+| Mitten aus der Lästerung heraus betete Jesus | Während sie ihn lästerten, betete Jesus |
+| Diese Ausgewogenheit liessen Hiobs Freunde vermissen. | So vorsichtig, wie Jakobus hier urteilt, waren Hiobs Freunde nicht. |
+| Ebenso wenig ist es eine bedingungslose Garantie. | Garantiert Jakobus dann jedem Kranken die Heilung? Auch das nicht. |
+
+### How to read the older lessons below
+They are a reference to look things up in, not quotas to fill.
+- **Length.** No limit on semicolons or words decides a sentence. Ask where the reader has to start again.
+- **Books and verses may be subjects** where German says it naturally: «Die Schrift sagt beides und nimmt keines von beidem zurück.» What is wrong is a thing doing what only a person does.
+- **Fragments.** A heading («Der Herr am Krankenbett.»), an answer («Nein.») and a «Weil …» that answers a question are good German. A note that opens with a loose fragment isn't.
+- **Warmth isn't added** by an extra picture, an extra «uns» or an extra closing line.
+- **The lists of words to avoid** are house preferences, apart from the true false friends. «Im Voraus» or «Heilmittel» can be right in its place.
+- **An omission is not a reason.** "He does not explain the customs" says less than «er setzt die Kenntnis voraus». Keep the difference where it matters.
+- **Smoother German must not shift the meaning.** From this same review we did *not* take «dein steinernes Herz» (it tells a frightened believer that he has one) or «zwei Sakramente» as the words of the 1689 Confession, which speaks of ordinances.
+
 ## Lessons from Garry's review of the Matthew introduction (December 2026)
 
 Garry compared our German with a German reader's rewrite and preferred the rewrite. The habits below are what made the difference.
 
-1. **Shorter sentences.** Where the English strings clauses together with semicolons or dashes, German usually reads better as two or three sentences.
+1. **Shorter sentences.** Where the English strings clauses together with semicolons or dashes, German usually reads better as two or three sentences. Don't overdo it: a row of short, unconnected sentences is as wrong as a long chain (rule 7 above).
    - Not: «Er ist Israels wahrer Sohn, gehorsam, wo das Volk versagte, und «Grösseres als der Tempel» (12,6), grösser auch als Jona und Salomo.»
    - But: «Er ist der wahre Sohn Israels. Wo das Volk versagte, war er gehorsam. In ihm ist «Grösseres als der Tempel» (12,6), und er ist auch grösser als Jona und Salomo.»
 2. **A person as the subject, not a book or a chapter.** German sounds alive when someone acts.

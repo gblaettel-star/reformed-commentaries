@@ -1,10 +1,10 @@
 # Translating a book into German: right the first time
 
-For every new German book from 1 Timothy on (agreed with Garry, 24 December 2026). The first fifteen books were translated quickly and then needed a content review and two language passes. Those passes corrected about 32 000 passages. This guide puts what they found into the first draft, so that no later round is needed. Read `notes/de/STYLE.md` as well: it holds Garry's own lessons, and it binds you.
+For every new German book from 1 Timothy on (agreed with Garry, 24 December 2026). The first fifteen books were translated quickly and then needed a content review and two language passes. Those passes corrected about 32 000 passages. This guide puts what they found into the first draft, so that no later round is needed. Read `notes/de/STYLE.md` first: it opens with the ten rules that matter most, holds Garry's own lessons, and binds you.
 
 ## Why the first drafts needed so much correction
 The German was correct, but it was still English underneath: the same sentence order, the same images, the same punctuation. Nearly all the corrections are of six kinds.
-1. **Semicolons and colon chains.** By far the commonest correction. German wants a full stop, or a real connective: «denn», «darum», «doch», «aber», «dabei», «und zwar». One semicolon in a whole note is plenty.
+1. **Semicolons and colon chains.** By far the commonest correction. German wants a full stop, or a real connective: «denn», «darum», «doch», «aber», «dabei», «und zwar». Semicolons should be rare; a row of short, unconnected sentences is no better.
 2. **«Nicht X, sondern Y» without a verb**, and other fragments. Write a full sentence with a person in it.
 3. **A thing as the subject where a person acts.** Name Paulus, Jesus, Gott, der Verfasser, du, wir, man. A verse or chapter does not "say", "show" or "give": «In V. 5 sagt Paulus …».
 4. **Verbs and nouns that don't belong together in German** («Interesse erzeugen» → «Interesse wecken»; «mit einer Beschwerde durchkommen»; «Unrecht tun», not «das Ungerechte tun»).
@@ -156,7 +156,7 @@ Read each sentence for what a German could *also* understand by it.
 ## Checks, in this order
 1. `python3 -B notes/tools/de_check.py BOOK N FILE`: must end with 0 problems.
 2. `python3 -B notes/tools/de_style.py FILE`: lists long sentences, semicolons, fragments and the words above. Look at every one and rewrite unless it is really good German.
-3. **The German reader.** A second person, who has not seen the English, reads the chapter as a demanding German reader and rewrites whatever stops them. Then every changed sentence is compared with the English.
+3. **The German reader.** A second person, who has not seen the English, reads the chapter as a demanding German reader and rewrites whatever stops them. For a weak paragraph: say in one sentence what the reader is meant to understand, put the draft aside and write the paragraph afresh, instead of patching it. If the first version sounds better, keep it. Then every changed sentence is compared with the English.
 4. **The last read.** A third person compares the finished chapter with the English sentence by sentence, checks grammar, references and terms, and reads the whole chapter through once more.
 Only then is it published.
 
