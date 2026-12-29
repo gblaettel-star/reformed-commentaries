@@ -20,7 +20,7 @@ Do 1 and 3 in the same round, so that no book is gone through twice. Philippians
 | Acts | 28 | 582 | done | done (both files) | done |
 | Romans | 16 | 252 | done | done | done |
 | 1 Corinthians | 16 | 248 | done | done | done |
-| 2 Corinthians | 13 | 171 | chapters 1–3 done | | chapters 1–3 done |
+| 2 Corinthians | 13 | 171 | chapters 1–9 done | | chapters 1–9 done |
 | Galatians | 6 | 82 | to do | to do | to do |
 | Ephesians | 6 | 124 | to do | to do | to do |
 | Philippians | 4 | 57 | done (v5687) | done (v5690) | done (v5690) |
