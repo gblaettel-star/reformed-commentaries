@@ -24,7 +24,7 @@ Do 1 and 3 in the same round, so that no book is gone through twice. Philippians
 | Galatians | 6 | 82 | whole book done, ChatGPT worked in | | whole book done |
 | Ephesians | 6 | 124 | whole book done, ChatGPT worked in | | whole book done |
 | Philippians | 4 | 57 | done (v5687) | done (v5690) | done (v5690) |
-| Colossians | 4 | 77 | whole book done; ChatGPT file sent | | whole book done |
+| Colossians | 4 | 77 | whole book done; ChatGPT review worked in | | whole book done |
 | 1 Thessalonians | 5 | 54 | whole book done; ChatGPT file sent | | whole book done |
 | 2 Thessalonians | 3 | 31 | whole book done; ChatGPT file sent | | whole book done |
 | 1 Timothy | 6 | 62 | to do | to do | to do |
