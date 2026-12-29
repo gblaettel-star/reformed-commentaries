@@ -36,6 +36,9 @@ header h2{font-family:var(--display);font-weight:500;color:var(--muted);letter-s
   color:var(--gold);font-family:var(--display);font-weight:500;letter-spacing:.22em;text-transform:uppercase;font-size:.82rem}
 .term-chip-idx,.fig-chip-idx,.name-chip,.index-chip{background:none;border:none;border-bottom:1px solid var(--hair);border-radius:0;color:var(--parch-2);font-style:italic;padding:.1rem 0;margin:0 .4rem}
 .term-chip-idx:hover,.fig-chip-idx:hover,.name-chip:hover,.index-chip:hover{background:none;color:var(--gold)}
+/* The "Browse all" lists: large enough to read and to tap */
+body .term-index-toggle,body .fig-index-toggle,body .name-index-toggle,body .index-toggle{font-size:.95rem;letter-spacing:.14em;line-height:1.5}
+body .term-chip-idx,body .fig-chip-idx,body .name-chip,body .index-chip{font-size:1.1rem;line-height:1.45;padding:.4rem 0;white-space:normal;max-width:100%}
 .intro-banner{background:none;border:none;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);border-radius:0}
 .intro-text{color:var(--parch-2);font-style:italic}
 

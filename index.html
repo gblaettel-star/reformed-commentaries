@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<script src="display.js?v=5707"></script>
+<script src="display.js?v=5708"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#1d2937">
 <link rel="manifest" href="manifest.json">
@@ -844,8 +844,8 @@ body.reading header{display:none}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=5707"></script>
-<script src="semantic.js?v=5707"></script>
+<script src="scripture-links.js?v=5708"></script>
+<script src="semantic.js?v=5708"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -2478,8 +2478,8 @@ function sxClose() {
   refFrom = false;
   if (sx.rec) sxMicEnd(false); sxSay('');
   sx.scroll = document.getElementById('sx-body').scrollTop;
+  document.getElementById('sx-q').blur();   // first, so that the phone's keyboard goes before the page comes back
   document.getElementById('sx').classList.remove('open'); document.body.classList.remove('sx-open');
-  document.getElementById('sx-q').blur();
 }
 function sxClear() { var q = document.getElementById('sx-q'); q.value = ''; sxInput(); q.focus(); }
 function sxInput() {

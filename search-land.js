@@ -51,7 +51,7 @@
     var st = document.createElement('style');
     st.textContent = 'mark.sx-mark{background:rgba(201,168,76,.45);color:inherit;border-radius:2px;padding:0 .05em;animation:sx-fade 1.6s ease 3.5s forwards}'
       + '@keyframes sx-fade{to{background:transparent}}'
-      + '#sx-back{position:fixed;left:50%;bottom:calc(1rem + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:999;display:flex;align-items:center;'
+      + '#sx-back{position:fixed;left:50%;bottom:calc(1rem + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:105;display:flex;align-items:center;'
       + 'background:#c9a84c;color:#0d2137;border-radius:999px;box-shadow:0 2px 10px rgba(0,0,0,.45);font-family:Georgia,serif;font-size:.9rem;font-weight:bold;max-width:calc(100% - 2rem)}'
       + '#sx-back button{background:none;border:none;color:inherit;font:inherit;cursor:pointer;touch-action:manipulation;padding:.55rem .3rem .55rem 1rem;white-space:nowrap}'
       + '#sx-back .x{padding:.55rem .9rem .55rem .4rem;font-weight:normal;opacity:.7}';

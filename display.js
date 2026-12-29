@@ -60,6 +60,23 @@
   ].join('\n');
   document.head.appendChild(bs);
 
+  // iPhone: once the keyboard has gone, the bar can stay where the keyboard's top edge was, in the
+  // middle of the page. A nudge of the page and drawing the bar afresh put it back at the foot.
+  (function () {
+    var vv = window.visualViewport, was = false, timers = [];
+    function typing() { var a = document.activeElement; return !!a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName); }
+    function settle() {
+      if (typing()) return;
+      var bar = document.getElementById('bar'), y = window.pageYOffset;
+      window.scrollTo(0, y + 1); window.scrollTo(0, y);
+      if (bar) { bar.style.display = 'none'; void bar.offsetHeight; bar.style.display = ''; }
+    }
+    function soon() { timers.forEach(clearTimeout); timers = [80, 400, 900].map(function (t) { return setTimeout(settle, t); }); }
+    document.addEventListener('focusin', function () { if (typing()) was = true; });
+    document.addEventListener('focusout', function () { if (was) { was = false; soon(); } });
+    if (vv) vv.addEventListener('resize', function () { if (!typing() && vv.scale < 1.02 && window.innerHeight - vv.height < 80) soon(); });
+  })();
+
   // On a reference page (the dictionary, the timeline and so on): Back goes one step back, to the
   // previous entry or page and so on back to the chapter; the rest open in index.html.
   function addRefNav(from) {
