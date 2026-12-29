@@ -7,7 +7,7 @@ Agreed with Garry, 25 December 2026. **Update this list in the same publish as t
 2. **ChatGPT**: Garry gives ChatGPT one file (two for a long book) with the book's hardest notes and brings the answer back; the findings are weighed and worked in. If it finds serious problems, the whole book is gone over again.
 3. **German**: every paragraph read by the ten rules at the head of `notes/de/STYLE.md`, and the weak ones written afresh. The first drafts were made under the older rules, which pushed too hard for short sentences.
 
-Do 1 and 3 in the same round, so that no book is gone through twice. Philippians is finished and is the model; Matthew is done too; Mark, Luke, John, Acts and Romans are done. 1 Corinthians is done too. 2 Corinthians is done, ChatGPT’s answer included; Galatians is done, ChatGPT’s answer included; Ephesians is done, ChatGPT’s answer included; Colossians is done, ChatGPT’s answer included; 1 Thessalonians is done, ChatGPT’s answer included; 2 Thessalonians and 1 and 2 Timothy, Titus, Philemon and Hebrews are done, waiting for ChatGPT’s answers; James is next, then the rest in canon order.
+Do 1 and 3 in the same round, so that no book is gone through twice. Philippians is finished and is the model; Matthew is done too; Mark, Luke, John, Acts and Romans are done. 1 Corinthians is done too. 2 Corinthians is done, ChatGPT’s answer included; Galatians is done, ChatGPT’s answer included; Ephesians is done, ChatGPT’s answer included; Colossians is done, ChatGPT’s answer included; 1 and 2 Thessalonians are done, ChatGPT’s answers included; 1 and 2 Timothy, Titus, Philemon and Hebrews are done, waiting for ChatGPT’s answers; James is next, then the rest in canon order.
 
 ## New Testament
 
@@ -26,7 +26,7 @@ Do 1 and 3 in the same round, so that no book is gone through twice. Philippians
 | Philippians | 4 | 57 | done (v5687) | done (v5690) | done (v5690) |
 | Colossians | 4 | 77 | whole book done; ChatGPT review worked in | | whole book done |
 | 1 Thessalonians | 5 | 54 | done, ChatGPT’s answer included | | whole book done |
-| 2 Thessalonians | 3 | 31 | whole book done; ChatGPT file sent | | whole book done |
+| 2 Thessalonians | 3 | 31 | done, ChatGPT’s answer included | | whole book done |
 | 1 Timothy | 6 | 62 | whole book done; ChatGPT file sent | | whole book done |
 | 2 Timothy | 4 | 43 | whole book done; ChatGPT file sent | | whole book done |
 | Titus | 3 | 25 | whole book done; ChatGPT file sent | | whole book done |
