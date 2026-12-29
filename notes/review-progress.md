@@ -7,7 +7,7 @@ Agreed with Garry, 25 December 2026. **Update this list in the same publish as t
 2. **ChatGPT**: Garry gives ChatGPT one file (two for a long book) with the book's hardest notes and brings the answer back; the findings are weighed and worked in. If it finds serious problems, the whole book is gone over again.
 3. **German**: every paragraph read by the ten rules at the head of `notes/de/STYLE.md`, and the weak ones written afresh. The first drafts were made under the older rules, which pushed too hard for short sentences.
 
-Do 1 and 3 in the same round, so that no book is gone through twice. Philippians is finished and is the model; Matthew is done too; Mark, Luke, John, Acts and Romans are done. 1 Corinthians is done too. 2 Corinthians is done, ChatGPT’s answer included; Galatians is done, ChatGPT’s answer included; Ephesians is done, ChatGPT’s answer included; Colossians is done, ChatGPT’s answer included; 1 and 2 Thessalonians are done, ChatGPT’s answers included; 1 and 2 Timothy, Titus, Philemon and Hebrews are done, ChatGPT’s answers included; James is done, waiting for ChatGPT’s answer; 1 Peter is done, waiting for ChatGPT’s answer; 2 Peter is done, waiting for ChatGPT’s answer; 1 John is done, waiting for ChatGPT’s answer; 2 John, 3 John and Jude are next, then Revelation.
+Do 1 and 3 in the same round, so that no book is gone through twice. Philippians is finished and is the model; Matthew is done too; Mark, Luke, John, Acts and Romans are done. 1 Corinthians is done too. 2 Corinthians is done, ChatGPT’s answer included; Galatians is done, ChatGPT’s answer included; Ephesians is done, ChatGPT’s answer included; Colossians is done, ChatGPT’s answer included; 1 and 2 Thessalonians are done, ChatGPT’s answers included; 1 and 2 Timothy, Titus, Philemon and Hebrews are done, ChatGPT’s answers included; James is done, waiting for ChatGPT’s answer; 1 Peter is done, waiting for ChatGPT’s answer; 2 Peter is done, waiting for ChatGPT’s answer; 1 John is done, waiting for ChatGPT’s answer; 2 John, 3 John and Jude are done, waiting for ChatGPT’s answers; Revelation is next.
 
 ## New Testament
 
@@ -36,9 +36,9 @@ Do 1 and 3 in the same round, so that no book is gone through twice. Philippians
 | 1 Peter | 5 | 55 | done | waiting for ChatGPT | done |
 | 2 Peter | 3 | 26 | done | waiting for ChatGPT | done |
 | 1 John | 5 | 99 | done | waiting for ChatGPT | done |
-| 2 John | 1 | 5 | to do | to do | to do |
-| 3 John | 1 | 6 | to do | to do | to do |
-| Jude | 1 | 13 | to do | to do | to do |
+| 2 John | 1 | 5 | done | waiting for ChatGPT | done |
+| 3 John | 1 | 6 | done | waiting for ChatGPT | done |
+| Jude | 1 | 13 | done | waiting for ChatGPT | done |
 | Revelation | 22 | 189 | to do | to do | to do |
 
 Single notes in other chapters were corrected in the trial (v5683–5684). That doesn't count as a review of the book.
