@@ -7,7 +7,7 @@ Agreed with Garry, 25 December 2026. **Update this list in the same publish as t
 2. **ChatGPT**: Garry gives ChatGPT one file (two for a long book) with the book's hardest notes and brings the answer back; the findings are weighed and worked in. If it finds serious problems, the whole book is gone over again.
 3. **German**: every paragraph read by the ten rules at the head of `notes/de/STYLE.md`, and the weak ones written afresh. The first drafts were made under the older rules, which pushed too hard for short sentences.
 
-Do 1 and 3 in the same round, so that no book is gone through twice. Philippians is finished and is the model; Matthew is done too; Mark, Luke, John, Acts and Romans are done. 1 Corinthians is done too. 2 Corinthians is done, ChatGPT’s answer included; Galatians is done, waiting for ChatGPT’s answer; Ephesians is done, waiting for ChatGPT’s answer; Colossians is next, then the rest in canon order.
+Do 1 and 3 in the same round, so that no book is gone through twice. Philippians is finished and is the model; Matthew is done too; Mark, Luke, John, Acts and Romans are done. 1 Corinthians is done too. 2 Corinthians is done, ChatGPT’s answer included; Galatians is done, ChatGPT’s answer included; Ephesians is done, waiting for ChatGPT’s answer; Colossians is next, then the rest in canon order.
 
 ## New Testament
 
@@ -21,7 +21,7 @@ Do 1 and 3 in the same round, so that no book is gone through twice. Philippians
 | Romans | 16 | 252 | done | done | done |
 | 1 Corinthians | 16 | 248 | done | done | done |
 | 2 Corinthians | 13 | 171 | whole book done, ChatGPT worked in | | whole book done |
-| Galatians | 6 | 82 | whole book done; ChatGPT file sent | | whole book done |
+| Galatians | 6 | 82 | whole book done, ChatGPT worked in | | whole book done |
 | Ephesians | 6 | 124 | whole book done; ChatGPT file sent | | whole book done |
 | Philippians | 4 | 57 | done (v5687) | done (v5690) | done (v5690) |
 | Colossians | 4 | 77 | to do | to do | to do |
