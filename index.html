@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<script src="display.js?v=5746"></script>
+<script src="display.js?v=5747"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#1d2937">
 <link rel="manifest" href="manifest.json">
@@ -134,6 +134,7 @@ summary:hover{background:#22487a}
 .study-desc{color:#9fb3c8}
 .vbv-commentary p{margin-bottom:.7rem}
 .vbv-commentary p:last-child{margin-bottom:0}
+.safe-note{font-size:.92em}
 .scripture-link{color:inherit;text-decoration:underline solid;text-decoration-thickness:1px;text-underline-offset:.28em;text-decoration-color:rgba(128,128,128,.2);text-decoration-color:color-mix(in srgb,currentColor 15%,transparent);border-bottom:none}
 .study-link{color:inherit;text-decoration:underline;text-decoration-color:rgba(201,168,76,.55);text-decoration-thickness:1px;text-underline-offset:3px}
 .scripture-link:hover,.gl-term:hover,.essay a:hover{text-decoration-color:color-mix(in srgb,currentColor 60%,transparent)}
@@ -844,8 +845,8 @@ body.reading header{display:none}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=5746"></script>
-<script src="semantic.js?v=5746"></script>
+<script src="scripture-links.js?v=5747"></script>
+<script src="semantic.js?v=5747"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1376,7 +1377,7 @@ function caClean(h) {
     .replace(/<(button|svg|script|style)\b[\s\S]*?<\/\1>/gi, '')
     .replace(/\s(class|id|style|onclick|data-[\w-]+)="[^"]*"/gi, '');
 }
-function caPara(h) { h = caClean(h); return /^\s*<(p|div|ul|ol|h\d|blockquote|table)\b/i.test(h) ? h : '<p>' + h + '</p>'; }
+function caPara(h) { h = caClean(safeHtml(h, isDe())); return /^\s*<(p|div|ul|ol|h\d|blockquote|table)\b/i.test(h) ? h : '<p>' + h + '</p>'; }
 function caQuote(q) {
   q = q.replace(/^[“”"]+/, '').replace(/^(&ldquo;|&rdquo;)+/, '').replace(/[“”"]+$/, '').replace(/(&ldquo;|&rdquo;)+$/, '');
   return '<blockquote><p><i>' + T('&ldquo;', '«') + caClean(q) + T('&rdquo;', '»') + '</i></p></blockquote>';
@@ -1404,7 +1405,7 @@ function bookToHtml() {
     var title = ch.title || ch.subtitle || '';
     var ref = ch.ref || (k === 0 ? T('Introduction', 'Einleitung') : '');
     out.push('<h2>' + (ref && title ? ref + ' &mdash; ' + title : (title || ref)) + '</h2>');
-    if (ch.essay) out.push(caClean(ch.essay).replace(/<h3>/gi, '<h3>'));
+    if (ch.essay) out.push(caClean(safeEssay(ch.essay, isDe())).replace(/<h3>/gi, '<h3>'));
     if (ch.bigPicture) out.push('<h3>' + T('The Big Picture', 'Das grosse Ganze') + '</h3>' + caClean(ch.bigPicture));
     var intro = ch.overview || ch.intro || '';
     if (intro) out.push('<h3>' + T('Overview', 'Überblick') + '</h3>' + caPara(intro));
@@ -3403,7 +3404,7 @@ function render(idx) {
   if (ch.bigPicture) html += '<section class="big-picture"><div class="bp-hd">' + T('The Big Picture', 'Das grosse Ganze') + '</div>' + ch.bigPicture + '</section>';
 
   // A chapter written as one continuous article (the Evangelism study): open, no boxes
-  if (ch.essay) html += '<article class="essay">' + ch.essay + '</article>';
+  if (ch.essay) html += '<article class="essay">' + safeEssay(ch.essay, isDe()) + '</article>';
 
   // ESV text
   if (ch.text) {
@@ -3413,7 +3414,7 @@ function render(idx) {
   // Overview / intro
   var intro = ch.overview || ch.intro || '';
   if (intro) {
-    html += '<details><summary>' + T('Overview', 'Überblick') + '</summary><div class="detail-body">' + intro + '</div></details>';
+    html += '<details><summary>' + T('Overview', 'Überblick') + '</summary><div class="detail-body">' + safeHtml(intro, isDe()) + '</div></details>';
   }
 
   // Verse by verse
@@ -3445,10 +3446,10 @@ function render(idx) {
         flushVerses();
         html += '<div class="section-hd" id="vs' + i + '">';
         html += '<div class="section-hd-ref">' + v.ref + '</div>';
-        if (v.sectionOverview) html += '<div class="section-hd-overview">' + v.sectionOverview + '</div>';
+        if (v.sectionOverview) html += '<div class="section-hd-overview">' + safeHtml(v.sectionOverview, isDe()) + '</div>';
         html += '</div>';
-        curTheology = v.theology || '';
-        curExamples = v.examples || '';
+        curTheology = safeHtml(v.theology || '', isDe());
+        curExamples = safeHtml(v.examples || '', isDe());
         var rm = v.ref.match(/^(?:vv?\.\s*)?\d+(?:[:,]\d+)?(?:\s*(?:–|-|&ndash;)\s*\d+(?:[:,]\d+)?)?/i);
         curRange = rm ? ' &middot; ' + rm[0] : '';
       } else {
@@ -3456,7 +3457,7 @@ function render(idx) {
         entry += '<div class="vbv-ref">' + v.ref + '</div>';
         if (v.quote) { var q = v.quote.replace(/^[“”"]+/, '').replace(/^(&ldquo;|&rdquo;)+/, '').replace(/[“”"]+$/, '').replace(/(&ldquo;|&rdquo;)+$/, ''); entry += '<div class="vbv-quote">' + T('&ldquo;', '«') + q + T('&rdquo;', '»') + '</div>'; }
         if (v.note || (v.parallels && v.parallels.length)) entry += studyLine(v);
-        if (v.commentary) entry += '<div class="vbv-commentary">' + boxAsides(v.commentary) + '</div>';
+        if (v.commentary) entry += '<div class="vbv-commentary">' + boxAsides(safeHtml(v.commentary, isDe())) + '</div>';
         entry += '</div>';
         verseBuffer.push(entry);
       }
@@ -3476,7 +3477,7 @@ function render(idx) {
     ch.sections.forEach((sec, i) => {
       html += '<div class="vbv-entry" id="sec' + i + '">';
       html += '<div class="vbv-ref">' + sec.title + (sec.ref ? ' <span style="color:#a09070;font-weight:normal;font-size:.85rem">— ' + sec.ref + '</span>' : '') + '</div>';
-      if (sec.commentary) html += '<div class="vbv-commentary">' + sec.commentary + '</div>';
+      if (sec.commentary) html += '<div class="vbv-commentary">' + safeHtml(sec.commentary, isDe()) + '</div>';
       html += '</div>';
     });
     html += '</details>';
@@ -3484,7 +3485,7 @@ function render(idx) {
 
   // Theology
   if (ch.theology) {
-    html += '<details><summary>' + T('Theology', 'Theologie') + '</summary><div class="accent-box">' + ch.theology + '</div></details>';
+    html += '<details><summary>' + T('Theology', 'Theologie') + '</summary><div class="accent-box">' + safeHtml(ch.theology, isDe()) + '</div></details>';
   }
 
   // Key verse (Isaiah)
@@ -3499,16 +3500,17 @@ function render(idx) {
 
   // Then & Now
   if (ch.examples) {
-    html += '<details><summary>' + T('Then &amp; Now', 'Damals und heute') + '</summary><div class="accent-box">' + ch.examples + '</div></details>';
+    html += '<details><summary>' + T('Then &amp; Now', 'Damals und heute') + '</summary><div class="accent-box">' + safeHtml(ch.examples, isDe()) + '</div></details>';
   }
 
   // Reflection (Isaiah)
   if (ch.reflection) {
-    html += '<details><summary>' + T('For Reflection', 'Zum Nachdenken') + '</summary><div class="accent-box"><p>' + ch.reflection + '</p></div></details>';
+    html += '<details><summary>' + T('For Reflection', 'Zum Nachdenken') + '</summary><div class="accent-box">' + safeHtml('<p>' + ch.reflection + '</p>', isDe()) + '</div></details>';
   }
 
   html += relSlot();
   document.getElementById('content').innerHTML = html;
+  safeRepeat(document.getElementById('content'), isDe());
   posToc();
   var curCanon = (currentBook && ESV_BOOKS[currentBook.title.toLowerCase().replace(/[.\s ]/g, '')]) || null;
   var chMatch = /(?:chapter|psalm|kapitel)\s+(\d+)\s*$/i.exec(ref || '');

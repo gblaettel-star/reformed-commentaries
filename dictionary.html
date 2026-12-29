@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<script src="display.js?v=5746"></script>
+<script src="display.js?v=5747"></script>
 <title>Theological Dictionary — Soli Deo Gloria</title>
 <link rel="manifest" href="manifest.json">
 <style>
@@ -90,6 +90,7 @@ main{padding:1.5rem 2rem;max-width:760px;margin:0 auto}
 .wtl-item{display:flex;gap:.7rem;margin-bottom:.75rem;align-items:flex-start}
 .wtl-item:last-child{margin-bottom:0}
 .wtl-dot{color:#c9a84c;font-size:1.1rem;line-height:1.6;flex-shrink:0}
+.safe-note{font-size:.92em;margin-top:.8rem}
 .wtl-text{line-height:1.75;font-size:.93rem;color:#d4c4a8}
 
 /* Why this matters */
@@ -112,7 +113,7 @@ footer{text-align:center;padding:1.5rem;color:#a09070;font-size:.85rem;border-to
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">
-<link rel="stylesheet" href="sanctuary-pages.css?v=5746">
+<link rel="stylesheet" href="sanctuary-pages.css?v=5747">
 <meta name="theme-color" content="#0b1524">
 </head>
 <body>
@@ -141,7 +142,7 @@ footer{text-align:center;padding:1.5rem;color:#a09070;font-size:.85rem;border-to
 <span style="font-size:.78rem">Scripture quotations are from the ESV&reg; Bible (The Holy Bible, English Standard Version&reg;), copyright &copy; 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved.</span>
 </footer>
 
-<script src="scripture-links.js?v=5746"></script>
+<script src="scripture-links.js?v=5747"></script>
 <script>
 const TERMS = [
 
@@ -14511,7 +14512,8 @@ function render() {
     if (cat !== 'Other') html += '<div style="margin-top:.35rem"><span style="font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:#0d2137;background:#c9a84c;padding:.1rem .45rem;border-radius:10px">' + cat + '</span></div>';
     html += '</div>';
     html += '<div class="term-body">';
-    html += t.body;
+    var _sb = safeHtml(t.body), _sw = _sb === t.body && (t.wtl || []).some(function (w) { return safeHtml(w) !== w; });
+    html += _sb;
     html += '<div class="key-verses-label">Key Verses</div>';
     t.verses.forEach(function(v) {
       html += '<div class="verse-entry">';
@@ -14526,6 +14528,7 @@ function render() {
       t.wtl.forEach(function(item) {
         html += '<div class="wtl-item"><div class="wtl-dot">&#9656;</div><div class="wtl-text">' + item + '</div></div>';
       });
+      if (_sw) html += safeHtml(t.wtl.filter(function (w) { return safeHtml(w) !== w; })[0]).replace(/^[\s\S]*(?=<p class="safe-note">)/, '');
       html += '</div>';
     }
     if (t.wtm) {
@@ -14597,7 +14600,7 @@ if ('serviceWorker' in navigator) {
   });
 }
 </script>
-<script src="share.js?v=5746" data-card-selector=".term-card" data-scripture-selector=".verse-text"></script>
-<script src="search-land.js?v=5746"></script>
+<script src="share.js?v=5747" data-card-selector=".term-card" data-scripture-selector=".verse-text"></script>
+<script src="search-land.js?v=5747"></script>
 </body>
 </html>

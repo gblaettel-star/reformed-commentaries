@@ -714,3 +714,59 @@ var RefCard = (function(){
   if (document.readyState === 'complete') setTimeout(setup, 50);
   else window.addEventListener('load', function () { setTimeout(setup, 50); });
 })();
+
+/* Getting help safely. Wherever a note says to go to the police about abuse, one short
+   paragraph follows on how to do that safely, unless the note already says it itself.
+   One wording, kept here, in English and German. */
+(function () {
+  var TXT = {
+    en: '<strong>Getting help safely.</strong> In immediate danger, call the emergency services. If a child may be at risk, report it without delay. An adult who is being abused can plan each step with a specialist abuse service. Don’t report it without their agreement unless someone is in immediate danger or the law requires it.',
+    de: '<strong>Sicher Hilfe holen.</strong> Bei unmittelbarer Gefahr ruf sofort den Notruf an. Wenn ein Kind gefährdet sein könnte, melde es ohne Zögern. Wer als Erwachsener misshandelt oder missbraucht wird, kann jeden Schritt mit einer Beratungsstelle für Opfer von Gewalt planen. Melde es nicht ohne Einverständnis der betroffenen Person, ausser jemand ist unmittelbar in Gefahr oder das Gesetz verlangt es.'
+  };
+  var R = {
+    en: {
+      word: /\bpolice\b/, topic: /abus|harass|violen|assault|harm|hurt|danger|threat|crime|exploit|traffick|cruel|safe|used in this way|happening now/i,
+      act: /\b(?:report|tell|told|call|go|goes|going|take|taking|taken|talk|bring|brought|come|help|let|includ|face|facing|involv|seen? to|light|from|matter for|for)\w*\b[^.?!]{0,150}\bpolice\b|(?:step is|belongs with) the police|\bpolice\b[^.?!]{0,60}\b(?:told|included|come|first|help|should|must|be)\b/i,
+      not: /temple police|no police|the police reported|sent the police|police (?:officers?|work|force)\b/i,
+      doer: /\bif (?:what you did|you (?:have|are) (?:harm|abus|wrong|hurt|commit)|you have (?:harmed|abused|wronged|hurt|committed)|your sin|the sin is yours)|police yourself|but one who has abused|if it harmed someone/i,
+      safe: /\bsafest\b|safe for you|emergency (?:services|number)|(?:abuse|specialist|support|assault|confidential) (?:service|charity|helpline)|report it safely|helpline/i
+    },
+    de: {
+      word: /Polizei/, topic: /miss(?:brauch|handl)|gewalt|gefahr|gefähr|verbrech|straftat|bedroh|verletz|schad|schade|grausam|sicherheit|übergriff|angetan|ausgebeutet|menschenhandel|belästig|wehtu|quält|antut|anzutun|zwingt|leid zugefügt|unrecht geschehen|reichweite|droht|täter/i,
+      act: /Polizei(?![a-zä])/,
+      not: /Tempelpolizei|keine Polizei|Polizist|seine Polizei|für Polizei/i,
+      doer: /was du getan hast|(?:wenn|hast) du (?:aber )?(?![^.?!]*\b(?:dich|dir) )(?:jemande[nm]|einen Menschen|einem Menschen|andere[nm]?|gegen jemanden)[^.?!]*(?:missbrauch|misshandel|verletz|schade|Unrecht|begangen)|vor dir sicher|verheimliche der Polizei|der Polizei stellst|bei der Polizei meldest|denen du wehtust|dem du schadest|(?:geschadet|begangen|angetan|missbraucht|misshandelt) hast|Folgen auf dich nimmst|sag dort die Wahrheit|die Wahrheit sagst|Verbrechen begangen, dann geh|geh selbst zur Polizei|sag der Polizei die Wahrheit/i,
+      safe: /am sichersten|sicher (?:zu )?(?:planen|tun|gehen|anzeigen|melden)|Notruf|Beratungsstelle|Opferhilfe/i
+    }
+  };
+  function need(t, r) {
+    if (!r.word.test(t) || !r.topic.test(t) || (r.not.test(t) && !/abus|missbrauch|misshandl|hurting you/i.test(t))) return false;
+    // sentence by sentence: words to someone who has done the harm do not call for it
+    var s = t.match(/[^.?!:]+[.?!:]*/g) || [];
+    return s.some(function (x, i) { return r.word.test(x) && r.act.test((/:$/.test(s[i - 1] || '') ? s[i - 1] + ' ' : '') + x) && !r.doer.test((s[i - 1] || '') + ' ' + x); });
+  }
+  function text(h) { return h.replace(/<[^>]+>/g, '').replace(/&nbsp;|\s+/g, ' '); }
+  // html of one note -> the same with the paragraph added where it belongs
+  window.safeHtml = function (html, de) {
+    var r = R[de ? 'de' : 'en'], P = '<p class="safe-note">' + TXT[de ? 'de' : 'en'] + '</p>';
+    if (!html || !r.word.test(html) || r.safe.test(text(html))) return html;
+    if (!/<p[\s>]/i.test(html)) return need(text(html), r) ? '<p>' + html + '</p>' + P : html;
+    var a = html.split('</p>'), at = -1;
+    for (var i = 0; i < a.length; i++) if (need(text(a[i]), r)) at = i;
+    if (at < 0) return html;
+    if (at === a.length - 1) return html + P;
+    a[at + 1] = P.slice(0, -4) + '</p>' + a[at + 1];
+    return a.join('</p>');
+  };
+  // a page with several: the full wording once, a shorter one after that
+  window.safeRepeat = function (root, de) {
+    [].slice.call(root.querySelectorAll('.safe-note'), 1).forEach(function (n) {
+      n.innerHTML = de ? '<strong>Sicher Hilfe holen.</strong> Bei unmittelbarer Gefahr ruf sofort den Notruf an. Ist ein Kind gefährdet, melde es ohne Zögern. Sonst kann eine Beratungsstelle für Opfer von Gewalt helfen, jeden Schritt sicher zu planen.'
+        : '<strong>Getting help safely.</strong> In immediate danger, call the emergency services. If a child may be at risk, report it without delay. Otherwise a specialist abuse service can help plan each step safely.';
+    });
+  };
+  // an article: once in each section that needs it
+  window.safeEssay = function (html, de) {
+    return html ? html.split(/(?=<h3[\s>])/i).map(function (s) { return safeHtml(s, de); }).join('') : html;
+  };
+})();
