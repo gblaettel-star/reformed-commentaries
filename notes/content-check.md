@@ -80,3 +80,16 @@ A trial on 24 notes, with a second reader on eight of them, showed that most wea
 42. **Have we called a man’s heart?** Hating a sin, tears, coming back to church or leaving a marriage don’t by themselves show who is born again, who has repented or who deserted whom. Say what can be seen, and leave the rest to God.
 43. **Do two notes use the same proof?** If note A rests on note B, B must not rest on A (14:29 and 14:34–35). And one image can’t be an extra reward in one note and salvation itself in another (the wreath of 9:25).
 44. **Is the best form of the other view on the list?** Ask which reading keeps closest to the words of the verse, even if it spoils our neat choice of four.
+
+**Ten more, for the Old Testament, from ChatGPT’s check of Genesis 1–3 and our own reading of Genesis (December 2026).** After our strict reading, ChatGPT found nothing seriously wrong in those three chapters and 15 of 92 items to repair, nearly all of them these:
+
+45. **Does the cited verse carry every part of the sentence?** 2 Corinthians 5:17 speaks of the new creation, not of the Spirit; Exodus 24:4 shows Moses writing the covenant words, not Genesis. Add the verse that says it, or say less.
+46. **Have we let the text press first?** Where the commentary leaves a question open (how far the flood reached), say first how strongly the passage speaks, then that Christians differ.
+47. **Is the likeness to Christ more exact than Scripture makes it?** Not three appeals in Eden for three temptations in the wilderness. Name the pattern, not a match in every detail, and don’t say that Jesus “used” or “borrowed” a scene.
+48. **Does the neat line outrun the story’s own order?** “Rest was given before any work was done”; “on his first night alone”; “the brothers met again only at the grave”. Check it against the verses before and after, and against the neighbouring chapters.
+49. **What does the Hebrew form prove, and what not?** The plural “you” shows that the command concerned both; it doesn’t show to whom the serpent turned.
+50. **Has the narrator judged, or have we?** Genesis tells much without a verdict. Say “Genesis does not tell us” of silent motives (Reuben and Bilhah, Rachel and the household gods, what softened Esau), and mark the lesson as ours.
+51. **Is suffering traced to a fault the text doesn’t name?** Dinah was not wronged because Jacob settled at Shechem; Rachel’s death is not explained; the twenty years without a child are not called a test.
+52. **Do we turn one family’s story into a rule?** “God’s delays are not denials”, “every wait ends in a palace”, “guidance is usually found…”. Joseph’s outcome was Joseph’s. Give the reader what is promised to all who are Christ’s.
+53. **Is a gifted sinner made better or worse than the text makes him?** No “first real humility”, “learned nothing”, “the worst of them”. Show what he does and says.
+54. **Are comparisons with other ancient writings fair and particular?** Say what Gilgamesh or Adapa tells; don’t sum up “the other stories” in one formula.

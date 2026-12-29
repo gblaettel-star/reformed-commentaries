@@ -7,7 +7,7 @@ Agreed with Garry, 25 December 2026. **Update this list in the same publish as t
 2. **ChatGPT**: Garry gives ChatGPT one file (two for a long book) with the book's hardest notes and brings the answer back; the findings are weighed and worked in. If it finds serious problems, the whole book is gone over again.
 3. **German**: every paragraph read by the ten rules at the head of `notes/de/STYLE.md`, and the weak ones written afresh. The first drafts were made under the older rules, which pushed too hard for short sentences.
 
-Do 1 and 3 in the same round, so that no book is gone through twice. Philippians is finished and is the model; Matthew is done too; Mark, Luke, John, Acts and Romans are done. 1 Corinthians is done too. 2 Corinthians is done, ChatGPT’s answer included; Galatians is done, ChatGPT’s answer included; Ephesians is done, ChatGPT’s answer included; Colossians is done, ChatGPT’s answer included; 1 and 2 Thessalonians are done, ChatGPT’s answers included; 1 and 2 Timothy, Titus, Philemon and Hebrews are done, ChatGPT’s answers included; James is done, ChatGPT’s answer included; 1 Peter is done, ChatGPT’s answer included; 2 Peter is done, ChatGPT’s answer included; 1 John is done, ChatGPT’s answer included; 2 John, 3 John and Jude are done, ChatGPT’s answers included; Revelation is done, ChatGPT’s answer included, and with it the whole New Testament. The Old Testament (English) is next, from Genesis.
+Do 1 and 3 in the same round, so that no book is gone through twice. Philippians is finished and is the model; Matthew is done too; Mark, Luke, John, Acts and Romans are done. 1 Corinthians is done too. 2 Corinthians is done, ChatGPT’s answer included; Galatians is done, ChatGPT’s answer included; Ephesians is done, ChatGPT’s answer included; Colossians is done, ChatGPT’s answer included; 1 and 2 Thessalonians are done, ChatGPT’s answers included; 1 and 2 Timothy, Titus, Philemon and Hebrews are done, ChatGPT’s answers included; James is done, ChatGPT’s answer included; 1 Peter is done, ChatGPT’s answer included; 2 Peter is done, ChatGPT’s answer included; 1 John is done, ChatGPT’s answer included; 2 John, 3 John and Jude are done, ChatGPT’s answers included; Revelation is done, ChatGPT’s answer included, and with it the whole New Testament. The Old Testament (English) is under way: Genesis is done, Exodus is next.
 
 ## New Testament
 
@@ -48,7 +48,13 @@ Single notes in other chapters were corrected in the trial (v5683–5684). That 
 - 1 Corinthians 14:29–31: the note says that weighed prophecy stands "below Scripture". That sits badly with Agabus's "Thus says the Holy Spirit" (Acts 21:11) and with our notes on 1 Thessalonians 5:20–21 and Romans 12:6.
 
 ## Old Testament
-- Content (English): to do, after the New Testament.
+- Content (English): **under way from Genesis, in canon order** (Garry, 28 December 2026: strict, slow, quality first; don’t wait for him). English only.
+
+| Book | Chapters | 1. Content (English) | 2. ChatGPT |
+|---|---|---|---|
+| Genesis | 50 | done, with the introduction (about 340 places changed) | chapters 1–3 and the introduction checked after our own reading: 0 serious, 15 of 92 items to repair, all weighed and worked in (our Sabbath position kept); its patterns are rules 45–54 in `notes/content-check.md` |
+| Exodus | 40 | next | |
+
 - German: **on hold** until Garry says so.
 
 ## Other German texts
