@@ -79,6 +79,8 @@ Every note should draw its reading from the text, give the strongest other view 
 - a full review of the New Testament’s chapters: each one read afresh and corrected, and each German New Testament chapter and book introduction given two independent language passes.
 - a content check of the whole New Testament (24 Dec 2026): every chapter read again only for statements that contradict the Bible text, our own notes or the positions; about 540 corrected in both languages. The typical slips, and how to look for them, are in `notes/content-check.md`; read it before writing or checking notes.
 
+- a strict review of the whole Old Testament in English (finished 30 Dec 2026): every book read chapter by chapter, corrected by the rules in `notes/content-check.md` and made plainer. The German Old Testament still waits for Garry’s word.
+
 **Review under way (from 25 Dec 2026):** each book is reviewed for its reasoning, checked by ChatGPT through Garry, and its German rewritten where weak by the ten rules in `notes/de/STYLE.md`. **`notes/review-progress.md` is the to-do list**: read it at the start of a session, and update it in the same publish as the work.
 
 ## The shelves of studies
