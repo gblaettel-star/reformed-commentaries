@@ -7,7 +7,7 @@ Agreed with Garry, 25 December 2026. **Update this list in the same publish as t
 2. **ChatGPT**: Garry gives ChatGPT one file (two for a long book) with the book's hardest notes and brings the answer back; the findings are weighed and worked in. If it finds serious problems, the whole book is gone over again.
 3. **German**: every paragraph read by the ten rules at the head of `notes/de/STYLE.md`, and the weak ones written afresh. The first drafts were made under the older rules, which pushed too hard for short sentences.
 
-Do 1 and 3 in the same round, so that no book is gone through twice. Philippians is finished and is the model; Matthew is done too; Mark, Luke, John, Acts and Romans are done. 1 Corinthians is done too. 2 Corinthians is done, ChatGPT’s answer included; Galatians is done, ChatGPT’s answer included; Ephesians is done, ChatGPT’s answer included; Colossians is done, ChatGPT’s answer included; 1 and 2 Thessalonians are done, ChatGPT’s answers included; 1 and 2 Timothy, Titus, Philemon and Hebrews are done, ChatGPT’s answers included; James is done, ChatGPT’s answer included; 1 Peter is done, ChatGPT’s answer included; 2 Peter is done, ChatGPT’s answer included; 1 John is done, ChatGPT’s answer included; 2 John, 3 John and Jude are done, ChatGPT’s answers included; Revelation is done, ChatGPT’s answer included, and with it the whole New Testament. The Old Testament (English) is under way: Genesis to the Song of Solomon are done, Isaiah, Jeremiah, Lamentations, Ezekiel, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah and Nahum are done.
+Do 1 and 3 in the same round, so that no book is gone through twice. Philippians is finished and is the model; Matthew is done too; Mark, Luke, John, Acts and Romans are done. 1 Corinthians is done too. 2 Corinthians is done, ChatGPT’s answer included; Galatians is done, ChatGPT’s answer included; Ephesians is done, ChatGPT’s answer included; Colossians is done, ChatGPT’s answer included; 1 and 2 Thessalonians are done, ChatGPT’s answers included; 1 and 2 Timothy, Titus, Philemon and Hebrews are done, ChatGPT’s answers included; James is done, ChatGPT’s answer included; 1 Peter is done, ChatGPT’s answer included; 2 Peter is done, ChatGPT’s answer included; 1 John is done, ChatGPT’s answer included; 2 John, 3 John and Jude are done, ChatGPT’s answers included; Revelation is done, ChatGPT’s answer included, and with it the whole New Testament. The Old Testament (English) is under way: Genesis to the Song of Solomon are done, Isaiah, Jeremiah, Lamentations, Ezekiel, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah and Haggai are done.
 
 ## New Testament
 
@@ -86,6 +86,9 @@ Single notes in other chapters were corrected in the trial (v5683–5684). That 
 | Jonah | 4 | done | |
 | Micah | 7 | done | |
 | Nahum | 3 | done | |
+| Habakkuk | 3 | done | |
+| Zephaniah | 3 | done | |
+| Haggai | 2 | done | |
 
 - German: **on hold** until Garry says so.
 
