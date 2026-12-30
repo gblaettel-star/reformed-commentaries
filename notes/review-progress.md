@@ -98,6 +98,13 @@ Single notes in other chapters were corrected in the trial (v5683–5684). That 
 - The introductions and overviews belong to their books above.
 - The German of the app itself (menus, labels, dictionary entries, where they exist in German): to be checked by the ten rules after the New Testament.
 
+## Balance pass: meaning and application lead (from 30 Dec 2026)
+
+Garry’s wish, for the whole commentary, New Testament first, English and German together (rule 58 in `notes/content-check.md`).
+- One pass, not a new review: only the notes that `notes/tools/balance.py` lists (about 160 of 4,351 in the New Testament). ChatGPT was asked once about the rule and agreed; no further rounds.
+- The Old Testament follows after the New.
+- Done: Ephesians 5:22–33.
+
 ## Abuse warnings cut back (30 Dec 2026)
 - Done in the whole Bible, English and German New Testament: about 470 removed in the Old Testament and about 450 in the New. One clear warning stays in a chapter where the text calls for it (rule 57 in `notes/content-check.md`).
 - Advice about thoughts of suicide was left as it was. The studies and the dictionary have not been checked.
