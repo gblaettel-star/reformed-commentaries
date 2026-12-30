@@ -77,7 +77,7 @@ Single notes in other chapters were corrected in the trial (v5683–5684). That 
 | Isaiah | 66 | done | |
 | Jeremiah | 52 | done | |
 | Lamentations | 5 | done | |
-| Ezekiel | 48 | 1–24 done | |
+| Ezekiel | 48 | 1–39 done | |
 
 - German: **on hold** until Garry says so.
 
