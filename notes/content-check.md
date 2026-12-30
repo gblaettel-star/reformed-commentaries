@@ -1,8 +1,41 @@
-# Content check: the typical slips and how to find them
+# Writing and checking guide
+
+This is the one guide for writing and checking the notes, in English and German. It holds what we learned from Garry, from our own reviews and from ChatGPT’s reviews of the whole New Testament (December 2026). Begin with the short version; look up the numbered rules when a question comes up. For German read `notes/de/STYLE.md` as well.
+
+## The short version
+
+**Writing a note**
+1. Begin with what the words mean and what they look like when lived. Limits, other views and manuscript questions come after, and stay short (rules 56, 58).
+2. Give the author’s own reason first, from his own sentence and setting. Our doctrine comes after it, marked as ours, with the passage that teaches it (17, 39, 41).
+3. Say each thing only as surely as the evidence allows, and say plain things plainly (60, and the ladder below).
+4. Give the other view as its best teachers would, name the hard verse for our own view, then say clearly what we hold and why (12, 19, 21, 44).
+5. Speak to the person who may be hurt by a careless line (9, 15, 18, 35, 38). One abuse warning per chapter, where it belongs; a doctor only with a reason (55, 57).
+6. End on Christ and on the verse, not on a striking line that says more than the note has shown (22, 37, 60).
+
+**Checking a note, in this order**
+1. The overview, the section overviews and the bold openings. Most mistakes of the second reviews stood here, while the note below was already careful (61).
+2. The last sentence of each paragraph.
+3. Every name, number, date, custom and quotation (20, 25, 34, 67).
+4. Each sentence for what it literally says (64).
+5. The same claim in the other places: the neighbouring chapter, the sister letter, the people and world pages, the studies, the German (72).
+
+**The ladder of certainty.** Choose the step the evidence bears, once, and keep it in the summary, the note and the German.
+
+| What we have | English | German |
+|---|---|---|
+| The text says it | Paul says; no marker | Paulus sagt; ohne Zusatz |
+| It follows closely from the text | this shows; so | daran sehen wir; also |
+| Our reading, with reasons | we understand; as we read it | wir verstehen es so; nach unserem Verständnis |
+| Strong evidence, not proof | very likely; most likely | sehr wahrscheinlich; am wahrscheinlichsten |
+| One of several good answers | one good possibility; may well | gut möglich ist |
+| It could be so | perhaps; may | vielleicht; möglicherweise |
+| Nobody knows | Paul does not tell us | Paulus sagt es uns nicht |
+
+## The typical slips, and how we found them
 
 In December 2026 every chapter of the New Testament was read again for one thing only: statements that are wrong. About 540 were found and corrected, in English and German, although the text had been reviewed several times. Nearly all were small, and nearly all belonged to the kinds below. Look for them when writing new notes, when checking the Old Testament, and before translating a chapter.
 
-## The typical slips
+### The list
 
 1. **Too absolute.** "Only", "never", "always", "first", "nowhere else", "everyone", "the last", when some verse shows otherwise. ("Only this Gospel…", "Jesus never argues for his authority", "the first shadow of the cross".) Test each such word against the other Gospels and the same book.
 2. **A summary that says more than the note.** Overviews, section overviews, theology and example fields, key-verse lines and reflection questions turn a "probably" into a fact, or put people and events in the wrong order. Compare each with the full note.
@@ -16,7 +49,7 @@ In December 2026 every chapter of the New Testament was read again for one thing
 10. **Counting.** Verses later, times a word is used, years between events: count them.
 11. **Broken sentences.** A comma before a capital letter; "they" or "it" with nothing to refer to.
 
-## How to check
+### How to check
 
 - Give the reader the chapter with the wording of every cited verse beside the claim, and the short list of positions.
 - Read slowly, and keep a log with a line for each passage. Read the summary fields as closely as the notes.
@@ -99,3 +132,20 @@ A trial on 24 notes, with a second reader on eight of them, showed that most wea
 58. **Do meaning and application carry the note?** (Garry, 30 December 2026.) A note first answers two questions, in plain words and from real life: what do these words mean, and how do we live them? Then come the limits, other views and manuscript questions, only as far as this verse needs them. “What it does not mean” takes one to three sentences. A debate takes about 60–100 words, with the other view’s best argument and our reason; one full treatment stands at one passage, and other places point to it. All side matter together is at most about a quarter of the note; a verse that is itself much disputed or often misused may have more. Watch for debates hidden under ordinary headings. Never cut an explanation of the text, the Greek or Hebrew, or a needed safety line. `notes/tools/balance.py` lists the notes over the limit. Stop when meaning and application plainly lead: this is about balance, not a new review of the content.
 59. **Does every reference to another book name it?** (30 December 2026.) The app turns a bare “18:18” into a link to the book the note is in. In a note on Galatians 3, “Genesis 12:3, 18:18” is safe, but “Genesis says it again (18:18)” opens Galatians 18:18: write “(Genesis 18:18)”. The same holds for “v. 35” of a quoted psalm. `node notes/tools/linkcheck.js` lists links to verses that do not exist (the few left are notes on Hebrew verse numbers).
 60. **Is each claim only as sure as its evidence?** (From ChatGPT’s reviews of Matthew, Mark and Luke, 30 December 2026.) Keep four things apart: what Scripture says, what the passage strongly implies, what the rest of Scripture shows, and what we picture for ourselves. The last may stay, if it helps, but marked (“perhaps”, “Luke does not say”), and the application must not then build on it as a fact. Watch the short, striking closing line most of all: “No one else did”, “not a man dying of exhaustion”.
+
+**Fourteen more, from ChatGPT’s second reviews of 1 Corinthians to Revelation (30 December 2026).** By far the commonest finding was a good guess told as a fact. Outright mistakes were few, and rules 62–66 and 70 show what they looked like.
+
+61. **Have you read the summaries first, and by themselves?** The bold opening, the section overview and the chapter overview were usually the places that said too much, although the note was right. A reader on a phone may read nothing else.
+62. **Does each detail stand in its own letter, chapter and scene?** Balaam is named in the letter to Pergamum, not to Thyatira. Look up where a detail comes from before drawing a line from it.
+63. **Who does it in the verse?** In Revelation 10 the angel swears by God; we had written that God swore. The second beast wins worship for the first, not for itself.
+64. **What does the sentence literally say?** Read it as a stranger would. “A man can do the first for years while drifting into the second” said the opposite of what was meant (Revelation 2:16). Be careful with “the first … the second”, “the former”, double negatives and “until”.
+65. **To whom, and how far, does the promise reach?** The sealed are kept from the locusts of the fifth trumpet; John does not say so of the sixth. The two witnesses finish their testimony; that does not promise every Christian a finished work before he dies.
+66. **Have we changed the picture?** The sores strike those who bear the mark; the mark does not become a sore. Explain John’s picture before making a new one out of it.
+67. **Do we say who tells us, and how close he was?** Put what is certain first (Cyrus took Babylon in 539 BC), then the report and its source (Herodotus tells of the diverted river; the Babylonian chronicle says only that there was no battle). A legend from centuries later is called one, or left out. Two events that look alike are told separately, with their differences (the two captures of Sardis).
+68. **Does the note still stand without the background?** Lukewarm water at Laodicea, wills with seven seals and Apollo’s locust are illustrations. The meaning must come from the verse. And what is attested in some places was not so for everyone: guild members “could” lose work; we don’t know that all were forced to take part.
+69. **Is the textual note exact?** Say who reads what: most manuscripts, the oldest ones, one printed edition. “Shalt be” in Revelation 16:5 is Theodore Beza’s own change, not a late manuscript reading.
+70. **Is the verse complete, and is the note under the right verse?** Shortened quotations and a missing sentence (1 Timothy 6:2) went unnoticed for months. Compare the quoted text with the chapter.
+71. **Are the people of the Bible given a history they don’t have?** What Onesimus had done, how James came to faith, how long Paul stayed, who Epaphras was: keep what the text says apart from what is likely.
+72. **Is the correction made everywhere?** The same claim often stands in the sister letter, on the people and world pages, in a study and in the German. Search for it before publishing.
+73. **Have we become timid?** Don’t scatter “perhaps” over what Scripture says plainly, and don’t hedge the same point twice. One honest marker at the right word is enough. Suffering, sin, judgment and grace keep their full weight.
+74. **Has the reviewer been checked too?** ChatGPT finds real mistakes and also makes some (2 Timothy 4:5; the count of emperors in Revelation 17:10). Read the passage first, change only what needs it, keep our positions, and tell Garry what was declined and why. A long list of proposals is not a list of mistakes.

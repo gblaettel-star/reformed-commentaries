@@ -98,6 +98,10 @@ Single notes in other chapters were corrected in the trial (v5683–5684). That 
 - The introductions and overviews belong to their books above.
 - The German of the app itself (menus, labels, dictionary entries, where they exist in German): to be checked by the ten rules after the New Testament.
 
+## Second reviews by ChatGPT finished (30 Dec 2026)
+- The whole New Testament has had a second review by ChatGPT, Revelation four rounds. What it taught us is in the writing guide, `notes/content-check.md` (the short version, the ladder of certainty and rules 61–74).
+- Decided by Garry: the restrainer of 2 Thessalonians 2:6–7 is “one good possibility”, no longer “most likely”; the paragraph on discipline in Ephesians 6:4 stays; “Three ways God helps” added to the Prayer study. The trial translation of Malachi 1 waits for his word.
+
 ## Balance pass: meaning and application lead (from 30 Dec 2026)
 
 Garry’s wish, for the whole commentary, New Testament first, English and German together (rule 58 in `notes/content-check.md`).

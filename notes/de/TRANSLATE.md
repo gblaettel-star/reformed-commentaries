@@ -1,6 +1,6 @@
 # Translating a book into German: right the first time
 
-For every new German book from 1 Timothy on (agreed with Garry, 24 December 2026). The first fifteen books were translated quickly and then needed a content review and two language passes. Those passes corrected about 32 000 passages. This guide puts what they found into the first draft, so that no later round is needed. Read `notes/de/STYLE.md` first: it opens with the ten rules that matter most, holds Garry's own lessons, and binds you.
+For every new German book from 1 Timothy on (agreed with Garry, 24 December 2026). The first fifteen books were translated quickly and then needed a content review and two language passes. Those passes corrected about 32 000 passages. This guide puts what they found into the first draft, so that no later round is needed. The guide for what a note should say is `notes/content-check.md` (its short version and the ladder of certainty bind the German too). Read `notes/de/STYLE.md` first: it opens with the ten rules that matter most, holds Garry's own lessons, and binds you.
 
 ## Why the first drafts needed so much correction
 The German was correct, but it was still English underneath: the same sentence order, the same images, the same punctuation. Nearly all the corrections are of six kinds.

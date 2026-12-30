@@ -36,6 +36,8 @@ The real folder is `~/Documents/commentaries/unified.nosync`, and `unified` is a
 
 ## Writing the commentary
 
+**The writing guide is `notes/content-check.md`** (brought up to date 30 Dec 2026 with everything learned from ChatGPT’s reviews): read “The short version” before writing or checking a note. For German, `notes/de/STYLE.md` as well.
+
 Garry's aim: the best commentary there is, explaining every verse clearly and in a way that can be defended.
 Every note should draw its reading from the text, give the strongest other view fairly, and land clearly on what it holds and why.
 

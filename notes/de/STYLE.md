@@ -71,6 +71,15 @@ They are a reference to look things up in, not quotas to fill.
 - **An omission is not a reason.** "He does not explain the customs" says less than «er setzt die Kenntnis voraus». Keep the difference where it matters.
 - **Smoother German must not shift the meaning.** From this same review we did *not* take «dein steinernes Herz» (it tells a frightened believer that he has one) or «zwei Sakramente» as the words of the 1689 Confession, which speaks of ordinances.
 
+## Lessons from ChatGPT's second reviews (30 December 2026)
+
+- **The same step on the ladder.** Every claim is exactly as sure in German as in English. The ladder of certainty in `notes/content-check.md` gives the words: «sehr wahrscheinlich», «gut möglich ist», «vielleicht», «nach unserem Verständnis», «Paulus sagt es uns nicht».
+- **One marker, in the right place.** Not «vielleicht könnte es wohl sein». When a paragraph is retold, the marker belongs to the claim that is uncertain, and the next sentence must not build on it as a fact.
+- **«Konnte» or «musste», «manche» or «alle».** Customs of guilds, synagogues and cities held for some people in some places: «konnte ihn das Arbeit kosten», not «verlor er die Arbeit».
+- **Say who reports it.** «Herodot erzählt …», «Erst Jahrhunderte später erzählt man …», and not a bare fact.
+- **Correct the German where it is wrong, not where the English was.** Sometimes only one of the two has the mistake (Revelation 2:16 was right in German). Read both before changing either.
+- **Don't lose the plain word.** Careful doesn't mean stiff: say it as you would to someone across the table.
+
 ## Lessons from Garry's review of the Matthew introduction (December 2026)
 
 Garry compared our German with a German reader's rewrite and preferred the rewrite. The habits below are what made the difference.
