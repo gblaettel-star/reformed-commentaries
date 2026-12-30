@@ -15,7 +15,7 @@ Do 1 and 3 in the same round, so that no book is gone through twice. Philippians
 |---|---|---|---|---|---|
 | Matthew | 28 | 573 | done | done (both files, v5695; full review of 30 Dec 2026 applied; Matthew 24 reviewed on its own as well) | done |
 | Mark | 16 | 295 | done (about 760 points) | done; full review of 30 Dec 2026 applied | done |
-| Luke | 24 | 595 | done | done (both files) | done |
+| Luke | 24 | 595 | done | done (both files); full review of 30 Dec 2026 applied | done |
 | John | 21 | 474 | done (about 950 passages) | done (both files); chapters 1–10 reviewed a second time, as ChatGPT advised | done |
 | Acts | 28 | 582 | done | done (both files) | done |
 | Romans | 16 | 252 | done | done | done |
