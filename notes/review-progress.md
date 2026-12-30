@@ -22,7 +22,7 @@ Do 1 and 3 in the same round, so that no book is gone through twice. Philippians
 | 1 Corinthians | 16 | 248 | done | done; full review of 30 Dec 2026 applied, and the closer review of chapters 7, 11, 14 and 15 | done |
 | 2 Corinthians | 13 | 171 | whole book done, ChatGPT worked in; full review of 30 Dec 2026 applied, and the closer review of chapters 3, 5–9 and 12 | | whole book done |
 | Galatians | 6 | 82 | whole book done, ChatGPT worked in | | whole book done |
-| Ephesians | 6 | 124 | whole book done, ChatGPT worked in; full test with every note: part 5 of 9 (4:4–24) done, 0 BLOCK, 13 REVISE of 18; part 4 (3:7–4:3) corrected by us first, then ChatGPT: 2 BLOCK (both abuse/police advice), 8 REVISE of 18, all worked in | | whole book done |
+| Ephesians | 6 | 124 | whole book done, ChatGPT worked in; full test with every note: part 5 of 9 (4:4–24) done, 0 BLOCK, 13 REVISE of 18; part 4 (3:7–4:3) corrected by us first, then ChatGPT: 2 BLOCK (both abuse/police advice), 8 REVISE of 18, all worked in; full review of 30 Dec 2026 applied | | whole book done |
 | Philippians | 4 | 57 | done (v5687) | done (v5690) | done (v5690) |
 | Colossians | 4 | 77 | whole book done; ChatGPT review worked in | | whole book done |
 | 1 Thessalonians | 5 | 54 | done, ChatGPT’s answer included | | whole book done |
