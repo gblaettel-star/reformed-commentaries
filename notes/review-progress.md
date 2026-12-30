@@ -102,6 +102,13 @@ Single notes in other chapters were corrected in the trial (v5683–5684). That 
 - The whole New Testament has had a second review by ChatGPT, Revelation four rounds. What it taught us is in the writing guide, `notes/content-check.md` (the short version, the ladder of certainty and rules 61–74).
 - Decided by Garry: the restrainer of 2 Thessalonians 2:6–7 is “one good possibility”, no longer “most likely”; the paragraph on discipline in Ephesians 6:4 stays; “Three ways God helps” added to the Prayer study. The trial translation of Malachi 1 waits for his word.
 
+## German: the studies and reference guides (from 31 Dec 2026)
+- Garry chose these before the Old Testament. The German Old Testament and Malachi stay on hold.
+- One study at a time, no groups of helpers. The first is a trial: he reads it before a second is started.
+- Then shelf by shelf (he may choose the order); the reference guides last. For the old confessions and catechisms use their real historic German wording where it exists (the Heidelberg Catechism was written in German), never a translation back from English.
+- How it works: `data/de/<study>.json` in the shape of the English; add the study to `DE_BOOKS` and its German title and subtitle to `DE_STUDIES` in index.html; name other studies as `<em data-study="id">German title</em>` (the app links them and adds «auf Englisch» while they have no German). Then de_check and `de_track.py baseline`.
+- Waiting for Garry’s reading: `grace-and-effort` (Gnade, Mühe und Heiligung).
+
 ## Light pass over the Old Testament with the new rules (30 Dec 2026)
 - Asked for by Garry: do the summaries and bold openings say more than the notes beneath them? English, all 39 books (rules 60–74).
 - Method: scripts compared every section summary, chapter overview and bold opening with the careful words (“perhaps”, “probably”, “the text does not say”) in the notes of the same section, and listed statements about history, customs, motives and “first” or “only” claims. The listed sentences were read and judged; it was not a new reading of every note.

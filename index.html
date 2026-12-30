@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<script src="display.js?v=5859"></script>
+<script src="display.js?v=5860"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#1d2937">
 <link rel="manifest" href="manifest.json">
@@ -845,8 +845,8 @@ body.reading header{display:none}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=5859"></script>
-<script src="semantic.js?v=5859"></script>
+<script src="scripture-links.js?v=5860"></script>
+<script src="semantic.js?v=5860"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1105,7 +1105,11 @@ var CHECK_ICON = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" st
 var LANG = (function(){ try { return localStorage.getItem('lang') === 'de' ? 'de' : 'en'; } catch (e) { return 'en'; } })();
 // A list in place of 1 means only those chapters are translated (data/de/<id>.json holds just them):
 // the rest of the book stays English, and the German switch shows only on those chapters.
-var DE_BOOKS = { matthew: 1, mark: 1, acts: 1, hebrews: 1, exodus: [12], psalms: [17], luke: 1, john: 1, romans: 1, '1corinthians': 1, '2corinthians': 1, galatians: 1, ephesians: 1, philippians: 1, colossians: 1, '1thessalonians': 1, '2thessalonians': 1, '1timothy': 1, '2timothy': 1, 'titus': 1, 'philemon': 1, 'james': 1, '1peter': 1, '2peter': 1, '1john': 1, '2john': 1, '3john': 1, 'jude': 1, 'revelation': 1 };
+var DE_BOOKS = { matthew: 1, mark: 1, acts: 1, hebrews: 1, exodus: [12], psalms: [17], luke: 1, john: 1, romans: 1, '1corinthians': 1, '2corinthians': 1, galatians: 1, ephesians: 1, philippians: 1, colossians: 1, '1thessalonians': 1, '2thessalonians': 1, '1timothy': 1, '2timothy': 1, 'titus': 1, 'philemon': 1, 'james': 1, '1peter': 1, '2peter': 1, '1john': 1, '2john': 1, '3john': 1, 'jude': 1, 'revelation': 1,
+  'grace-and-effort': 1 };
+// The German titles of the translated studies.
+var DE_STUDIES = { 'grace-and-effort': ['Gnade, Mühe und Heiligung', 'Mit ganzer Kraft leben, weil Gott in uns wirkt'] };
+Object.keys(DE_STUDIES).forEach(function(id) { DE_BOOK_NAMES[id] = DE_STUDIES[id][0]; });
 var DE_PART = null;   // { id, data } for a partly translated book read in German
 var curLang = 'en';   // the language of the chapter now shown
 var ELB_CITATION = 'Bibeltext: Elberfelder Bibel 1905 (gemeinfrei), in Schweizer Rechtschreibung.';
@@ -1361,13 +1365,14 @@ function isBibleBook(b) { return b && (b.testament === 'OT' || b.testament === '
 function copyAllLabel() {
   if (!currentBook) return '';
   var t = document.createElement('div'); t.innerHTML = currentBook.title; var name = t.textContent;
+  if (isDe() && !isBibleBook(currentBook)) return 'Die ganze Studie kopieren: ' + (DE_BOOK_NAMES[currentBook.id] || name);
   if (isDe()) return 'Den ganzen Kommentar zu ' + (DE_BOOK_NAMES[currentBook.id] || name) + ' kopieren';
   return isBibleBook(currentBook) ? 'Copy the whole commentary on ' + name : 'Copy the whole study: ' + name;
 }
 function copyAllButton() {
   if (!currentBook || !currentData) return '';
   if (isDe() && Array.isArray(DE_BOOKS[currentBook.id])) return '';   // one German chapter in an English book: copy by section instead
-  var short = isDe() ? 'Ganzes Buch kopieren' : isBibleBook(currentBook) ? 'Copy whole book' : 'Copy whole study';
+  var short = isDe() ? (isBibleBook(currentBook) ? 'Ganzes Buch kopieren' : 'Ganze Studie kopieren') : isBibleBook(currentBook) ? 'Copy whole book' : 'Copy whole study';
   return '<div class="copy-all-wrap"><button type="button" class="copy-all" onclick="copyWholeBook(this)" title="' + copyAllLabel().replace(/"/g, '&quot;') + ', formatted, ready to paste into Pages, Word or Google Docs" aria-label="' + copyAllLabel().replace(/"/g, '&quot;') + '">'
     + '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>'
     + '<span>' + short + '</span></button></div>';
@@ -1400,7 +1405,8 @@ function deBookTitle(id) {
 function bookToHtml() {
   var b = currentBook, d = currentData, out = [], hasScripture = false;
   out.push('<h1>' + (isDe() ? deBookTitle(b.id) : b.title) + '</h1>');
-  if (b.subtitle && !isDe()) out.push('<p><i>' + b.subtitle + '</i></p>');
+  var bsub = isDe() ? (DE_STUDIES[b.id] || [])[1] : b.subtitle;
+  if (bsub) out.push('<p><i>' + bsub + '</i></p>');
   currentKeys.forEach(function(k) {
     var ch = d[k]; if (!ch) return;
     var title = ch.title || ch.subtitle || '';
@@ -2170,7 +2176,7 @@ function trailSave() {
 }
 function trailLabel(id, k) {
   var b = BOOKS.find(function(x){ return x.id === id; });
-  if (!PK_ABBR[id]) return b.title;
+  if (!PK_ABBR[id]) return LANG === 'de' && DE_STUDIES[id] ? DE_STUDIES[id][0] : b.title;
   return (id === 'psalms' ? 'Psalm' : pkName(b)) + (k ? ' ' + k : L(' Introduction', ' Einleitung'));
 }
 function trailPush(p) {
@@ -3647,12 +3653,12 @@ function nextBook() {
 // Where the foot-of-screen arrows lead: "Jer 44", "Jer · Intro", or the next book's name.
 function pagerLabel(dir) {
   var i = currentIdx + dir, bible = !!PK_ABBR[currentBook.id];
-  if (isDe() && i >= 0 && i < currentKeys.length && deHas(currentBook.id, currentKeys[i])) { var dk = currentKeys[i], da = DE_BOOK_SHORT[currentBook.id]; return dk === 0 ? da + ' \u00b7 Einl.' : da + ' ' + dk; }
+  if (isDe() && i >= 0 && i < currentKeys.length && bible && deHas(currentBook.id, currentKeys[i])) { var dk = currentKeys[i], da = DE_BOOK_SHORT[currentBook.id]; return dk === 0 ? da + ' \u00b7 Einl.' : da + ' ' + dk; }
   if (i < 0 || i >= currentKeys.length) {
     var b = dir < 0 ? prevBook() : nextBook();
-    return b ? (PK_ABBR[b.id] || (dir < 0 ? 'Back' : 'Next')) : '';
+    return b ? (PK_ABBR[b.id] || (dir < 0 ? T('Back', 'Zurück') : T('Next', 'Weiter'))) : '';
   }
-  if (!bible) return dir < 0 ? 'Back' : 'Next';
+  if (!bible) return dir < 0 ? T('Back', 'Zurück') : T('Next', 'Weiter');
   var k = currentKeys[i], ref = currentData[k].ref || '';
   if (k === 0) return PK_ABBR[currentBook.id] + ' \u00b7 Intro';
   return /\d/.test(ref) ? PK_ABBR[currentBook.id] + ' ' + k : ref;
@@ -3695,7 +3701,7 @@ function relLoad() {
 function relHtml() {
   if (!currentBook || !REL) return '';
   var k = currentKeys[currentIdx], ids, lbl;
-  if (currentBook.group && currentBook.group !== 'about') { ids = REL.s[currentBook.id]; lbl = 'Related studies'; }
+  if (currentBook.group && currentBook.group !== 'about') { ids = REL.s[currentBook.id]; lbl = isDe() ? 'Verwandte Studien (auf Englisch)' : 'Related studies'; }
   else if (PK_ABBR[currentBook.id] && +k > 0) { ids = REL.c[currentBook.id + ':' + k]; lbl = isDe() ? 'Studien zu diesem Kapitel (auf Englisch)' : 'Studies that draw on this ' + (currentBook.id === 'psalms' ? 'psalm' : 'chapter'); }
   var bs = (ids || []).map(function(id){ return BOOKS.find(function(b){ return b.id === id; }); }).filter(Boolean);
   if (!bs.length) return '';
@@ -3840,7 +3846,7 @@ function bmSetBtn(btn, on, label) {
   btn.setAttribute('aria-pressed', on ? 'true' : 'false');
   var unit = btn.classList.contains('bm-unit');
   btn.setAttribute('aria-label', (on ? 'Remove bookmark: ' : 'Bookmark ') + label);
-  btn.innerHTML = (on ? BM_ICON_ON : BM_ICON) + (unit ? '<span>' + (on ? 'Bookmarked' : 'Bookmark this unit') + '</span>' : '');
+  btn.innerHTML = (on ? BM_ICON_ON : BM_ICON) + (unit ? '<span>' + (on ? T('Bookmarked', 'Lesezeichen gesetzt') : T('Bookmark this unit', 'Lesezeichen setzen')) + '</span>' : '');
 }
 // Ribbons on the page just drawn by render()
 function bmDecorate() {
@@ -3991,7 +3997,7 @@ function studyTitleLinks(root) {
   }
   root.querySelectorAll('em').forEach(function (em) {
     if (em.closest('a, .study-link')) return;
-    var id = ST_TITLES[stNorm(em.textContent)];
+    var id = em.getAttribute('data-study') || ST_TITLES[stNorm(em.textContent)];   // German studies name the study by its id
     if (!id || (currentBook && currentBook.id === id)) return;
     if (!/\s/.test(em.textContent.trim())) {
       // the words just before and after this very <em> (not an earlier mention of the same word)
@@ -4003,6 +4009,7 @@ function studyTitleLinks(root) {
     var a = document.createElement('a');
     a.href = '#'; a.className = 'study-link'; a.setAttribute('data-study', id);
     em.parentNode.insertBefore(a, em); a.appendChild(em);
+    if (isDe() && !DE_BOOKS[id]) a.insertAdjacentText('afterend', ' (auf Englisch)');
   });
 }
 document.addEventListener('click', function (e) {

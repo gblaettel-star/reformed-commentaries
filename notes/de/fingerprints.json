@@ -3344,6 +3344,64 @@
    ]
   }
  },
+ "grace-and-effort": {
+  "0": {
+   "fields": {
+    "essay": "a4c196483db2",
+    "ref": "954624537485",
+    "title": "9ad55c080ba6"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "0b4108acbd6d",
+    "ref": "d634018992c2",
+    "title": "5baaa5e635db"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "193ae6d72c35",
+    "ref": "a33e31bd695f",
+    "title": "289f5dc9eda9"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "3300ba2c875d",
+    "ref": "bfa2f06a6d49",
+    "title": "949741be0bda"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "0b99cd772d4c",
+    "ref": "2eb9bfb86da8",
+    "title": "9613a875e5a4"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "6fd2de500aba",
+    "ref": "408eb96ba181",
+    "title": "49bf49c9d75a"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "5ce0b98fb740",
+    "ref": "2f603598e812",
+    "title": "b44cb35eed0f"
+   },
+   "vbv": []
+  }
+ },
  "hebrews": {
   "0": {
    "fields": {
