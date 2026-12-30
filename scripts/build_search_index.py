@@ -226,6 +226,9 @@ def main():
     stale = de_track.stale_json()
     print('German: %d chapter(s) behind the English' % sum(len(c) for c in stale.values()) if stale else 'German: up to date with the English')
     keep.add('related.json')
+    # the commentary's own words, the commonest first, to put typing slips right (sxRight in index.html)
+    known = sorted((w for w, ids in index.items() if len(w) > 3 and len(ids) > 2), key=lambda w: (-len(index[w]), w))
+    write(os.path.join(OUT, 'spell.json'), ' '.join(known)); keep.add('spell.json')
     for old in os.listdir(OUT):
         if old not in keep:
             os.remove(os.path.join(OUT, old))
