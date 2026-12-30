@@ -70,7 +70,7 @@ Single notes in other chapters were corrected in the trial (v5683–5684). That 
 | Nehemiah | 13 | done | |
 | Esther | 10 | done | |
 | Job | 42 | done | |
-| Psalms | 150 | 1–106 done | |
+| Psalms | 150 | 1–118 done | |
 
 - German: **on hold** until Garry says so.
 
