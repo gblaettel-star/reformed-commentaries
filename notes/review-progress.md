@@ -19,7 +19,7 @@ Do 1 and 3 in the same round, so that no book is gone through twice. Philippians
 | John | 21 | 474 | done (about 950 passages) | done (both files); chapters 1–10 reviewed a second time, as ChatGPT advised; full review of 30 Dec 2026 applied | done |
 | Acts | 28 | 582 | done | done (both files); full review of 30 Dec 2026 applied | done |
 | Romans | 16 | 252 | done | done; full review of 30 Dec 2026 applied | done |
-| 1 Corinthians | 16 | 248 | done | done | done |
+| 1 Corinthians | 16 | 248 | done | done; full review of 30 Dec 2026 applied | done |
 | 2 Corinthians | 13 | 171 | whole book done, ChatGPT worked in | | whole book done |
 | Galatians | 6 | 82 | whole book done, ChatGPT worked in | | whole book done |
 | Ephesians | 6 | 124 | whole book done, ChatGPT worked in; full test with every note: part 5 of 9 (4:4–24) done, 0 BLOCK, 13 REVISE of 18; part 4 (3:7–4:3) corrected by us first, then ChatGPT: 2 BLOCK (both abuse/police advice), 8 REVISE of 18, all worked in | | whole book done |
