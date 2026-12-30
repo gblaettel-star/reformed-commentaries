@@ -103,7 +103,7 @@ Single notes in other chapters were corrected in the trial (v5683–5684). That 
 Garry’s wish, for the whole commentary, New Testament first, English and German together (rule 58 in `notes/content-check.md`).
 - One pass, not a new review: only the notes that `notes/tools/balance.py` lists (about 160 of 4,351 in the New Testament). ChatGPT was asked once about the rule and agreed; no further rounds.
 - The Old Testament follows after the New.
-- Done: Ephesians 5:22–33.
+- Done: the whole of Ephesians (20 notes). Next: Matthew, then in canon order.
 
 ## Abuse warnings cut back (30 Dec 2026)
 - Done in the whole Bible, English and German New Testament: about 470 removed in the Old Testament and about 450 in the New. One clear warning stays in a chapter where the text calls for it (rule 57 in `notes/content-check.md`).
