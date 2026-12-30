@@ -63,7 +63,8 @@ Every note should draw its reading from the text, give the strongest other view 
 - N. T. Wright may be named only as a holder of a view this commentary does not take (e.g. the New Perspective, AD 70 readings).
   Never quote or cite him in support of the commentary’s own position.
 - Counselling: a pastor or biblical counsellor first, then a medical check.
-- Abuse: tell people to report it to the police.
+- Abuse: tell people to report it to the police. Only one clear warning per chapter, at the verse where it belongs, and none in other chapters (rule 57 in `notes/content-check.md`; cut back in the whole Bible at Garry’s word, 30 Dec 2026).
+- Meaning first: a note begins with what the words mean and look like when lived; only then, if needed, what they do not mean (rule 56).
 - Links must be discreet and work in every colour scheme.
 - Add only facts you are sure of. No invented quotations.
 - Give Garry honest opinions, and push back where warranted.
