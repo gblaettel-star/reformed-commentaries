@@ -102,6 +102,11 @@ Single notes in other chapters were corrected in the trial (v5683–5684). That 
 - The whole New Testament has had a second review by ChatGPT, Revelation four rounds. What it taught us is in the writing guide, `notes/content-check.md` (the short version, the ladder of certainty and rules 61–74).
 - Decided by Garry: the restrainer of 2 Thessalonians 2:6–7 is “one good possibility”, no longer “most likely”; the paragraph on discipline in Ephesians 6:4 stays; “Three ways God helps” added to the Prayer study. The trial translation of Malachi 1 waits for his word.
 
+## Light pass over the Old Testament with the new rules (30 Dec 2026)
+- Asked for by Garry: do the summaries and bold openings say more than the notes beneath them? English, all 39 books (rules 60–74).
+- Method: scripts compared every section summary, chapter overview and bold opening with the careful words (“perhaps”, “probably”, “the text does not say”) in the notes of the same section, and listed statements about history, customs, motives and “first” or “only” claims. The listed sentences were read and judged; it was not a new reading of every note.
+- Result: about 25 sentences corrected (for example Jonathan’s robe, 1 Samuel 18; the Philistines’ motives, 2 Samuel 5; how Psalm 136 was sung; the occasion of Psalm 76; Daniel’s rivals, Daniel 6).
+
 ## Balance pass: meaning and application lead (from 30 Dec 2026)
 
 Garry’s wish, for the whole commentary, New Testament first, English and German together (rule 58 in `notes/content-check.md`).
