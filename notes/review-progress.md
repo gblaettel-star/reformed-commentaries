@@ -71,7 +71,7 @@ Single notes in other chapters were corrected in the trial (v5683–5684). That 
 | Esther | 10 | done | |
 | Job | 42 | done | |
 | Psalms | 150 | done | |
-| Proverbs | 31 | 1–18 done | |
+| Proverbs | 31 | 1–24 done | |
 
 - German: **on hold** until Garry says so.
 
