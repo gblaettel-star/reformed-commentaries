@@ -770,3 +770,74 @@ var RefCard = (function(){
     return html ? html.split(/(?=<h3[\s>])/i).map(function (s) { return safeHtml(s, de); }).join('') : html;
   };
 })();
+
+/* ── Quotation marks round a Bible verse ─────────────────────────────
+   One rule for every page: “…” outside and ‘…’ for speech inside it
+   (German «…» and ‹…›). The verse texts carry their own marks, straight or
+   curly, sometimes opened or closed outside the excerpt; this drops the
+   ones that would double the outer pair and completes the ones left open. */
+window.quoteVerse = function (t, de) {
+  var O = de ? '«' : '“', C = de ? '»' : '”', o = de ? '‹' : '‘', c = de ? '›' : '’';
+  t = String(t == null ? '' : t).trim()
+    .replace(/&ldquo;/g, '“').replace(/&rdquo;/g, '”').replace(/&quot;/g, '"')
+    .replace(/&lsquo;/g, '‘').replace(/&rsquo;|&#39;/g, '’');
+  // split into visible characters and whole tags/entities
+  var k = t.match(/<[^>]*>|&[#\w]+;|[\s\S]/g) || [], vis = [], i, j;
+  for (i = 0; i < k.length; i++) if (k[i].charAt(0) !== '<' || k[i].length === 1) vis.push(i);
+  var inSup = false, sup = {};
+  for (i = 0; i < k.length; i++) { if (/^<sup/i.test(k[i])) inSup = true; if (inSup) sup[i] = 1; if (/^<\/sup/i.test(k[i])) inSup = false; }
+  vis = vis.filter(function (n) { return !sup[n]; });
+  var L = /[A-Za-zÀ-ÿ0-9]/, m = {};           // m: index → 'D(' 'D)' 'S(' 'S)'
+  for (j = 0; j < vis.length; j++) {
+    i = vis[j]; var ch = k[i], a = j ? k[vis[j - 1]] : ' ', b = j + 1 < vis.length ? k[vis[j + 1]] : ' ';
+    var before = /[\s(\[—–“‘"'«‹]/.test(a) || a === '&mdash;' || a === '&nbsp;';
+    if (ch === '“') m[i] = 'D('; else if (ch === '”') m[i] = 'D)';
+    else if (ch === '"') m[i] = before && !/\s/.test(b) ? 'D(' : 'D)';
+    else if (ch === '‘') m[i] = 'S(';
+    else if (ch === "'" || ch === '’') {
+      if (before && L.test(b)) m[i] = 'S(';
+      else { k[i] = '’'; if (!L.test(b)) m[i] = 's?'; }
+    }
+  }
+  var pos = Object.keys(m).map(Number).sort(function (x, y) { return x - y; });
+  // follow the nesting; start inside a speech if its opening mark is outside the excerpt
+  function walk(virt) {
+    var st = virt ? [{ t: 'D', at: -1 }] : [], pairs = [], bad = false;
+    function top() { return st.length ? st[st.length - 1].t : ''; }
+    function shut(at) { var e = st.pop(); pairs.push({ a: e.at, z: at, d: st.length }); }
+    for (var q = 0; q < pos.length; q++) {
+      var n = pos[q], w = m[n];
+      if (w === 'D(' || w === 'S(') {
+        var ty = w.charAt(0), nx = pos[q + 1], re = top() === ty;
+        // a new paragraph of the same speech repeats its opening marks: drop them
+        if (!re && ty === 'D' && st.length > 1 && m[nx] === 'S(' && vis.indexOf(nx) === vis.indexOf(n) + 1) re = true;
+        if (re) pairs.push({ drop: n }); else st.push({ t: ty, at: n });
+      } else if (w === 'D)') {
+        if (!st.some(function (e) { return e.t === 'D'; })) { bad = true; pairs.push({ drop: n }); continue; }
+        while (top() === 'S') shut(n - 0.5);
+        shut(n);
+      } else if (top() === 'S') {               // ’ — a closing mark, or the ’ of “the disciples’ feet”
+        var v = vis.indexOf(n), later = false;
+        if (k[vis[v - 1]] === 's' && k[vis[v + 1]] === ' ' && /[a-z]/.test(k[vis[v + 2]] || ''))
+          for (var r = q + 1; r < pos.length && m[pos[r]] !== 'S('; r++) if (m[pos[r]] === 's?') later = true;
+        if (!later) shut(n);
+      }
+    }
+    while (st.length) shut(1e9);
+    return { pairs: pairs, bad: bad };
+  }
+  var res = walk(false); if (res.bad) res = walk(true);
+  var P = res.pairs.filter(function (x) { return x.drop === undefined; });
+  var first = vis[0], last = vis[vis.length - 1], base = P.filter(function (x) { return x.d === 0; });
+  var whole = base.length === 1 && base[0].a <= first && base[0].z >= last;
+  res.pairs.forEach(function (x) { if (x.drop !== undefined) k[x.drop] = ''; });
+  var pre = '', post = [], ins = {};
+  P.forEach(function (x) {
+    var d = whole ? x.d - 1 : x.d, a = d < 0 ? '' : d % 2 ? O : o, z = d < 0 ? '' : d % 2 ? C : c;
+    if (x.a < 0) pre += a; else k[x.a] = a;
+    if (x.z === 1e9) post.push([d, z]); else if (x.z % 1) ins[x.z + 0.5] = (ins[x.z + 0.5] || '') + z; else k[x.z] = z;
+  });
+  Object.keys(ins).forEach(function (n) { k[n] = ins[n] + k[n]; });
+  post = post.sort(function (x, y) { return y[0] - x[0]; }).map(function (x) { return x[1]; }).join('');
+  return O + pre + k.join('') + post + C;
+};
