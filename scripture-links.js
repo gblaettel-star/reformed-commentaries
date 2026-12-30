@@ -203,17 +203,28 @@ function linkifyWestminster(root){
   });
 }
 
+// Books that are not in our Bible ("Sirach 48:1", "Mishnah, Sotah 9:15"): their numbers are not links.
+var NOT_BIBLE = /(?:Krieg|War|Antiquities|Altertümer|Salomos|Sirach|Maccabees|Makkabäer|Baruch|Tobit|Judith|Wisdom|Wisdom of Solomon|Weisheit|Esdras|4 Ezra|4\. Esra|Enoch|Henoch|Jubilees|Jubiläen|Didache|Clement|Clemens|Barnabas|Barnabasbrief|Rabbah|Sanhedrin|Pesa[ck]?him|Avot|S[ck]?habbat|Berak?c?hot|Yoma|Joma|Gittin|Middot|Sotah?|Shekalim|Schekalim|Sukkah?|Makkot|Taanit|Kelim|Shebiith|Yevamot|Yadayim|Eduyot|Tamid|Hagigah|Batra|Nedarim|Ketubot|Qur[’'ʾ]?an|Koran|Sure|Surah?)[\s\u00A0](?:[\d:,–-]+;[\s\u00A0])*$/;
+// "<a>Isaiah</a> 8:12": the prophet's name is itself a link, so the number stands alone in its own piece of text.
+function bookInLinkBefore(node, before, look){
+  if (!/^[\s\u00A0]$/.test(before)) return null;
+  var p = node.previousSibling;
+  return p && p.nodeName === 'A' && !/scripture-link/.test(p.className) ? look((p.textContent || '').trim()) || null : null;
+}
 function linkifyScripture(root, curBook, curChapter){
   if (!root || !document.createTreeWalker) return;
   try { smartQuotes(root); } catch (e) {}
   try { linkifyWestminster(root); } catch (e) {}
   var SP = '[\\s\\u00A0]';
+  // After "3:6": "–8", ", 14", or a range into another chapter ("20:5–21:18"). Not the start of the next
+  // reference: in "12:3, 18:18" and "7:15, 1 Timothy 4:4" the number after the comma belongs to that.
+  var MORE = '(?:[-–]' + SP + '?\\d+(?!\\d|:\\d)|,' + SP + '?(?![1-3]' + SP + '[A-Z])\\d+(?!\\d|:\\d))*';
   var re = new RegExp(
-    '\\b(vv?\\.|verses?)' + SP + '*(\\d+(?:[-–,]' + SP + '?\\d+)*)' +                                     // 1,2: verse words
-    '|\\b([1-3]?' + SP + '?[A-Za-z][A-Za-z.]{1,})' + SP + '+(\\d+(?:[:.]\\d+(?:[-–,]' + SP + '?\\d+)*)?)' + // 3,4: Book ch(:v)
-    '|(\\d{1,3}:\\d{1,3}(?:[-–,]' + SP + '?\\d+)*)',                                                       // 5: bare ch:v
+    '\\b(vv?\\.|verses?)' + SP + '*(\\d+' + MORE + ')' +                                     // 1,2: verse words
+    '|\\b((?:[1-3]|(?:First|Second|Third)(?=' + SP + '(?:Samuel|Kings|Chronicles|Corinthians|Thessalonians|Timothy|Peter|John)\\b))?' + SP + '?[A-Za-z][A-Za-z.]{1,})' + SP + '+(\\d+(?:[:.]\\d+(?:[-–]\\d+:\\d+|' + MORE + ')|[-–]\\d+(?!\\d|:\\d))?)' + // 3,4: Book ch(:v)
+    '|(\\d{1,3}:\\d{1,3}(?:[-–]\\d+:\\d+|' + MORE + '))',                                                       // 5: bare ch:v
     'g');
-  var sepOnly = /^[\s ;,–—-]*$/;
+  var sepOnly = /^(?:[\s\u00A0;,–—-]*|[\s\u00A0]*(?:and|or|to|with)[\s\u00A0]*)$/;   // "Isaiah 42:6 and 49:6": both Isaiah
   var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
     acceptNode: function(n){
       if (!/\d/.test(n.nodeValue || '')) return NodeFilter.FILTER_REJECT;
@@ -227,6 +238,7 @@ function linkifyScripture(root, curBook, curChapter){
 
   function mkLink(label, canon, cv){
     cv = cv.replace(/\./g, ':').replace(/–/g, '-').replace(/[\s ]/g, '');
+    cv = cv.replace(/^(\d+:\d+)-\d+:\d+$/, '$1');   // "20:5–21:18" opens at 20:5
     var a = document.createElement('a');
     a.href = 'https://www.esv.org/' + canon.replace(/ /g, '+') + '+' + cv + '/';
     a.target = '_blank'; a.rel = 'noopener'; a.className = 'scripture-link';
@@ -248,19 +260,21 @@ function linkifyScripture(root, curBook, curChapter){
       } else if (m[3]){                            // Full "Book ch:v"
         // Book names are capitalised; a lower-case word is ordinary prose ("that is 6:19"
         // means this book's 6:19, not Isaiah), so it is skipped and "6:19" read as bare.
-        canon = /^[\s\u00A0]*[a-z]/.test(m[3]) ? null : ESV_BOOKS[m[3].toLowerCase().replace(/[.\s ]/g, '')];
+        canon = /^[\s\u00A0]*[a-z]/.test(m[3]) ? null : ESV_BOOKS[m[3].toLowerCase().replace(/[.\s\u00A0]/g, '').replace(/^first/, '1').replace(/^second/, '2').replace(/^third/, '3')];
         if (!canon){ re.lastIndex = start + m[3].length; continue; } // unknown word ("cf.", "see"): rewind so a trailing "1 Cor" isn't eaten
         cv = m[4];
         activeBook = canon;
       } else if (m[5]){                            // bare "ch:v"
         var before = start > 0 ? text.charAt(start - 1) : '';
         if (/[\d:]/.test(before)) continue;        // part of a larger number
+        if (NOT_BIBLE.test(text.slice(0, start))) continue;
         if (/^[\s ]?[ap]\.?m\b/i.test(text.slice(end, end + 5))) continue; // clock time
         var inSeries = prevEnd >= 0 && activeBook && sepOnly.test(text.slice(prevEnd, start));
-        canon = inSeries ? activeBook : curBook;
+        var named = bookInLinkBefore(node, text.slice(0, start), function(s){ return ESV_BOOKS[s.toLowerCase().replace(/[.\s\u00A0]/g, '')]; });
+        canon = named || (inSeries ? activeBook : curBook);
         if (!canon) continue;
         cv = m[5];
-        if (!inSeries) activeBook = curBook;
+        if (named) activeBook = named; else if (!inSeries) activeBook = curBook;
       } else continue;
 
       if (!frag) frag = document.createDocumentFragment();
@@ -300,10 +314,10 @@ function linkifyScriptureDe(root, curBook, curChapter){
   var SP = '[\\s\\u00A0]', VS = '\\d+(?:' + SP + '?[–-]' + SP + '?\\d+)?(?:\\.\\d+(?:[–-]\\d+)?)*';
   var re = new RegExp(
     '\\b(VV?\\.|Verse?n?)' + SP + '*(' + VS + ')(?![\\d,])' +                                             // 1,2: V. 3
-    '|((?:[1-3]\\.?' + SP + '?)?[A-ZÄÖÜ][a-zäöü]+\\.?)' + SP + '+(\\d{1,3})(?:,(' + VS + '))?(?![\\d,])' +   // 3,4,5: Römer 8,28
+    '|((?:[1-5]\\.?' + SP + '?)?[A-ZÄÖÜ][a-zäöü]+\\.?)' + SP + '+(\\d{1,3})(?:,(' + VS + '))?(?![\\d,])' +   // 3,4,5: Römer 8,28
     '|(\\d{1,3}),(' + VS + ')(?![\\d,])',                                                                // 6,7: 9,1 in a series
     'g');
-  var sepOnly = /^[\s\u00A0;,]*$/;
+  var sepOnly = /^(?:[\s\u00A0;,]*|[–-]|[\s\u00A0]*(?:und|oder|bis|mit)[\s\u00A0]*)$/;   // "Jesaja 42,6 und 49,6", "14,10–15,3"
   var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
     acceptNode: function(n){
       if (!/\d/.test(n.nodeValue || '')) return NodeFilter.FILTER_REJECT;
@@ -336,14 +350,15 @@ function linkifyScriptureDe(root, curBook, curChapter){
         canon = ESV_BOOKS[id]; if (!canon) continue;
         cv = m[4] + (m[5] ? ':' + first(m[5]) : ''); active = canon;
       } else if (m[6]){
-        if (/[\d,.]/.test(text.charAt(start - 1) || '')) continue;
+        if (/[\d,.]/.test(text.charAt(start - 1) || '') || NOT_BIBLE.test(text.slice(0, start))) continue;
         var series = prevEnd >= 0 && active && sepOnly.test(text.slice(prevEnd, start));
         // On its own, "10,32" is this book's chapter 10, verse 32, but not a number
         // with a decimal comma: "4,5 Meter", "3,5 Millionen", "2,5 %", "1,5 km". Only a unit marks a decimal:
         // an ordinary word after it ("in 1,3 steht") leaves it a reference.
         if (!series && (!curBook || +m[6] > 150 || /^[\s\u00A0]*(%|(?:mm|cm|km|m|kg|g|l|t|h|ha|Std)\b|Mio|Mrd|Million|Milliard|Prozent|Meter|Kilometer|Zentimeter|Millimeter|Liter|Tonnen|Kilo|Gramm|Stunden|Minuten|Tage|Wochen|Monate|Jahre|Franken|Euro|Dollar|Grad|Talent|Schekel|Denar|Elle|Hektar|Quadrat|Kubik|Mal\b|-mal)/.test(text.slice(end)))) continue;
-        canon = series ? active : curBook; cv = m[6] + ':' + first(m[7]);
-        if (!series) active = curBook;
+        var named = bookInLinkBefore(node, text.slice(0, start), function(s){ return ESV_BOOKS[DE_BOOK_IDS[s.toLowerCase().replace(/[.\s\u00A0]/g, '')]]; });
+        canon = named || (series ? active : curBook); cv = m[6] + ':' + first(m[7]);
+        if (named) active = named; else if (!series) active = curBook;
       } else continue;
       if (!frag) frag = document.createDocumentFragment();
       if (start > last) frag.appendChild(document.createTextNode(text.slice(last, start)));
