@@ -14,6 +14,8 @@ VIEW = re.compile(r"This commentary[’']s view")
 LIMIT, SHORT = 0.35, 200
 strip = lambda s: re.sub('<[^>]+>', ' ', s)
 words = lambda s: len(strip(s).split())
+# notes looked at and left over the limit on purpose, because the verse itself is disputed or its wording needs explaining
+KEEP = {l.strip() for l in open(os.path.join(R, '..', 'notes', 'balance-keep.txt'), encoding='utf-8') if l.strip()}
 def heavy(book):
     out, n = [], 0
     for c, ch in json.load(open(f'{R}/{book}.json', encoding='utf-8')).items():
@@ -24,7 +26,7 @@ def heavy(book):
             n += 1; total = words(t)
             side = sum(words(p) for p in re.findall(r'<p>(.*?)</p>', t, re.S)
                        if HEAD.match(strip(p).strip()) or VIEW.search(p))
-            if total > SHORT and side / total > LIMIT:
+            if total > SHORT and side / total > LIMIT and f"{book} {c} {x['ref'].replace('&ndash;', '–')}" not in KEEP:
                 out.append((side / total, total, c, x['ref'].replace('&ndash;', '–')))
     return out, n
 if len(sys.argv) > 1:
