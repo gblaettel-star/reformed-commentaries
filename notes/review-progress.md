@@ -13,7 +13,7 @@ Do 1 and 3 in the same round, so that no book is gone through twice. Philippians
 
 | Book | Chapters | Notes | 1. Content | 2. ChatGPT | 3. German by the ten rules |
 |---|---|---|---|---|---|
-| Matthew | 28 | 573 | done | done (both files, v5695; full review of 30 Dec 2026 applied) | done |
+| Matthew | 28 | 573 | done | done (both files, v5695; full review of 30 Dec 2026 applied; Matthew 24 reviewed on its own as well) | done |
 | Mark | 16 | 295 | done (about 760 points) | done | done |
 | Luke | 24 | 595 | done | done (both files) | done |
 | John | 21 | 474 | done (about 950 passages) | done (both files); chapters 1–10 reviewed a second time, as ChatGPT advised | done |
