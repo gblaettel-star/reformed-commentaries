@@ -103,7 +103,7 @@ God himself is on Knowing God; creation, man and sin have their own shelf, and s
   4. Done: The Life, Parables and Miracles of Jesus, on the Jesus Christ shelf (link to the parables and miracles units in Reading the New Testament Well, don't repeat them);
   5. Done, on the Jesus Christ shelf: The Resurrection of Jesus (the historical case, its meaning, our resurrection body);
   6. Not needed: world religions and cults are already covered, one unit each, in the Evangelism study (Jehovah’s Witnesses, Mormons, Jewish, Muslim, Hindu, Sikh and Buddhist friends);
-  7. Sanctification and adoption (mostly covered already: Fighting Sin, From Death to Life units 5–6, God the Father unit 4; ask Garry before writing);
+  7. Done, on the Growing in Christ shelf (asked for by Garry, 30 Dec 2026): Grace, Effort and Holiness (Galatians 3:3 beside 1 Corinthians 15:10; adoption stays where it is, in From Death to Life unit 5 and God the Father unit 4);
   8. Done, on the Jesus Christ shelf: The Incarnation (an Advent study);
   9. Justice, race and the gospel;
   10. Done, on the Relationships shelf (asked for by Garry, 30 Dec 2026): Full of Grace and Truth (treating people with grace and holding to God’s standard; John 1:14 read from Exodus 34:6);
