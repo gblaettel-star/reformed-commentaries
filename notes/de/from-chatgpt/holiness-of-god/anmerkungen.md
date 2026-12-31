@@ -171,3 +171,37 @@
 - Vorschlag (EN): Holiness is the necessary fruit of salvation and the way along which God brings the redeemed to glory, never the meritorious ground of their acceptance. Hebrews calls us seriously to pursue it, trusting Christ and looking forward to seeing the Lord.
 - Vorschlag (DE): Heiligkeit ist die notwendige Frucht des Heils und der Weg, auf dem Gott die Erlösten zur Herrlichkeit führt, niemals der Verdienstgrund ihrer Annahme. Der Hebräerbrief fordert uns ernsthaft auf, danach zu streben, im Vertrauen auf Christus und in der Hoffnung, den Herrn zu sehen.
 - Gewicht: wichtig
+
+## Teil 6
+
+### Teil 6, The splendour of holiness
+- Im Englischen steht: Scripture speaks of its splendour. Holiness is not cold and grey but radiant and glorious, the most beautiful thing in the universe.
+- Problem: Die Rede von der Schönheit Gottes ist biblisch gut begründet. In Psalm 96,9 kann die hebräische Wendung aber auch «in heiliger Pracht» im Sinn von heiliger Festkleidung oder feierlicher Anbetung bezeichnen, nicht allein die Schönheit von Gottes Heiligkeit. Die deutsche Vorlage hat hier ausdrücklich «in heiliger Pracht». Psalm 27,4 verbindet die Schönheit des HERRN direkt mit dem Verlangen nach seiner Gegenwart und kann die zentrale Aussage zusätzlich tragen.
+- Beleg: Psalm 96,9; 29,2; 27,4.
+- Vorschlag (EN): Scripture calls us to worship in holy splendour (Psalm 96:9), and the psalmist longs to behold the Lord’s beauty (Psalm 27:4). His holiness is not cold and joyless, but glorious.
+- Vorschlag (DE): Die Schrift ruft uns zur Anbetung in heiliger Pracht auf (Psalm 96,9), und der Psalmist sehnt sich danach, die Schönheit des HERRN zu schauen (Psalm 27,4). Seine Heiligkeit ist nicht kalt und freudlos, sondern herrlich.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, The song that never ends
+- Im Englischen steht: They see everything, and what they see moves them to one unending cry. […] Each time they look at God, they see more of his holiness, so they say it again.
+- Problem: Die vielen Augen gehören zur Bildsprache der Vision und deuten wahrscheinlich auf umfassende Wachsamkeit und Wahrnehmung. Sie verleihen den geschaffenen Wesen keine Allwissenheit. Johannes sagt weder, dass sie bei jedem Blick mehr erkennen, noch dass gerade dies die Wiederholung verursacht. Die Freude am unerschöpflichen Gott ist eine wunderbare theologische Meditation, die nicht als Bericht über die inneren Erlebnisse der vier Wesen auftreten sollte.
+- Beleg: Offenbarung 4,6–11; Hesekiel 1,18; 10,12; Psalm 145,3.
+- Vorschlag (EN): Their many eyes suggest unceasing attentiveness, and their worship never ceases. The vision invites us to contemplate the infinite beauty of God, a beauty that no creature will ever exhaust.
+- Vorschlag (DE): Ihre vielen Augen lassen an unablässige Wachsamkeit denken, und ihre Anbetung hört nie auf. Die Vision lädt uns ein, über Gottes unendliche Schönheit nachzudenken, die kein Geschöpf je erschöpfen wird.
+- Gewicht: wichtig
+
+### Teil 6, We shall see him
+- Im Englischen steht: The sight of God will complete our transformation.
+- Problem: 1. Johannes 3,2–3 spricht im Zusammenhang wahrscheinlich von Christi Erscheinen und davon, Jesus ähnlich zu werden; vgl. 2,28. Der Gedanke, Gott zu schauen, ist biblisch (Offenbarung 22,4), doch hier wäre die christologische Bestimmtheit des Hoffnungstextes wertvoll. Die Gottähnlichkeit bedeutet keine Teilhabe an Gottes unmitteilbarem Wesen.
+- Beleg: 1. Johannes 2,28–3,3; Philipper 3,20–21; Offenbarung 22,4.
+- Vorschlag (EN): When Christ appears, we shall see him as he is and be made like him in the fullness of our redeemed humanity.
+- Vorschlag (DE): Wenn Christus erscheint, werden wir ihn sehen, wie er ist, und ihm in der Vollendung unseres erlösten Menschseins ähnlich werden.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, A holy people in a holy city
+- Im Englischen steht: The division between sacred and ordinary will disappear, not because holiness becomes common, but because everything becomes holy. Every part of life, work, home, rest and play will be holy to the Lord.
+- Problem: Sacharja 14,20–21 trägt die schöne Anwendung: Sogar Pferdeschellen und alle Töpfe in Jerusalem und Juda werden heilig genannt. Der unmittelbare Kontext betont zugleich universale Anbetung, Gericht und das Ende der Verunreinigung des Heiligtums. Die Einzelheiten zukünftiger Arbeit, Ruhe und Spiel sind eine plausible Weiterführung des Bildes, nicht konkrete eschatologische Aussagen der Stelle. Die Unterscheidung zwischen Gott und Geschöpf bleibt in aller geheiligten Schöpfung bestehen.
+- Beleg: Sacharja 14,16–21; Offenbarung 21,22–27; 22,3–5.
+- Vorschlag (EN): Zechariah’s vision pictures holiness extending even to ordinary objects. It points us toward the final reign of God, when nothing unclean will remain and the whole life of his people will belong to him.
+- Vorschlag (DE): Sacharjas Vision zeigt, wie sich Heiligkeit sogar auf alltägliche Gegenstände erstreckt. Sie weist uns auf Gottes vollendete Herrschaft hin, wenn nichts Unreines mehr übrig bleibt und das ganze Leben seines Volkes ihm gehört.
+- Gewicht: kleiner Hinweis
