@@ -352,3 +352,15 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - "In his forties", "his twenties": «Mitte dreissig», «in seinen jungen Jahren», not «seine Zwanziger».
 - "For now and one day": not «für einmal», which in Switzerland means «ausnahmsweise».
 - "A face awaits us": «ein Angesicht».
+
+### From «Die Lehren der Gnade» (31 Dec 2026)
+- The five points: völlige Verderbtheit, bedingungslose Erwählung, gezielte Sühne (auch: begrenzte Sühne, partikulare Erlösung), unwiderstehliche Gnade, das Ausharren der Heiligen. "Prevenient grace": zuvorkommende Gnade.
+- What the cross did: Christus hat die Rettung seines Volkes «erworben und gesichert»; «gerettet» alone sounds as if faith were left out. «Die Schuld ist bezahlt», never «die Vergebung ist bezahlt».
+- "Sufficient for all, efficient for the elect": «ausreichend für alle, wirksam für die Erwählten».
+- "Holds the why": «das Warum in der Hand hält», not «kennt».
+- To a person who was abused, speak directly («Wurdest du …? Dann sagt die Schrift über den Täter …»), not «darf sagen».
+- "Legal fiction": «keine blosse juristische Fiktion»; «tut nicht nur so, als ob» can say the opposite.
+- "Breathed out": «von Gott gehaucht»; «ausgehaucht» sounds like dying. "Verbal, plenary": Verbalinspiration und Vollinspiration.
+- "Wesleyan" is wider than «methodistisch»: «in der Tradition John Wesleys».
+- «Keine lehrt die Schrift so klar» can be read the wrong way round: use the passive.
+- Famous words of the Heidelberg Catechism, Luther and Augustine: give their usual German form in ‹…›.

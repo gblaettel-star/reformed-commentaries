@@ -47,7 +47,8 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | perfectionism | Perfektionismus und Selbstverurteilung |
 | grace-of-god * | Die Gnade Gottes |
 | death-to-life * | Vom Tod zum Leben |
-| theology-distinctives | Die Lehren der Gnade |
+| theology-distinctives * | Die Lehren der Gnade |
+| how-we-got-our-bible | Wie wir zu unserer Bibel kamen |
 | justification | Rechtfertigung allein aus Glauben |
 | god-the-father | Gott der Vater |
 | death-dying-heaven | Sterben, Tod und Himmel |
