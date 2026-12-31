@@ -207,3 +207,37 @@
 - Vorschlag EN: Van Til denied religiously neutral ultimate presuppositions, not the possibility of real agreement about particular facts. He emphasised the historical character of common grace and the developing antithesis.
 - Vorschlag DE: Van Til verneinte religiös neutrale letzte Voraussetzungen, nicht die Möglichkeit wirklicher Übereinstimmung über einzelne Tatsachen. Er betonte den geschichtlichen Charakter der allgemeinen Gnade und die sich entfaltende Antithese.
 - Gewicht: kleiner Hinweis
+
+## Teil 6
+
+### Teil 6, Gratitude for everything good: 1. Timotheus 4,4
+- Im Englischen steht: “For everything created by God is good, and nothing is to be rejected if it is received with thanksgiving”. This includes good people.
+- Problem: 1. Timotheus 4,1–5 richtet sich konkret gegen asketische Verbote von Ehe und Speisen. Die Übertragung auf Fähigkeiten und Güte von Menschen ist als allgemeine Schöpfungsperspektive angemessen, nicht als unmittelbare Auslegung. Kein Mensch und keine Handlung ist pauschal gutzuheissen.
+- Beleg: 1. Timotheus 4,1–5; Matthäus 7,11; Jakobus 1,17.
+- Vorschlag EN: Paul speaks here against forbidding God's good gifts of food and marriage. The wider biblical principle of gratitude also teaches us to thank God for the good he gives through our neighbours.
+- Vorschlag DE: Paulus wendet sich hier gegen das Verbot von Gottes guten Gaben, Nahrung und Ehe. Der biblische Grundsatz der Dankbarkeit lehrt uns auch, Gott für das Gute zu danken, das er uns durch unsere Mitmenschen schenkt.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Learning and working together: Lukas 16,8
+- Im Englischen steht: Jesus even said that “the sons of this world are more shrewd in dealing with their own generation than the sons of light”.
+- Problem: Der Vers findet sich im Gleichnis vom ungerechten Verwalter. Jesus lobt die kluge Voraussicht, nicht dessen Ungerechtigkeit, und fordert seine Jünger dazu auf, ihre Güter im Blick auf die Ewigkeit einzusetzen. Als Illustration dafür, dass Ungläubige in bestimmten Bereichen klüger handeln können, passt die Stelle, wenn der eigentliche Kontext erhalten bleibt.
+- Beleg: Lukas 16,1–13, besonders 8–9.
+- Vorschlag EN: In the parable of the dishonest manager, Jesus recognises the shrewd foresight of worldly people without approving their dishonesty, challenging his disciples to be wise in their use of earthly resources.
+- Vorschlag DE: Im Gleichnis vom ungerechten Verwalter anerkennt Jesus die kluge Voraussicht weltlich gesinnter Menschen, ohne ihre Unehrlichkeit gutzuheissen. Er fordert seine Jünger auf, mit irdischen Gütern weise umzugehen.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Every good gift gathered up: Offenbarung 21,24.26
+- Im Englischen steht: Whatever was truly good in human life, purified of sin, will find its place in God’s new world. ... But they will find that nothing good God ever gave was wasted.
+- Problem: Die Erneuerung der Schöpfung ist gut begründet. Die Aussage über den Fortbestand alles Guten ist stärker als Johannes' Vision. Jesaja 60 bildet den Hintergrund: Völker bringen ihre Herrlichkeit nach Zion. Offenbarung 21 schreibt Gott und dem Lamm die zentrale Herrlichkeit zu und schliesst Unreines aus. Welche konkreten Kulturgüter weiterbestehen, bleibt offen. Die Aussage ist eine hoffnungsvolle theologische Folgerung, aber kein ausdrückliches Versprechen über jedes einzelne Werk. Genau diese Präzisierung wurde in Was ist der Mensch? bereits übernommen.
+- Beleg: Jesaja 60,3–14; Römer 8,19–23; Offenbarung 21,22–27.
+- Vorschlag EN: The vision may suggest that the good of human cultural life will have a place in God's renewed creation, though John does not tell us which particular works will remain. What is certain is that the nations bring their glory to God's city and nothing unclean enters it. None of God's good purposes will have failed.
+- Vorschlag DE: Die Vision könnte darauf hinweisen, dass das Gute des menschlichen Kulturlebens in Gottes erneuerter Schöpfung seinen Platz findet, doch Johannes sagt uns nicht, welche konkreten Werke bleiben. Gewiss ist: Die Völker bringen ihre Herrlichkeit in Gottes Stadt, und nichts Unreines geht in sie ein. Keine von Gottes guten Absichten wird fehlgeschlagen sein.
+- Gewicht: wichtig
+
+### Teil 6, Every gift a signpost: allgemeine Offenbarung und Christus
+- Im Englischen steht: And every signpost points finally to Christ.
+- Problem: Das ist aus Sicht des Glaubens als kanonische Deutung eine schöne Zusammenfassung. Die Natur und Wohltaten allein offenbaren jedoch nicht den Namen Jesu, sein Kreuz oder seine Auferstehung. Das Evangelium erschliesst dem Gläubigen den Zusammenhang von Schöpfungs- und Erlösungsmittler.
+- Beleg: Römer 1,19–20; 10,14–17; Kolosser 1,15–20; Johannes 1,1–18.
+- Vorschlag EN: In the light of the gospel, we see that every good gift has its ultimate source and purpose in Christ, though the gifts alone do not reveal the saving message about him.
+- Vorschlag DE: Im Licht des Evangeliums erkennen wir, dass jede gute Gabe ihre letzte Quelle und ihr Ziel in Christus hat. Die Gaben allein offenbaren jedoch nicht die rettende Botschaft von ihm.
+- Gewicht: kleiner Hinweis
