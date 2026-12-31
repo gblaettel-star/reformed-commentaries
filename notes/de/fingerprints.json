@@ -5540,6 +5540,80 @@
    "vbv": []
   }
  },
+ "life-of-jesus": {
+  "0": {
+   "fields": {
+    "essay": "a417cc6c6706",
+    "ref": "954624537485",
+    "title": "27eed20af041"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "8c43521caeb0",
+    "ref": "22d60c4223e8",
+    "title": "8dbda82216b3"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "e5c91a821932",
+    "ref": "16daf8549c22",
+    "title": "1f25bb00a25b"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "f62fed86df45",
+    "ref": "4bf5d4f68274",
+    "title": "9770b9bf5b86"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "e7ce3d209da9",
+    "ref": "2e00a11533b5",
+    "title": "32b9d81ce1a0"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "24e6ebea3c60",
+    "ref": "b7a048ef7fb4",
+    "title": "ffe304dae704"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "d7d78fa24e4e",
+    "ref": "03b33afdbece",
+    "title": "52e2bd1d4416"
+   },
+   "vbv": []
+  },
+  "7": {
+   "fields": {
+    "essay": "5d44051194c8",
+    "ref": "ea91f30f110c",
+    "title": "df323cc2b564"
+   },
+   "vbv": []
+  },
+  "8": {
+   "fields": {
+    "essay": "c17426f67dc4",
+    "ref": "80b12e8898b7",
+    "title": "11e2125b3724"
+   },
+   "vbv": []
+  }
+ },
  "luke": {
   "0": {
    "fields": {

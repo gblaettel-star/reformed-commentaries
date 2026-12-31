@@ -434,3 +434,10 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - “Emptied himself”: quote «sich selbst zu nichts machte», then explain ‹entleerte›.
 - «Er, der … geboren wurde, …», not a bare «Der … geboren wurde».
 - The ChatGPT credit ran out in the second reading: only unit 6 had one; the rest was read again by me alone.
+
+### From «Das Leben, die Gleichnisse und die Wunder Jesu» (31 Dec 2026)
+- “He rose”: «Er ist auferstanden», never «Er stand auf» (he got up).
+- “Authority” in Jesus’ teaching: «Vollmacht»; the Elberfelder has «Gewalt», so explain it once.
+- “The true Israel”: «das wahre Israel». Do not decline words inside «…»; build the sentence so the quotation stays exact.
+- Parables: «der Sämann», «das Unkraut unter dem Weizen», «die Arbeiter im Weinberg», «die bösen Weingärtner», «der unbarmherzige Knecht», «die Talente».
+- “Sayings from the cross”: «Worte Jesu am Kreuz». “The council”: «der Hohe Rat».
