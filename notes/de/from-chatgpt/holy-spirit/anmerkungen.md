@@ -61,3 +61,29 @@
 - Vorschlag (EN): Some see a reference to baptism in John 3:5, understanding baptism either as a sign of cleansing and new birth or as a means by which the Spirit grants regeneration. We understand Jesus primarily in the light of Ezekiel 36:25–27.
 - Vorschlag (DE): Manche sehen in Johannes 3,5 einen Hinweis auf die Taufe, sei es als Zeichen der Reinigung und Wiedergeburt oder als Mittel, durch das der Geist Wiedergeburt schenke. Wir verstehen Jesu Worte vor allem im Licht von Hesekiel 36,25–27.
 - Gewicht: wichtig
+
+## Teil 3
+
+### Teil 3, Is there a second baptism?
+- Im Englischen steht: Pentecostal and charismatic teaching often describes baptism in the Spirit as a second experience after conversion, usually shown by speaking in tongues, which brings power for service.
+- Problem: Diese Darstellung trifft vor allem auf den klassischen Pfingstlerstandpunkt zu. Die charismatischen bzw. continuationistischen Positionen sind heterogener; manche teilen mit dem Kommentar das Verständnis einer einzigen Geisttaufe bei der Bekehrung und bestreiten Zungenrede als allgemeines Anfangszeichen. Die starke Begründung der pfingstlichen Sicht aus Lukas-Apostelgeschichte (Kraft zum Zeugnis) wird mit einem Halbsatz angedeutet, könnte aber deutlicher werden.
+- Beleg: Apostelgeschichte 1,8; 2,4; 8,14–17; 10,44–48; 19,1–7; 1. Korinther 12,13.29–30.
+- Vorschlag (EN): Classical Pentecostals understand Spirit baptism as an empowerment for witness distinct from conversion, normally evidenced initially by tongues, pointing especially to Luke’s account in Acts. Charismatic and other continuationist Christians differ among themselves; many understand Spirit baptism as occurring at conversion, with subsequent fillings.
+- Vorschlag (DE): Klassische Pfingstler verstehen die Geisttaufe als eine von der Bekehrung unterschiedene Ausrüstung zum Zeugnis, die sich anfangs gewöhnlich in Zungenrede zeige, und verweisen besonders auf die Apostelgeschichte. Charismatische Christen und andere, die das Fortbestehen der Gaben bejahen, sind sich nicht alle einig. Viele verstehen die Geisttaufe als Geschehen bei der Bekehrung, auf das weitere Erfüllungen folgen.
+- Gewicht: wichtig
+
+### Teil 3, Is there a second baptism?
+- Im Englischen steht: The delays in Acts (Acts 8; Acts 19) mark the gospel crossing new boundaries [...] under apostolic witness; they are not a pattern for every believer.
+- Problem: Die heilsgeschichtliche Auslegung ist gut begründbar, sollte für Apostelgeschichte 8 aber als Schlussfolgerung aus dem Erzählzusammenhang, nicht als vom Text selbst ausdrücklich erklärte Ursache der Verzögerung erscheinen. Apostelgeschichte 10 bietet eine starke Ergänzung: Geistempfang beim Hören der Botschaft, vor der Wassertaufe, ohne eine später erzählte zweite Erfahrung.
+- Beleg: Apostelgeschichte 8,12–17; 10,43–48; 11,15–17; 19,1–7.
+- Vorschlag (EN): We understand these unusual sequences in Acts as marking new stages in the gospel’s spread under apostolic witness. Acts 10:44–48, where the Spirit comes as the hearers receive the message, confirms that Luke describes no uniform sequence requiring a second baptism.
+- Vorschlag (DE): Wir verstehen diese ungewöhnlichen Abläufe in der Apostelgeschichte als Zeichen neuer Etappen in der Ausbreitung des Evangeliums unter apostolischem Zeugnis. In Apostelgeschichte 10,44–48 kommt der Geist auf die Menschen, während sie die Botschaft hören. Lukas beschreibt also keinen einheitlichen Ablauf, der eine zweite Geisttaufe erfordern würde.
+- Gewicht: wichtig
+
+### Teil 3, Is there a second baptism?
+- Im Englischen steht: David’s prayer in Psalm 51:11 reflected the Old Testament pattern, in which the Spirit’s anointing for office could be taken away, as it was from Saul.
+- Problem: Der Bezug auf Sauls Erleben und Davids Königsamt ist plausibel; Psalm 51 ist aber ein Bussgebet um Wiederherstellung der Gemeinschaft und Freude am Heil, und Davids konkrete Sorge wird nicht ausdrücklich auf den Amtsverlust beschränkt. Die Deutung sollte mit «may» bzw. «könnte» gekennzeichnet sein.
+- Beleg: 1. Samuel 16,13–14; Psalm 51,10–13; Johannes 14,16; Epheser 4,30.
+- Vorschlag (EN): David’s prayer may recall the loss of Saul’s royal anointing, but it also expresses a repentant sinner’s longing for restored fellowship with God. Christ promises his people that the Helper will remain with them forever.
+- Vorschlag (DE): Davids Gebet könnte an den Verlust von Sauls königlicher Salbung erinnern. Es drückt aber auch die Sehnsucht eines bussfertigen Sünders nach erneuerter Gemeinschaft mit Gott aus. Christus verheisst den Seinen, dass der Beistand für immer bei ihnen bleiben wird.
+- Gewicht: kleiner Hinweis
