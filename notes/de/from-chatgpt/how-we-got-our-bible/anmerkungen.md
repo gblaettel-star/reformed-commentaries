@@ -135,3 +135,50 @@
 - Vorschlag EN: The Jesus Seminar used coloured beads to rate the likelihood that sayings came from Jesus, accepting only a small proportion as authentic or probably authentic. We disagree with the assumptions and criteria by which much of the gospel testimony was set aside.
 - Vorschlag DE: Das Jesus-Seminar bewertete mit farbigen Perlen, wie wahrscheinlich einzelne Worte auf Jesus zurückgingen, und erkannte nur einen kleinen Teil als echt oder wahrscheinlich echt an. Wir widersprechen den Voraussetzungen und Kriterien, mit denen ein grosser Teil des Zeugnisses der Evangelien beiseitegestellt wurde.
 - Gewicht: kleiner Hinweis
+
+### Teil 4, The care of the scribes
+- Im Englischen steht: The Masoretes, who worked roughly from AD 500 to 1000, counted the letters of every book and knew the middle letter of the Torah. They checked letters per column and per page. A scroll with too many errors was retired from worship and reverently buried.
+- Problem: Die Masora überliefert detaillierte Hinweise zu Schreibweisen, Häufigkeiten und Textmerkmalen. Die Überlieferung über mittlere Buchstaben und Wörter ist bereits im Babylonischen Talmud, Kidduschin 30a, belegt; dort wird zugleich ausdrücklich Unsicherheit bei der Buchstabenzählung erwähnt. Die Regeln zum Schreiben von Torarollen und die Aufbewahrung nicht mehr gebrauchsfähiger heiliger Schriften in einer Genisa sind von der Arbeit mittelalterlicher Masoreten zu unterscheiden. Die Behauptung, dass alle Buchstaben jeder Seite und Spalte gezählt wurden, konnte ich nicht zuverlässig belegen.
+- Beleg: Babylonischer Talmud Kidduschin 30a, https://www.sefaria.org/Kiddushin.30a ; Menachot 29b; Emanuel Tov, Textual Criticism of the Hebrew Bible (3. Auflage, 2012).
+- Vorschlag EN: The Masoretes, active roughly between AD 500 and 1000, recorded minute details about the text and its traditional reading. Earlier Jewish sources already testify to scribes counting letters and words. Damaged or unusable sacred manuscripts were treated with reverence, often being stored in a genizah before burial.
+- Vorschlag DE: Die Masoreten, die etwa zwischen 500 und 1000 n. Chr. wirkten, hielten kleinste Einzelheiten über den Text und seine überlieferte Lesung fest. Schon frühere jüdische Quellen berichten davon, dass Schreiber Buchstaben und Wörter zählten. Beschädigte oder unbrauchbare heilige Handschriften wurden ehrfürchtig behandelt, oft vor ihrer Bestattung in einer Genisa aufbewahrt.
+- Gewicht: wichtig
+
+### Teil 4, A stone thrown into a cave
+- Im Englischen steht: ... a complete scroll of Isaiah, copied around 125 BC, a thousand years older than any Hebrew manuscript previously known. ... they found it essentially the same in substance.
+- Problem: Datierung und im Wesentlichen übereinstimmender Text sind richtig. Die Entdeckungserzählung ist in mehreren mündlichen Fassungen überliefert. Der Vergleich gilt für die zuvor bekannten mittelalterlichen Handschriften des biblischen Buches, nicht für jede zuvor bekannte hebräische Handschrift (z. B. Nash-Papyrus). Die Jesajarolle enthält zahlreiche orthografische und auch einige inhaltlich bedeutsame Lesarten; Jesaja 53,11 ist ein bekanntes Beispiel. Das schmälert nicht ihre beeindruckende Übereinstimmung. ‹Alle bei Kerzenlicht› ist ein unbelegtes erzählerisches Detail.
+- Beleg: Israel Museum, Great Isaiah Scroll, https://www.imj.org.il/sites/default/files/IMJ%20Great%20Isaiah%20Scroll%20Exhibition.pdf ; https://museum.imj.org.il/pdf/dss-english.pdf ; Tov, Textual Criticism of the Hebrew Bible.
+- Vorschlag EN: Among the discoveries was a nearly complete Isaiah scroll, dated around 125 BC, roughly a millennium older than the previously known medieval manuscripts of Isaiah. Its text is strikingly close to the later Masoretic tradition, despite numerous spelling differences and some significant variants.
+- Vorschlag DE: Zu den Funden gehörte eine nahezu vollständige Jesajarolle aus der Zeit um 125 v. Chr., rund ein Jahrtausend älter als die zuvor bekannten mittelalterlichen Jesajahandschriften. Ihr Text steht der späteren masoretischen Überlieferung erstaunlich nahe, trotz vieler Unterschiede in der Schreibweise und einiger bedeutsamer Lesarten.
+- Gewicht: wichtig
+
+### Teil 4, The best-attested book of the ancient world
+- Im Englischen steht: The New Testament survives in more than 5,800 Greek manuscripts ... yet no one doubts what Caesar or Plato wrote.
+- Problem: Die Zahl hängt von der Zählweise ab: Katalognummern, verlorene und zusammengehörige Fragmente und Lectionaria sind nicht dasselbe wie erhaltene selbständige Textzeugen. Die aktuelle Liste muss direkt bei INTF überprüft werden; eine exakte aktuelle Zahl konnte ich nicht verlässlich ermitteln. P52 wird häufig ins zweite Jahrhundert datiert; die erste Hälfte ist eine mögliche, keine gesicherte paläographische Datierung. Auch bei Caesar und Platon prüfen Philologen Varianten; ihre Überlieferung ist nicht derart unbestritten. Die grosse Zahl und das Alter der NT-Zeugen sind ein starkes Argument für Rekonstruierbarkeit, nicht für die geschichtliche Wahrheit jeder Aussage allein durch die Anzahl der Abschriften.
+- Beleg: INTF, Kurzgefasste Liste, https://ntvmr.uni-muenster.de/ ; Manchester, Dating Early Christian Papyri: Old and New Methods, https://research.manchester.ac.uk/en/publications/dating-early-christian-papyri-old-and-new-methods-introduction/ ; Brent Nongbri, The Use and Abuse of P52, Harvard Theological Review 98 (2005), 23–48.
+- Vorschlag EN: Thousands of Greek New Testament manuscripts survive, ranging from fragments to complete volumes. P52 is often dated to the second century, though a wider range is possible. No comparable classical text has the same combination of abundant witnesses and early manuscript evidence.
+- Vorschlag DE: Tausende griechische Handschriften des Neuen Testaments sind erhalten, von Fragmenten bis zu vollständigen Bänden. P52 wird häufig ins zweite Jahrhundert datiert, wobei auch ein grösserer Zeitraum möglich ist. Die Fülle und das Alter der Textzeugen bieten eine aussergewöhnlich gute Grundlage zur Rekonstruktion des Textes.
+- Gewicht: wichtig
+
+### Teil 4, The best-attested book of the ancient world: Ehrman und Textvarianten
+- Im Englischen steht: Some popular books, such as Bart Ehrman’s Misquoting Jesus (2005), present these variations as a reason for doubt. But the vast majority are trivial, and no doctrine of the Christian faith rests on a disputed reading.
+- Problem: Ehrman unterscheidet ebenfalls zwischen belanglosen und bedeutsamen Varianten und räumt ein, dass wesentliche Glaubensaussagen nicht durch die Varianten gefährdet werden (siehe Nachwort der Taschenbuchausgabe). Einige umstrittene Lesarten betreffen durchaus theologisch relevante Aussagen (Johannes 1,18; 1. Timotheus 3,16; Markus 16,9–20). Der starke, präzise Satz ist: Keine zentrale Lehre hängt ausschliesslich an einer umstrittenen Lesart.
+- Beleg: Bart Ehrman, Misquoting Jesus (2005), Nachwort/Interview der Taschenbuchausgabe; NET-Textanmerkungen zu Johannes 1,18.
+- Vorschlag EN: Most variants are minor, although some affect the meaning of particular passages and deserve careful study. No central Christian doctrine depends solely on a disputed reading.
+- Vorschlag DE: Die meisten Varianten sind geringfügig. Einige beeinflussen jedoch den Sinn einzelner Stellen und verdienen sorgfältige Prüfung. Keine zentrale christliche Lehre hängt ausschliesslich von einer umstrittenen Lesart ab.
+- Gewicht: wichtig
+
+### Teil 4, The best-attested book of the ancient world: alttestamentliche Textgeschichte
+- Im Englischen steht: It came down in two main streams, the Hebrew Masoretic Text and the Greek Septuagint ...
+- Problem: Der samaritanische Pentateuch und die Qumranrollen bezeugen eine komplexere Textgeschichte. Manche vorchristliche hebräische Handschriften entsprechen eher einer Vorlage der Septuaginta; diese ist eine Übersetzung mit eigener Überlieferung, nicht bloss eine zweite Form des hebräischen Textes.
+- Beleg: Emanuel Tov, Textual Criticism of the Hebrew Bible (2012).
+- Vorschlag EN: The Masoretic tradition and the Greek Septuagint are two major witnesses. The Samaritan Pentateuch and the Dead Sea Scrolls also bear witness to the early diversity of the Hebrew textual tradition.
+- Vorschlag DE: Der masoretische Text und die griechische Septuaginta sind zwei bedeutende Zeugen. Auch der samaritanische Pentateuch und die Schriftrollen vom Toten Meer bezeugen die frühe Vielfalt der hebräischen Textüberlieferung.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, The God who keeps his word
+- Im Englischen steht: Every discovery since has confirmed that assumption.
+- Problem: Die Entdeckungen stützen die breite Kontinuität der Schriftüberlieferung, haben aber auch echte Varianten sichtbar gemacht. ‹Jede Entdeckung› ist zu absolut und weder historisch überprüfbar noch für das Argument nötig. Psalm 12,6 beschreibt die Zuverlässigkeit von Gottes Worten im Gegensatz zur Lüge; Vers 7 ist bezüglich des Bezugs des Pronomens verschieden ausgelegt. Matthäus 5,18 und Jesaja 40,8 bezeugen die bleibende Verbindlichkeit und Verlässlichkeit, nicht eine fehlerfreie Abschreibgeschichte.
+- Vorschlag EN: Subsequent manuscript discoveries have demonstrated remarkable continuity in the transmission of Scripture while helping us identify and evaluate textual differences.
+- Vorschlag DE: Spätere Handschriftenfunde zeigen eine bemerkenswerte Kontinuität in der Überlieferung der Schrift und helfen uns zugleich, Textunterschiede zu erkennen und zu beurteilen.
+- Gewicht: wichtig
