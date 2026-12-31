@@ -140,3 +140,29 @@
 - Vorschlag EN: Original beibehalten.
 - Vorschlag DE: ‹Leiten nach Gottes Willen› oder ‹Leiten und dienen›, falls Dienerschaft zentral ist; ‹Leiten nach Gottes Herzen› bleibt ebenfalls brauchbar.
 - Gewicht: Geschmackssache
+
+## Teil 4
+
+### Teil 4, Kindness with a purpose: 2. Petrus 3,9
+- Im Englischen steht: Peter says the same about the delay of judgment. ... “The Lord ... is patient toward you, not wishing that any should perish, but that all should reach repentance.” Every day the world goes on is a day of mercy.
+- Problem: Die Verzögerung dient Gottes rettender Geduld; das ist der klare Zusammenhang. Jedoch spricht Petrus ausdrücklich von Langmut ‹gegen euch› (die geliebten Briefempfänger, V. 1.8.14.17). Eine reformierte Lesart bezieht ‹irgend welche› und ‹alle› auf die von Gott zu rettenden Menschen; andere Ausleger verstehen den Willen als allgemeines Wohlgefallen an der Umkehr aller Menschen, unterschieden von seinem wirksamen Ratschluss. Der Vers entscheidet nicht ohne weiteres die Frage der gezielten Sühne. Für den aufrichtigen Ruf an alle sind Römer 2,4 und Apostelgeschichte 17,30 direkter.
+- Beleg: 2. Petrus 1,1; 3,1–15; Hesekiel 33,11; Apostelgeschichte 17,30; 1689, 7.2; 8.5.8.
+- Vorschlag EN: Peter tells his beloved readers that the Lord's apparent delay is patience directed toward them. The precise scope of “any” and “all” is debated, but the passage clearly shows that the delay serves God's saving purposes. Other passages explicitly show that God sincerely summons all people to repent.
+- Vorschlag DE: Petrus erklärt seinen geliebten Lesern, dass die scheinbare Verzögerung des Herrn seiner Geduld ihnen gegenüber entspricht. Der genaue Bezug von ‹irgend welche› und ‹alle› wird unterschiedlich verstanden. Klar ist aber: Der Aufschub dient Gottes rettenden Absichten. Andere Stellen zeigen ausdrücklich, dass Gott alle Menschen aufrichtig zur Busse ruft.
+- Gewicht: wichtig
+
+### Teil 4, It can be resisted: Jesaja 26,10
+- Im Englischen steht: Isaiah saw it too: “If favor is shown to the wicked, he does not learn righteousness”. Kindness alone does not change a heart.
+- Problem: Der Satz über die fehlende Umkehr des Gesetzlosen passt gut. Jesaja 26,9–11 kontrastiert jedoch das Lernen von Gerechtigkeit durch Gottes Gerichte mit dem unbelehrten Gesetzlosen im Land der Geradheit. Er beantwortet nicht direkt die systematische Frage, ob Gott dem Nichterwählten ein liebendes Wohlwollen erweist. Er belegt insbesondere nicht die Heilsunfähigkeit aller Formen göttlicher Gnade.
+- Beleg: Jesaja 26,7–11; Römer 2,4–5; Hesekiel 36,26–27.
+- Vorschlag EN: Isaiah observes that the wicked may continue in wrong even when shown favour. God's kindness calls us to repentance, but apart from God's renewing work people may persist in refusing him.
+- Vorschlag DE: Jesaja beobachtet, dass der Gesetzlose selbst dann weiter Unrecht tun kann, wenn ihm Güte erwiesen wird. Gottes Güte ruft uns zur Busse, doch ohne sein erneuerndes Wirken können Menschen sich ihm weiterhin verweigern.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, It can be resisted: Offenbarung und allgemeine Gnade
+- Im Englischen steht: That is why common grace leaves people without excuse rather than without need. It shows them enough to make them responsible, but not enough to save them.
+- Problem: Römer 1 spricht direkt von allgemeiner Offenbarung und der schon bestehenden Verantwortlichkeit der Menschen. Gaben der allgemeinen Gnade bezeugen Gottes Güte, sind aber nicht mit allgemeiner Offenbarung gleichzusetzen. Auch die bedingungslose Verantwortlichkeit besteht nicht erst aufgrund des Empfangs von Wohltaten.
+- Beleg: Römer 1,18–21; 2,4–5.14–15; Apostelgeschichte 14,17.
+- Vorschlag EN: God's revelation in creation leaves people without excuse, and his good gifts bear witness to his kindness. Neither supplies the saving message of Christ crucified and risen.
+- Vorschlag DE: Gottes Offenbarung in der Schöpfung lässt die Menschen ohne Entschuldigung, und seine guten Gaben bezeugen seine Güte. Beides vermittelt aber nicht die rettende Botschaft vom gekreuzigten und auferstandenen Christus.
+- Gewicht: wichtig
