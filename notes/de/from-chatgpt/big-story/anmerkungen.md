@@ -40,3 +40,31 @@
 - Vorschlag EN: God will restore what was lost in Eden and bring his people into a fellowship with him that can never again be lost.
 - Vorschlag DE: Gott wird wiederherstellen, was in Eden verloren ging, und sein Volk in eine Gemeinschaft mit ihm führen, die nie wieder verloren gehen kann.
 - Gewicht: kleiner Hinweis
+
+### Teil 2, The call and the promise: fünfmal Segen
+- Im Englischen steht: the word “bless” appears five times in three verses.
+- Problem: Die Aussage stimmt, wenn die Wortfamilie gemeint ist: In 1. Mose 12,2–3 begegnet die Wurzel brk fünfmal (vier Verbformen und einmal das Nomen berakhah, Segen). In der deutschen Übersetzung ebenfalls vier Verbformen und ein Nomen. Nicht fünfmal genau dasselbe Verb.
+- Vorschlag EN: The Hebrew word family for blessing occurs five times in these three verses.
+- Vorschlag DE: Die hebräische Wortfamilie für Segen kommt in diesen drei Versen fünfmal vor.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Faith counted as righteousness: Bundeszeremonie
+- Im Englischen steht: normally both parties would walk between the pieces ... He took the whole obligation on himself.
+- Problem: Jeremia 34,18–20 bestätigt den Selbstverfluchungscharakter des Hindurchgehens. Die Verallgemeinerung, normalerweise seien beide Parteien hindurchgegangen, ist nicht eindeutig belegt; altorientalische Bundesriten variieren. In 1. Mose 15 geht nur die Gottesgegenwart zwischen den Stücken hindurch, was seine einseitige Garantie der Verheissung eindrücklich zeigt. Daraus folgt nicht, dass Abraham in seinem Bundesverhältnis keinerlei Verpflichtungen hatte (1. Mose 17,1.9–14).
+- Vorschlag EN: Passing between divided animals could express a solemn covenant oath, calling down the fate of the animals if the oath was broken (Jeremiah 34:18–20). Here God alone passes between the pieces, solemnly guaranteeing the fulfilment of his promise.
+- Vorschlag DE: Das Hindurchgehen zwischen zerteilten Tieren konnte einen feierlichen Bundeseid ausdrücken: Wer den Eid brach, sollte das Schicksal der Tiere erleiden (Jeremia 34,18–20). Hier geht Gott allein zwischen den Stücken hindurch und verbürgt feierlich die Erfüllung seiner Verheissung.
+- Gewicht: wichtig
+
+### Teil 2, The LORD will provide: Morija und Golgatha
+- Im Englischen steht: Two thousand years later, on a hill in the same region, God did not spare his own Son.
+- Problem: 2. Chronika 3,1 verbindet Morija mit dem Tempelberg in Jerusalem. Die Kreuzigung fand bei Jerusalem statt, doch die Evangelien bezeichnen Golgatha nicht als Hügel; die genaue Lage des Opferortes auf Morija ist nicht feststellbar. Die typologische Verbindung ist inhaltlich begründet (Römer 8,32), nicht durch eine genaue geographische Identifikation.
+- Vorschlag EN: Many centuries later, outside Jerusalem, God did not spare his own Son. The biblical account places the temple on Mount Moriah; the exact location of Abraham's altar is unknown.
+- Vorschlag DE: Viele Jahrhunderte später verschonte Gott vor den Toren Jerusalems seinen eigenen Sohn nicht. Die Bibel verortet den Tempel auf dem Berg Morija; die genaue Lage von Abrahams Altar ist unbekannt.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, The promise reaches us: Abrahams Same
+- Im Englischen steht: The promised “offspring”, he points out, is ultimately one person: Christ ... Your faith in Christ is the fulfilment of Genesis 12.
+- Problem: Das hebräische zera und griechische sperma können als Kollektivsingular viele Nachkommen bezeichnen. Paulus entfaltet die Verheissung christologisch: Sie läuft in Christus zusammen und umfasst in ihm viele (Galater 3,29). Das ist kein rein grammatischer Beweis aus der Einzahl. Die Erfüllung ist in Christus begründet; unser Glaube ist Teilhabe an ihr, nicht die Erfüllung an sich.
+- Vorschlag EN: Paul reads the promised offspring as finding its fulfilment in Christ, in whom many become Abraham's offspring. By faith you share in the fulfilment of Genesis 12.
+- Vorschlag DE: Paulus versteht die Verheissung des Nachkommens als in Christus erfüllt; in ihm werden viele zu Abrahams Nachkommen. Durch den Glauben hast du Anteil an der Erfüllung von 1. Mose 12.
+- Gewicht: wichtig
