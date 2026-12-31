@@ -3055,6 +3055,80 @@
    ]
   }
  },
+ "deconstruction": {
+  "0": {
+   "fields": {
+    "essay": "01bf25b3ae4b",
+    "ref": "954624537485",
+    "title": "01f3151fa941"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "f0764ece8c4d",
+    "ref": "22d60c4223e8",
+    "title": "2b1b85607a4c"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "127bd2a3fa06",
+    "ref": "16daf8549c22",
+    "title": "854d5605991c"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "5f836645b494",
+    "ref": "4bf5d4f68274",
+    "title": "ab598292eb17"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "e304769b303b",
+    "ref": "2e00a11533b5",
+    "title": "fbbc580339e1"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "5bbc13b6b7c5",
+    "ref": "b7a048ef7fb4",
+    "title": "240fe6c7f30c"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "fb11fc3fc068",
+    "ref": "03b33afdbece",
+    "title": "a8f510bd6899"
+   },
+   "vbv": []
+  },
+  "7": {
+   "fields": {
+    "essay": "ed219cea2093",
+    "ref": "ea91f30f110c",
+    "title": "d435c28de232"
+   },
+   "vbv": []
+  },
+  "8": {
+   "fields": {
+    "essay": "f8178d650c03",
+    "ref": "80b12e8898b7",
+    "title": "14a5406a4d4a"
+   },
+   "vbv": []
+  }
+ },
  "discipleship": {
   "0": {
    "fields": {

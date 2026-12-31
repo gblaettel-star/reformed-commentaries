@@ -32,6 +32,11 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | difficult-people | Mit schwierigen Menschen umgehen |
 | depression | Depression und Glaube |
 | doubt-faith * | Zweifel und Glaube |
+| deconstruction * | Wenn der Glaube ins Wanken gerät |
+| contemporary-false-teaching | Falsche Lehren heute |
+| faith-science | Glaube und Naturwissenschaft |
+| judgment-and-hell | Gericht und Hölle |
+| positions | Die Standpunkte auf einen Blick |
 | apologetics | Gute Gründe für den Glauben |
 | union-with-christ | Mit Christus vereint |
 | missions-nations | Mission und die Völker |

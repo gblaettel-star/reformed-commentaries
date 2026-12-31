@@ -318,3 +318,15 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - «Gott scheint uns zu schweigen» is wrong: «Gott scheint uns gegenüber zu schweigen».
 - Words of ordinary people and thoughts in examples take ‹…›, never «…».
 - When a quotation runs from speech into narrative (Matthäus 14,30–31), close the speech first and start the narrative anew.
+
+### From «Wenn der Glaube ins Wanken gerät» (31 Dec 2026)
+- A foreign word as an English title («Deconstruction»): put what it feels like in the title and the word itself in the subtitle, and explain it in the first lines.
+- "Real people with real questions": «echte», not «wirkliche». "This is my story" and "the story our culture tells": not «Geschichte» for the second; «so gesehen gilt es als …».
+- "More their own" (of faith): «sich zu eigen machen», never «mehr ihr eigener».
+- «dem einen nachgehen, das sich verirrt» lacks its noun: «dem einen Schaf».
+- "Beside, companion to" (studies): «ergänzt», «knüpft an … an», not «steht neben».
+- "Of first importance" (1. Korinther 15,3): the Elberfelder says «zuerst»; say «das Wichtigste von allem» in our own words before the quotation.
+- «sich an Gott oder gegen ihn wenden» does not work: «Fragen an Gott richten oder gegen ihn».
+- «Sorge um», not «Sorge für», when it means concern. «beim Namen kennen», not «mit Namen».
+- The text files for build.py may hold lists: a line starting with «- » becomes a list item.
+- A long opening claim («Kaum ein Wort hört man so oft …») easily says more than the English. Keep it as modest as the original.
