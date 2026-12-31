@@ -68,3 +68,31 @@
 - Vorschlag EN: Paul reads the promised offspring as finding its fulfilment in Christ, in whom many become Abraham's offspring. By faith you share in the fulfilment of Genesis 12.
 - Vorschlag DE: Paulus versteht die Verheissung des Nachkommens als in Christus erfüllt; in ihm werden viele zu Abrahams Nachkommen. Durch den Glauben hast du Anteil an der Erfüllung von 1. Mose 12.
 - Gewicht: wichtig
+
+### Teil 3, Einleitung: Chronologie und Bücher Mose
+- Im Englischen steht: Four hundred years after Abraham ... The book of Exodus tells how ... [God] brought them into the land.
+- Problem: 1. Mose 15,13 nennt vierhundert Jahre Fremdlingschaft und Bedrückung; 2. Mose 12,40 nennt 430 Jahre (Texttraditionen unterscheiden sich in der Angabe des Aufenthaltsortes), Galater 3,17 430 Jahre zwischen Verheissung und Gesetz. ‹Nach Abraham› ist unbestimmt. Das zweite Buch Mose endet an der Stiftshütte; der Einzug ins Land folgt im Buch Josua. ‹Einige Jahrhunderte› genügt.
+- Vorschlag EN: Several centuries after God's promise to Abraham, his descendants were a great people enslaved in Egypt. Exodus tells how God rescued them and came to dwell among them; the following books tell of their journey and of their entry into the promised land.
+- Vorschlag DE: Einige Jahrhunderte nach Gottes Verheissung an Abraham waren seine Nachkommen ein grosses Volk, das in Ägypten versklavt war. Das zweite Buch Mose erzählt, wie Gott sie rettete und unter ihnen wohnte; die folgenden Bücher erzählen von ihrer Reise und ihrem Einzug ins verheissene Land.
+- Gewicht: wichtig
+
+### Teil 3, Grace first, then law: beide Funktionen des Gesetzes
+- Im Englischen steht: It was not a ladder to climb to earn God’s favour, but the shape of life for those he had redeemed.
+- Problem: Die Reihenfolge bei Sinai stimmt und ist ein wichtiger Schutz vor Werkgerechtigkeit. Zugleich enthält der mosaische Bund echte Bedingungen für Israels Gehorsam und Leben im Land (2. Mose 19,5; 3. Mose 18,5; 5. Mose 28; Galater 3,12). Die Rettung aus Ägypten bedeutet nicht automatisch persönliche Rechtfertigung aller Israeliten (1. Korinther 10,1–12). Die Funktion des Gesetzes als Aufdeckung der Sünde ist bereits gut erwähnt.
+- Vorschlag EN: God gave the law to a people rescued from Egypt, not as a means to earn justification. It ordered their covenant life and attached real blessings and judgments to obedience and disobedience, while exposing their need for a better sacrifice and renewed hearts.
+- Vorschlag DE: Gott gab das Gesetz einem Volk, das er aus Ägypten gerettet hatte, nicht als Mittel, sich Rechtfertigung zu verdienen. Es ordnete ihr Leben im Bund und verband Gehorsam und Ungehorsam mit wirklichem Segen und Gericht. Zugleich deckte es auf, wie sehr sie ein besseres Opfer und erneuerte Herzen brauchten.
+- Gewicht: wichtig
+
+### Teil 3, Into the land: erfüllte Verheissung
+- Im Englischen steht: The promise to Abraham had been kept in history.
+- Problem: Josua 21,43–45 bezeugt die tatsächliche Gabe des Landes und die Ruhe vor den Feinden; einzelne Gebiete waren noch nicht eingenommen (Josua 13,1; 23,4–5). Die Verheissung an Abraham umfasst darüber hinaus den Segen für alle Völker, der sich in Christus erfüllt. Eine reale geschichtliche, aber nicht erschöpfende Erfüllung ist gemeint.
+- Vorschlag EN: A decisive stage of God's promise to Abraham had been fulfilled in history, though the promise of blessing all nations still lay ahead.
+- Vorschlag DE: Ein entscheidender Teil von Gottes Verheissung an Abraham war in der Geschichte erfüllt worden. Die Verheissung des Segens für alle Völker lag aber noch vor ihnen.
+- Gewicht: wichtig
+
+### Teil 3, Seeing ourselves in the story: Passah und Abendmahl
+- Im Englischen steht: remember that it was first a Passover meal.
+- Problem: Die Synoptiker stellen das letzte Mahl ausdrücklich in den Passahzusammenhang (Matthäus 26,17–19; Markus 14,12–16; Lukas 22,7–15), während die Chronologie in Johannes 18,28; 19,14 unterschiedlich erklärt wird. Die Auslegung als Passahmahl ist gut begründet; eine kurze Anerkennung der bekannten chronologischen Frage genügt.
+- Vorschlag EN: Remember that Jesus instituted the Supper in the setting of Passover, as the Synoptic Gospels explicitly describe it.
+- Vorschlag DE: Denk daran, dass Jesus das Abendmahl im Rahmen des Passahs einsetzte, wie die drei ersten Evangelien ausdrücklich berichten.
+- Gewicht: kleiner Hinweis
