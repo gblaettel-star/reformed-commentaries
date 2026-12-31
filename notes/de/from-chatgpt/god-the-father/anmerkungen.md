@@ -35,3 +35,37 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): No change needed; the difference is a textual variant.
 - Vorschlag (DE): Keine inhaltliche Änderung nötig. Die vorgegebene Elberfelder-Lesart bleibt stehen.
 - Gewicht: kleiner Hinweis
+
+## Teil 2
+
+### Teil 2, Der Vater, der seinem Sohn das Gehen beibrachte
+- Im Englischen steht: Picture a father on his knees on the kitchen floor, holding a wobbling child by both arms as the little feet take their first steps. That is how the holy God describes himself.
+- Problem: Ein schönes Bild. Hosea 11,3 enthält aber eine seltene Verbform, die entweder als Gehenlehren oder Führen gedeutet wird. Vers 4 wechselt möglicherweise zum Bild eines fürsorglichen Tierhalters, der ein Joch anhebt und Futter gibt. Die konkreten Einzelheiten (beide Arme, kniender Vater) sind eine Illustration, nicht direkt Gottes eigene Beschreibung.
+- Beleg: Hosea 11,1–4; Übersetzungsanmerkungen der NET zu Hosea 11,3–4 (https://classic.net.bible.org/passage.php?mode=print&passage=Hos+11%3A3%2C4).
+- Vorschlag (EN): Picture a father tenderly helping a small child to walk. That gives us a sense of the tender care described in Hosea’s images of leading, healing and feeding.
+- Vorschlag (DE): Stell dir einen Vater vor, der seinem kleinen Kind liebevoll beim Gehen hilft. Das vermittelt uns etwas von der zärtlichen Fürsorge, die Hosea mit den Bildern des Führens, Heilens und Speisens beschreibt.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Der Ruf der Propheten
+- Im Englischen steht: The LORD of hosts <em>longed</em> to be called Father by his people.
+- Problem: Die ESV liest Jeremia 3,19 als enttäuschte Erwartung; die bereitgestellte Elberfelder gibt die Worte als Zusage wieder. In Vers 20 folgt der Vorwurf der Untreue. Die väterliche Zuwendung und der Ruf zur Umkehr sind im Kontext klar, aber die Beschreibung einer inneren, unerfüllten Sehnsucht Gottes sollte nicht aus einer einzigen Übersetzungsmöglichkeit abgeleitet werden.
+- Beleg: Jeremia 3,12–22; 31,20; Elberfelder 1905 und ESV zu Jeremia 3,19.
+- Vorschlag (EN): The LORD of hosts himself calls his people to such a relationship that they may call him Father; their unfaithfulness makes the invitation all the more striking.
+- Vorschlag (DE): Der Herr der Heerscharen ruft sein Volk selbst in eine solche Beziehung zu ihm, dass es ihn Vater nennen darf. Angesichts ihrer Untreue ist diese Einladung umso erstaunlicher.
+- Gewicht: wichtig
+
+### Teil 2, Warum der Name so selten ist und wie Jesus ihn erschloss
+- Im Englischen steht: This commentary reads the angel of the LORD as the Son appearing before his incarnation, because this angel speaks as God himself.
+- Problem: Die christologische Deutung ist in der reformierten Tradition verbreitet und gut möglich. Die blosse Rede im Namen Gottes beweist jedoch noch nicht die Identität mit der zweiten Person: Auch ein bevollmächtigter Bote kann im Namen seines Senders in der ersten Person sprechen. In Jesaja 63,9–14 steht ausserdem besonders das Wirken des Geistes im Vordergrund. Die Unterscheidung zwischen einer plausiblen christologischen Deutung und dem eindeutigen Aussagegehalt des Textes ist wichtig.
+- Beleg: 2. Mose 3,2–6; 23,20–23; Jesaja 63,9–14; NET Bible zu Jesaja 63,9 (https://classic.net.bible.org/bible.php?book=Isa&chapter=63&mode=print).
+- Vorschlag (EN): We understand these appearances of the angel of the LORD as possibly appearances of the Son before his incarnation. The passages reveal God’s saving presence with Israel, although they do not explicitly identify the messenger as the Son.
+- Vorschlag (DE): Wir verstehen diese Erscheinungen des Engels des Herrn als mögliche Erscheinungen des Sohnes vor seiner Menschwerdung. Die Stellen offenbaren Gottes rettende Gegenwart bei Israel, auch wenn sie den Boten nicht ausdrücklich mit dem Sohn gleichsetzen.
+- Gewicht: wichtig
+
+### Teil 2, Warum der Name so selten ist und wie Jesus ihn erschloss
+- Im Englischen steht: “Did you not know that I must be in my Father’s house?” (Luke 2:49).
+- Problem: Die Elberfelder übersetzt die griechische Wendung weiter: in dem sein, was meines Vaters ist. Vaterhaus ist eine verbreitete und kontextuell naheliegende Übersetzung (Jesus ist im Tempel); auch die Aufgaben des Vaters sind als Bedeutung vorgeschlagen worden. Der Punkt der Studie, Jesu besondere Beziehung zum Vater, bleibt in beiden Fällen gleich. Die Übersetzung hält den vorgegebenen Wortlaut fest.
+- Beleg: Lukas 2,46–49; NET Bible zu Lukas 2,49 (https://www.biblegateway.com/passage/?search=Luke+2%3A49&version=NET).
+- Vorschlag (EN): No change needed; the verse points to Jesus’ filial relationship under either translation.
+- Vorschlag (DE): Keine Änderung nötig; der Vers weist bei beiden Übersetzungen auf Jesu Beziehung als Sohn hin.
+- Gewicht: kleiner Hinweis
