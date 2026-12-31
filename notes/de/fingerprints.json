@@ -3094,6 +3094,64 @@
    "vbv": []
   }
  },
+ "christ-old-testament": {
+  "0": {
+   "fields": {
+    "essay": "35c568456919",
+    "ref": "954624537485",
+    "title": "0d7bab37d0e4"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "029e41b7da67",
+    "ref": "22d60c4223e8",
+    "title": "fc2502fb8f4c"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "1aaace3dc649",
+    "ref": "16daf8549c22",
+    "title": "ef607e718d86"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "4d7acadfa805",
+    "ref": "4bf5d4f68274",
+    "title": "55673109226d"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "942caf68219f",
+    "ref": "2e00a11533b5",
+    "title": "0be1c1620e05"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "bb9f3af16849",
+    "ref": "b7a048ef7fb4",
+    "title": "fa39576850d2"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "a79a40672754",
+    "ref": "03b33afdbece",
+    "title": "2524e7ec10c7"
+   },
+   "vbv": []
+  }
+ },
  "christian-liberty": {
   "0": {
    "fields": {
@@ -5078,6 +5136,72 @@
     "essay": "706f3840e8be",
     "ref": "03b33afdbece",
     "title": "b1f81967014f"
+   },
+   "vbv": []
+  }
+ },
+ "how-we-got-our-bible": {
+  "0": {
+   "fields": {
+    "essay": "902a80efb12e",
+    "ref": "954624537485",
+    "title": "0243a93ec733"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "89ab5b7c1ad1",
+    "ref": "22d60c4223e8",
+    "title": "f5d2317b3d80"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "a7582c430bc2",
+    "ref": "16daf8549c22",
+    "title": "fdcd8c92abf7"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "24531f7fcf1f",
+    "ref": "4bf5d4f68274",
+    "title": "bedd7c854f90"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "f7667ef81b70",
+    "ref": "2e00a11533b5",
+    "title": "1f93601833c7"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "c746546fdb86",
+    "ref": "b7a048ef7fb4",
+    "title": "a47de4d0165f"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "d325ae55f6da",
+    "ref": "03b33afdbece",
+    "title": "973f100430b6"
+   },
+   "vbv": []
+  },
+  "7": {
+   "fields": {
+    "essay": "a6f926734beb",
+    "ref": "ea91f30f110c",
+    "title": "ec2803591df0"
    },
    "vbv": []
   }

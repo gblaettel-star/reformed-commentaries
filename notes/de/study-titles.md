@@ -48,10 +48,10 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | grace-of-god * | Die Gnade Gottes |
 | death-to-life * | Vom Tod zum Leben |
 | theology-distinctives * | Die Lehren der Gnade |
-| how-we-got-our-bible | Wie wir zu unserer Bibel kamen |
+| how-we-got-our-bible * | Wie wir zu unserer Bibel kamen |
 | justification * | Rechtfertigung allein aus Glauben |
 | sin * | Die Wahrheit über die Sünde |
-| christ-old-testament | Christus im Alten Testament |
+| christ-old-testament * | Christus im Alten Testament |
 | new-perspective * | Die Neue Paulusperspektive |
 | god-the-father * | Gott der Vater |
 | god-needs-nothing * | Der Gott, der nichts braucht |
