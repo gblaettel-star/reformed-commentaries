@@ -215,3 +215,51 @@
 - Vorschlag EN: God spoke to Moses with remarkable directness, like a friend, although Moses could not see God's face (Exodus 33:20).
 - Vorschlag DE: Gott redete mit Mose in bemerkenswerter Unmittelbarkeit, wie mit einem Freund, obwohl Mose Gottes Angesicht nicht sehen konnte (2. Mose 33,20).
 - Gewicht: wichtig
+
+### Teil 6, The image of the invisible God
+- Im Englischen steht: “No one has ever seen God; the only God, who is at the Father’s side, he has made him known” (John 1:18).
+- Problem: Die ESV folgt einer Lesart mit monogenēs theos, die Elberfelder 1905 dem Text mit monogenēs huios (eingeborener Sohn). Beide bezeugen im Zusammenhang die einzigartige Offenbarung des Vaters durch den Sohn. Das deutsche Zitat wurde entsprechend der bereitgestellten Elberfelder wiedergegeben; kein stiller Wechsel zur ESV.
+- Beleg: Johannes 1,1.14.18; Textvariante in Vers 18.
+- Vorschlag EN: John's testimony is that the unique Son, himself divine and at the Father's side, makes the Father known (John 1:1,18).
+- Vorschlag DE: Johannes bezeugt, dass der einzigartige Sohn, der selbst Gott und beim Vater ist, den Vater bekannt macht (Johannes 1,1.18).
+- Gewicht: kleiner Hinweis
+
+### Teil 6, The image of the invisible God
+- Im Englischen steht: God is not different from Jesus, hidden behind him.
+- Problem: Die Aussage über das gemeinsame göttliche Wesen und die vollkommene Offenbarung ist richtig; hinsichtlich der Personen sind Vater und Sohn verschieden. Johannes 14,9–11 erklärt die Offenbarung durch ihre wechselseitige Innewohnung, nicht die Identität der Personen.
+- Beleg: Johannes 1,1.18; 14,9–11; Bekenntnis von 1689, 2.3.
+- Vorschlag EN: The Father is not a different kind of God hidden behind Jesus: the Son shares his divine nature and reveals him perfectly, while remaining distinct in person.
+- Vorschlag DE: Hinter Jesus verbirgt sich nicht ein andersartiger Gott. Der Sohn teilt das göttliche Wesen des Vaters und offenbart ihn vollkommen, bleibt aber als Person von ihm unterschieden.
+- Gewicht: wichtig
+
+### Teil 6, The image of the invisible God
+- Im Englischen steht: Many Christians believe that because Christ took a real body he may rightly be depicted; but any picture of him is invented, and the Christ we need is the one Scripture shows us.
+- Problem: Die reformierte Position ist klar und bleibt bestehen. Die stärkere Gegenposition unterscheidet zwischen der Darstellung der angenommenen menschlichen Natur und einem Bild der unsichtbaren Gottheit sowie zwischen Verehrung und Anbetung. Der Hinweis, das Aussehen sei unbekannt, trägt allein nicht die Ablehnung als Gebetshilfe. Die Frage von Bildern im Unterricht sollte offen bleiben, wie der Auftrag vorgibt.
+- Beleg: Johannes 1,14.18; 2. Mose 20,4–6; 5. Mose 4,15–19; Bekenntnis von 1689, 22.1.
+- Vorschlag EN: Some Christians argue that Christ's incarnation permits depicting his humanity, distinguishing veneration from worship. We remain convinced that neither images of God nor images of Christ should be employed as worship or prayer aids; Christ is revealed to us through Scripture. This does not address images used solely in teaching.
+- Vorschlag DE: Manche Christen argumentieren, Christi Menschwerdung erlaube eine Darstellung seiner Menschheit, und unterscheiden Verehrung von Anbetung. Wir sind weiterhin überzeugt, dass weder Gottes- noch Christusbilder in der Anbetung oder als Gebetshilfe dienen sollen. Christus wird uns durch die Schrift offenbart. Bilder, die allein dem Unterricht dienen, sind hier nicht Gegenstand der Aussage.
+- Gewicht: wichtig
+
+### Teil 6, The “I am” sayings
+- Im Englischen steht: Each one echoes God’s own name, “I AM”, and each one takes a picture once used of the LORD and says: it is me.
+- Problem: Nicht jedes prädikative egō eimi hat dieselbe unmittelbare Beziehung zu 2. Mose 3,14 wie die absoluten Ich-bin-Worte (Johannes 8,58). Einige Bilder beziehen sich im Alten Testament auf Gottes Volk oder seine Gaben (Weinstock: Israel; Brot: Manna) und nicht direkt auf Gott selbst. Christi Selbstoffenbarung bleibt dennoch der gemeinsame Mittelpunkt.
+- Beleg: 2. Mose 3,14; Psalm 80,8–16; Jesaja 5,1–7; Johannes 6,32–35; 8,58; 15,1.
+- Vorschlag EN: Together these sayings reveal Jesus' divine identity and saving work. Some develop Old Testament pictures of the Lord himself, others fulfill the pictures of Israel or God's provision.
+- Vorschlag DE: Zusammengenommen offenbaren diese Worte Jesu göttliche Identität und sein rettendes Wirken. Manche entfalten alttestamentliche Bilder des Herrn selbst, andere erfüllen Bilder Israels oder von Gottes Fürsorge.
+- Gewicht: wichtig
+
+### Teil 6, Matching the picture to the need
+- Im Englischen steht: When you are suffering under God’s hand, the Vinedresser who prunes for fruit.
+- Problem: Dieses Bild kann trösten, aber aus einem bestimmten Leiden lässt sich nicht sicher auf konkretes Beschneiden schliessen. Zudem spricht Johannes 15 von Frucht und Bleiben in Christus, nicht unmittelbar von sämtlichen Leiden.
+- Beleg: Johannes 15,1–8; Hiob 1–2; 1. Petrus 1,6–7.
+- Vorschlag EN: When you suffer, remember the Vinedresser's care for fruitful branches, without claiming to know why each particular suffering has come.
+- Vorschlag DE: Wenn du leidest, erinnere dich an die Fürsorge des Weingärtners für die fruchttragenden Reben, ohne zu meinen, den Grund jedes einzelnen Leidens zu kennen.
+- Gewicht: wichtig
+
+### Teil 6, An example
+- Im Englischen steht: A student far from home went through a dark winter of anxiety. Her doctor helped her, and she took the medicine she was prescribed.
+- Problem: Der medizinische Rat und die verordnete Behandlung sind vollständig erhalten. Der Auftrag nennt als zusätzliche seelsorgerliche Begleitung Pastor oder biblischen Seelsorger. Bei dringenden oder schweren Symptomen soll jedoch medizinische Hilfe nicht durch vorgängige Beratung verzögert werden. Die Erzählung ist nicht als historisch belegter Einzelfall identifiziert.
+- Beleg: AUFTRAG, Theologische Rückmeldung; Jakobus 5,14; 1. Timotheus 5,23.
+- Vorschlag EN: A student struggling with anxiety sought help from a pastor or biblical counselor and received medical care, taking the medication her doctor prescribed.
+- Vorschlag DE: Eine Studentin, die unter Ängsten litt, suchte Hilfe bei einem Pastor oder biblischen Seelsorger und erhielt ärztliche Unterstützung. Sie nahm die Medikamente ein, die ihr Arzt ihr verschrieben hatte.
+- Gewicht: kleiner Hinweis
