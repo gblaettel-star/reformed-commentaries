@@ -111,3 +111,37 @@
 - Vorschlag (EN): Those who refuse to acknowledge their sin see no need of the Saviour; yet God leads people to repentance with differing degrees of felt sorrow.
 - Vorschlag (DE): Wer sich weigert, seine Sünde anzuerkennen, sieht nicht, weshalb er einen Retter braucht. Doch Gott führt Menschen zur Busse, deren empfundene Trauer sehr unterschiedlich stark sein kann.
 - Gewicht: kleiner Hinweis
+
+## Teil 4
+
+### Teil 4, The Holy One came
+- Im Englischen steht: He was separated from sinners in character, not in compassion.
+- Problem: Die Erklärung der sündlosen irdischen Nähe Jesu zu Sündern ist gut. Hebräer 7,26 verbindet aber «abgesondert von den Sündern» unmittelbar mit seinem Erhöhtsein über die Himmel. Die Absonderung kann auch auf seine jetzige Stellung als erhöhter Hoherpriester weisen. Das verstärkt, statt schwächt, die Aussage über sein Erbarmen.
+- Beleg: Hebräer 4,14–16; 7,25–28.
+- Vorschlag (EN): He was distinct from sinners in his sinless character and now stands exalted above the heavens; yet his compassion for sinners has never been absent.
+- Vorschlag (DE): In seiner Sündlosigkeit war er von den Sündern unterschieden, und nun ist er höher als die Himmel erhoben. Doch sein Erbarmen mit Sündern fehlt ihm nie.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, The great exchange
+- Im Englischen steht: Christ knew no sin, yet God treated him as the sin-bearer and poured out on him the judgment our sins deserved. His righteousness is counted as ours; our sin was counted as his.
+- Problem: Die Darstellung des stellvertretenden Strafleidens ist sachlich im Einklang mit dem reformierten Verständnis. Eine ausdrückliche Klarstellung wäre wertvoll: Christus wurde nicht moralisch zum Sünder, und der Vater hörte nicht auf, den geliebten Sohn zu lieben. Zugerechnet wurde unsere Schuld in dem Sinn, dass er als Stellvertreter für deren Strafe einstand; nicht die sündige Gesinnung oder persönliche Täterschaft. So bleibt das Gericht über unsere Sünde vom innertrinitarischen Verhältnis unterschieden.
+- Beleg: 2. Korinther 5,21; Jesaja 53,4–6.10–12; Galater 3,13; Johannes 10,17–18; Hebräer 9,14; 1689, 8.4–5 und 11.1.
+- Vorschlag (EN): The sinless Son willingly bore the guilt and penal consequences of our sin as our substitute without becoming morally sinful or ceasing to be the Father’s beloved Son. In union with him, believers are counted righteous on the ground of his perfect obedience and satisfaction.
+- Vorschlag (DE): Der sündlose Sohn trug als unser Stellvertreter freiwillig die Schuldlast und Strafe unserer Sünde, ohne selbst sündig zu werden oder aufzuhören, der geliebte Sohn des Vaters zu sein. In der Vereinigung mit Christus werden die Glaubenden aufgrund seines vollkommenen Gehorsams und seiner Sühne gerechtgesprochen.
+- Gewicht: wichtig
+
+### Teil 4, The great exchange
+- Im Englischen steht: A propitiation is a sacrifice that turns away wrath.
+- Problem: Die ESV gibt hilastērion als propitiation wieder, die Elberfelder 1905 als «Gnadenstuhl», in der Septuaginta die Bezeichnung der Deckplatte der Bundeslade. Im paulinischen Kontext sind Sühne, das Wegnehmen von Schuld und die Abwendung gerechten Zorns theologisch miteinander verbunden. Die genaue lexikalische Bedeutung (Sühnemittel, Sühneort/Gnadenstuhl) wird diskutiert. Die deutsche Fassung erklärt darum den Gnadenstuhl zusätzlich im Satzfluss, ohne das stellvertretende Strafleiden abzuschwächen.
+- Beleg: Römer 1,18; 3,21–26; 5,9; 3. Mose 16,14–16; Hebräer 9,5; NET Bible zu Römer 3,25, https://classic.net.bible.org/bible.php/o/w/bible.php?book=Rom&chapter=3.
+- Vorschlag (EN): Paul presents Christ as the atoning sacrifice, evoking the mercy seat where blood was offered on the Day of Atonement. Through his blood God deals with sin and averts the righteous wrath that sin deserves.
+- Vorschlag (DE): Paulus stellt Christus als das Sühnopfer dar und erinnert damit an den Gnadenstuhl, wo am Versöhnungstag Blut dargebracht wurde. Durch Christi Blut beseitigt Gott unsere Schuld und wendet den gerechten Zorn ab, den die Sünde verdient.
+- Gewicht: wichtig
+
+### Teil 4, The torn curtain
+- Im Englischen steht: The barrier that had stood for centuries was opened, from God’s side. […] His torn body is the torn curtain.
+- Problem: Matthäus spricht vom Vorhang des Tempels, nennt aber nicht ausdrücklich, welchen der Vorhänge; die Deutung auf den inneren Vorhang ist verbreitet, nicht sicher. Dass das Zerreissen von oben her Gottes Handeln veranschaulicht, ist plausibel. Hebräer 10,20 verbindet den Zugang durch den Vorhang mit Christi Fleisch, erwähnt jedoch nicht ausdrücklich das Ereignis aus Matthäus. Zudem kann die Rede vom «zerrissenen Leib» den Eindruck eines buchstäblich auseinandergerissenen Körpers erwecken (Johannes 19,36 betont im Gegenteil die Unversehrtheit seiner Knochen). Die theologischen Verbindungen sind überzeugend, wenn als Deutung und nicht als Gleichsetzung zweier erzählter Zeichen formuliert.
+- Beleg: Matthäus 27,50–54; Hebräer 9,3.8; 10,19–22; Johannes 19,36; Daniel M. Gurtner, The Veil of the Temple in History and Legend, JETS 49 (2006), 97–114, https://etsjets.org/wp-content/uploads/2010/06/files_JETS-PDFs_49_49-1_JETS_49-1_97-114_Gurtner.pdf.
+- Vorschlag (EN): The tearing of the temple curtain is a striking sign that God has acted. In light of Hebrews 10:19–22, we see in it a picture of the new access to God opened through Christ’s sacrificed body and blood.
+- Vorschlag (DE): Das Zerreissen des Tempelvorhangs ist ein eindrückliches Zeichen dafür, dass Gott gehandelt hat. Im Licht von Hebräer 10,19–22 erkennen wir darin ein Bild des neuen Zugangs zu Gott, den Christus durch seinen geopferten Leib und sein Blut eröffnet hat.
+- Gewicht: wichtig
