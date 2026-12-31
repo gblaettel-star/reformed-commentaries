@@ -127,3 +127,35 @@
 - Vorschlag EN: Abraham's obedience showed that he feared God even when surrendering his beloved son. Hebrews tells us that he trusted God's power even to raise the dead.
 - Vorschlag DE: Abrahams Gehorsam zeigte, dass er Gott selbst dann fürchtete, als er bereit war, seinen geliebten Sohn hinzugeben. Der Hebräerbrief sagt, dass er sogar auf Gottes Macht vertraute, Tote aufzuerwecken.
 - Gewicht: wichtig
+
+### Teil 4, A snare
+- Im Englischen steht: Paul felt its pull and refused it…
+- Problem: Galater 1,10 enthält eine rhetorische Abgrenzung vom Vorwurf, Paulus suche menschliche Zustimmung und passe sein Evangelium entsprechend an. Der Text beschreibt nicht ausdrücklich einen inneren Kampf des Paulus mit Menschenfurcht.
+- Beleg: Galater 1,6–12.
+- Vorschlag EN: Paul explicitly refuses to make human approval the governing principle of his ministry.
+- Vorschlag DE: Paulus lehnt es ausdrücklich ab, menschliche Anerkennung zum bestimmenden Grundsatz seines Dienstes zu machen.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Fear the right one
+- Im Englischen steht: He was not threatening them; he was protecting them.
+- Problem: Jesus warnt tatsächlich mit dem ernsten Hinweis auf Gottes Macht, in die Hölle zu werfen. Die Warnung dient dem Schutz seiner Freunde vor Menschenfurcht, aber sollte nicht als keine Warnung oder Drohung abgeschwächt werden.
+- Beleg: Lukas 12,4–7; Matthäus 10,28–33.
+- Vorschlag EN: His solemn warning was meant to protect his friends from fearing human threats above God; he immediately reminded them of their Father's care.
+- Vorschlag DE: Seine ernste Warnung sollte seine Freunde davor bewahren, menschliche Drohungen mehr zu fürchten als Gott. Unmittelbar danach erinnerte er sie an die Fürsorge Gottes.
+- Gewicht: wichtig
+
+### Teil 4, What we fear, we serve
+- Im Englischen steht: Fear is a form of worship. Whatever we fear most, we will obey.
+- Problem: Als Hinweis auf beherrschende Menschenfurcht verständlich, aber nicht jede Angst ist eine Form der Anbetung. Eine unwillkürliche Angstreaktion, z.B. bei Gewalt oder Trauma, bedeutet keine Vergötterung des Täters. Entscheidend ist, wessen Zustimmung und Autorität das Handeln letztlich bestimmen.
+- Beleg: Sprüche 29,25; Psalm 56,3–4; Galater 1,10.
+- Vorschlag EN: The fear that governs our allegiance can become a form of idolatry. Feeling fear, however, is not itself worship; God calls us to obey him even when we are afraid.
+- Vorschlag DE: Die Furcht, die unsere Loyalität bestimmt, kann zur Form des Götzendienstes werden. Das Empfinden von Angst ist aber nicht selbst Anbetung; Gott ruft uns zum Gehorsam auf, auch wenn wir Angst haben.
+- Gewicht: wichtig
+
+### Teil 4, What we fear, we serve
+- Im Englischen steht: People-pleasers cannot really love, because they are always protecting themselves.
+- Problem: Zu absolut und seelsorgerlich problematisch. Paulus kennt eine legitime Form des Gefallens zugunsten des anderen (Römer 15,2; 1. Korinther 10,33). Menschenfurcht kann Liebe beeinträchtigen, schliesst sie aber nicht notwendigerweise aus.
+- Beleg: Römer 15,1–3; 1. Korinther 10,33; Galater 1,10.
+- Vorschlag EN: When our need for approval governs us, it hinders genuine love; seeking another's good, however, is itself a biblical duty.
+- Vorschlag DE: Wenn unser Bedürfnis nach Anerkennung uns beherrscht, hindert es uns an wahrer Liebe. Das Wohl des anderen zu suchen ist hingegen selbst eine biblische Aufgabe.
+- Gewicht: wichtig
