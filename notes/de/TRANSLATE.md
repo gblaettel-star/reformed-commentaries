@@ -453,3 +453,11 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - Don’t chop or chat: «zeichnet das Leben Jesu nach», not «geht … durch»; «im Zusammenhang betrachtet», not «der Reihe nach gesehen».
 - The Bible mentions a manger, not a stable (our note on Luke 2 says so). The ascension came forty days after Easter, not at the end of the last week.
 - Say «erinnert an» where the text itself does not draw the link (Cana and the messianic feast).
+
+### From ChatGPT’s own version of «Die Gleichnisse» (31 Dec 2026): tell it, don’t list it
+This is the model for all studies from here on. ChatGPT’s version read better than mine, for these reasons:
+- **Flow.** Mine was a row of short main clauses. Vary the length, and join what belongs together («doch», «denn», «und doch», «so … auch», «kaum …, da»).
+- **Tell a Bible story as a story**, with one or two concrete details from the text (the woman lights a lamp, the elder son hears music), instead of naming it and giving its lesson.
+- **Let the point arrive at the end** («Und ausgerechnet der Sohn, der das Vaterhaus nie verlassen hat, steht am Ende draussen»), and turn it to the reader with a real question.
+- Details must be in the Bible text: the merchant searches, but “long” is not said; parables do not only explain (Mark 4:11–12).
+- Where the German gains a thought, give it to the English too, so that both stay the same study.
