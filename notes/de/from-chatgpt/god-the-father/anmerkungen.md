@@ -239,3 +239,45 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): A good biblical counsellor will open God’s Word with you. Where trauma or other health concerns are involved, they will also encourage timely assessment and appropriate treatment by qualified health professionals.
 - Vorschlag (DE): Ein guter biblischer Seelsorger wird mit dir Gottes Wort aufschlagen. Wenn Traumafolgen oder andere gesundheitliche Beschwerden hinzukommen, wird er dich auch zu einer zeitnahen fachlichen Abklärung und angemessenen Behandlung ermutigen.
 - Gewicht: wichtig
+
+## Teil 8
+
+### Teil 8, Why Jesus told it
+- Im Englischen steht: So Jesus told three stories of lost things, a sheep, a coin and a son, each ending in joy in heaven over “one sinner who repents” (Luke 15:7).
+- Problem: Die ersten zwei Gleichnisse erklären ausdrücklich die Freude im Himmel; das dritte mündet in die Einladung des Vaters an den älteren Sohn, sich wegen der Heimkehr zu freuen, und endet offen. Gerade diese unterschiedliche Pointe macht die Anwendung auf die Pharisäer so stark.
+- Beleg: Lukas 15,7.10.28–32.
+- Vorschlag (EN): Jesus told three stories, of a lost sheep, a lost coin and two sons. The first two speak explicitly of heaven’s joy over repentance; the third invites the grumbling listeners to share that joy.
+- Vorschlag (DE): Jesus erzählte drei Geschichten: von einem verlorenen Schaf, einer verlorenen Münze und zwei Söhnen. Die ersten beiden sprechen ausdrücklich von der Freude im Himmel über die Busse. Die dritte lädt die murrenden Zuhörer ein, diese Freude zu teilen.
+- Gewicht: kleiner Hinweis
+
+### Teil 8, The running father
+- Im Englischen steht: He had been watching the road. […] This father took the shame of the moment on himself, and reached his son before the village could.
+- Problem: Der Text sagt, dass der Vater den Sohn von weitem sah und bewegt war. Fortwährendes Wachen, ein Spalier feindseliger Dorfbewohner und das ihnen Zuvorkommen sind nachvollziehbare Rekonstruktionen, aber keine erzählten Tatsachen. Bailey (The Cross and the Prodigal, 2. Aufl., 2005, S. 66–67) vertritt diese Deutung; die direkte Übertragung neuerer nahöstlicher Sitten in die Zeit Jesu bleibt diskutierbar.
+- Beleg: Lukas 15,20; Kenneth Bailey, a.a.O.; zur kritischen Diskussion https://scholar.ufs.ac.za/server/api/core/bitstreams/430c1ce1-153f-44f7-8750-1c9bbbbc1f6d/content (Abschnitt über Lukas 15).
+- Vorschlag (EN): Seeing his son while he was still far off, he ran to meet him. Kenneth Bailey suggests that such a public act could have cost a respected elder his dignity and may have shielded the son from the village’s contempt. Luke explicitly tells us the reason: compassion.
+- Vorschlag (DE): Als der Vater seinen Sohn schon von weitem sah, lief er ihm entgegen. Kenneth Bailey vermutet, dass ein solches öffentliches Verhalten einen angesehenen älteren Mann seine Würde kosten und den Sohn vor der Verachtung des Dorfes schützen konnte. Lukas nennt ausdrücklich den Grund: Erbarmen.
+- Gewicht: wichtig
+
+### Teil 8, The running father
+- Im Englischen steht: The best robe for honour, a ring that likely signified authority in the household, shoes on feet that had walked home bare, probably because servants commonly went barefoot and sons did not.
+- Problem: Die Deutung von Kleid, Ring und Sandalen als Wiederherstellung der Sohnesstellung ist überzeugend. Der Text sagt aber weder, dass der Sohn barfuss heimkam, noch, dass Knechte gewöhnlich barfuss gingen und Söhne nicht. Die soziale Unterscheidung war nicht ausnahmslos; die genauen Bedeutungen des Ringes und der Sandalen bleiben Auslegung. Keinen zeitgenössischen Beleg für die pauschale Kleidungsregel bestätigt.
+- Beleg: Lukas 15,22–24; 1. Mose 41,42 (Ring und Kleid als Zeichen verliehener Autorität, in anderem Kontext).
+- Vorschlag (EN): The best robe, ring and sandals together mark the father’s lavish welcome and the restoration of his son’s standing.
+- Vorschlag (DE): Das beste Gewand, der Ring und die Sandalen zeigen gemeinsam, wie grosszügig der Vater den Sohn empfängt und ihm seine Stellung als Sohn wieder zugesteht.
+- Gewicht: wichtig
+
+### Teil 8, The true Elder Brother
+- Im Englischen steht: The eternal Son left his Father’s side and came to our far country. He was treated as the lost son: stripped, shamed, cast out, crying “My God, my God”.
+- Problem: Die motivische Weiterführung Kellers ist pastoral wertvoll, ist aber eine christologische Anwendung über das eigentliche Gleichnis hinaus. Lukas’ verlorener Sohn wird bei der Heimkehr gerade nicht entblösst, beschämt oder ausgestossen. Jesus wurde für unsere Sünden behandelt, wie wir es verdient hätten. Zudem verliess der ewige Sohn nicht die göttliche Gemeinschaft mit dem Vater.
+- Beleg: Lukas 15,20–24; Johannes 1,14.18; 16,32; Galater 3,13; 2. Korinther 5,21.
+- Vorschlag (EN): Jesus, our true elder brother, came from the Father into our fallen world without ceasing to share the divine fellowship of the Trinity. He bore the shame and judgment that our sins deserved so that we might be welcomed home.
+- Vorschlag (DE): Jesus, unser wahrer älterer Bruder, kam vom Vater in unsere gefallene Welt, ohne je die göttliche Gemeinschaft der Dreieinigkeit zu verlassen. Er trug die Schande und das Gericht, die unsere Sünden verdient hatten, damit wir zu Hause willkommen sind.
+- Gewicht: wichtig
+
+### Teil 8, The Father’s house
+- Im Englischen steht: A voice from the throne says, “Behold, the dwelling place of God is with man” (Revelation 21:3).
+- Problem: Die gelieferte Elberfelder 1905 hat «aus dem Himmel» statt «vom Thron», eine textkritische Variante. In der deutschen Fassung sollte die Einleitung zur verwendeten Bibelausgabe passen.
+- Beleg: Gelieferter Bibeltext Offenbarung 21,3.
+- Vorschlag (EN): A loud voice announces that God will dwell with his people (Revelation 21:3).
+- Vorschlag (DE): Eine laute Stimme verkündet, dass Gott bei seinem Volk wohnen wird (Offenbarung 21,3).
+- Gewicht: kleiner Hinweis
