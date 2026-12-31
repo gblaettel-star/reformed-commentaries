@@ -68,6 +68,8 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | reading-ot-well | Das Alte Testament gut lesen |
 | hermeneutics | Die Bibel richtig auslegen |
 | common-grace * | Gottes Güte zu allen Menschen |
+| wonders-of-creation * | Die Wunder der Schöpfung |
+| angels * | Engel |
 | christian-and-world | Als Christ in dieser Welt leben |
 | evangelism | Evangelisation |
 | christian-suffering | Wenn Christen leiden |
