@@ -55,3 +55,43 @@
 - Vorschlag EN: Even if nobody else finds out, he remembers that God sees him and that sin grieves his loving Father. This motive leads him to seek the Spirit's help and take practical steps to flee temptation.
 - Vorschlag DE: Selbst wenn niemand sonst davon erfährt, erinnert er sich daran, dass Gott ihn sieht und dass Sünde seinen liebenden Vater betrübt. Diese Einsicht bewegt ihn, die Hilfe des Geistes zu suchen und der Versuchung ganz praktisch zu entfliehen.
 - Gewicht: wichtig
+
+### Teil 2, Woe is me
+- Im Englischen steht: Isaiah went into the temple and saw the true King, still on his throne. Seraphim, creatures who had never sinned…
+- Problem: Jesaja berichtet eine Vision, nicht ausdrücklich sein körperliches Betreten des Tempels. Die Sündlosigkeit der Seraphim lässt sich aus ihrer Stellung als heilige himmlische Wesen folgern, ist aber in diesem Text nicht als Aussage über ihre ganze Vorgeschichte formuliert.
+- Beleg: Jesaja 6,1–4.
+- Vorschlag EN: Isaiah saw the true King enthroned in a temple vision. The holy seraphim covered their faces and feet…
+- Vorschlag DE: In einer Tempelvision sah Jesaja den wahren König auf seinem Thron. Die heiligen Seraphim bedeckten Gesicht und Füsse …
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Creator and Judge
+- Im Englischen steht: Those who fear him need fear nothing else.
+- Problem: Im unmittelbaren Kontext Matthäus 10 spricht Jesus über Verfolgung und den möglichen Tod seiner Jünger. Die Zusage ist nicht, dass sie überhaupt keine Angst empfinden, sondern dass selbst diejenigen, die den Leib töten können, nicht über ihr endgültiges Geschick bestimmen.
+- Beleg: Matthäus 10,16–33; Psalm 56,3–4.
+- Vorschlag EN: Those who fear him need not let human threats rule them, for their Father holds their ultimate destiny.
+- Vorschlag DE: Wer ihn fürchtet, muss sich nicht von menschlichen Drohungen beherrschen lassen, denn sein Vater hält sein endgültiges Geschick in der Hand.
+- Gewicht: wichtig
+
+### Teil 2, Creator and Judge
+- Im Englischen steht: For believers this is not a judgment that decides salvation, which is secure in Christ, but an assessment of how we have lived as his servants.
+- Problem: Die Unterscheidung ist richtig und wichtig. Der Text spricht aber ernsthaft vom Empfang dessen, was man getan hat, Gutes oder Böses; 2. Korinther 5,11 verbindet das mit Paulus’ Bemühen, die Menschen zu überzeugen. Es geht nicht um belanglose Leistungsbewertung; Werke sind Frucht und Beweis des Glaubens, niemals Grundlage der Rechtfertigung.
+- Beleg: 2. Korinther 5,9–15; Römer 8,1; Epheser 2,8–10.
+- Vorschlag EN: Believers' salvation rests securely on Christ alone. Yet the judgment is a real and serious accounting of their lives, whose works are the fruit, not the basis, of saving faith.
+- Vorschlag DE: Das Heil der Gläubigen ruht sicher allein auf Christus. Dennoch ist das Gericht eine wirkliche und ernste Rechenschaft über ihr Leben; ihre Werke sind Frucht, nicht Grundlage des rettenden Glaubens.
+- Gewicht: wichtig
+
+### Teil 2, Not an Old Testament idea
+- Im Englischen steht: “It is a fearful thing to fall into the hands of the living God” (Hebrews 10:31).
+- Problem: Hebräer 10,26–31 warnt im unmittelbaren Zusammenhang vor willentlicher Verwerfung Christi und seines einmaligen Opfers. Das Zitat neben Hebräer 12 könnte empfindsame Gläubige denken lassen, sie müssten wegen jeder willentlichen Sünde die Verdammnis fürchten. Die Warnung darf ernst bleiben, ohne die Zusage von Römer 8,1 zu unterlaufen.
+- Beleg: Hebräer 10,19–39; 12,18–29; Römer 8,1.
+- Vorschlag EN: Hebrews also warns those who deliberately repudiate Christ's sacrifice of the dreadful judgment of the living God (Hebrews 10:26–31). Those who draw near through Christ are invited to confidence (10:19–22).
+- Vorschlag DE: Der Hebräerbrief warnt auch Menschen, die Christi Opfer bewusst verwerfen, vor dem furchtbaren Gericht des lebendigen Gottes (Hebräer 10,26–31). Wer durch Christus naht, wird zur Zuversicht eingeladen (10,19–22).
+- Gewicht: wichtig
+
+### Teil 2, The fear of the Redeemer
+- Im Englischen steht: Peter tells believers to live in fear, “knowing that you were ransomed … with the precious blood of Christ” (1 Peter 1:18–19).
+- Problem: Der Zusammenhang ist gut gewählt. Petrus begründet die Gottesfurcht sowohl mit dem unparteiischen Richten des Vaters (Vers 17) als auch mit dem kostbaren Preis ihrer Erlösung. Erlöst wurden sie konkret vom vergeblichen überlieferten Lebenswandel; der praktische Ruf zur Heiligkeit sollte ausdrücklich sichtbar bleiben.
+- Beleg: 1. Petrus 1,13–21.
+- Vorschlag EN: Peter calls believers to reverent, holy conduct both because their Father judges impartially and because they have been redeemed from their former empty way of life with Christ's precious blood (1 Peter 1:17–19).
+- Vorschlag DE: Petrus ruft die Gläubigen zu einem ehrfürchtigen, heiligen Lebenswandel auf, weil ihr Vater ohne Ansehen der Person richtet und weil sie mit Christi kostbarem Blut aus ihrem früheren vergeblichen Wandel erlöst wurden (1. Petrus 1,17–19).
+- Gewicht: wichtig
