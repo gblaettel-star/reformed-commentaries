@@ -202,3 +202,37 @@
 - Vorschlag (EN): The Spirit is not less active today; cessationism concerns gifts we understand to have conveyed revelation or attested the foundational apostolic message, not God’s freedom or power to heal in response to prayer.
 - Vorschlag (DE): Der Geist wirkt heute nicht weniger. Beim Aufhören der Zeichengaben geht es um Gaben, die nach unserer Überzeugung Offenbarung vermittelten oder die grundlegende apostolische Botschaft bestätigten, nicht um Gottes Freiheit und Macht, auf Gebet hin zu heilen.
 - Gewicht: wichtig
+
+## Teil 6
+
+### Teil 6, Pentecost
+- Im Englischen steht: A sound like a mighty rushing wind filled the house, tongues as of fire rested on each one, and they began to speak in other languages, declaring “the mighty works of God” to pilgrims from every nation (Acts 2:1–11).
+- Problem: Lukas nennt in Jerusalem wohnende gottesfürchtige Juden aus den verschiedenen Nationen (und ausdrücklich einige dort weilende Römer). Pilger zum Fest sind historisch gut vorstellbar, aber die ganze Zuhörerschaft als Pilger zu bezeichnen geht über den Wortlaut hinaus.
+- Beleg: Apostelgeschichte 2,5.10–11.
+- Vorschlag (EN): They began speaking in other languages, declaring God's mighty works to people in Jerusalem who came from many nations.
+- Vorschlag (DE): Sie begannen, in anderen Sprachen zu reden und den Menschen in Jerusalem, die aus vielen Völkern stammten, Gottes grosse Taten zu verkündigen.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Pentecost
+- Im Englischen steht: The signs echo the Old Testament: wind, like the breath that brought the dry bones to life (Ezekiel 37:9–10), and fire, as at Sinai. But now the fire rests not on a mountain but on each believer.
+- Problem: Die typologischen Bezüge sind sinnvoll (auch die unterschiedliche Zeichenverteilung); Lukas nennt aber diese beiden konkreten Vorbilder nicht ausdrücklich. Präzise waren es Zungen wie von Feuer, die auf jedem Anwesenden ruhten, nicht buchstäblich Feuer auf jedem Glaubenden aller Zeiten. Petrus selbst legt das Ereignis ausdrücklich durch Joel sowie die Erhöhung Jesu aus. Dieser unmittelbare exegetische Schwerpunkt würde die guten typologischen Überlegungen verankern.
+- Beleg: Apostelgeschichte 2,3.16–21.32–33; 2. Mose 19,18; Hesekiel 37,9–10.
+- Vorschlag (EN): The signs recall the life-giving breath in Ezekiel 37 and the fire at Sinai. Here tongues as of fire rest on the individual disciples. Peter explains the event as the outpouring promised through Joel, given by the risen and exalted Christ.
+- Vorschlag (DE): Die Zeichen erinnern an den lebensspendenden Hauch in Hesekiel 37 und das Feuer am Sinai. Hier ruhen Zungen wie von Feuer auf den einzelnen Jüngern. Petrus erklärt das Ereignis als die durch Joel verheissene Ausgiessung, die der auferstandene und erhöhte Christus schenkt.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, He convicts the world
+- Im Englischen steht: We cannot convince anyone of their sin or of Christ’s worth. The Spirit can.
+- Problem: Die Aussage über das souveräne geisterwirkte Überführen zur Umkehr ist richtig. Der pauschale Ausschluss jeder menschlichen Überzeugungsarbeit wäre jedoch zu stark, denn Paulus versucht ausdrücklich, Menschen zu überzeugen. Wir können Argumente vortragen und Menschen überzeugen, aber das rettende Öffnen des Herzens nicht bewirken.
+- Beleg: Apostelgeschichte 16,14; 18,4; 19,8; 2. Korinther 5,11; 1. Korinther 2,4–5.
+- Vorschlag (EN): We can explain the gospel and seek to persuade others, but only the Spirit can bring the saving conviction of sin and trust in Christ that opens the heart.
+- Vorschlag (DE): Wir können das Evangelium erklären und versuchen, andere zu überzeugen. Doch nur der Geist kann das rettende Überführtwerden von Sünde und Vertrauen auf Christus bewirken, das das Herz öffnet.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, The sword of the Spirit
+- Im Englischen steht: Paul calls Scripture “the sword of the Spirit, which is the word of God” (Ephesians 6:17).
+- Problem: Der Bezug auf die Schrift als inspiriertes Wort ist richtig. Epheser 6,17 bezeichnet unmittelbar das Wort Gottes (rhēma theou) als Schwert, wobei im Zusammenhang auch die verkündigte Evangeliumsbotschaft gemeint ist. Es handelt sich nicht um eine ausdrückliche Bezeichnung eines bereits abgeschlossenen Bibelkanons.
+- Beleg: Epheser 6,15.17.19–20; Römer 10,17 (Verkündigung des Wortes).
+- Vorschlag (EN): Paul calls the word of God the sword of the Spirit (Ephesians 6:17). The Spirit inspired Scripture and uses God’s truth, proclaimed faithfully from it, to convict and convert.
+- Vorschlag (DE): Paulus nennt Gottes Wort das Schwert des Geistes (Epheser 6,17). Der Geist hat die Schrift eingegeben und gebraucht die aus ihr treu verkündigte Wahrheit Gottes, um Menschen zu überführen und zur Umkehr zu bringen.
+- Gewicht: kleiner Hinweis
