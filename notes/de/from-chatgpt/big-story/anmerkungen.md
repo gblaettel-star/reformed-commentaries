@@ -145,3 +145,24 @@
 - Vorschlag EN: David's victory shows that the battle belongs to the LORD. As God's anointed king who fights for his people, David also provides a pattern that helps us see the greater victory of Christ.
 - Vorschlag DE: Davids Sieg zeigt, dass der Kampf dem Herrn gehört. Als Gottes gesalbter König, der für sein Volk kämpft, gibt David uns auch ein Bild, das uns auf den grösseren Sieg Christi hinweist.
 - Gewicht: kleiner Hinweis
+
+### Teil 6, One new people: Israel und Gemeinde
+- Im Englischen steht: The church does not replace Israel as though God changed his plans. Believing Gentiles are grafted into the one olive tree of God’s people (Romans 11:17–24).
+- Problem: Die Aussage gegen einen simplen Ersatz ist gut und entspricht dem Bild des Ölbaums. Die laut Auftrag feste Erwartung einer künftigen Hinwendung vieler Juden zu Christus fehlt aber. Römer 11,25–32 spricht vom Geheimnis der teilweisen Verstockung Israels und seiner Rettung; die Deutung von ‹ganz Israel› ist unter reformierten Auslegern umstritten. Die eigene Sicht sollte ausdrücklich, aber als Auslegung dargestellt werden. Der Dispensationalismus betont (je nach Modell) ebenfalls Rettung allein durch Christus sowie die bleibende Bedeutung Israels, versteht aber die nationalen Land- und Reichsverheissungen anders.
+- Vorschlag EN: Believing Gentiles are grafted into the same olive tree alongside believing Jews; neither has grounds for boasting. We understand Romans 11:25–32 as giving hope of a future widespread turning of Jewish people to Christ, though faithful interpreters differ over the precise meaning of “all Israel”.
+- Vorschlag DE: Gläubige aus den Völkern werden neben gläubigen Juden in denselben Ölbaum eingepfropft; keiner hat Grund zum Rühmen. Wir verstehen Römer 11,25–32 als Hoffnung auf eine künftige breite Hinwendung jüdischer Menschen zu Christus, auch wenn bibeltreue Ausleger ‹ganz Israel› unterschiedlich verstehen.
+- Gewicht: wichtig
+
+### Teil 6, How the story ends: Johannes 5,28–29 und Wiederkunft
+- Im Englischen steht: Christ returns once, visibly, to raise the dead and judge all people, because Jesus joins the raising of all and the judgment in one “hour”.
+- Problem: Die amillennialistische Sicht hat hier ein starkes Argument: alle in den Gräbern hören dieselbe Stimme, gefolgt von zwei Ausgängen der Auferstehung. Doch ‹Stunde› bezeichnet in Johannes 5,25 auch eine ausgedehnte Zeit; allein das Wort beweist keine gleichzeitige Auferstehung. Die Einheit des Geschehens im Kontext und die Zusammenschau mit weiteren Stellen tragen die Folgerung (Matthäus 25,31–46; 2. Thessalonicher 1,6–10). Die ausdrücklich verlangte Leiblichkeit der Wiederkunft fehlt in diesem Satz (Apostelgeschichte 1,11). Prämillennialisten unterscheiden die Auferstehungen insbesondere aufgrund Offenbarung 20,4–6, nicht weil sie Johannes 5 ablehnen.
+- Vorschlag EN: We understand Scripture to teach that Christ returns once, visibly and bodily, to raise the dead and judge all people. John 5:28–29 presents the resurrection of all with its two outcomes together; we read this alongside Matthew 25:31–46 and other passages. Premillennial Christians interpret the sequence differently, particularly in light of Revelation 20.
+- Vorschlag DE: Wir verstehen die Schrift so, dass Christus einmal, sichtbar und leiblich wiederkommt, um die Toten aufzuerwecken und alle Menschen zu richten. Johannes 5,28–29 stellt die Auferstehung aller mit ihren beiden Ausgängen zusammen dar; wir lesen dies mit Matthäus 25,31–46 und weiteren Stellen. Prämillennialistische Christen verstehen die Abfolge anders, gerade im Licht von Offenbarung 20.
+- Gewicht: wichtig
+
+### Teil 6, Babel reversed: Antiochien
+- Im Englischen steht: In Antioch, believers from Jewish and Gentile backgrounds worshipped together and sent out Paul and Barnabas ... (Acts 13:1–3).
+- Problem: Apostelgeschichte 13,1–3 berichtet zutreffend das gemeinsame Dienen und Aussenden; die Entstehung der gemischten Gemeinde wird besonders in 11,19–26 erzählt (Textvariante Hellenisten/Griechen in 11,20). Galater 2,11–14 belegt darüber hinaus die Gemeinschaft von Juden und Heiden in Antiochien mitsamt ihren Herausforderungen.
+- Vorschlag EN: In Antioch, believers from Jewish and Gentile backgrounds came together (Acts 11:19–26; Galatians 2:11–14), and the church sent Barnabas and Saul out (Acts 13:1–3).
+- Vorschlag DE: In Antiochien kamen Gläubige jüdischer und nichtjüdischer Herkunft zusammen (Apostelgeschichte 11,19–26; Galater 2,11–14), und die Gemeinde sandte Barnabas und Saulus aus (Apostelgeschichte 13,1–3).
+- Gewicht: kleiner Hinweis
