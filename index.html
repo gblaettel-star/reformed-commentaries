@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<script src="display.js?v=5903"></script>
+<script src="display.js?v=5904"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#1d2937">
 <link rel="manifest" href="manifest.json">
@@ -845,8 +845,8 @@ body.reading header{display:none}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=5903"></script>
-<script src="semantic.js?v=5903"></script>
+<script src="scripture-links.js?v=5904"></script>
+<script src="semantic.js?v=5904"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1106,7 +1106,7 @@ var LANG = (function(){ try { return localStorage.getItem('lang') === 'de' ? 'de
 // A list in place of 1 means only those chapters are translated (data/de/<id>.json holds just them):
 // the rest of the book stays English, and the German switch shows only on those chapters.
 var DE_BOOKS = { matthew: 1, mark: 1, acts: 1, hebrews: 1, exodus: [12], psalms: [17], luke: 1, john: 1, romans: 1, '1corinthians': 1, '2corinthians': 1, galatians: 1, ephesians: 1, philippians: 1, colossians: 1, '1thessalonians': 1, '2thessalonians': 1, '1timothy': 1, '2timothy': 1, 'titus': 1, 'philemon': 1, 'james': 1, '1peter': 1, '2peter': 1, '1john': 1, '2john': 1, '3john': 1, 'jude': 1, 'revelation': 1,
-  'grace-and-effort': 1, 'new-believer': 1, 'prayer': 1, 'spiritual-disciplines': 1, 'more-than-imagined': 1, 'discipleship': 1, 'greatest-commandment': 1, 'ten-commandments': 1, 'uses-of-the-law': 1, 'christian-liberty': 1, 'biblical-wisdom': 1, 'gods-will': 1, 'spiritual-warfare': 1, 'doubt-faith': 1, 'deconstruction': 1, 'grace-of-god': 1, 'death-to-life': 1, 'theology-distinctives': 1, 'justification': 1, 'union-with-christ': 1, 'assurance': 1, 'good-works': 1, 'jesus-and-apostles': 1, 'new-perspective': 1, 'incarnation': 1, 'life-of-jesus': 1, 'names-of-christ': 1, 'resurrection': 1, 'person-work-of-christ': 1, 'good-shepherd': 1, 'attributes-of-god': 1, 'trinity': 1, 'god-the-father': 1, 'holy-spirit': 1, 'god-needs-nothing': 1, 'holiness-of-god': 1, 'sovereignty-of-god': 1, 'providence-of-god': 1, 'pictures-of-god': 1, 'fear-of-the-lord': 1 };
+  'grace-and-effort': 1, 'new-believer': 1, 'prayer': 1, 'spiritual-disciplines': 1, 'more-than-imagined': 1, 'discipleship': 1, 'greatest-commandment': 1, 'ten-commandments': 1, 'uses-of-the-law': 1, 'christian-liberty': 1, 'biblical-wisdom': 1, 'gods-will': 1, 'spiritual-warfare': 1, 'doubt-faith': 1, 'deconstruction': 1, 'grace-of-god': 1, 'death-to-life': 1, 'theology-distinctives': 1, 'justification': 1, 'union-with-christ': 1, 'assurance': 1, 'good-works': 1, 'jesus-and-apostles': 1, 'new-perspective': 1, 'incarnation': 1, 'life-of-jesus': 1, 'names-of-christ': 1, 'resurrection': 1, 'person-work-of-christ': 1, 'good-shepherd': 1, 'attributes-of-god': 1, 'trinity': 1, 'god-the-father': 1, 'holy-spirit': 1, 'god-needs-nothing': 1, 'holiness-of-god': 1, 'sovereignty-of-god': 1, 'providence-of-god': 1, 'pictures-of-god': 1, 'fear-of-the-lord': 1, 'creation-fall': 1, 'what-is-man': 1 };
 // The German titles of the translated studies.
 var DE_STUDIES = { 'grace-and-effort': ['Aus Gnade mit ganzer Kraft', 'Heilig leben, weil Gott in uns wirkt'],
   'new-believer': ['Neu im Glauben', 'Erste Schritte in der Nachfolge Jesu'],
@@ -1130,7 +1130,7 @@ var DE_STUDIES = { 'grace-and-effort': ['Aus Gnade mit ganzer Kraft', 'Heilig le
   'god-needs-nothing': ['Der Gott, der nichts braucht', 'Warum Gottes Unabhängigkeit eine gute Nachricht ist'],
   'holiness-of-god': ['Die Heiligkeit Gottes', 'Heilig, heilig, heilig ist der Herr'],
   'sovereignty-of-god': ['Die Souveränität Gottes', 'Der Herr regiert über alles'],
-  'providence-of-god': ['Gottes Vorsehung', 'Die verborgene Hand, die alles hält'], 'pictures-of-god': ['Bilder für Gott', 'Wie Gott uns zeigt, wer er ist'], 'fear-of-the-lord': ['Die Furcht des Herrn', 'Liebende Ehrfurcht vor dem heiligen Gott'] };
+  'providence-of-god': ['Gottes Vorsehung', 'Die verborgene Hand, die alles hält'], 'pictures-of-god': ['Bilder für Gott', 'Wie Gott uns zeigt, wer er ist'], 'fear-of-the-lord': ['Die Furcht des Herrn', 'Liebende Ehrfurcht vor dem heiligen Gott'], 'creation-fall': ['Schöpfung und Sündenfall', 'Wie alles begann und warum unsere Welt zerbrochen ist'], 'what-is-man': ['Was ist der Mensch?', 'Was die Bibel über das Menschsein lehrt'] };
 Object.keys(DE_STUDIES).forEach(function(id) { DE_BOOK_NAMES[id] = DE_STUDIES[id][0]; });
 var DE_PART = null;   // { id, data } for a partly translated book read in German
 var curLang = 'en';   // the language of the chapter now shown
