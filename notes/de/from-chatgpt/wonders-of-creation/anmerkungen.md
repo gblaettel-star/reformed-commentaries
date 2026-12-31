@@ -112,3 +112,42 @@
 - Vorschlag EN: Calculations in many physical models suggest that some constants and initial conditions lie in ranges favourable to complex life. Martin Rees, formerly Britain's Astronomer Royal, has discussed this striking feature. A multiverse may offer a physical account of why observers find themselves in a life-permitting universe, though other universes have not been directly observed. It still leaves the deeper question of why any such ordered reality exists. Christians see that order as the work of a faithful Creator.
 - Vorschlag DE: Berechnungen in vielen physikalischen Modellen legen nahe, dass manche Konstanten und Anfangsbedingungen in Bereichen liegen, die komplexes Leben begünstigen. Martin Rees, der frühere königliche Astronom Grossbritanniens, hat diese erstaunliche Tatsache erörtert. Ein Multiversum könnte eine physikalische Erklärung dafür bieten, warum Beobachter sich in einem lebensfreundlichen Universum wiederfinden, auch wenn andere Universen nicht direkt beobachtet wurden. Die tiefere Frage bleibt, warum eine solche geordnete Wirklichkeit überhaupt existiert. Christen sehen in dieser Ordnung das Werk eines treuen Schöpfers.
 - Gewicht: wichtig
+
+### Teil 3, The leaf: Sauerstoffkreislauf
+- Im Englischen steht: Some of that oxygen was made by a plant, perhaps one you walked past this week ... the carbon dioxide you give back will feed it.
+- Problem: Sauerstoff und Kohlendioxid mischen sich in der Atmosphäre. Die Sauerstoffmenge ist ein über lange Zeit angesammelter Vorrat; auch Pflanzen verbrauchen Sauerstoff bei der Zellatmung. Ein unmittelbarer Austausch mit genau derselben Pflanze ist nicht belegt. NOAA schätzt, dass etwa die Hälfte der laufenden Sauerstoffproduktion im Meer stattfindet und dort ungefähr ebenso viel verbraucht wird. Das Bild des grossen Austauschs bleibt treffend.
+- Beleg: NOAA, How much oxygen comes from the ocean?, https://oceanservice.noaa.gov/facts/ocean-oxygen.html .
+- Vorschlag EN: Breathe in slowly. The oxygen you breathe is a gift of photosynthesis over time. Breathe out: the carbon dioxide you give back becomes part of the air from which green plants draw their food.
+- Vorschlag DE: Atme langsam ein. Der Sauerstoff, den du einatmest, ist eine über lange Zeit angesammelte Gabe der Fotosynthese. Atme aus: Das Kohlendioxid, das du abgibst, wird Teil der Luft, aus der grüne Pflanzen den Kohlenstoff für ihre Nahrung gewinnen.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, The seed: Ausnahmen und alte Dattelpalme
+- Im Englischen steht: a baby plant packed in a box with its own lunch ... always the right way ... a kind of date palm that had not grown in that land for many centuries.
+- Problem: Manche Samen, etwa Orchideensamen, haben kaum eigene Nährstoffreserven. Die Richtung des Wachstums ist gewöhnlich, nicht ausnahmslos, von Schwerkraft und weiteren Reizen bestimmt. Die Geschichte ist richtig: 2005 keimte ein etwa 2000 Jahre alter Same aus Masada. Die Dattelpalme ist aber dieselbe Art (Phoenix dactylifera) wie heutige Dattelpalmen; es geht um die historische judäische Population, nicht um eine ausgestorbene Art. Ein aus Samen gezogenes Individuum ist zudem nicht zwingend eine bestimmte alte Kultursorte.
+- Beleg: Sallon et al., Science Advances 6 (2020), eaax0384, https://pubmed.ncbi.nlm.nih.gov/32076636/ .
+- Vorschlag EN: A seed contains a young plant, often with its own food supply. Roots usually grow down and shoots up, even in darkness. Methuselah grew from a seed of the historic Judean date-palm population, renowned in antiquity and lost as a cultivated tradition for centuries.
+- Vorschlag DE: Ein Same enthält eine junge Pflanze, oft mit eigenem Nahrungsvorrat. Wurzeln wachsen normalerweise nach unten und Sprosse nach oben, selbst im Dunkeln. Methusalah wuchs aus einem Samen der alten judäischen Dattelpalmen, die in der Antike berühmt waren und deren Anbautradition jahrhundertelang verloren war.
+- Gewicht: wichtig
+
+### Teil 3, The seed: Tod und Auferstehung
+- Im Englischen steht: Every seed in the ground is a small sermon about the cross and the empty tomb.
+- Problem: Das Bild ist biblisch, aber bei der Keimung stirbt der Embryo biologisch nicht. Jesus spricht von seinem bevorstehenden Tod und dessen Frucht; Paulus betont die Verwandlung des Auferstehungsleibes. Das Bild veranschaulicht diese Wahrheiten, beweist sie nicht unabhängig von Gottes Offenbarung.
+- Vorschlag EN: The seed disappears into the soil and gives rise to new growth. Jesus and Paul use this familiar picture to help us grasp the fruit of Christ's death and the transformation of the resurrection body.
+- Vorschlag DE: Der Same verschwindet in der Erde, und neues Wachstum entsteht. Jesus und Paulus verwenden dieses vertraute Bild, damit wir die Frucht des Todes Christi und die Verwandlung des Auferstehungsleibes besser verstehen.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Flowers and bees: Schwänzeltanz
+- Im Englischen steht: its length shows how far away they are.
+- Problem: Nicht die Gesamtdauer des Tanzes, sondern die Dauer des geradlinigen Schwänzellaufs codiert die Entfernung. Der Nobelpreis 1973 ging tatsächlich an Karl von Frisch, Konrad Lorenz und Nikolaas Tinbergen.
+- Beleg: Karl von Frisch, Nobel Lecture, https://www.nobelprize.org/uploads/2018/06/frisch-lecture.pdf .
+- Vorschlag EN: The angle of the waggle run indicates the direction of the food relative to the sun, and the duration of that run indicates its distance.
+- Vorschlag DE: Der Winkel des Schwänzellaufs zeigt die Richtung der Nahrung im Verhältnis zur Sonne an, und die Dauer dieses Laufs verrät ihre Entfernung.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Flowers and bees: Fibonacci-Zahlen
+- Im Englischen steht: This pattern packs the most seeds into the space.
+- Problem: Die Fibonacci-Spiralen (z. B. 34 und 55) kommen häufig vor, aber nicht immer. Die Regelmässigkeit ergibt sich aus Wachstums- und Anordnungsprozessen; sie lässt nicht pauschal auf ein mathematisch bewiesenes Maximum der Samenanzahl schliessen.
+- Beleg: Swinton et al., Novel Fibonacci and non-Fibonacci structure in the sunflower, Royal Society Open Science 3 (2016), 160091, doi:10.1098/rsos.160091.
+- Vorschlag EN: This pattern can arrange the developing florets and seeds efficiently in the available space.
+- Vorschlag DE: Durch dieses Muster können sich die heranwachsenden Einzelblüten und Samen auf der vorhandenen Fläche geschickt anordnen.
+- Gewicht: kleiner Hinweis
