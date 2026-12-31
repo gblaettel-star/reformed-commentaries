@@ -183,3 +183,35 @@
 - Vorschlag EN: Like Hannah, they bring their grief honestly to God, without taking her particular answer as a promise that they too will have a child.
 - Vorschlag DE: Wie Hanna bringen sie ihre Trauer ehrlich vor Gott, ohne aus ihrer besonderen Gebetserhörung eine Verheissung abzuleiten, dass auch sie ein Kind bekommen werden.
 - Gewicht: kleiner Hinweis
+
+### Teil 5, God guides through wisdom
+- Im Englischen steht: They promise that if we trust him, he will make the path straight, often in ways we see only looking back.
+- Problem: Die Sprüche lehren den Weg der Weisheit, keine ausnahmslose Verheissung eines glatten Lebenswegs oder rückblickender Gewissheit über jede Entscheidung. Im Zusammenhang geht es um den Gegensatz von Selbstvertrauen und Gottesfurcht.
+- Beleg: Sprüche 3,5–8; 16,9; Psalm 73.
+- Vorschlag EN: This wisdom saying promises God's direction on the path of trusting obedience, not an easy life or foreknowledge of each decision's outcome.
+- Vorschlag DE: Dieser Weisheitsspruch verheisst Gottes Lenkung auf dem Weg des vertrauensvollen Gehorsams, nicht ein leichtes Leben oder Vorauswissen über den Ausgang jeder Entscheidung.
+- Gewicht: wichtig
+
+### Teil 5, God guides through wisdom
+- Im Englischen steht: The picture is of a teacher watching over a student. The next verse warns us not to be like a mule…
+- Problem: Der Sprecher von Psalm 32,8 kann Gott sein oder der Psalmist, der auf Grundlage seiner Erfahrung andere belehrt (vgl. Psalm 51,15). Das Bild des aufmerksamen Lehrers bleibt richtig; die direkte Identifikation mit Gottes eigener Rede ist nicht zweifelsfrei.
+- Beleg: Psalm 32,6–11.
+- Vorschlag EN: Whether the words are spoken by God or by the psalmist as an instructor, the image is of watchful counsel. We are to respond willingly, not stubbornly.
+- Vorschlag DE: Ob hier Gott selbst oder der Psalmist als Lehrer spricht, das Bild ist eines aufmerksamen Ratgebers. Wir sollen bereitwillig antworten, nicht störrisch sein.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Circumstances need interpretation
+- Im Englischen steht: In Acts the apostles sometimes received direct revelation (Acts 16:6–10), but that belonged to the foundational apostolic ministry.
+- Problem: Apostelgeschichte 16 berichtet von unmittelbarer Führung des apostolischen Missionsteams; der Vers beweist nicht allein, dass solche Offenbarung grundsätzlich aufgehört hat. In Apostelgeschichte empfingen auch Nichtapostel Offenbarungen. Das reformiert-baptistische Urteil sollte als Schluss aus der gesamten Heilsgeschichte und der Genügsamkeit der Schrift begründet werden, nicht aus dieser Erzählung allein.
+- Beleg: Apostelgeschichte 16,6–10; 21,8–14; Epheser 2,20; 2. Timotheus 3,16–17; Bekenntnis von 1689, 1.1.6.
+- Vorschlag EN: Acts records direct revelation during the church's foundational era. We understand the sufficiency of Scripture and the once-laid apostolic and prophetic foundation (Ephesians 2:20) to mean that believers should not seek new revelation to decide their affairs.
+- Vorschlag DE: Die Apostelgeschichte berichtet von unmittelbarer Offenbarung in der Gründungszeit der Gemeinde. Aus der Genügsamkeit der Schrift und dem einmal gelegten apostolischen und prophetischen Fundament (Epheser 2,20) folgern wir, dass Gläubige für ihre Entscheidungen keine neue Offenbarung suchen sollen.
+- Gewicht: wichtig
+
+### Teil 5, Decisions in practice
+- Im Englischen steht: A woman feels strongly that God is “telling her” to leave her husband, though there is no biblical ground for it. … (Abuse is another matter: a wife in danger should seek safety at once and report it to the police, and the elders should stand with her.)
+- Problem: Der Sicherheitshinweis ist ausgezeichnet und vollständig übersetzt. Wichtig ist, dass die Frau nicht erst eine endgültige biblische Scheidungsfrage klären, Missbrauch beweisen oder die Zustimmung der Ältesten bekommen muss, bevor sie nötigenfalls getrennt lebt. Die Beispiele sollten die Frage vorläufiger Trennung von dauerhafter Scheidung unterscheiden.
+- Beleg: Sprüche 22,3; Römer 13,3–4; 1. Korinther 7,10–16.
+- Vorschlag EN: In the absence of biblical grounds, an impression does not authorize ending a marriage. But a person who is unsafe need not wait for a decision about divorce: she should seek safety immediately, contact the authorities and receive the elders' support.
+- Vorschlag DE: Ohne biblische Grundlage rechtfertigt ein Eindruck nicht die Auflösung einer Ehe. Wer aber in Gefahr ist, muss keine Entscheidung über die Scheidung abwarten: Sie soll sich sofort in Sicherheit bringen, die Behörden kontaktieren und den Beistand der Ältesten erhalten.
+- Gewicht: wichtig
