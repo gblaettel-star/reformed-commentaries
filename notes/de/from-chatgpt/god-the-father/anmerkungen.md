@@ -137,3 +137,45 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): The Father chose you in Christ (Ephesians 1:4) and lavished his grace on you in the Beloved (1:6).
 - Vorschlag (DE): Der Vater hat dich in Christus erwählt (Epheser 1,4) und dich in dem Geliebten begnadigt (1,6).
 - Gewicht: kleiner Hinweis
+
+## Teil 5
+
+### Teil 5, Abba
+- Im Englischen steht: It is warm and close, and also respectful: the word of a child who loves, trusts and honours his father.
+- Problem: Die Zurückweisung der Übersetzung «Daddy» ist sehr gut und sprachgeschichtlich begründet. Liebe, Nähe und Vertrauen erschliessen sich jedoch besonders aus Jesu Gebet und dem Kontext der Sohnschaft, nicht allein aus der Bedeutung des aramäischen Wortes. 
+- Beleg: James Barr, ‘Abbā Isn’t “Daddy”’, Journal of Theological Studies 39 (1988), 28–47, https://doi.org/10.1093/jts/39.1.28; Markus 14,36; Römer 8,15–16.
+- Vorschlag (EN): It means “Father”, not simply “Daddy”. On Jesus’ lips in Gethsemane it expresses both closeness and reverent trust.
+- Vorschlag (DE): Es bedeutet ‹Vater›, nicht einfach ‹Papa›. Auf Jesu Lippen in Gethsemane drückt es zugleich Nähe und ehrfürchtiges Vertrauen aus.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Abba
+- Im Englischen steht: When a Christian, weary and half-believing, whispers “Father” in the dark, it is the Spirit of the Son praying in him, and the Father hears the voice of his beloved Son.
+- Problem: Die poetische Zuspitzung verwischt die Unterscheidung zwischen dem Gebet des Gläubigen, dem Wirken des Geistes und der Fürbitte Christi. Der Vater hört wirklich sein angenommenes Kind; er muss dessen Stimme nicht mit der des eingeborenen Sohnes gleichsetzen.
+- Beleg: Galater 4,6; Römer 8,15–16.26.34.
+- Vorschlag (EN): When a Christian, weary and with faltering faith, whispers “Father” in the dark, the Spirit of the Son enables that prayer, and the Father hears his child for Christ’s sake.
+- Vorschlag (DE): Wenn ein Christ müde und mit schwankendem Glauben im Dunkeln ‹Vater› flüstert, ermöglicht der Geist des Sohnes dieses Gebet, und der Vater hört um Christi willen sein Kind.
+- Gewicht: wichtig
+
+### Teil 5, Through the Son, by the Spirit
+- Im Englischen steht: It is right to pray to the Son and the Spirit too (Acts 7:59).
+- Problem: Die trinitarische Schlussfolgerung ist gut begründbar. Die angeführte Stelle belegt jedoch das Gebet zum Sohn, nicht unmittelbar zum Geist. Explizite Beispiele für direkte Gebete zum Geist sind im Neuen Testament nicht eindeutig nachweisbar.
+- Beleg: Apostelgeschichte 7,59; Offenbarung 22,20; Matthäus 28,19; 2. Korinther 13,13 (je nach Ausgabe 13,14); 1689 Bekenntnis 22.2.
+- Vorschlag (EN): Scripture also records prayers addressed to the Son (Acts 7:59). Since the Spirit shares fully in the one divine being, it is right to address him in prayer as well.
+- Vorschlag (DE): Die Schrift überliefert auch Gebete, die sich an den Sohn richten (Apostelgeschichte 7,59). Weil der Geist ebenso ganz und gar Gott ist, dürfen wir auch ihn im Gebet anreden.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Not my will
+- Im Englischen steht: It was the word Jesus used as he gave up his own will.
+- Problem: Jesus gab seinen menschlichen Willen nicht auf, sondern ordnete ihn als wahrer Mensch dem göttlichen Willen unter. Es ist wichtig, weder zwei gegensätzliche göttliche Willen noch das Aufhören eines menschlichen Willens Christi anzudeuten.
+- Beleg: Markus 14,36; Hebräer 5,7–9; 1689 Bekenntnis 8.2; Drittes Konzil von Konstantinopel (681), Lehre von den zwei Willen Christi.
+- Vorschlag (EN): It was the word Jesus used as he willingly submitted his human will to the Father’s will.
+- Vorschlag (DE): Es war das Wort, mit dem Jesus seinen menschlichen Willen freiwillig dem Willen des Vaters unterordnete.
+- Gewicht: wichtig
+
+### Teil 5, Not my will
+- Im Englischen steht: The Father said no to his Son that night, and through that no came the salvation of the world.
+- Problem: Die Bitte um Wegnahme des Kelches war von Anfang an dem Willen des Vaters untergeordnet. Hebräer 5,7 betont überdies, dass Jesus erhört wurde. Die Formulierung «Nein» ist als pastorale Kurzform verständlich, doch nicht das ganze Bild.
+- Beleg: Markus 14,36; Hebräer 5,7–9; Apostelgeschichte 2,24.
+- Vorschlag (EN): The Father did not remove the cup; he heard his Son and brought him through death. Through the Son’s obedient suffering came our salvation.
+- Vorschlag (DE): Der Vater nahm den Kelch nicht weg. Er erhörte seinen Sohn und führte ihn durch den Tod hindurch. Durch das gehorsame Leiden des Sohnes kam unser Heil.
+- Gewicht: wichtig
