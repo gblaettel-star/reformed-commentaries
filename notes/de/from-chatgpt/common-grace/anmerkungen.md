@@ -166,3 +166,44 @@
 - Vorschlag EN: God's revelation in creation leaves people without excuse, and his good gifts bear witness to his kindness. Neither supplies the saving message of Christ crucified and risen.
 - Vorschlag DE: Gottes Offenbarung in der Schöpfung lässt die Menschen ohne Entschuldigung, und seine guten Gaben bezeugen seine Güte. Beides vermittelt aber nicht die rettende Botschaft vom gekreuzigten und auferstandenen Christus.
 - Gewicht: wichtig
+
+## Teil 5
+
+### Teil 5, Calvin / Kuyper and Bavinck: Daten und Quellen
+- Im Englischen steht: John Calvin (1509–1564) ... His three-volume work Common Grace (published 1902–1904) ... Herman Bavinck (1854–1921) gave an address on common grace in 1894.
+- Problem: Die Daten und zentralen Aussagen sind bestätigt. Calvins Institutio behandelt die Geistesgaben und die Bewahrung in II,2,15–17 sowie II,3,3; Kuyper: De Gemeene Gratie, 1902–1904; Bavinck: Rektoratsrede De Gemeene Genade in Kampen, Dezember 1894. Bei Bavinck ist Natur nicht einfach identisch mit dem sündigen Zustand. Die deutsche Wiedergabe der niederländischen Titel ist beschreibend, nicht vorgeblich eine bestimmte deutsche Ausgabe.
+- Beleg: Calvin, Unterricht in der christlichen Religion, II,2,15–17; II,3,3; Herman Bavinck, Common Grace, Übers. Raymond C. Van Leeuwen, Einleitung, https://bavinckinstitute.org/wp-content/uploads/2014/08/Herman-Bavinck-Common-Grace.pdf.
+- Vorschlag EN / DE: Inhalt beibehalten; ggf. beim ersten Auftreten die niederländischen Originaltitel in Klammern ergänzen.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, The 1924 three points: genauer Inhalt
+- Im Englischen steht: First, that there is a favourable attitude of God toward humanity in general, and not only toward the elect, shown among other ways in the general offer of the gospel. Second, that God restrains sin in the life of individuals and of society. Third, that unregenerate people, though unable to do any saving good, can perform civil good.
+- Problem: Inhaltlich handelt es sich um eine gute Zusammenfassung, jedoch fehlen bei Punkt 2 das ausdrückliche Wirken des Geistes und bei Punkt 3 die göttliche Einwirkung ohne Erneuerung des Herzens. Punkt 1 nennt in der offiziellen Formulierung eine gewisse Gunst gegenüber den Geschöpfen im Allgemeinen im Unterschied zur rettenden Gnade der Erwählten. Für eine historisch präzise Darstellung angesichts des Streits sind diese Nuancen wesentlich. Beide kirchlichen Seiten bestätigen die Dreiergliederung.
+- Beleg: CRC, Common Grace, https://www.crcna.org/welcome/beliefs/position-statements/common-grace; vollständige historische Beschlüsse in https://reformedbooksonline.com/topics/topics-by-subject/common-grace/the-three-points-of-common-grace/; Hoeksema, A Triple Breach in the Foundation of the Reformed Truth.
+- Vorschlag EN: In addition to saving grace shown only to the elect, God shows a certain favour to his creatures generally, illustrated among other things by the general gospel offer. Through his Spirit he restrains sin so that human society remains possible. Without renewing the heart he enables unregenerate people, incapable of saving good, to perform civil good.
+- Vorschlag DE: Neben der rettenden Gnade, die nur den Erwählten gilt, erweist Gott seinen Geschöpfen im Allgemeinen eine gewisse Gunst, die sich unter anderem im allgemeinen Evangeliumsangebot zeigt. Durch seinen Geist hält er die Sünde zurück, sodass menschliches Zusammenleben möglich bleibt. Ohne das Herz zu erneuern, wirkt er so auf nicht wiedergeborene Menschen ein, dass sie, obwohl unfähig zu rettendem Guten, gesellschaftlich Gutes tun können.
+- Gewicht: wichtig
+
+### Teil 5, Hoeksema and the Protestant Reformed Churches: Kirchenrecht und Chronologie
+- Im Englischen steht: In 1924 and 1925 they were deposed from their ministries in the Christian Reformed Church, and the congregations that followed them became the Protestant Reformed Churches in America.
+- Problem: Im Wesentlichen zutreffend. Die Synode selbst setzte die drei nicht ab; die zuständigen Classes (regionale Kirchenversammlungen) forderten später ausdrückliche Zustimmung und suspendierten bzw. enthoben sie ihrer Ämter. Die PRCA datiert den Beginn auf Januar 1925. Die kirchenrechtliche Rechtmässigkeit war umstritten; eine neutrale Darstellung sollte die handelnde Instanz nennen.
+- Beleg: PRCA, Herman Hoeksema: Theologian and Reformer, https://www.prca.org/resources/articles/herman-hoeksema-theologian-and-reformer; Protestant Reformed Theological Journal, November 2005, S. 3ff., https://www.prca.org/prtj/nov2005.pdf.
+- Vorschlag EN: Following the 1924 Synod, their regional church assemblies required assent to the Three Points. When they refused, they were suspended and deposed in the ensuing conflict. The congregations involved organised the churches that became the Protestant Reformed Churches in America in 1925.
+- Vorschlag DE: Nach der Synode von 1924 verlangten die zuständigen regionalen Kirchenversammlungen ihre Zustimmung zu den drei Punkten. Als sie diese verweigerten, wurden sie im folgenden Konflikt suspendiert und ihrer Ämter enthoben. Die betroffenen Gemeinden organisierten sich 1925 zu den Kirchen, aus denen die Protestant Reformed Churches in America hervorgingen.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Hoeksema and the Protestant Reformed Churches: stärkste Selbstbeschreibung
+- Im Englischen steht: They deny that God sincerely desires the salvation of those he has not chosen ... They hold that the unregenerate do no true good ... They are often called hyper-Calvinists by critics, a label they reject.
+- Problem: Die PRCA unterscheidet Gottes aufrichtigen, unterschiedslosen Ruf und seine wahrhaftige Verheissung an jeden Glaubenden (Dordrecht III/IV,8) von der bestrittenen Behauptung eines rettenden göttlichen Begehrens bezüglich der Nichterwählten. Sie leugnet nicht die Existenz natürlicher Fähigkeiten, äusserlich gesetzmässiger Handlungen oder der providentiellen Grenzen der Sünde; sie bestreitet deren Bezeichnung als geistlich gutes Werk bzw. als gnädige Verbesserung des Herzens. Materielle Gaben können für die Gottlosen den Charakter eines Gerichts haben. ‹Hypercalvinist› ist ein umstrittenes polemisches Etikett, das nicht zur Erklärung der Lehre beiträgt.
+- Beleg: Hoeksema, A Triple Breach in the Foundation of the Reformed Truth, https://www.prca.org/resources/pamphlets/a-triple-breach-in-the-foundation-of-the-reformed-truth; Dordrechter Lehrregeln III/IV,8–9; PRCA-Selbstbeschreibung.
+- Vorschlag EN: They affirm the serious and indiscriminate call to repent and the true promise of salvation to all who believe, while denying that this implies a divine desire to save the reprobate. They acknowledge natural abilities, outward conformity to law and providential limits on sin, but deny that these are fruits of a gracious disposition toward the ungodly or morally good works before God. Their concern is to preserve sovereign particular grace and the antithesis.
+- Vorschlag DE: Sie bejahen den ernsten und unterschiedslosen Ruf zur Busse und die wahre Heilsverheissung für alle Glaubenden, bestreiten aber, dass daraus ein rettender Wille Gottes gegenüber den Nichterwählten folgt. Sie anerkennen natürliche Fähigkeiten, äusserlich gesetzmässiges Verhalten und Gottes Grenzen für die Sünde, verneinen aber, dass dies Früchte eines gnädigen Wohlwollens gegenüber Gottlosen oder vor Gott gute Werke seien. Ihr Anliegen ist die souveräne besondere Gnade und die Antithese.
+- Gewicht: wichtig
+
+### Teil 5, Van Til's qualifications: Buch und frühere Gnade
+- Im Englischen steht: He warned against using it to claim a “neutral” zone ... He called common grace “earlier grace”, and expected the contrast between belief and unbelief to grow sharper as history moves toward its end.
+- Problem: Common Grace erschien 1947 zunächst als Broschüre; später wurden die ersten drei Kapitel in Common Grace and the Gospel aufgenommen. Die geschichtliche Differenzierung trifft den Ansatz. Van Tils Antithese schliesst nicht aus, dass Christen und Nichtchristen über konkrete Tatsachen inhaltlich übereinstimmen; sie betrifft die letzten Voraussetzungen und Deutung der Wirklichkeit. ‹Earlier grace› ist seine heilsgeschichtliche Akzentuierung, keine bloße Datierung.
+- Beleg: Cornelius Van Til, Common Grace (1947); Common Grace and the Gospel, Author's Note, https://storage.googleapis.com/prpbooks/documents/pdf/sample-chapters/9781596385832.pdf.
+- Vorschlag EN: Van Til denied religiously neutral ultimate presuppositions, not the possibility of real agreement about particular facts. He emphasised the historical character of common grace and the developing antithesis.
+- Vorschlag DE: Van Til verneinte religiös neutrale letzte Voraussetzungen, nicht die Möglichkeit wirklicher Übereinstimmung über einzelne Tatsachen. Er betonte den geschichtlichen Charakter der allgemeinen Gnade und die sich entfaltende Antithese.
+- Gewicht: kleiner Hinweis
