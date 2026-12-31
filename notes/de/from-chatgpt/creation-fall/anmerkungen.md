@@ -191,3 +191,37 @@
 - Vorschlag EN: God was not surprised by the fall. In redeeming fallen humanity he displays his grace, justice and glory, while the full reasons for his permission remain beyond our knowledge.
 - Vorschlag DE: Der Fall überraschte Gott nicht. In der Erlösung gefallener Menschen offenbart er seine Gnade, Gerechtigkeit und Herrlichkeit. Alle Gründe, weshalb er den Fall zuliess, übersteigen jedoch unser Wissen.
 - Gewicht: wichtig
+
+## Teil 6
+
+### Teil 6, A coming deliverer: Kopf und Ferse
+- Im Englischen steht: There would be conflict, and the deliverer would be wounded, but a heel wound is not fatal, and a head wound is.
+- Problem: Beide Treffer werden im Hebräischen mit demselben Verb beschrieben; eine medizinische Aussage über die notwendige Tödlichkeit der Wunden macht der Text nicht. Das Bild des Kopfes gegenüber der Ferse legt den entscheidenden Sieg nahe. Im christologischen Bezug stirbt der Sieger wirklich und überwindet den Tod.
+- Beleg: 1. Mose 3,15; Hebräer 2,14; Offenbarung 12,9–11.
+- Vorschlag EN: Both sides would strike, but the contrast between the serpent's head and the offspring's heel points to the deliverer's decisive victory, won through suffering.
+- Vorschlag DE: Beide würden zuschlagen. Doch der Gegensatz zwischen dem Kopf der Schlange und der Ferse des Nachkommen weist auf den entscheidenden Sieg des Retters hin, den er durch Leiden erringt.
+- Gewicht: wichtig
+
+### Teil 6, A coming deliverer: zwei Nachkommenschaften
+- Im Englischen steht: It is seen in Cain and Abel, in Israel and the nations, and finally in Christ and Satan.
+- Problem: Israel und die übrigen Völker dürfen nicht pauschal den beiden geistlichen Nachkommenschaften gleichgesetzt werden. Auch innerhalb Israels gab es Unglauben und unter den Völkern Glauben. Die Linie der Verheissung und die geistliche Zugehörigkeit müssen unterschieden werden.
+- Beleg: Josua 2; Johannes 8,39–44; Römer 9,6–8; Galater 3,29; 1. Johannes 3,10–12.
+- Vorschlag EN: The conflict is seen in Cain and Abel and throughout Israel's history, both within Israel and among the nations, and comes to its climax in Christ's victory over Satan.
+- Vorschlag DE: Dieser Kampf zeigt sich bei Kain und Abel und durch die Geschichte Israels hindurch, sowohl innerhalb Israels als auch unter den Völkern. Seinen Höhepunkt erreicht er in Christi Sieg über Satan.
+- Gewicht: wichtig
+
+### Teil 6, Clothed by God: Adams Glaube
+- Im Englischen steht: After the fall, Adam named his wife Eve, “because she was the mother of all living” (Genesis 3:20): an act of faith in God’s promise of life.
+- Problem: Der Erzähler nennt den Grund für den Namen, nicht aber Adams inneres Motiv ausdrücklich. Die Deutung als Glaubensakt ist naheliegend, bleibt jedoch eine Auslegung.
+- Beleg: 1. Mose 3,15.20.
+- Vorschlag EN: Adam's naming of his wife Eve may express faith in God's promise of life despite the sentence of death.
+- Vorschlag DE: Dass Adam seiner Frau den Namen Eva gab, kann seinen Glauben an Gottes Verheissung des Lebens trotz des Todesurteils ausdrücken.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Clothed by God: Fellkleider
+- Im Englischen steht: Skins suggest that an animal died so that their shame could be covered. It is a picture of what God would do in Christ: clothing sinners in his righteousness.
+- Problem: Die erste Aussage wird bereits vorsichtig formuliert. Der Text berichtet aber weder von einem Opfer noch bezeichnet er die Kleider ausdrücklich als Vorausbild der zugerechneten Gerechtigkeit. Als kanonische Illustration sehr schön; als feststehende Typologie zu bestimmt.
+- Beleg: 1. Mose 3,21; Jesaja 61,10; Philipper 3,9.
+- Vorschlag EN: The skins suggest the death of an animal, although Genesis does not describe a sacrifice. God's provision of clothing beautifully illustrates what he would do in Christ, clothing sinners in Christ's righteousness.
+- Vorschlag DE: Die Fellkleider lassen den Tod eines Tieres vermuten, wobei 1. Mose kein Opfer beschreibt. Dass Gott den Menschen Kleider gab, veranschaulicht sehr schön, was er in Christus tun würde: Sünder mit der Gerechtigkeit Christi bekleiden.
+- Gewicht: wichtig
