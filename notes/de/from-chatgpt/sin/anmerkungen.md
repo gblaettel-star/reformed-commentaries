@@ -117,3 +117,45 @@
 - Vorschlag EN: The gospel is not self-justifying religion. The open ending invites the self-righteous to share the Father's joy. In the light of the rest of Scripture, we see in Jesus the loving brother we need: the Son who came into the world to seek and save the lost, at the cost of his life.
 - Vorschlag DE: Das Evangelium ist keine Religion der Selbstrechtfertigung. Das offene Ende lädt die Selbstgerechten ein, die Freude des Vaters zu teilen. Im Licht der übrigen Schrift erkennen wir in Jesus den liebevollen Bruder, den wir brauchen: den Sohn, der in die Welt kam, um Verlorene zu suchen und zu retten, auch wenn es ihn sein Leben kostete.
 - Gewicht: wichtig
+
+## Teil 4
+
+### Teil 4, Guilt and shame: Scham ohne eigene Schuld
+- Im Englischen steht: Sin also brings shame. ... Shame says, “I am wrong”: exposed, unworthy, unfit to be seen.
+- Problem: Die Unterscheidung beschreibt ein verbreitetes Erleben, doch nicht jede Scham geht auf eigene Sünde zurück. Gerade Opfer von Missbrauch können tief beschämt sein, obwohl die Schuld beim Täter liegt. Der Text sollte sie nicht ungewollt mit ihrer Scham für schuldig erklären.
+- Beleg: 2. Samuel 13,12–20; Hebräer 12,2; Psalm 34,5.
+- Vorschlag EN: Sin brings shame, but we can also suffer shame because of the wrong others have done to us. Shame is a feeling of exposure and unworthiness; it does not establish guilt.
+- Vorschlag DE: Sünde bringt Scham, doch wir können auch wegen des Unrechts, das andere uns angetan haben, Scham empfinden. Scham ist das Gefühl, blossgestellt und unwürdig zu sein; sie beweist keine Schuld.
+- Gewicht: wichtig
+
+### Teil 4, Alienation: erfundene Zeitangabe
+- Im Englischen steht: Adam blamed Eve within minutes of the first sin, and Cain killed Abel within a generation.
+- Problem: Der Text nennt keine Minuten. Bei Kain und Abel handelt es sich um die nächste Generation, nicht um eine genaue Zeitspanne.
+- Beleg: 1. Mose 3,8–13; 4,1–8.
+- Vorschlag EN: Adam blamed Eve when God confronted him, and in the next generation Cain killed Abel.
+- Vorschlag DE: Als Gott Adam zur Rede stellte, gab Adam Eva die Schuld, und in der nächsten Generation tötete Kain Abel.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Death and judgment: endgültige Vernichtung und Matthäus 25,46
+- Im Englischen steht: Some evangelicals, including John Stott (tentatively), have argued that the lost are finally destroyed rather than punished for ever. ... The same word describes both, and we have no warrant to shorten one and not the other.
+- Problem: Stotts vorsichtige Position ist zutreffend (David L. Edwards und John Stott, Essentials: A Liberal–Evangelical Dialogue, 1988, S. 314–320, je nach Ausgabe). Vertreter der endgültigen Vernichtung verneinen nicht, dass die Strafe ewig ist, sondern dass sie eine ewig fortdauernde bewusste Strafhandlung ist. Sie verstehen sie als unumkehrbaren Tod, ggf. nach bewusst erlebtem Gericht. Das Adjektiv aiōnios in Matthäus 25,46 stützt die Endgültigkeit beider Bestimmungen, doch entscheidet nicht ohne weiteres die Frage nach der Art der Strafe. Die reformierte Sicht sollte zusätzlich die ausdrücklich auf anhaltende Qual und fehlende Ruhe bezogenen Stellen auslegen.
+- Beleg: Matthäus 10,28; 25,46; Römer 6,23; Offenbarung 14,9–11; 20,10–15.
+- Vorschlag EN: Conditionalists understand eternal punishment as irreversible destruction, not a punishment of merely temporary consequence. We believe the parallel in Matthew 25:46, read alongside the biblical descriptions of ongoing torment and the absence of rest, points to conscious punishment without end.
+- Vorschlag DE: Vertreter der endgültigen Vernichtung verstehen ewige Strafe als unumkehrbare Vernichtung, nicht als Strafe mit bloss vorübergehenden Folgen. Wir sind überzeugt, dass die Parallele in Matthäus 25,46 zusammen mit den biblischen Aussagen über anhaltende Qual und fehlende Ruhe auf eine bewusste Strafe ohne Ende hinweist.
+- Gewicht: wichtig
+
+### Teil 4, Death and judgment: Hölle und Gottes Gegenwart
+- Im Englischen steht: At its heart hell is getting what sin has always wanted: life without God.
+- Problem: Die Hölle ist nicht ein von Gott unabhängiger Bereich oder nur die Erfüllung des autonomen menschlichen Wunsches. Gott ist auch dort souverän und übt sein Gericht aus. 2. Thessalonicher 1,9 kann als Ausschluss aus der beglückenden Gegenwart oder als Gericht, das vom Angesicht des Herrn ausgeht, verstanden werden; Offenbarung 14,10 beschreibt Gericht vor dem Lamm. Die richterliche Gegenwart ist von der begnadigenden Gemeinschaft zu unterscheiden.
+- Beleg: Psalm 139,7–8; 2. Thessalonicher 1,8–10; Offenbarung 14,10; Matthäus 25,41.
+- Vorschlag EN: Hell involves the loss of God's favourable presence and the fearful reality of his righteous judgment. It is not independence from God, but exclusion from fellowship with him under his sovereign justice.
+- Vorschlag DE: In der Hölle gehen Gottes beglückende Gegenwart und Gemeinschaft verloren, und der Mensch erfährt sein gerechtes Gericht. Sie bedeutet nicht Unabhängigkeit von Gott, sondern Ausschluss aus der Gemeinschaft mit ihm unter seiner souveränen Gerechtigkeit.
+- Gewicht: wichtig
+
+### Teil 4, The sin that will not be forgiven: Kontext und Gewissheit
+- Im Englischen steht: It is a final, hardened rejection of Christ. ... if you want Christ’s forgiveness, you have not committed it. Your fear does not settle the matter; his promise does.
+- Problem: Die tröstliche Absicht ist sehr gut. Markus nennt konkret die schändliche Zuschreibung des Wirkens des Geistes an einen unreinen Geist; die Erklärung als endgültige verhärtete Ablehnung Christi ist eine theologische Deutung, nicht die ausdrückliche Definition Jesu. Die Schrift gibt Gewissheit nicht durch eine Selbstprüfung, ob ein bestimmtes Gefühl stark genug sei, sondern durch Christi Zusage an den, der zu ihm kommt. Zwangsgedanken sind keine absichtliche Lästerung. Bei anhaltender Zwangsangst sollte man die Zusicherung nicht in ein wiederholtes Gewissheitsritual verwandeln, sondern fachliche Hilfe unterstützen.
+- Beleg: Markus 3,22–30; Matthäus 12,22–32; Johannes 6,37; 1. Johannes 1,9; NHS, https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/symptoms/.
+- Vorschlag EN: Jesus warns against the hardened rejection of the Spirit's witness to him, illustrated here by attributing his work to Satan. Unwanted thoughts and temptation are not that deliberate rejection. If you fear that you cannot be forgiven, rest in Christ's promise: whoever comes to him he will never cast out. If intrusive fears persist, seek pastoral and professional help.
+- Vorschlag DE: Jesus warnt vor der verhärteten Ablehnung des Zeugnisses, das der Geist über ihn gibt. Hier zeigt sie sich darin, dass sein Wirken Satan zugeschrieben wird. Ungewollte Gedanken und Versuchungen sind nicht diese bewusste Ablehnung. Wenn du fürchtest, keine Vergebung finden zu können, halte dich an Christi Verheissung: Wer zu ihm kommt, wird von ihm nicht hinausgestossen. Wenn dich Zwangsängste weiterhin quälen, suche seelsorgerliche und fachliche Hilfe.
+- Gewicht: wichtig
