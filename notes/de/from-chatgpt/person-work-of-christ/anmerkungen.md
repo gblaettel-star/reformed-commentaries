@@ -81,3 +81,29 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): Under the Mosaic covenant, the priests who served at the sanctuary came from Aaron’s family in the tribe of Levi, whereas David’s royal line came from Judah. King Uzziah was struck with disease when he usurped the Aaronic priests’ duty of burning incense.
 - Vorschlag (DE): Unter dem mosaischen Bund stammten die Priester am Heiligtum aus Aarons Familie im Stamm Levi, Davids Königslinie hingegen aus Juda. Als König Ussija sich beim Räuchern die Aufgabe der aaronitischen Priester anmasste, wurde er mit Aussatz geschlagen.
 - Gewicht: wichtig
+
+## Teil 4
+
+### Teil 4, Ist Stellvertretung ungerecht?
+- Im Englischen steht: Some reject penal substitution entirely, calling it violent or unjust, as though an angry Father punished an unwilling Son.
+- Problem: Nicht jeder Einwand gegen stellvertretende Straftragung setzt einen unwilligen Sohn oder einen Gegensatz zwischen Vater und Sohn voraus. Ein ernsthafter Einwand betrifft vielmehr die Frage, wie die einem Schuldigen gebührende Strafe von einem Unschuldigen gerecht getragen werden kann. Die freiwillige Selbsthingabe ist wesentlich, beantwortet diese Frage aber erst zusammen mit Christi Handeln als Bundesrepräsentant und Stellvertreter.
+- Beleg: Johannes 10,17–18; Jesaja 53,4–6.10–12; Römer 5,12–19; 2. Korinther 5,21; 1689, Kapitel 8.4–5.
+- Vorschlag (EN): Some reject penal substitution as morally unjust, asking how an innocent person may bear the punishment of the guilty. Others object to a portrayal of the Father as punishing an unwilling Son. Scripture portrays the Son’s death as his voluntary, representative self-offering in accordance with the united purpose of Father, Son and Spirit.
+- Vorschlag (DE): Manche lehnen die stellvertretende Straftragung als ungerecht ab und fragen, wie ein Unschuldiger die Strafe der Schuldigen tragen könne. Andere wehren sich gegen das Bild eines Vaters, der einen widerstrebenden Sohn bestrafe. Die Schrift beschreibt Christi Tod als die freiwillige Selbsthingabe unseres Stellvertreters gemäss dem gemeinsamen Ratschluss von Vater, Sohn und Heiligem Geist.
+- Gewicht: wichtig
+
+### Teil 4, Ist Stellvertretung ungerecht?
+- Im Englischen steht: And Satan’s power over us rests on our guilt; when the guilt is removed, his accusations fail.
+- Problem: Unsere Schuld begründet Satans Anklagen und ist für diesen Aspekt seines Wirkens zentral. Die gesamte Macht Satans lässt sich aber nicht auf Schuld reduzieren: Die Schrift beschreibt auch Versuchung, Verführung und Todesfurcht. Der Satz sollte sich auf seine Anklage beziehen, was Kolosser 2,14–15 tatsächlich trägt.
+- Beleg: Kolosser 2,14–15; Offenbarung 12,10–11; Hebräer 2,14–15; 1. Petrus 5,8.
+- Vorschlag (EN): Satan’s accusations against us rest on our guilt; when Christ removes that guilt, the accusations cannot condemn us.
+- Vorschlag (DE): Satans Anklagen gegen uns stützen sich auf unsere Schuld. Hat Christus diese Schuld weggenommen, können uns die Anklagen nicht mehr verdammen.
+- Gewicht: wichtig
+
+### Teil 4, Ist Stellvertretung ungerecht?
+- Im Englischen steht: The Reformed answer, explained in the Doctrines of Grace study, is that his death actually secured the salvation of all the elect, while being sufficient for all and freely offered to all.
+- Problem: Der letzte Ausdruck lässt grammatisch den Tod selbst als Angebot erscheinen. Im reformierten Verständnis wird Christus mit allen Heilswohltaten im Evangelium allen Menschen frei angeboten. In der Formulierung der Genugsamkeit und Wirksamkeit reicht diese kleine Präzisierung, ohne die bestehende Position zu ändern.
+- Beleg: Johannes 6,37–40; 10,14–18.27–29; Offenbarung 22,17; Bekenntnis von 1689, Kapitel 8.5.8 und 14.2.
+- Vorschlag (EN): The Reformed answer is that Christ’s death actually secured the salvation of all the elect and is sufficient for all; Christ and the benefits of his death are freely offered to all in the gospel.
+- Vorschlag (DE): Nach reformiertem Verständnis hat der Tod Christi die Rettung aller Erwählten tatsächlich erwirkt und ist für alle hinreichend. Christus und die Wohltaten seines Todes werden im Evangelium allen Menschen frei angeboten.
+- Gewicht: kleiner Hinweis
