@@ -461,3 +461,11 @@ This is the model for all studies from here on. ChatGPT’s version read better 
 - **Let the point arrive at the end** («Und ausgerechnet der Sohn, der das Vaterhaus nie verlassen hat, steht am Ende draussen»), and turn it to the reader with a real question.
 - Details must be in the Bible text: the merchant searches, but “long” is not said; parables do not only explain (Mark 4:11–12).
 - Where the German gains a thought, give it to the English too, so that both stay the same study.
+
+### From ChatGPT’s full review of «Das Leben, die Gleichnisse und die Wunder Jesu» (31 Dec 2026)
+- **«Die Sicht dieses Kommentars ist:» sounds like a form in a study.** Say «Wir sind überzeugt, dass …», «Wir verstehen … als …», «Nach unserem Verständnis …». What Scripture itself states needs no such label (virgin birth, bodily resurrection).
+- Name the person and the event: «Lukas berichtet von einer Begebenheit, die sich ereignete, als …», not «Diese eine Geschichte handelt vom …».
+- Too casual: «lud sich selbst ein», «hingehören», «zog durch», «stellten ihm Fallen», «sehr beschämend». Too compressed: «Das Wort, das …; die Böden sind die Herzen» → «steht für», «veranschaulichen».
+- Commands put into the devil’s or God’s mouth as a list are hard to follow; tell what happened.
+- An overview of the parts is a numbered list (`+ ` lines in the text file), in both languages.
+- Not taken: weaker wording of what Jesus asks («konnte ein Weg des Leidens sein»; Luke 9:23), and «Das erwartet dich» stays, as in all studies.
