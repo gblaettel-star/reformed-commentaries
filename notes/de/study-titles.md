@@ -54,6 +54,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | christ-old-testament | Christus im Alten Testament |
 | new-perspective * | Die Neue Paulusperspektive |
 | god-the-father * | Gott der Vater |
+| god-needs-nothing * | Der Gott, der nichts braucht |
 | death-dying-heaven | Sterben, Tod und Himmel |
 | person-work-of-christ * | Wer Christus ist und was er getan hat |
 | assurance * | Heilsgewissheit |
@@ -70,7 +71,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | christian-and-world | Als Christ in dieser Welt leben |
 | evangelism | Evangelisation |
 | christian-suffering | Wenn Christen leiden |
-| holiness-of-god | Die Heiligkeit Gottes |
+| holiness-of-god * | Die Heiligkeit Gottes |
 | christian-work | Als Christ im Beruf |
 | jesus-and-apostles * | Jesus und die Apostel |
 | incarnation * | Gott wird Mensch |
