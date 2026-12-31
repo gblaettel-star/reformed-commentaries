@@ -374,3 +374,17 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - «Wie prägt X die Art, wie …», «Was ändert sich, wenn …», not «Wie prägt X, wie …».
 - Known German originals: Heidelberger Katechismus 60 and 61; «Christi Blut und Gerechtigkeit, das ist mein Schmuck und Ehrenkleid»; «Wie bekomme ich einen gnädigen Gott?»; «gerecht und Sünder zugleich».
 - `uses-of-the-law` is called «Wozu Gott sein Gesetz gibt»: always look a title up in study-titles.md first.
+
+### From «Mit Christus vereint» (31 Dec 2026)
+- “In him” carries the theology: translate it «in ihm», never «mit ihm» or «durch ihn», when the English says God gives us everything in his Son.
+- “Legal and vital”: «Sie hat eine rechtliche Seite … Und sie hat eine lebendige Seite». Not «gilt vor dem Recht».
+- “Mystical union” in the catechism: «mystisch», then say what it means.
+- “Presence” as a key word: «Gottes Gegenwart», not «dass Gott da ist».
+- “Rose” of Christ: «ist auferstanden»; «stand auf» sounds like getting up. “Ends where …”: «kommt dort ans Ziel, wo …», so that the union itself doesn’t end.
+- “In his seventies”: «von über siebzig Jahren» or «gut sechzig Jahre alt»; «in den Siebzigern» can mean the decade.
+- “Ordinances”: «Zeichenhandlungen»; “the sign of entry”: «das Zeichen des Eintritts».
+- «kein zweiter Weg», «nicht einfach ein Segen unter vielen», not «nicht ein …».
+- Direct speech with «du» stands in ‹…›, not in the Konjunktiv.
+- A list of units reads better on a phone with full stops than with semicolons.
+- Check every sentence whose grammar runs through an <em>: a replaced word can leave «redet davon, Gottes Gegenwart».
+- “Larger Catechism”: «Grosser Westminster-Katechismus»; “Shorter”: «Kürzerer Westminster-Katechismus».

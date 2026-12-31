@@ -9441,6 +9441,64 @@
    ]
   }
  },
+ "union-with-christ": {
+  "0": {
+   "fields": {
+    "essay": "d9ecdfb2a764",
+    "ref": "954624537485",
+    "title": "55606ec853f8"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "a662f10df336",
+    "ref": "22d60c4223e8",
+    "title": "b52896c2fb34"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "1a2efdbe397d",
+    "ref": "16daf8549c22",
+    "title": "571407cdabd0"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "b01248733049",
+    "ref": "4bf5d4f68274",
+    "title": "d869d7319345"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "c38114b425d0",
+    "ref": "2e00a11533b5",
+    "title": "d2b37b622b30"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "edaf5d91db0c",
+    "ref": "b7a048ef7fb4",
+    "title": "af3c46fa071b"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "d17241bfaee0",
+    "ref": "03b33afdbece",
+    "title": "b4db03e605e2"
+   },
+   "vbv": []
+  }
+ },
  "uses-of-the-law": {
   "0": {
    "fields": {

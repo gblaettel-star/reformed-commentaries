@@ -38,7 +38,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | judgment-and-hell | Gericht und Hölle |
 | positions | Die Standpunkte auf einen Blick |
 | apologetics | Gute Gründe für den Glauben |
-| union-with-christ | Mit Christus vereint |
+| union-with-christ * | Mit Christus vereint |
 | missions-nations | Mission und die Völker |
 | courage | Mut |
 | fear-of-man | Menschenfurcht |
