@@ -63,3 +63,21 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): She opens John 20:28 and Hebrews 1:8–12 and asks, “How do you understand Thomas’s confession, and why does Hebrews apply to the Son a psalm that addresses the Lord as the eternal and unchanging Creator?”
 - Vorschlag (DE): Sie schlägt Johannes 20,28 und Hebräer 1,8–12 auf und fragt: ‹Wie versteht ihr das Bekenntnis des Thomas? Und warum bezieht der Hebräerbrief einen Psalm auf den Sohn, der den Herrn als den ewigen und unveränderlichen Schöpfer anspricht?›
 - Gewicht: wichtig
+
+## Teil 3
+
+### Teil 3, Christus, der Priester
+- Im Englischen steht: He sat down because his work was done.
+- Problem: Im Zusammenhang ist das einmal vollbrachte Opfer gemeint. Der Satz könnte für sich genommen den Eindruck erwecken, Christi priesterliches Werk sei in jeder Hinsicht abgeschlossen, obwohl die Studie unmittelbar zuvor mit Recht die andauernde Fürbitte betont.
+- Beleg: Hebräer 1,3; 7,25; 8,1–2; 10,11–14.
+- Vorschlag (EN): He sat down because his once-for-all sacrificial work was complete; he continues to intercede for his people.
+- Vorschlag (DE): Er setzte sich, weil sein Opferwerk ein für alle Mal vollbracht war. Für sein Volk tritt er weiterhin ein.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Priester und König zugleich
+- Im Englischen steht: In Israel, priests came from the tribe of Levi and the kings of David’s line from Judah, and no king could also be a priest: when King Uzziah burned incense in the temple, the LORD struck him with leprosy (2 Chronicles 26:16–21).
+- Problem: Das im mosaischen Kult eingesetzte Priestertum stammte genauer aus Aarons Geschlecht innerhalb Levis. Ussija wurde wegen der Anmassung aaronitischer Aufgaben bestraft. Das Beispiel begründet kein allgemeines Verbot jeglicher Verbindung von königlichen und priesterlichen Handlungen (vgl. Davids Handlungen in 2. Samuel 6). Der Kontrast zum Priestertum nach Melchisedeks Weise wird durch eine genauere Aussage stärker.
+- Beleg: 2. Mose 28,1; 4. Mose 18,7; 2. Chronika 26,18; Hebräer 7,13–17.
+- Vorschlag (EN): Under the Mosaic covenant, the priests who served at the sanctuary came from Aaron’s family in the tribe of Levi, whereas David’s royal line came from Judah. King Uzziah was struck with disease when he usurped the Aaronic priests’ duty of burning incense.
+- Vorschlag (DE): Unter dem mosaischen Bund stammten die Priester am Heiligtum aus Aarons Familie im Stamm Levi, Davids Königslinie hingegen aus Juda. Als König Ussija sich beim Räuchern die Aufgabe der aaronitischen Priester anmasste, wurde er mit Aussatz geschlagen.
+- Gewicht: wichtig
