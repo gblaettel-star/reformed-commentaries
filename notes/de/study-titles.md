@@ -50,7 +50,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | theology-distinctives * | Die Lehren der Gnade |
 | how-we-got-our-bible | Wie wir zu unserer Bibel kamen |
 | justification * | Rechtfertigung allein aus Glauben |
-| sin | Die Wahrheit über die Sünde |
+| sin * | Die Wahrheit über die Sünde |
 | christ-old-testament | Christus im Alten Testament |
 | new-perspective * | Die Neue Paulusperspektive |
 | god-the-father * | Gott der Vater |
@@ -67,7 +67,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | the-tongue | Die Zunge |
 | reading-ot-well | Das Alte Testament gut lesen |
 | hermeneutics | Die Bibel richtig auslegen |
-| common-grace | Gottes Güte zu allen Menschen |
+| common-grace * | Gottes Güte zu allen Menschen |
 | christian-and-world | Als Christ in dieser Welt leben |
 | evangelism | Evangelisation |
 | christian-suffering | Wenn Christen leiden |
