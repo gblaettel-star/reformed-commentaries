@@ -234,3 +234,11 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - Keep related terms apart: solitude is «Alleinsein», silence «Schweigen», stillness «Stille»; dependence is «Abhängigkeit», not just «Vertrauen»; accountability is «einander Rechenschaft geben»; "a body of believers" is a «Gemeinde», not just some Christians; submission is «Unterordnung», not «Hingabe».
 - "Evangelical" is «evangelikal», never «evangelisch».
 - The host of the Supper is «der Gastgeber»; "in the elements" is «in Brot und Wein»; the regulative principle keeps its name.
+
+### From «Mehr, als du denkst» (31 Dec 2026)
+- "Pardon" is «Vergebung» or «Begnadigung», never «Freispruch» (that declares someone innocent). Union with Christ is «Vereinigung mit Christus».
+- God «macht uns gerecht» sounds like justification by inner change: say «In der Heiligung lehrt er uns auch, gerecht zu leben».
+- "Not X but Y" about moral improvement: «nicht bloss X», where the English doesn't reject X altogether.
+- «Hand und Fuss haben» means to be well thought out, not to be physical; «an Leib und Leben» means danger. «Durchsichtig für Gott» means God sees through us: «In unserem Leben scheint er durch».
+- A woman is «Christin», not «Christ».
+- Add no safeguard the English doesn't have (such as «und an ihn glauben»).

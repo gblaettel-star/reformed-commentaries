@@ -4,10 +4,11 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 
 | id | German title |
 |---|---|
-| grace-and-effort * | Gnade, Anstrengung und Heiligung |
+| grace-and-effort * | Aus Gnade mit ganzer Kraft |
 | new-believer * | Neu im Glauben |
 | fighting-sin | Der Kampf gegen Sünde und Versuchung |
 | good-works | Gute Werke |
+| more-than-imagined * | Mehr, als du denkst |
 | spiritual-disciplines * | Geistliche Übungen |
 | perfectionism | Perfektionismus und Selbstverurteilung |
 | grace-of-god | Die Gnade Gottes |
