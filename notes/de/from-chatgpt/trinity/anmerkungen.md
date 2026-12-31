@@ -79,3 +79,29 @@
 - Vorschlag (EN): No change to the content is needed; add Jude 20–21 to the verse file if a direct quotation is desired.
 - Vorschlag (DE): Keine inhaltliche Änderung nötig. Bitte Judas 20–21 in bibelstellen.md ergänzen, falls der Vers direkt zitiert werden soll.
 - Gewicht: kleiner Hinweis
+
+## Teil 4
+
+### Teil 4, Eine Person in drei Verkleidungen
+- Im Englischen steht: But Scripture shows the three persons existing at the same time and relating to one another. [...] Modalism turns all this into a kind of play-acting.
+- Problem: Die Taufe Jesu ist ein anschaulicher Beleg gegen eine zeitliche Abfolge von drei Rollen. Allerdings können heutige modalistische Bewegungen auch gleichzeitige Erscheinungsweisen Gottes annehmen und die Gebete Jesu als Ausdruck seiner wirklichen menschlichen Natur an die Gottheit erklären (z. B. Oneness Pentecostalism). Die zweite Aussage läuft Gefahr, ihnen bewusst vorgetäuschte Gebete zu unterstellen. Das stärkere biblische Argument ist die ewige, wirkliche Beziehung zwischen Vater und Sohn schon vor der Schöpfung (Johannes 17,5.24).
+- Beleg: Matthäus 3,16–17; Johannes 1,1–2; 17,5.24; Selbstbeschreibung einer UPCI-Region (https://www.bcupci.com/about-us/oneness/).
+- Vorschlag (EN): Even interpretations that allow simultaneous manifestations cannot adequately account for the Son's eternal relationship with the Father: Jesus speaks of the glory and love he shared with the Father before the world existed (John 17:5, 24).
+- Vorschlag (DE): Auch Erklärungen, die gleichzeitige Erscheinungsweisen zulassen, werden der ewigen Beziehung des Sohnes zum Vater nicht gerecht. Jesus spricht von der Herrlichkeit und Liebe, die er schon vor der Erschaffung der Welt beim Vater hatte (Johannes 17,5.24).
+- Gewicht: wichtig
+
+### Teil 4, Der Sohn als Geschöpf
+- Im Englischen steht: Jehovah’s Witnesses appeal to Colossians 1:15, where Christ is called “the firstborn of all creation”. But the next verse says, “by him all things were created, in heaven and on earth, visible and invisible” (Colossians 1:16).
+- Problem: Der Textzusammenhang und die Belege zu Erstgeborener sind ausgezeichnet. Die Zeugen Jehovas sind sich dieser Spannung aber bewusst; ihre Neue-Welt-Übersetzung fügt in 1,16–17 other (andere) hinzu und legt das als implizite Ausnahme für den Sohn aus. Der griechische Text (τὰ πάντα) enthält kein entsprechendes Wort. Zwar kann alles in manchen Zusammenhängen implizite Ausnahmen haben; gerade die umfassende Aufzählung und die Aussagen, dass alles für den Sohn geschaffen wurde, er vor allem ist und alles in ihm besteht, machen diese Einschränkung hier jedoch sachlich schlecht begründet. Das stärkere Argument nimmt ihre eigene Übersetzung auf.
+- Beleg: Kolosser 1,15–18; Johannes 1,1–3; Psalm 89,27; offizielle Studienbibel der Zeugen Jehovas (https://www.jw.org/en/library/bible/study-bible/books/colossians/1/).
+- Vorschlag (EN): Their translation supplies the word other in its rendering of Colossians 1:16–17, though the Greek simply speaks of all things. Paul's comprehensive list, the claim that all things were made for the Son, and the fact that he is before all things and sustains them point to his sovereignty over creation, not his membership in it.
+- Vorschlag (DE): Ihre Übersetzung ergänzt in Kolosser 1,16–17 das Wort andere, obwohl der griechische Text schlicht von allen Dingen spricht. Die umfassende Aufzählung, die Aussage, dass alles für den Sohn geschaffen wurde, und die Tatsache, dass er vor allem ist und alles in ihm besteht, weisen auf seine Herrschaft über die Schöpfung hin, nicht auf seine Zugehörigkeit zur Schöpfung.
+- Gewicht: wichtig
+
+### Teil 4, Der Sohn als Geschöpf
+- Im Englischen steht: His hearers understood him clearly: they picked up stones, saying, “you, being a man, make yourself God” (John 10:33). Jesus did not correct them by saying he was a lesser being.
+- Problem: Die Anklage der Gegner ist ein wichtiger Hinweis auf die Tragweite der Aussage, aber ihre Deutung ist nicht automatisch richtig. Jesus antwortet mit Psalm 82 und spricht davon, dass der Vater in ihm und er im Vater ist. Das ist der positive Abschluss des Arguments; die Einheit geht im Kontext über eine blosse Übereinstimmung des Willens hinaus. Die Behauptung, die Zuhörer hätten ihn eindeutig verstanden, lässt diese auslegungsbedürftige Antwort aus.
+- Beleg: Johannes 10,27–38; Psalm 82,6; Johannes 5,17–23.
+- Vorschlag (EN): His hearers took these words as a claim to deity (John 10:33). Jesus' response appeals to Scripture and culminates in his assertion of mutual indwelling with the Father (John 10:34–38), not in an admission that he is a lesser being.
+- Vorschlag (DE): Seine Zuhörer verstanden diese Worte als Anspruch auf Gottheit (Johannes 10,33). Jesus antwortete mit der Schrift und schliesslich mit der Aussage, dass der Vater in ihm und er im Vater ist (Johannes 10,34–38), nicht mit dem Eingeständnis, er sei ein geringeres Wesen.
+- Gewicht: wichtig
