@@ -145,3 +145,29 @@
 - Vorschlag (EN): The tearing of the temple curtain is a striking sign that God has acted. In light of Hebrews 10:19–22, we see in it a picture of the new access to God opened through Christ’s sacrificed body and blood.
 - Vorschlag (DE): Das Zerreissen des Tempelvorhangs ist ein eindrückliches Zeichen dafür, dass Gott gehandelt hat. Im Licht von Hebräer 10,19–22 erkennen wir darin ein Bild des neuen Zugangs zu Gott, den Christus durch seinen geopferten Leib und sein Blut eröffnet hat.
 - Gewicht: wichtig
+
+## Teil 5
+
+### Teil 5, The same call, new power
+- Im Englischen steht: The command is the same; the power to obey is new.
+- Problem: Die Fülle der neubundlichen Geistausgiessung ist neu. Der Geist wirkte aber schon in den Glaubenden des alten Bundes echtes Vertrauen und Gehorsam; sie waren nicht auf blosse eigene Kraft angewiesen. Zudem gilt das alttestamentliche Heiligkeitsgebot im neuen Bund nicht mitsamt sämtlichen damaligen kultischen und gesellschaftlichen Vorschriften in gleicher Weise.
+- Beleg: Psalm 51,10–12; 143,10; Hesekiel 36,26–27; Johannes 7,39; 1. Petrus 1,13–21; 1689, 19.3–5.
+- Vorschlag (EN): God’s call to holiness endures. The Spirit also worked in believers under the old covenant; through Christ, the promised new-covenant fullness of the Spirit now empowers God’s people.
+- Vorschlag (DE): Gottes Ruf zur Heiligkeit bleibt bestehen. Der Geist wirkte auch in den Glaubenden des alten Bundes. Durch Christus wirkt nun die verheissene Fülle des Geistes im neuen Bund mit Kraft in Gottes Volk.
+- Gewicht: wichtig
+
+### Teil 5, Holy already, and becoming holy
+- Im Englischen steht: Both are God’s work, and both involve our active obedience.
+- Problem: Die präzise reformierte Unterscheidung zwischen definitiver und fortschreitender Heiligung wird hier etwas verwischt. Die definitive Heiligung, als grundlegende Absonderung und Bruch mit der Herrschaft der Sünde bei der Vereinigung mit Christus, ist nicht ein durch aktiven Gehorsam mitbewirktes Ereignis. Unser Gehorsam folgt der schon geschehenen Heiligung, während er zum fortschreitenden Wachstum gehört. Auch die grammatische Vergangenheitsform in 1. Korinther 6,11 allein liefert nicht eine vollständige Lehre der zeitlichen Ordnung; der Kontext zeigt den Wechsel der Identität.
+- Beleg: 1. Korinther 6,11; Römer 6,1–14; Hebräer 10,10.14; Philipper 2,12–13.
+- Vorschlag (EN): Both are God’s work. The decisive setting apart in Christ is his gift, and from it flows our Spirit-enabled active obedience as we grow in holiness.
+- Vorschlag (DE): Beides ist Gottes Werk. Die grundlegende Absonderung in Christus ist sein Geschenk. Daraus fliesst unser vom Geist ermöglichter aktiver Gehorsam, während wir in der Heiligung wachsen.
+- Gewicht: wichtig
+
+### Teil 5, Holiness is necessary
+- Im Englischen steht: But holiness is its evidence: those God saves, he makes holy, and it shows. The verse is also a promise.
+- Problem: Die Annahme allein um Christi willen und die Notwendigkeit der Heiligung sind richtig zusammengehalten. Hebräer 12,14 beschreibt Heiligkeit aber nicht nur als nachträgliches Erkennungszeichen des Heils. Sie ist auch der von Gott gewirkte, notwendige Weg zur Vollendung (nicht der Verdienstgrund). Die Stelle ist unmittelbar Aufforderung und Warnung im Licht des kommenden Sehens des Herrn, nicht ausdrücklich eine eigenständige Verheissung. Eine etwas präzisere Formulierung kann die Warnung ernst nehmen, ohne ängstliche Glaubende auf ein unbestimmtes Mindestmass an Fortschritt zu verweisen.
+- Beleg: Hebräer 12,5–17; Epheser 2,8–10; Römer 6,22; 8,13–14.29–30; 1689, 13.1–3 und 17.1.
+- Vorschlag (EN): Holiness is the necessary fruit of salvation and the way along which God brings the redeemed to glory, never the meritorious ground of their acceptance. Hebrews calls us seriously to pursue it, trusting Christ and looking forward to seeing the Lord.
+- Vorschlag (DE): Heiligkeit ist die notwendige Frucht des Heils und der Weg, auf dem Gott die Erlösten zur Herrlichkeit führt, niemals der Verdienstgrund ihrer Annahme. Der Hebräerbrief fordert uns ernsthaft auf, danach zu streben, im Vertrauen auf Christus und in der Hoffnung, den Herrn zu sehen.
+- Gewicht: wichtig
