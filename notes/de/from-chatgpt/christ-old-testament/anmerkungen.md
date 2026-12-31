@@ -120,3 +120,50 @@
 - Vorschlag EN: The servant has a mission to restore Israel, which suggests that he is distinguishable from the nation, though Jewish interpreters may understand him as faithful Israel. If the prophet is speaking in 53:8, “my people” means Israel; the identity of the speaker is disputed. Christians see the servant's innocence, vicarious suffering, death and subsequent vindication as converging in Jesus.
 - Vorschlag DE: Der Knecht hat den Auftrag, Israel wiederherzustellen. Das spricht dafür, ihn vom Volk als Ganzem zu unterscheiden, auch wenn jüdische Ausleger ihn als das treue Israel verstehen können. Spricht in 53,8 der Prophet, meint ‹mein Volk› Israel; die Identität des Sprechers ist jedoch umstritten. Christen sehen Jesu Unschuld, stellvertretendes Leiden, Tod und anschliessende Rechtfertigung durch Gott in der Knechtsgestalt vereint.
 - Gewicht: wichtig
+
+### Teil 4, The promise to David
+- Im Englischen steht: Jewish readers expect a human king reigning in Jerusalem, followed by his descendants.
+- Problem: Dies trifft auf die Auffassung Maimonides' zu (vgl. Mischne Tora, Könige 12). Jüdische Vorstellungen von der messianischen Zukunft sind jedoch vielfältig; nicht alle vertreten dieselbe Art von Dynastie oder eine einzelne menschliche Gestalt. 2. Samuel 7,13–16 spricht zunächst von Salomo und Davids Dynastie; die christologische Erfüllung ist im Neuen Testament durch Lukas 1,32–33 ausdrücklich bezeugt.
+- Beleg: Maimonides, Mischne Tora, Gesetze der Könige 11–12; https://www.myjewishlearning.com/article/afterlife-the-messiah-101/
+- Vorschlag EN: In the traditional view represented by Maimonides, a human Davidic king will restore the kingdom. Christians understand the promise to the dynasty as ultimately fulfilled in the one risen son of David.
+- Vorschlag DE: Nach der traditionellen, von Maimonides vertretenen Sicht wird ein menschlicher König aus Davids Linie das Königreich wiederherstellen. Christen verstehen die Verheissung an die Dynastie als letztlich erfüllt in dem einen auferstandenen Sohn Davids.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Psalms 2 and 110
+- Im Englischen steht: The New Testament quotes it more than any other Old Testament verse ...
+- Problem: Psalm 110,1 gehört zweifellos zu den häufigsten Zitaten bzw. Anspielungen. Eine genaue Rangfolge hängt jedoch von der Zählung direkter Zitate, Synoptikerparallelen und Anspielungen ab. Die abrahambezogene rabbinische Lesart findet sich etwa in Nedarim 32b. Psalm 2,7 ist zunächst königlich-inthronisierende Sprache; er lehrt nicht ohne weitere Auslegung eine zeitliche Entstehung der ewigen Gottessohnschaft.
+- Beleg: Nedarim 32b; Apostelgeschichte 2,34–35; Hebräer 1,5.13; Markus 12,35–37.
+- Vorschlag EN: Psalm 110:1 is among the most frequently quoted and alluded-to Old Testament verses in the New Testament.
+- Vorschlag DE: Psalm 110,1 gehört zu den Stellen des Alten Testaments, die im Neuen Testament am häufigsten zitiert oder aufgegriffen werden.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Isaiah's child and branch: Jesaja 7,14
+- Im Englischen steht: The Hebrew word almah means a young woman of marriageable age ... perhaps Hezekiah or a son of Isaiah. ... the Greek translation made by Jews before Christ used the word for virgin ...
+- Problem: Almah bezeichnet eine junge Frau, häufig im heiratsfähigen Alter; Jungfräulichkeit ist nicht ausgeschlossen, aber nicht aus dem Wort allein bewiesen. Das griechische parthenos bedeutet gewöhnlich Jungfrau, ist jedoch ebenfalls nicht in jedem Gebrauch technisch eindeutig (1. Mose 34,3 LXX). Die Lesart ist vorchristlich, nicht eine christliche Änderung. Hiskia kann nach der gewöhnlichen Chronologie bereits vor der syrisch-ephraimitischen Krise geboren gewesen sein (2. Könige 16,2; 18,2; Datierung und Mitregentschaft umstritten). Die unmittelbare Identität des Kindes bleibt offen; Matthäus 1,23 ist der feste Grund der christlichen Anwendung auf Jesus. Jesaja 8,8.10 greift Immanuel auf, Kapitel 9 nicht den Namen ausdrücklich, sondern die königliche Kindverheissung.
+- Vorschlag EN: The Hebrew word does not by itself determine virginity. The sign belongs to Ahaz's historical setting, though the child's immediate identity is disputed. The pre-Christian Greek translation uses parthenos, normally meaning virgin, and Matthew identifies the ultimate fulfilment in Jesus. Isaiah 8 echoes Immanuel, and chapter 9 develops the promise of a royal child.
+- Vorschlag DE: Das hebräische Wort bestimmt für sich allein nicht, ob eine Jungfrau gemeint ist. Das Zeichen gehört in die geschichtliche Situation des Ahas, auch wenn die unmittelbare Identität des Kindes umstritten ist. Die vorchristliche griechische Übersetzung verwendet parthenos, gewöhnlich Jungfrau; Matthäus erkennt in Jesus die endgültige Erfüllung. Jesaja 8 greift Immanuel auf, Kapitel 9 entfaltet die Verheissung eines königlichen Kindes.
+- Gewicht: wichtig
+
+### Teil 4, Isaiah's child and branch: Jesaja 9,6–7
+- Im Englischen steht: Many Jewish interpreters, from rabbinic times, identified the child as Hezekiah, and read most of the titles as describing God ...
+- Problem: Raschi erklärt den wunderbaren Ratgeber, starken Gott und Vater der Ewigkeit als Gott, der Hiskia Friedefürst nennt; die Wiedergabe ist fair. Die hebräischen Verben in 9,6 stehen in der Perfektform (das Kind ist geboren), was eine historische Geburt oder eine prophetisch als gewiss dargestellte Zukunft zulässt. Der gemeinsame Titel el gibbor in 10,21 ist ein starkes Indiz, setzt aber für sich allein nicht abschliessend fest, wie die lange Namensformel in 9,6 syntaktisch zu gliedern ist. Ewigkeitsverheissungen können auf die Dynastie bezogen werden. Die christliche Deutung gewinnt Kraft im Zusammenhang mit Lukas 1,32–33 und Jesaja 11, nicht durch einen isolierten Titelbeweis.
+- Beleg: Raschi zu Jesaja 9,5 (jüdische Verszählung), https://www.sefaria.org/Isaiah.9.5?lang=bi&with=Rashi ; Jesaja 10,21; Lukas 1,32–33.
+- Vorschlag EN: Rashi interprets the divine titles as referring to the God who names Hezekiah prince of peace. Christians find the natural reading of the titles applied to the child especially significant in light of Isaiah 10:21, and see the unending kingdom ultimately realised in Christ.
+- Vorschlag DE: Raschi bezieht die göttlichen Titel auf Gott, der Hiskia Friedefürst nennt. Christen sehen in der naheliegenden Lesart, die Titel auf das Kind zu beziehen, gerade angesichts von Jesaja 10,21 eine bedeutsame Aussage. Das unendliche Königreich sehen sie letztlich in Christus verwirklicht.
+- Gewicht: wichtig
+
+### Teil 4, Bethlehem, the donkey and the Branch
+- Im Englischen steht: The Targum on Micah reads it of the Messiah ... Christians hear in it a hint of the one who existed before he was born.
+- Prüfung: Der messianische Bezug in Targum Jonathan zu Micha 5,1 (jüdische Verszählung) ist belegt. Die Targumfassung spricht vom Namen des Messias, der von früher her genannt ist; sie ist kein unmittelbarer jüdischer Beleg seiner persönlichen Präexistenz. Die hebräische Wendung über alte Tage kann auf die davidische Herkunft verweisen; sie impliziert nicht zwingend Ewigkeit im metaphysischen Sinn. Die Formulierung ‹hint› ist deswegen angemessen. Jeremia 33,16 verwendet dieselbe Namensformel im Zusammenhang mit Jerusalem, ein gutes Gegenargument gegen einen alleinigen Gottheitsbeweis aus Jeremia 23,6.
+- Beleg: Targum Jonathan zu Micha 5,1; Micha 5,2; Jeremia 23,5–6; 33,16.
+- Vorschlag EN: The ancient origins can refer to the Davidic line. In light of the wider New Testament testimony, Christians also hear an echo of Christ's pre-existence; the phrase alone does not settle the question.
+- Vorschlag DE: Die Herkunft aus alter Zeit kann sich auf die davidische Linie beziehen. Im Licht des ganzen neutestamentlichen Zeugnisses hören Christen darin auch einen Anklang an Christi Präexistenz; die Wendung allein entscheidet die Frage nicht.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, The son of man
+- Im Englischen steht: Many Jewish interpreters read this figure as a symbol of Israel ... The Talmud (Sanhedrin 98a) ...
+- Prüfung: Die Talmudstelle ist genau wiedergegeben. Die starke kollektive Lesart stützt sich auf Daniel 7,18.22.27; die Menschenähnliche Gestalt kann als repräsentativer König des Volkes verstanden werden (wie die Tiere Könige bzw. Reiche darstellen). Der wolkentragende Menschensohn kommt in Daniel 7,13 zum Alten an Tagen, nicht ausdrücklich vom Himmel zur Erde. Im Neuen Testament verbindet Markus 14,62 Daniel 7 mit Psalm 110,1; die Auslegung umfasst Erhöhung und endzeitliche Offenbarung, nicht einfach nur die Wiederkunft. Die Vergleichsbeobachtung zum Esel ist gut, sofern der Talmud nicht als Beleg zweier Kommen dargestellt wird.
+- Beleg: https://www.sefaria.org/Sanhedrin.98a ; Daniel 7,13–14.18.22.27; Markus 14,62.
+- Vorschlag EN: Daniel sees the humanlike figure approaching the Ancient of Days and receiving the kingdom. Jesus combines this image with Psalm 110, presenting himself as the suffering and vindicated king who will be revealed in glory.
+- Vorschlag DE: Daniel sieht die menschliche Gestalt zum Alten an Tagen kommen und das Königreich empfangen. Jesus verbindet dieses Bild mit Psalm 110 und zeigt sich als der leidende und von Gott bestätigte König, der in Herrlichkeit offenbar werden wird.
+- Gewicht: wichtig
