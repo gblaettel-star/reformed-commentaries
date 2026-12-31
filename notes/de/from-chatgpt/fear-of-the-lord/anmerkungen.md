@@ -215,3 +215,51 @@
 - Vorschlag EN: Paul calls the church to live out its salvation in humble, earnest obedience, precisely because God works among and within them; he is not urging them to earn salvation or live in fear of losing it.
 - Vorschlag DE: Paulus ruft die Gemeinde dazu auf, ihre Errettung in demütigem, ernsthaftem Gehorsam auszuleben, gerade weil Gott unter ihnen und in ihnen wirkt. Er fordert sie nicht auf, sich das Heil zu verdienen oder in Angst vor seinem Verlust zu leben.
 - Gewicht: wichtig
+
+### Teil 6, A fortress and a fountain
+- Im Englischen steht: A home shaped by the fear of God is a safe place to grow up.
+- Problem: Als Weisheitsgrundsatz gut, aber weder Gottesfurcht eines Elternteils noch das Aufwachsen in einem christlichen Haushalt garantiert emotionale oder körperliche Sicherheit oder die Bekehrung der Kinder. Der Nachsatz über Sprüche als keine Garantien sollte möglichst unmittelbar anschliessen.
+- Beleg: Sprüche 14,26–27; Hiob 1,4–5.18–19.
+- Vorschlag EN: A home genuinely shaped by godly reverence ought to offer children a refuge, though this wisdom saying is not a guarantee of safety or their future faith.
+- Vorschlag DE: Ein Zuhause, das wirklich von Gottesfurcht geprägt ist, soll Kindern Zuflucht bieten. Dieser Weisheitsspruch ist jedoch keine Garantie für ihre Sicherheit oder ihren späteren Glauben.
+- Gewicht: wichtig
+
+### Teil 6, What God promises
+- Im Englischen steht: The holy God, before whom angels cover their faces, draws near in friendship to those who fear him. Reverence does not keep God at a distance; it is the way into his closest fellowship.
+- Problem: Hebräisch sod in Psalm 25,14 bezeichnet den vertraulichen Rat oder die vertraute Gemeinschaft. Der zweite Halbvers erklärt den Bundesbezug. Gottesfurcht verdient diesen Zugang nicht; Bundesgemeinschaft ist Gottes Geschenk, und er offenbart seinen Bund.
+- Beleg: Psalm 25,8–15; Jeremia 32,38–41.
+- Vorschlag EN: The Lord grants confidential fellowship to those who fear him, making his covenant known. This reverence is a response to his gracious invitation, not the price of admission.
+- Vorschlag DE: Der Herr schenkt denen, die ihn fürchten, vertraute Gemeinschaft und macht ihnen seinen Bund bekannt. Die Ehrfurcht ist eine Antwort auf seine gnädige Einladung, nicht der Preis des Zugangs.
+- Gewicht: wichtig
+
+### Teil 6, What God promises
+- Im Englischen steht: And they are proverbs, not guarantees…
+- Problem: Die wichtige Einschränkung steht direkt nach Zitaten aus Psalm 25, Psalm 34 und Psalm 31. Diese sind formal keine Sprüche, sondern Gebete und Lieder mit poetischen Zusagen in ihrem jeweiligen Zusammenhang. Nicht jede solche Zusage darf aber als Garantie materieller Versorgung oder Leidfreiheit verstanden werden.
+- Beleg: Psalm 25,16–22; 31,9–16; 34,19–20; Sprüche 14,26–27.
+- Vorschlag EN: Proverbs are wisdom sayings about the ordinary patterns of God's world; the Psalms likewise express trust in God's faithful care without guaranteeing prosperity or freedom from suffering.
+- Vorschlag DE: Die Sprüche sind Weisheitsworte darüber, wie Gottes Welt gewöhnlich funktioniert. Auch die Psalmen drücken Vertrauen auf Gottes treue Fürsorge aus, ohne Wohlstand oder Leidfreiheit zu garantieren.
+- Gewicht: wichtig
+
+### Teil 6, Remembered by God
+- Im Englischen steht: God does, and writes their names in his book.
+- Problem: Maleachi beschreibt ein Gedenkbuch für die Gottesfürchtigen im Zusammenhang des kommenden Gerichtstages und der Unterscheidung von Gerechten und Gottlosen. Er sagt nicht ausdrücklich, dass jedes Treffen einer Bibelgruppe einen neuen Eintrag in Gottes Buch der Erlösten erzeugt. Die schöne Anwendung sollte als Erinnerung an Gottes Wahrnehmen formuliert werden.
+- Beleg: Maleachi 3,13–18; Offenbarung 20,12.15.
+- Vorschlag EN: God notices their faithful fellowship, just as he noticed those who feared him in Malachi's day.
+- Vorschlag DE: Gott nimmt ihre treue Gemeinschaft wahr, wie er auch in den Tagen Maleachis diejenigen wahrnahm, die ihn fürchteten.
+- Gewicht: wichtig
+
+### Teil 6, How it grows
+- Im Englischen steht: Fear and faith grew together as they saw what God had done.
+- Problem: 2. Mose 14,31 berichtet eine konkrete Reaktion Israels auf Gottes Rettung, nicht deren dauerhaftes Wachstum; bereits die folgenden Kapitel erzählen von Murren und Unglauben. Die Verbindung von Furcht und Glauben in diesem Augenblick ist gut belegt.
+- Beleg: 2. Mose 14,30–31; 15,22–24; 16,2–3.
+- Vorschlag EN: In that moment fear and faith went together as Israel saw what God had done.
+- Vorschlag DE: In diesem Augenblick gingen Gottesfurcht und Glaube Hand in Hand, als Israel sah, was Gott getan hatte.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, The whole duty, and the end
+- Im Englischen steht: And one day all creation will join in. … For the redeemed, that fear will be pure joy…
+- Problem: Offenbarung 15,4 spricht von allen Nationen, die Gottes gerechte Taten anerkennen und anbeten. Das bedeutet keine universale Errettung jedes Menschen. Der Zusatz ‹for the redeemed› grenzt dies bereits ein; gegebenenfalls die gemeinsame Anerkennung seiner Herrschaft von der freudigen Anbetung der Erlösten noch deutlicher unterscheiden.
+- Beleg: Offenbarung 15,2–4; 20,11–15; Philipper 2,9–11.
+- Vorschlag EN: One day all will acknowledge God's righteous rule; for the redeemed that reverence will be pure joy in his presence forever.
+- Vorschlag DE: Eines Tages werden alle Gottes gerechte Herrschaft anerkennen. Für die Erlösten wird diese Ehrfurcht reine Freude in seiner Gegenwart in Ewigkeit sein.
+- Gewicht: kleiner Hinweis
