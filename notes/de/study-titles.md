@@ -76,7 +76,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | incarnation * | Gott wird Mensch |
 | life-of-jesus * | Das Leben, die Gleichnisse und die Wunder Jesu |
 | names-of-christ * | Die Namen und Ämter Christi |
-| resurrection | Die Auferstehung Jesu |
+| resurrection * | Die Auferstehung Jesu |
 | reading-nt-well | Das Neue Testament gut lesen |
 | trinity | Die Dreieinigkeit |
 | pictures-of-god | Bilder für Gott |

@@ -469,3 +469,10 @@ This is the model for all studies from here on. ChatGPT’s version read better 
 - Commands put into the devil’s or God’s mouth as a list are hard to follow; tell what happened.
 - An overview of the parts is a numbered list (`+ ` lines in the text file), in both languages.
 - Not taken: weaker wording of what Jesus asks («konnte ein Weg des Leidens sein»; Luke 9:23), and «Das erwartet dich» stays, as in all studies.
+
+### ChatGPT translates, we check: «Die Auferstehung Jesu» (31 Dec 2026)
+- **How it works.** On the branch `chatgpt`, `notes/de/from-chatgpt/<study>/` holds `AUFTRAG.md` (the rules), `englisch.txt` and `bibelstellen.md` (every verse in the exact Elberfelder wording). ChatGPT saves `de/teil-N.txt` there, two parts at a time. Garry passes the messages on. Nothing goes to `main` until it has been checked.
+- **What was good:** every quotation exact, nothing left out, flowing sentences, honest notes on weak places in the English.
+- **What still needs the last read:** a wrong pronoun («Das Christentum … Er verweist»); sentences beginning with a small letter inside a quotation; official words («beschaffen sein», «vertritt die Auffassung»); words of a position in quotation marks; glosses that sound like a dictionary; em dashes for colons.
+- List in `bibelstellen.md` also the verses the English quotes without naming a verse number (Psalm 110,1 was missing).
+- Its notes on the English are worth taking seriously: all four were right.
