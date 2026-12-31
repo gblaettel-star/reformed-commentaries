@@ -27,6 +27,8 @@ def walk(e, d, path, out):
     elif isinstance(e, str) and path.split('.')[-1] not in AUTO and path.split('.')[-1] not in ('type',):
         if not isinstance(d, str): out.append('%s: not text' % path); return
         te = re.findall(r'</?([a-z0-9]+)', e); td = re.findall(r'</?([a-z0-9]+)', d)
+        if sorted(te) != sorted(td):   # a study named in the German may carry <em data-study> where the English has plain words
+            td = re.findall(r'</?([a-z0-9]+)', re.sub(r'<em data-study="[^"]+">(.*?)</em>', r'\1', d))
         if sorted(te) != sorted(td): out.append('%s: tags differ (%s vs %s)' % (path, ' '.join(te)[:80], ' '.join(td)[:80]))
         if e.strip() and not d.strip(): out.append('%s: empty' % path)
 

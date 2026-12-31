@@ -195,11 +195,19 @@ ChatGPT, asked for every weakness, made 123 suggestions on the German; an indepe
 
 ## Learned from the outside check of the first study (31 Dec 2026)
 
-ChatGPT read parts 3 and 4 of «Gnade, Mühe und Heiligung» beside the English: style 8 and 8, faithfulness 8 and 9. Of 28 suggestions about 19 were worth acting on.
+ChatGPT read parts 3 and 4 of «Gnade, Anstrengung und Heiligung» beside the English: style 8 and 8, faithfulness 8 and 9. Of 28 suggestions about 19 were worth acting on.
 - **Don't explain an image away.** Keep the concrete picture and the point: "a different kind of washing up" is «ein anderes Abwaschen», not «mit einem anderen Herzen».
 - **"A good picture of" is a comparison**, «ein gutes Bild für», not «So sieht … aus».
 - **Add no motive.** "Effort says" is «Wer sich müht», not «Wer sich aus Gnade müht».
 - **People «arbeiten» or «handeln», God «wirkt».** «Wir wirken» sounds unnatural today.
 - **«…» needs the exact form of the word**, also when it is explained: «unterweist», not «unterweisen».
 - **Name what is confessed or prayed for:** «bekenne deine Schuld», not «bekenne es»; «deswegen gebetet», not «dafür gebetet», for something bad.
-- Not taken: «Volk» for «Gemeinde» (his people, in the setting of a local church), and «Anstrengung» for «Mühe», the word this study uses throughout.
+- Not taken: «Volk» for «Gemeinde» (his people, in the setting of a local church), as German Christians say it.
+- "Effort" is «Anstrengung», «sich anstrengen» (ChatGPT’s suggestion, chosen by Garry), not «Mühe».
+
+### From «Grundlagen für neue Christen» (31 Dec 2026)
+ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unseen. Its own German keeps closer to the English than ours («Das christliche Leben ist eine Reise», «eine Person desselben Geschlechts»); it helps most as a critic.
+- **Doctrinal words stay exact when the sentence is made smoother.** Christ's obedience is «zugerechnet», not «angerechnet»; Jesus did not take Peter back («nahm ihn wieder an» sounds as if he had been cast off) but «richtete ihn wieder auf»; "baptised believers" are «wer glaubt und getauft ist», not «getaufte Christen».
+- "God wants you to know" is «Gott will», not the weaker «möchte».
+- To grow is «im Glauben wachsen»; to follow Jesus is «ihm nachfolgen»; baptised as a believer: «auf den eigenen Glauben hin getauft».
+- Someone nervous about "going to church" dreads «einen Gottesdienst zu besuchen», not «in eine Gemeinde zu gehen».
