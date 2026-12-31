@@ -10,8 +10,8 @@
 
 ### Teil 0, Why God speaks in pictures
 - Im Englischen steht: John Calvin compared this to a nurse speaking simply to a small child.
-- Problem: Der Vergleich ist sachlich passend; die genaue Fundstelle sollte genannt werden. Calvin gebraucht das Bild vom Lallen einer Amme in der Diskussion anthropomorpher Rede von Gott.
-- Beleg: Calvin, Institutio 1.13.1.
+- Problem: Der Vergleich ist sachlich passend; die genaue Fundstelle sollte genannt werden. Calvin gebraucht das Bild vom Lallen einer Amme in der Diskussion anthropomorpher Rede von Gott. Die Stelle wurde in der englischen Übersetzung Henry Beveridges (1845) abgeglichen.
+- Beleg: Calvin, Institutio 1.13.1 (https://www.ectypal.net/calvin/accommodation/).
 - Vorschlag EN: Calvin likened God's accommodation to the way nurses lisp to infants (Institutes 1.13.1).
 - Vorschlag DE: Calvin verglich Gottes Entgegenkommen mit einer Amme, die in der einfachen Sprache eines Säuglings mit ihm spricht (Institutio 1.13.1).
 - Gewicht: kleiner Hinweis
@@ -90,8 +90,8 @@
 
 ### Teil 2, The host
 - Im Englischen steht: In the ancient world a host who welcomed a guest to his table was bound to protect him.
-- Problem: Gastschutz war eine bedeutende Sitte, doch eine universale verbindliche Regel allein aufgrund der Tischgemeinschaft ist zu absolut. Psalm 23,5 schildert ausdrücklich Tisch, Feinde, Salbung und überfliessenden Becher, nicht einen rechtlichen Gastschutzvertrag. Das Bild vom Gastgeber ist plausibel, auch wenn manche Ausleger den Hirtenrahmen weitergeführt sehen.
-- Beleg: Psalm 23,1–6; 1. Mose 19,1–8 (Erzählung, nicht moralisches Vorbild); Richter 19,20–24.
+- Problem: Gastschutz war eine bedeutende Sitte und eine anerkannte Pflicht des Gastgebers, wie die Fachliteratur bestätigt. Die Formulierung ist für den alten Orient daher grundsätzlich vertretbar; sie sollte lediglich nicht als universale rechtliche Garantie allein aufgrund der Tischgemeinschaft verstanden werden. Psalm 23,5 schildert ausdrücklich Tisch, Feinde, Salbung und überfliessenden Becher, nicht einen rechtlichen Gastschutzvertrag. Das Bild vom Gastgeber ist plausibel, auch wenn manche Ausleger den Hirtenrahmen weitergeführt sehen.
+- Beleg: Psalm 23,1–6; 1. Mose 19,1–8 (Erzählung, nicht moralisches Vorbild); Richter 19,20–24; Victor H. Matthews, Hospitality and Hostility in Judges 4 (1991), https://doi.org/10.1177/014610799102100103; Andrew E. Arterbury, Entertaining Angels, https://www.sbl-site.org/wp-content/uploads/2025/01/Arterbury_Entertaining.pdf.
 - Vorschlag EN: Ancient hospitality often involved an expectation of protection. In Psalm 23 the Lord openly honors and provides for the psalmist even in the presence of enemies.
 - Vorschlag DE: Zur antiken Gastfreundschaft gehörte häufig die Erwartung von Schutz. In Psalm 23 ehrt und versorgt der Herr den Psalmisten offen, selbst angesichts seiner Feinde.
 - Gewicht: wichtig
