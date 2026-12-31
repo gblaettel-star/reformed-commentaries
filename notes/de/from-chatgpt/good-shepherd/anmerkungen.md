@@ -95,3 +95,45 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): The shepherd’s care brings David home to the LORD’s presence throughout his days. In Christ we know that this fellowship will not end even at death.
 - Vorschlag (DE): Die Fürsorge des Hirten führt David heim in die Gegenwart des Herrn, alle Tage seines Lebens. In Christus wissen wir, dass diese Gemeinschaft selbst mit dem Tod nicht endet.
 - Gewicht: kleiner Hinweis
+
+## Teil 4
+
+### Teil 4, Hirten, die sich selbst weideten
+- Im Englischen steht: A shepherd who eats the flock is the worst betrayal the trade can imagine.
+- Problem: Das Bild von Sacharja 11,16 ist sehr scharf. Ein Hirte im alten Israel durfte aber durchaus am Ertrag der Herde teilhaben, auch am Fleisch. Der Verrat liegt darin, sich anvertraute Tiere zum eigenen Vorteil anzueignen und die Hirtenpflichten zu verweigern, nicht in jedem Verzehr von Schafsfleisch. Das gilt auch für Hesekiel 34,2–4.
+- Beleg: Hesekiel 34,2–4; Sacharja 11,16–17; 1. Korinther 9,7.
+- Vorschlag (EN): A shepherd who exploits the flock for himself and refuses to care for it betrays the very purpose of his work.
+- Vorschlag (DE): Ein Hirte, der die Herde für sich ausnutzt und sich weigert, für sie zu sorgen, verrät den eigentlichen Sinn seiner Arbeit.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Ich, ich selbst
+- Im Englischen steht: Notice that he searches “on a day of clouds and thick darkness” (Ezekiel 34:12).
+- Problem: Grammatisch bezieht sich der Tag des Gewölks und des Wolkendunkels auf die Zeit der Zerstreuung, nicht auf den Zeitpunkt der Suche. Im geschichtlichen Kontext ist es das Unheil des Gerichts und des Exils. Gott verspricht, die Zerstreuten aus den Orten ihrer Zerstreuung zu retten. Das schöne Bild der Suche im Unwetter kann als Illustration stehen bleiben; die Satzbeziehung sollte aber korrigiert werden.
+- Beleg: Hesekiel 34,11–13, besonders das Ende von Vers 12; vgl. Hesekiel 30,3; Joel 2,2.
+- Vorschlag (EN): Notice that the sheep were scattered on a day of clouds and thick darkness (Ezekiel 34:12). God promises to rescue them from all the places where they were scattered. Even the darkest day cannot put his people beyond his reach.
+- Vorschlag (DE): Beachte, dass die Schafe am Tage des Gewölks und des Wolkendunkels zerstreut wurden (Hesekiel 34,12). Gott verspricht, sie aus allen Orten ihrer Zerstreuung zu retten. Selbst der dunkelste Tag kann sein Volk nicht ausserhalb seiner Reichweite bringen.
+- Gewicht: wichtig
+
+### Teil 4, Ich, ich selbst
+- Im Englischen steht: And he does every job the bad shepherds left undone: [...] (Ezekiel 34:16).
+- Problem: Die Gegenüberstellung von Vers 4 und Vers 16 ist ausgezeichnet. Der zweite Halbvers von Vers 16 und die Verse 17–22 gehören aber entscheidend zur Verheissung: Der gute Hirte richtet auch zwischen den Schafen. Er schützt die Schwachen unter anderem vor den gewalttätigen Starken. Das Gericht betrifft nicht nur die schlechten Hirten.
+- Beleg: Hesekiel 34,16–22.
+- Vorschlag (EN): He also judges between sheep and sheep, protecting the weak from the strong who have pushed them aside (Ezekiel 34:16–22). His care includes justice within the flock.
+- Vorschlag (DE): Er richtet auch zwischen den Schafen und schützt die Schwachen vor den Starken, die sie weggedrängt haben (Hesekiel 34,16–22). Zu seiner Fürsorge gehört auch Gerechtigkeit innerhalb der Herde.
+- Gewicht: wichtig
+
+### Teil 4, Alles ist vorbereitet
+- Im Englischen steht: When Matthew tells of the wise men, he quotes Micah: “from you shall come a ruler who will shepherd my people Israel” (Matthew 2:6).
+- Problem: Matthäus gibt die Antwort der Schriftgelehrten wieder, in der Micha 5,2 mit einer Formulierung verbunden wird, die aus 2. Samuel 5,2 stammt bzw. darauf anspielt. Gerade die zitierten Worte über das Weiden des Volkes sind in dieser Form nicht in Micha 5,2 enthalten. Die Verbindung mit der Berufung Davids stärkt die Aussage dieses Studienabschnitts.
+- Beleg: Matthäus 2,4–6; Micha 5,2.4; 2. Samuel 5,2.
+- Vorschlag (EN): When Matthew tells of the wise men, the chief priests and scribes cite Micah’s prophecy of Bethlehem in words that also recall God’s commission to David to shepherd Israel (Matthew 2:6; Micah 5:2; 2 Samuel 5:2).
+- Vorschlag (DE): Als Matthäus von den Weisen erzählt, führen die Hohenpriester und Schriftgelehrten Michas Verheissung über Bethlehem an und gebrauchen Worte, die auch an Gottes Auftrag an David erinnern, Israel zu weiden (Matthäus 2,6; Micha 5,2; 2. Samuel 5,2).
+- Gewicht: wichtig
+
+### Teil 4, Alles ist vorbereitet
+- Im Englischen steht: And when Jesus stood up in Jerusalem and said “I am the good shepherd”, his hearers, steeped in Ezekiel, knew exactly what he was claiming.
+- Problem: Der Bezug zu Hesekiel 34 ist gut begründet, aber die Behauptung über das Verständnis der Zuhörer widerspricht der erzählerischen Vorsicht des Johannes: In 10,6 verstehen sie das erste Bild nicht; in 10,19–21 kommt es zu einer Spaltung. Die Aussage Jesu kann als Erfüllung der Verheissung erläutert werden, ohne allen Zuhörern volles Verständnis zuzuschreiben.
+- Beleg: Johannes 10,6.11.19–21.24–30; Hesekiel 34,11.23–24.
+- Vorschlag (EN): When Jesus said that he was the good shepherd in Jerusalem, his words recalled God’s promises in Ezekiel 34, whether or not each hearer understood the full claim.
+- Vorschlag (DE): Als Jesus in Jerusalem sagte, er sei der gute Hirte, erinnerten seine Worte an Gottes Verheissungen in Hesekiel 34, auch wenn nicht jeder Zuhörer die ganze Tragweite seiner Aussage verstand.
+- Gewicht: wichtig
