@@ -27,3 +27,21 @@
 - Vorschlag (EN): In all God's works towards creation the three persons act inseparably, each according to his distinct personal relation; only the Son became incarnate.
 - Vorschlag (DE): In allem, was Gott an seiner Schöpfung tut, wirken die drei Personen ungetrennt, jede gemäss ihrer besonderen personalen Beziehung. Allein der Sohn wurde Mensch.
 - Gewicht: wichtig
+
+## Teil 2
+
+### Teil 2, Der Sohn ist Gott
+- Im Englischen steht: The Son creates, forgives sins, receives worship and will judge the world: all things only God can do.
+- Problem: Die Kombination dieser Aussagen trägt die volle Gottheit des Sohnes sehr gut. Die Bibel kennt aber auch Menschen, denen Gott eine stellvertretende richterliche Aufgabe gibt (Matthäus 19,28; 1. Korinther 6,2), sowie die Verkündigung der Sündenvergebung durch die Jünger (Johannes 20,23). Entscheidend ist, dass Jesus in eigener göttlicher Autorität handelt, als Schöpfer aller Dinge, und die dem wahren Gott gebührende Ehre empfängt.
+- Beleg: Markus 2,5–12; Johannes 1,3; 5,21–23.27; 20,23.28; Matthäus 19,28.
+- Vorschlag (EN): The Son creates all things, forgives sins with divine authority, receives the worship due to God and will judge the world. Together these attest his full deity.
+- Vorschlag (DE): Der Sohn erschafft alle Dinge, vergibt Sünden mit göttlicher Autorität, empfängt die Anbetung, die Gott gebührt, und wird die Welt richten. Zusammen bezeugen diese Aussagen seine volle Gottheit.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Was mit ‹Person› gemeint ist
+- Im Englischen steht: The Spirit eternally proceeds from the Father and the Son.
+- Problem: Die Aussage entspricht exakt dem reformiert-baptistischen Bekenntnis. Im Zusammenhang des vorherigen Zitats aus Johannes 15,26 könnte der Eindruck entstehen, dieser eine Vers lehre für sich allein ausdrücklich auch den ewigen Ausgang vom Sohn. Jesus spricht dort ausdrücklich vom Ausgang vom Vater und von der Sendung durch den Sohn. Die westliche Bekenntnisaussage beruht auf einer Zusammenschau der Texte; die orthodoxe Ostkirche versteht den ewigen Ausgang anders, ohne die Gottheit des Geistes zu bestreiten. Eine kurze Begründung wäre hilfreich und fair.
+- Beleg: Johannes 14,26; 15,26; 16,13–15; Römer 8,9; Galater 4,6; Bekenntnis von 1689, Kapitel 2.3.
+- Vorschlag (EN): In the language of the Western and Reformed confessions, the Spirit eternally proceeds from the Father and the Son. John 15:26 explicitly speaks of his procession from the Father; our confession reads this alongside the texts that speak of the Spirit of the Son and his relation to him (John 16:14–15; Galatians 4:6).
+- Vorschlag (DE): In der Sprache der westlichen und reformierten Bekenntnisse geht der Geist ewig vom Vater und vom Sohn aus. Johannes 15,26 spricht ausdrücklich von seinem Ausgang vom Vater. Unser Bekenntnis liest diese Stelle zusammen mit den Texten, die vom Geist des Sohnes und seiner Beziehung zu ihm sprechen (Johannes 16,14–15; Galater 4,6).
+- Gewicht: wichtig
