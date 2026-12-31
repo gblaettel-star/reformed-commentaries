@@ -39,3 +39,35 @@
 - Vorschlag EN: The king who had been humbled now praised the very rule of God he had once disregarded.
 - Vorschlag DE: Der gedemütigte König pries nun gerade die Herrschaft Gottes, die er zuvor missachtet hatte.
 - Gewicht: kleiner Hinweis
+
+### Teil 2, Holding all things
+- Im Englischen steht: Providence has two sides.
+- Problem: Als pädagogische Zweiteilung vertretbar, doch die folgende Studie über Vorsehung verwendet die drei klassischen Aspekte Erhaltung, Mitwirkung und Regierung. Hier sollte die Mitwirkung zumindest eingeordnet werden.
+- Beleg: Bekenntnis von 1689, 5.1–3; Hebräer 1,3; Apostelgeschichte 17,28.
+- Vorschlag EN: Two aspects of providence are preservation and government; God ordinarily carries out his rule through the real activity of created means.
+- Vorschlag DE: Zwei Aspekte der Vorsehung sind Erhaltung und Regierung; gewöhnlich regiert Gott durch das wirkliche Handeln seiner Geschöpfe und durch geschaffene Mittel.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Nothing is chance
+- Im Englischen steht: Our lifespans are known to him: [Psalm 139:16].
+- Problem: Der hebräische Satz ist schwierig. Die ESV versteht die eingeschriebenen Dinge als Tage, die Elberfelder 1905 als die nach und nach gebildeten Teile des Menschen. Daher beweist gerade das deutsche Zitat nicht direkt die Lebensdauer. Hiob 14,5 ist eindeutiger.
+- Beleg: Psalm 139,13–16; Hiob 14,5.
+- Vorschlag EN: God knows our lives even before birth (Psalm 139:16), and the number of our days is known to him (Job 14:5).
+- Vorschlag DE: Gott kennt unser Leben schon vor der Geburt (Psalm 139,16); auch die Zahl unserer Tage ist ihm bekannt (Hiob 14,5).
+- Gewicht: wichtig
+
+### Teil 2, Providence in Scripture’s stories
+- Im Englischen steht: Fish, plant and worm were all servants of the same patient purpose: to teach a prophet mercy.
+- Problem: Der Fisch rettet Jona und ermöglicht die erneute Sendung nach Ninive. Baum und Wurm dienen ausdrücklich der Lektion über Gottes Erbarmen. Die gesamte Geschichte führt darauf hin, aber nicht bei jedem Ereignis benennt der Erzähler denselben unmittelbaren Zweck.
+- Beleg: Jona 1,17–3,3; 4,6–11.
+- Vorschlag EN: God used the fish to rescue Jonah and the plant and worm to teach him about mercy; throughout the story we see God's patient purpose.
+- Vorschlag DE: Gott gebrauchte den Fisch, um Jona zu retten, und den Baum und den Wurm, um ihn Barmherzigkeit zu lehren. Durch die ganze Geschichte hindurch sehen wir Gottes geduldiges Wirken.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, The missed train and the operating table
+- Im Englischen steht: Providence does not promise that we will understand, only that nothing is wasted.
+- Problem: Die Zusage sollte als Verheissung für Gottes Kinder im Sinne von Römer 8,28–29 begründet werden, nicht als allgemeine Zusage erkennbarer Vorteile jedes Ereignisses.
+- Beleg: Römer 8,28–29.
+- Vorschlag EN: God does not promise that his children will understand every delay, but he promises to work all things together for their ultimate good (Romans 8:28–29).
+- Vorschlag DE: Gott verspricht seinen Kindern nicht, dass sie jede Verzögerung verstehen werden. Er verspricht aber, alles zu ihrem letztlichen Guten zusammenwirken zu lassen (Römer 8,28–29).
+- Gewicht: wichtig
