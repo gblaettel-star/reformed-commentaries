@@ -29,3 +29,37 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): The shepherds near Bethlehem were ordinary people tending their flocks at night. Yet the angels came to them. […] The birth of the Saviour of the world was announced to shepherds, who found him lying in a feeding trough.
 - Vorschlag (DE): Die Hirten in der Nähe von Bethlehem waren einfache Menschen, die nachts ihre Herden hüteten. Und doch kamen die Engel gerade zu ihnen. […] Hirten wurde die Geburt des Retters der Welt verkündet, und sie fanden ihn in einem Futtertrog.
 - Gewicht: wichtig
+
+## Teil 2
+
+### Teil 2, Wahrer Gott
+- Im Englischen steht: And he claims God’s own name: “before Abraham was, I am” (John 8:58). His hearers understood him perfectly; they picked up stones to throw at him.
+- Problem: Der absolute Gebrauch von ἐγώ εἰμι ist im Johannesevangelium theologisch gewichtig und klingt an Gottes Selbstoffenbarung an. Er ist jedoch nicht einfach mit dem hebräischen Gottesnamen JHWH gleichzusetzen. Auch der genaue Gedankengang der Zuhörer beim Aufheben der Steine wird in Johannes 8,59 nicht berichtet.
+- Beleg: Johannes 8,24.28.58–59; 13,19; 2. Mose 3,14–15; Jesaja 43,10.
+- Vorschlag (EN): Jesus claims an existence before Abraham and uses language that recalls God’s own self-revelation. His hearers reacted by picking up stones to throw at him.
+- Vorschlag (DE): Jesus beansprucht, bereits vor Abraham existiert zu haben, und gebraucht Worte, die an Gottes Selbstoffenbarung erinnern. Seine Zuhörer reagierten darauf, indem sie Steine aufhoben, um sie nach ihm zu werfen.
+- Gewicht: wichtig
+
+### Teil 2, Eine Person
+- Im Englischen steht: Whatever either nature does, the one person does.
+- Problem: Naturen sind keine eigenständig handelnden Subjekte. Der eine Sohn handelt gemäss seinen beiden Naturen. Die anschliessende Erklärung der Kreuzigung trifft diese Unterscheidung wesentlich besser als der zitierte Satz.
+- Beleg: 1. Korinther 2,8; Bekenntnis von 1689, Kapitel 8.2 und 8.7; [Definition von Chalcedon](https://www.newadvent.org/fathers/3811.htm).
+- Vorschlag (EN): The one person of the eternal Son acts in accordance with each of his two natures; the properties of each nature remain distinct.
+- Vorschlag (DE): Der ewige Sohn handelt als eine Person gemäss seinen beiden Naturen, wobei die Eigenschaften der jeweiligen Natur unterschieden bleiben.
+- Gewicht: wichtig
+
+### Teil 2, Warum beides wichtig ist
+- Im Englischen steht: So every error about Christ destroys salvation.
+- Problem: Die folgenden Beispiele leugnen Grundwahrheiten über Christus. Der allgemeine Satz schliesst jedoch auch jede geringfügige Ungenauigkeit oder Unkenntnis eines echten Gläubigen ein. Das ist weder beabsichtigt noch biblisch begründet.
+- Beleg: 1. Johannes 4,2–3; Johannes 20,31; Römer 10,9; Bekenntnis von 1689, Kapitel 8.2.
+- Vorschlag (EN): Denying either Christ’s true deity or his true humanity undermines the biblical gospel, because it misrepresents the person of our Saviour.
+- Vorschlag (DE): Wer Christi wahre Gottheit oder sein wahres Menschsein leugnet, untergräbt das biblische Evangelium, weil er die Person unseres Retters verkennt.
+- Gewicht: wichtig
+
+### Teil 2, Schlafend im Boot
+- Im Englischen steht: Instead of arguing about a single verse, she opens John 20:28 and Hebrews 1:8–10 and asks, “If Jesus is not God, why does the Father call him God and Creator?”
+- Problem: Ein guter Gesprächseinstieg, der aber die tatsächliche Auslegung der Zeugen Jehovas in Hebräer 1,8 und 1,10 unterschätzt. Ihre eigene Studienbibel liest Vers 8 als Aussage über Gott als Quelle von Jesu Thron und deutet die Anwendung des Schöpferpsalms in Vers 10 instrumental. Gerade die Anwendung von Psalm 102 auf den unveränderlichen Sohn liefert ein starkes Argument, das auf diese Erklärung eingehen kann.
+- Beleg: Hebräer 1,8–12; Psalm 102,25–27; [Neue-Welt-Übersetzung mit Studienanmerkungen zu Hebräer 1,8.10](https://www.jw.org/en/library/bible/study-bible/books/hebrews/1/).
+- Vorschlag (EN): She opens John 20:28 and Hebrews 1:8–12 and asks, “How do you understand Thomas’s confession, and why does Hebrews apply to the Son a psalm that addresses the Lord as the eternal and unchanging Creator?”
+- Vorschlag (DE): Sie schlägt Johannes 20,28 und Hebräer 1,8–12 auf und fragt: ‹Wie versteht ihr das Bekenntnis des Thomas? Und warum bezieht der Hebräerbrief einen Psalm auf den Sohn, der den Herrn als den ewigen und unveränderlichen Schöpfer anspricht?›
+- Gewicht: wichtig
