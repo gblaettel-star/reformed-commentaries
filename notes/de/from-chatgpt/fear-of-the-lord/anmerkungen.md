@@ -23,3 +23,35 @@
 - Vorschlag EN: Without the fear of God other fears can rule us; when we fear him, those fears no longer need to have the final word, even when we still feel them.
 - Vorschlag DE: Ohne Gottesfurcht können andere Ängste uns beherrschen. Wenn wir Gott fürchten, brauchen sie nicht mehr das letzte Wort zu haben, auch wenn wir sie weiterhin spüren.
 - Gewicht: wichtig
+
+### Teil 1, Fear and love together
+- Im Englischen steht: These are not five separate duties but five sides of one life lived toward God.
+- Problem: Vers 12 allein enthält vier Tätigkeiten (fürchten, wandeln, lieben, dienen); die fünfte, Gottes Gebote zu halten, steht in Vers 13. Die Zahl sollte entweder korrigiert oder die Stelle erweitert werden.
+- Beleg: 5. Mose 10,12–13.
+- Vorschlag EN: These are not separate duties but aspects of one life lived toward God; verse 13 adds keeping his commandments.
+- Vorschlag DE: Das sind keine voneinander getrennten Pflichten, sondern Seiten eines auf Gott ausgerichteten Lebens. Vers 13 ergänzt das Halten seiner Gebote.
+- Gewicht: kleiner Hinweis
+
+### Teil 1, The root of sin, and a gift of grace
+- Im Englischen steht: People who do not fear God will eventually do anything.
+- Problem: Die Sünde des gefallenen Menschen ist umfassend, aber nicht jeder Mensch begeht aufgrund fehlender Gottesfurcht jedes mögliche Verbrechen. Die allgemeine Gnade, das Gewissen und äussere Begrenzungen können ihn zurückhalten.
+- Beleg: Römer 2,14–15; 3,9–18; 13,1–4.
+- Vorschlag EN: Without the fear of God people lack the ultimate Godward restraint against sin, even though conscience and other restraints may still operate.
+- Vorschlag DE: Ohne Gottesfurcht fehlt dem Menschen die entscheidende auf Gott bezogene Hemmung vor der Sünde, auch wenn Gewissen und andere Grenzen ihn weiterhin zurückhalten können.
+- Gewicht: wichtig
+
+### Teil 1, The root of sin, and a gift of grace
+- Im Englischen steht: Often the beginning of salvation is the moment someone first truly fears God, and then discovers the mercy that the fearful need.
+- Problem: Die Aussage ist als Beschreibung des bewussten Erlebens verständlich, kann aber Gottes rettende Initiative zeitlich erst nach einer vom Menschen aufgebrachten Furcht ansetzen. Jeremia 32 betont, dass Gott selbst diese Furcht schenkt. Bekehrungserfahrungen können unterschiedlich verlaufen.
+- Beleg: Jeremia 32,38–41; Epheser 2,4–9; Apostelgeschichte 16,14.
+- Vorschlag EN: One way God's saving work becomes evident is when a person begins to take God seriously and discovers the mercy offered in Christ.
+- Vorschlag DE: Eine Weise, wie Gottes rettendes Wirken sichtbar wird, ist, dass ein Mensch beginnt, Gott ernst zu nehmen, und die in Christus angebotene Barmherzigkeit entdeckt.
+- Gewicht: wichtig
+
+### Teil 1, Who then is this?
+- Im Englischen steht: What keeps him pure? Not the fear of being caught, since no one will know. Only the knowledge that God sees, and that sin would grieve the Father who loves him.
+- Problem: Gottesfurcht ist ein grundlegendes Motiv, aber ‹only› lässt andere biblische Motive und Mittel der Heiligung ausser Acht: den Heiligen Geist, die Liebe zu Mitmenschen, die Flucht vor Versuchung, Rechenschaft und konkrete Vorkehrungen. Joseph spricht auch von der ihm anvertrauten Verantwortung gegenüber Potiphar.
+- Beleg: 1. Mose 39,8–12; Galater 5,16; 2. Timotheus 2,22.
+- Vorschlag EN: Even if nobody else finds out, he remembers that God sees him and that sin grieves his loving Father. This motive leads him to seek the Spirit's help and take practical steps to flee temptation.
+- Vorschlag DE: Selbst wenn niemand sonst davon erfährt, erinnert er sich daran, dass Gott ihn sieht und dass Sünde seinen liebenden Vater betrübt. Diese Einsicht bewegt ihn, die Hilfe des Geistes zu suchen und der Versuchung ganz praktisch zu entfliehen.
+- Gewicht: wichtig
