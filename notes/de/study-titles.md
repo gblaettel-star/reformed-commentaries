@@ -5,7 +5,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | id | German title |
 |---|---|
 | grace-and-effort * | Gnade, Anstrengung und Heiligung |
-| new-believer * | Grundlagen für neue Christen |
+| new-believer * | Neu im Glauben |
 | fighting-sin | Der Kampf gegen Sünde und Versuchung |
 | good-works | Gute Werke |
 | spiritual-disciplines | Geistliche Übungen |
@@ -13,7 +13,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | grace-of-god | Die Gnade Gottes |
 | person-work-of-christ | Wer Christus ist und was er getan hat |
 | assurance | Heilsgewissheit |
-| prayer | Das Gebet |
+| prayer * | Beten |
 | big-story | Die grosse Geschichte der Bibel |
 | the-church | Die Gemeinde |
 | covenant-theology | Bundestheologie |

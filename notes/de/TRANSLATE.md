@@ -211,3 +211,19 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - "God wants you to know" is «Gott will», not the weaker «möchte».
 - To grow is «im Glauben wachsen»; to follow Jesus is «ihm nachfolgen»; baptised as a believer: «auf den eigenen Glauben hin getauft».
 - Someone nervous about "going to church" dreads «einen Gottesdienst zu besuchen», not «in eine Gemeinde zu gehen».
+
+## How each study is checked (Garry, 31 Dec 2026: "best possible quality also in the language")
+1. Translate; run the machine checks.
+2. **Title, subtitle, headings and introduction** get their own strict check by ChatGPT: they decide whether anyone reads on. Ask for alternatives and take the more inviting one («Beten», not «Das Gebet»; «Neu im Glauben», not «Grundlagen für neue Christen»; «Das erwartet dich», not «Die Teile dieser Studie»). Record the title in `study-titles.md`.
+3. **Every part** is compared with the English by ChatGPT.
+4. **Every part is read once more without the English**, as an ordinary reader: only the places where the reader stumbles. This finds what the comparison misses.
+5. Weigh every suggestion; many are taste, and some are wrong (e.g. «nicht mehr gerechtfertigt» for "no more justified").
+
+### What the reading without the English teaches
+- Don't cut sentences too short or repeat the subject: «Sie lobt Gott, gibt sich ihm hin, bittet und bekennt», not «sie lobt …, sie gibt …, sie bittet». «Genauso hart, vielleicht sogar härter» in one sentence.
+- After «wer …» leave out the extra «der»: «Wer betet, lebt …».
+- «ein Zeichen dafür, dass», «Es fühlt sich wie … an», «von etwas loskommen», «jeden Samstagmorgen», «es geht einem in Fleisch und Blut über».
+- Every «er», «sie» and «es» must point to one thing only; otherwise name it again («die Not», «Gott», «dieses Mahl»).
+- Not «damit, dass … , sondern damit, dass …»: say it in two plain sentences.
+- Confession of sin is «Sündenbekenntnis»; «Bekenntnis» alone sounds like a creed. "Conviction" is being «von der Sünde überführt», not «Schuld».
+- Keep a strong word strong: a crisis is «eine Krise», the heart of a thing its «Herzstück».
