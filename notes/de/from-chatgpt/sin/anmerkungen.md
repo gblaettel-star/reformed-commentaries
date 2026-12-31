@@ -16,3 +16,37 @@
 - Vorschlag EN: Original beibehalten.
 - Vorschlag DE: 1. Was Sünde ist, was sie anrichtet und was Gott dagegen tut (Favorit); 2. Die Macht der Sünde und Gottes Antwort; 3. Sünde verstehen und Gottes Gnade entdecken.
 - Gewicht: Geschmackssache
+
+## Teil 1
+
+### Teil 1, The Bible’s words: Wortfelder und Etymologie
+- Im Englischen steht: The commonest Hebrew and Greek words for sin were both used of missing the mark ... Another word is transgression, stepping over a line that has been clearly drawn. Iniquity means something twisted or bent out of shape.
+- Problem: Der hebräische Gebrauch von chata' im Sinn von verfehlen (Richter 20,16) und der entsprechende klassische griechische Gebrauch von hamartanō sind belegt. Im Neuen Testament bezeichnet hamartanō jedoch gewöhnlich sündigen; das Bild vom Pfeil ist eine Illustration, keine durchgängige lexikalische Definition. Parabasis bezeichnet Übertretung; 'avon bezeichnet je nach Kontext Vergehen, Schuld oder deren Folgen, nicht stets etwas wörtlich Verdrehtes. Pesha' kann Auflehnung oder Vergehen bezeichnen. Römer 3,23 verwendet zwei unterschiedliche Verben (hamartanō und hystereō).
+- Beleg: Richter 20,16; Römer 3,23; 4,15; 1. Mose 4,13; 2. Könige 1,1; BDB zu חטא, עון, פשע; Thayer zu ἁμαρτάνω und παράβασις; TDNT, Kurzfassung, hamartanō.
+- Vorschlag EN: In some contexts the Hebrew verb chata' and the classical Greek verb hamartanō mean to miss a target. This offers a helpful illustration, though in biblical moral usage they mean to sin. Other terms speak of transgression, wrongdoing, guilt, lawlessness and rebellion; the context determines the precise sense.
+- Vorschlag DE: In manchen Zusammenhängen bezeichnen das hebräische Verb chata' und das klassische griechische Verb hamartanō das Verfehlen eines Ziels. Das ist ein hilfreiches Bild, doch im moralischen Sprachgebrauch der Bibel bedeuten sie sündigen. Weitere Wörter bezeichnen Übertretung, Unrecht, Schuld, Gesetzlosigkeit und Auflehnung. Der Zusammenhang bestimmt ihre genaue Bedeutung.
+- Gewicht: wichtig
+
+### Teil 1, The Bible’s words: nicht nur bewusstes Überschreiten
+- Im Englischen steht: Together these words describe not accidents but people who see the line and step over it, because something in us does not want God to be God.
+- Problem: Sünde umfasst auch unbewusste Verfehlungen und Unterlassungen. Das ist von einem schuldlosen Unfall zu unterscheiden; bewusstes Erkennen der Grenze ist nicht Voraussetzung jeder Sünde.
+- Beleg: 3. Mose 4,2.27–28; Psalm 19,12; Lukas 12,47–48.
+- Vorschlag EN: These words portray sin as more than an innocent accident. At its root is a heart turned away from God, expressed in deliberate rebellion as well as in sins we do not yet recognise.
+- Vorschlag DE: Diese Wörter zeigen, dass Sünde mehr als ein schuldloses Versehen ist. An ihrer Wurzel liegt ein von Gott abgewandtes Herz. Das zeigt sich in bewusster Auflehnung ebenso wie in Sünden, die wir noch nicht erkennen.
+- Gewicht: wichtig
+
+### Teil 1, Good things made ultimate: Augustinus und Verlust
+- Im Englischen steht: Augustine described sin as disordered love. ... You can tell what your heart worships by asking what you cannot bear to lose.
+- Problem: Augustins Gedanke ist treffend wiedergegeben (kein wörtliches Zitat). Die diagnostische Frage ist hilfreich, aber tiefe Trauer oder Traumareaktionen beweisen nicht für sich allein Götzendienst. Jesus selbst weinte an einem Grab.
+- Beleg: Augustinus, De civitate Dei XV,22, https://www.newadvent.org/fathers/120115.htm; Johannes 11,33–36; 1. Thessalonicher 4,13.
+- Vorschlag EN: Ask whether fear of losing something good leads you to seek your ultimate worth and security in it rather than in God. Grief itself is not idolatry.
+- Vorschlag DE: Frage dich, ob die Angst, etwas Gutes zu verlieren, dich dazu bringt, darin statt in Gott deinen letzten Halt und Wert zu suchen. Trauer an sich ist kein Götzendienst.
+- Gewicht: wichtig
+
+### Teil 1, Thoughts, words and deeds: Matthäus 5,22
+- Im Englischen steht: everyone who is angry with his brother will be liable to judgment.
+- Problem: Die bereitgestellte Elberfelder 1905 enthält die textkritische Variante ‹ohne Grund›, die ESV nicht. Die Wiedergabe folgt der Elberfelder. Jesu Worte zielen auf sündigen Zorn und Verachtung, nicht jede Form von Zorn oder das unwillkürliche Aufkommen einer Emotion.
+- Beleg: Matthäus 5,21–26; Markus 3,5; Epheser 4,26; Textkritik zu εἰκῇ in Matthäus 5,22.
+- Vorschlag EN: Jesus warns that sinful anger and contempt already stand under God's judgment.
+- Vorschlag DE: Jesus warnt, dass bereits sündiger Zorn und Verachtung unter Gottes Gericht stehen.
+- Gewicht: kleiner Hinweis
