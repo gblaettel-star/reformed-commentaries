@@ -87,3 +87,68 @@
 - Vorschlag (EN): David’s prayer may recall the loss of Saul’s royal anointing, but it also expresses a repentant sinner’s longing for restored fellowship with God. Christ promises his people that the Helper will remain with them forever.
 - Vorschlag (DE): Davids Gebet könnte an den Verlust von Sauls königlicher Salbung erinnern. Es drückt aber auch die Sehnsucht eines bussfertigen Sünders nach erneuerter Gemeinschaft mit Gott aus. Christus verheisst den Seinen, dass der Beistand für immer bei ihnen bleiben wird.
 - Gewicht: kleiner Hinweis
+
+## Teil 4
+
+### Teil 4, The fruit of the Spirit
+- Im Englischen steht: Notice that it is fruit, not fruits: one character, the character of Christ, with nine aspects.
+- Problem: Die Singularform karpos kann kollektiv gebraucht werden. Das Bild einer einheitlichen christusähnlichen Lebensgestalt ist schön und passt zum Kontext, doch die grammatische Einzahl allein beweist es nicht.
+- Beleg: Galater 5,22–23; auch Römer 6,22; Epheser 5,9 (kollektiver Singular).
+- Vorschlag (EN): Paul gathers these nine qualities under the single expression “fruit of the Spirit”. Together they portray the Christlike character the Spirit grows in us.
+- Vorschlag (DE): Paulus fasst diese neun Eigenschaften unter dem einen Ausdruck ‹Frucht des Geistes› zusammen. Gemeinsam zeigen sie den Charakter Christi, den der Geist in uns wachsen lässt.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, The Spirit and Scripture
+- Im Englischen steht: That promise was first given to the apostles, who wrote the New Testament.
+- Problem: Die Verheissung an die unmittelbaren Jünger ist entscheidend. Nicht alle neutestamentlichen Schriften stammen jedoch direkt von Aposteln, etwa Markus und Lukas. Die apostolische Autorität und das apostolische Zeugnis bleiben das Kennzeichen.
+- Beleg: Johannes 14,26; 16,12–15; Lukas 1,1–4; Apostelgeschichte 1,1–2.
+- Vorschlag (EN): The promise was first given to Jesus’ own disciples; their apostolic witness, preserved in the New Testament, was foundational.
+- Vorschlag (DE): Diese Verheissung galt zuerst Jesu eigenen Jüngern. Ihr apostolisches Zeugnis, das im Neuen Testament bewahrt ist, bildet die Grundlage.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Do not grieve him
+- Im Englischen steht: In context it concerns despising the word spoken in the church (1 Thessalonians 5:20).
+- Problem: Vers 20 spricht konkret von Weissagungen. Vers 21 fordert zudem das Prüfen. Gerade ein Kommentar, der das Aufhören der Weissagung vertritt, sollte zuerst die konkrete ursprüngliche Aufforderung stehen lassen und erst dann auf heutige Verkündigung anwenden; andernfalls wird die mögliche Gegenevidenz aus dem Text herausübersetzt.
+- Beleg: 1. Thessalonicher 5,19–22.
+- Vorschlag (EN): In its immediate context Paul warns against despising prophecies and commands believers to test everything. On our understanding that revelatory gifts have ceased, the enduring principle includes hearing and testing preaching against the completed Scriptures.
+- Vorschlag (DE): Im unmittelbaren Zusammenhang warnt Paulus davor, Weissagungen zu verachten, und fordert die Glaubenden auf, alles zu prüfen. Nach unserer Überzeugung haben die Offenbarungsgaben aufgehört. Der bleibende Grundsatz schliesst ein, die Verkündigung zu hören und sie an der vollendeten Schrift zu prüfen.
+- Gewicht: wichtig
+
+### Teil 4, Two answers Christians give
+- Problem: Auf ausdrücklichen Wunsch des Auftraggebers entfällt der namentliche Autorenverweis auf Dallas Willard in der deutschen Fassung. Für eine entsprechende Neufassung des Englischen empfiehlt sich eine sachliche, personenneutrale Beschreibung der Position.
+- Beleg: Auftraggeberhinweis; die Frage nach persönlichen Mitteilungen des Geistes und die Darstellung der beiden Sichtweisen bleiben vollständig erhalten.
+- Vorschlag (EN): Some Christians believe that the Spirit still communicates individual guidance through inner impressions, a sense of peace or a quiet voice. Some encourage believers to cultivate this kind of listening, without necessarily expecting a specific revelation for every individual decision.
+- Vorschlag (DE): Manche Christen glauben, der Geist gebe weiterhin persönliche Wegweisung durch innere Eindrücke, ein Gefühl des Friedens oder eine leise Stimme. Manche ermutigen dazu, solches Hören einzuüben, ohne unbedingt eine besondere Offenbarung für jede einzelne Entscheidung zu erwarten.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, What Scripture actually promises
+- Im Englischen steht: Even the apostles reached decisions together: “it has seemed good to the Holy Spirit and to us” (Acts 15:28).
+- Problem: Das Jerusalemer Konzil beantwortete eine grundlegende Frage des Evangeliums unter apostolischer Autorität. Es bietet ein Beispiel gemeinsamer Beratung, aber nicht dieselbe Gewissheit für eine gewöhnliche heutige Gemeindeentscheidung. Die Rolle des apostolischen Zeugnisses ist im Kontext besonders wichtig.
+- Beleg: Apostelgeschichte 15,6–21.28; Sprüche 11,14.
+- Vorschlag (EN): Wise counsel from the church is valuable. Even at the uniquely authoritative Jerusalem council, the apostles and elders deliberated together in light of God’s revealed work and word (Acts 15:6–21).
+- Vorschlag (DE): Weiser Rat aus der Gemeinde ist wertvoll. Selbst bei der Jerusalemer Versammlung mit ihrer einzigartigen apostolischen Autorität berieten die Apostel und Ältesten gemeinsam im Licht von Gottes offenbartem Handeln und Wort (Apostelgeschichte 15,6–21).
+- Gewicht: kleiner Hinweis
+
+### Teil 4, What Scripture actually promises
+- Im Englischen steht: John Flavel said that some providences, like Hebrew letters, must be read backwards.
+- Problem: Der Ausspruch ist breit und bereits in älteren Sammlungen Flavel zugeschrieben. Die Formulierung liess sich in einer Sammlung des 19. Jahrhunderts und in einer jüngeren Flavel-Auswahl bestätigen, nicht unmittelbar in einer verifizierten Primärstelle. «Backwards» bezieht sich auf die Leserichtung von rechts nach links, nicht auf das Verkehrtlesen des Hebräischen. Die eigentliche Aussage bleibt gut.
+- Beleg: Three Thousand Selected Quotations from Brilliant Writers, S. 280 (https://en.wikisource.org/wiki/Page%3AThree_Thousand_Selected_Quotations_from_Brilliant_Writers.djvu/288); https://banneroftruth.org/us/resources/book-review-resources/2014/review-none-but-jesus/.
+- Vorschlag (EN): As a saying attributed to John Flavel puts it, some of God’s providences become intelligible only in hindsight, like reading Hebrew from right to left.
+- Vorschlag (DE): Ein Ausspruch, der John Flavel zugeschrieben wird, vergleicht manche Fügungen Gottes mit der von rechts nach links geschriebenen hebräischen Schrift: Wir verstehen sie erst im Rückblick.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, What some favourite verses do not mean
+- Im Englischen steht: The previous verse explains it: being led by the Spirit means putting to death the deeds of the body (Romans 8:13).
+- Problem: Der Kontextbezug ist hervorragend und korrigiert eine verbreitete Fehlanwendung. «Means» könnte jedoch die Geistführung in Römer 8 auf die Abtötung der Sünde reduzieren, während auch Sohnschaft, Gebet, Hoffnung und Erbenstellung zum Gedankengang gehören. Sie ist hier nicht als Hilfe bei Berufswahl gemeint, aber auch mehr als allein die Abtötung.
+- Beleg: Römer 8,12–17.23–27.
+- Vorschlag (EN): In context, being led by the Spirit concerns the new life of God’s children, especially putting to death the deeds of the body (Romans 8:13), rather than deciding which job to take.
+- Vorschlag (DE): Im Zusammenhang geht es beim Geleitetwerden durch den Geist um das neue Leben der Kinder Gottes, besonders um das Töten der Handlungen des Leibes (Römer 8,13), nicht um die Wahl einer Arbeitsstelle.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, And the nudges?
+- Im Englischen steht: Those biographies are often true stories of God’s providence.
+- Problem: Gottes universale Vorsehung lässt sich bejahen. Aus dem nachträglichen Erfolg lässt sich aber nicht sicher schliessen, dass ein spezifischer Eindruck vom Geist und nicht aus gewöhnlicher Überlegung stammte. Auch günstige Umstände sind kein unfehlbarer Entscheidungsindikator. Diese Unterscheidung würde die ausgezeichnete praktische Anleitung gegen ‹Gott hat mir gesagt› stärken.
+- Beleg: Sprüche 16,9; 1. Korinther 16,9 (offene Tür trotz Widerstand); 2. Korinther 2,12–13 (offene Tür, die Paulus trotzdem verliess).
+- Vorschlag (EN): God can use ordinary thoughts and circumstances in his providence. Even a striking outcome does not let us identify the origin of a particular impression with certainty, or turn an open door into a binding command.
+- Vorschlag (DE): Gott kann gewöhnliche Gedanken und Umstände in seiner Vorsehung gebrauchen. Selbst ein erstaunlicher Ausgang erlaubt uns nicht, den Ursprung eines bestimmten Eindrucks mit Gewissheit festzustellen oder aus einer offenen Tür ein bindendes Gebot zu machen.
+- Gewicht: wichtig
