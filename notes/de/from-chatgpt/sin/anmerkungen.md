@@ -50,3 +50,29 @@
 - Vorschlag EN: Jesus warns that sinful anger and contempt already stand under God's judgment.
 - Vorschlag DE: Jesus warnt, dass bereits sündiger Zorn und Verachtung unter Gottes Gericht stehen.
 - Gewicht: kleiner Hinweis
+
+## Teil 2
+
+### Teil 2, In Adam: Römer 5,12 und 5,19
+- Im Englischen steht: Paul means that when Adam sinned, the whole human race sinned in him. ... If we refuse to be represented by Adam, we have no ground to be represented by Christ.
+- Problem: Die reformierte Lehre der Zurechnung ist durch den Zusammenhang 5,15–19 gut begründbar. Die Wendung ‹weil alle sündigten› in Vers 12 wird jedoch unterschiedlich verstanden; sie enthält nicht ausdrücklich ‹in Adam›. Der zweite Satz wiederholt das bereits bei Schöpfung und Sündenfall beanstandete Argument. Die Vertretung durch Christus hängt nicht logisch von der Annahme einer bestimmten Auslegung des Adamverhältnisses durch den einzelnen Gläubigen ab. Paulus' Parallele ist eine starke positive Begründung, keine zwingende Widerlegung jeder anderen Sicht und keine Heilsvoraussetzung.
+- Beleg: Römer 5,12–21; 1. Korinther 15,21–22.45–49; 1689, 6.3; 11.1.
+- Vorschlag EN: We understand the phrase in light of Paul's Adam–Christ contrast in verses 15–19: Adam's disobedience brought condemnation to those he represented, while Christ's obedience establishes the righteousness of those united to him. Paul's parallel provides strong grounds for understanding both heads representatively.
+- Vorschlag DE: Wir verstehen die Worte im Licht der Gegenüberstellung von Adam und Christus in den Versen 15–19: Adams Ungehorsam brachte den Menschen, die er vertrat, die Verurteilung. Christi Gehorsam begründet die Gerechtigkeit derer, die mit ihm vereint sind. Die Parallele spricht stark dafür, beide als Vertreter zu verstehen.
+- Gewicht: wichtig
+
+### Teil 2, In Adam: Pelagius und die orthodoxen Kirchen
+- Im Englischen steht: Pelagius, in the fifth century, taught that Adam only set a bad example which we copy; each of us starts with a clean slate. The Eastern Orthodox churches teach that we inherit from Adam mortality and a corrupted nature, but not his guilt.
+- Problem: Im Kern zutreffend, aber Pelagius' Begründung durch geschaffene Willensfähigkeit, Verantwortung und die Gnadenhilfen Gottes (etwa Gesetz und Lehre Christi) verdient Erwähnung; er bestritt die Notwendigkeit einer angeborene Verderbtheit heilenden Gnade für den Gehorsam, nicht jede Gnade. Die orthodoxe Auffassung ist nicht pelagianisch: Sie bejaht eine ererbte gefallene Existenz, die der Heilung und Erlösung durch Christus bedarf; Formulierungen von Erbschuld variieren.
+- Beleg: Pelagius, Expositiones XIII epistularum Pauli, zu Römer 5,12; Augustinus, De natura et gratia; Orthodox Church in America, Original Sin, https://www.oca.org/questions/teaching/original-sin.
+- Vorschlag EN: Pelagius argued that Adam's sin injures us by example rather than inherited corruption, emphasising moral responsibility and the God-given capacity to choose. Eastern Orthodox theology generally understands ancestral sin as inherited mortality and corruption, requiring Christ's saving work, without imputing Adam's personal guilt to his descendants.
+- Vorschlag DE: Pelagius meinte, Adams Sünde schade uns durch sein Beispiel statt durch ererbte Verderbtheit. Er betonte die moralische Verantwortung und die von Gott gegebene Entscheidungsfähigkeit. Die ostkirchliche Theologie versteht die Ahnensünde im Allgemeinen als ererbte Sterblichkeit und Verderbtheit, die Christi Erlösungswerk nötig machen, ohne Adams persönliche Schuld seinen Nachkommen zuzurechnen.
+- Gewicht: wichtig
+
+### Teil 2, Free, and bound: Reichweite der Unfreiheit
+- Im Englischen steht: No one forces our choices; we do what we want. ... We are free to follow our desires, but we are not free to change them.
+- Problem: Als theologische Beschreibung der Unfähigkeit zur selbständigen Bekehrung gut gemeint. Menschen werden teilweise unter Zwang gesetzt und können Gewohnheiten, Wünsche und Verhalten verändern; völlige Verderbtheit behauptet keine Unfähigkeit zu jeder solchen Veränderung. Gemeint ist das fehlende Vermögen, ohne erneuernde Gnade Gott recht zu lieben und sich ihm rettend zuzuwenden.
+- Beleg: Johannes 6,44; 8,34–36; Römer 8,7–8; 1689, 9.1–4.
+- Vorschlag EN: Even when we make voluntary choices, our fallen hearts cannot turn to God in saving faith by their own power. We can change habits and cultivate ordinary virtues, but we need God's renewing grace to love him as we ought.
+- Vorschlag DE: Auch wenn wir freiwillig entscheiden, können sich unsere gefallenen Herzen nicht aus eigener Kraft im rettenden Glauben Gott zuwenden. Wir können Gewohnheiten ändern und menschliche Tugenden entwickeln. Doch um Gott recht zu lieben, brauchen wir seine erneuernde Gnade.
+- Gewicht: wichtig
