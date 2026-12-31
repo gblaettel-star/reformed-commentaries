@@ -45,3 +45,37 @@
 - Vorschlag (EN): In the language of the Western and Reformed confessions, the Spirit eternally proceeds from the Father and the Son. John 15:26 explicitly speaks of his procession from the Father; our confession reads this alongside the texts that speak of the Spirit of the Son and his relation to him (John 16:14–15; Galatians 4:6).
 - Vorschlag (DE): In der Sprache der westlichen und reformierten Bekenntnisse geht der Geist ewig vom Vater und vom Sohn aus. Johannes 15,26 spricht ausdrücklich von seinem Ausgang vom Vater. Unser Bekenntnis liest diese Stelle zusammen mit den Texten, die vom Geist des Sohnes und seiner Beziehung zu ihm sprechen (Johannes 16,14–15; Galater 4,6).
 - Gewicht: wichtig
+
+## Teil 3
+
+### Teil 3, Hinweise im Alten Testament
+- Im Englischen steht: Some explain this as God speaking to angels, or a royal plural; but angels did not create humanity, and the image is God’s alone.
+- Problem: Die vorsichtige Schlussformulierung als Hinweis im Licht des Neuen Testaments ist vorbildlich. Der Einwand gegen die Engel-Deutung trifft aber deren stärkste Form nicht: Gott könnte zu seinem himmlischen Hofstaat sprechen und allein den Schöpfungsakt vollziehen (Vers 27 verwendet den Singular). Die höfische Anrede setzt nicht notwendig voraus, dass Engel mitschaffen. Ein königlicher Plural bei Verben ist im biblischen Hebräisch zudem weniger gut belegt, als man gelegentlich annimmt. Die Stelle ist mit der Dreieinigkeit vereinbar, beweist sie aber nicht allein.
+- Beleg: 1. Mose 1,26–27; 1. Könige 22,19–22; Jesaja 6,1–8; NET Bible, Übersetzungsanmerkung zu 1. Mose 1,26 (https://classic.net.bible.org/passage.php?passage=Gen+1%3A26).
+- Vorschlag (EN): Some understand the plural as God addressing his heavenly court; verse 27 nevertheless ascribes the creation of humanity to God alone. Others understand it as divine deliberation. In the light of the New Testament, many Christians see in it a hint of the Trinity, though it does not establish the doctrine by itself.
+- Vorschlag (DE): Manche verstehen den Plural so, dass Gott seinen himmlischen Hofstaat anspricht. Vers 27 schreibt die Erschaffung des Menschen jedoch Gott allein zu. Andere verstehen die Worte als Ausdruck einer göttlichen Beratung. Im Licht des Neuen Testaments sehen viele Christen hier einen Hinweis auf die Dreieinigkeit, obwohl die Stelle die Lehre nicht für sich allein begründet.
+- Gewicht: wichtig
+
+### Teil 3, Hinweise im Alten Testament
+- Im Englischen steht: The coming child is called “Mighty God, Everlasting Father” (Isaiah 9:6).
+- Problem: Gerade in einer Studie über die Unterscheidung der Personen sollte kurz erklärt werden, dass Vater der Ewigkeit bzw. Ewigvater den messianischen König in seiner dauernden väterlichen Fürsorge und Herrschaft bezeichnen kann, nicht den Sohn mit der Person des Vaters gleichsetzt. Starker Gott ist der besonders gewichtige Titel im Blick auf die Gottheit.
+- Beleg: Jesaja 9,6–7; 10,21; Johannes 1,1.18; NET Bible, Anmerkung zu Jesaja 9,6 (https://classic.net.bible.org/passage.php?passage=Isa+9%3A6).
+- Vorschlag (EN): The coming child is called Mighty God and Everlasting Father (Isaiah 9:6); the latter title describes his enduring fatherly rule and care, not an identification of the Son with the person of the Father.
+- Vorschlag (DE): Das verheissene Kind wird starker Gott und Vater der Ewigkeit genannt (Jesaja 9,6). Der zweite Titel beschreibt seine bleibende väterliche Herrschaft und Fürsorge, nicht eine Gleichsetzung des Sohnes mit der Person des Vaters.
+- Gewicht: wichtig
+
+### Teil 3, Hinweise im Alten Testament
+- Im Englischen steht: And in the middle of a speech in Isaiah a voice says, “And now the Lord GOD has sent me, and his Spirit” (Isaiah 48:16), the one sent speaking as though he has been with God from the beginning.
+- Problem: Die Identität des Sprechers am Ende von Jesaja 48,16 und selbst die syntaktische Beziehung des Geistes sind umstritten. Es ist möglich, dass hier der Prophet bzw. der Knecht spricht; die NET versteht den Geist zusammen mit dem Herrn als sendend. Der vorausgehende Satz muss nicht zwingend vom ewigen Dasein dieses Gesandten handeln. Als möglicher trinitarischer Hinweis darf die Stelle bleiben, aber nicht auf derselben Beweisebene wie das Johannesevangelium stehen.
+- Beleg: Jesaja 48,12–17; 49,1–6; verschiedene Übersetzungen und NET Bible zu Jesaja 48,16 (https://classic.net.bible.org/verse.php?book=Isa&chapter=48&verse=16).
+- Vorschlag (EN): Isaiah 48:16 intriguingly speaks of the Lord GOD, a sent speaker and his Spirit. The identity of the speaker and the syntax are debated; this is a possible hint, not a clear proof of the Trinity.
+- Vorschlag (DE): Jesaja 48,16 spricht auf bemerkenswerte Weise vom Herrn, von einem Gesandten und von seinem Geist. Wer hier spricht und wie der Satz genau zu verstehen ist, bleibt umstritten. Die Stelle ist ein möglicher Hinweis, kein eindeutiger Beweis der Dreieinigkeit.
+- Gewicht: wichtig
+
+### Teil 3, Die Offenbarung in der Anbetung der Gemeinde
+- Im Englischen steht: Jude urges believers to build themselves up, “praying in the Holy Spirit, keep yourselves in the love of God, waiting for the mercy of our Lord Jesus Christ” (Jude 20–21).
+- Problem: Judas 20–21 ist ein besonders schöner Beleg. Die Stelle fehlt jedoch in der gegebenen Bibelstellendatei. Deshalb wurde der Inhalt in der Übersetzung indirekt wiedergegeben und kein nicht bereitgestelltes Bibelzitat eingefügt.
+- Beleg: Judas 20–21; bereitgestellte bibelstellen.md.
+- Vorschlag (EN): No change to the content is needed; add Jude 20–21 to the verse file if a direct quotation is desired.
+- Vorschlag (DE): Keine inhaltliche Änderung nötig. Bitte Judas 20–21 in bibelstellen.md ergänzen, falls der Vers direkt zitiert werden soll.
+- Gewicht: kleiner Hinweis
