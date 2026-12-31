@@ -218,3 +218,54 @@
 - Vorschlag EN: For an ongoing struggle, seek support from a pastor or biblical counsellor, and seek appropriate medical or psychological care without delay where needed. Neither is a failure of faith. If you have thoughts of ending your life, reach out today. If you or someone else is in immediate danger, call emergency services now and do not remain alone.
 - Vorschlag DE: Suche bei anhaltender Not Unterstützung bei einem Pastor oder biblischen Seelsorger und nimm bei Bedarf ohne Verzögerung ärztliche oder psychotherapeutische Hilfe in Anspruch. Beides ist kein Mangel an Glauben. Wenn du daran denkst, dir das Leben zu nehmen, suche noch heute Hilfe. Bei unmittelbarer Gefahr ruf sofort den Notruf und bleib nicht allein.
 - Gewicht: wichtig
+
+### Teil 7, Bread for the soul
+- Im Englischen steht: The Bible speaks of itself as food, not dessert. “Like newborn infants, long for the pure spiritual milk ...” (1 Peter 2:2).
+- Problem: In 1. Petrus 2,2 steht logikos, das die Elberfelder als vernünftig wiedergibt; Milch bezeichnet die geistliche Nahrung der Wiedergeborenen. Im Zusammenhang (1,23–25) ist das verkündigte Wort zentral, doch der Vers identifiziert die Milch nicht ausdrücklich ausschliesslich mit dem geschriebenen Text.
+- Vorschlag EN: God's word nourishes us. Peter urges newborn believers to crave pure spiritual milk (1 Peter 2:2), having just reminded them of the enduring word through which they were born again.
+- Vorschlag DE: Gottes Wort nährt uns. Petrus ermahnt die Wiedergeborenen, sich wie Kindlein nach reiner geistlicher Milch zu sehnen (1. Petrus 2,2). Gerade zuvor hat er sie an das bleibende Wort erinnert, durch das sie wiedergeboren wurden.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, No faith without hearing
+- Im Englischen steht: Scripture is also necessary for salvation itself. ... “hearing through the word of Christ” (Romans 10:17).
+- Problem: Paulus spricht ausdrücklich von der gehörten Evangeliumsverkündigung. Nicht der persönliche Besitz oder das Lesen einer Bibel ist notwendig, sondern dass Menschen die rettende Botschaft von Christus hören. Im kritischen griechischen Text steht Christou (Christi), in der Texttradition der Elberfelder an dieser Stelle theou (Gottes). Das deutsche Zitat folgt der Vorlage der Elberfelder.
+- Beleg: Römer 10,8–17; NET-Textanmerkung zu Römer 10,17: https://www.biblegateway.com/passage/?search=Romans+10%3A17&version=NET; Bekenntnis von 1689 X,3 (Ausnahme der im Säuglingsalter Sterbenden und weiterer Menschen, die nicht äusserlich berufen werden können).
+- Vorschlag EN: The saving message preserved for us in Scripture is necessary for faith. That does not mean everyone must read a Bible personally; Paul is speaking here of hearing the gospel proclaimed.
+- Vorschlag DE: Die rettende Botschaft, die uns in der Schrift bewahrt ist, brauchen wir zum Glauben. Das bedeutet nicht, dass jeder persönlich eine Bibel lesen muss. Paulus spricht hier davon, dass Menschen das verkündigte Evangelium hören.
+- Gewicht: wichtig
+
+### Teil 7, No faith without hearing: Westminster
+- Im Englischen steht: The Westminster Confession says that God committed his revelation wholly to writing ...
+- Problem: I,1 bezieht sich auf die Offenbarung Gottes und seines Willens, die für das Heil notwendig ist. Es behauptet nicht, dass jede je ergangene göttliche Offenbarung schriftlich erhalten sei (Johannes 21,25).
+- Vorschlag EN: The Westminster Confession says that God committed to writing the saving revelation needed by his church, and that Scripture is now most necessary.
+- Vorschlag DE: Das Westminster-Bekenntnis sagt, dass Gott die rettende Offenbarung, die seine Gemeinde braucht, schriftlich niederlegen liess und dass die Schrift nun höchst notwendig ist.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, The sword that leads to the priest
+- Im Englischen steht: The word cuts like a surgeon, not an assassin. It lays us open so that it can lead us to the priest ...
+- Problem: Die Verbindung mit dem Hohenpriester ist ausgezeichnet. Hebräer 4,1–13 spricht jedoch auch ernsthaft vom Gericht über Unglauben; das Schwertbild ist nicht ausschliesslich heilend. Der Ruf, zum Thron der Gnade zu kommen, ist die Antwort auf die Gefahr des Gerichts.
+- Vorschlag EN: God's word exposes us and leaves unbelief no hiding place. But the passage does not end with judgment: it directs us to our merciful high priest.
+- Vorschlag DE: Gottes Wort deckt uns auf und lässt dem Unglauben kein Versteck. Doch die Stelle endet nicht mit dem Gericht: Sie weist uns auf unseren barmherzigen Hohenpriester hin.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Why not a new word beside it? Judas 3
+- Im Englischen steht: The faith has been “once for all delivered to the saints” (Jude 3).
+- Problem: Judas fordert die Leser auf, für den bereits überlieferten Glauben gegen Irrlehrer zu kämpfen. Der Vers ist ein guter Beleg für den abgeschlossenen normativen Glaubensinhalt, aber für sich allein kein Beweis dafür, dass alle prophetischen Gaben aufgehört haben. Auch Hebräer 1,1–2 bezeichnet den Höhepunkt der Offenbarung im Sohn, während im Neuen Testament danach noch prophetische Rede vorkommt (Apostelgeschichte 11,28; 21,10–11). Für die cessationistische Schlussfolgerung ist ein kumulatives Argument nötig.
+- Vorschlag EN: Jude 3 safeguards the once-for-all apostolic faith. We understand the foundational role of the apostles and prophets (Ephesians 2:20), together with the finality of God's saving revelation in Christ, as grounds for expecting no further revelation of the same kind.
+- Vorschlag DE: Judas 3 schützt den ein für alle Mal überlieferten apostolischen Glauben. Wir sehen in der grundlegenden Rolle der Apostel und Propheten (Epheser 2,20) zusammen mit der Endgültigkeit der rettenden Offenbarung Gottes in Christus Gründe dafür, keine weitere Offenbarung dieser Art zu erwarten.
+- Gewicht: wichtig
+
+### Teil 7, Why not a new word beside it? Grudem und Carson
+- Im Englischen steht: Continuationists such as Wayne Grudem and D. A. Carson hold that the gift of prophecy continues today in a fallible form ... a word claiming to come newly from God would in effect add to Scripture.
+- Problem: Die faire Anerkennung als Brüder ist gut. Grudem unterscheidet ausdrücklich zwischen dem, was Gott offenbart, und der möglicherweise fehlbaren menschlichen Wiedergabe. Die Vertreter berufen sich unter anderem auf 1. Korinther 14,29 und 1. Thessalonicher 5,20–21 und behaupten gerade nicht, damit die Schrift zu ergänzen. Die Frage ist, ob die Bibel eine solche Kategorie nicht normativer, fehlbar wiedergegebener Offenbarung lehrt. Carsons differenzierte Diskussion ist nicht schlicht mit jeder Einzelthese Grudems gleichzusetzen.
+- Beleg: Grudems eigene Stellungnahme: https://www.waynegrudem.com/wp-content/uploads/2012/04/Robertson-O-Palmer-response-by-WG.pdf; D. A. Carson, Showing the Spirit (1987), zur Auslegung von 1. Korinther 12–14.
+- Vorschlag EN: Continuationists such as Wayne Grudem distinguish a revelation from God, which is true, from its potentially mistaken human report, appealing to the testing of prophecy in 1 Corinthians 14:29. They do not regard such impressions as additions to Scripture. We are not persuaded that Scripture establishes this category of prophecy, and we fear that in practice such impressions may displace attention to the written word.
+- Vorschlag DE: Vertreter fortdauernder Geistesgaben wie Wayne Grudem unterscheiden zwischen einer Offenbarung Gottes, die wahr ist, und ihrer möglicherweise fehlerhaften menschlichen Wiedergabe. Sie berufen sich auf die Prüfung prophetischer Rede in 1. Korinther 14,29 und sehen solche Eindrücke nicht als Ergänzung der Schrift. Wir sind nicht überzeugt, dass die Schrift diese Kategorie von Prophetie lehrt, und sehen die Gefahr, dass solche Eindrücke in der Praxis die Aufmerksamkeit vom geschriebenen Wort ablenken.
+- Gewicht: wichtig
+
+### Teil 7, The famine
+- Im Englischen steht: A famine of the word can come even to a house with four Bibles on the shelf, if none is opened.
+- Problem: Amos 8,11–12 beschreibt das Gericht Gottes, das sein Wort entzieht, nicht bloss mangelnde persönliche Bibellese. Der Vergleich ist als Anwendung schön, sofern beide Fälle unterschieden werden.
+- Vorschlag EN: In Amos the famine is God's judgment. By analogy, we can deprive ourselves of the nourishment of the word even with four Bibles on the shelf.
+- Vorschlag DE: Bei Amos ist der Hunger ein Gericht Gottes. Doch auch wir können uns der Nahrung des Wortes berauben, selbst wenn vier Bibeln auf unserem Regal stehen.
+- Gewicht: kleiner Hinweis
