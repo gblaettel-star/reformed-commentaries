@@ -215,3 +215,51 @@
 - Vorschlag EN: In the absence of biblical grounds, an impression does not authorize ending a marriage. But a person who is unsafe need not wait for a decision about divorce: she should seek safety immediately, contact the authorities and receive the elders' support.
 - Vorschlag DE: Ohne biblische Grundlage rechtfertigt ein Eindruck nicht die Auflösung einer Ehe. Wer aber in Gefahr ist, muss keine Entscheidung über die Scheidung abwarten: Sie soll sich sofort in Sicherheit bringen, die Behörden kontaktieren und den Beistand der Ältesten erhalten.
 - Gewicht: wichtig
+
+### Teil 6, Contentment
+- Im Englischen steht: Discontent, at root, is a complaint against providence; it says God has not given me what I need.
+- Problem: Paulus warnt vor der Unzufriedenheit, die sich auf materiellen Besitz und Mangel fixiert. Ein Wunsch nach Veränderung, Klage über Unrecht oder eine Bitte um Hilfe ist aber nicht notwendig Auflehnung gegen Gottes Vorsehung. Gerade Leidende und Opfer dürfen diese Aussage nicht als Forderung zur Untätigkeit verstehen.
+- Beleg: Philipper 4,10–13; Hebräer 13,5; Psalm 13; Lukas 18,1–8.
+- Vorschlag EN: Sinful discontent complains against God's care, but godly contentment does not forbid honest lament, seeking justice or asking for a change of circumstances.
+- Vorschlag DE: Sündige Unzufriedenheit beklagt sich über Gottes Fürsorge. Doch gottgemässe Zufriedenheit schliesst ehrliche Klage, die Suche nach Gerechtigkeit oder die Bitte um veränderte Umstände nicht aus.
+- Gewicht: wichtig
+
+### Teil 6, Courage
+- Im Englischen steht: Providence means we are never as alone or unprotected as we feel.
+- Problem: 2. Könige 6 schildert eine besondere wunderbare Bewahrung Elisas. Gottes Gegenwart gilt uns tatsächlich, aber nicht die Zusage vergleichbarer körperlicher Bewahrung. Manche Gläubige werden trotz seines Schutzes getötet.
+- Beleg: 2. Könige 6,15–23; Hebräer 11,32–40; Römer 8,35–39.
+- Vorschlag EN: The story reminds us that God's power is greater than what we see. Although he does not promise physical safety in every danger, nothing can separate his children from his love.
+- Vorschlag DE: Die Geschichte erinnert uns daran, dass Gottes Macht grösser ist als das, was wir sehen. Zwar verspricht er nicht körperliche Sicherheit in jeder Gefahr, aber nichts kann seine Kinder von seiner Liebe trennen.
+- Gewicht: wichtig
+
+### Teil 6, Patience
+- Im Englischen steht: Providence had kept every promise.
+- Problem: Gott hatte Jakob wie verheissen auf dem Weg bewahrt und zurückgeführt. Die umfassenden Verheissungen desselben Abschnitts (Land, Nachkommen, Segen aller Familien der Erde) waren damals nicht vollständig erfüllt. Gottes Treue zeigt sich auch darin, die Erfüllung über Generationen hinweg zu führen.
+- Beleg: 1. Mose 28,13–15; 32,10; 35,9–15; Galater 3,8.16.
+- Vorschlag EN: God had faithfully kept his promise to bring Jacob back, while the wider covenant promises continued to unfold.
+- Vorschlag DE: Gott hatte seine Zusage, Jakob zurückzubringen, treu erfüllt, während die weiterreichenden Bundesverheissungen ihrer Erfüllung noch entgegengingen.
+- Gewicht: wichtig
+
+### Teil 6, Remembrance
+- Im Englischen steht: “Till now” looks back with gratitude, and forward with hope: the God who has helped us thus far will not abandon us now.
+- Problem: Ebenezer erinnert konkret an Gottes Hilfe gegen die Philister nach Israels Umkehr. Der Stein ist keine Verheissung unbedingten künftigen militärischen Erfolgs; im christlichen Leben gründet die Gewissheit von Gottes bleibender Gegenwart in Christus.
+- Beleg: 1. Samuel 7,3–14; Hebräer 13,5–6.
+- Vorschlag EN: Samuel's stone remembered God's particular deliverance. We too may remember his past mercies with gratitude and trust his promise never to forsake us (Hebrews 13:5), without assuming every future outcome will be alike.
+- Vorschlag DE: Samuels Stein erinnerte an eine bestimmte Rettung durch Gott. Auch wir dürfen uns dankbar an seine bisherige Güte erinnern und seiner Zusage vertrauen, uns nie zu verlassen (Hebräer 13,5), ohne in Zukunft stets denselben Ausgang zu erwarten.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Rest
+- Im Englischen steht: And the providence that guides us now will bring us safely home. [Psalm 23:6].
+- Problem: Psalm 23 drückt Vertrauen auf Gottes bleibende Güte und Gemeinschaft im Haus des Herrn aus. Das hebräische le'orekh yamim meint wörtlich ‹für die Länge der Tage›; die ewige Heimat ist eine kanonisch begründete christliche Anwendung, aber nicht allein aus dem Lexem zu beweisen. Das Verb radaph hat tatsächlich oft die kräftige Bedeutung ‹verfolgen›.
+- Beleg: Psalm 23,6; Johannes 14,2–3; Römer 8,30–39.
+- Vorschlag EN: Psalm 23 expresses confidence in God's goodness and abiding fellowship; in the light of Christ's promise we know that God will bring us safely home (John 14:2–3).
+- Vorschlag DE: Psalm 23 drückt Vertrauen auf Gottes Güte und bleibende Gemeinschaft aus. Im Licht der Verheissung Christi wissen wir, dass Gott uns sicher nach Hause bringen wird (Johannes 14,2–3).
+- Gewicht: wichtig
+
+### Teil 6, Prayer
+- Im Englischen steht: An elderly Christian was asked how she stayed faithful through war, loss, illness and widowhood. She answered, “I learned that I did not have to understand God’s providence to trust it. He never failed me once.”
+- Problem: Die Geschichte hat keine Quelle; ich konnte sie nicht unabhängig bestätigen. Sie kann als illustrative Rede formuliert werden.
+- Beleg: Keine überprüfbare Quellenangabe in der Vorlage.
+- Vorschlag EN: An elderly believer who has endured war, loss, illness and widowhood might say, “I do not need to understand God's providence to trust him.”
+- Vorschlag DE: Eine alte Gläubige, die Krieg, Verlust, Krankheit und Witwenschaft durchlebt hat, könnte sagen: ‹Ich muss Gottes Vorsehung nicht verstehen, um ihm zu vertrauen.›
+- Gewicht: kleiner Hinweis
