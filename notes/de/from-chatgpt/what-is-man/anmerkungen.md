@@ -58,3 +58,47 @@
 - Vorschlag EN: Beneath our restless search for satisfaction lies a need only God can ultimately meet, even when our desires have become distorted by sin.
 - Vorschlag DE: Hinter unserer ruhelosen Suche nach Erfüllung steht ein Bedürfnis, das letztlich nur Gott stillen kann, selbst wenn unsere Wünsche durch die Sünde entstellt sind.
 - Gewicht: kleiner Hinweis
+
+## Teil 2
+
+### Teil 2, Neither ghost nor machine: 1. Mose 2,7
+- Im Englischen steht: God did not make a body and then place a soul in it, like a driver in a car.
+- Problem: Der Vers sagt positiv, dass Gott den Menschen aus Staub formte, ihm den Lebensatem gab und er ein lebendiges Wesen wurde. Er beschreibt keine metaphysische Theorie der Verbindung von Leib und Seele. Er widerlegt die Abwertung des Leibes, aber nicht jede Auffassung, nach der Gott der Menschenseele ein vom Leib unterscheidbares Sein verleiht.
+- Beleg: 1. Mose 2,7; 2. Korinther 5,8; Bekenntnis von 1689, 4.2; 31.1.
+- Vorschlag EN: The verse presents human beings as living unities of dust and God-given breath, not as souls for whom their bodies are accidental prisons.
+- Vorschlag DE: Der Vers zeigt den Menschen als lebendige Einheit aus Staub und dem von Gott geschenkten Lebensatem, nicht als Seele, für die ihr Leib ein zufälliges Gefängnis wäre.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Two parts or three?: stärkste Form der Trichotomie
+- Im Englischen steht: Many suggest the soul is our mind and emotions, while the spirit is the part that relates to God. ... Paul’s prayer in 1 Thessalonians works the same way, and Hebrews 4 pairs soul and spirit with “joints and … marrow” to say the word cuts to the very deepest place.
+- Problem: Trichotomisten können die Einheit der Person bejahen und Seele und Geist als unterscheidbare Dimensionen statt unabhängige Substanzen verstehen. Ihr stärkstes Argument ist die explizite Dreierreihe in 1. Thessalonicher und die Formulierung über die Scheidung in Hebräer. Die dichotomische Antwort (Ganzheitsformel, bildhafte Eindringtiefe) ist plausibel, aber kein zwingender Einzelversbeweis.
+- Beleg: 1. Thessalonicher 5,23–24 (Heiligung des ganzen Menschen); Hebräer 4,12–13 (Gott erkennt das Innere); Matthäus 22,37.
+- Vorschlag EN: Trichotomists need not divide the person into independent substances; some distinguish dimensions of the one person. The explicit threefold wording supports their reading, though we understand Paul's prayer as a description of total sanctification and Hebrews as a vivid image of the word's penetrating power rather than as a technical account of human composition.
+- Vorschlag DE: Trichotomisten müssen die Person nicht in unabhängige Substanzen aufteilen; manche unterscheiden Dimensionen der einen Person. Die ausdrückliche Dreierreihe stützt ihre Lesart. Wir verstehen das Gebet des Paulus jedoch als Bitte um die Heiligung des ganzen Menschen und die Worte im Hebräerbrief als eindrückliches Bild der Kraft des Wortes, nicht als technische Beschreibung des menschlichen Aufbaus.
+- Gewicht: wichtig
+
+### Teil 2, Two parts or three?: Reichweite der dichotomischen Belege
+- Im Englischen steht: Scripture often uses soul and spirit as two names for the same thing ... Jesus speaks of two, not three ... At death “the dust returns to the earth as it was, and the spirit returns to God who gave it”.
+- Problem: Die Parallelität in Lukas zeigt die enge Bedeutungsüberlappung, nicht zwingend die vollständige Synonymie. Matthäus 10 unterscheidet Leib und Seele im Kontext der Furcht vor Verfolgung, erklärt aber nicht ausdrücklich, dass es nur zwei ontologische Bestandteile gibt. Prediger 12,7 kontrastiert Staub und Lebensgeist; der Vers allein entscheidet nicht über das bewusste Erleben im Zwischenzustand. Im Gesamtzeugnis sind 2. Korinther 5,8 und Lukas 23,43 tragfähiger.
+- Beleg: Lukas 1,46–47; Matthäus 10,28; Prediger 3,19–21; 12,7; Philipper 1,23.
+- Vorschlag EN: These passages show that soul and spirit often overlap in meaning and that Scripture distinguishes the body from the inner person. Together with the passages on being with Christ after death, they support our understanding of body and soul; no single passage settles every question of terminology.
+- Vorschlag DE: Diese Stellen zeigen, dass sich die Bedeutungen von Seele und Geist oft überschneiden und die Bibel zwischen Leib und innerem Menschen unterscheidet. Zusammen mit den Stellen über das Bei-Christus-Sein nach dem Tod stützen sie unser Verständnis von Leib und Seele. Kein einzelner Vers entscheidet alle Begriffsfragen.
+- Gewicht: wichtig
+
+### Teil 2, Two parts or three?: christlicher Physikalismus
+- Im Englischen steht: A smaller number of Christians hold that a human is wholly physical, and that life after death waits entirely for the resurrection.
+- Problem: Nicht alle christlichen Physikalisten vertreten dieselbe Auffassung vom Zwischenzustand. Viele unterscheiden sich ausdrücklich vom reduktiven Materialismus: Gott kann Menschen, die untrennbar leibliche Wesen sind, auferwecken, und menschliche Bewusstseinsvorgänge werden nicht notwendig auf einfache physikalische Beschreibungen reduziert. Manche gehen von einem unbewussten Intervall, andere von besonderen Modellen persönlicher Kontinuität aus.
+- Beleg: 1. Korinther 15,35–54; 2. Korinther 5,1–10; Lukas 23,43; Philipper 1,23.
+- Vorschlag EN: Christian physicalists deny a separately existing immaterial soul, but affirm God's power to raise the same person bodily. Many therefore expect conscious life after death to resume at the resurrection; we find Paul's and Jesus' words about being with Christ before the resurrection more naturally read in terms of an intermediate state.
+- Vorschlag DE: Christliche Physikalisten verneinen eine getrennt existierende immaterielle Seele, bejahen aber Gottes Macht, dieselbe Person leiblich aufzuerwecken. Viele erwarten deshalb die Fortsetzung bewussten Lebens erst bei der Auferstehung. Wir verstehen die Worte des Paulus und Jesu über das Bei-Christus-Sein nach dem Tod natürlicher als Hinweis auf einen Zwischenzustand.
+- Gewicht: wichtig
+
+### Teil 2, Emotions and reason: medizinische Hilfe
+- Im Englischen steht: A good biblical counsellor will ask you to have a medical check-up, so that any bodily cause is found and treated, and will then help you work through the struggle itself from God’s Word, which is sufficient for what you face.
+- Problem: Die Hilfe durch Gemeinde, Seelsorge und Medizin ist wertvoll. Die ärztliche Untersuchung kann körperliche Ursachen oder Mitursachen abklären, aber nicht garantieren, alle Ursachen zu finden. Bei psychischen Erkrankungen kann auch fachpsychotherapeutische oder psychiatrische Behandlung notwendig sein, nicht nur die Behandlung einer körperlichen Ursache. Bei einer akuten Krise ist medizinische Hilfe sofort nötig, ohne auf einen Seelsorgetermin zu warten. Die Genügsamkeit der Schrift für Glauben und Leben ist nicht gleichbedeutend mit einem vollständigen klinischen Behandlungsplan.
+- Beleg: Bekenntnis von 1689, 1.6; Lukas 10,34; 1. Timotheus 5,23. Die medizinische Einordnung ist mit aktuellen klinischen Leitlinien abzugleichen.
+- Vorschlag EN: Seek help from your pastor or a biblical counsellor and arrange a medical assessment, so that possible physical and mental health conditions can be identified and treated. Your counsellor can walk alongside you in God's Word while you receive any appropriate medical or psychological care. In an acute crisis, seek urgent medical help immediately.
+- Vorschlag DE: Suche Hilfe bei deinem Pastor oder einem biblischen Seelsorger und lass dich ärztlich untersuchen, damit mögliche körperliche und psychische Erkrankungen erkannt und behandelt werden können. Dein Seelsorger kann dich anhand von Gottes Wort begleiten, während du die nötige medizinische oder psychotherapeutische Hilfe erhältst. In einer akuten Krise hole sofort medizinische Hilfe.
+- Gewicht: wichtig
+
+- Übersetzungshinweis: Die englischsprachigen Organisationen wurden gemäss Auftrag durch die allgemeine Formulierung ersetzt.
