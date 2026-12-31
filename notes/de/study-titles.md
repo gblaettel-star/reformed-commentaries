@@ -81,6 +81,6 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | trinity | Die Dreieinigkeit |
 | pictures-of-god | Bilder für Gott |
 | pictures-of-the-church | Bilder der Gemeinde |
-| good-shepherd | Der Herr ist mein Hirte |
+| good-shepherd * | Der Herr ist mein Hirte |
 | what-is-man | Was ist der Mensch? |
 | god-with-us | Gott bei seinem Volk |

@@ -3856,6 +3856,64 @@
    "vbv": []
   }
  },
+ "good-shepherd": {
+  "0": {
+   "fields": {
+    "essay": "8f90924abefb",
+    "ref": "954624537485",
+    "title": "0b654140ba1e"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "10c8963c8197",
+    "ref": "22d60c4223e8",
+    "title": "ab057b5e6ba3"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "5e87b70c727a",
+    "ref": "16daf8549c22",
+    "title": "6db63a516b26"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "128d55a33011",
+    "ref": "4bf5d4f68274",
+    "title": "1e0d4a9f804e"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "1fa3f984da7f",
+    "ref": "2e00a11533b5",
+    "title": "e50b1c723a09"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "ada1cc294435",
+    "ref": "b7a048ef7fb4",
+    "title": "9cbc4208b718"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "370124da4c74",
+    "ref": "03b33afdbece",
+    "title": "6b677cb01bb1"
+   },
+   "vbv": []
+  }
+ },
  "good-works": {
   "0": {
    "fields": {
