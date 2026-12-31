@@ -417,3 +417,12 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - “Pretender” of Paul’s first view of Jesus: «falscher Messias», not «Betrüger». “Explained away”: «wegerklären».
 - “The mind opened”: «Geöffnetes Verständnis» (Elberfelder: «öffnete er ihnen das Verständnis»), not «Augen».
 - “The one Saviour”, “one grace” as identity: «derselbe Retter», «dieselbe Gnade»; «eine Gnade» sounds odd.
+
+### From «Die Neue Paulusperspektive» (31 Dec 2026)
+- “Boundary markers”: explain once as ‹boundary markers›, Grenzzeichen, then «Kennzeichen»; where it matters, say what they do: «die Juden von Heiden abgrenzten».
+- “By the whole life”: «aufgrund des ganzen Lebens», never «nach dem ganzen Leben» (sounds like time).
+- “Vindicate”: «ins Recht setzen» or «für gerecht erklären», not «recht geben».
+- “Read Paul through its own conscience”: «durch die Brille ihres … Gewissens».
+- “Jewish believers” in Paul’s churches: «Judenchristen», since «gläubige Juden» means devout Jews.
+- «Paulus wendet sich gegen eine Sünde», not «widerspricht einer Sünde». “Turns to David”: «kommt auf David zu sprechen».
+- Someone else’s view stays in the Konjunktiv to the end of the paragraph.

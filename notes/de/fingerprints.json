@@ -8102,6 +8102,80 @@
    "vbv": []
   }
  },
+ "new-perspective": {
+  "0": {
+   "fields": {
+    "essay": "6ec591462d08",
+    "ref": "954624537485",
+    "title": "9ddfaea1a3c1"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "cc84f83a5d46",
+    "ref": "22d60c4223e8",
+    "title": "cb1428e3967d"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "7254b8b23ebd",
+    "ref": "16daf8549c22",
+    "title": "d867159201c8"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "cedb08574e04",
+    "ref": "4bf5d4f68274",
+    "title": "d2073c4d2976"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "8638c87c3736",
+    "ref": "2e00a11533b5",
+    "title": "c635f979cba0"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "3cf9e130bda4",
+    "ref": "b7a048ef7fb4",
+    "title": "c39aa0bb3bbb"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "885e66102a66",
+    "ref": "03b33afdbece",
+    "title": "cfe4fcada112"
+   },
+   "vbv": []
+  },
+  "7": {
+   "fields": {
+    "essay": "c543b72d0e91",
+    "ref": "ea91f30f110c",
+    "title": "475d1f3d009d"
+   },
+   "vbv": []
+  },
+  "8": {
+   "fields": {
+    "essay": "1b42fcce5909",
+    "ref": "80b12e8898b7",
+    "title": "c5a115ece520"
+   },
+   "vbv": []
+  }
+ },
  "philemon": {
   "0": {
    "fields": {

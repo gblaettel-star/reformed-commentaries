@@ -52,7 +52,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | justification * | Rechtfertigung allein aus Glauben |
 | sin | Die Wahrheit über die Sünde |
 | christ-old-testament | Christus im Alten Testament |
-| new-perspective | Die Neue Paulusperspektive |
+| new-perspective * | Die Neue Paulusperspektive |
 | god-the-father | Gott der Vater |
 | death-dying-heaven | Sterben, Tod und Himmel |
 | person-work-of-christ | Wer Christus ist und was er getan hat |
