@@ -198,3 +198,48 @@
 - Vorschlag EN: We recognise that the two-comings interpretation is not the obvious conclusion of every prophetic text taken alone. Christians hold it because of Jesus' teaching and resurrection and the New Testament's explicit promise of his return. The peace he has already brought between Jew and Gentile is a beginning, not a substitute for the promised worldwide peace.
 - Vorschlag DE: Wir erkennen an, dass die Auslegung auf zwei Kommen nicht die offensichtliche Schlussfolgerung aus jeder einzelnen Prophetenstelle ist. Christen halten daran fest aufgrund der Lehre und Auferstehung Jesu und der ausdrücklichen neutestamentlichen Verheissung seiner Wiederkunft. Der Friede, den er bereits zwischen jüdischen Menschen und Menschen aus den Völkern gebracht hat, ist ein Anfang, kein Ersatz für den verheissenen weltweiten Frieden.
 - Gewicht: wichtig
+
+### Teil 6, We believe in one God / What we share
+- Im Englischen steht: ... the first Jewish believers, who would never have worshipped a man ... Christians and Jews share far more ... the Hebrew Scriptures as God's word ... the resurrection of the dead.
+- Problem: Der gemeinsame monotheistische Ausgangspunkt ist eine ausgezeichnete Gesprächsgrundlage. Die christliche Dreieinigkeitslehre muss jedoch die Unterscheidung der drei Personen und die Einheit des göttlichen Wesens ausdrücklich festhalten, damit ‹one God who is Father, Son and Holy Spirit› nicht als bloss drei Erscheinungsweisen verstanden wird. Auch sollten wir keine pauschalen Aussagen über jeden jüdischen Menschen machen: Die Auferstehung und göttliche Autorität des Tanach sind traditionell bejaht, aber heutige jüdische Strömungen unterscheiden sich darin. Die Formulierung ‹dein Freund› muss auf das konkrete Gegenüber bezogen bleiben.
+- Beleg: 5. Mose 6,4; Markus 12,29; Johannes 1,1–18; Bekenntnis von 1689 II,3; Mischna Sanhedrin 10,1; https://www.myjewishlearning.com/article/afterlife-the-messiah-101/
+- Vorschlag EN: We confess one divine being, eternally existing in three distinct persons: Father, Son and Holy Spirit. Traditional Judaism and Christianity share many convictions, but ask what your friend personally believes.
+- Vorschlag DE: Wir bekennen ein göttliches Wesen in drei ewig voneinander unterschiedenen Personen: Vater, Sohn und Heiliger Geist. Das traditionelle Judentum und das Christentum teilen viele Überzeugungen, doch frage deine Freunde, was sie persönlich glauben.
+- Gewicht: wichtig
+
+### Teil 6, Jesus did not fulfil the prophecies
+- Im Englischen steht: Invite your friend to look at the evidence for that, and to read the Gospels for himself, which many Jews have never done.
+- Problem: Die Bereitschaft, die Auferstehung als entscheidende Voraussetzung der christlichen Auslegung zu benennen, ist stark. Die Bemerkung über angeblich fehlende Evangelienkenntnis ist unbelegt und kann selbstgefällig klingen. Besser fragen, statt fehlende Kenntnis anzunehmen, und ein Nein respektieren.
+- Vorschlag EN: If your friend is interested, offer to read the Gospels together and discuss the evidence for the resurrection. Ask what they have already read and be ready to hear their questions and objections.
+- Vorschlag DE: Wenn deine Freunde daran interessiert sind, biete an, gemeinsam die Evangelien zu lesen und über die Belege für die Auferstehung zu sprechen. Frage, was sie bereits gelesen haben, und sei bereit, ihre Fragen und Einwände zu hören.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, What about the Law?
+- Im Englischen steht: But Christians believe that no one has ever kept it perfectly ... Jesus kept the Law perfectly in our place ...
+- Problem: Der unmittelbare Folgesatz zeigt, dass Jesus die Ausnahme ist. Explizit sagen, dass ausser Christus niemand das Gesetz vollkommen erfüllt hat. Ferner verstehen jüdische Menschen den Bund und die Tora nicht gewöhnlich als Versuch, sich durch vollkommene Leistung Gottes Gnade zu verdienen. Die christliche Rechtfertigungslehre sollte daher ohne pauschale Gegenüberstellung von jüdischer Werkgerechtigkeit und christlicher Gnade erläutert werden. Jeremia 31,31–33 nennt ausdrücklich das Haus Israel und Juda; das darf in der christlichen Erfüllungsdeutung nicht verschwinden.
+- Beleg: Römer 3,20–26; 5,19; 9,30–10,4; Jeremia 31,31–33; Hebräer 8,6–13.
+- Vorschlag EN: We believe that none of us has fulfilled God's law perfectly; Christ alone has. We do not assume that Jews understand Torah observance as earning God's love. Our distinct conviction is that God's righteousness is received through faith in Christ, and the new covenant promised to Israel and Judah brings obedience from the heart.
+- Vorschlag DE: Wir glauben, dass keiner von uns Gottes Gesetz vollkommen erfüllt hat; allein Christus hat es getan. Wir setzen nicht voraus, dass jüdische Menschen die Tora halten, um sich Gottes Liebe zu verdienen. Unsere eigene Überzeugung ist, dass wir Gottes Gerechtigkeit durch den Glauben an Christus empfangen und dass der Israel und Juda verheissene neue Bund Gehorsam aus dem Herzen hervorbringt.
+- Gewicht: wichtig
+
+### Teil 6, Your people persecuted mine
+- Im Englischen steht: This may be the hardest objection of all, and it is not an argument but a wound. ... Many Jewish people have never been shown that the Jesus of the Gospels is not the Jesus of the persecutors.
+- Problem: Die Schuld ohne Ausflüchte zu bekennen ist sehr wichtig. Zugleich kann die historische Erfahrung ein berechtigter Grund sein, christliche Ansprüche kritisch zu prüfen; ‹not an argument› könnte das abwerten. Nicht jedes Gespräch muss nach dem Eingeständnis sofort wieder zum Evangelisationsgespräch werden. Das Zuhören und die aufrichtige Freundschaft sind nicht lediglich Mittel zum Zweck. Der letzte Satz unterstellt erneut fehlende Kenntnis.
+- Vorschlag EN: This may be both a painful wound and a serious objection to Christian credibility. Listen without defending the indefensible. Acknowledge the evil done in Christ's name and be willing to let the conversation rest there. If your friend wishes, explore together how Jesus himself responded to Jerusalem and to his enemies.
+- Vorschlag DE: Dies kann zugleich eine schmerzhafte Wunde und ein ernster Einwand gegen die Glaubwürdigkeit des christlichen Zeugnisses sein. Höre zu, ohne das Unvertretbare zu verteidigen. Anerkenne das im Namen Christi begangene Böse und sei bereit, das Gespräch auch dabei zu belassen. Wenn deine Freunde möchten, könnt ihr gemeinsam anschauen, wie Jesus selbst Jerusalem und seinen Feinden begegnete.
+- Gewicht: wichtig
+
+### Teil 6, Romans 9 to 11
+- Im Englischen steht: Paul wrote these chapters with tears. ... Paul most naturally looks for a future turning of many Jewish people to Christ ... before he returns.
+- Problem: Paulus bezeugt grosse Traurigkeit und Schmerz (Römer 9,2), nicht ausdrücklich Tränen beim Schreiben. In 11,26 ist houtos ‹so / auf diese Weise›, nicht automatisch ‹dann›. Eine zukünftige umfassende Hinwendung ethnischer Israeliten ist im Zusammenhang mit 11,25–29 sehr gut vertretbar; daneben stehen reformierte Deutungen auf die Gesamtheit der erwählten Israeliten im Lauf der Geschichte oder auf die Gesamtheit des Gottesvolkes, und manche Exegeten verbinden die Hinwendung mit der Wiederkunft selbst. ‹Vor seiner Wiederkunft› ist daher nicht zwingend aus 11,26 ableitbar. Die bestehende Zurückhaltung und die Ablehnung eines zweiten Heilswegs sind ausgezeichnet.
+- Beleg: Römer 9,2–6; 11,17–32; Jesaja 59,20–21; Römer 10,9–13.
+- Vorschlag EN: We understand Paul most naturally to anticipate a future widespread turning of Jewish people to Christ, the Deliverer, without claiming to know its precise timing in relation to his return. Other interpretations of “all Israel” and the sequence are held by faithful Christians. All agree that salvation is by God's mercy through Christ.
+- Vorschlag DE: Wir verstehen Paulus am ehesten so, dass er eine künftige umfassende Hinwendung jüdischer Menschen zu Christus, dem Erretter, erwartet, ohne den genauen Zeitpunkt im Verhältnis zu seiner Wiederkunft bestimmen zu wollen. Treue Christen verstehen ‹ganz Israel› und den zeitlichen Ablauf auch anders. Die Rettung geschieht aus Gottes Barmherzigkeit durch Christus.
+- Gewicht: wichtig
+
+### Teil 6, Practical guidance
+- Im Englischen steht: Never pressure. ... Love. Be a real friend, whether or not he ever agrees with you.
+- Prüfung und Ergänzung: Sehr guter Rat. Im Blick auf die Vorgeschichte der Studie sollte ausdrücklich benannt werden, dass Freundschaft und praktische Solidarität nicht an ein Gespräch oder religiöse Zustimmung gebunden sind. Antisemitismus auch dann widersprechen, wenn keine jüdischen Freunde anwesend sind. Im deutschsprachigen Kontext die Bezeichnung ‹konservativ› erläutern (Masorti-Judentum), da sie nicht mit einer politischen Haltung gleichzusetzen ist. Bei 1. Petrus 3,15 ist ‹Furcht› in der Elberfelder erklärungsbedürftig: gemeint ist ehrfürchtige Haltung (gegenüber Gott bzw. respektvoller Umgang), keine Angst vor dem Gesprächspartner.
+- Vorschlag EN: Ask before sharing or debating religious beliefs, respect a refusal, and never make friendship conditional on agreement. Oppose antisemitism in speech and action, whether or not a Jewish friend is present.
+- Vorschlag DE: Frage, ob deine Freunde über religiöse Überzeugungen sprechen möchten, respektiere ein Nein und mache eure Freundschaft nie von Zustimmung abhängig. Widersprich Antisemitismus mit Worten und Taten, auch wenn keine jüdischen Freunde dabei sind.
+- Gewicht: wichtig
