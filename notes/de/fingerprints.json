@@ -9078,6 +9078,64 @@
    "vbv": []
   }
  },
+ "providence-of-god": {
+  "0": {
+   "fields": {
+    "essay": "97a2396e4f34",
+    "ref": "954624537485",
+    "title": "b3fa8c915d5a"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "d08689c198e7",
+    "ref": "22d60c4223e8",
+    "title": "050c005c579f"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "4260bf01fc98",
+    "ref": "16daf8549c22",
+    "title": "d02dcfa942de"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "570687823c79",
+    "ref": "4bf5d4f68274",
+    "title": "376fa9b10b01"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "0cbba6911710",
+    "ref": "2e00a11533b5",
+    "title": "9fca6c8bd503"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "e65968baba8a",
+    "ref": "b7a048ef7fb4",
+    "title": "6330c63e434d"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "203f007e706b",
+    "ref": "03b33afdbece",
+    "title": "0fc3b811a5b8"
+   },
+   "vbv": []
+  }
+ },
  "psalms": {
   "17": {
    "fields": {
@@ -10138,6 +10196,64 @@
     "458bb54349c0",
     "7d9631cfc553"
    ]
+  }
+ },
+ "sovereignty-of-god": {
+  "0": {
+   "fields": {
+    "essay": "64d6d1b82b8d",
+    "ref": "954624537485",
+    "title": "f21403a8cf54"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "def11cebd99f",
+    "ref": "22d60c4223e8",
+    "title": "783dd2acecea"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "a6a018c01492",
+    "ref": "16daf8549c22",
+    "title": "5d8a57151ef4"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "af9edb784e7e",
+    "ref": "4bf5d4f68274",
+    "title": "c52598696638"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "527bf22bc7e2",
+    "ref": "2e00a11533b5",
+    "title": "f59ffec15c70"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "3d78092eb0ee",
+    "ref": "b7a048ef7fb4",
+    "title": "f206c86c7c26"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "90d4ccfc9b6c",
+    "ref": "03b33afdbece",
+    "title": "2322e6957ee4"
+   },
+   "vbv": []
   }
  },
  "spiritual-disciplines": {

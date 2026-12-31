@@ -18,9 +18,9 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | biblical-wisdom * | Biblische Weisheit |
 | gods-will * | Gottes Willen erkennen |
 | spiritual-warfare * | Der geistliche Kampf |
-| providence-of-god | Gottes Vorsehung |
+| providence-of-god * | Gottes Vorsehung |
 | holy-spirit * | Der Heilige Geist |
-| sovereignty-of-god | Die Souveränität Gottes |
+| sovereignty-of-god * | Die Souveränität Gottes |
 | faith-young-adults | Glaube für junge Erwachsene |
 | regret-past | Wenn die Vergangenheit dich nicht loslässt |
 | disappointment-waiting | Enttäuschung und Warten |
