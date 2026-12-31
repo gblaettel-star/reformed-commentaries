@@ -59,7 +59,8 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | person-work-of-christ * | Wer Christus ist und was er getan hat |
 | assurance * | Heilsgewissheit |
 | prayer * | Beten |
-| big-story | Die grosse Geschichte der Bibel |
+| big-story * | Die grosse Geschichte der Bibel |
+| word-of-god * | Das Wort Gottes |
 | the-church | Die Gemeinde |
 | covenant-theology | Bundestheologie |
 | worship-lords-day | Der Gottesdienst und der Tag des Herrn |
