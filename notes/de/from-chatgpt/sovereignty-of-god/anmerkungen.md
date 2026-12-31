@@ -175,3 +175,59 @@
 - Vorschlag EN: A church planning outreach prays in complete dependence on God and works with all the diligence its responsibility requires; God gives the growth.
 - Vorschlag DE: Eine Gemeinde, die einen evangelistischen Einsatz plant, betet in ganzer Abhängigkeit von Gott und arbeitet so fleissig, wie es ihre Verantwortung verlangt. Gott schenkt das Wachstum.
 - Gewicht: wichtig
+
+### Teil 6, Comfort in suffering
+- Im Englischen steht: God’s goal is not our comfort but our Christlikeness, and nothing we suffer is outside that purpose.
+- Problem: Der Gegensatz ist zu absolut: Gott tröstet tatsächlich (2. Korinther 1,3–4). Römer 8,29–30 beschreibt das endgültige Ziel, Christus ähnlich zu sein und verherrlicht zu werden, nicht die Erklärung für jede konkrete Not.
+- Beleg: Römer 8,18–30; 2. Korinther 1,3–4.
+- Vorschlag EN: God's ultimate goal is not our present ease but our conformity to his Son and final glory; even our suffering cannot defeat that purpose.
+- Vorschlag DE: Gottes letztes Ziel ist nicht, dass wir es gegenwärtig bequem haben, sondern dass wir seinem Sohn gleichgestaltet und verherrlicht werden. Selbst unser Leiden kann dieses Ziel nicht vereiteln.
+- Gewicht: wichtig
+
+### Teil 6, Comfort in suffering / Freedom from anxiety
+- Im Englischen steht: The promise is that it will not have the last word over you. / Anxiety often comes from believing that we must hold everything together.
+- Problem: Die gute seelsorgerliche Abgrenzung vom Bösen sollte mit konkreter Hilfe ergänzt werden. In der Vorlage fehlen die im Auftrag ausdrücklich erwähnten Hinweise auf Sicherheit, Pastor/biblischen Seelsorger und Arzt. Angst kann auch körperliche Ursachen haben oder eine Traumafolge sein. Sie ist nicht automatisch Ausdruck mangelnden Glaubens. Bei akuter Gefahr oder dringenden gesundheitlichen Symptomen ist sofortige Hilfe vorrangig.
+- Beleg: Römer 8,35–39; 1. Könige 19,4–8; Jakobus 5,14; Römer 13,3–4; AUFTRAG, Punkt 10.
+- Vorschlag EN: If you are still in danger, seek safety and appropriate help; contact the authorities if necessary. A pastor or biblical counselor can walk with you, and persistent anxiety may also warrant medical evaluation. In an emergency, seek immediate professional help. Anxiety is not always the result of a failure to trust.
+- Vorschlag DE: Wenn du noch in Gefahr bist, bring dich in Sicherheit und suche geeignete Hilfe, nötigenfalls bei den zuständigen Behörden. Ein Pastor oder biblischer Seelsorger kann dich begleiten; bei anhaltenden Ängsten kann auch eine ärztliche Abklärung nötig sein. In einem Notfall suche unverzüglich professionelle Hilfe. Angst ist nicht immer die Folge mangelnden Vertrauens.
+- Gewicht: wichtig
+
+### Teil 6, Freedom from anxiety
+- Im Englischen steht: In Psalm 46, with the earth giving way and the nations raging, God speaks over all the uproar: “Be still, and know that I am God”.
+- Problem: Die tröstliche Anwendung ist zulässig, doch der unmittelbare Aufruf steht im Zusammenhang von Gottes Beendigung der Kriege und seiner Erhebung unter den Nationen. ‹Lasset ab› ist nicht primär eine Entspannungsübung für besorgte Gläubige; wahrscheinlich werden auch die kämpfenden Völker angesprochen.
+- Beleg: Psalm 46,6–11.
+- Vorschlag EN: In Psalm 46 God commands the striving nations to cease and recognize his rule. Because he will end the turmoil, his people can take refuge in him.
+- Vorschlag DE: In Psalm 46 gebietet Gott, vom Kampf abzulassen und seine Herrschaft anzuerkennen. Weil er dem Aufruhr ein Ende setzen wird, darf sein Volk bei ihm Zuflucht suchen.
+- Gewicht: wichtig
+
+### Teil 6, Freedom from anxiety
+- Im Englischen steht: When God’s ways make no sense to us, we remember that [Isaiah 55:9].
+- Problem: Jesaja 55,6–9 begründet unmittelbar Gottes grosszügiges Erbarmen gegenüber Umkehrenden. Die allgemeine Anwendung auf Gottes unbegreifliche Wege ist möglich, sollte aber aus dieser konkreten Aussage heraus erfolgen.
+- Beleg: Jesaja 55,6–9; Römer 11,33.
+- Vorschlag EN: Isaiah 55:6–9 assures the returning sinner that God's ways of mercy surpass ours. Even when his ways are beyond our understanding, we can trust his revealed character.
+- Vorschlag DE: Jesaja 55,6–9 versichert dem Umkehrenden, dass Gottes Wege der Barmherzigkeit unsere übersteigen. Auch wenn wir seine Wege nicht begreifen, dürfen wir seinem offenbarten Wesen vertrauen.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Boldness in witness
+- Im Englischen steht: They reminded themselves that even their persecutors could only do what God’s plan allowed (Acts 4:28). Then they asked not for safety but for courage… The place shook, and they went out and spoke.
+- Problem: Vers 28 spricht stärker von Gottes Vorherbestimmung als blossem Zulassen; die Gemeinde betet zudem um Gottes Beachtung der Drohungen sowie Heilungen und Zeichen. Vers 31 berichtet, dass die Stätte erbebte und sie mit dem Geist erfüllt wurden und freimütig redeten, nicht ausdrücklich, dass sie zuerst hinausgingen.
+- Beleg: Apostelgeschichte 4,27–31.
+- Vorschlag EN: They remembered that even the opposition to Jesus had occurred according to God's decree. They asked God to see the threats and grant boldness, healings and signs. The place shook, they were filled with the Spirit, and they spoke God's word boldly.
+- Vorschlag DE: Sie erinnerten sich daran, dass selbst die Feindschaft gegen Jesus nach Gottes Ratschluss geschehen war. Sie baten Gott, die Drohungen anzusehen, sowie um Freimut, Heilungen und Zeichen. Die Stätte erbebte, sie wurden mit dem Geist erfüllt und redeten Gottes Wort freimütig.
+- Gewicht: wichtig
+
+### Teil 6, Worship
+- Im Englischen steht: In Revelation 4 John sees the throne of heaven with the living creatures and elders bowing before it, and soon he hears “every creature in heaven and on earth” praising the one who sits on it (Revelation 5:13).
+- Problem: In Kapitel 4 bringen die lebendigen Wesen Ehre und Dank dar, und die Ältesten fallen nieder; dass auch die Wesen niederfallen, steht erst in 5,8 vor dem Lamm. In 5,13 gilt der gemeinsame Lobpreis ausdrücklich dem Thronenden UND dem Lamm, ein wichtiger christologischer Akzent.
+- Beleg: Offenbarung 4,8–11; 5,8–14.
+- Vorschlag EN: In Revelation 4 the living creatures praise the enthroned God and the elders bow before him; in chapter 5 every creature praises both the one on the throne and the Lamb (Revelation 5:13).
+- Vorschlag DE: In Offenbarung 4 preisen die lebendigen Wesen den Gott auf dem Thron, und die Ältesten fallen vor ihm nieder. In Kapitel 5 preist jedes Geschöpf sowohl den Thronenden als auch das Lamm (Offenbarung 5,13).
+- Gewicht: wichtig
+
+### Teil 6, Reading the end of the book
+- Im Englischen steht: An old preacher was asked whether he was worried about the state of the world. He replied, “No. I have read the end of the book.”
+- Problem: Die Anekdote ist nicht mit einer Quelle belegt und wurde nicht unabhängig bestätigt. Als illustrative, nicht historische Rede ist sie unproblematisch.
+- Beleg: Kein überprüfbarer Nachweis in der Vorlage.
+- Vorschlag EN: A believer can reply to the world's turmoil, “I have read the end of the book.”
+- Vorschlag DE: Ein Glaubender kann angesichts des Aufruhrs in der Welt sagen: ‹Ich habe das Ende des Buches gelesen.›
+- Gewicht: kleiner Hinweis
