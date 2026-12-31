@@ -26,7 +26,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | disappointment-waiting | Enttäuschung und Warten |
 | contentment-anxiety | Sorgen und Zufriedenheit |
 | technology-mind | Technik und christliches Denken |
-| fear-of-the-lord | Die Furcht des Herrn |
+| fear-of-the-lord * | Die Furcht des Herrn |
 | shame | Scham |
 | relationships | Gut miteinander umgehen |
 | difficult-people | Mit schwierigen Menschen umgehen |
@@ -81,7 +81,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | reading-nt-well | Das Neue Testament gut lesen |
 | attributes-of-god * | Wie Gott ist |
 | trinity * | Die Dreieinigkeit |
-| pictures-of-god | Bilder für Gott |
+| pictures-of-god * | Bilder für Gott |
 | pictures-of-the-church | Bilder der Gemeinde |
 | good-shepherd * | Der Herr ist mein Hirte |
 | what-is-man | Was ist der Mensch? |
