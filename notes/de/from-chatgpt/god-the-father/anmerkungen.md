@@ -69,3 +69,29 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): No change needed; the verse points to Jesus’ filial relationship under either translation.
 - Vorschlag (DE): Keine Änderung nötig; der Vers weist bei beiden Übersetzungen auf Jesu Beziehung als Sohn hin.
 - Gewicht: kleiner Hinweis
+
+## Teil 3
+
+### Teil 3, Er erwählte uns in Liebe
+- Im Englischen steht: Paul says it was “in love”, and that its goal was a family: “adoption to himself”.
+- Problem: Die Zuordnung von in Liebe zu Vers 4 oder Vers 5 ist syntaktisch offen (die Elberfelder 1905 ordnet es eher Vers 4 zu, die ESV zu Vers 5). Die liebevolle Erwählung und das Ziel der Sohnschaft sind im Gesamtzusammenhang gut begründet. Eine Formulierung, die nicht von der Zeichensetzung einer bestimmten Übersetzung abhängt, ist stärker.
+- Beleg: Epheser 1,3–6; 2,4–5.
+- Vorschlag (EN): Whether “in love” closes verse 4 or introduces verse 5, the whole passage presents election in the context of God’s love and grace, with adoption as its purpose.
+- Vorschlag (DE): Ob die Worte in Liebe zu Vers 4 oder zu Vers 5 gehören: Der ganze Abschnitt stellt die Erwählung in den Zusammenhang von Gottes Liebe und Gnade und nennt die Sohnschaft als Ziel.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Er gab seinen einzigen Sohn
+- Im Englischen steht: Calvin, following Augustine, put it like this: God did not begin to love us because Christ reconciled us; he loved us already, and so he sent his Son to reconcile us.
+- Problem: Die Paraphrase wurde überprüft und ist sachlich zutreffend. Für die Veröffentlichung empfiehlt sich eine präzise Quellenangabe, damit Leser sie auffinden können.
+- Beleg: Calvin, Institutio II.16.4, mit Augustinus, Tractatus in Ioannis Evangelium 110.6 (https://www.ccel.org/ccel/calvin/institutes/formats/institutes.pdf).
+- Vorschlag (EN): Calvin (Institutes II.16.4), quoting Augustine, explains that God did not begin to love us after reconciliation through Christ; his prior love moved him to send his Son.
+- Vorschlag (DE): Calvin (Institutio II.16.4) zitiert Augustinus und erklärt, Gott habe uns nicht erst nach der Versöhnung durch Christus zu lieben begonnen. Seine vorausgehende Liebe bewegte ihn dazu, seinen Sohn zu senden.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Was die Gabe kostete
+- Im Englischen steht: For those hours the Son who had always said “Father” spoke as one forsaken. [...] He lost the comfort of that name so that we would never lose it.
+- Problem: Der Ruf aus Psalm 22,1 am Kreuz bezeugt die Wirklichkeit der Gottverlassenheit im stellvertretenden Strafleiden. Die Schrift beschreibt aber nicht minutiös Jesu subjektive Erfahrung während aller dieser Stunden oder den Verlust des Vaternamens als solchen. Gerade der Psalm beginnt mit Mein Gott und endet mit Vertrauen. Die ewige personale Beziehung von Vater und Sohn wurde nicht unterbrochen; der Sohn trug als menschgewordener Mittler das Gericht. Diese Präzisierung passt zur erklärten Einheit von Vater und Sohn.
+- Beleg: Matthäus 27,46; Lukas 23,46; Psalm 22; Johannes 10,17–18; 16,32; Bekenntnis von 1689, Kapitel 8.4.
+- Vorschlag (EN): The incarnate Son truly bore the judgment our sins deserved and voiced his forsakenness in the words of Psalm 22, without the eternal relation between Father and Son being broken. Because he bore that judgment, we who trust him may call God Father without fear of condemnation.
+- Vorschlag (DE): Der menschgewordene Sohn trug wirklich das Gericht, das unsere Sünden verdient hatten, und sprach seine Gottverlassenheit mit den Worten von Psalm 22 aus. Die ewige Beziehung zwischen Vater und Sohn wurde dabei nicht aufgehoben. Weil er das Gericht trug, dürfen wir, die ihm vertrauen, Gott ohne Furcht vor Verdammnis Vater nennen.
+- Gewicht: wichtig
