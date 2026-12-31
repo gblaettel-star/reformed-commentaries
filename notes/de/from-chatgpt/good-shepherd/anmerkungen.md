@@ -137,3 +137,37 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): When Jesus said that he was the good shepherd in Jerusalem, his words recalled God’s promises in Ezekiel 34, whether or not each hearer understood the full claim.
 - Vorschlag (DE): Als Jesus in Jerusalem sagte, er sei der gute Hirte, erinnerten seine Worte an Gottes Verheissungen in Hesekiel 34, auch wenn nicht jeder Zuhörer die ganze Tragweite seiner Aussage verstand.
 - Gewicht: wichtig
+
+## Teil 5
+
+### Teil 5, Einleitung
+- Im Englischen steht: Every shepherd in Israel risked his life for his flock, and hoped to live. Jesus said something no shepherd had ever said: that he would save the flock by dying.
+- Problem: Davids Bericht zeigt, dass ein treuer Hirte sein Leben riskieren konnte; die Schrift unterstellt das aber nicht jedem Hirten (gerade Johannes 10,12–13 zeigt das Gegenteil). Noch weniger lässt sich geschichtlich ausschliessen, dass ein Hirte irgendwann Ähnliches gesagt hätte. Das Einzigartige an Jesus ist nicht, dass er als erster Aufopferung ankündigt, sondern dass sein Tod tatsächlich Heilsvermittlung ist und er das Leben wieder nimmt.
+- Beleg: 1. Samuel 17,34–35; Johannes 10,11–18; 11,50–52.
+- Vorschlag (EN): A faithful shepherd might risk his life to protect his flock, hoping to survive. Jesus goes far beyond that: he will save his flock precisely by laying down his life and taking it up again.
+- Vorschlag (DE): Ein treuer Hirte konnte sein Leben aufs Spiel setzen, um die Herde zu schützen, in der Hoffnung, selbst zu überleben. Jesus geht unendlich viel weiter: Er rettet seine Herde gerade dadurch, dass er sein Leben hingibt und es wieder nimmt.
+- Gewicht: wichtig
+
+### Teil 5, Andere Schafe, eine Herde
+- Im Englischen steht: The fold was Israel. The other sheep are people from every nation.
+- Problem: Die verbreitete Auslegung der Hürde als Israel und der anderen Schafe als Gläubige aus den Nationen ist gut begründet. Johannes erklärt das Bild aber nicht ausdrücklich mit diesen Begriffen. Die Gewissheit liegt im einen Hirten und der einen Herde; die Identifizierung der Hürde darf als naheliegendes Verständnis vorgestellt werden. Das schliesst die gläubigen Juden in der einen Herde ausdrücklich ein.
+- Beleg: Johannes 10,16; 11,51–52; 12,20–32; Epheser 2,11–18.
+- Vorschlag (EN): The fold most naturally represents Israel, and the other sheep believers from the nations. Jesus brings both together into one flock.
+- Vorschlag (DE): Der Schafhof steht am ehesten für Israel und die anderen Schafe für Gläubige aus den Nationen. Jesus führt beide in einer Herde zusammen.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Voller Freude auf seinen Schultern
+- Im Englischen steht: The way to carry a frightened or exhausted sheep is still across the shoulders, its legs held together in front of the chest.
+- Problem: Die kulturelle Veranschaulichung durch die Katakombenkunst ist nachweisbar, besonders für das 3. Jahrhundert. Die Aussage über die Methode sollte nicht als einzige oder allgemein empfohlene heutige Handhabungsmethode formuliert werden: Ein ausgewachsenes Schaf ist sehr schwer, fachgerechte Handhabung hängt von Zustand, Grösse und Umständen ab. Der Bibeltext selbst genügt für das Bild.
+- Beleg: Lukas 15,5; Darstellung in den Priscilla-Katakomben (3. Jh.), https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/borrowing-from-the-neighbors/; https://www.vatican.va/roman_curia/pontifical_commissions/archeo/inglese/documents/rc_com_archeo_doc_20011010_cataccrist_en.html.
+- Vorschlag (EN): Carrying a sheep on the shoulders is an old and familiar image, preserved in some of the earliest Christian art in the Roman catacombs.
+- Vorschlag (DE): Ein Schaf auf den Schultern zu tragen ist ein altes, vertrautes Bild, das in einigen der frühesten christlichen Kunstwerke der römischen Katakomben erhalten ist.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Der Hirte wird zum Lamm
+- Im Englischen steht: He knows what it is to be a sheep: he has been led, and silent, and slain, and on the cross he said, “I thirst” (John 19:28). Nobody leads a flock to springs of water as tenderly as one who has himself been thirsty.
+- Problem: Das Bild ist bewegend, darf aber nicht so klingen, als wäre Christus im wörtlichen Sinn ein Schaf geworden oder als hätte der göttliche Sohn erst durch seinen Durst Mitgefühl erlernt. Er wurde wirklich Mensch und erfuhr unsere Schwachheit ohne Sünde. Daraus folgt sein mitfühlendes priesterliches Handeln; die Schrift begründet Gottes Güte zugleich in seinem ewigen Wesen. Auch Johannes 19,28 weist eigens auf Schrifterfüllung hin.
+- Beleg: Jesaja 53,7; Johannes 19,28; Hebräer 2,17–18; 4,15–16; Offenbarung 7,17.
+- Vorschlag (EN): He truly entered our suffering: led like a lamb to slaughter, silent, slain, and thirsty on the cross. The Lamb who shepherds the redeemed knows our weakness from his own human experience, and his care is tender.
+- Vorschlag (DE): Er hat unser Leiden wirklich auf sich genommen: wie ein Lamm zur Schlachtung geführt, schweigend, getötet und am Kreuz voller Durst. Das Lamm, das die Erlösten weidet, kennt unsere Schwachheit aus seiner eigenen menschlichen Erfahrung und sorgt mit zärtlichem Erbarmen für uns.
+- Gewicht: wichtig
