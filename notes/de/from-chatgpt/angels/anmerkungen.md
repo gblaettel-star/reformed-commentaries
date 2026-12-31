@@ -112,3 +112,32 @@
 - Vorschlag EN: Angels have announced great acts of salvation, yet God ordinarily entrusts the preaching of the gospel to his redeemed people. In Acts 10 he sent an angel to direct Cornelius to Peter.
 - Vorschlag DE: Engel haben grosse Heilstaten verkündigt, doch Gott vertraut die Verkündigung des Evangeliums gewöhnlich seinem erlösten Volk an. In Apostelgeschichte 10 sandte er einen Engel, um Kornelius zu Petrus zu weisen.
 - Gewicht: wichtig
+
+### Teil 4, The great serving the small: Matthäus 18,10 und 2. Petrus 2,11
+- Im Englischen steht: The angels are “greater in might and power” than we are ... The most honoured servants of the court are given charge of the least of its children.
+- Problem: In 2. Petrus 2,11 ist der Vergleichsbezug nicht ohne Weiteres ‹wir Menschen insgesamt›, sondern die im Kontext geschilderten Lästerer bzw. die Herrlichkeiten, die sie lästern. Matthäus 18,10 lehrt den Ernst, mit dem der Vater seine Kleinen betrachtet. Das beständige Schauen seines Angesichts deutet auf bevorzugten Zugang hin; eine Rangordnung der einzelnen Engel und ein ihnen jeweils erteilter konkreter Schutzauftrag folgt nicht unmittelbar. Die seelsorgerische Anwendung bleibt treffend.
+- Vorschlag EN: Angels surpass the arrogant people described by Peter in strength and power. Jesus also teaches that the little ones must not be despised, for their angels see the Father's face: those whom the world overlooks matter greatly to him.
+- Vorschlag DE: Engel übertreffen die von Petrus beschriebenen hochmütigen Menschen an Stärke und Macht. Jesus lehrt auch, dass die Kleinen nicht verachtet werden dürfen, denn ihre Engel sehen das Angesicht des Vaters. Die von der Welt Übersehenen sind ihm sehr wichtig.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Peter rescued, James taken: Psalm 91
+- Im Englischen steht: The psalm was fulfilled for him on the far side of death. So it is for us.
+- Problem: Jesus weist in Matthäus 4,5–7 die Versuchung zurück, Gottes Schutz auf eigene Initiative zu erproben; Psalm 91 spricht poetisch vom realen Schutz Gottes für den, der bei ihm Zuflucht sucht. Der Psalm wird nicht ausdrücklich durch die Auferstehung erfüllt genannt. Der Zusammenhang von Petrus und Jakobus ist ausgezeichnet; am Kreuz bewahrte Gott den Sohn nicht vor dem Tod, aber brachte ihn durch den Tod hindurch zur Herrlichkeit. Ein letzter, eschatologischer Schutz ist im Gesamtzeugnis der Schrift fest begründet, nicht eine Garantie über Zeitpunkt und Art diesseitiger Hilfe.
+- Vorschlag EN: Jesus refused to turn Psalm 91 into a test of God. The Father's faithful care did not mean that Jesus would escape the cross; the Father brought him through death into glory. We too can trust God's ultimate protection without demanding exemption from suffering.
+- Vorschlag DE: Jesus weigerte sich, Psalm 91 zum Anlass zu nehmen, Gott auf die Probe zu stellen. Die treue Fürsorge des Vaters bedeutete nicht, dass Jesus dem Kreuz entgehen würde; der Vater führte ihn durch den Tod hindurch zur Herrlichkeit. Auch wir dürfen Gottes letztgültigem Schutz vertrauen, ohne zu verlangen, vor Leiden bewahrt zu bleiben.
+- Gewicht: wichtig
+
+### Teil 4, Carried home: Lukas 16
+- Im Englischen steht: No one helped him while he lived. ... The man nobody would help was carried by angels. For a believer, death is not a lonely walk into the dark.
+- Problem: Das Gleichnis weist auf die Umkehr der Lebensumstände und die Endgültigkeit des Gerichts hin. Niemand habe Lazarus je geholfen, wird nicht ausdrücklich berichtet; der reiche Mann hätte helfen können, tat es aber nicht. Das Bild der Engel lässt sich tröstlich verwenden, ohne daraus eine allgemeingültige Lehre über den Ablauf beim Sterben abzuleiten. Philippians 1,23 und 2. Korinther 5,8 stützen die Gewissheit, bei Christus zu sein.
+- Vorschlag EN: The man neglected at the rich man's gate is pictured as being carried by angels into Abraham's company. We are not told that every believer is escorted by angels at death, but we are promised that departing means being with Christ.
+- Vorschlag DE: Der Mensch, der vor der Tür des Reichen vernachlässigt wurde, wird im Gleichnis von Engeln zu Abraham getragen. Wir erfahren nicht, ob jeder Gläubige beim Sterben von Engeln begleitet wird, aber uns ist verheissen, nach dem Tod bei Christus zu sein.
+- Gewicht: wichtig
+
+### Teil 4, Guardian angels / Comfort without speculation: Quellen und stärkste Form
+- Im Englischen steht: Jerome ... appointed from birth ... the Catechism ... beside each believer ... Calvin dared not affirm ... Luther's morning prayer ...
+- Problem: Die historischen Angaben treffen im Wesentlichen zu. Hieronymus, Kommentar zu Matthäus 18,10; Basilius, Adversus Eunomium III,1 (im Katechismus §336 zitiert); Calvin, Institutio I,14,7; Luther, Kleiner Katechismus, Morgensegen. Calvin bestreitet die Möglichkeit einer Einzelzuteilung nicht. Matthäus 18,10 verwendet einen Plural, der sowohl kollektive Fürsorge als auch die Zuordnung einzelner Engel zu einzelnen Menschen zulässt; der zweite Aspekt sollte als Möglichkeit der Gegensicht anerkannt werden. Die Behauptung der Gemeinde in Apostelgeschichte 12,15 lehrt keine verbindliche Doktrin.
+- Beleg: Katechismus §336, https://www.catholicculture.org/culture/library/catechism/cat_view.cfm?recnum=1798 ; Calvin I,14,7, https://www.calvinstitutes.org/book-1/1-14 .
+- Vorschlag EN: The plural “their angels” does not settle whether one angel is assigned to each child or whether angels collectively watch over them. Scripture's emphasis is the Father's care rather than the precise arrangement.
+- Vorschlag DE: Die Mehrzahl ‹ihre Engel› entscheidet nicht, ob jedem Kind ein Engel zugeteilt ist oder ob die Engel gemeinsam über ihnen wachen. Der Schwerpunkt der Schrift liegt auf der Fürsorge des Vaters, nicht auf der genauen Zuteilung.
+- Gewicht: kleiner Hinweis
