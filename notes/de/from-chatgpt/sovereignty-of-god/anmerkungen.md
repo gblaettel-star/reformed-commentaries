@@ -111,3 +111,35 @@
 - Vorschlag EN: This does not mean she should remain in danger: she should seek safety and appropriate help, including the civil authorities where needed. It is not a quick fix, but a firm ground for hope.
 - Vorschlag DE: Das bedeutet nicht, dass sie in Gefahr bleiben soll. Sie soll sich in Sicherheit bringen und geeignete Hilfe suchen, nötigenfalls auch bei den zuständigen Behörden. Das löst nicht sofort alles, gibt ihr aber festen Grund zur Hoffnung.
 - Gewicht: wichtig
+
+### Teil 4, Two ways of reading it
+- Im Englischen steht: The Arminian view holds that God elects those he foresees will believe. Election is real, but it rests on God’s foreknowledge of a free human choice, and grace can be resisted to the end.
+- Problem: Die Darstellung lässt die vorlaufende Gnade aus. Klassische Arminianer behaupten gerade nicht, der gefallene Mensch könne ohne Gottes Gnade selbständig zum Glauben kommen. Zudem gibt es arminianische Varianten korporativer Erwählung.
+- Beleg: Remonstranz von 1610, Artikel I, III und IV; Epheser 2,8–9.
+- Vorschlag EN: Classical Arminians hold that God elects believers in Christ, foreknowing their free response to his enabling grace. Fallen people cannot believe without that grace, but it can be resisted; some Arminians emphasize corporate election in Christ.
+- Vorschlag DE: Klassische Arminianer verstehen die Erwählung als Gottes Erwählung der Glaubenden in Christus: Gott wisse im Voraus um ihre freie Antwort auf seine befähigende Gnade. Ohne diese Gnade könnten gefallene Menschen nicht glauben, ihr aber widerstehen. Manche Arminianer betonen die gemeinschaftliche Erwählung in Christus.
+- Gewicht: wichtig
+
+### Teil 4, Two ways of reading it
+- Im Englischen steht: And when Paul preached in Pisidian Antioch, “as many as were appointed to eternal life believed” (Acts 13:48): the appointing came first.
+- Problem: Der passive Zustand (waren zum ewigen Leben verordnet) ist ein starker Beleg für die reformierte Lesart; die Grammatik allein beantwortet aber nicht alle Fragen über den Zeitpunkt der Bestimmung oder deren Grundlage. Diese ergeben sich aus der Gesamtschau mit Epheser 1 und Römer 8–9. Die alternative Übersetzung als selbstbestimmte Disposition ist umstritten und nicht die naheliegendste passive Lesart.
+- Beleg: Apostelgeschichte 13,46–48; Epheser 1,4–5; Römer 8,29–30.
+- Vorschlag EN: Luke describes those who believed as having been appointed to eternal life. This fits naturally with Paul's teaching on election, though the verse does not by itself specify when or on what basis the appointment took place.
+- Vorschlag DE: Lukas beschreibt die Glaubenden als Menschen, die zum ewigen Leben verordnet waren. Das passt gut zu Paulus’ Lehre von der Erwählung, auch wenn der Vers für sich allein nicht sagt, wann oder auf welcher Grundlage diese Bestimmung erfolgt ist.
+- Gewicht: wichtig
+
+### Teil 4, What election is for
+- Im Englischen steht: In Corinth, when he was discouraged, the Lord told him…
+- Problem: Der Herr ermutigt Paulus ausdrücklich, nachdem ihm Widerstand begegnet war. Apostelgeschichte 18 beschreibt aber nicht ausdrücklich seinen inneren Zustand als Entmutigung; 1. Korinther 2,3 spricht von Furcht und Zittern.
+- Beleg: Apostelgeschichte 18,5–11; 1. Korinther 2,3.
+- Vorschlag EN: In Corinth, where Paul faced opposition, the Lord encouraged him…
+- Vorschlag DE: In Korinth, wo Paulus auf Widerstand stiess, machte der Herr ihm Mut …
+- Gewicht: kleiner Hinweis
+
+### Teil 4, A missionary’s confidence
+- Im Englischen steht: What keeps her going is not her own skill but God’s promise: [Isaiah 55:11].
+- Problem: Jesaja 55 verheisst im Zusammenhang von Gottes Ruf zur Umkehr und der Wiederherstellung seines Volkes die Wirksamkeit seines eigenen Wortes. Es verspricht nicht, dass jede missionarische Verkündigung sichtbare Bekehrungen hervorbringt. Der Abschnitt könnte diesen Unterschied ausdrücklich machen.
+- Beleg: Jesaja 55,6–13; 1. Korinther 3,5–9.
+- Vorschlag EN: God's own word will accomplish his purpose (Isaiah 55:11), though he has not promised her a visible harvest in her lifetime. Her task is to speak faithfully.
+- Vorschlag DE: Gottes eigenes Wort wird seinen Zweck erfüllen (Jesaja 55,11). Er hat ihr aber keine sichtbare Ernte zu ihren Lebzeiten versprochen. Ihre Aufgabe ist die treue Verkündigung.
+- Gewicht: wichtig
