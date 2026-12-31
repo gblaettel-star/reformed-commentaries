@@ -273,3 +273,11 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - «Umsonst» means both "free" and "in vain": use «aus freier Gnade» near Galatians 2:21.
 - "In her thirties" is «mit über dreissig»; «die, die» becomes «Menschen, die».
 - A study title as the subject of a sentence needs «Die Studie …» before it.
+
+### From «Christliche Freiheit und das Gewissen» (31 Dec 2026)
+- Never let a pronoun carry an argument: «Seine Befürworter» after a sentence on alcohol meant its friends, not those who abstain. Name the person or thing.
+- «Unser Herr» is always Christ to a German reader. For any other master say «der Herr, dem wir dienen».
+- "The weak" and "the strong" are «die Schwachen» and «die Starken»; a stumbling block is «jemanden zu Fall bringen», because «Ärgernis» today sounds like annoyance.
+- «Gott allein ist Herr des Gewissens» for "God alone is Lord of the conscience".
+- "What is the difference between doing A and doing B?" is best as two questions: «Wann tust du A, und wann nur B?»
+- «Regeln zu Alkohol», not «Regeln über»; «rechnete halb damit», not «erwartete halb»; «über Nacht änderte sich nichts».

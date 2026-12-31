@@ -14,6 +14,8 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | greatest-commandment * | Liebe – das grösste Gebot |
 | ten-commandments * | Die Zehn Gebote |
 | uses-of-the-law * | Wozu Gott sein Gesetz gibt |
+| christian-liberty * | Christliche Freiheit und das Gewissen |
+| technology-mind | Technik und christliches Denken |
 | fear-of-the-lord | Die Furcht des Herrn |
 | shame | Scham |
 | relationships | Gut miteinander umgehen |
