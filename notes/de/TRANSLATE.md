@@ -192,3 +192,14 @@ ChatGPT, asked for every weakness, made 123 suggestions on the German; an indepe
 - An «Anmerkung» stands alone: begin it with the name, not with «Ihre», «Seine» or «Sie».
 - «in derselben Woche» does not fit the resurrection (the first day of the next week): «binnen einer Woche».
 - «die mittelalterlichen Päpste» means all of them; without the article, some.
+
+## Learned from the outside check of the first study (31 Dec 2026)
+
+ChatGPT read parts 3 and 4 of «Gnade, Mühe und Heiligung» beside the English: style 8 and 8, faithfulness 8 and 9. Of 28 suggestions about 19 were worth acting on.
+- **Don't explain an image away.** Keep the concrete picture and the point: "a different kind of washing up" is «ein anderes Abwaschen», not «mit einem anderen Herzen».
+- **"A good picture of" is a comparison**, «ein gutes Bild für», not «So sieht … aus».
+- **Add no motive.** "Effort says" is «Wer sich müht», not «Wer sich aus Gnade müht».
+- **People «arbeiten» or «handeln», God «wirkt».** «Wir wirken» sounds unnatural today.
+- **«…» needs the exact form of the word**, also when it is explained: «unterweist», not «unterweisen».
+- **Name what is confessed or prayed for:** «bekenne deine Schuld», not «bekenne es»; «deswegen gebetet», not «dafür gebetet», for something bad.
+- Not taken: «Volk» for «Gemeinde» (his people, in the setting of a local church), and «Anstrengung» for «Mühe», the word this study uses throughout.
