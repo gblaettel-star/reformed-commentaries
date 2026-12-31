@@ -159,3 +159,59 @@
 - Vorschlag EN: When our need for approval governs us, it hinders genuine love; seeking another's good, however, is itself a biblical duty.
 - Vorschlag DE: Wenn unser Bedürfnis nach Anerkennung uns beherrscht, hindert es uns an wahrer Liebe. Das Wohl des anderen zu suchen ist hingegen selbst eine biblische Aufgabe.
 - Gewicht: wichtig
+
+### Teil 5, Job and Joseph
+- Im Englischen steht: True fear of God is not a reward for blessing. It continues when blessing is taken away.
+- Problem: Hiob bleibt trotz schwerer Not auf Gott ausgerichtet, aber seine Klagen und Gottes Korrektur zeigen einen ringenden Glauben. Segensverlust ist keine Garantie für gleichbleibende Gefühle und darf nicht zum Test eines Trauernden werden.
+- Beleg: Hiob 1,20–22; 3,1–26; 42,1–6.
+- Vorschlag EN: True reverence is not merely payment for blessings; even in grief and honest struggle faith can continue to turn toward God.
+- Vorschlag DE: Wahre Ehrfurcht ist nicht bloss eine Gegenleistung für Segnungen. Selbst in Trauer und ehrlichem Ringen kann der Glaube sich weiterhin Gott zuwenden.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Job and Joseph
+- Im Englischen steht: Years later, as ruler of Egypt, he steadied his frightened brothers with the words, “for I fear God” (Genesis 42:18). His fear of God made him trustworthy in power.
+- Problem: Joseph hält seine Brüder in Gewahrsam, und sie erkennen ihn nicht. Die Worte leiten eine Änderung seiner Vorgehensweise ein (nur ein Bruder bleibt zurück); dass sie dadurch emotional beruhigt wurden, wird nicht erzählt. Die Verbindung von Gottesfurcht und verantwortlichem Machtgebrauch ist plausibel.
+- Beleg: 1. Mose 42,17–24.
+- Vorschlag EN: As ruler in Egypt Joseph explained the more merciful arrangement he made for his brothers by saying, “I fear God” (Genesis 42:18).
+- Vorschlag DE: Als Machthaber in Ägypten begründete Joseph die mildere Regelung für seine Brüder damit, dass er Gott fürchtete (1. Mose 42,18).
+- Gewicht: wichtig
+
+### Teil 5, Obadiah in Ahab’s palace
+- Im Englischen steht: Some believers are called to leave corrupt situations; others, like Obadiah, are placed there by God. The fear of the Lord gives wisdom to know which, and courage to act.
+- Problem: Der Erzähler berichtet, dass Obadja über Ahabs Haus gesetzt war und Propheten versteckte, nicht dass Gott ihn eigens in dieses Amt berufen habe. Obadja bekennt zudem ausdrücklich Todesangst (18,12); seine Gottesfurcht hebt diese also nicht auf.
+- Beleg: 1. Könige 18,3–4.9–16.
+- Vorschlag EN: Some believers may need to leave corrupt settings; others can, as Obadiah did, use a position they already hold to protect others. He feared God greatly even though he genuinely feared for his life.
+- Vorschlag DE: Manche Gläubige müssen ein korruptes Umfeld verlassen; andere können wie Obadja eine Stellung, die sie bereits innehaben, zum Schutz anderer nutzen. Er fürchtete Gott sehr, obwohl er zugleich wirklich um sein Leben fürchtete.
+- Gewicht: wichtig
+
+### Teil 5, Cornelius
+- Im Englischen steht: Fearing God was not the end of his story but the beginning.
+- Problem: Die Aussage ist erzählerisch richtig, doch das heilsgeschichtlich besondere Ereignis der Aufnahme der unbeschnittenen Heiden darf nicht auf eine gewöhnliche Bekehrungsabfolge reduziert werden. Kornelius war ein gottesfürchtiger Nichtjude; seine Gebete und Almosen waren kein Verdienst, der ihm das Heil erwarb. Petrus verkündigt ausdrücklich Sündenvergebung durch den Glauben.
+- Beleg: Apostelgeschichte 10,2–4.34–48; 11,14–18.
+- Vorschlag EN: Cornelius's prior reverence did not earn salvation; God sent the gospel, and the Spirit's gift showed that Gentiles were received through faith in Christ.
+- Vorschlag DE: Kornelius’ vorherige Gottesfurcht verdiente ihm nicht das Heil. Gott sandte das Evangelium, und die Gabe des Geistes zeigte, dass Nichtjuden durch den Glauben an Christus angenommen wurden.
+- Gewicht: wichtig
+
+### Teil 5, Jonah
+- Im Englischen steht: The pagan sailors, seeing God’s power in the storm, “feared the LORD exceedingly” (Jonah 1:16)…
+- Problem: Vers 16 folgt gerade auf das Stillwerden des Meeres; der Verlauf führt von allgemeiner Angst (Vers 5) über Furcht nach Jonas Bekenntnis (Vers 10) zur ausdrücklichen Furcht des Herrn mit Opfern und Gelübden. Der weitere Glaubensweg der Seeleute wird nicht erzählt.
+- Beleg: Jona 1,5.9–16.
+- Vorschlag EN: After the sea grew calm, the sailors feared the Lord greatly, offered a sacrifice and made vows; the narrative does not tell us their later history.
+- Vorschlag DE: Nachdem sich das Meer beruhigt hatte, fürchteten die Seeleute den Herrn sehr, brachten ein Opfer dar und legten Gelübde ab. Ihren weiteren Weg erzählt das Buch nicht.
+- Gewicht: wichtig
+
+### Teil 5, The one who feared perfectly
+- Im Englischen steht: Hebrews lets us see into Gethsemane… His prayer was heard, not by escaping death but by being raised from it.
+- Problem: Hebräer 5,7 nennt die ‹Tage seines Fleisches› und starke Schreie und Tränen, ohne Gethsemane ausdrücklich zu nennen. Gethsemane ist eine naheliegende Anspielung. Die Erhörung durch Auferweckung ist angesichts des Zusammenhangs sehr plausibel, aber Vers 7 erklärt nicht ausdrücklich, auf welche Weise die Erhörung geschah. Eulabeia meint ehrfürchtige Frömmigkeit, nicht Strafangst.
+- Beleg: Hebräer 5,7–10; 13,20; Matthäus 26,36–46.
+- Vorschlag EN: Hebrews describes Jesus' reverent prayers in the days of his flesh, recalling Gethsemane. He was heard; in light of his death and resurrection we understand this not as avoidance of death but as deliverance through it.
+- Vorschlag DE: Der Hebräerbrief beschreibt Jesu ehrfürchtige Gebete in den Tagen seines irdischen Lebens und erinnert damit an Gethsemane. Er wurde erhört. Im Licht seines Todes und seiner Auferstehung verstehen wir das nicht als Vermeidung des Todes, sondern als Rettung durch ihn hindurch.
+- Gewicht: wichtig
+
+### Teil 5, A church that fears God
+- Im Englischen steht: The trembling is not fear of losing salvation, but awe that the almighty God is at work within us.
+- Problem: Der Schluss ist mit dem reformierten Heilsverständnis vereinbar. Der Plural und Zusammenhang von Philipper 2,1–16 zeigen aber auch die gemeinsame Verantwortung für den gehorsamen Wandel in Einheit, besonders in Paulus’ Abwesenheit. Furcht und Zittern ist nicht nur ein staunendes Gefühl.
+- Beleg: Philipper 2,1–16; 1,6.
+- Vorschlag EN: Paul calls the church to live out its salvation in humble, earnest obedience, precisely because God works among and within them; he is not urging them to earn salvation or live in fear of losing it.
+- Vorschlag DE: Paulus ruft die Gemeinde dazu auf, ihre Errettung in demütigem, ernsthaftem Gehorsam auszuleben, gerade weil Gott unter ihnen und in ihnen wirkt. Er fordert sie nicht auf, sich das Heil zu verdienen oder in Angst vor seinem Verlust zu leben.
+- Gewicht: wichtig
