@@ -206,3 +206,31 @@
 - Vorschlag EN: Paul's warning was addressed to the Galatian churches, but gives a principle that applies to later claims as well: no apparent heavenly messenger has authority to replace or contradict the apostolic gospel. We assess each claim in light of that gospel while treating the people who hold it with respect.
 - Vorschlag DE: Die Warnung des Paulus richtete sich an die Gemeinden in Galatien, gibt uns aber einen Grundsatz, der auch für spätere Ansprüche gilt: Kein vermeintlich himmlischer Bote hat die Vollmacht, das apostolische Evangelium zu ersetzen oder ihm zu widersprechen. Wir prüfen jeden solchen Anspruch am Evangelium und begegnen den Menschen, die daran glauben, mit Achtung.
 - Gewicht: wichtig
+
+### Teil 7, We are to judge angels: 1. Korinther 6,3
+- Im Englischen steht: He most likely means the fallen angels, kept “until the judgment of the great day” (Jude 6).
+- Problem: Die Deutung auf gefallene Engel ist verbreitet und im Gerichtszusammenhang plausibel. Der Ausdruck ‹Engel richten› kann auch die umfassendere Teilhabe der Erlösten an Christi Herrschaft bezeichnen; Paulus erläutert den Gegenstand hier nicht, weil die Aussage seiner praktischen Argumentation über Rechtsstreitigkeiten dient. Die Vorsicht most likely ist richtig. Judas 6 fehlt in bibelstellen.md, daher wurde die Stelle indirekt wiedergegeben.
+- Vorschlag EN: Paul probably has the fallen angels in view, though he does not explain the scope of this judgment. His practical point is that those who will share Christ's judgment should be able to deal wisely with ordinary disputes.
+- Vorschlag DE: Paulus hat wahrscheinlich die gefallenen Engel im Blick, obwohl er den Umfang dieses Gerichts nicht näher erklärt. Sein praktischer Punkt ist, dass Menschen, die an Christi Gericht teilhaben werden, mit gewöhnlichen Streitigkeiten weise umgehen können sollten.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Already in the festival: Hebräer 12,22–24
+- Im Englischen steht: the angels there are “in festal gathering”: the word describes a festival crowd, a whole city out in the streets to celebrate.
+- Problem: Panēgyris bezeichnet eine allgemeine, oft festliche Versammlung. Die Zuordnung des Wortes zu den Engeln oder zur anschliessenden Gemeinde der Erstgeborenen ist grammatisch und in der Zeichensetzung diskutiert; die Elberfelder 1905 verbindet es hier nach dem Satzbau mit den Engeln, verwendet aber ‹allgemeine Versammlung›. ‹Eine ganze Stadt auf den Strassen› ist ein anschauliches Bild der Bedeutung, nicht ihre notwendige lexikalische Definition. Das bereits erfolgte Hinzukommen ist sehr gut getroffen. Es betrifft die gesamte durch den neuen Bund vermittelte Stellung der Gläubigen und nicht erst das Zusammenkommen am Sonntag.
+- Vorschlag EN: The word for the great assembly can evoke a joyful public festival. Whether attached to the angels or the assembly of the firstborn, the picture is of the heavenly gathering to which believers have already come through Jesus. This reality also gives depth to our earthly gatherings.
+- Vorschlag DE: Das Wort für die grosse Versammlung kann an eine fröhliche öffentliche Festversammlung erinnern. Ob es sich auf die Engel oder auf die Gemeinde der Erstgeborenen bezieht, das Bild zeigt die himmlische Versammlung, zu der die Gläubigen durch Jesus schon gekommen sind. Diese Wirklichkeit gibt auch unseren irdischen Zusammenkünften Tiefe.
+- Gewicht: wichtig
+
+### Teil 7, Side by side: Freude und Umfang
+- Im Englischen steht: They rejoiced over each sinner who repented ... The ones who served us at every step will worship beside us, and they will not envy us.
+- Problem: Lukas 15,10 spricht von Freude vor den Engeln Gottes; es ist naheliegend, dass die Engel sich mitfreuen, aber das Bild könnte gerade Gottes eigene Freude in ihrer Gegenwart betonen. Dass jeder einzelne Engel jeden Gläubigen persönlich bei jedem Schritt begleitet hat, wird nicht gesagt. Der Trost ‹all of Christ's people› und die gemeinsame Anbetung in Offenbarung 7 sind fest biblisch.
+- Vorschlag EN: The angels who have served God's people will worship beside us. Jesus tells us of joy in the presence of God's angels over even one sinner who repents (Luke 15:10); what a scene of joy it will be when the redeemed are gathered!
+- Vorschlag DE: Die Engel, die Gottes Volk gedient haben, werden an unserer Seite anbeten. Jesus spricht von Freude vor den Engeln Gottes über einen einzigen Sünder, der Busse tut (Lukas 15,10). Was für eine Freude wird es sein, wenn alle Erlösten versammelt sind!
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Every angel: Hebräer 1,6 und der erhöhte Sohn
+- Im Englischen steht: Many have heard in those words the night of his birth ... others hear his return.
+- Problem: Die Alternative Geburt oder Wiederkunft ist gut genannt. Eine weitere verbreitete Lesart verbindet die Einführung des Erstgeborenen mit der Erhöhung bzw. Thronbesteigung des Sohnes. Die Stellung von palin (‹wiederum›) und die Bedeutung von oikoumenē (‹Erdkreis›) sind Teil der Diskussion. Die Grundaussage bleibt in allen Lesarten gleich: Gottes Engel beten den Sohn an. Das Ende der Studie ist christuszentriert und sehr stark.
+- Vorschlag EN: Some understand these words of Christ's coming into the world at his birth, others of his exaltation or return. Whatever the precise referent, the Father's command is clear: all God's angels are to worship the Son.
+- Vorschlag DE: Manche verstehen diese Worte als Hinweis auf Christi Kommen in die Welt bei seiner Geburt, andere auf seine Erhöhung oder Wiederkunft. Worauf genau sie sich beziehen, ist umstritten; doch das Gebot des Vaters ist klar: Alle Engel Gottes sollen den Sohn anbeten.
+- Gewicht: kleiner Hinweis
