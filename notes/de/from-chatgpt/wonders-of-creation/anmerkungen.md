@@ -189,3 +189,50 @@
 - Vorschlag EN: Jesus does not promise a life without hunger, danger or death. Even a sparrow falls within the Father's care, and his children need not fear that suffering means he has forgotten them.
 - Vorschlag DE: Jesus verspricht kein Leben ohne Hunger, Gefahr oder Tod. Selbst wenn ein Sperling fällt, geschieht es nicht ausserhalb der Fürsorge des Vaters. Seine Kinder brauchen nicht zu fürchten, dass er sie im Leiden vergessen hat.
 - Gewicht: wichtig
+
+### Teil 5, The eye: Sehzellen
+- Im Englischen steht: a layer thinner than a sheet of paper, holding about 120 million cells that sense light and dim light and about 6 million that sense colour.
+- Problem: Die Netzhaut ist in weiten Bereichen dicker als gewöhnliches Druckerpapier (variabel, etwa 0,1–0,5 mm). Stäbchen dienen dem Sehen bei schwachem Licht, Zapfen dem Sehen bei hellerem Licht, dem Farbsehen und dem scharfen Sehen. Die gerundeten 120 und 6 Millionen werden häufig angegeben; anatomische Zählungen ergeben auch niedrigere Mittelwerte und beträchtliche individuelle Unterschiede. Die Aussage ist mit einer vorsichtigen Formulierung angemessen.
+- Beleg: Photoreceptors at a glance, J Cell Sci (2016), https://pmc.ncbi.nlm.nih.gov/articles/PMC4712787/ .
+- Vorschlag EN: The light lands on the retina, a delicate layer only a fraction of a millimetre thick, with roughly a hundred million rods suited to dim light and several million cones that provide colour vision and fine detail.
+- Vorschlag DE: Das Licht trifft auf die Netzhaut, eine feine Schicht von nur einem Bruchteil eines Millimeters. Sie enthält grob hundert Millionen Stäbchen für das Sehen bei schwachem Licht und mehrere Millionen Zapfen, die Farben und feine Einzelheiten wahrnehmen.
+- Gewicht: wichtig
+
+### Teil 5, The eye: Darwin und der stärkste Einwand
+- Im Englischen steht: “The eye to this day gives me a cold shudder.” He still believed that his theory could explain it, step by small step.
+- Problem: Das Zitat ist authentisch; der Brief vom 8. oder 9. Februar 1860 fährt im selben Satz unmittelbar damit fort, dass bekannte Abstufungen seiner Vernunft erlaubten, das Erschauern zu überwinden. Die folgende Erklärung gibt das fair wieder, könnte aber noch näher am tatsächlichen Wortlaut bleiben. Die Müllerzellen-Studie von 2007 ist korrekt belegt. Der Einwand gegen die invertierte Wirbeltiernetzhaut wird durch deren Vorzüge nicht logisch widerlegt: Anpassung und funktionale Kompromisse sind auch mit evolutionären Erklärungen vereinbar. Die Zellen liegen am retinalen Pigmentepithel (RPE), das Stoffe mit ihnen austauscht und verbrauchte Aussensegmente abbaut; nicht die ganze Zelle wird wiederverwertet. Ein Kephalopodenauge hat einen anderen Aufbau und eigene Ansprüche. Die gute Funktion des Auges darf als Anlass zur Anbetung dienen, ohne perfekte Konstruktion in jedem technischen Sinn behaupten zu müssen.
+- Beleg: Darwin Correspondence Project, Brief 2701, https://www.darwinproject.ac.uk/view/letters/DCP-LETT-2701 ; Franze et al., PNAS 104 (2007), https://pubmed.ncbi.nlm.nih.gov/17485670/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4712787/ .
+- Vorschlag EN: In the same sentence Darwin said that the known gradations led his reason to overcome that unease. Our retina has real constraints, but its organisation also has remarkable functional advantages: Müller cells guide light, and the pigment epithelium supports the photoreceptors and recycles their shed outer segments. Those features do not by themselves settle the debate about origins. They do give us ample reason to marvel at the eye.
+- Vorschlag DE: Im selben Satz erklärte Darwin, die bekannten Abstufungen liessen ihn bei vernünftiger Überlegung dieses Erschauern überwinden. Unsere Netzhaut hat Grenzen, doch ihr Aufbau bietet auch bemerkenswerte Vorteile: Müllerzellen leiten das Licht, und das Pigmentepithel versorgt die Sehzellen und baut ihre abgestossenen Aussensegmente ab. Diese Merkmale entscheiden für sich genommen die Frage nach der Entstehung nicht. Aber sie geben uns allen Grund, über das Auge zu staunen.
+- Gewicht: wichtig
+
+### Teil 5, The heart: Länge der Blutgefässe
+- Im Englischen steht: add up to something like 100,000 kilometres. Laid end to end, they would go round the earth more than twice.
+- Problem: Die verbreitete Zahl von 100 000 km geht auf alte, stark überhöhte Schätzungen zurück. Eine moderne Fachübersicht schätzt die Gesamtlänge der Mikrogefässe im Skelettmuskel auf 9000–19 000 km; dies ist keine genaue Neuberechnung für alle Blutgefässe des Körpers. Die rund 100 000 Herzschläge (bei etwa 70 pro Minute) und rund 7000 Liter pro Tag (bei etwa 5 l/min) sind sinnvolle Näherungen für einen ruhenden Erwachsenen, nicht feste Werte.
+- Beleg: Poole et al., Capillary-Mitochondrial Oxygen Transport in Muscle: Paradigm Shifts, Function (2023), https://journals.physiology.org/doi/full/10.1093/function/zqad013 .
+- Vorschlag EN: The blood vessels form a vast network from the great arteries to microscopic capillaries. Modern estimates put the total length of the tiny vessels in skeletal muscle alone at roughly 9,000–19,000 kilometres.
+- Vorschlag DE: Die Blutgefässe bilden ein gewaltiges Netz, von den grossen Schlagadern bis zu mikroskopisch kleinen Kapillaren. Nach heutigen Schätzungen sind allein die kleinsten Gefässe der Skelettmuskulatur zusammen etwa 9000 bis 19 000 Kilometer lang.
+- Gewicht: wichtig
+
+### Teil 5, The brain: Zahl und Vernetzung
+- Im Englischen steht: about 86 billion nerve cells, each linked to thousands of others.
+- Problem: 86 Milliarden ist eine gut begründete Schätzung (Studie: 86,1 ± 8,1 Milliarden). Die Zahl der synaptischen Verbindungen ist je nach Nervenzelltyp sehr unterschiedlich; nicht jede Nervenzelle ist mit Tausenden anderer Zellen verbunden. Ein Fünftel des Energieverbrauchs ist als Grössenordnung beim ruhenden Erwachsenen angemessen.
+- Beleg: Azevedo et al., J Comp Neurol 513 (2009), https://pubmed.ncbi.nlm.nih.gov/19226510/ .
+- Vorschlag EN: It contains roughly 86 billion nerve cells, with individual neurons linked to many others, in some cases thousands.
+- Vorschlag DE: Es enthält rund 86 Milliarden Nervenzellen, die mit vielen anderen verbunden sind, in manchen Fällen mit Tausenden.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, DNA: Umfang des Genoms und Psalm 139
+- Im Englischen steht: In each cell it is about two metres long ... your full set of instructions is about three billion letters long ... David ... knew that God had written him.
+- Problem: Die zwei Meter beziehen sich auf die DNA eines typischen diploiden Zellkerns (zwei Chromosomensätze), die drei Milliarden Basenpaare auf einen einfachen Satz; ein diploider Kern enthält etwa doppelt so viele. Reife rote Blutkörperchen besitzen keinen Zellkern, Keimzellen einen einfachen Satz. Psalm 139,16 spricht vom Buch Gottes und seinem Wissen um unser Leben, nicht von einem im Menschen eingeschriebenen molekularen Bauplan. Das Bild darf nicht den Eindruck erwecken, David habe mit dem Buch die DNA gemeint.
+- Beleg: NHGRI, Human Genome Project FAQ, https://www.genome.gov/Pages/Education/Smithsonian_Exhibition/Human_Genome_Project_FAQ.pdf ; Psalm 139,1–18.
+- Vorschlag EN: A typical nucleated body cell contains two sets of chromosomes, with about two metres of DNA in total. One set contains about three billion base pairs. David knew nothing of DNA; his psalm speaks of God's intimate knowledge and care for us even before birth.
+- Vorschlag DE: Eine typische Körperzelle mit Zellkern enthält zwei Chromosomensätze mit insgesamt etwa zwei Metern DNA. Ein einfacher Satz umfasst rund drei Milliarden Basenpaare. David wusste nichts von der DNA; sein Psalm spricht von Gottes inniger Kenntnis und Fürsorge für uns schon vor der Geburt.
+- Gewicht: wichtig
+
+### Teil 5, A baby in the womb
+- Im Englischen steht: About three weeks after conception ... a tiny heart begins to beat ... no two people's [fingerprints] are the same.
+- Problem: Die ersten rhythmischen Kontraktionen des sich entwickelnden Herzschlauchs beginnen ungefähr am 22.–23. Tag nach Befruchtung, nicht in einem bereits fertig gebildeten Herz. Der Zeitpunkt der ersten sonografischen Erkennbarkeit ist davon zu unterscheiden. Fingerabdrücke unterscheiden sich auch bei eineiigen Zwillingen; absolute weltweite Einzigartigkeit ist nicht empirisch beweisbar.
+- Vorschlag EN: Around three weeks after fertilisation, the developing heart tube begins to contract rhythmically. Fingerprints develop in the womb and are remarkably individual, even in identical twins.
+- Vorschlag DE: Etwa drei Wochen nach der Befruchtung beginnt der sich entwickelnde Herzschlauch, sich rhythmisch zusammenzuziehen. Fingerabdrücke bilden sich im Mutterleib und sind erstaunlich individuell, selbst bei eineiigen Zwillingen.
+- Gewicht: kleiner Hinweis
