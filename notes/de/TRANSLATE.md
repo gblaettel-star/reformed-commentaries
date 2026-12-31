@@ -399,3 +399,13 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - Piper’s sentence: ‹Gott wird dann am meisten in uns verherrlicht, wenn wir am meisten in ihm zufrieden sind.›
 - “It Is Well with My Soul” is sung in German as ‹Wenn Friede mit Gott meine Seele durchdringt›; translate the English lines the study explains.
 - Peace with God as status: «unsere Stellung vor Gott», not «wie wir zu Gott stehen».
+
+### From «Gute Werke» (31 Dec 2026)
+- “Saved for good works”: «zu guten Werken gerettet»; «für sie gerettet» sounds translated, and «nicht durch …» is followed by «sondern», not «aber».
+- God does not “ask for” a work in German («um etwas bitten»): he wants, commands or calls to it.
+- “Callings” in daily life: «Aufgaben»; «Berufe» means paid jobs only.
+- In a heading, “wholly good” is never «ganz gut», which means “quite good”.
+- “By the Spirit through faith”: «Der Geist verbindet uns durch den Glauben mit Christus»; two «durch» side by side make two equal means.
+- “God doing all, and us doing all”: «Gott wirkt alles, und wir tun alles».
+- After a story or a promise, «das» and «ihm» may point to the wrong person: repeat the noun («Perfektionismus lähmt …», not «Das lähmt …»).
+- Technical or everyday terms such as ‹gute Werke› stand in ‹…›; «…» is only for Bible words.
