@@ -143,3 +143,35 @@
 - Vorschlag EN: God's own word will accomplish his purpose (Isaiah 55:11), though he has not promised her a visible harvest in her lifetime. Her task is to speak faithfully.
 - Vorschlag DE: Gottes eigenes Wort wird seinen Zweck erfüllen (Jesaja 55,11). Er hat ihr aber keine sichtbare Ernte zu ihren Lebzeiten versprochen. Ihre Aufgabe ist die treue Verkündigung.
 - Gewicht: wichtig
+
+### Teil 5, The shipwreck
+- Im Englischen steht: On Paul’s voyage to Rome, an angel promised him that no one would die: [Acts 27:22].
+- Problem: Vers 22 ist Paulus’ Ansprache an die Mitreisenden, nicht die Rede des Engels. Dieser erscheint in Vers 23–24; der Gedanke stimmt, die Zuordnung des direkten Zitats nicht ganz.
+- Beleg: Apostelgeschichte 27,22–24.
+- Vorschlag EN: On Paul's voyage to Rome, Paul assured his fellow travelers on the basis of an angel's message that none of them would die (Acts 27:22–24).
+- Vorschlag DE: Auf der Schiffsreise nach Rom versicherte Paulus seinen Mitreisenden aufgrund der Botschaft eines Engels, dass keiner von ihnen sterben werde (Apostelgeschichte 27,22–24).
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Both at once
+- Im Englischen steht: God’s work in us is not a reason to stop working; it is the reason we can work at all.
+- Problem: Gut; der Plural und der Kontext von Philipper 1,27 und 2,1–16 zeigen aber, dass nicht nur individuelle Heiligung, sondern das gemeinsame glaubensgemässe Leben der Gemeinde im Blick steht. Die Formulierung ‹eigene Seligkeit› könnte sonst als Selbstrettung missverstanden werden.
+- Beleg: Philipper 1,27; 2,1–16.
+- Vorschlag EN: God's work in the Philippians is the ground for their obedient life together; Paul is not telling them to earn salvation.
+- Vorschlag DE: Gottes Wirken in den Philippern ist die Grundlage ihres gemeinsamen Lebens im Gehorsam. Paulus fordert sie nicht auf, sich die Errettung zu verdienen.
+- Gewicht: wichtig
+
+### Teil 5, How can both be true?
+- Im Englischen steht: He works in and through their desires, so that they freely do what he has purposed.
+- Problem: Ohne Differenzierung könnte dies bedeuten, Gott wirke sündige Begierden so hervor wie heilige. Der reformierte Ansatz unterscheidet Gottes heiliges Wirken in den Glaubenden von seinem Zulassen, Begrenzen und Lenken sündiger Handlungen; die Sündhaftigkeit stammt aus dem Geschöpf. Die genaue Frage aus Römer 9,19 war nicht in der Zitatenliste und wurde paraphrasiert.
+- Beleg: Jakobus 1,13–15; 1. Mose 50,20; Bekenntnis von 1689, 5.4.
+- Vorschlag EN: God ordinarily carries out his purposes through people's voluntary actions. When they sin, he sovereignly permits, bounds and directs the event without producing its sinfulness; the evil desire belongs to the creature.
+- Vorschlag DE: Gewöhnlich führt Gott seinen Ratschluss durch das freiwillige Handeln von Menschen aus. Wenn sie sündigen, lässt er das Geschehen souverän zu, begrenzt und lenkt es, ohne dessen Sündhaftigkeit hervorzubringen. Die böse Begierde stammt aus dem Geschöpf.
+- Gewicht: wichtig
+
+### Teil 5, In ordinary life
+- Im Englischen steht: A church planning outreach prays as though everything depends on God and works as though everything depends on them, which, in different ways, is true.
+- Problem: Die bekannte Redensart kann den falschen Eindruck einer Aufteilung oder symmetrischen Abhängigkeit erwecken. Die Gemeinde ist verantwortlich, doch der Erfolg hängt nicht in einem zweiten Sinn vollständig von ihr ab.
+- Beleg: 1. Korinther 3,5–9; Philipper 2,12–13.
+- Vorschlag EN: A church planning outreach prays in complete dependence on God and works with all the diligence its responsibility requires; God gives the growth.
+- Vorschlag DE: Eine Gemeinde, die einen evangelistischen Einsatz plant, betet in ganzer Abhängigkeit von Gott und arbeitet so fleissig, wie es ihre Verantwortung verlangt. Gott schenkt das Wachstum.
+- Gewicht: wichtig
