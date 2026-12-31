@@ -152,3 +152,53 @@
 - Vorschlag (EN): God can use ordinary thoughts and circumstances in his providence. Even a striking outcome does not let us identify the origin of a particular impression with certainty, or turn an open door into a binding command.
 - Vorschlag (DE): Gott kann gewöhnliche Gedanken und Umstände in seiner Vorsehung gebrauchen. Selbst ein erstaunlicher Ausgang erlaubt uns nicht, den Ursprung eines bestimmten Eindrucks mit Gewissheit festzustellen oder aus einer offenen Tür ein bindendes Gebot zu machen.
 - Gewicht: wichtig
+
+## Teil 5
+
+### Teil 5, Love is greater
+- Im Englischen steht: Tongues without love are “a noisy gong”, and prophetic powers without love are nothing (1 Corinthians 13:1–2).
+- Problem: Paulus sagt in beiden Fällen etwas über die Person des Gabenträgers (in Vers 2 ist er selbst nichts), nicht primär über die Existenz oder den Wert der Gabe als solcher. Das ist ein wichtiger Unterschied: Gaben sind kein Massstab persönlicher Reife.
+- Beleg: 1. Korinther 13,1–3.
+- Vorschlag (EN): Without love, even a gifted speaker is like a noisy gong, and even someone with prophetic knowledge is nothing.
+- Vorschlag (DE): Ohne Liebe gleicht selbst ein begabter Redner einem tönenden Erz, und selbst ein Mensch mit prophetischer Erkenntnis ist nichts.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Do the miraculous gifts continue?
+- Im Englischen steht: Continuationists hold that all the gifts of the New Testament, including prophecy, tongues and healing, continue today. Many read 1 Corinthians 13:10 […] as referring to Christ’s return. Some hold an “open but cautious” position.
+- Problem: Die faire Anerkennung der wahrscheinlich eschatologischen Bedeutung von 1. Korinther 13,10 ist sehr erfreulich. Die stärkste Fortsetzungsposition umfasst jedoch auch die ausdrückliche Ermutigung zur Weissagung in 1. Korinther 14,1 und die Erwartung von Gaben in 1,7 bis zur Offenbarung Christi. Sie argumentiert zudem, dass das Neue Testament kein ausdrückliches vorzeitiges Ende nennt. Nicht alle Continuationisten bejahen ein fortbestehendes Apostelamt. Die Position sollte nicht anhand ihrer schwächsten Vertreter beschrieben werden.
+- Beleg: 1. Korinther 1,7; 13,8–12; 14,1.39; Apostelgeschichte 2,17–21; Sam Storms, Why I Am a Continuationist, https://www.thegospelcoalition.org/article/continuationist/; ergänzend die cessationistische Diskussion https://www.thegospelcoalition.org/themelios/article/it-all-depends-upon-prophecy-a-brief-case-for-nuanced-cessationism/.
+- Vorschlag (EN): Continuationists believe the Spirit may still give prophecy, tongues and gifts of healing. They point to Paul’s expectation of gifts as the church awaits Christ (1 Corinthians 1:7), his instructions to desire prophecy (14:1), and the absence of an explicit statement that these gifts cease before Christ returns. Many distinguish these gifts from the uniquely foundational authority of the apostles.
+- Vorschlag (DE): Wer das Fortbestehen der Gaben bejaht, glaubt, der Geist könne noch heute Weissagung, Zungenrede und Heilungsgaben schenken. Vertreter dieser Sicht verweisen auf die Gaben der Gemeinde, während sie Christus erwartet (1. Korinther 1,7), auf die Aufforderung, nach Weissagung zu streben (14,1), und darauf, dass ein Aufhören vor Christi Wiederkunft nirgends ausdrücklich gelehrt werde. Viele unterscheiden diese Gaben von der einzigartigen, grundlegenden Autorität der Apostel.
+- Gewicht: wichtig
+
+### Teil 5, Do the miraculous gifts continue?
+- Im Englischen steht: The miraculous signs confirmed the apostles’ message (Hebrews 2:3–4) and are called “the signs of a true apostle” (2 Corinthians 12:12).
+- Problem: Beide Stellen zeigen die bestätigende Funktion von Wundern, aber keine Exklusivität und kein ausdrückliches Ende nach dem Tod der Apostel. Auch Stephanus und Philippus wirkten Zeichen, und 1. Korinther 12 nennt Wunder und Heilung als Gaben in der Gemeinde. In 2. Korinther 12,12 gehört Ausharren zum apostolischen Kontext. Das Argument für das Aufhören muss kumulativ aus der einmaligen heilsgeschichtlichen Funktion entwickelt werden, nicht aus der angeblichen Beschränkung auf Apostel.
+- Beleg: Hebräer 2,3–4; 2. Korinther 12,12; Apostelgeschichte 6,8; 8,6–7; 1. Korinther 12,9–10.28.
+- Vorschlag (EN): Signs and wonders attested the foundational apostolic message (Hebrews 2:3–4; 2 Corinthians 12:12), though they were not performed exclusively by apostles. We understand their distinctive concentration in that foundational era, together with the completed apostolic witness, as supporting cessationism.
+- Vorschlag (DE): Zeichen und Wunder bestätigten die grundlegende apostolische Botschaft (Hebräer 2,3–4; 2. Korinther 12,12), obwohl nicht nur Apostel sie taten. Wir verstehen ihre besondere Häufung in jener grundlegenden Zeit zusammen mit dem abgeschlossenen apostolischen Zeugnis als Hinweis auf das Aufhören der Zeichengaben.
+- Gewicht: wichtig
+
+### Teil 5, Do the miraculous gifts continue?
+- Im Englischen steht: The faith “was once for all delivered to the saints” (Jude 3), and Scripture is sufficient (2 Timothy 3:16–17).
+- Problem: Judas 3 bezeugt die einmal überlieferte Glaubenswahrheit, und 2. Timotheus 3 die göttliche Herkunft und Genügsamkeit der Schrift. Keiner der Verse datiert für sich das Ende der Zeichengaben. Der Wortlaut von Judas 3 wurde nicht in bibelstellen.md geliefert; die deutsche Fassung paraphrasiert deshalb ohne Anführungszeichen.
+- Beleg: Judas 3; 2. Timotheus 3,14–17; Epheser 2,20; gelieferte Datei bibelstellen.md.
+- Vorschlag (EN): The once-delivered faith (Jude 3) and the sufficiency of Scripture (2 Timothy 3:16–17) reinforce our conviction that the church needs no new authoritative revelation beyond the completed apostolic deposit.
+- Vorschlag (DE): Der ein für alle Mal überlieferte Glaube (Judas 3) und die Genügsamkeit der Schrift (2. Timotheus 3,16–17) bestärken uns in der Überzeugung, dass die Gemeinde über das vollendete apostolische Zeugnis hinaus keine neue autoritative Offenbarung braucht.
+- Gewicht: wichtig
+
+### Teil 5, Do the miraculous gifts continue?
+- Im Englischen steht: Prophecy that claims to speak God’s words today would add to Scripture.
+- Problem: Neue göttlich autoritative Offenbarung und eine Erweiterung des Schriftkanons sind nicht identisch: Selbst im ersten Jahrhundert gab es Weissagungen, die nicht in die Schrift aufgenommen wurden. Starke Fortsetzungspositionen unterscheiden zudem verbindliche Schrift von prüfbaren, möglicherweise fehlerhaft wiedergegebenen Eindrücken. Cessationisten können gerade diese Definition neutestamentlicher Weissagung begründet bestreiten; erst das beantwortet das stärkste Gegenargument.
+- Beleg: 1. Korinther 14,3.29–33; 1. Thessalonicher 5,20–21; Apostelgeschichte 21,9–11; Sam Storms, https://www.thegospelcoalition.org/article/sam-storms-what-does-scripture-teach-about-office-prophet-gift-prophecy/; 1689 Bekenntnis 1.1,1.6.
+- Vorschlag (EN): Many continuationists distinguish fallible reports of impressions from the binding authority of Scripture. We question whether Scripture treats genuine prophecy itself as fallible revelation, and hold that the revelatory task was foundational. Therefore no present impression should be accorded the authority of a word newly spoken by God.
+- Vorschlag (DE): Viele Vertreter des Fortbestehens unterscheiden fehlbare Berichte über Eindrücke von der verbindlichen Autorität der Schrift. Wir bezweifeln, dass die Schrift echte Weissagung selbst als fehlbare Offenbarung versteht, und halten die Offenbarungsaufgabe für grundlegend und abgeschlossen. Darum darf keinem heutigen Eindruck die Autorität eines neu von Gott gesprochenen Wortes zugesprochen werden.
+- Gewicht: wichtig
+
+### Teil 5, Do the miraculous gifts continue?
+- Im Englischen steht: The Spirit is not less active today; cessationism is about the gifts that gave new revelation, not about God’s power.
+- Problem: Die wichtige Unterscheidung zwischen Gottes bleibender Macht und einer Gnadengabe ist richtig. Heilungsgaben sind jedoch nicht selbst notwendigerweise Offenbarungsgaben. Der fixierte Standpunkt des Kommentars schliesst sie als bestätigende Zeichengaben ein und sollte deshalb konsequent von Offenbarungs- und bestätigenden Zeichengaben sprechen. Zugleich bleibt die Freiheit Gottes, auf Gebet hin zu heilen, uneingeschränkt.
+- Beleg: 1. Korinther 12,9–10; Hebräer 2,3–4; Jakobus 5,14–16.
+- Vorschlag (EN): The Spirit is not less active today; cessationism concerns gifts we understand to have conveyed revelation or attested the foundational apostolic message, not God’s freedom or power to heal in response to prayer.
+- Vorschlag (DE): Der Geist wirkt heute nicht weniger. Beim Aufhören der Zeichengaben geht es um Gaben, die nach unserer Überzeugung Offenbarung vermittelten oder die grundlegende apostolische Botschaft bestätigten, nicht um Gottes Freiheit und Macht, auf Gebet hin zu heilen.
+- Gewicht: wichtig
