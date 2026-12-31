@@ -95,3 +95,43 @@
 - Vorschlag EN: Ancient hospitality often involved an expectation of protection. In Psalm 23 the Lord openly honors and provides for the psalmist even in the presence of enemies.
 - Vorschlag DE: Zur antiken Gastfreundschaft gehörte häufig die Erwartung von Schutz. In Psalm 23 ehrt und versorgt der Herr den Psalmisten offen, selbst angesichts seiner Feinde.
 - Gewicht: wichtig
+
+### Teil 3, Sun and shield
+- Im Englischen steht: God is both the source of every good thing and the defence against every harm.
+- Problem: Psalm 84 ist ein Pilger- und Tempelpsalm. Gottes Güte und Schutz bedeuten nicht, dass aufrichtige Menschen jeden Schaden vermeiden. Teil 1 erklärt dies richtig; hier fehlt diese Präzision.
+- Beleg: Psalm 84,5–12; Römer 8,35–39.
+- Vorschlag EN: God is the source of every good gift and the faithful protector of his people, even when they experience earthly harm.
+- Vorschlag DE: Gott ist die Quelle jeder guten Gabe und der treue Beschützer seines Volkes, auch wenn es irdischen Schaden erleidet.
+- Gewicht: wichtig
+
+### Teil 3, The fountain of living waters
+- Im Englischen steht: Jesus met a woman at a well who had tried many cisterns…
+- Problem: Johannes 4 berichtet von fünf Männern und ihrer gegenwärtigen Beziehung, erklärt aber nicht, warum die Ehen endeten oder ob die Frau in diesen Beziehungen bewusst Erfüllung gesucht hatte. Das Bild der Zisternen darf nicht ihre nicht erzählten Motive festschreiben.
+- Beleg: Johannes 4,7–26.
+- Vorschlag EN: Jesus met a woman at a well whose complicated past he knew, and offered her living water.
+- Vorschlag DE: Jesus begegnete am Brunnen einer Frau, deren vielschichtige Vergangenheit er kannte, und bot ihr lebendiges Wasser an.
+- Gewicht: wichtig
+
+### Teil 3, The bread of life
+- Im Englischen steht: The manna in the wilderness came down from heaven each morning…
+- Problem: Am Sabbat fiel kein Manna; am sechsten Tag wurde doppelt gesammelt (2. Mose 16,22–30).
+- Beleg: 2. Mose 16,21–30.
+- Vorschlag EN: God provided manna in the wilderness morning by morning, with a double portion before the Sabbath.
+- Vorschlag DE: Gott versorgte Israel in der Wüste Morgen für Morgen mit Manna, vor dem Sabbat mit einer doppelten Portion.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, The dew
+- Im Englischen steht: In a land with a long dry summer, the night dew kept plants alive. It falls quietly, unseen, every night, and in the morning everything is fresh.
+- Problem: Tau entsteht durch Kondensation an abgekühlten Oberflächen; er fällt nicht meteorologisch wie Regen. Tau ist in trockenem Klima eine wertvolle zusätzliche Feuchtigkeitsquelle, aber nicht jede Nacht gleich und kein genereller Ersatz für Regen. Hosea gebraucht das poetische Bild für Gottes wiederherstellende Gnade.
+- Beleg: Hosea 6,4; 14,4–7.
+- Vorschlag EN: During the long dry season, dew can provide valuable moisture. It gathers quietly on plants overnight; Hosea uses this gentle image for God's restoring care.
+- Vorschlag DE: In der langen Trockenzeit kann Tau wertvolle Feuchtigkeit spenden. Er sammelt sich nachts still auf den Pflanzen. Hosea gebraucht dieses sanfte Bild für Gottes erneuernde Fürsorge.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, The dew
+- Im Englischen steht: Our love for God is like the dew that vanishes. His love for us is like the dew that returns.
+- Problem: Hosea 6,4 spricht konkret von der unbeständigen Bundestreue Ephraims und Judas, Hosea 14,4–7 von Gottes Heilung und Wiederherstellung des umkehrenden Israel. Die Anwendung auf Gläubige ist schön, sollte aber die Umkehr und Gottes Heilung nicht ausblenden.
+- Beleg: Hosea 6,1–6; 14,1–7.
+- Vorschlag EN: Israel's covenant loyalty was like vanishing dew, but when God calls his people to return he promises to heal their apostasy and be like life-giving dew to them.
+- Vorschlag DE: Israels Bundestreue war wie verschwindender Tau. Doch als Gott sein Volk zur Umkehr ruft, verheisst er, seinen Abfall zu heilen und ihm wie lebensspendender Tau zu sein.
+- Gewicht: wichtig
