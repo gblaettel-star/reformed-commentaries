@@ -143,3 +143,43 @@
 - Vorschlag EN: God is no less at work when we can see least of what he is doing.
 - Vorschlag DE: Gott ist nicht weniger am Werk, wenn wir am wenigsten von seinem Wirken erkennen.
 - Gewicht: kleiner Hinweis
+
+### Teil 4, Job and Paul
+- Im Englischen steht: And his response was hope in three tenses: God “delivered us”, “he will deliver us”, and “he will deliver us again” (2 Corinthians 1:10).
+- Problem: Die ESV gibt zwei zukünftige Aussagen wieder; die Elberfelder 1905 hat Vergangenheit, Gegenwart und Zukunft. Die Wendung ‹three tenses› passt zur bereitgestellten deutschen Übersetzung besser als zu den englischen Zitaten. Es bestehen Textvarianten; weder daraus noch aus dem Kontext folgt die Garantie künftiger körperlicher Rettung aus jeder Gefahr.
+- Beleg: 2. Korinther 1,8–11; 4,14; Philipper 1,20–23.
+- Vorschlag EN: Paul looked back to God's rescue and forward in hope, trusting the God who raises the dead even in the face of future danger.
+- Vorschlag DE: Paulus blickte auf Gottes Rettung zurück und voller Hoffnung nach vorn. Auch angesichts künftiger Gefahr vertraute er dem Gott, der die Toten auferweckt.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Why God sends them
+- Im Englischen steht: They discipline us in love: [Hebrews 12:6].
+- Problem: Hebräer 12 deutet das Erdulden konkreter Bedrängnis als väterliche Erziehung, nicht zwingend als Korrektur einer einzelnen Sünde. Der Begriff paideia umfasst Ausbildung und Formung. Die Liste nennt biblisch bezeugte Zwecke, aber niemand kann ohne Offenbarung für ein bestimmtes Leiden sicher bestimmen, welcher Zweck zutrifft.
+- Beleg: Hebräer 12,3–11; Hiob 1–2; Johannes 9,1–3.
+- Vorschlag EN: God can use suffering as fatherly training, not necessarily as correction for a particular sin. Scripture reveals several purposes, but we cannot presume to identify his specific purpose in every trial.
+- Vorschlag DE: Gott kann Leid als väterliche Erziehung gebrauchen, nicht notwendigerweise zur Korrektur einer bestimmten Sünde. Die Schrift zeigt verschiedene Ziele, doch wir dürfen nicht meinen, sein konkretes Ziel in jeder Prüfung sicher benennen zu können.
+- Gewicht: wichtig
+
+### Teil 4, Why God sends them
+- Im Englischen steht: They refine our faith like gold in a fire (1 Peter 1:6–7; Job 23:10).
+- Problem: 1. Petrus spricht ausdrücklich von der Bewährung des Glaubens. Hiob 23,10 ist dagegen eine Äusserung Hiobs im Ringen um eine Prüfung seiner Unschuld; er weiss nichts von der himmlischen Vorgeschichte. Der Vers schildert nicht direkt den Prozess seiner Läuterung.
+- Beleg: Hiob 23,3–12; 1. Petrus 1,6–7.
+- Vorschlag EN: Trials prove the genuineness of faith as fire tests gold (1 Peter 1:6–7). Job also uses the image of gold while longing for God to test his integrity (Job 23:10).
+- Vorschlag DE: Prüfungen erweisen die Echtheit des Glaubens, wie Feuer Gold prüft (1. Petrus 1,6–7). Auch Hiob gebraucht das Bild des Goldes, als er sich danach sehnt, dass Gott seine Lauterkeit prüft (Hiob 23,10).
+- Gewicht: wichtig
+
+### Teil 4, God's heart in affliction
+- Im Englischen steht: “When you pass through the waters, I will be with you” (Isaiah 43:2). He does not always take us around the waters, but he always goes through them with us.
+- Problem: Jesaja 43,1–7 spricht unmittelbar zum erlösten Bundesvolk Jakob/Israel im Hinblick auf seine Sammlung und Bewahrung. Die seelsorgerliche Anwendung ist christlich begründbar, sollte aber die konkrete Adressatenschaft benennen und sich auf die neutestamentliche Zusage stützen. Sie darf keinen Schutz vor körperlichem Schaden versprechen.
+- Beleg: Jesaja 43,1–7; Matthäus 28,20; Römer 8,35–39.
+- Vorschlag EN: God promised his redeemed people Israel his presence through the waters (Isaiah 43:1–2). Christ likewise promises to be with his disciples (Matthew 28:20); suffering cannot separate us from his love (Romans 8:35–39).
+- Vorschlag DE: Gott verhiess seinem erlösten Volk Israel seine Gegenwart auf dem Weg durch das Wasser (Jesaja 43,1–2). Christus verspricht ebenso, bei seinen Jüngern zu sein (Matthäus 28,20); Leid kann uns nicht von seiner Liebe trennen (Römer 8,35–39).
+- Gewicht: wichtig
+
+### Teil 4, Living through it
+- Im Englischen steht: The couple learn instead to bring their grief honestly to God, as Hannah did (1 Samuel 1).
+- Problem: Das Beispiel sagt zu Recht nicht, dass jedes Paar ein Kind bekommen werde. Wegen Hannas einzigartiger erhörter Bitte könnte man ausdrücklich klarstellen, dass ihre Geschichte keine individuelle Fruchtbarkeitsverheissung ist.
+- Beleg: 1. Samuel 1,9–20; 2. Korinther 12,7–9.
+- Vorschlag EN: Like Hannah, they bring their grief honestly to God, without taking her particular answer as a promise that they too will have a child.
+- Vorschlag DE: Wie Hanna bringen sie ihre Trauer ehrlich vor Gott, ohne aus ihrer besonderen Gebetserhörung eine Verheissung abzuleiten, dass auch sie ein Kind bekommen werden.
+- Gewicht: kleiner Hinweis
