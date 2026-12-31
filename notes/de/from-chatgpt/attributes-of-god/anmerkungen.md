@@ -71,3 +71,37 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): No change needed; the context supports the application.
 - Vorschlag (DE): Keine Änderung nötig; der bereitgestellte Wortlaut bleibt unverändert, und die Anwendung ergibt sich aus dem Zusammenhang.
 - Gewicht: kleiner Hinweis
+
+## Teil 4
+
+### Teil 4, Wo Gerechtigkeit und Barmherzigkeit sich begegnen
+- Im Englischen steht: If God simply overlooked sin, he would cease to be just. If he punished every sinner, no one would be saved. At the cross he did both.
+- Problem: Der letzte Satz sagt grammatisch, dass Gott am Kreuz sowohl die Sünde überging als auch jeden Sünder bestrafte. Gerade beides verneint der reformierte Gedanke des stellvertretenden Strafleidens. Auch die frühere Aussage, Gott spreche nie Schuldige frei, braucht den ausdrücklichen Zusatz, dass er nicht unter Missachtung der Gerechtigkeit freispricht; Römer 4,5 sagt, dass Gott den Gottlosen rechtfertigt. Gottes Gerechtigkeit und die Rechtfertigung des Glaubenden sind die beiden Wirklichkeiten, die am Kreuz zusammenkommen.
+- Beleg: Römer 3,25–26; 4,5; 5,9; 8,32–34; Jesaja 53,5–6; Bekenntnis von 1689, Kapitel 11.1–3.
+- Vorschlag (EN): God cannot simply overlook sin, yet if he exacted its penalty from every sinner, no one would be saved. At the cross justice was satisfied and mercy was shown: Christ bore the punishment of his people, and God justifies those who trust in him.
+- Vorschlag (DE): Gott kann die Sünde nicht einfach übergehen. Würde er aber von jedem Sünder selbst die Strafe dafür fordern, würde niemand gerettet. Am Kreuz ist der Gerechtigkeit Genüge getan worden und Barmherzigkeit erwiesen: Christus trug die Strafe seines Volkes, und Gott rechtfertigt die Menschen, die ihm vertrauen.
+- Gewicht: wichtig
+
+### Teil 4, Gottes heiliger Widerstand gegen das Böse
+- Im Englischen steht: Yet his wrath is never described as his delight.
+- Problem: Hesekiel 18,23 und 33,11 bezeugen, dass Gott am Tod des Gesetzlosen kein Gefallen hat, sondern dessen Umkehr will. Dennoch gebraucht die Schrift auch die Sprache des Sich-Freuens über gerechtes Gericht, etwa in 5. Mose 28,63 (Bundesgericht). Die Unterscheidung zwischen sadistischer Freude am Leiden und dem Gefallen an der Durchsetzung gerechten Urteils schützt beide Textgruppen.
+- Beleg: Hesekiel 18,23.32; 33,11; 5. Mose 28,63; Psalm 96,11–13.
+- Vorschlag (EN): God takes no pleasure in the death of the wicked as such, though he delights in righteousness and the execution of just judgment.
+- Vorschlag (DE): Gott hat kein Gefallen am Tod des Gesetzlosen als solchem, doch er hat Gefallen an der Gerechtigkeit und daran, gerechtes Gericht zu vollziehen.
+- Gewicht: wichtig
+
+### Teil 4, Die Hölle
+- Im Englischen steht: If the life is endless, so is the punishment.
+- Problem: Die Parallelität von ewigem Leben und ewiger Strafe ist ein starkes Argument. Vertreter des bedingten Fortlebens bestreiten allerdings nicht zwingend, dass die Strafe ewig ist, sondern verstehen darunter einen unwiderruflichen Tod mit ewiger Wirkung, nicht einen ewig fortdauernden Strafvollzug. Die klassische Sicht wird durch die Parallelität und weitere Texte gestützt, die den andauernden Charakter der Strafe schildern. Die andere Sicht sollte in ihrer stärksten Form dargestellt werden.
+- Beleg: Matthäus 25,46; Offenbarung 14,9–11; 20,10–15; Bekenntnis von 1689, Kapitel 32.2.
+- Vorschlag (EN): Conditionalists understand eternal punishment as a final destruction with everlasting consequences. We understand the parallel in Matthew 25:46, together with passages describing continuing punishment (Revelation 14:9–11; 20:10–15), to support the historic view of eternal conscious punishment.
+- Vorschlag (DE): Vertreter des bedingten Fortlebens verstehen die ewige Strafe als endgültige Vernichtung mit ewiger Wirkung. Wir sind überzeugt, dass die Parallelität in Matthäus 25,46 zusammen mit den Stellen, die fortdauernde Strafe beschreiben (Offenbarung 14,9–11; 20,10–15), das historische Verständnis einer ewig bewusst erlittenen Strafe stützt.
+- Gewicht: wichtig
+
+### Teil 4, Die Hölle
+- Im Englischen steht: Jesus spoke of hell more than anyone in Scripture, and he wept over the city that would not come to him (Luke 19:41).
+- Problem: Die häufig wiederholte Aussage über die Häufigkeit lässt sich ohne eine klare Definition von hell und eine Zählregel (Gehenna, Hades, Feuer, Gericht usw.) nicht sicher überprüfen. Die Evangelien bezeugen unzweifelhaft, dass Jesus wiederholt und eindringlich vor dem Gericht warnte. Seine Tränen über Jerusalem zeigen, dass sich Ernst und Erbarmen nicht ausschliessen.
+- Beleg: Matthäus 5,22.29–30; 10,28; 25,41.46; Lukas 19,41–44.
+- Vorschlag (EN): Jesus repeatedly warned people about hell, yet he wept over Jerusalem as he announced its coming judgment (Luke 19:41–44).
+- Vorschlag (DE): Jesus warnte die Menschen wiederholt vor der Hölle, und doch weinte er über Jerusalem, als er sein kommendes Gericht ankündigte (Lukas 19,41–44).
+- Gewicht: kleiner Hinweis
