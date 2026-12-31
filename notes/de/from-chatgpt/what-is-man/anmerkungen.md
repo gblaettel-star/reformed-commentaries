@@ -202,3 +202,51 @@
 - Vorschlag EN: As we behold Christ in faith, the Holy Spirit transforms us into his likeness.
 - Vorschlag DE: Während wir im Glauben auf Christus schauen, verwandelt uns der Heilige Geist in sein Bild.
 - Gewicht: kleiner Hinweis
+
+## Teil 6
+
+### Teil 6, Reigning and seeing his face: Offenbarung 5,10
+- Im Englischen steht: In the new creation that calling is finally fulfilled, in Christ. The redeemed are made “a kingdom and priests to our God, and they shall reign on the earth” (Revelation 5:10).
+- Problem: Das Zitat ist passend, die zeitliche Einordnung der Herrschaft in Offenbarung 5,10 wird aber unterschiedlich verstanden. Der Vers für sich legt nicht fest, ob es um die gegenwärtige oder künftige Herrschaft bzw. um das Millennium oder die endgültige Neuschöpfung geht. In Offenbarung 22,5 ist die ewige Herrschaft in der neuen Schöpfung hingegen ausdrücklich bezeugt. Die Elberfelder liest ausserdem ‹Könige› statt ‹Königreich›.
+- Beleg: Offenbarung 1,5–6; 5,9–10; 20,4–6; 22,1–5; Textvarianten in Offenbarung 5,10.
+- Vorschlag EN: Revelation 5:10 celebrates the redeemed as a royal priesthood who reign on the earth. Whatever the precise stages of that reign, Revelation 22:5 explicitly places its everlasting fulfilment in the new creation.
+- Vorschlag DE: Offenbarung 5,10 preist die königliche Priesterschaft der Erlösten, die über die Erde herrschen. Wie auch immer die einzelnen Phasen dieser Herrschaft verstanden werden: Offenbarung 22,5 verortet ihre ewige Erfüllung ausdrücklich in der neuen Schöpfung.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, No ordinary people: C. S. Lewis
+- Im Englischen steht: “There are no ordinary people. You have never talked to a mere mortal.”
+- Problem: Fundstelle bestätigt. Gemäss Auftrag sinngemäss wiedergegeben und nicht als wörtliches deutsches Zitat ausgegeben.
+- Beleg: C. S. Lewis, The Weight of Glory, Predigt am 8. Juni 1941, University Church of St Mary the Virgin, Oxford, gegen Ende; https://www.cslewisinstitute.org/resources/bearing-the-weight-of-glory/.
+- Vorschlag EN / DE: Original bzw. sinngemässe Übersetzung beibehalten.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, No ordinary people: Jesaja 46,4
+- Im Englischen steht: The elderly, to whom God says, “even to your old age I am he, and to gray hairs I will carry you”.
+- Problem: Die Verheissung richtet sich im Kontext an das Haus Jakob und die Übrigen Israels. Sie bezeugt Gottes Treue zu seinem Volk im Gegensatz zu den ohnmächtigen babylonischen Götzen. Sie ist nicht unterschiedslos eine Erlösungsverheissung an alle älteren Menschen. Ihre Würde folgt bereits aus dem Bild Gottes.
+- Beleg: Jesaja 46,1–4; 1. Mose 9,6; 3. Mose 19,32.
+- Vorschlag EN: The elderly, who deserve honour (Leviticus 19:32), and whose worth is not diminished by age. God's faithfulness to his people does not diminish either (Isaiah 46:3–4).
+- Vorschlag DE: Die alten Menschen, denen Ehre gebührt (3. Mose 19,32) und deren Wert mit dem Alter nicht abnimmt. Auch Gottes Treue zu seinem Volk nimmt nicht ab (Jesaja 46,3–4).
+- Gewicht: wichtig
+
+### Teil 6, Against fear and despair: Hilfe bei Suizidgedanken
+- Im Englischen steht: If you are thinking about ending your life, please reach out today: call the emergency services or a crisis line, or tell someone you trust now. Your life is not your own to throw away. It was given, and it is loved.
+- Problem: Der klare Hinweis auf sofortige Hilfe ist sehr wertvoll und wurde vollständig erhalten. Bei unmittelbarer Gefahr darf die Kontaktaufnahme mit einer Vertrauensperson den Notruf nicht ersetzen; der deutsche Text macht das ausdrücklich. ‹Throw away› bzw. ‹wegwerfen› könnte einem Menschen in tiefer Not zusätzliche Scham vermitteln. Die Wahrheit, dass das Leben ein Geschenk ist, lässt sich ohne diesen Unterton ausdrücken.
+- Beleg: 1. Könige 19,4–8; Lukas 12,6–7; zur akuten Gefährdung: WHO, Suicide, Questions and answers: https://www.who.int/news-room/questions-and-answers/item/suicide.
+- Vorschlag EN: If you are thinking about ending your life, please reach out for help now. If you are in immediate danger, call emergency services and do not stay alone. Tell someone you trust and seek help from a crisis service or medical professional. Your life is a precious gift. You are loved, and you do not have to face this pain alone.
+- Vorschlag DE: Wenn du daran denkst, dir das Leben zu nehmen, bitte suche jetzt Hilfe. Wenn du in unmittelbarer Gefahr bist, ruf sofort den Notruf und bleib nicht allein. Sprich mit jemandem, dem du vertraust, und hole Hilfe bei einer Krisenberatungsstelle oder einer medizinischen Fachperson. Dein Leben ist ein kostbares Geschenk. Du bist geliebt, und du musst diese Not nicht allein tragen.
+- Gewicht: wichtig
+
+### Teil 6, Is he still there?: Auferstehung und Wiedererkennen
+- Im Englischen steht: One day he will be raised whole, and he will know her again.
+- Problem: Der volle Trost der leiblichen Auferstehung ist fest begründet. Das Wiedererkennen geliebter Menschen ist eine gut begründete Hoffnung aus der Kontinuität der Person und der Gemeinschaft der Auferstandenen, aber diese konkrete Wiedergabe vertrauter Beziehungen wird nicht ausdrücklich verheissen. Die Wahrnehmung der Würde des Vaters heute hängt nicht an dieser Einzelfrage.
+- Beleg: 1. Korinther 15,42–49; 1. Thessalonicher 4,13–18; Matthäus 22,30.
+- Vorschlag EN: One day he will be raised whole, and she can look forward in hope to being with him again in Christ.
+- Vorschlag DE: Eines Tages wird er heil auferweckt werden, und sie darf voller Hoffnung darauf blicken, in Christus wieder mit ihm vereint zu sein.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Studientitel
+- Im Englischen steht: Life & Death Ethics.
+- Problem: Kein sachlicher Fehler. Der vorläufige Titel trifft Anfang und Ende des Lebens gut, wie es der Querverweis erläutert.
+- Vorschlag EN: Original beibehalten.
+- Vorschlag DE: ‹Ethik am Anfang und am Ende des Lebens› (Favorit); kürzer ‹Ethik von Leben und Tod›, falls die Studie ein breiteres Spektrum abdeckt.
+- Gewicht: Geschmackssache
