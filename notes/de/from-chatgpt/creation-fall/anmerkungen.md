@@ -127,3 +127,35 @@
 - Vorschlag EN: We understand work, scientific investigation, art and culture as legitimate ways of developing this stewardship under God.
 - Vorschlag DE: Wir verstehen Arbeit, naturwissenschaftliche Forschung, Kunst und Kultur als legitime Weisen, diese Verantwortung unter Gott auszuüben.
 - Gewicht: kleiner Hinweis
+
+### Teil 4, A real man
+- Im Englischen steht: The historic Christian view is that Adam and Eve were real individuals, specially created by God, from whom all humanity descends. This study holds the historic view, and the gospel itself depends on it.
+- Problem: Die traditionelle Sicht ist richtig wiedergegeben, doch die Geschichtlichkeit, besondere Erschaffung, ausschliessliche biologische Abstammung und Adams Vertretung sind unterscheidbare Aussagen. Römer 5 setzt einen Menschen voraus, erklärt aber nicht die Populationsgenetik. Die heilsgeschichtliche Bedeutung Adams sollte nicht undifferenziert mit jeder naturgeschichtlichen Folgerung gleichgesetzt werden.
+- Beleg: Römer 5,12–21; 1. Korinther 15,21–22.45–49; Bekenntnis von 1689, 6.1–3.
+- Vorschlag EN: We hold the historic view of Adam and Eve as specially created ancestors of humanity. Paul's argument crucially rests on Adam's real disobedience and representative role; that biblical argument should be distinguished from questions of biological mechanism.
+- Vorschlag DE: Wir halten an Adam und Eva als besonders erschaffenen Stammeltern der Menschheit fest. Paulus’ Argument stützt sich entscheidend auf Adams wirklichen Ungehorsam und seine Vertretung; diese biblische Argumentation sollte von Fragen des biologischen Mechanismus unterschieden werden.
+- Gewicht: wichtig
+
+### Teil 4, Two Adams
+- Im Englischen steht: Adam’s one trespass led to condemnation for all; Christ’s one act of righteousness leads to justification and life.
+- Problem: Der Satz ist im Zusammenhang richtig, aber die beiden Gruppen sollten ausdrücklich abgegrenzt werden. Römer 5,17 spricht vom Empfang der Gnade; 1. Korinther 15,23 von den Menschen, die Christus gehören. Keine automatische Rechtfertigung aller Menschen.
+- Beleg: Römer 5,17–19; 1. Korinther 15,22–23.
+- Vorschlag EN: Adam's trespass brought condemnation to those he represents; Christ's righteous obedience brings justification and life to those united to him by faith.
+- Vorschlag DE: Adams Übertretung brachte denen, die er vertritt, Verdammnis; Christi gerechter Gehorsam bringt denen Rechtfertigung und Leben, die durch Glauben mit ihm vereint sind.
+- Gewicht: wichtig
+
+### Teil 4, Our representative
+- Im Englischen steht: If we refuse to be represented by Adam, we cannot be represented by Christ.
+- Problem: Die Analogie ist ein starkes reformiertes Argument für Stellvertretung, aber die logische Schlussfolgerung ist zu zwingend. Gottes Fähigkeit, Christus als Vertreter einzusetzen, hängt nicht von unserer Zustimmung zur Adamvertretung ab. Paulus verknüpft beide heilsgeschichtlich; dass jemand die Zurechnung der Adamsschuld anders erklärt, bedeutet nicht automatisch, dass er Christi Stellvertretung ablehnt oder nicht errettet werden kann.
+- Beleg: Römer 5,12–21; 1. Korinther 15,21–23; Bekenntnis von 1689, 6.3 und 8.5.
+- Vorschlag EN: Paul's Adam–Christ parallel gives strong biblical grounds for representative headship: the principle that explains our fall in Adam also illuminates our salvation in Christ, though a person's misunderstanding of Adam does not invalidate Christ's saving work.
+- Vorschlag DE: Paulus’ Gegenüberstellung von Adam und Christus gibt starke biblische Gründe für die Vertretung durch ein Bundeshaupt. Der Grundsatz, der unseren Fall in Adam erklärt, erhellt auch unsere Errettung in Christus. Ein falsches Verständnis Adams macht Christi rettendes Werk jedoch nicht unwirksam.
+- Gewicht: wichtig
+
+### Teil 4, Our representative
+- Im Englischen steht: If one is a myth, what about the other?
+- Problem: Die Frage ist ein rhetorisches Warnsignal, aber die Geschichtlichkeit Jesu beruht nicht logisch allein auf der Geschichtlichkeit Adams. Die entscheidende Schwächung wäre die Umdeutung des paulinischen historischen Adam-Christus-Arguments, nicht der Verlust der unabhängigen historischen Zeugnisse Christi.
+- Beleg: Römer 5,14; 1. Korinther 15,3–8.21–22.
+- Vorschlag EN: Paul presents Adam's disobedience and Christ's obedience as a historical contrast. Treating Adam as merely mythical changes the force of that comparison, though Christ's historical life, death and resurrection have their own testimony.
+- Vorschlag DE: Paulus stellt Adams Ungehorsam und Christi Gehorsam geschichtlich gegenüber. Adam als blosse Sagengestalt zu lesen verändert die Tragkraft dieses Vergleichs, obwohl Christi geschichtliches Leben, Sterben und Auferstehen eigenständig bezeugt sind.
+- Gewicht: wichtig
