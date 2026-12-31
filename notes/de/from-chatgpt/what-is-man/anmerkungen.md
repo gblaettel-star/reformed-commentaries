@@ -168,3 +168,37 @@
 - Vorschlag EN: The gospel reveals our sin more deeply than we dared believe, and in Christ God's redeeming love reaches deeper than we dared hope.
 - Vorschlag DE: Das Evangelium deckt unsere Sünde tiefer auf, als wir je zu glauben wagten. Und in Christus reicht Gottes erlösende Liebe tiefer, als wir je zu hoffen wagten.
 - Gewicht: kleiner Hinweis
+
+## Teil 5
+
+### Teil 5, Truly human: volle Menschlichkeit und Versuchbarkeit
+- Im Englischen steht: He was the only fully human being who has ever lived.
+- Problem: Im moralischen und teleologischen Sinn verständlich, ontologisch jedoch missverständlich. Auch gefallene Menschen sind ganz und gar Menschen; Adam und Eva waren vor dem Fall ohne Sünde erschaffen. Christus ist der einzig vollkommen gerechte Mensch, der ein ganzes Menschenleben ohne Sünde gelebt hat. Ferner fehlt die im Auftrag festgehaltene Unterscheidung zwischen wirklicher Versuchung und der Unmöglichkeit, dass die göttliche Person sündigt.
+- Beleg: 1. Mose 1,27.31; Hebräer 2,14–18; 4,15; Jakobus 1,13; Bekenntnis von 1689, 8.2.
+- Vorschlag EN: Sin does not make us less genuinely human, but it distorts the humanity God made. Jesus alone lived a perfectly sinless human life. His temptations and suffering were real, though as the incarnate Son he could not sin.
+- Vorschlag DE: Die Sünde macht uns nicht weniger zu wirklichen Menschen, aber sie entstellt das Menschsein, das Gott geschaffen hat. Jesus allein führte ein vollkommen sündloses Menschenleben. Seine Versuchungen und sein Leiden waren wirklich, doch als menschgewordener Sohn Gottes konnte er nicht sündigen.
+- Gewicht: wichtig
+
+### Teil 5, Humanity as it was meant to be: Johannes 5,19
+- Im Englischen steht: He lived in glad dependence on his Father: “the Son can do nothing of his own accord, but only what he sees the Father doing”.
+- Problem: Auf das vollkommene menschliche Leben Jesu anwendbar, aber Johannes 5,19 betont im Kontext gerade die Einheit des Wirkens von Vater und Sohn und Jesu göttliche Gleichheit mit dem Vater (5,18–23). Der Sohn tut alles, was der Vater tut, ebenso. Die Stelle trägt deshalb mehr als eine Beschreibung vorbildlicher menschlicher Abhängigkeit. Eine rein funktionale Unterordnung des ewigen Sohnes darf daraus nicht gefolgert werden.
+- Beleg: Johannes 5,17–23; 4,34; 6,38; Hebräer 5,7–9.
+- Vorschlag EN: The Son acts in perfect unity with the Father (John 5:19). In his human life Jesus also delighted to do his Father's will (John 4:34).
+- Vorschlag DE: Der Sohn handelt in vollkommener Einheit mit dem Vater (Johannes 5,19). Auch in seinem menschlichen Leben war es Jesu Freude, den Willen seines Vaters zu tun (Johannes 4,34).
+- Gewicht: wichtig
+
+### Teil 5, The last Adam: Hebräer 2,9 und gezielte Sühne
+- Im Englischen steht: Where we deserved death, he tasted it: he was crowned “because of the suffering of death, so that by the grace of God he might taste death for everyone” (Hebrews 2:9).
+- Problem: Die Elberfelder 1905 gibt das griechische hyper pantos mit ‹für alles› wieder. ‹Für jeden› ist die im Kontext übliche und plausible personenbezogene Übersetzung; die Form allein entscheidet aber nicht die dogmatische Frage nach der Reichweite der Sühne. Der Kontext spricht von den vielen Söhnen, den Geheiligten, Brüdern, Abrahams Nachkommen und dem Volk. Die reformierte Lesart darf den universalen Klang nicht verschweigen und die konkurrierende Lesart nicht einfach für unmöglich erklären. Ebenso wenig beweist der Vers eine allgemeine tatsächliche Rettung.
+- Beleg: Hebräer 2,9–18; 9,15.28; Markus 10,45; Bekenntnis von 1689, 8.5.8.
+- Vorschlag EN: Where we deserved death, Christ tasted it for us. Hebrews says that he tasted death “for everyone” (2:9); the following verses describe those he brings to glory as his brothers and sisters. We understand his sacrifice as securing their salvation, without diminishing the gospel's free invitation to all.
+- Vorschlag DE: Wo wir den Tod verdient hatten, schmeckte Christus ihn für uns. Hebräer 2,9 sagt, er habe ‹für jeden› den Tod geschmeckt (Elberfelder 1905: ‹für alles›). Die folgenden Verse beschreiben die Menschen, die er zur Herrlichkeit führt, als seine Brüder und Schwestern. Wir verstehen sein Opfer als das, was ihre Rettung sicherstellt, ohne die freie Einladung des Evangeliums an alle einzuschränken.
+- Gewicht: wichtig
+
+### Teil 5, Renewed in the image: Wirkung des Geistes
+- Im Englischen steht: Gaze at Christ, and the image is slowly restored.
+- Problem: Der Gedanke ist gut; die Formulierung könnte das Betrachten Christi aber als menschliche Technik erscheinen lassen. Der entscheidende Schluss von 2. Korinther 3,18 nennt den Herrn, den Geist, als Urheber der Verwandlung. Die Veränderung vollzieht sich nicht automatisch durch eine Übung.
+- Beleg: 2. Korinther 3,17–18; Galater 5,16–25.
+- Vorschlag EN: As we behold Christ in faith, the Holy Spirit transforms us into his likeness.
+- Vorschlag DE: Während wir im Glauben auf Christus schauen, verwandelt uns der Heilige Geist in sein Bild.
+- Gewicht: kleiner Hinweis
