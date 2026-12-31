@@ -151,3 +151,41 @@
 - Vorschlag EN: This pattern can arrange the developing florets and seeds efficiently in the available space.
 - Vorschlag DE: Durch dieses Muster können sich die heranwachsenden Einzelblüten und Samen auf der vorhandenen Fläche geschickt anordnen.
 - Gewicht: kleiner Hinweis
+
+### Teil 4, Travellers without a map: Zugvögel und Jeremia
+- Im Englischen steht: Tracking studies show that its round trip can cover about 70,000 kilometres a year ... The birds always come home on time.
+- Problem: Die Zahlen sind gut belegt: Egevang et al. fanden bei Küstenseeschwalben im Mittel 70 900 km pro Jahr (59 500–81 600 km). Auch die Nonstopflüge der Pfuhlschnepfe von mehr als 11 000 km sind dokumentiert, allerdings mit variierenden Flugzeiten. Der letzte Satz über die Vögel ist zu absolut: Zugzeiten variieren, und einzelne Tiere kehren nicht heim. Jeremia kontrastiert beobachtbare regelmässige Zugzeiten mit Israels fehlender Erkenntnis des Rechts Gottes, nicht mit allgemeiner Pünktlichkeit.
+- Beleg: Egevang et al., PNAS 107 (2010), 2078–2081, doi:10.1073/pnas.0909493107; Gill et al., Proc. R. Soc. B 276 (2009), 447–457, https://pure.rug.nl/ws/portalfiles/portal/14988485/2009ProcRSocBGill.pdf ; Jeremia 8,4–9.
+- Vorschlag EN: The birds follow their appointed seasonal patterns. Jeremiah contrasts that remarkable regularity with God's people, who had his word but did not know his ways.
+- Vorschlag DE: Die Vögel folgen ihrem jahreszeitlichen Rhythmus. Jeremia stellt diese erstaunliche Regelmässigkeit dem Verhalten von Gottes Volk gegenüber, das sein Wort hatte und doch seine Wege nicht kannte.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, The butterfly: Verwandlung und Monarchfalter
+- Im Englischen steht: a completely new creature is built ... the last ones to make the trip were their great-grandparents.
+- Problem: Die Metamorphose ist die Umgestaltung desselben Organismus: manche Gewebe werden abgebaut, andere bleiben erhalten, viele Strukturen entwickeln sich aus bereits angelegten Geweben. Nicht alle Raupen hängen sich auf; Monarchfalter gehören zu denjenigen, die dies tun. Bei der Wanderung der östlichen nordamerikanischen Monarchpopulation variiert die Zahl der Generationen; die vierte (gelegentlich fünfte) Generation kehrt nach Mexiko zurück. Das biblische Bild der neuen Schöpfung ist treffend, aber keine naturwissenschaftliche Demonstration künftiger Auferstehung.
+- Beleg: U.S. Fish & Wildlife Service, https://www.fws.gov/story/monarchs-arrive-day-dead ; 2. Korinther 5,14–21; 1. Korinther 15,42–44.
+- Vorschlag EN: Many of the caterpillar's tissues are remodelled, and the same living creature emerges in a strikingly different form. In eastern North America, monarchs returning to Mexico are usually several generations removed from those that left in spring. Their transformation is a vivid picture, not a proof, of the new life God gives.
+- Vorschlag DE: Viele Gewebe der Raupe werden umgestaltet, und dasselbe Lebewesen kommt in erstaunlich veränderter Gestalt zum Vorschein. Im östlichen Nordamerika liegen meist mehrere Generationen zwischen den Monarchfaltern, die nach Mexiko zurückkehren, und denen, die im Frühling von dort aufbrachen. Ihre Verwandlung ist ein lebendiges Bild, kein Beweis, für das neue Leben, das Gott schenkt.
+- Gewicht: wichtig
+
+### Teil 4, Small but wise: Bienenwaben und Spinnenseide
+- Im Englischen steht: Mathematicians have shown that this shape uses the least wax to store the most honey ... weight for weight, can be stronger than steel.
+- Problem: Der mathematische Satz betrifft eine ebene Aufteilung in gleich grosse Flächen und minimiert die Summe der Umfänge. Reale dreidimensionale Waben berücksichtigen weitere Faktoren; die Behauptung vom absoluten Minimum des Wachses ist zu weit. Die Aussage zur Spinnenseide ist mit dem Zusatz can und bezogen auf das Verhältnis von Zugfestigkeit zu Dichte vertretbar, nicht für sämtliche Seidenarten oder jeden Stahl.
+- Beleg: Thomas C. Hales, The Honeycomb Conjecture, https://arxiv.org/abs/math/9906042 .
+- Vorschlag EN: Mathematicians have shown that regular hexagons tile a flat surface in equal areas with the least total boundary length. This helps explain how honeybees can share cell walls and use wax economically. Some spider silks have greater tensile strength per unit weight than steel.
+- Vorschlag DE: Mathematiker haben gezeigt, dass regelmässige Sechsecke eine ebene Fläche in gleich grosse Felder mit der geringsten gesamten Grenzlänge unterteilen. Das hilft zu erklären, wie Honigbienen die Zellwände gemeinsam nutzen und sparsam mit Wachs umgehen können. Manche Spinnenseiden haben bezogen auf ihr Gewicht eine grössere Zugfestigkeit als Stahl.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Great creatures of the sea
+- Im Englischen steht: creatures so small they can only be seen under a microscope, and yet they fill the oceans and feed the whales.
+- Problem: Blauwale ernähren sich vor allem von Krill, der mit blossem Auge sichtbar ist, und mikroskopische Lebewesen bilden u. a. die Nahrungsgrundlage für Krill. Die Aussage zur Länge des Blauwals von bis rund 30 m und seiner Stellung als grösstes bekanntes Tier trifft im Wesentlichen zu (Grösse im Sinne von Masse).
+- Vorschlag EN: At the other end are microscopic organisms that teem in the ocean and sustain food webs, including the krill that blue whales eat.
+- Vorschlag DE: Am anderen Ende stehen mikroskopisch kleine Lebewesen, die in den Ozeanen wimmeln und Nahrungsnetze tragen, zu denen auch der Krill gehört, von dem sich Blauwale ernähren.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Your Father feeds them
+- Im Englischen steht: Every creature in this unit is fed, guided and kept by God. ... If he cares for them so faithfully, he will care for you.
+- Problem: Matthäus 6 und 10 tragen den Trost; Matthäus 10,29 spricht gerade auch vom fallenden Sperling im Kontext von Verfolgung. Gottes Fürsorge schliesst Leiden und Tod nicht aus.
+- Vorschlag EN: Jesus does not promise a life without hunger, danger or death. Even a sparrow falls within the Father's care, and his children need not fear that suffering means he has forgotten them.
+- Vorschlag DE: Jesus verspricht kein Leben ohne Hunger, Gefahr oder Tod. Selbst wenn ein Sperling fällt, geschieht es nicht ausserhalb der Fürsorge des Vaters. Seine Kinder brauchen nicht zu fürchten, dass er sie im Leiden vergessen hat.
+- Gewicht: wichtig
