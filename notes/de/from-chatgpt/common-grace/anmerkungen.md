@@ -50,3 +50,45 @@
 - Vorschlag EN: This is a song of praise for God's provision for the whole created world, not a promise that no creature will ever go hungry in a fallen world.
 - Vorschlag DE: Das ist ein Loblied auf Gottes Fürsorge für die ganze Schöpfung, keine Verheissung, dass in der gefallenen Welt nie ein Geschöpf Hunger leiden wird.
 - Gewicht: kleiner Hinweis
+
+## Teil 2
+
+### Teil 2, Conscience: Römer 2,14–15
+- Im Englischen steht: God has written something of his law on every human heart. Paul says that when Gentiles who never had the law “by nature do what the law requires,” they “show that the work of the law is written on their hearts”.
+- Problem: Die reformierte Lesart als allgemeine Gewissenserkenntnis ist gut begründbar, doch Paulus spricht genau vom Werk des Gesetzes, nicht vom vollständigen Gesetz, und die Formulierung erfolgt im Argument über Gottes unparteiisches Gericht. Manche Ausleger beziehen die Heiden auf durch den Geist erneuerte Nichtjuden. Das Gewissen ist fehlbar, kein eigenes unfehlbares Offenbarungsorgan.
+- Beleg: Römer 2,12–16.25–29; 1. Korinther 8,7–13; 1. Timotheus 4,2.
+- Vorschlag EN: We understand Romans 2:14–15 as evidence that even Gentiles without the Mosaic law display a moral awareness through their conscience. Their conscience is real but fallible, and Paul's point is that God judges impartially.
+- Vorschlag DE: Wir verstehen Römer 2,14–15 als Hinweis darauf, dass auch Menschen aus den Völkern ohne das mosaische Gesetz durch ihr Gewissen ein Bewusstsein für Recht und Unrecht zeigen. Das Gewissen ist wirklich, aber fehlbar. Paulus betont, dass Gott unparteiisch richtet.
+- Gewicht: wichtig
+
+### Teil 2, Government: 1. Mose 9,6
+- Im Englischen steht: After the flood God gave a command that founded human justice ... But even a poor government usually restrains more evil than it causes.
+- Problem: Der Vers gibt eine grundlegende Norm zum Schutz menschlichen Lebens und zur Ahndung von Mord, aber keine ausdrückliche Einsetzung staatlicher Institutionen. Römer 13 trägt diese Aussage direkter. Die pauschale Behauptung über schlechte Regierungen ist historisch nicht abgesichert und kann das Unrecht tyrannischer Regime verharmlosen. Die Obrigkeit kann ihren gottgegebenen Auftrag verkehren.
+- Beleg: 1. Mose 9,5–6; Römer 13,1–7; Apostelgeschichte 5,29; Offenbarung 13.
+- Vorschlag EN: Genesis 9:6 establishes a fundamental principle of justice grounded in the human image of God. Romans 13 applies God's ordering of justice to civil rulers. Even imperfect institutions can restrain evil, though governments may also become instruments of grave injustice.
+- Vorschlag DE: 1. Mose 9,6 legt einen grundlegenden Rechtsgrundsatz fest, der im Bild Gottes begründet ist. Römer 13 bezieht Gottes Rechtsordnung auf die staatliche Obrigkeit. Auch unvollkommene Institutionen können Böses zurückhalten, doch Regierungen können ebenso zu Werkzeugen schweren Unrechts werden.
+- Gewicht: wichtig
+
+### Teil 2, God's own hand: Abimelech und alltägliche Vorsehung
+- Im Englischen steht: A delayed train, an interrupted conversation, a sudden check in the mind: God is at work in all of it.
+- Problem: 1. Mose 20,6 ist ein ausdrücklicher Fall verhinderter Sünde; Gott anerkennt auch Abimelechs Lauterkeit hinsichtlich der Unkenntnis von Saras Ehe. Wir können nicht ohne Offenbarung angeben, welcher zufällig erscheinende Umstand welche konkrete Sünde verhinderte. Die allgemeine Vorsehung ist sicher, ihre konkrete Absicht oft verborgen.
+- Beleg: 1. Mose 20,3–7; Jakobus 4,13–15; 1689, 5.1–3.
+- Vorschlag EN: God may keep us from sin even through an interrupted conversation or an unexpected delay, though we will often never know the particular purpose of such circumstances.
+- Vorschlag DE: Gott kann uns auch durch ein unterbrochenes Gespräch oder eine unerwartete Verspätung vor Sünde bewahren, obwohl wir den besonderen Zweck solcher Umstände oft nie erfahren werden.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, God's own hand: der Zurückhaltende
+- Im Englischen steht: One good possibility is God’s providence working through government and law ... which fits the rule of law upheld by rulers whom he calls “God’s servant”.
+- Problem: Die Erklärung ist eine historisch verbreitete Möglichkeit und wird bereits angemessen vorsichtig eingeführt. Paulus' Wechsel von Neutrum zu Maskulinum beweist sie jedoch nicht; die ursprünglichen Empfänger wussten offenbar, was er meinte, wir wissen es nicht sicher. Die Entsprechung zu Römer 13 ist thematisch, nicht ausdrücklich.
+- Beleg: 2. Thessalonicher 2,5–8; Römer 13,4.
+- Vorschlag EN: One historically influential possibility is civil order and its ruler under God's providence, though the change of grammatical gender cannot settle the identity. The Thessalonians had been told more than Paul records here.
+- Vorschlag DE: Eine geschichtlich einflussreiche Deutung ist die staatliche Rechtsordnung und ihr Träger unter Gottes Vorsehung. Der Wechsel des grammatischen Geschlechts entscheidet die Frage jedoch nicht. Die Thessalonicher hatten mehr erfahren, als Paulus hier niederschreibt.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, When God lets go: dahingegeben
+- Im Englischen steht: God steps back and lets people have what they want.
+- Problem: Römer 1 beschreibt Gottes aktives richterliches Dahingeben, nicht lediglich ein passives Zurücktreten oder den Verlust seiner souveränen Wirksamkeit.
+- Beleg: Römer 1,18.24.26.28.
+- Vorschlag EN: God judges them by handing them over to the sinful desires they have embraced.
+- Vorschlag DE: Gott richtet sie, indem er sie den sündigen Begierden dahingibt, denen sie sich zugewandt haben.
+- Gewicht: kleiner Hinweis
