@@ -56,7 +56,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | god-the-father | Gott der Vater |
 | death-dying-heaven | Sterben, Tod und Himmel |
 | person-work-of-christ | Wer Christus ist und was er getan hat |
-| assurance | Heilsgewissheit |
+| assurance * | Heilsgewissheit |
 | prayer * | Beten |
 | big-story | Die grosse Geschichte der Bibel |
 | the-church | Die Gemeinde |

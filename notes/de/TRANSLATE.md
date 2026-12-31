@@ -388,3 +388,14 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - A list of units reads better on a phone with full stops than with semicolons.
 - Check every sentence whose grammar runs through an <em>: a replaced word can leave «redet davon, Gottes Gegenwart».
 - “Larger Catechism”: «Grosser Westminster-Katechismus»; “Shorter”: «Kürzerer Westminster-Katechismus».
+
+### From «Heilsgewissheit» (31 Dec 2026)
+- The confession’s “graces” are «Gnadenwirkungen»; «Gnadengaben» means spiritual gifts.
+- “Bruised reed”: the heading is «Das geknickte Rohr»; the plural «Rohre» sounds like plumbing.
+- A pronoun in a subtitle has no one to point to: «zu Gott», not «zu ihm».
+- “The means by which”: «die Mittel, durch die»; “evidence of grace”: «Zeichen der Gnade»; “test” in 1 John: «Prüfstein».
+- “Fall” of believers: «tief fallen»; «schwer fallen» also means “find it hard”. «Gott bewahrt die Seinen, sogar durch ihre Stürze hindurch».
+- After “look to Christ, then look for confirming evidence”, name what is confirmed: signs «dass er in dir am Werk ist», not the gospel itself.
+- Piper’s sentence: ‹Gott wird dann am meisten in uns verherrlicht, wenn wir am meisten in ihm zufrieden sind.›
+- “It Is Well with My Soul” is sung in German as ‹Wenn Friede mit Gott meine Seele durchdringt›; translate the English lines the study explains.
+- Peace with God as status: «unsere Stellung vor Gott», not «wie wir zu Gott stehen».

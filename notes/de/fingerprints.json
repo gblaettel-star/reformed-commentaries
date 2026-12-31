@@ -2772,6 +2772,64 @@
    ]
   }
  },
+ "assurance": {
+  "0": {
+   "fields": {
+    "essay": "b0f959d5d6de",
+    "ref": "954624537485",
+    "title": "68d1ec6f410a"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "370fc01676a9",
+    "ref": "22d60c4223e8",
+    "title": "e50c9c6ba004"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "1dbd6b2a2dfa",
+    "ref": "16daf8549c22",
+    "title": "d8a86c8135fe"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "f26b5d7c795b",
+    "ref": "4bf5d4f68274",
+    "title": "c415336d1a5e"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "cac4612f21b8",
+    "ref": "2e00a11533b5",
+    "title": "4f1e3aed9d8d"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "33c9ccd2eb81",
+    "ref": "b7a048ef7fb4",
+    "title": "a5dfe4ce9273"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "5f5454c44e45",
+    "ref": "03b33afdbece",
+    "title": "b3630ce43afe"
+   },
+   "vbv": []
+  }
+ },
  "biblical-wisdom": {
   "0": {
    "fields": {
