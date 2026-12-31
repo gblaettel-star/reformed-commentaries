@@ -71,3 +71,43 @@
 - Vorschlag EN: God does not promise that his children will understand every delay, but he promises to work all things together for their ultimate good (Romans 8:28–29).
 - Vorschlag DE: Gott verspricht seinen Kindern nicht, dass sie jede Verzögerung verstehen werden. Er verspricht aber, alles zu ihrem letztlichen Guten zusammenwirken zu lassen (Römer 8,28–29).
 - Gewicht: wichtig
+
+### Teil 3, The Lord of the nations
+- Im Englischen steht: Cyrus never knew the Lord, yet he sent the exiles home.
+- Problem: Jesaja 45,4–5 spricht davon, dass Kores den Herrn nicht kannte, nicht davon, dass er ihn nie kennenlernte. Esra 1,2–4 gibt seine öffentliche Anerkennung des Gottes Israels wieder, ohne damit seine Bekehrung zu beweisen.
+- Beleg: Jesaja 45,4–5; Esra 1,1–4.
+- Vorschlag EN: Cyrus did not know the Lord when God called him by name, yet God used him to send the exiles home.
+- Vorschlag DE: Kores kannte den Herrn nicht, als Gott ihn beim Namen rief. Dennoch gebrauchte Gott ihn, um die Verbannten heimkehren zu lassen.
+- Gewicht: wichtig
+
+### Teil 3, Evil in the hand of God
+- Im Englischen steht: The same event had two authors with opposite intentions. The brothers were wicked; God was good. Both meant it.
+- Problem: ‹Two authors› kann im unmittelbaren Zusammenhang der ausdrücklichen Verneinung, Gott sei Urheber der Sünde, missverstanden werden. 1. Mose 50,20 stellt zwei Absichten beim selben Ereignis gegenüber, ohne Gott und die Brüder als gleichartige Urheber darzustellen.
+- Beleg: 1. Mose 45,5–8; 50,20; Bekenntnis von 1689, 5.4.
+- Vorschlag EN: In the same event two intentions were at work: the brothers intended evil, but God intended good. The sin was theirs, not his.
+- Vorschlag DE: In demselben Ereignis kamen zwei Absichten zum Ausdruck: Die Brüder beabsichtigten Böses, Gott aber Gutes. Die Sünde war ihre, nicht seine.
+- Gewicht: wichtig
+
+### Teil 3, The cross
+- Im Englischen steht: The greatest crime in history was also the greatest act of love.
+- Problem: Der Satz ist als Bezug auf dasselbe Geschehen verständlich, kann aber das Verbrechen selbst mit Christi Liebestat gleichsetzen. Die unterschiedliche Handlungsträgerschaft sollte sichtbar bleiben.
+- Beleg: Apostelgeschichte 2,23; Johannes 10,17–18; Galater 2,20.
+- Vorschlag EN: In the greatest crime in history, Christ willingly accomplished the greatest act of love.
+- Vorschlag DE: Mitten im grössten Verbrechen der Geschichte vollbrachte Christus freiwillig die grösste Tat der Liebe.
+- Gewicht: wichtig
+
+### Teil 3, Where our understanding stops
+- Im Englischen steht: We cannot fully explain how God rules evil without doing evil. Paul did not try either.
+- Problem: Paulus gibt in Römer 9 tatsächlich eine theologische Antwort auf Einwände gegen Gottes Handeln, obwohl er dessen Wege nicht erschöpfend erklärt. Römer 11,33 schliesst den Gedankengang über Israel, die Völker und Gottes Erbarmen ab, nicht eine abstrakte Abhandlung über das Böse.
+- Beleg: Römer 9,14–24; 11,25–36.
+- Vorschlag EN: Paul answers real objections to God's righteousness, but he does not claim to explain all God's ways. At the close of his argument about Israel and the Gentiles, he breaks into praise.
+- Vorschlag DE: Paulus beantwortet ernsthafte Einwände gegen Gottes Gerechtigkeit, beansprucht aber nicht, alle seine Wege erklären zu können. Am Ende seiner Ausführungen über Israel und die Völker bricht er in Lobpreis aus.
+- Gewicht: wichtig
+
+### Teil 3, For the wounded and the worried
+- Im Englischen steht: That is not a quick fix. It is a firm floor.
+- Problem: Der Absatz ist einfühlsam, doch bei andauerndem Missbrauch fehlt hier der konkrete Hinweis auf Sicherheit und Hilfe. Die Lehre darf keinesfalls als Aufforderung verstanden werden, in Gefahr zu bleiben. Der Rat in Teil 6 sollte an dieser Stelle kurz vorweggenommen oder verlinkt werden.
+- Beleg: Sprüche 22,3; Römer 13,3–4; die seelsorgerliche Zielsetzung der Studie.
+- Vorschlag EN: This does not mean she should remain in danger: she should seek safety and appropriate help, including the civil authorities where needed. It is not a quick fix, but a firm ground for hope.
+- Vorschlag DE: Das bedeutet nicht, dass sie in Gefahr bleiben soll. Sie soll sich in Sicherheit bringen und geeignete Hilfe suchen, nötigenfalls auch bei den zuständigen Behörden. Das löst nicht sofort alles, gibt ihr aber festen Grund zur Hoffnung.
+- Gewicht: wichtig
