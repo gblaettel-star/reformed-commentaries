@@ -55,3 +55,43 @@
 - Vorschlag EN: She returned again and again to the psalmist's appeal to God to lead her to the rock higher than she was.
 - Vorschlag DE: Immer wieder hielt sie sich an die Worte des Psalmisten, dass Gott sie auf den Felsen leiten würde, der ihr zu hoch war.
 - Gewicht: kleiner Hinweis
+
+### Teil 2, The Father
+- Im Englischen steht: Abba is the warm, everyday Aramaic word a child used of his father.
+- Problem: Abba ist die aramäische Vateranrede, die nicht nur kleinen Kindern vorbehalten war. Vertrautheit ist angemessen; eine Verengung auf kindliche Sprache wäre irreführend.
+- Beleg: Markus 14,36; Römer 8,15; Galater 4,6.
+- Vorschlag EN: Abba is the familiar Aramaic address for a father, used by children and adults; it expresses intimacy without losing reverence.
+- Vorschlag DE: Abba ist die vertraute aramäische Vateranrede, die Kinder wie Erwachsene gebrauchten. Sie drückt Nähe aus, ohne Ehrfurcht zu verlieren.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, The comfort of a mother
+- Im Englischen steht: And Jesus, weeping over Jerusalem, said…
+- Problem: Matthäus 23,37 überliefert die Klage ohne Erwähnung von Tränen. Lukas 19,41 schildert Jesu Weinen über Jerusalem bei einem anderen Anlass.
+- Beleg: Matthäus 23,37–39; Lukas 19,41–44.
+- Vorschlag EN: And Jesus, lamenting over Jerusalem, said…
+- Vorschlag DE: Und Jesus klagte über Jerusalem …
+- Gewicht: kleiner Hinweis
+
+### Teil 2, The potter
+- Im Englischen steht: Clay does not argue with the potter (Romans 9:20–21). God is sovereign over us, and he has the right to shape our lives as he sees best.
+- Problem: Römer 9 behandelt Gottes Freiheit in Erbarmen und Gericht, Jeremia 18 die Verantwortung von Völkern angesichts angekündigten Gerichts oder Segens. Die Bilder ergänzen einander, sollten aber nicht unterschiedslos auf persönliche Lebensgestaltung reduziert werden.
+- Beleg: Jeremia 18,5–10; Römer 9,14–24.
+- Vorschlag EN: In Romans the potter illustrates God's sovereign right to show mercy and judgment; in Jeremiah it illustrates his dealings with nations and their response to his warnings.
+- Vorschlag DE: Im Römerbrief veranschaulicht der Töpfer Gottes souveränes Recht zu Erbarmen und Gericht; bei Jeremia sein Handeln an Völkern und deren Antwort auf seine Warnungen.
+- Gewicht: wichtig
+
+### Teil 2, The vinedresser
+- Im Englischen steht: A vinedresser cuts. To the branch it must feel like loss. But a good gardener never prunes carelessly, and never to kill.
+- Problem: Reben haben keine Gefühle; entscheidend ist die Unterscheidung zwischen dem Wegnehmen fruchtloser und dem Reinigen fruchttragender Reben. Johannes 15,6 enthält eine ernste Warnung; Hebräer 12 betrifft dagegen die väterliche Erziehung seiner Kinder. Die gelegentlich vertretene Lesart ‹emporheben› für das griechische airei ist hier angesichts Vers 6 weniger naheliegend als ‹wegnehmen›; die bereitgestellte Übersetzung ist eindeutig.
+- Beleg: Johannes 15,1–8; Hebräer 12,5–11.
+- Vorschlag EN: The vinedresser removes fruitless branches and prunes fruitful ones. The second action pictures God's purposeful care; the first is a solemn warning not to be confused with fatherly discipline.
+- Vorschlag DE: Der Weingärtner nimmt fruchtlose Reben weg und reinigt fruchttragende. Das zweite zeigt Gottes zielgerichtete Fürsorge; das erste ist eine ernste Warnung, die nicht mit väterlicher Erziehung verwechselt werden darf.
+- Gewicht: wichtig
+
+### Teil 2, The host
+- Im Englischen steht: In the ancient world a host who welcomed a guest to his table was bound to protect him.
+- Problem: Gastschutz war eine bedeutende Sitte, doch eine universale verbindliche Regel allein aufgrund der Tischgemeinschaft ist zu absolut. Psalm 23,5 schildert ausdrücklich Tisch, Feinde, Salbung und überfliessenden Becher, nicht einen rechtlichen Gastschutzvertrag. Das Bild vom Gastgeber ist plausibel, auch wenn manche Ausleger den Hirtenrahmen weitergeführt sehen.
+- Beleg: Psalm 23,1–6; 1. Mose 19,1–8 (Erzählung, nicht moralisches Vorbild); Richter 19,20–24.
+- Vorschlag EN: Ancient hospitality often involved an expectation of protection. In Psalm 23 the Lord openly honors and provides for the psalmist even in the presence of enemies.
+- Vorschlag DE: Zur antiken Gastfreundschaft gehörte häufig die Erwartung von Schutz. In Psalm 23 ehrt und versorgt der Herr den Psalmisten offen, selbst angesichts seiner Feinde.
+- Gewicht: wichtig
