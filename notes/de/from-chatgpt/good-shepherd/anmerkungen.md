@@ -171,3 +171,45 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): He truly entered our suffering: led like a lamb to slaughter, silent, slain, and thirsty on the cross. The Lamb who shepherds the redeemed knows our weakness from his own human experience, and his care is tender.
 - Vorschlag (DE): Er hat unser Leiden wirklich auf sich genommen: wie ein Lamm zur Schlachtung geführt, schweigend, getötet und am Kreuz voller Durst. Das Lamm, das die Erlösten weidet, kennt unsere Schwachheit aus seiner eigenen menschlichen Erfahrung und sorgt mit zärtlichem Erbarmen für uns.
 - Gewicht: wichtig
+
+## Teil 6
+
+### Teil 6, Nachfolgen
+- Im Englischen steht: Christ does not drive us from behind with threats.
+- Problem: Das Bild des vorangehenden Hirten trifft die liebevolle, persönliche Führung Jesu. Doch Christus warnt seine Nachfolger auch ernsthaft vor Verführung, Abfall und Gericht; durch diese Warnungen bewahrt er sie. Der Kontrast sollte manipulative Drohungen ausschliessen, nicht auch die biblischen Warnungen.
+- Beleg: Johannes 10,4.27; Matthäus 10,28; Johannes 15,6; Hebräer 3,12–14.
+- Vorschlag (EN): Christ does not manipulate or intimidate his sheep; even his serious warnings are part of his loving care. He goes ahead of us.
+- Vorschlag (DE): Christus manipuliert oder schüchtert seine Schafe nicht ein; selbst seine ernsten Warnungen gehören zu seiner liebevollen Fürsorge. Er geht uns voraus.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Hirten unter dem Oberhirten
+- Im Englischen steht: Paul tells the elders at Ephesus to watch “all the flock” because the church was bought with God’s own blood (Acts 20:28).
+- Problem: Die ESV lässt diese Übersetzung zu. Der Ausdruck τοῦ ἰδίου kann aber auch substantivisch verstanden werden: das Blut seines Eigenen, seines eigenen Sohnes (so die NET und ähnlich die bereitgestellte Elberfelder 1905). Bei Gottes eigenem Blut muss ausserdem stets deutlich bleiben, dass der göttliche Sohn seinem Menschsein nach Blut vergossen hat, nicht die göttliche Natur oder der Vater. Der Kern des Verses ist der unermessliche Wert der Herde.
+- Beleg: Apostelgeschichte 20,28; 1. Petrus 1,18–19; NET Bible, Anmerkungen zu Apostelgeschichte 20,28: https://classic.net.bible.org/verse.php?book=Act&chapter=20&lang=de&verse=28; Bekenntnis von 1689, Kapitel 8.7.
+- Vorschlag (EN): Paul tells the elders from Ephesus to watch over the whole flock, for God acquired the church through the blood of Christ (Acts 20:28).
+- Vorschlag (DE): Paulus trägt den Ältesten von Ephesus auf, auf die ganze Herde achtzugeben, denn Gott hat sich die Gemeinde durch das Blut Christi erworben (Apostelgeschichte 20,28).
+- Gewicht: wichtig
+
+### Teil 6, Fürchte dich nicht, du kleine Herde
+- Im Englischen steht: A good biblical counsellor will ask you to have a medical check-up, so that any bodily cause is found and treated, and will then help you work through the anxiety itself from God’s Word, which is sufficient for what you face.
+- Problem: Die ausdrückliche Entlastung von Schuldgefühlen und die Offenheit gegenüber ärztlicher Behandlung sind wertvoll. Der Satz könnte aber so verstanden werden, als sei bei Angststörungen nach Ausschluss körperlicher Ursachen nur noch biblische Seelsorge erforderlich. Auch ohne erkennbare körperliche Ursache kann eine Angststörung fachärztliche Abklärung und Psychotherapie erfordern; nicht jeder biblische Seelsorger ist dafür klinisch qualifiziert. Die Hinlänglichkeit der Schrift als Norm für Glauben und Leben steht nicht im Widerspruch zum Gebrauch medizinischer und psychotherapeutischer Hilfe. Ärztliche beziehungsweise psychotherapeutische Hilfe und Seelsorge können parallel erfolgen; es sollte kein zwingendes Nacheinander suggeriert werden.
+- Beleg: 1. Petrus 5,7; Galater 6,2; Bekenntnis von 1689, Kapitel 1.6; National Institute of Mental Health (NIMH), Anxiety Disorders, https://www.nimh.nih.gov/health/topics/anxiety-disorders und https://www.nimh.nih.gov/health/topics/psychotherapies.
+- Vorschlag (EN): If anxiety overwhelms you or persists, seek help from a qualified health or mental health professional as well as pastoral care. A biblical counsellor can help you bring your fears before God in the light of his Word, alongside appropriate medical or psychological treatment. Receiving such care is no failure of faith.
+- Vorschlag (DE): Wenn die Angst dich überwältigt oder nicht nachlässt, suche neben der seelsorgerlichen Begleitung auch die Hilfe eines Arztes oder einer qualifizierten psychotherapeutischen Fachperson. Ein biblischer Seelsorger kann dir helfen, deine Ängste im Licht von Gottes Wort vor ihn zu bringen, begleitend zu einer angemessenen medizinischen oder psychotherapeutischen Behandlung. Solche Hilfe anzunehmen ist kein Mangel an Glauben.
+- Gewicht: wichtig
+
+### Teil 6, Das letzte Tal
+- Im Englischen steht: One valley every sheep must walk through is death.
+- Problem: Für gewöhnlich ist das richtig; 1. Korinther 15,51–52 und 1. Thessalonicher 4,17 sprechen jedoch von den Gläubigen, die bei Christi Wiederkunft noch leben werden. Dieser kleine Vorbehalt lässt sich ohne Verlust der seelsorgerlichen Kraft einfügen.
+- Beleg: 1. Korinther 15,51–52; 1. Thessalonicher 4,16–17.
+- Vorschlag (EN): Unless Christ returns first, every one of us will walk through the valley of death.
+- Vorschlag (DE): Wenn Christus nicht vorher wiederkommt, wird jeder von uns durch das Tal des Todes gehen.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Das letzte Tal
+- Im Englischen steht: We still weep when someone we love walks into that valley ahead of us, and the Shepherd weeps with us (John 11:35).
+- Problem: Jesus weinte tatsächlich am Grab des Lazarus. Daraus folgt sein wirkliches Mitgefühl mit Trauernden, nicht aber ohne Weiteres, dass der verherrlichte Christus jetzt bei jedem Todesfall buchstäblich weint. Die Formulierung darf bildhaft bleiben, doch eine klare Anknüpfung an sein damaliges Weinen und sein bleibendes Mitgefühl macht sie theologisch genauer.
+- Beleg: Johannes 11,33–36; Hebräer 4,15–16; Offenbarung 7,17.
+- Vorschlag (EN): We still weep when someone we love walks into that valley ahead of us. The Shepherd who wept at Lazarus’s tomb knows our grief and has compassion on us (John 11:35; Hebrews 4:15).
+- Vorschlag (DE): Wir weinen immer noch, wenn ein Mensch, den wir lieben, vor uns in dieses Tal geht. Der Hirte, der am Grab des Lazarus weinte, kennt unsere Trauer und hat Mitgefühl mit uns (Johannes 11,35; Hebräer 4,15).
+- Gewicht: wichtig
