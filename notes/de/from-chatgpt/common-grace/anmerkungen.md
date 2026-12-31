@@ -92,3 +92,51 @@
 - Vorschlag EN: God judges them by handing them over to the sinful desires they have embraced.
 - Vorschlag DE: Gott richtet sie, indem er sie den sündigen Begierden dahingibt, denen sie sich zugewandt haben.
 - Gewicht: kleiner Hinweis
+
+## Teil 3
+
+### Teil 3, From Cain's line: Kultur vor Kains Nachkommen
+- Im Englischen steht: Farming, music and metalwork, the beginnings of culture, came through a family that had turned from God. Their rebellion was not good.
+- Problem: Ackerbau und Viehzucht existierten bereits bei Kain und Abel; Jabal wird Vater der Zeltbewohner und Herdenbesitzer genannt, nicht Erfinder der Landwirtschaft. Der Text erzählt Kains und Lamechs Schuld, aber nicht die persönliche Glaubenshaltung sämtlicher Nachkommen. Die Aussage über kulturelle Gaben bleibt stark, ohne dies vorauszusetzen.
+- Beleg: 1. Mose 4,2–5.16–24.
+- Vorschlag EN: Nomadic herding, music and metalworking are associated in the biblical account with Cain's descendants, even as the narrative also records violence in his line. The text does not identify the personal faith of every descendant.
+- Vorschlag DE: Nomadische Viehzucht, Musik und Metallverarbeitung verbindet der biblische Bericht mit Kains Nachkommen, obwohl er in dieser Linie auch von Gewalt erzählt. Über den persönlichen Glauben jedes Nachkommen sagt er nichts.
+- Gewicht: wichtig
+
+### Teil 3, Skill is God's gift: Bezaleel und Hiram
+- Im Englischen steht: Bezalel was a believer, and his gift was special. ... His mother was an Israelite widow, but his father was “a man of Tyre, a worker in bronze,” and the craft came to him through that pagan city.
+- Problem: Bezaleels besondere Berufung und Geistesbefähigung sind ausdrücklich; über die persönliche Bekehrung wird nichts erzählt. Hirams israelitische Mutter und tyrischer Vater sind belegt; die genaue Herkunft seiner handwerklichen Ausbildung und die religiöse Überzeugung Hirams sind nicht belegt. 2. Chronika 2,13–14 nennt seine Mutter aus den Töchtern Dans (möglicherweise Abstammung versus Wohnzugehörigkeit).
+- Beleg: 2. Mose 31,1–6; 1. Könige 5,6; 7,13–14; 2. Chronika 2,13–14.
+- Vorschlag EN: Bezalel was specially commissioned and equipped by God's Spirit. Solomon also employed foreign craftsmen, including Hiram, whose father was from Tyre and whose mother was an Israelite widow. The narrative does not tell us Hiram's personal religious allegiance or exactly how he learned his craft.
+- Vorschlag DE: Bezaleel erhielt einen besonderen Auftrag und wurde durch Gottes Geist dafür ausgerüstet. Salomo beschäftigte auch ausländische Handwerker, darunter Hiram, dessen Vater aus Tyrus stammte und dessen Mutter eine israelitische Witwe war. Der Bericht sagt uns nicht, welchen persönlichen Glauben Hiram hatte oder wie er sein Handwerk genau erlernte.
+- Gewicht: wichtig
+
+### Teil 3, Rulers God uses: Kores
+- Im Englischen steht: He did not worship Israel’s God, but God gave him power and used it for good.
+- Problem: Jesaja 45 nennt Kores einen, der Gott nicht kannte; Esra 1 berichtet aber sein öffentliches Anerkennen des Herrn als Gott des Himmels und die Beauftragung zum Tempelbau. Ob dies persönlichen Glauben ausdrückte, ist nicht sicher. Ausserbiblisch zeigt der Kyros-Zylinder seine Akkommodation an babylonische Religion. Die sichere Aussage ist, dass er als fremder Herrscher für Gottes Zwecke eingesetzt wurde.
+- Beleg: Jesaja 45,1–5; Esra 1,1–4; British Museum, Cyrus Cylinder, https://www.britishmuseum.org/collection/object/W_1880-0617-1941.
+- Vorschlag EN: God commissioned Cyrus, a foreign ruler who did not know him when he called him, to accomplish his purposes. Ezra records Cyrus's public acknowledgement of the Lord, without settling the question of his personal faith.
+- Vorschlag DE: Gott berief Kores, einen fremden Herrscher, der ihn bei seiner Berufung nicht kannte, zur Erfüllung seiner Absichten. Esra berichtet, wie Kores den Herrn öffentlich anerkannte, ohne die Frage nach seinem persönlichen Glauben zu entscheiden.
+- Gewicht: wichtig
+
+### Teil 3, Truth wherever it is found: Dichter und Kirchenväter
+- Im Englischen steht: a line from the Greek poet Aratus. ... traditionally thought to be Epimenides ... Augustine taught ... John Calvin made the same point strongly.
+- Problem: Die Aratus-Zuschreibung ist plausibel (Phainomena 5; vgl. Kleanthes' Zeushymnus 4). Die Epimenides-Zuschreibung ist traditionell, nicht unabhängig durch ein erhaltenes vollständiges Originalwerk gesichert; die vorsichtige Formulierung ist richtig. Augustinus und Calvin sind zutreffend sinngemäss wiedergegeben.
+- Beleg: Aratus, Phainomena 5; Titus 1,12–13; Augustinus, De doctrina christiana II,18,28; Calvin, Unterricht in der christlichen Religion (Institutio), II,2,15–16, https://www.ccel.org/ccel/calvin/institutes/formats/institutes.pdf.
+- Vorschlag EN / DE: Original und sinngemässe Übersetzung weitgehend beibehalten; bei Aratus kann ‹a line also found in Aratus› / ‹eine Zeile, die sich auch bei Aratus findet› die literarische Zuschreibung präzisieren.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Gifts, not the Giver: Johannes 1,9
+- Im Englischen steht: The Word through whom all things were made, “the true light, which gives light to everyone” (John 1:9), came into the world to give not only skill and beauty, but himself.
+- Problem: Johannes 1,9 handelt primär vom Offenbarungslicht des Logos, das in die Welt kommt; der Zusammenhang betont Ablehnung und Aufnahme, nicht kulturelle Fähigkeiten. Eine Verbindung über den Schöpfungsmittler ist möglich, aber der Vers allein beweist keine allgemeine intellektuelle Erleuchtung oder Verteilung von Fähigkeiten.
+- Beleg: Johannes 1,3–13; 3,19–21; Jakobus 1,17; Kolosser 1,16–17.
+- Vorschlag EN: All good gifts come from the Creator. The Word through whom all things were made is also the true light who came into the world (John 1:9), revealing God and giving himself for sinners.
+- Vorschlag DE: Alle guten Gaben kommen vom Schöpfer. Das Wort, durch das alles entstanden ist, ist auch das wahrhaftige Licht, das in die Welt kam (Johannes 1,9). Er offenbart Gott und gibt sich selbst für Sünder hin.
+- Gewicht: wichtig
+
+### Teil 3, Studientitel
+- Im Englischen steht: Leadership.
+- Problem: Kein sachliches Problem. ‹Leiten nach Gottes Herzen› klingt warm, deutet aber eine spezifische Wendung an. Ein klarer Titel könnte das Thema unmittelbar benennen.
+- Vorschlag EN: Original beibehalten.
+- Vorschlag DE: ‹Leiten nach Gottes Willen› oder ‹Leiten und dienen›, falls Dienerschaft zentral ist; ‹Leiten nach Gottes Herzen› bleibt ebenfalls brauchbar.
+- Gewicht: Geschmackssache
