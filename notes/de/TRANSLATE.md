@@ -227,3 +227,10 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - Not «damit, dass … , sondern damit, dass …»: say it in two plain sentences.
 - Confession of sin is «Sündenbekenntnis»; «Bekenntnis» alone sounds like a creed. "Conviction" is being «von der Sünde überführt», not «Schuld».
 - Keep a strong word strong: a crisis is «eine Krise», the heart of a thing its «Herzstück».
+
+### From «Geistliche Übungen» (31 Dec 2026)
+- **Check every idiom for what Germans really mean by it.** «Der Gnade in den Weg treten» means to obstruct grace, the opposite of "placing ourselves in the path of grace".
+- "Peace with God" is our standing and doesn't grow; a soul growing in peace «kommt immer mehr bei Gott zur Ruhe».
+- Keep related terms apart: solitude is «Alleinsein», silence «Schweigen», stillness «Stille»; dependence is «Abhängigkeit», not just «Vertrauen»; accountability is «einander Rechenschaft geben»; "a body of believers" is a «Gemeinde», not just some Christians; submission is «Unterordnung», not «Hingabe».
+- "Evangelical" is «evangelikal», never «evangelisch».
+- The host of the Supper is «der Gastgeber»; "in the elements" is «in Brot und Wein»; the regulative principle keeps its name.

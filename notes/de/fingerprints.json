@@ -8416,6 +8416,64 @@
    ]
   }
  },
+ "spiritual-disciplines": {
+  "0": {
+   "fields": {
+    "essay": "4413365cbba1",
+    "ref": "954624537485",
+    "title": "7ea695288162"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "1334b57d51dc",
+    "ref": "22d60c4223e8",
+    "title": "2b4ea173d3bd"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "371dae69ea6f",
+    "ref": "16daf8549c22",
+    "title": "01d173e8e578"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "430242ba41d7",
+    "ref": "4bf5d4f68274",
+    "title": "6174c47502af"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "66148277ab47",
+    "ref": "2e00a11533b5",
+    "title": "d5fe8580d0b5"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "857948a79ad9",
+    "ref": "b7a048ef7fb4",
+    "title": "7343d45303e9"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "17676435cfc6",
+    "ref": "03b33afdbece",
+    "title": "70a45fd3a60e"
+   },
+   "vbv": []
+  }
+ },
  "titus": {
   "0": {
    "fields": {

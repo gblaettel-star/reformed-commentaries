@@ -8,7 +8,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | new-believer * | Neu im Glauben |
 | fighting-sin | Der Kampf gegen Sünde und Versuchung |
 | good-works | Gute Werke |
-| spiritual-disciplines | Geistliche Übungen |
+| spiritual-disciplines * | Geistliche Übungen |
 | perfectionism | Perfektionismus und Selbstverurteilung |
 | grace-of-god | Die Gnade Gottes |
 | person-work-of-christ | Wer Christus ist und was er getan hat |
