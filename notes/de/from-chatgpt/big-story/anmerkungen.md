@@ -96,3 +96,31 @@
 - Vorschlag EN: Remember that Jesus instituted the Supper in the setting of Passover, as the Synoptic Gospels explicitly describe it.
 - Vorschlag DE: Denk daran, dass Jesus das Abendmahl im Rahmen des Passahs einsetzte, wie die drei ersten Evangelien ausdrücklich berichten.
 - Gewicht: kleiner Hinweis
+
+### Teil 4, David and the promise of a forever king: 2. Samuel 7
+- Im Englischen steht: He promised that one of David’s offspring would reign for ever.
+- Problem: Der unmittelbare Bezug ist Salomo und Davids Dynastie; die Züchtigungsbestimmung in Vers 14 betrifft einen fehlbaren Nachkommen, nicht den sündlosen Christus. Die ewige Verheissung findet in Christus ihre endgültige Erfüllung (Hebräer 1,5; Lukas 1,32–33). Die Auslassung im Zitat sollte diese doppelte Ebene nicht verdecken.
+- Vorschlag EN: God promised David an enduring dynasty, initially through Solomon, and a throne established for ever. This promise reaches its ultimate fulfilment in Jesus, the sinless Son of David.
+- Vorschlag DE: Gott verhiess David eine bleibende Königslinie, zunächst durch Salomo, und einen Thron, der ewig Bestand haben würde. In Jesus, dem sündlosen Sohn Davids, findet diese Verheissung ihre endgültige Erfüllung.
+- Gewicht: wichtig
+
+### Teil 4, Division, decline and the prophets: Geschichte
+- Im Englischen steht: The northern kingdom fell to Assyria in 722 BC. In 586 BC Babylon destroyed Jerusalem and the temple, and carried the people of Judah into exile.
+- Problem: Die Angaben 722 und 586 v. Chr. sind konventionelle Datierungen; je nach Chronologie auch 722/721 und 587/586. Die Verschleppung Judas geschah in mehreren Wellen (u. a. 597 v. Chr.); nicht alle wurden verschleppt (2. Könige 25,12.22). Die Teilung nach Salomo ist richtig.
+- Vorschlag EN: Samaria fell to Assyria in 722/721 BC. After earlier deportations, Babylon destroyed Jerusalem and the temple in 587/586 BC and carried many Judeans into exile.
+- Vorschlag DE: Samaria fiel 722/721 v. Chr. an Assyrien. Nach früheren Verschleppungen zerstörte Babylon 587/586 v. Chr. Jerusalem und den Tempel und führte viele Judäer ins Exil.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Hope in the dark: Herrlichkeit nach dem Exil
+- Im Englischen steht: But the glory did not return as before.
+- Problem: Es wird keine mit 1. Könige 8 oder 2. Chronika 7 vergleichbare sichtbare Herrlichkeitserscheinung bei der Einweihung des zweiten Tempels berichtet. Aber Gott verheisst seine Gegenwart und eine grössere künftige Herrlichkeit (Haggai 2,4–9; Sacharja 2,10–11). Die jetzige vorsichtige Formulierung as before ist sinnvoll, sollte nicht so verstanden werden, als sei Gott abwesend gewesen.
+- Vorschlag EN: God was with the returned exiles, but Scripture does not describe the glory filling the rebuilt temple as it had Solomon's. Haggai promised greater glory still to come, while no Davidic king sat on the throne.
+- Vorschlag DE: Gott war bei den Heimgekehrten, doch die Schrift berichtet nicht, dass seine Herrlichkeit den wieder aufgebauten Tempel wie einst Salomos Tempel erfüllte. Haggai verhiess eine noch grössere Herrlichkeit, und kein König aus Davids Linie sass auf dem Thron.
+- Gewicht: wichtig
+
+### Teil 4, What this chapter teaches: Ämter und Weisheitsbücher
+- Im Englischen steht: Israel’s three great offices, prophet, priest and king, all failed in different ways.
+- Problem: Es gab treue Propheten und Priester, auch treue Könige; nicht die von Gott gegebenen Ämter scheiterten, sondern ihre sündigen Träger konnten die endgültige Rettung nicht bewirken. Ein kurzer Hinweis auf Psalmen und Weisheitsbücher würde den Bogen bereichern: Sie geben Sprache für Gottes Lob, Klage, das Leben unter seiner Herrschaft und Hoffnung auf den gerechten König. Hesekiel 37 meint zunächst die Wiederherstellung Israels aus dem Exil, nicht direkt die individuelle Wiedergeburt; die Anwendung sollte von diesem Bild ausgehen.
+- Vorschlag EN: Even faithful prophets, priests and kings could not bring God's people the final salvation they needed. The Psalms gave voice to their praise, lament and hope; the wisdom books taught life under God's rule. All pointed beyond themselves to the perfect mediator and king.
+- Vorschlag DE: Selbst treue Propheten, Priester und Könige konnten Gottes Volk nicht die endgültige Rettung bringen, die es brauchte. Die Psalmen gaben seinem Lob, seiner Klage und Hoffnung eine Stimme; die Weisheitsbücher lehrten ein Leben unter Gottes Herrschaft. Alles wies über sich hinaus auf den vollkommenen Mittler und König.
+- Gewicht: wichtig
