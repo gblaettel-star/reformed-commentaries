@@ -19,3 +19,40 @@
 - Vorschlag EN: The greater we see the angels' created glory to be, the more we marvel that the eternal Son, immeasurably above them, humbled himself and became man.
 - Vorschlag DE: Je besser wir die geschaffene Herrlichkeit der Engel erkennen, desto mehr staunen wir darüber, dass der ewige Sohn, der unermesslich über ihnen steht, sich erniedrigte und Mensch wurde.
 - Gewicht: kleiner Hinweis
+
+### Teil 1, Einleitung / How little we are told: Quellen
+- Im Englischen steht: Augustine observed that “angel” is the name of their work, not of their nature ... John Calvin warned that such writings were full of clever talk Scripture does not support ...
+- Problem: Beide Wiedergaben sind sachlich richtig und wurden wie gewünscht sinngemäss übersetzt. Augustinus unterscheidet Amt und Natur; Calvin warnt vor Spekulationen in der Himmlischen Hierarchie des Pseudo-Dionysius. ‹Bote› trifft mal’ak und angelos; beide Wörter werden auch für menschliche Boten gebraucht.
+- Beleg: Augustinus, Enarrationes in Psalmos 103,1,15 (PL 37,1348; auch zitiert in Katechismus der Katholischen Kirche §329). Calvin, Institutio I,14,4, https://ccel.org/ccel/calvin/institutes/institutes.iii.xv.html .
+- Vorschlag EN: Augustine observed that “angel” names the office rather than the nature of these spirits (Enarrations on Psalm 103, 1.15).
+- Vorschlag DE: Augustinus bemerkte, dass ‹Engel› das Amt und nicht das Wesen dieser Geister bezeichnet (Auslegung von Psalm 103, 1,15).
+- Gewicht: kleiner Hinweis
+
+### Teil 1, Made, not gods: Lob der Engel und Schöpfungszeit
+- Im Englischen steht: The angels who sang over the fields of Bethlehem ... The first thing the angels did on record was to sing.
+- Problem: Lukas 2,13–14 sagt, sie lobten Gott und sprachen; das Singen ist möglich, wird aber nicht ausdrücklich genannt. Hiob 38,7 schildert in parallelen Bildern jubelnde Morgensterne und jauchzende Gottessöhne. Es ist plausibel, hier himmlische Wesen zu verstehen, aber der Vers nennt sie nicht Engel, und er berichtet nicht notwendig ihre erste Handlung. Die zeitliche Einordnung innerhalb der sechs Tage ist als Folgerung bereits vorsichtig formuliert.
+- Vorschlag EN: The angels who praised God over Bethlehem were made through the very Son who lay in the manger. Job pictures the heavenly beings rejoicing at the laying of the earth's foundations, one of the earliest scenes of their worship described in Scripture.
+- Vorschlag DE: Die Engel, die über Bethlehem Gott lobten, waren durch eben den Sohn geschaffen worden, der in der Krippe lag. Hiob schildert den Jubel der himmlischen Wesen bei der Grundlegung der Erde, eine der frühesten Szenen ihrer Anbetung, von denen die Schrift berichtet.
+- Gewicht: wichtig
+
+### Teil 1, Spirits, mighty and holy: Erwählung und Daniel
+- Im Englischen steht: The Westminster Confession ... the angels who stood will never fall. ... one angel tells Daniel he was held up for three weeks on his errand.
+- Problem: Westminster 3.3–4 lehrt ausdrücklich die Erwählung von Menschen und Engeln zum ewigen Leben und die Unveränderlichkeit dieser Bestimmung; 1. Timotheus 5,21 wird als Beleg angeführt. Die Schlussfolgerung über die treu gebliebenen Engel ist eine theologische Folgerung, nicht ein direkter Wortlaut. Daniel 10,13 nennt den Sprecher nicht ausdrücklich ‹Engel›. Ob er mit der herrlichen Gestalt aus 10,5–6 identisch ist, bleibt unter Auslegern umstritten; wer jene Gestalt als Christus deutet, muss die Möglichkeit eines anderen Sprechers begründen und darf sie nicht einfach voraussetzen.
+- Beleg: Westminster-Bekenntnis III,3–4; Daniel 10,5–21.
+- Vorschlag EN: The Westminster Confession understands the elect angels as chosen for everlasting life. Daniel also describes a heavenly messenger who was opposed for twenty-one days; interpreters differ on whether he is the glorious figure first seen in the vision.
+- Vorschlag DE: Das Westminster-Bekenntnis versteht die auserwählten Engel als solche, die zum ewigen Leben erwählt wurden. Daniel berichtet auch von einem himmlischen Boten, dem einundzwanzig Tage Widerstand geleistet wurde. Die Ausleger sind sich nicht einig, ob er dieselbe herrliche Gestalt ist, die Daniel zu Beginn der Vision sah.
+- Gewicht: wichtig
+
+### Teil 1, Cherubim, seraphim, Michael and Gabriel: Namen und Judas 9
+- Im Englischen steht: Only two of the holy angels are named in the Bible. Michael is “the archangel” (Jude 9).
+- Problem: Judas 9 fehlt in bibelstellen.md. Ich habe den Begriff Erzengel daher als indirekte Wiedergabe belassen und die Stellenangabe erhalten, kein Zitat aus dem Gedächtnis ergänzt. Zwei namentlich genannte heilige Engel trifft für den protestantischen Kanon zu; die katholische und orthodoxe Kanontradition umfasst Tobit. Die Bedeutung ‹Brennende› ist sprachlich plausibel.
+- Vorschlag EN: In the books received as Scripture by this commentary, two holy angels are named: Michael ... and Gabriel.
+- Vorschlag DE: In den Büchern, die dieser Kommentar als Heilige Schrift anerkennt, werden zwei heilige Engel mit Namen genannt: Michael ... und Gabriel.
+- Gewicht: kleiner Hinweis
+
+### Teil 1, An example: Trost nach einem Todesfall
+- Im Englischen steht: “Still Gran,” said the leader. “And one day you will see her face again.”
+- Problem: Die seelsorgerliche Aussage setzt voraus, dass die Grossmutter und das Mädchen Christus angehören. Der Text erzählt dies nicht ausdrücklich. Die Hoffnung der Wiedervereinigung wird in 1. Thessalonicher 4,13–18 für die in Christus Entschlafenen begründet, nicht unterschiedslos für alle Verstorbenen. Dies lässt sich ohne Verlust der Wärme ergänzen.
+- Vorschlag EN: “Still Gran,” said the leader. “She trusted Christ, and everyone who belongs to him will be together with him one day.”
+- Vorschlag DE: ‹Immer noch deine Grossmutter›, sagte der Leiter. ‹Sie hat Christus vertraut. Und alle, die ihm gehören, werden eines Tages zusammen bei ihm sein.›
+- Gewicht: wichtig
