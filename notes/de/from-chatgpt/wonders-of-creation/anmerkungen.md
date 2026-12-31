@@ -32,3 +32,45 @@
 - Vorschlag EN: Original beibehalten.
 - Vorschlag DE: 1. Gottes Herrlichkeit in seiner Schöpfung entdecken (Favorit); 2. Wie die Schöpfung Gottes Herrlichkeit zeigt; 3. In der Welt des Schöpfers seine Herrlichkeit erkennen.
 - Gewicht: Geschmackssache
+
+## Teil 1
+
+### Teil 1, The sun: Entfernung, Energie und bewohnbare Zone
+- Im Englischen steht: Nearer the sun, the oceans would boil away; further out, they would freeze solid.
+- Problem: Die Zahlen (150 Mio. km, etwa 8 Minuten, Durchmesser rund 109 Erddurchmesser, Volumen rund 1,3 Mio. Erdvolumina; 147–152 Mio. km) stimmen als Näherungen. Die Aussage über die Ozeane braucht eine Bedingung: ausreichend weit näher oder weiter entfernt und unter sonst vergleichbaren atmosphärischen Bedingungen. Eis bzw. ein Treibhauszustand hängen nicht vom Abstand allein ab. Die Sonnenleistung von rund 3,8 × 10^26 W pro Sekunde als Energie (Joule) liegt Grössenordnungen über der jährlichen Menschheitsenergie; die Aussage über den gesamten historischen Verbrauch ist eine plausible Grössenordnung, aber keine direkt gemessene Zahl.
+- Beleg: NASA Sun Facts, https://science.nasa.gov/sun/facts/; NASA Perihelion, https://science.nasa.gov/image-article/apod-2025-january-4-welcome-to-perihelion/; NASA Habitable Zone, https://science.nasa.gov/exoplanets/habitable-zone/.
+- Vorschlag EN: Far enough inward or outward, under comparable atmospheric conditions, liquid surface oceans could no longer persist. Earth's distance and atmosphere together make liquid surface water possible.
+- Vorschlag DE: Wäre die Erde ausreichend weit näher an der Sonne oder weiter von ihr entfernt, könnten bei vergleichbaren atmosphärischen Bedingungen keine flüssigen Ozeane an der Oberfläche bestehen bleiben. Abstand und Atmosphäre wirken zusammen.
+- Gewicht: wichtig
+
+### Teil 1, Stop and marvel: Licht und Sauerstoff
+- Im Englischen steht: Every plant that feeds you, every breath of oxygen, every drop of rain, depends on light that left the sun eight minutes ago.
+- Problem: Nahrungsenergie, Wasserkreislauf und atmosphärischer Sauerstoff hängen letztlich in grossem Mass von Sonnenlicht ab; aber das Sauerstoffmolekül des aktuellen Atemzugs wurde nicht notwendig durch gerade eben eingetroffenes Licht produziert. Der Sauerstoffvorrat ist über lange Zeit akkumuliert; Regen und Wachstum haben zeitlich verzögerte Ursachen. 1. Mose 1,16 beschreibt Gestirne als Lichter, enthält aber kein ausdrückliches Verbot ihrer Anbetung.
+- Beleg: NASA Sun Facts; 5. Mose 4,19; 17,3.
+- Vorschlag EN: The sunlight reaching Earth after about eight minutes sustains photosynthesis and drives the water cycle. The oxygen we breathe is the accumulated gift of that process. Scripture forbids worshipping the sun (Deuteronomy 4:19); Genesis 1:16 describes it as a created light.
+- Vorschlag DE: Das Sonnenlicht, das die Erde nach etwa acht Minuten erreicht, ermöglicht die Fotosynthese und treibt den Wasserkreislauf an. Der Sauerstoff, den wir atmen, ist eine angesammelte Gabe dieses Vorgangs. Die Schrift verbietet die Anbetung der Sonne (5. Mose 4,19); 1. Mose 1,16 beschreibt sie als geschaffenes Licht.
+- Gewicht: wichtig
+
+### Teil 1, The moon: Gezeiten und Erdachse
+- Im Englischen steht: Its pull raises the tides twice a day ... Without it, our seasons and climate would probably be far less stable.
+- Problem: Der mittlere Abstand und das ungefähre Grössen-/Entfernungsverhältnis für Finsternisse stimmen (schwankende scheinbare Durchmesser erklären ringförmige Finsternisse). Zweimal täglich trifft auf viele Küsten zu, nicht alle; Gezeiten unterscheiden sich regional und auch die Sonne wirkt mit. Die stabilisierende Wirkung des Mondes auf die heutige Erdachsenneigung ist gut belegt, aber Modelle einer mondlosen Erde ergeben je nach Anfangsbedingungen auch relativ begrenzte Schwankungen. Daher ist keine starke Notwendigkeitsbehauptung gerechtfertigt; das vorhandene probably ist wichtig.
+- Beleg: NASA Moon Facts, https://science.nasa.gov/moon/facts/; Lissauer, Barnes und Chambers, Obliquity variations of a moonless Earth, Icarus 217 (2012), 77–87, https://www.sciencedirect.com/science/article/pii/S0019103511004064; NOAA, https://oceanservice.noaa.gov/facts/tides.html.
+- Vorschlag EN: The Moon's gravity, together with the Sun's, produces tides; many coasts experience two high tides per lunar day. The Moon helps stabilise Earth's present axial tilt. A moonless Earth's long-term tilt would depend on its rotation and other orbital conditions.
+- Vorschlag DE: Die Anziehungskraft des Mondes erzeugt zusammen mit derjenigen der Sonne die Gezeiten. An vielen Küsten gibt es zwei Hochwasser pro Mondtag. Der Mond hilft, die heutige Erdachsenneigung zu stabilisieren. Die langfristige Achsenneigung einer Erde ohne Mond würde von Rotation und weiteren Bahnbedingungen abhängen.
+- Gewicht: wichtig
+
+### Teil 1, The stars: 1. Mose 1,16
+- Im Englischen steht: The Bible tells the creation of the stars in four words: “and the stars”.
+- Problem: Im englischen Zitat selbst stehen drei Wörter; im Hebräischen zwei orthographische Wörter (we'et hakkokhavim, וְאֵת הַכּוֹכָבִים), mit Konjunktion, Objektmarker, Artikel und Substantiv, aber nicht vier selbständige Wörter. Die deutsche Elberfelder hat drei. Das Urteil über die Milchstrasse und Milliarden Galaxien ist als Schätzung korrekt (NASA nennt mindestens 100 Milliarden Sterne und mindestens 100 Milliarden Galaxien im beobachtbaren Universum).
+- Beleg: Masoretischer Text, 1. Mose 1,16, https://gloss.ibc.oarc.science/en/16.html; NASA, What is the Universe?, https://science.nasa.gov/exoplanets/what-is-the-universe/.
+- Vorschlag EN: Genesis tells of the creation of the stars in just a few words: “and the stars”.
+- Vorschlag DE: Die Bibel erzählt von der Erschaffung der Sterne mit wenigen Worten: ‹und die Sterne›.
+- Gewicht: wichtig
+
+### Teil 1, The moon / Stop and marvel: poetische Rede
+- Im Englischen steht: “He made the moon to mark the seasons” ... God asked Job, “Can you bind the chains of the Pleiades or loose the cords of Orion?”
+- Problem: Die Anwendung als Staunen ist angemessen. Psalm 104,19 spricht von bestimmten Zeiten, unter anderem kalendarischen Zeiten (nicht vom Mond als Ursache der vier Jahreszeiten). Hiob 38,31 ist eine poetische Frage über Gottes Herrschaft über die Himmelsordnung; sie lehrt keine moderne Aussage über den Gravitationszustand einzelner Sternhaufen. Beide sind im Winter der Nordhalbkugel gut sichtbar, nicht überall unter denselben Bedingungen.
+- Beleg: Psalm 104,19–23; Hiob 38,31–33.
+- Vorschlag EN: The Moon marks appointed times in God's ordered world. In a clear northern winter sky, look for the Pleiades and Orion and remember God's rule over the heavens.
+- Vorschlag DE: Der Mond kennzeichnet bestimmte Zeiten in Gottes geordneter Welt. Suche in einer klaren Winternacht auf der Nordhalbkugel die Plejaden und den Orion und denk an Gottes Herrschaft über die Himmel.
+- Gewicht: kleiner Hinweis
