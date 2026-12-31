@@ -19,3 +19,29 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): The Old Testament points towards the answer through its sacrifices and its promise of the suffering Servant; the cross reveals that answer in its fullness.
 - Vorschlag (DE): Das Alte Testament weist durch die Opfer und die Verheissung des leidenden Knechtes bereits auf die Antwort hin; am Kreuz wird sie in ihrer ganzen Fülle offenbar.
 - Gewicht: wichtig
+
+## Teil 2
+
+### Teil 2, Der Gott, der nichts braucht
+- Im Englischen steht: And Jesus took the divine name on his own lips: “before Abraham was, I am” (John 8:58).
+- Problem: Die Aussage Jesu vor Abraham existiert zu haben, ihr auffälliges absolutes Ich bin und die Nähe zu den Selbstoffenbarungen Gottes ergeben ein starkes Argument für seine Gottheit. Die griechische Formulierung ἐγώ εἰμι ist jedoch nicht ohne Weiteres mit der Aussprache des Gottesnamens JHWH gleichzusetzen. In 2. Mose 3,14 lautet die Selbstbeschreibung im Griechischen der Septuaginta ausführlicher; auch Jesajas göttliche Ich-bin-Aussagen sind ein wichtiger Hintergrund.
+- Beleg: 2. Mose 3,14–15; Jesaja 43,10; Johannes 8,24.28.58.
+- Vorschlag (EN): Jesus used striking language that echoes God’s own self-revelation: “before Abraham was, I am” (John 8:58).
+- Vorschlag (DE): Jesus gebrauchte Worte, die auf eindrückliche Weise an Gottes eigene Selbstoffenbarung erinnern: «Ehe Abraham ward, bin ich» (Johannes 8,58).
+- Gewicht: wichtig
+
+### Teil 2, Der ewige Gott
+- Im Englischen steht: Moses had buried a whole generation in the wilderness and knew how short life is.
+- Problem: Psalm 90 wird Mose zugeschrieben, nennt aber nicht, wann und unter welchen Umständen das Gebet entstand. Die Wüstengeneration bietet einen naheliegenden geschichtlichen Hintergrund; weder das Entstehungsdatum noch die persönliche Bestattung einer ganzen Generation durch Mose wird im Text genannt.
+- Beleg: Psalm 90,1.3–10; 4. Mose 14,29–35; 5. Mose 2,14–16.
+- Vorschlag (EN): Moses knew the brevity of human life; the deaths of the wilderness generation give a striking background to his prayer.
+- Vorschlag (DE): Mose wusste, wie kurz das menschliche Leben ist. Der Tod einer ganzen Generation in der Wüste bildet einen eindrücklichen Hintergrund zu seinem Gebet.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Wenn Gott etwas ‹gereut›
+- Im Englischen steht: He does not undergo moods forced on him from outside, but his love, joy, compassion and anger are real and perfect, the settled responses of his unchanging character.
+- Problem: Die Abgrenzung von durch Geschöpfe verursachten Stimmungswechseln und die Wirklichkeit göttlicher Liebe sind ausgezeichnet. Doch das Wort responses könnte, gerade nach dem Zitat des Bekenntnisses, als zeitlich neu eintretende innere Regungen verstanden werden. Die klassische Lehre der Unveränderlichkeit unterscheidet Gottes ewiges, vollkommenes Lieben und Wollen von seinen zeitlich unterschiedlichen Wirkungen und Beziehungen zu Geschöpfen. Diese Präzisierung verhindert auch, dass das klassische Bekenntnis auf bloss kontrollierte Emotionen reduziert wird.
+- Beleg: Maleachi 3,6; Jakobus 1,17; 1. Samuel 15,11.29; Bekenntnis von 1689, Kapitel 2.1–2 (https://baptistconfession.org/2).
+- Vorschlag (EN): His love, joy, compassion and righteous anger are real and perfect; he does not acquire them or undergo involuntary changes, but expresses his eternal character in his dealings with creatures in time.
+- Vorschlag (DE): Seine Liebe, Freude, sein Erbarmen und sein gerechter Zorn sind wirklich und vollkommen. Sie entstehen nicht erst in ihm, und er unterliegt keinen unfreiwilligen inneren Veränderungen. Vielmehr bringt er sein ewiges Wesen in seinem Handeln an den Geschöpfen in der Zeit zum Ausdruck.
+- Gewicht: wichtig
