@@ -179,3 +179,21 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): The Father did not remove the cup; he heard his Son and brought him through death. Through the Son’s obedient suffering came our salvation.
 - Vorschlag (DE): Der Vater nahm den Kelch nicht weg. Er erhörte seinen Sohn und führte ihn durch den Tod hindurch. Durch das gehorsame Leiden des Sohnes kam unser Heil.
 - Gewicht: wichtig
+
+## Teil 6
+
+### Teil 6, Discipline, not punishment
+- Im Englischen steht: Because of the cross, God relates to believers as Father, not as Judge.
+- Problem: Der exegetisch richtige Kern ist der Ausschluss der Verdammnis und vergeltenden Strafzahlung. Die Gegenüberstellung darf aber nicht Gottes gerechtes Beurteilen unserer Werke verneinen: 1. Petrus spricht gerade vom Vater als unparteiischem Richter.
+- Beleg: Römer 8,1.33–34; 1. Petrus 1,17; 2. Korinther 5,10; 1689 Bekenntnis 11.5.
+- Vorschlag (EN): Because of the cross, God relates to believers as their loving Father, not as a Judge who condemns them for their sins.
+- Vorschlag (DE): Wegen des Kreuzes begegnet Gott den Glaubenden als ihr liebender Vater und nicht als ein Richter, der sie wegen ihrer Sünden verdammt.
+- Gewicht: wichtig
+
+### Teil 6, Suffering is not proof that he is angry
+- Im Englischen steht: He knows exactly how much we can carry.
+- Problem: Gottes vollkommenes Wissen steht fest. Der Satz kann im Kontext jedoch wie das Versprechen klingen, dass Leid niemals unsere menschliche Tragkraft übersteige. Paulus beschreibt ausdrücklich eine solche Überforderung, die ihn lehrte, auf Gott statt auf sich selbst zu vertrauen. 1. Korinther 10,13 handelt von Versuchung, nicht von einer allgemeinen Obergrenze jeder Belastung.
+- Beleg: 2. Korinther 1,8–10; 1. Korinther 10,13; Psalm 103,13–14.
+- Vorschlag (EN): He knows our frailty, and even when the burden is more than we can carry ourselves, we may lean on him and receive help from others.
+- Vorschlag (DE): Er kennt unsere Schwachheit. Und selbst wenn die Last unsere eigene Tragkraft übersteigt, dürfen wir uns auf ihn stützen und Hilfe von anderen annehmen.
+- Gewicht: wichtig
