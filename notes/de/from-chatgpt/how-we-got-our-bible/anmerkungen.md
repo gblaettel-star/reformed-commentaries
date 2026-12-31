@@ -224,3 +224,42 @@ Auch unter den deutschen Bibelübersetzungen gibt es verschiedene Ansätze. Die 
 - Vorschlag EN: In 2024, 756 languages had the whole Bible, another 1,726 the New Testament, and a further 1,524 portions: 4,006 languages in total with at least some Scripture. Translation serves the vision of peoples worshipping the Lord together.
 - Vorschlag DE: 2024 gab es die vollständige Bibel in 756 Sprachen, das Neue Testament in 1726 weiteren und Teile der Schrift in nochmals 1524 Sprachen. Insgesamt verfügten also 4006 Sprachen über wenigstens einen Teil der Bibel. Übersetzungsarbeit dient dem Ziel, dass Menschen aus allen Völkern gemeinsam den Herrn anbeten.
 - Gewicht: kleiner Hinweis
+
+### Teil 6, Tools, not Scripture
+- Im Englischen steht: The chapter divisions in our Bibles were added by Stephen Langton ... the New Testament verse numbers by ... Robert Estienne in 1551.
+- Prüfung: Die Angaben zur heute gebräuchlichen Einteilung sind gut belegt. Es gab bereits ältere Einteilungen, besonders in der hebräischen Texttradition. Die Aussage ist mit ‹heute gebräuchlich› noch präziser.
+- Beleg: https://rsc.byu.edu/study-faith/chapters-verses-punctuation-spelling-italics-king-james-version ; https://www.tbsbibles.org/page/1551StephanusGreekNewTestament
+- Vorschlag EN: Our modern chapter divisions are generally attributed to Stephen Langton in the early thirteenth century, and our modern New Testament verse numbers to Robert Estienne in 1551.
+- Vorschlag DE: Die heute gebräuchliche Kapiteleinteilung geht im Wesentlichen auf Stephen Langton zu Beginn des dreizehnten Jahrhunderts zurück, die heutige neutestamentliche Versnummerierung auf Robert Estienne im Jahr 1551.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Tools, not Scripture: Übersetzungen
+- Im Englischen steht: A formal translation such as the ESV or NASB ... the NIV is excellent ...
+- Problem: Wie in Teil 5 hilfreich für englischsprachige, jedoch nicht für deutschsprachige Leser.
+- Vorschlag EN: Read a reliable translation consistently, use a close translation for detailed study, and compare it with a clear, idiomatic rendering.
+- Vorschlag DE: Lies eine verlässliche Übersetzung, mit der du vertraut werden kannst. Eine textnahe Übersetzung wie die Elberfelder oder Zürcher Bibel lohnt sich beim langsamen Studium. Eine verständliche Übersetzung wie die BasisBibel oder Neue Genfer Übersetzung kann dir beim Lesen längerer Abschnitte helfen; der Vergleich verschiedener Übersetzungen kann einen neuen Blick auf vertraute Stellen eröffnen.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Meditate, delight and do
+- Im Englischen steht: The Hebrew word for meditate suggests murmuring a text aloud, chewing on it.
+- Problem: Haga umfasst leises Reden, Knurren, Klagen und Nachsinnen (Jesaja 31,4; 38,14; Psalm 1,2); Josua 1,8 nennt im Zusammenhang ausdrücklich den Mund. ‹Kauen› ist aber ein Bild, keine lexikalische Bedeutung des Wortes.
+- Beleg: https://www.blueletterbible.org/lexicon/h1897/lsb/wlc/0-5/
+- Vorschlag EN: The Hebrew word can denote murmuring or pondering, and the reference to the mouth suggests speaking the words to oneself. It is like chewing on God's word.
+- Vorschlag DE: Das hebräische Wort kann leises Sprechen oder Nachsinnen bezeichnen. Der Hinweis auf den Mund legt nahe, dass Josua die Worte vor sich hin sprechen sollte. Es ist, als würde man Gottes Wort immer wieder durchkauen.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, A living word
+- Im Englischen steht: The Second Helvetic Confession could even say, “The preaching of the Word of God is the Word of God.”
+- Problem: Die bekannte Überschrift in Kapitel 1 (1566) ist richtig. Der nachfolgende Absatz qualifiziert jedoch ausdrücklich: Wenn das geschriebene Gotteswort durch rechtmässig berufene Prediger verkündigt wird, ist es Gottes Wort; nicht jede Aussage eines Predigers ist inspiriert. Gute Gelegenheit, die Unterscheidung zur Behauptung neuer Offenbarung klar zu machen.
+- Beleg: Zweites Helvetisches Bekenntnis I; https://opc.org/os.html?article_id=604
+- Vorschlag EN: When God's written word is faithfully preached, the Second Helvetic Confession says, we truly hear the word of God. The authority belongs to the word, not to every statement made by the preacher.
+- Vorschlag DE: Wenn Gottes geschriebenes Wort treu verkündigt wird, hören wir, wie das Zweite Helvetische Bekenntnis sagt, wahrhaft Gottes Wort. Die Autorität liegt beim Wort, nicht bei jeder Aussage des Predigers.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Feeding your soul
+- Im Englischen steht: George Müller ... discovered in his thirties ... “I saw more clearly than ever ...”
+- Prüfung: Das Zitat findet sich wörtlich im Bericht Müllers (Eintrag aus dem Mai 1841). Müller, geboren 1805, war 35. Sein Bericht schildert, wie er durch das Nachsinnen zum Gebet geführt wurde. Der gegenwärtige Absatz könnte klarer machen, dass er das Gebet nicht durch Bibellesen ersetzte, sondern beides anders miteinander verband.
+- Beleg: A Narrative of Some of the Lord's Dealings with George Müller, Eintrag Mai 1841, https://www.uecf.net/books/autobiography-of-george-muller/chapter8-3.html
+- Vorschlag EN: In 1841, at the age of thirty-five, Müller described how he began his mornings by meditating on Scripture, letting the text lead him into confession, thanksgiving and prayer.
+- Vorschlag DE: 1841, im Alter von fünfunddreissig Jahren, beschrieb Müller, wie er den Morgen mit Nachsinnen über die Schrift begann und sich vom Text zum Bekenntnis, zum Dank und zum Gebet führen liess.
+- Gewicht: kleiner Hinweis
