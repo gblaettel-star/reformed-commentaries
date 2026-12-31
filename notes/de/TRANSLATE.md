@@ -249,3 +249,11 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - Ages: «Mitte fünfzig», not «in den Fünfzigern» (the decade). A «guter Ruf» is moral, "reputation" here is «Ansehen».
 - Watch «ihre/seine» with two women or two men in a sentence: «als deren Gesundheit nachliess».
 - When ChatGPT follows the English against the Bible, the Bible wins: the Bereans of Acts 17:11 were Jews in a synagogue (the English was corrected).
+
+### From «Liebe – das grösste Gebot» (31 Dec 2026)
+- "Seek another's good" = «sein Wohl suchen», not «sein Bestes».
+- "At cost to ourselves" = «auf eigene Kosten»; «auch wenn es etwas kostet» makes the cost only possible.
+- Subject and object must be plain: «was Gott verdrängt hat» can mean that God did the pushing out. Say «was sich zwischen dich und Gott geschoben hat».
+- "Enabling harm" is not «Unrecht decken» (hiding it) but «es jemandem möglich machen, weiter Schaden anzurichten»; "within reach" is «in seiner Reichweite», not «erreichbar».
+- "Wholehearted" is «ungeteilt» where the whole person is meant.
+- Where the Elberfelder lacks words that the English quotes («and so we are», 1 John 3:1), say the thought in our own words after the quotation.

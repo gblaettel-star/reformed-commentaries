@@ -3460,6 +3460,64 @@
    "vbv": []
   }
  },
+ "greatest-commandment": {
+  "0": {
+   "fields": {
+    "essay": "f79c4236be7e",
+    "ref": "954624537485",
+    "title": "94c0688c2a10"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "80258a71c428",
+    "ref": "22d60c4223e8",
+    "title": "c577fb63eaf6"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "57f8ebed8449",
+    "ref": "16daf8549c22",
+    "title": "13c9fe79e07e"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "6fa59e1e5e54",
+    "ref": "4bf5d4f68274",
+    "title": "41467bd95d50"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "defbac977d97",
+    "ref": "2e00a11533b5",
+    "title": "4739254e8bae"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "edfd1cf26c17",
+    "ref": "b7a048ef7fb4",
+    "title": "9432e9cfa33a"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "d640c75d9e60",
+    "ref": "03b33afdbece",
+    "title": "b771d811f038"
+   },
+   "vbv": []
+  }
+ },
  "hebrews": {
   "0": {
    "fields": {

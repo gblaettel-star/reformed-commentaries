@@ -11,6 +11,14 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | more-than-imagined * | Mehr, als du denkst |
 | spiritual-disciplines * | Geistliche Übungen |
 | discipleship * | Jesus nachfolgen |
+| greatest-commandment * | Liebe – das grösste Gebot |
+| ten-commandments | Die Zehn Gebote |
+| fear-of-the-lord | Die Furcht des Herrn |
+| shame | Scham |
+| relationships | Gut miteinander umgehen |
+| difficult-people | Mit schwierigen Menschen umgehen |
+| depression | Depression und Glaube |
+| doubt-faith | Zweifel und Glaube |
 | union-with-christ | Mit Christus vereint |
 | missions-nations | Mission und die Völker |
 | courage | Mut |
