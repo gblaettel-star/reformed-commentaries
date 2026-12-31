@@ -197,3 +197,45 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): He knows our frailty, and even when the burden is more than we can carry ourselves, we may lean on him and receive help from others.
 - Vorschlag (DE): Er kennt unsere Schwachheit. Und selbst wenn die Last unsere eigene Tragkraft übersteigt, dürfen wir uns auf ihn stützen und Hilfe von anderen annehmen.
 - Gewicht: wichtig
+
+## Teil 7
+
+### Teil 7, You are not the only one
+- Im Englischen steht: David wrote, “For my father and my mother have forsaken me, but the LORD will take me in” (Psalm 27:10).
+- Problem: Die ESV versteht das Verlassen als geschehen, die Elberfelder 1905 formuliert hypothetisch. Der Vers sollte nicht als biographischer Beweis gelten, dass Davids Eltern ihn tatsächlich verlassen hatten. Der Trost bleibt ganz bestehen.
+- Beleg: Psalm 27,10 in der gelieferten Elberfelder 1905.
+- Vorschlag (EN): David knew that even if father and mother forsook him, the LORD would receive him (Psalm 27:10).
+- Vorschlag (DE): David wusste, dass der HERR ihn selbst dann aufnehmen würde, wenn Vater und Mutter ihn verliessen (Psalm 27,10).
+- Gewicht: kleiner Hinweis
+
+### Teil 7, The original, not the copy
+- Im Englischen steht: In Greek the word for “father” (<em>patēr</em>) and the word for “family” (<em>patria</em>) are related; every fatherhood in creation takes its name from him.
+- Problem: Das Wortspiel ist richtig. Patria bezeichnet jedoch eine Familie, Sippe oder Abstammung, nicht abstrakt Vaterschaft. Die Aussage über Gott als Urbild väterlicher Liebe ist eine theologische Anwendung und sollte als solche erkennbar sein.
+- Beleg: Epheser 3,14–15; Lukas 2,4; Apostelgeschichte 3,25; Expositor’s Greek Testament zu Epheser 3,15 (https://www.bibliaplus.org/en/commentaries/326/expositors-greek-testament-nicoll/ephesians/3/15).
+- Vorschlag (EN): In Greek the words for father (patēr) and family (patria) are related. Paul says that every family derives its name from God; we can therefore look to him, rather than to fallen human experience, to learn what true fatherly care is.
+- Vorschlag (DE): Im Griechischen sind die Wörter für Vater (patēr) und Familie (patria) verwandt. Paulus sagt, dass jede Familie ihren Namen von Gott hat. Darum dürfen wir von ihm lernen, was wahre väterliche Fürsorge bedeutet, statt sie an unserer Erfahrung in einer gefallenen Welt zu messen.
+- Gewicht: wichtig
+
+### Teil 7, A small detail in Mark
+- Im Englischen steht: Many have noticed that in the family of God believers receive many brothers, sisters and mothers, but only one Father.
+- Problem: Das Fehlen der Väter ist auffällig und die Deutung mit Matthäus 23,9 gut vereinbar. Sie bleibt eine plausible Auslegung, weil Markus keine Begründung nennt. Vor allem darf aus dem Zusammenhang die ausdrückliche Zusage «mit Verfolgungen» nicht aus dem Blick geraten: die neue Familie ist keine Garantie sofortiger Leidfreiheit.
+- Beleg: Markus 10,29–30; Matthäus 23,8–9; 1. Korinther 4,15.
+- Vorschlag (EN): Some readers see in the absence of fathers a reminder that in God’s family we have one heavenly Father. Jesus promises a new family even amid persecutions.
+- Vorschlag (DE): Manche Leser sehen darin, dass die Väter fehlen, einen Hinweis darauf, dass Gottes Familie einen himmlischen Vater hat. Jesus verheisst uns eine neue Familie selbst mitten in Verfolgungen.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Safety first, and help today
+- Im Englischen steht: If the past is pressing on you so heavily that you have thought of ending your life, please do not wait: today, call the emergency services or a crisis line, or go to someone you trust and tell them.
+- Problem: Der Aufruf zu sofortiger Hilfe ist sehr wichtig. Bei akuter Selbstgefährdung sollte eine Vertrauensperson jedoch nicht als Ersatz für den Notruf erscheinen. Bei unmittelbarer Gefahr darf auch der anschliessende reguläre seelsorgerliche Weg keine medizinische Notfallversorgung verzögern.
+- Beleg: WHO, Suicide Q&A, https://www.who.int/news-room/questions-and-answers/item/suicide.
+- Vorschlag (EN): If you have thought of ending your life, tell someone you trust and seek help today. If you are in immediate danger of harming yourself, call emergency services now and do not stay alone. Pastoral care can accompany, but must not delay, emergency medical help.
+- Vorschlag (DE): Wenn du daran gedacht hast, dir das Leben zu nehmen, erzähle es einer Vertrauensperson und suche noch heute Hilfe. Wenn du unmittelbar Gefahr läufst, dir selbst etwas anzutun, ruf jetzt den Notruf und bleib nicht allein. Seelsorge kann die medizinische Notfallhilfe begleiten, darf sie aber nicht verzögern.
+- Gewicht: wichtig
+
+### Teil 7, Safety first, and help today
+- Im Englischen steht: A good counsellor will open God’s Word with you, which is sufficient for the care of the soul, and will ask you to see your doctor as well where sleep, anxiety or low mood are part of the picture.
+- Problem: Die Genügsamkeit der Schrift für Glauben und Leben ist von der fachlichen Kompetenz zur Diagnose und Behandlung von Traumafolgen zu unterscheiden. Missbrauch kann auch ohne die drei aufgezählten Beschwerden erhebliche gesundheitliche Folgen haben. Die gewünschte Reihenfolge der gewöhnlichen Seelsorge kann gewahrt bleiben, ohne fachärztliche oder psychotherapeutische Hilfe auf diese Symptome einzuschränken.
+- Beleg: 2. Timotheus 3,16–17; 1689 Bekenntnis 1.6; WHO, Suicide Q&A (oben).
+- Vorschlag (EN): A good biblical counsellor will open God’s Word with you. Where trauma or other health concerns are involved, they will also encourage timely assessment and appropriate treatment by qualified health professionals.
+- Vorschlag (DE): Ein guter biblischer Seelsorger wird mit dir Gottes Wort aufschlagen. Wenn Traumafolgen oder andere gesundheitliche Beschwerden hinzukommen, wird er dich auch zu einer zeitnahen fachlichen Abklärung und angemessenen Behandlung ermutigen.
+- Gewicht: wichtig
