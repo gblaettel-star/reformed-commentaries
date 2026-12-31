@@ -12,7 +12,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | spiritual-disciplines * | Geistliche Übungen |
 | discipleship * | Jesus nachfolgen |
 | greatest-commandment * | Liebe – das grösste Gebot |
-| ten-commandments | Die Zehn Gebote |
+| ten-commandments * | Die Zehn Gebote |
 | fear-of-the-lord | Die Furcht des Herrn |
 | shame | Scham |
 | relationships | Gut miteinander umgehen |
@@ -34,5 +34,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | the-church | Die Gemeinde |
 | covenant-theology | Bundestheologie |
 | worship-lords-day | Der Gottesdienst und der Tag des Herrn |
+| biblical-sexuality | Sexualität, wie Gott sie gedacht hat |
+| the-tongue | Die Zunge |
 | evangelism | Evangelisation |
 | christian-suffering | Wenn Christen leiden |

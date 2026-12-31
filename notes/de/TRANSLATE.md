@@ -257,3 +257,12 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - "Enabling harm" is not «Unrecht decken» (hiding it) but «es jemandem möglich machen, weiter Schaden anzurichten»; "within reach" is «in seiner Reichweite», not «erreichbar».
 - "Wholehearted" is «ungeteilt» where the whole person is meant.
 - Where the Elberfelder lacks words that the English quotes («and so we are», 1 John 3:1), say the thought in our own words after the quotation.
+
+### From «Die Zehn Gebote» (31 Dec 2026)
+- Moral law is «Sittengesetz», civil law «bürgerliches Gesetz», ceremonial law «Zeremonialgesetz». The house form of the Lord's Prayer is «Unservater» or «Vaterunser», never «Unser Vater» after a preposition.
+- "Abuse" by a parent is wider than «Missbrauch» (heard as sexual): «Misshandlung oder Missbrauch», and «diese Taten» for what is reported, not a vague «es».
+- «Du sollst nicht töten» needs the sentence that the command forbids murder, «jede unrechte Tötung eines Menschen».
+- "Takes the command deeper" is «zeigt, wie tief das Gebot reicht», not «führt in die Tiefe». "Positively" is «Wozu das Gebot uns ruft», not «im Guten».
+- What others hold stands in the Konjunktiv («sei es erlaubt»), so that it is not read as our own view.
+- "Study X explores this" is best as «Mehr dazu steht in der Studie …»; as subject and object the two are easily confused.
+- "Trust God for the future" is «Gott seine Zukunft anvertrauen».
