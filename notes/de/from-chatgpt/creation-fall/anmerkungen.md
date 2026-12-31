@@ -159,3 +159,35 @@
 - Vorschlag EN: Paul presents Adam's disobedience and Christ's obedience as a historical contrast. Treating Adam as merely mythical changes the force of that comparison, though Christ's historical life, death and resurrection have their own testimony.
 - Vorschlag DE: Paulus stellt Adams Ungehorsam und Christi Gehorsam geschichtlich gegenüber. Adam als blosse Sagengestalt zu lesen verändert die Tragkraft dieses Vergleichs, obwohl Christi geschichtliches Leben, Sterben und Auferstehen eigenständig bezeugt sind.
 - Gewicht: wichtig
+
+### Teil 5, The temptation
+- Im Englischen steht: Then he slandered God’s motives, suggesting God was holding back something good.
+- Problem: Diese Deutung passt zur Erzählung, sollte aber als implizite Botschaft erkennbar bleiben. 1. Mose 3 nennt die Schlange als sprechendes Wesen, erklärt nicht ausdrücklich den Mechanismus ihres Redens; die Identifikation mit Satan wird im weiteren Kanon deutlich. Keine zusätzlichen zoologischen oder dämonologischen Einzelheiten hineinlesen.
+- Beleg: 1. Mose 3,1–5; Offenbarung 12,9; 20,2.
+- Vorschlag EN: The serpent's suggestion implied that God was withholding something good. Scripture later identifies the ancient serpent with the devil, without explaining the mechanics of the speech in Genesis.
+- Vorschlag DE: Die Andeutung der Schlange legte nahe, dass Gott etwas Gutes vorenthalte. Später identifiziert die Schrift die alte Schlange mit dem Teufel, ohne näher zu erklären, wie ihr Reden in 1. Mose geschah.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, The curse
+- Im Englischen steht: The woman would bear children in pain, and conflict would mark her relationship with her husband.
+- Problem: 1. Mose 3,16 nennt Verlangen und Herrschaft, deren genaue Beziehung umstritten ist. Manche deuten das Verlangen als Streben nach Kontrolle (vgl. 4,7), andere als Hinwendung, Abhängigkeit oder sexuelles Verlangen. Der Fluch beschreibt nicht ein Gebot männlicher Unterdrückung. ‹Conflict› ist eine plausible Zusammenfassung, aber keine vollständige Übersetzung oder einzig mögliche Auslegung.
+- Beleg: 1. Mose 3,16; 4,7; Hohelied 7,10.
+- Vorschlag EN: Childbearing would be painful, and the marriage relationship would be marked by the woman's desire and the man's rule, words whose precise relationship is debated. The judgment does not command abuse or domination.
+- Vorschlag DE: Das Gebären würde schmerzhaft sein, und die Ehebeziehung würde vom Verlangen der Frau und der Herrschaft des Mannes geprägt sein; das genaue Verhältnis beider Aussagen ist umstritten. Das Gericht gebietet weder Missbrauch noch Unterdrückung.
+- Gewicht: wichtig
+
+### Teil 5, The effects on us all
+- Im Englischen steht: In Genesis 4, Cain murdered his brother Abel out of jealousy.
+- Problem: 1. Mose 4,5 nennt Kains Zorn und gesenktes Angesicht; Neid ist plausibel, nicht ausdrücklich benannt. 1. Johannes 3,12 verbindet den Mord mit Kains bösen und Abels gerechten Werken.
+- Beleg: 1. Mose 4,3–8; 1. Johannes 3,12.
+- Vorschlag EN: Cain became angry when God accepted Abel's offering but not his, and he murdered his brother.
+- Vorschlag DE: Kain wurde zornig, als Gott Abels Opfer annahm, seines aber nicht, und er ermordete seinen Bruder.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Why did God allow it?
+- Im Englischen steht: God permitted the fall in order to display his grace, justice and glory in a way that would not otherwise have been seen.
+- Problem: Die Aussage über Gottes Vorherwissen und Ratschluss ist biblisch begründet. Die genaue kontrafaktische Behauptung, Gott hätte seine Herrlichkeit anders nicht zeigen können, geht jedoch über 1. Petrus 1,20 hinaus. Das Bekenntnis von 1689 betont Gottes weise Zulassung und Lenkung zur eigenen Ehre, ohne ihn zum Urheber der Sünde zu machen; wir kennen nicht alle Gründe.
+- Beleg: 1. Petrus 1,18–21; Römer 9,22–23; Epheser 1,4–12; Bekenntnis von 1689, 5.4 und 6.1.
+- Vorschlag EN: God was not surprised by the fall. In redeeming fallen humanity he displays his grace, justice and glory, while the full reasons for his permission remain beyond our knowledge.
+- Vorschlag DE: Der Fall überraschte Gott nicht. In der Erlösung gefallener Menschen offenbart er seine Gnade, Gerechtigkeit und Herrlichkeit. Alle Gründe, weshalb er den Fall zuliess, übersteigen jedoch unser Wissen.
+- Gewicht: wichtig
