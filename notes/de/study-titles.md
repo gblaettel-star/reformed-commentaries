@@ -16,6 +16,14 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | uses-of-the-law * | Wozu Gott sein Gesetz gibt |
 | christian-liberty * | Christliche Freiheit und das Gewissen |
 | biblical-wisdom * | Biblische Weisheit |
+| gods-will * | Gottes Willen erkennen |
+| providence-of-god | Gottes Vorsehung |
+| holy-spirit | Der Heilige Geist |
+| sovereignty-of-god | Die Souveränität Gottes |
+| faith-young-adults | Glaube für junge Erwachsene |
+| regret-past | Wenn die Vergangenheit dich nicht loslässt |
+| disappointment-waiting | Enttäuschung und Warten |
+| contentment-anxiety | Sorgen und Zufriedenheit |
 | technology-mind | Technik und christliches Denken |
 | fear-of-the-lord | Die Furcht des Herrn |
 | shame | Scham |

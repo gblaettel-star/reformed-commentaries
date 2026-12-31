@@ -289,3 +289,13 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - "Discipline" of children: «Zucht» near the Bible words, «zurechtweisen» in our own; discipline that harms is «Misshandlung».
 - A Bible quotation cut into pieces makes the sentence stumble. Quote a whole clause, or say it in our own words.
 - "His teenager": «sein halbwüchsiger Sohn» or an age («eine Sechzehnjährige»), not «Mädchen im Teenageralter».
+
+### From «Gottes Willen erkennen» (31 Dec 2026)
+- God's will of decree: «Ratschluss, beschliessender Wille»; will of command: «offenbarter, gebietender Wille»; will of desire: «Wille seines Wohlgefallens». In a part that explains such terms, keep every one of them.
+- "The freedom of children": never «die Freiheit von Kindern» (it can mean being free from children); «die Freiheit, die seine Kinder haben».
+- "Poor choice" is «unkluge Entscheidung», not «schlechte» (that sounds like sin).
+- "Hold the plan humbly": «mit offenen Händen halten», never «festhalten».
+- "Won for us" is stronger than «bedeutet»: «was wir diesem Gebet verdanken».
+- «Stelle» can mean a Bible passage or a place: write «Arbeitsstelle» or «Arbeitsplatz» where that is meant.
+- Psalm 139,16 in the Elberfelder speaks of the body's members, not of days: say the point in our own words and name the other translations.
+- Where the English gives British and American helplines, give the emergency number 112 and the helplines for Germany (0800 111 0 111), Austria (142) and Switzerland (143).
