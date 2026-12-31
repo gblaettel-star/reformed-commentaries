@@ -131,3 +131,29 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): At the cross, the Son of God, in love, bore in our place the judgment our sins deserved.
 - Vorschlag (DE): Am Kreuz trug der Sohn Gottes aus Liebe an unserer Stelle das Gericht, das unsere Sünden verdient hatten.
 - Gewicht: wichtig
+
+## Teil 6
+
+### Teil 6, Jeden Morgen neu
+- Im Englischen steht: God’s mercies are new every morning, like manna: enough for each day and no more.
+- Problem: Der Vergleich mit dem Manna passt zum Alltag des Vertrauens. Klagelieder 3 betont jedoch gerade, dass Gottes Erbarmungen nicht zu Ende sind. Die Einschränkung and no more könnte als knappe Bemessung seiner Gnade verstanden werden. Auch in der Mannageschichte gab es am sechsten Tag ausdrücklich eine doppelte Portion für den Sabbat.
+- Beleg: Klagelieder 3,22–24; 2. Mose 16,16–30.
+- Vorschlag (EN): God’s mercies are new every morning, like the manna he provided day by day in the wilderness.
+- Vorschlag (DE): Gottes Erbarmungen sind jeden Morgen neu, wie das Manna, mit dem er sein Volk in der Wüste Tag für Tag versorgte.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Gott ist treu
+- Im Englischen steht: But the last line turns on God’s own character. Even when his people are weak and failing, he remains faithful.
+- Problem: Gottes unveränderliche Treue ist genau der Grundgedanke. Der Kontext von 2. Timotheus 2,11–13 stellt aber Verheissung und Warnung nebeneinander. Seine Treue kann sich auch in der Erfüllung der ernsten Warnung erweisen, nicht nur in der Bewahrung der Schwachen. Andere reformierte Ausleger verstehen den letzten Vers deshalb weniger ausschliesslich tröstlich. Die Heilsgewissheit wahrer Gläubiger wird in 1. Korinther 1 und Römer 8, die anschliessend genannt werden, klar gelehrt.
+- Beleg: 2. Timotheus 2,11–13; 1. Korinther 1,8–9; Römer 8,30; Bekenntnis von 1689, Kapitel 17.
+- Vorschlag (EN): The last line grounds both the warnings and the promises in God's own character. He remains faithful to his word even when we are faithless; his people need never doubt his promise to preserve them.
+- Vorschlag (DE): Die letzte Zeile gründet sowohl die Warnungen als auch die Verheissungen in Gottes eigenem Wesen. Er bleibt seinem Wort treu, auch wenn wir untreu sind. Sein Volk muss nie daran zweifeln, dass er es gemäss seiner Verheissung bewahrt.
+- Gewicht: wichtig
+
+### Teil 6, Gott ist treu
+- Im Englischen steht: This comes from a short early Christian saying whose earlier lines carry warnings (“if we deny him, he also will deny us”).
+- Problem: In der bereitgestellten Bibelstellendatei steht 2. Timotheus 2,13, nicht Vers 12. Der Gedanke von Vers 12 wurde daher in der deutschen Übersetzung in indirekter Form wiedergegeben, ohne ein Bibelzitat aus dem Gedächtnis zu ergänzen. Das Lied bzw. der frühchristliche Spruch ist eine plausible literarische Einordnung, aber sein Ursprung ist nicht sicher nachweisbar.
+- Beleg: 2. Timotheus 2,11–13; die bereitgestellte Datei bibelstellen.md.
+- Vorschlag (EN): These words form part of a short, possibly traditional saying whose preceding lines also warn that Christ will deny us if we deny him (2 Timothy 2:11–13).
+- Vorschlag (DE): Diese Worte gehören zu einem kurzen, möglicherweise überlieferten Spruch, dessen vorangehende Zeilen auch warnen, dass Christus uns verleugnen wird, wenn wir ihn verleugnen (2. Timotheus 2,11–13).
+- Gewicht: kleiner Hinweis
