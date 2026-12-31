@@ -135,3 +135,36 @@
 - Vorschlag EN: Original beibehalten.
 - Vorschlag DE: ‹Mann sein nach Gottes Plan› und ‹Frau sein nach Gottes Plan› bilden ein gutes Paar; alternativ ‹Mannsein nach der Bibel› und ‹Frausein nach der Bibel›. Für ‹Als Single leben› wäre ‹Unverheiratet leben› möglich, auch für Verwitwete.
 - Gewicht: Geschmackssache
+
+## Teil 4
+
+### Teil 4, Einleitung: Pascal
+- Im Englischen steht: Pascal observed that humanity is both astonishingly great and terribly wretched, and that any account of us must explain both.
+- Problem: Kein sachlicher Fehler. Die Zusammenfassung trifft Pascals Argument; sie ist eine sinngemässe Wiedergabe, kein wörtliches Zitat.
+- Beleg: Blaise Pascal, Pensées, Brunschvicg-Nr. 397–398, 416–418 (insbesondere 416 und 418); https://fr.wikisource.org/wiki/Pens%C3%A9es_%28Pascal%2C_%C3%A9d._Brunschvicg%29/Pens%C3%A9es/Section_VI.
+- Vorschlag EN / DE: Original und sinngemässe Übersetzung beibehalten; Fundstelle bei Bedarf ergänzen.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Guilt and shame: Kulturgeschichte
+- Im Englischen steht: Older cultures often felt guilt keenly. Ours tends to deny guilt and is drowning in shame, managing it with fig leaves of image, achievement and curated online lives.
+- Problem: Die Gegenüberstellung ist historisch und kulturübergreifend nicht belastbar in dieser Allgemeinheit. Verschiedene ältere Gesellschaften betonten Ehre und Scham stark, während auch heute moralische Schuld eine grosse Rolle spielt. Zudem sind tatsächliche Schuld, Schuldgefühl, berechtigte und unberechtigte Scham zu unterscheiden. Gerade Opfer können tief beschämt sein, ohne schuldig geworden zu sein.
+- Beleg: 1. Mose 3,7–13; 2. Samuel 13,12–20; Psalm 32,1–5; Hebräer 12,2.
+- Vorschlag EN: Cultures express guilt and shame in different ways, and both are familiar in every age. In our public and online lives we often try to cover shame with image and achievement. Not all shame arises from wrongdoing of our own: people can also feel shame because of what others have done to them. Christ addresses both real guilt and the burden of shame.
+- Vorschlag DE: Kulturen bringen Schuld und Scham unterschiedlich zum Ausdruck; beides ist in jeder Zeit bekannt. Im öffentlichen Leben und im Internet versuchen wir oft, Scham mit unserem Auftreten und unseren Leistungen zu bedecken. Nicht jede Scham entsteht aus eigener Schuld. Menschen können sich auch wegen dessen schämen, was andere ihnen angetan haben. Christus begegnet sowohl wirklicher Schuld als auch der Last der Scham.
+- Gewicht: wichtig
+
+### Teil 4, Every part touched / Marred, not erased: gute Menschen
+- Im Englischen steht: It explains why education and progress, good as they are, never produce good people on their own.
+- Problem: Das Beispiel trifft die Unfähigkeit zur Selbsterlösung, könnte aber den später ausdrücklich gewürdigten zivilen Tugenden widersprechen. Bildung kann menschliches Handeln durchaus zum gesellschaftlich Guten verändern, sie kann jedoch kein neues Herz und keine vollkommene Gerechtigkeit vor Gott schaffen.
+- Beleg: Römer 2,14–15; 3,9–23; Epheser 2,8–10; Bekenntnis von 1689, 16.7.
+- Vorschlag EN: Education and progress can improve conduct and society, but they cannot renew the human heart or make us righteous before God.
+- Vorschlag DE: Bildung und Fortschritt können unser Verhalten und das Zusammenleben verbessern. Doch sie können weder das menschliche Herz erneuern noch uns vor Gott gerecht machen.
+- Gewicht: wichtig
+
+### Teil 4, When the idol falls: Reichweite der Liebe
+- Im Englischen steht: We are more sinful than we ever dared believe, and more loved than we ever dared hope.
+- Problem: Die bekannte evangelistische Formulierung (vgl. Timothy Keller, The Meaning of Marriage, Einleitung; ähnlich in weiteren Werken) ist im Blick auf Gläubige tröstlich. Die Geschichte handelt aber von einem noch ungläubigen Mann. Es wäre gut, zwischen Gottes allgemeiner Güte, der Einladung des Evangeliums und der besonderen rettenden Liebe in Christus zu unterscheiden. Keine Einschränkung der freien Einladung zum Glauben.
+- Beleg: Römer 5,8–9; Epheser 2,4–10; 1. Johannes 4,9–10.
+- Vorschlag EN: The gospel reveals our sin more deeply than we dared believe, and in Christ God's redeeming love reaches deeper than we dared hope.
+- Vorschlag DE: Das Evangelium deckt unsere Sünde tiefer auf, als wir je zu glauben wagten. Und in Christus reicht Gottes erlösende Liebe tiefer, als wir je zu hoffen wagten.
+- Gewicht: kleiner Hinweis
