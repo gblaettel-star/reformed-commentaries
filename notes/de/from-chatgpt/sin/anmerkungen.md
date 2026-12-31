@@ -159,3 +159,37 @@
 - Vorschlag EN: Jesus warns against the hardened rejection of the Spirit's witness to him, illustrated here by attributing his work to Satan. Unwanted thoughts and temptation are not that deliberate rejection. If you fear that you cannot be forgiven, rest in Christ's promise: whoever comes to him he will never cast out. If intrusive fears persist, seek pastoral and professional help.
 - Vorschlag DE: Jesus warnt vor der verhärteten Ablehnung des Zeugnisses, das der Geist über ihn gibt. Hier zeigt sie sich darin, dass sein Wirken Satan zugeschrieben wird. Ungewollte Gedanken und Versuchungen sind nicht diese bewusste Ablehnung. Wenn du fürchtest, keine Vergebung finden zu können, halte dich an Christi Verheissung: Wer zu ihm kommt, wird von ihm nicht hinausgestossen. Wenn dich Zwangsängste weiterhin quälen, suche seelsorgerliche und fachliche Hilfe.
 - Gewicht: wichtig
+
+## Teil 5
+
+### Teil 5, Sin at its worst: Pilatus und Gottes Sohn
+- Im Englischen steht: a governor sacrificed justice to keep his job ... When God came among us in person, full of grace and truth, we killed him.
+- Problem: Johannes 19,12–16 schildert politischen Druck und Pilatus' Entscheidung; sein konkretes privates Motiv (Amt behalten) ist eine plausible Folgerung, nicht ausdrücklich genannt. ‹Wir töteten Gott› ist im Sinne der Einheit der Person Christi möglich, muss aber die Unsterblichkeit der göttlichen Natur und den wirklichen Tod des menschgewordenen Sohnes seiner menschlichen Natur nach wahren. Die kollektive Aussage ist geistlich, nicht die Behauptung, jeder Mensch sei historisch Täter gewesen.
+- Beleg: Markus 15,10.15; Johannes 19,12–16; Apostelgeschichte 3,15; 1. Korinther 2,8; 1689, 8.2.7.
+- Vorschlag EN: A governor yielded to political pressure at the cost of justice. God the Son came among us in true humanity, and human sin led him to the cross, where he truly died in his human nature.
+- Vorschlag DE: Ein Statthalter gab politischem Druck auf Kosten der Gerechtigkeit nach. Gott der Sohn kam als wahrer Mensch zu uns. Menschliche Sünde führte ihn ans Kreuz, wo er seiner menschlichen Natur nach wirklich starb.
+- Gewicht: wichtig
+
+### Teil 5, The cup: Verlassenheitsruf
+- Im Englischen steht: The Son, who had known the Father’s love from all eternity, entered the darkness that sin deserves.
+- Problem: Die Aussage ist richtig und vorsichtig, doch der zentrale Punkt braucht eine ausdrückliche Abgrenzung. Keine Auflösung des göttlichen Wesens, keine Trennung der Personen, kein Ende der Liebe des Vaters zum Sohn. Jesus betet Psalm 22, der auch Vertrauen, Erhörung und Lob ausdrückt. Die Erfahrung des Gerichtstragens ist wirklich; der Vater und der Sohn bleiben eins im Erlösungswillen.
+- Beleg: Markus 15,34; Psalm 22,1.19–24; Johannes 10,17–18; 16,32; Hebräer 9,14; 1689, 2.3; 8.4–5.
+- Vorschlag EN: The incarnate Son truly endured the abandonment and judgment our sins deserved, crying out in the words of Psalm 22. This was no rupture of the Trinity or ending of the Father's love: Father and Son remained one in their saving purpose.
+- Vorschlag DE: Der menschgewordene Sohn ertrug wirklich die Gottverlassenheit und das Gericht, die unsere Sünden verdienten, und rief mit den Worten aus Psalm 22. Dabei zerbrach weder die Dreieinigkeit noch endete die Liebe des Vaters. Vater und Sohn blieben in ihrem rettenden Willen eins.
+- Gewicht: wichtig
+
+### Teil 5, In our place: andere Kreuzesdeutungen und hilastērion
+- Im Englischen steht: Some Christians have placed the moral example of the cross at the centre, or the victory over evil, and some have said that the cross cleanses sin but does not turn away God’s wrath. Each sees something real.
+- Problem: Die drei Positionen sind knapp und sollten in ihrer stärkeren Form dargestellt werden. Christus Victor betont Gottes objektiven Sieg über Sünde, Tod und Teufel und nicht bloss eine Metapher; die moralische Einflusslehre betont die Offenbarung göttlicher Liebe, die Umkehr weckt; Expiationsdeutungen von hilastērion können objektive Beseitigung von Sünde und Versöhnung bejahen, ohne Gottes Zorn als Gegenstand des Wortes zu lesen. Das griechische Wort in Römer 3,25 bezeichnet in der LXX häufig den Gnadenstuhl (vgl. Hebräer 9,5). Die Elberfelder 1905 trägt diese Übersetzung; das Abwenden des Zorns wird durch den breiteren Argumentationszusammenhang gestützt, nicht allein durch eine behauptete eindeutige Wortdefinition.
+- Beleg: Römer 1,18; 3,21–26; 5,9–10; Kolosser 2,13–15; Hebräer 2,14–15; 9,5; 1. Johannes 4,9–11.
+- Vorschlag EN: Christians who emphasise Christ's victory see his death and resurrection as God's objective triumph over sin, death and the devil. Others emphasise the love revealed at the cross that awakens repentance, or understand hilastērion primarily as the place or means by which sin is dealt with. We affirm these biblical dimensions and, in the wider context of Romans, understand Christ's atoning sacrifice to turn aside God's righteous wrath.
+- Vorschlag DE: Christen, die Christi Sieg betonen, sehen in seinem Tod und seiner Auferstehung Gottes wirklichen Triumph über Sünde, Tod und Teufel. Andere betonen die am Kreuz offenbarte Liebe, die Busse weckt, oder verstehen hilastērion vor allem als den Ort oder das Mittel, durch das Sünde gesühnt wird. Wir bejahen diese biblischen Dimensionen und verstehen Christi Sühnopfer im weiteren Zusammenhang des Römerbriefs so, dass es Gottes gerechten Zorn abwendet.
+- Gewicht: wichtig
+
+### Teil 5, Just, and the justifier: Richter und Vergebung
+- Im Englischen steht: Why could God not simply forgive? ... Every real forgiveness costs something. ... At the cross God absorbed the cost of our sin himself.
+- Problem: Der Vergleich zwischen menschlichen Richtern, privatem Verzicht auf Schadensersatz und Gottes eschatologischem Gericht ist hilfreich, darf aber nicht als vollständiger Beweis einer metaphysischen Unmöglichkeit jeder anderen Erlösungsweise dienen. Die Bibel offenbart, dass Gott in seinem gerechten Ratschluss durch Christus rechtfertigt. Auch sollte die Aussage über Gott, der die Kosten trägt, unterscheiden: Der Vater gab den Sohn; der Sohn trug das Strafleiden in seiner Menschheit.
+- Beleg: Römer 3,25–26; 8,32; Galater 2,21; Hebräer 9,14.26–28; 1689, 8.5.
+- Vorschlag EN: God does not overlook sin in the act of forgiving. The cross reveals the righteous and gracious way he has chosen to justify sinners through the willing sacrifice of his Son.
+- Vorschlag DE: Gott übergeht die Sünde nicht, wenn er vergibt. Das Kreuz offenbart den gerechten und gnädigen Weg, den er gewählt hat, um Sünder durch das freiwillige Opfer seines Sohnes zu rechtfertigen.
+- Gewicht: kleiner Hinweis
