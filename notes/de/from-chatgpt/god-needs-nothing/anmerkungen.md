@@ -163,3 +163,29 @@ Die Keller-Zuschreibung im Abschnitt zum älteren Bruder ist in seinem Buch The 
 - Vorschlag (EN): Death ends a creature’s bodily life. Jesus truly died in his human nature, yet the eternal Son did not cease to live as God. The Father raised him bodily, fulfilling his promise; death could not hold him.
 - Vorschlag (DE): Der Tod beendet das leibliche Leben eines Geschöpfes. Jesus starb wirklich in seiner menschlichen Natur, doch der ewige Sohn hörte nicht auf, als Gott zu leben. Der Vater erweckte ihn leiblich und erfüllte seine Verheissung: Der Tod konnte ihn nicht festhalten.
 - Gewicht: wichtig
+
+## Teil 5
+
+### Teil 5, The keeper who never sleeps
+- Im Englischen steht: Dust, Sleep and the Seventh Day
+- Problem: Kein Fehler; der deutsche Titel ist gemäss Auftrag noch festzulegen.
+- Vorschlag (EN): Dust, Sleep and the Seventh Day (unchanged).
+- Vorschlag (DE): Staub, Schlaf und der siebte Tag.
+- Beleg: Der Titel ist bewusst nahe am Original und hält Anklänge an die Schöpfung des Menschen und die Ruhe Gottes fest.
+- Gewicht: Geschmackssache
+
+### Teil 5, Asking a God who needs nothing
+- Im Englischen steht: God gives in proportion to his riches, and they never shrink.
+- Problem: Das griechische kata kann hier den Massstab der Versorgung bezeichnen. Aus der Präposition folgt aber nicht, dass jede einzelne Gabe proportional zur unendlichen Grösse seines Reichtums ausfällt. Der Zusammenhang ist Paulus' Dank für die selbstlose Unterstützung der Philipper und seine Erfahrung von Fülle wie Mangel. Die Verheissung ist keine Garantie materiellen Überflusses.
+- Beleg: Philipper 4,10–19, besonders Verse 11–13; International Critical Commentary, https://www.studylight.org/commentaries/eng/icc/philippians-4.html.
+- Vorschlag (EN): God supplies his people’s needs in keeping with his inexhaustible riches in Christ; the shape of that provision is his to determine, as Paul’s own experience of plenty and hunger shows.
+- Vorschlag (DE): Gott versorgt sein Volk aus seinem unerschöpflichen Reichtum in Christus. Wie diese Versorgung aussieht, bestimmt er selbst, wie Paulus' eigene Erfahrung von Überfluss und Hunger zeigt.
+- Gewicht: wichtig
+
+### Teil 5, The humility and dignity of dependence
+- Im Englischen steht: A good biblical counsellor will ask you to have a medical check-up, so that any bodily cause is found and treated, and will then help you work through the struggle itself from God’s Word, which is sufficient for what you face.
+- Problem: Hervorragend ist, dass der Text Suizidgedanken sofortige Hilfe und im Notfall sofort medizinische Hilfe zuordnet. Auch die Anerkennung medizinischer Behandlung ist wichtig. Eine Untersuchung findet allerdings nicht notwendigerweise jede körperliche Ursache; psychische Erkrankungen lassen sich auch nicht in jedem Fall in eine körperliche Ursache und einen anschliessend allein seelsorgerlich bearbeitbaren Rest aufteilen. Bei erheblicher oder akuter Beeinträchtigung darf die medizinische bzw. psychotherapeutische Abklärung nicht auf einen Seelsorgetermin warten. Die Genügsamkeit der Schrift für Glauben und Leben ist davon zu unterscheiden.
+- Beleg: 2. Timotheus 3,16–17; Bekenntnis von 1689, 1.6; WHO, Suicide, https://www.who.int/news-room/questions-and-answers/item/suicide.
+- Vorschlag (EN): A good biblical counsellor will open God’s Word with you and encourage appropriate medical assessment and treatment where needed. If symptoms are severe or your safety is at risk, seek professional help without delay. Pastoral care and medical or psychological care may continue alongside each other.
+- Vorschlag (DE): Ein guter biblischer Seelsorger wird mit dir Gottes Wort aufschlagen und dich bei Bedarf zu einer angemessenen ärztlichen Abklärung und Behandlung ermutigen. Wenn die Beschwerden schwer sind oder deine Sicherheit gefährdet ist, suche ohne Verzögerung fachliche Hilfe. Seelsorge und medizinische oder psychotherapeutische Behandlung können nebeneinander weitergeführt werden.
+- Gewicht: wichtig
