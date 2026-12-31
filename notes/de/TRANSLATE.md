@@ -340,3 +340,15 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - Common grace: «die allgemeine Gnade»; introduce it with «in einem weiteren Sinn», not «eine weitere Gnade».
 - Never let a child, an illness or a person sound like «die Last».
 - "Grounds" (behaviour in grace): «geht von der Gnade aus», «appelliert nicht an Schuldgefühle».
+
+### From «Vom Tod zum Leben» (31 Dec 2026)
+- "Not X. Not Y. It is Z": «mehr als X» blunts the contrast. «Es ist nicht bloss … Es ist auch keine … Es ist …».
+- After a road, a step or a chain as subject, name the doer again («Gott»); «er» soon points the wrong way.
+- "Regenerates us": «schenkt die neue Geburt», not «gebiert neu».
+- "Definitive sanctification": «die definitive Heiligung: Sie geschieht ein für alle Mal», never «endgültige», which sounds like glory.
+- "Override" the will: «sich über den Menschen hinwegsetzen», not «übergehen». "Deliberate sin": «vorsätzlich», not «bewusst».
+- "At its best" (another view): «Zu Recht betonen sie …», not «Das Beste daran ist …».
+- "Answer the charge": «die Strafe tragen und die Anklage damit beantworten»; «für die Anklage einstehen» means the opposite.
+- "In his forties", "his twenties": «Mitte dreissig», «in seinen jungen Jahren», not «seine Zwanziger».
+- "For now and one day": not «für einmal», which in Switzerland means «ausnahmsweise».
+- "A face awaits us": «ein Angesicht».

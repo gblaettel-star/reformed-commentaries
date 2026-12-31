@@ -46,6 +46,11 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | busy-tired | Gehetzt, müde und rastlos |
 | perfectionism | Perfektionismus und Selbstverurteilung |
 | grace-of-god * | Die Gnade Gottes |
+| death-to-life * | Vom Tod zum Leben |
+| theology-distinctives | Die Lehren der Gnade |
+| justification | Rechtfertigung allein aus Glauben |
+| god-the-father | Gott der Vater |
+| death-dying-heaven | Sterben, Tod und Himmel |
 | person-work-of-christ | Wer Christus ist und was er getan hat |
 | assurance | Heilsgewissheit |
 | prayer * | Beten |

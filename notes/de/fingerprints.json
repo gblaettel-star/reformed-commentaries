@@ -3055,6 +3055,80 @@
    ]
   }
  },
+ "death-to-life": {
+  "0": {
+   "fields": {
+    "essay": "e66ea965f139",
+    "ref": "954624537485",
+    "title": "98c0b549cd78"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "c4c6009a177f",
+    "ref": "22d60c4223e8",
+    "title": "e5a9033d9056"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "23ec8f2620e0",
+    "ref": "16daf8549c22",
+    "title": "49de0c45291e"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "bb0ac2f89c29",
+    "ref": "4bf5d4f68274",
+    "title": "48680b37defc"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "0f4cda74b5e9",
+    "ref": "2e00a11533b5",
+    "title": "aa6ab9c668c6"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "0a6b76f791cf",
+    "ref": "b7a048ef7fb4",
+    "title": "646fe7cccc4a"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "15b525050b12",
+    "ref": "03b33afdbece",
+    "title": "9c5a16729084"
+   },
+   "vbv": []
+  },
+  "7": {
+   "fields": {
+    "essay": "f8451330559c",
+    "ref": "ea91f30f110c",
+    "title": "6f5dbe6454b8"
+   },
+   "vbv": []
+  },
+  "8": {
+   "fields": {
+    "essay": "147127a49a89",
+    "ref": "80b12e8898b7",
+    "title": "a036853469c6"
+   },
+   "vbv": []
+  }
+ },
  "deconstruction": {
   "0": {
    "fields": {
