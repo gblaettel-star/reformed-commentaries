@@ -51,3 +51,13 @@
 - Vorschlag (EN): They had heard only of John’s baptism and did not even know about the promised Spirit’s coming. Paul led them into the fuller knowledge of Christ.
 - Vorschlag (DE): Sie kannten nur die Taufe des Johannes und wussten nicht einmal vom Kommen des verheissenen Geistes. Paulus führte sie zu einer umfassenderen Erkenntnis Christi.
 - Gewicht: kleiner Hinweis
+
+## Teil 2
+
+### Teil 2, Water and Spirit
+- Im Englischen steht: Some take “water” in John 3:5 to mean baptism, so that baptism causes new birth.
+- Problem: Nicht jeder, der in Johannes 3,5 einen Taufbezug erkennt, behauptet, dass die Wassertaufe aus sich selbst Wiedergeburt bewirkt. Die stärkeren sakramentalen Auslegungen verstehen die Taufe als von Gott gegebenes Mittel der Gnade, dessen Wirksamkeit vom Geist kommt. Manche sehen zugleich eine Anspielung auf Hesekiel 36. Die reformiert-baptistische Deutung bleibt gut begründet, wenn die Alternative differenziert beschrieben wird.
+- Beleg: Johannes 3,5.10; Hesekiel 36,25–27; Titus 3,5; 1. Petrus 3,21.
+- Vorschlag (EN): Some see a reference to baptism in John 3:5, understanding baptism either as a sign of cleansing and new birth or as a means by which the Spirit grants regeneration. We understand Jesus primarily in the light of Ezekiel 36:25–27.
+- Vorschlag (DE): Manche sehen in Johannes 3,5 einen Hinweis auf die Taufe, sei es als Zeichen der Reinigung und Wiedergeburt oder als Mittel, durch das der Geist Wiedergeburt schenke. Wir verstehen Jesu Worte vor allem im Licht von Hesekiel 36,25–27.
+- Gewicht: wichtig
