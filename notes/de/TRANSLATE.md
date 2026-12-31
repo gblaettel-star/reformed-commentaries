@@ -330,3 +330,13 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - «Sorge um», not «Sorge für», when it means concern. «beim Namen kennen», not «mit Namen».
 - The text files for build.py may hold lists: a line starting with «- » becomes a list item.
 - A long opening claim («Kaum ein Wort hört man so oft …») easily says more than the English. Keep it as modest as the original.
+
+### From «Die Gnade Gottes» (31 Dec 2026)
+- German word order can hide who does what: «Sogar Petrus stellte Paulus zur Rede» and «was die Gnade zerstört» read the wrong way round. With two names or two nouns of the same form, put the doer first or use the passive.
+- "Free" (of grace): «geschenkt», not «umsonst», which can also mean «vergeblich».
+- "Historic Reformed": «klassisch reformiert», not «das Verständnis der Reformation».
+- "Because of Jesus Christ": «wegen Jesus Christus». Don't narrow a wide sentence (not «weil er für mich eintritt»).
+- "Raised us up" (Ephesians 2): «erweckt», not «weckt auf».
+- Common grace: «die allgemeine Gnade»; introduce it with «in einem weiteren Sinn», not «eine weitere Gnade».
+- Never let a child, an illness or a person sound like «die Last».
+- "Grounds" (behaviour in grace): «geht von der Gnade aus», «appelliert nicht an Schuldgefühle».

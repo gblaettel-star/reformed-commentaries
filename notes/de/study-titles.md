@@ -45,7 +45,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | christian-parenting | Christliche Erziehung |
 | busy-tired | Gehetzt, müde und rastlos |
 | perfectionism | Perfektionismus und Selbstverurteilung |
-| grace-of-god | Die Gnade Gottes |
+| grace-of-god * | Die Gnade Gottes |
 | person-work-of-christ | Wer Christus ist und was er getan hat |
 | assurance | Heilsgewissheit |
 | prayer * | Beten |
@@ -61,3 +61,4 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | christian-and-world | Als Christ in dieser Welt leben |
 | evangelism | Evangelisation |
 | christian-suffering | Wenn Christen leiden |
+| holiness-of-god | Die Heiligkeit Gottes |
