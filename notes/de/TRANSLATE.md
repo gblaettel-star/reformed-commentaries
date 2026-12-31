@@ -441,3 +441,10 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - “The true Israel”: «das wahre Israel». Do not decline words inside «…»; build the sentence so the quotation stays exact.
 - Parables: «der Sämann», «das Unkraut unter dem Weizen», «die Arbeiter im Weinberg», «die bösen Weingärtner», «der unbarmherzige Knecht», «die Talente».
 - “Sayings from the cross”: «Worte Jesu am Kreuz». “The council”: «der Hohe Rat».
+
+### From «Die Namen und Ämter Christi» (31 Dec 2026)
+- The three offices: «Ämter» Christi, «Prophet, Priester und König»; “intercession”: «er tritt für uns ein», «er betet für uns».
+- The Elberfelder’s own words need a short gloss the first time: «Sachwalter» (Anwalt), «Versammlung» (Gemeinde), «Erzhirte» (oberster Hirte), «der Sohn des Menschen» (Menschensohn), «Jehova» (HERR), «Schaf» in Genesis 22 (the same Hebrew word as the Passover «Lamm»).
+- Isaiah 9:6 has «Wunderbarer, Berater» as two names; explain that they probably belong together. As a title: «Wunderbarer Berater».
+- “I am he”: «Ich bin’s»; the sayings: die «Ich bin»-Worte. “Truly, truly”: «Wahrlich, wahrlich».
+- A quotation from Ephesians 5:25 still names whom it addresses (husbands), even when the point is Christ and the church.
