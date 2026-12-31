@@ -448,3 +448,8 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - Isaiah 9:6 has «Wunderbarer, Berater» as two names; explain that they probably belong together. As a title: «Wunderbarer Berater».
 - “I am he”: «Ich bin’s»; the sayings: die «Ich bin»-Worte. “Truly, truly”: «Wahrlich, wahrlich».
 - A quotation from Ephesians 5:25 still names whom it addresses (husbands), even when the point is Christ and the church.
+
+### From ChatGPT’s review of «Das Leben, die Gleichnisse und die Wunder Jesu» (parts 0–3, 31 Dec 2026)
+- Don’t chop or chat: «zeichnet das Leben Jesu nach», not «geht … durch»; «im Zusammenhang betrachtet», not «der Reihe nach gesehen».
+- The Bible mentions a manger, not a stable (our note on Luke 2 says so). The ascension came forty days after Easter, not at the end of the last week.
+- Say «erinnert an» where the text itself does not draw the link (Cana and the messianic feast).
