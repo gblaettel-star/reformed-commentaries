@@ -77,3 +77,37 @@
 - Vorschlag (EN): The judgment in Leviticus 10 warns us not to treat worship thoughtlessly. Though we approach God confidently through Christ rather than under the old priestly arrangements, we should still worship with reverence and gratitude.
 - Vorschlag (DE): Das Gericht in 3. Mose 10 warnt uns davor, den Gottesdienst gedankenlos zu behandeln. Obwohl wir Gott mit Zuversicht durch Christus nahen und nicht unter den alten priesterlichen Anordnungen stehen, beten wir ihn weiterhin mit Ehrfurcht und Dankbarkeit an.
 - Gewicht: kleiner Hinweis
+
+## Teil 3
+
+### Teil 3, On their faces
+- Im Englischen steht: That is why Scripture’s great encounters with God’s holiness end with people on their faces.
+- Problem: Das ist ein starkes Bild für die Reaktion auf Gottes Majestät. In den folgenden Beispielen sagt Jesaja jedoch ausdrücklich, dass er sich verloren weiss, und Manoah äussert seine Todesfurcht; nicht in jedem dieser Berichte wird das Niederfallen erzählt oder bildet den Abschluss der Begegnung. Manoah und seine Frau hatten zuvor tatsächlich ihr Angesicht zur Erde gewandt (Richter 13,20); die Frau tröstete ihn anschliessend.
+- Beleg: Jesaja 6,5–8; Hesekiel 1,28–2,2; Richter 13,20–23.
+- Vorschlag (EN): Scripture’s great encounters with God’s holiness often bring people to their knees or fill them with awe and a recognition of their unworthiness.
+- Vorschlag (DE): Die grossen Begegnungen mit Gottes Heiligkeit in der Schrift lassen Menschen oft niederfallen oder erfüllen sie mit Ehrfurcht und dem Bewusstsein ihrer Unwürdigkeit.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, On their faces
+- Im Englischen steht: He saw himself rightly next to God, and turned from complaint to worship. Real encounters with God’s holiness always produce humility, and humility is the doorway to restoration (Job 42:10).
+- Problem: Der Schluss des Hiobbuchs ist komplexer: Die hebräische Form in 42,6 nennt kein ausdrückliches Objekt zu «verabscheuen», sodass auch der Widerruf seiner Worte möglich ist. Gott weist die Freunde zurecht und bestätigt, dass Hiob recht von ihm gesprochen hat (42,7–8). Vers 10 verbindet die Wiederherstellung mit Hiobs Gebet für die Freunde, nicht mit einer allgemeinen Regel, dass Demut die Wiederherstellung bewirkt. Ein leidender Leser sollte nicht ausbleibende Wiederherstellung als Zeichen ungenügender Demut deuten.
+- Beleg: Hiob 1,8; 2,3; 42,1–10; NET Bible zu Hiob 42,6, https://www.biblegateway.com/passage/?search=Job.42.6&version=NET.
+- Vorschlag (EN): In encountering God, Job humbly acknowledges the limits of his understanding and retracts what he has spoken presumptuously. The Lord vindicates him before his friends and restores him as he prays for them; this is God’s gracious action, not a formula for relief from every suffering.
+- Vorschlag (DE): In der Begegnung mit Gott erkennt Hiob demütig die Grenzen seiner Einsicht und nimmt zurück, was er vermessen gesagt hat. Der HERR gibt ihm gegenüber seinen Freunden recht und stellt ihn wieder her, als er für sie betet. Das ist Gottes gnädiges Handeln, keine Formel für die Befreiung von jedem Leiden.
+- Gewicht: wichtig
+
+### Teil 3, Holy wrath
+- Im Englischen steht: Paul begins his explanation of the gospel with wrath, not because wrath matters more than love, but because no one understands the good news until they understand the bad news.
+- Problem: Paulus setzt den Römerbrief nicht mit dem Zorn ein, sondern mit dem Evangelium vom Sohn und der Zusammenfassung seines Leitthemas in Römer 1,16–17. Der anschliessende Abschnitt 1,18–3,20 zeigt, weshalb alle Menschen das Evangelium nötig haben. Das Voranstellen des Evangeliums selbst ist theologisch und pastoral bedeutsam.
+- Beleg: Römer 1,1–4.16–18; 3,21–26.
+- Vorschlag (EN): After announcing the gospel as God’s saving power, Paul begins his sustained argument by showing why all people need it: God’s righteous wrath against sin.
+- Vorschlag (DE): Nachdem Paulus das Evangelium als Gottes rettende Kraft vorgestellt hat, zeigt er in seiner ausführlichen Begründung zuerst, warum alle Menschen es brauchen: wegen Gottes gerechtem Zorn über die Sünde.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Why this matters
+- Im Englischen steht: Those who never feel the weight of sin never run to the Saviour.
+- Problem: Die notwendige Busse darf nicht abgeschwächt werden. «Feel the weight» kann jedoch an einem bestimmten Mass von Gefühlen festgemacht werden. Menschen erkennen ihre Schuld und kommen mit sehr unterschiedlicher emotionaler Intensität zu Christus. Der Massstab ist nicht das Ausmass der empfundenen Belastung, sondern Busse und Glaube.
+- Beleg: Apostelgeschichte 16,14–15.29–34; Lukas 18,13–14; 2. Korinther 7,10.
+- Vorschlag (EN): Those who refuse to acknowledge their sin see no need of the Saviour; yet God leads people to repentance with differing degrees of felt sorrow.
+- Vorschlag (DE): Wer sich weigert, seine Sünde anzuerkennen, sieht nicht, weshalb er einen Retter braucht. Doch Gott führt Menschen zur Busse, deren empfundene Trauer sehr unterschiedlich stark sein kann.
+- Gewicht: kleiner Hinweis
