@@ -76,3 +76,44 @@
 - Vorschlag EN: Even when we make voluntary choices, our fallen hearts cannot turn to God in saving faith by their own power. We can change habits and cultivate ordinary virtues, but we need God's renewing grace to love him as we ought.
 - Vorschlag DE: Auch wenn wir freiwillig entscheiden, können sich unsere gefallenen Herzen nicht aus eigener Kraft im rettenden Glauben Gott zuwenden. Wir können Gewohnheiten ändern und menschliche Tugenden entwickeln. Doch um Gott recht zu lieben, brauchen wir seine erneuernde Gnade.
 - Gewicht: wichtig
+
+## Teil 3
+
+### Teil 3, Two sons: Erbteil und Todeswunsch
+- Im Englischen steht: The younger son asks for his share of the inheritance while his father is still alive, which amounts to wishing him dead.
+- Problem: Die vorzeitige Forderung ist in der Erzählung eine deutliche Missachtung des Vaters. Der Text sagt aber nicht, dass der Sohn den Tod wünschte. Vermögensübertragungen zu Lebzeiten waren grundsätzlich möglich (vgl. Sirach 33,19–23 als zeitgeschichtlicher Vergleich, nicht als Schriftbeleg).
+- Beleg: Lukas 15,12–13; 5. Mose 21,15–17; Sirach 33,19–23.
+- Vorschlag EN: The younger son wants the benefits of his inheritance without waiting for his father's death. His request shows how little he values the relationship compared with the property.
+- Vorschlag DE: Der jüngere Sohn will die Vorteile des Erbes geniessen, ohne auf den Tod seines Vaters zu warten. Seine Forderung zeigt, wie wenig ihm die Beziehung im Vergleich zum Besitz bedeutet.
+- Gewicht: wichtig
+
+### Teil 3, Two sons / Lost at home: der ältere Sohn
+- Im Englischen steht: He works hard and keeps every rule. ... At the end of the story it is the younger son who is inside at the feast, and the elder son who is outside, in the dark, refusing to come in.
+- Problem: Der ältere Sohn behauptet, nie ein Gebot übertreten zu haben; Jesus bestätigt dies nicht. Dass es dunkel ist, wird nicht erzählt. Das Ende bleibt offen: Der Vater geht auch ihm entgegen und lädt ihn ein. Diese offene Einladung an die murrenden Pharisäer ist für die Pointe entscheidend.
+- Beleg: Lukas 15,1–2.25–32.
+- Vorschlag EN: The elder son has worked in the fields and claims never to have disobeyed. Yet he refuses to enter the feast. The father comes out to plead with him, and Jesus leaves the question of his response open.
+- Vorschlag DE: Der ältere Sohn hat auf dem Feld gearbeitet und behauptet, nie ein Gebot übertreten zu haben. Dennoch weigert er sich, zum Fest hineinzugehen. Der Vater kommt hinaus und bittet ihn, und Jesus lässt offen, wie er darauf antwortet.
+- Gewicht: wichtig
+
+### Teil 3, Two men in the temple: Pharisäer und Zöllner
+- Im Englischen steht: The Pharisee’s prayer is full of true statements. He really does fast and tithe. ... The tax collector brought no record, only a plea.
+- Problem: Die Erzählung stellt das Fasten und Verzehnten als Behauptung des Pharisäers dar, und man kann sie als wahr gelten lassen. Doch nicht alle seine Aussagen sind wahr; insbesondere das Urteil über den Zöllner verkennt dessen Rechtfertigung. Sein Dank an Gott kann traditionelle jüdische Frömmigkeit spiegeln. Jesu Kritik richtet sich nicht gegen Fasten, Verzehnten oder das Judentum, sondern ausdrücklich gegen Selbstvertrauen und Verachtung (Vers 9). Der Zöllner beruft sich nicht auf eigene Verdienste; ob er keinerlei gute Werke getan hatte, ist ungesagt.
+- Beleg: Lukas 18,9–14; Matthäus 6,16–18; Lukas 11,42.
+- Vorschlag EN: The Pharisee reports fasting and tithing. Jesus does not condemn those practices but the man's reliance on his own righteousness and contempt for his neighbour. The tax collector pleads for God's mercy rather than appealing to his record.
+- Vorschlag DE: Der Pharisäer berichtet von seinem Fasten und Verzehnten. Jesus verurteilt nicht diese beiden Praktiken, sondern das Vertrauen des Mannes auf seine eigene Gerechtigkeit und die Verachtung seines Nächsten. Der Zöllner bittet um Gottes Erbarmen, statt sich auf seine Leistungen zu berufen.
+- Gewicht: wichtig
+
+### Teil 3, Pride at the root: Luther
+- Im Englischen steht: Luther described the sinful heart as curved in on itself, turned inward so that it uses everything, even God and religion, for its own ends.
+- Problem: Die Wiedergabe entspricht dem bekannten Gedanken Luthers; kein wörtliches Zitat.
+- Beleg: Martin Luther, Römerbriefvorlesung 1515/16, Scholien zu Römer 5 (WA 56, 304; vgl. LW 25, 291), incurvata in se.
+- Vorschlag EN / DE: Die sinngemässe Wiedergabe beibehalten, Fundstelle bei Bedarf ergänzen.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Pride at the root: Religion und der wahre ältere Bruder
+- Im Englischen steht: So the gospel is not religion. ... A true elder brother would have gone out to the far country to look for his lost brother, whatever it cost. That is exactly what the Son of God did.
+- Problem: Die Unterscheidung zwischen Selbstrechtfertigung und Gnade stimmt. Religion als Oberbegriff ist aber auch biblisch positiv verwendbar (Jakobus 1,27). Die Deutung Jesu als wahrer älterer Bruder ist eine hilfreiche christologische Anwendung (vgl. Hebräer 2,11), nicht ausdrücklich eine fehlende Figur oder der Hauptpunkt des Gleichnisses. Die beiden vorherigen Gleichnisse zeigen den Suchenden und die Freude über das Finden; im dritten geht der Vater beiden entgegen. Der Sohn Gottes verliess bei der Menschwerdung auch nicht seine ewige Gemeinschaft mit dem Vater.
+- Beleg: Lukas 15,3–10.20.28–32; 19,10; Johannes 16,28.32; Hebräer 2,11–15; Jakobus 1,27.
+- Vorschlag EN: The gospel is not self-justifying religion. The open ending invites the self-righteous to share the Father's joy. In the light of the rest of Scripture, we see in Jesus the loving brother we need: the Son who came into the world to seek and save the lost, at the cost of his life.
+- Vorschlag DE: Das Evangelium ist keine Religion der Selbstrechtfertigung. Das offene Ende lädt die Selbstgerechten ein, die Freude des Vaters zu teilen. Im Licht der übrigen Schrift erkennen wir in Jesus den liebevollen Bruder, den wir brauchen: den Sohn, der in die Welt kam, um Verlorene zu suchen und zu retten, auch wenn es ihn sein Leben kostete.
+- Gewicht: wichtig
