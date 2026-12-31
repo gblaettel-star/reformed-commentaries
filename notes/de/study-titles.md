@@ -72,3 +72,4 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | christian-suffering | Wenn Christen leiden |
 | holiness-of-god | Die Heiligkeit Gottes |
 | christian-work | Als Christ im Beruf |
+| jesus-and-apostles * | Jesus und die Apostel |

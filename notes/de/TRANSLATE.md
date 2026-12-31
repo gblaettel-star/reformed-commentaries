@@ -409,3 +409,11 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - “God doing all, and us doing all”: «Gott wirkt alles, und wir tun alles».
 - After a story or a promise, «das» and «ihm» may point to the wrong person: repeat the noun («Perfektionismus lähmt …», not «Das lähmt …»).
 - Technical or everyday terms such as ‹gute Werke› stand in ‹…›; «…» is only for Bible words.
+
+### From «Jesus und die Apostel» (31 Dec 2026)
+- “Drive a wedge into that gap”: «einen Keil zwischen Jesus und die Apostel treiben». “Seam”: «Bruch», not «Naht».
+- “At two moments”: «vor und nach dem Kreuz» or «in zwei Abschnitten der Heilsgeschichte»; «an zwei Zeitpunkten» and «zu zwei Zeiten» sound translated.
+- Harnack’s own words: ‹Nicht der Sohn, sondern allein der Vater gehört in das Evangelium, wie es Jesus verkündigt hat, hinein.› Wrede: ‹zweiter Stifter des Christentums›.
+- “Pretender” of Paul’s first view of Jesus: «falscher Messias», not «Betrüger». “Explained away”: «wegerklären».
+- “The mind opened”: «Geöffnetes Verständnis» (Elberfelder: «öffnete er ihnen das Verständnis»), not «Augen».
+- “The one Saviour”, “one grace” as identity: «derselbe Retter», «dieselbe Gnade»; «eine Gnade» sounds odd.
