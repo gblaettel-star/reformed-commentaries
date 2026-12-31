@@ -78,7 +78,8 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | names-of-christ * | Die Namen und Ämter Christi |
 | resurrection * | Die Auferstehung Jesu |
 | reading-nt-well | Das Neue Testament gut lesen |
-| trinity | Die Dreieinigkeit |
+| attributes-of-god * | Wie Gott ist |
+| trinity * | Die Dreieinigkeit |
 | pictures-of-god | Bilder für Gott |
 | pictures-of-the-church | Bilder der Gemeinde |
 | good-shepherd * | Der Herr ist mein Hirte |
