@@ -95,3 +95,51 @@
 - Vorschlag EN: He plants and waters, but he depends on God for the harvest (Psalm 104:14; Acts 14:17), just as Paul's farming metaphor illustrates dependence on God in ministry (1 Corinthians 3:6).
 - Vorschlag DE: Er pflanzt und begiesst, ist aber für die Ernte auf Gott angewiesen (Psalm 104,14; Apostelgeschichte 14,17). Mit demselben Bild verdeutlicht Paulus unsere Abhängigkeit von Gott im geistlichen Dienst (1. Korinther 3,6).
 - Gewicht: wichtig
+
+### Teil 3, Joseph: “The LORD was with Joseph”
+- Im Englischen steht: A royal cupbearer promised to remember Joseph, then forgot him for two full years (Genesis 40:23; 41:1).
+- Problem: Joseph bat den Mundschenk ausdrücklich darum, an ihn zu denken und beim Pharao für ihn einzutreten; ein Versprechen des Mundschenks ist nicht überliefert.
+- Beleg: 1. Mose 40,14–15.23; 41,1.
+- Vorschlag EN: Joseph asked the royal cupbearer to remember him, but the man forgot him for two full years.
+- Vorschlag DE: Joseph bat den königlichen Mundschenk, an ihn zu denken. Doch der Mann vergass ihn zwei ganze Jahre lang.
+- Gewicht: wichtig
+
+### Teil 3, Joseph: “The LORD was with Joseph”
+- Im Englischen steht: But it meant Joseph was still there at exactly the moment Pharaoh needed a dream interpreted. … God's delays are not denials.
+- Problem: Die Verzögerung und Josephs Anwesenheit sind erzählt; warum genau Gott die zwei Jahre zuliess, wird nicht ausdrücklich erklärt. Die Schlussformel könnte ausserdem als Garantie verstanden werden, dass ein unerfüllter Wunsch nur aufgeschoben sei.
+- Beleg: 1. Mose 40,23; 41,1.9–14; 45,5–8; 2. Korinther 12,7–9.
+- Vorschlag EN: The delay was part of the story by which Joseph came before Pharaoh at the needed time. A delay need not mean that God has forgotten us, even when he does not grant our request.
+- Vorschlag DE: Die Verzögerung gehörte zu dem Geschehen, durch das Joseph zur benötigten Zeit vor den Pharao kam. Eine Verzögerung bedeutet nicht, dass Gott uns vergessen hat, auch wenn er unsere Bitte nicht erfüllt.
+- Gewicht: wichtig
+
+### Teil 3, Ruth: from bitterness to a grandson
+- Im Englischen steht: Naomi saw only the bitterness. God saw the whole story, which led to Israel’s greatest king and to the Son of David himself.
+- Problem: Anfangs sprach Naomi von Bitterkeit; später segnet sie Boas und betreut Obed. Der Text zeigt ihre wiedergewonnene Freude; sie sah nicht während der gesamten Geschichte nur Bitterkeit. Zudem ist 4,17 nicht die letzte Zeile des Buches, der Stammbaum folgt in 4,18–22.
+- Beleg: Ruth 1,20–21; 2,20; 4,14–22; Matthäus 1,5–6.
+- Vorschlag EN: At first Naomi saw only her bitterness; by the end she receives Obed with joy. The whole story reaches beyond her to David and ultimately to Christ.
+- Vorschlag DE: Zunächst sah Naomi nur ihre Bitterkeit; am Ende nimmt sie Obed an. Die ganze Geschichte reicht über sie hinaus bis zu David und letztlich zu Christus.
+- Gewicht: wichtig
+
+### Teil 3, What these stories teach
+- Im Englischen steht: Joseph in prison and Naomi in her grief did not feel God’s care, but the narrator tells us it was there.
+- Problem: Von Naomi kennen wir die Worte ihrer Klage; Josephs inneres Erleben im Gefängnis wird nicht mitgeteilt. 1. Mose 39,21 erzählt gerade, dass Gott ihm Güte erwies und ihm Gunst verschaffte. Über seine Gefühle sollten wir nichts behaupten.
+- Beleg: 1. Mose 39,21–23; Ruth 1,20–21.
+- Vorschlag EN: Joseph suffered in prison and Naomi spoke from bitter grief. Though God's care was not always obvious, the stories reveal his faithful providence.
+- Vorschlag DE: Joseph litt im Gefängnis, und Naomi sprach aus bitterem Kummer. Gottes Fürsorge war nicht immer offensichtlich, doch die Geschichten offenbaren seine treue Vorsehung.
+- Gewicht: wichtig
+
+### Teil 3, What these stories teach
+- Im Englischen steht: Naomi’s story was completed in Ruth’s great-grandson, who became king.
+- Problem: Die Genealogie ist richtig (Ruth–Obed–Isai–David); Naomis persönliche Geschichte findet im Erzählen bereits bei Obeds Geburt ihren Abschluss. Die genealogische Linie führt darüber hinaus zu David.
+- Beleg: Ruth 4,13–22.
+- Vorschlag EN: Naomi's own story reaches a joyful turning point at Obed's birth; Ruth's line continues to her great-grandson David, who became king.
+- Vorschlag DE: Naomis eigene Geschichte erreicht mit Obeds Geburt eine freudige Wende; Ruths Nachkommenschaft führt weiter bis zu ihrem Urenkel David, der König wurde.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Stories like ours
+- Im Englischen steht: God is often most at work when we see him least.
+- Problem: Die Steigerung ‹most› legt nahe, wir könnten den Grad göttlichen Wirkens mit der Sichtbarkeit vergleichen. Gottes Vorsehung ist immer tätig, ob wir sie sehen oder nicht.
+- Beleg: Apostelgeschichte 17,28; Kolosser 1,17.
+- Vorschlag EN: God is no less at work when we can see least of what he is doing.
+- Vorschlag DE: Gott ist nicht weniger am Werk, wenn wir am wenigsten von seinem Wirken erkennen.
+- Gewicht: kleiner Hinweis
