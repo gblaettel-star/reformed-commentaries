@@ -135,3 +135,35 @@
 - Vorschlag EN: Israel's covenant loyalty was like vanishing dew, but when God calls his people to return he promises to heal their apostasy and be like life-giving dew to them.
 - Vorschlag DE: Israels Bundestreue war wie verschwindender Tau. Doch als Gott sein Volk zur Umkehr ruft, verheisst er, seinen Abfall zu heilen und ihm wie lebensspendender Tau zu sein.
 - Gewicht: wichtig
+
+### Teil 4, The consuming fire
+- Im Englischen steht: God's holiness is like that. It purifies what belongs to him and consumes what opposes him.
+- Problem: 5. Mose 4,24 warnt Israel vor Götzendienst; Hebräer 12,25–29 warnt davor, Gottes Rede abzuweisen. Das verzehrende Feuer ist hier primär ein Gerichts- und Heiligkeitsbild, nicht ausdrücklich ein Bild der Läuterung. Andere Feuertexte tragen die Läuterung besser.
+- Beleg: 5. Mose 4,15–28; Hebräer 12,25–29; Maleachi 3,2–3.
+- Vorschlag EN: These passages emphasize God's holy judgment and call us to reverent worship. Elsewhere fire also pictures his refining work (Malachi 3:2–3).
+- Vorschlag DE: Diese Stellen betonen Gottes heiliges Gericht und rufen uns zur ehrfürchtigen Anbetung. An anderen Stellen steht Feuer auch für sein läuterndes Wirken (Maleachi 3,2–3).
+- Gewicht: wichtig
+
+### Teil 4, The Judge judged in our place
+- Im Englischen steht: The Judge himself came down, in the person of his Son, and stood in the dock in our place.
+- Problem: Als rhetorisches Bild verständlich, aber es könnte die Personen der Dreieinigkeit vermischen: Der Vater sendet den Sohn; der Sohn nimmt freiwillig unsere menschliche Natur an und trägt die Strafe. Nicht die göttliche Natur wird gerichtet oder der Vater gekreuzigt.
+- Beleg: Johannes 3,16–17; 10,17–18; 2. Korinther 5,19–21; Bekenntnis von 1689, 8.2.4.
+- Vorschlag EN: God the Son, who is himself the appointed Judge, became man and willingly bore in our place the judgment our sins deserved.
+- Vorschlag DE: Gott der Sohn, der selbst der eingesetzte Richter ist, wurde Mensch und trug freiwillig an unserer Stelle das Gericht, das unsere Sünden verdienten.
+- Gewicht: wichtig
+
+### Teil 4, The Judge judged in our place
+- Im Englischen steht: “For our sake he made him to be sin who knew no sin, so that in him we might become the righteousness of God” (2 Corinthians 5:21).
+- Problem: Das Zitat ist dem Sinn und der Vorlage nach richtig; die deutsche Elberfelder wird exakt verwendet. Eine kurze Erklärung schützt jedoch vor dem Missverständnis, Christus sei selbst sündig geworden. Der unmittelbar vorhergehende Kontext handelt von Versöhnung und der Nichtanrechnung der Übertretungen.
+- Beleg: 2. Korinther 5,18–21; Römer 4,6–8; Hebräer 4,15.
+- Vorschlag EN: Christ did not become sinful; the sinless one bore our sin in our place, so that in union with him we stand righteous before God.
+- Vorschlag DE: Christus wurde nicht selbst sündig. Der Sündlose trug an unserer Stelle unsere Sünde, damit wir in der Vereinigung mit ihm gerecht vor Gott stehen.
+- Gewicht: wichtig
+
+### Teil 4, The Judge judged in our place
+- Im Englischen steht: …and the fire is a wall of protection around us (Zechariah 2:5).
+- Problem: Sacharja spricht unmittelbar von Gottes Schutz und Herrlichkeit in der wiederhergestellten Stadt Jerusalem. Die Anwendung auf jeden Gläubigen sollte als kanonische Analogie erkennbar bleiben, nicht als unmittelbare Zusage körperlicher Bewahrung.
+- Beleg: Sacharja 2,1–5; Römer 8,35–39; Offenbarung 21,22–27.
+- Vorschlag EN: Just as God promised to be a wall of fire around restored Jerusalem, believers can trust his presence and ultimate protection in Christ.
+- Vorschlag DE: Wie Gott dem wiederhergestellten Jerusalem verhiess, eine feurige Mauer zu sein, dürfen Gläubige auf seine Gegenwart und seinen endgültigen Schutz in Christus vertrauen.
+- Gewicht: wichtig
