@@ -8788,5 +8788,63 @@
     "c90ced9d75c1"
    ]
   }
+ },
+ "uses-of-the-law": {
+  "0": {
+   "fields": {
+    "essay": "e64308296808",
+    "ref": "954624537485",
+    "title": "269deaae449c"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "25b9a122d28d",
+    "ref": "22d60c4223e8",
+    "title": "619fe3ae85b2"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "5ede09300d18",
+    "ref": "16daf8549c22",
+    "title": "865a93483635"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "eec3af7d4d35",
+    "ref": "4bf5d4f68274",
+    "title": "d75864117395"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "a9584acf5feb",
+    "ref": "2e00a11533b5",
+    "title": "5678a47139b9"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "d8b08112d766",
+    "ref": "b7a048ef7fb4",
+    "title": "fe3e006edabc"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "1a59efd5a4b7",
+    "ref": "03b33afdbece",
+    "title": "960d1fa1d531"
+   },
+   "vbv": []
+  }
  }
 }
