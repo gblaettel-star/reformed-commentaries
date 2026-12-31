@@ -56,3 +56,31 @@
 - Vorschlag EN: “Still Gran,” said the leader. “She trusted Christ, and everyone who belongs to him will be together with him one day.”
 - Vorschlag DE: ‹Immer noch deine Grossmutter›, sagte der Leiter. ‹Sie hat Christus vertraut. Und alle, die ihm gehören, werden eines Tages zusammen bei ihm sein.›
 - Gewicht: wichtig
+
+### Teil 2, Isaiah in the temple: Flügel und das dreifache Heilig
+- Im Englischen steht: sinless creatures, and yet they cannot look full on the glory of God ... No other quality of God is ever raised to the third degree like this.
+- Problem: Das Verhüllen und Fliegen wird beschrieben, seine genaue symbolische Deutung aber nicht erklärt. Ehrfurcht, Demut und Bereitschaft sind naheliegende Auslegungen; ein Unvermögen, Gott anzuschauen, folgt nicht ausdrücklich (vgl. Matthäus 18,10). Die dreifache Wiederholung hebt die Heiligkeit in einzigartiger Weise hervor; ‹dritte Stufe› sollte nicht wie eine formale grammatische Steigerungsstufe oder gar ein eigenständiger Beweis für die Dreieinigkeit klingen.
+- Vorschlag EN: Their covered faces and feet suggest reverence and humility, their flight readiness to serve. Scripture gives God's holiness a unique emphasis here through its threefold repetition.
+- Vorschlag DE: Ihre verhüllten Gesichter und Füsse lassen an Ehrfurcht und Demut denken, ihr Flug an die Bereitschaft zum Dienst. Durch die dreifache Wiederholung hebt die Schrift hier Gottes Heiligkeit in einzigartiger Weise hervor.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Around the throne: Kreuz und Engelslob
+- Im Englischen steht: yet what most moves them to worship is the cross.
+- Problem: Offenbarung 5 zeigt eindrücklich, dass die Engel den geschlachteten und erhöhten Christus loben. Sie vergleicht jedoch nicht ausdrücklich alle Beweggründe ihrer Anbetung, um das Kreuz als ‹am meisten› bewegend zu bewerten. Auch Lukas 2,13–14 bezeichnet ihr Lob als Sprechen; Gesang ist möglich, nicht ausdrücklich gesagt.
+- Vorschlag EN: Although they have never needed redemption from sin, they join heaven's worship of the Lamb precisely as the one who was slain.
+- Vorschlag DE: Obwohl sie nie Erlösung von der Sünde brauchten, stimmen sie in das himmlische Lob des Lammes ein, gerade weil es das geschlachtete Lamm ist.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Things into which angels long to look: 1. Petrus 1,12 und Epheser 3,10
+- Im Englischen steht: It is the same word John uses of the disciples bending to look into the empty tomb (John 20:5). ... An ordinary church meeting in a rented hall is being watched by heaven, and heaven is learning about God from it.
+- Problem: Das griechische Verb parakyptō ist in beiden Stellen dasselbe; im konkreten Sinn beugt sich allerdings in Johannes 20,5 nur der andere Jünger vor (Maria in 20,11). Petrus gebraucht es bildlich für das aufmerksame Hineinschauen. Epheser 3,6–10 meint die offenbar gewordene Weisheit Gottes in der gemeinsamen Zugehörigkeit von Juden und Heiden zum Leib Christi. Die ‹Mächte› können auch feindliche Mächte umfassen. Der Vers beweist nicht, dass Engel jede einzelne Gemeindeversammlung beobachten oder dort Neues lernen.
+- Vorschlag EN: Peter uses the same verb as John does for the disciple stooping to look into the tomb. Through the church, especially the union of Jew and Gentile in Christ, God's many-sided wisdom is now made known to the heavenly powers. Even a small congregation participates in that great reality.
+- Vorschlag DE: Petrus verwendet dasselbe Verb wie Johannes für den Jünger, der sich hinunterbeugt, um ins Grab zu schauen. Durch die Gemeinde, gerade durch die Einheit von Juden und Heiden in Christus, wird Gottes vielfältige Weisheit jetzt den himmlischen Mächten kundgetan. Selbst eine kleine Gemeinde hat Anteil an dieser grossen Wirklichkeit.
+- Gewicht: wichtig
+
+### Teil 2, What their worship teaches ours
+- Im Englischen steht: Only a sinner can say ... “loved me and gave himself for me.”
+- Problem: Gemeint ist ein erlöster Sünder, nicht jeder Sünder ohne Unterschied. Galater 2,20 ist das Bekenntnis eines Menschen, der durch Glauben in Christus lebt. Der Gedanke der persönlichen Erlösung ist das starke Ende des Teils.
+- Vorschlag EN: Only a redeemed sinner can confess with Paul that the Son of God loved him and gave himself for him.
+- Vorschlag DE: Nur ein erlöster Sünder kann mit Paulus bekennen, dass der Sohn Gottes ihn geliebt und sich für ihn hingegeben hat.
+- Gewicht: kleiner Hinweis
