@@ -124,3 +124,24 @@
 - Vorschlag EN: Even faithful prophets, priests and kings could not bring God's people the final salvation they needed. The Psalms gave voice to their praise, lament and hope; the wisdom books taught life under God's rule. All pointed beyond themselves to the perfect mediator and king.
 - Vorschlag DE: Selbst treue Propheten, Priester und Könige konnten Gottes Volk nicht die endgültige Rettung bringen, die es brauchte. Die Psalmen gaben seinem Lob, seiner Klage und Hoffnung eine Stimme; die Weisheitsbücher lehrten ein Leben unter Gottes Herrschaft. Alles wies über sich hinaus auf den vollkommenen Mittler und König.
 - Gewicht: wichtig
+
+### Teil 5, The true Israel: Weinstock und Taufe
+- Im Englischen steht: Like Israel, he passed through the waters, at his baptism ... Israel was God’s vine that bore bad fruit.
+- Problem: Matthäus 2,15 macht den Bezug zu Israel ausdrücklich (Hosea 11,1); Matthäus 4 greift in Jesu Antworten Israels Wüstenprüfung auf. Der Vergleich von Taufe und Durchzug durch das Meer ist eine plausible typologische Beobachtung, wird in Matthäus aber nicht ausdrücklich gezogen. Israel als Weinstock/Weinberg ist belegt (Psalm 80,8–16; Jesaja 5,1–7; Hosea 10,1; Jeremia 2,21). Johannes 15 betont Jesus als Quelle der Frucht seiner Jünger; die Lesart als treuer Sohn Israels ist gut.
+- Vorschlag EN: Jesus' baptism and wilderness testing also recall Israel's passage through the sea and wilderness, though Matthew does not explicitly identify the baptism with the exodus.
+- Vorschlag DE: Auch Jesu Taufe und seine Versuchung in der Wüste erinnern an Israels Weg durch das Meer und die Wüste, obwohl Matthäus die Taufe nicht ausdrücklich mit dem Auszug gleichsetzt.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, The cross and the empty tomb: Gärtner
+- Im Englischen steht: It is no accident that the new creation began in a garden, with a man mistaken for the gardener.
+- Problem: Johannes 19,41; 20,15 belegen Garten und Marias Verwechslung. Die Verbindung zum Garten Eden ist eine schöne und plausible kanonische Beobachtung (vgl. 1. Korinther 15,45–49), aber Johannes deutet die Verwechslung nicht ausdrücklich als typologische Anspielung. Die Gewissheit des Autors geht über das Nachweisbare hinaus.
+- Vorschlag EN: The garden of the resurrection, where Mary mistook Jesus for the gardener, beautifully recalls Eden. Whether or not John intended the echo, Christ's resurrection is the beginning of the new creation.
+- Vorschlag DE: Der Garten der Auferstehung, in dem Maria Jesus für den Gärtner hielt, erinnert auf schöne Weise an Eden. Ob Johannes bewusst auf Eden anspielt oder nicht: Christi Auferstehung ist der Anfang der neuen Schöpfung.
+- Gewicht: wichtig
+
+### Teil 5, Reading the Old Testament / Already, and not yet: David und Goliath
+- Im Englischen steht: David is a picture of Christ, the true champion who fights the battle his people cannot win.
+- Problem: David ist als gesalbter König heilsgeschichtlich ein Vorbild Christi. Der konkrete Kampf mit Goliath illustriert das Verhältnis von repräsentativem Sieger und Volk; der neutestamentliche Text legt ihn nicht ausdrücklich als Bild des Kreuzes aus. Die primäre Aussage von 1. Samuel 17 ist, dass der Herr rettet und seine Ehre verteidigt (17,45–47). Die christologische Anwendung sollte daran anknüpfen.
+- Vorschlag EN: David's victory shows that the battle belongs to the LORD. As God's anointed king who fights for his people, David also provides a pattern that helps us see the greater victory of Christ.
+- Vorschlag DE: Davids Sieg zeigt, dass der Kampf dem Herrn gehört. Als Gottes gesalbter König, der für sein Volk kämpft, gibt David uns auch ein Bild, das uns auf den grösseren Sieg Christi hinweist.
+- Gewicht: kleiner Hinweis
