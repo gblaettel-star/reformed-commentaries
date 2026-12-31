@@ -266,3 +266,10 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - What others hold stands in the Konjunktiv («sei es erlaubt»), so that it is not read as our own view.
 - "Study X explores this" is best as «Mehr dazu steht in der Studie …»; as subject and object the two are easily confused.
 - "Trust God for the future" is «Gott seine Zukunft anvertrauen».
+
+### From «Wozu Gott sein Gesetz gibt» (31 Dec 2026)
+- The three uses of the law are «drei Aufgaben» in running text (Spiegel, Zaun, Wegweiser), with ‹dreifacher Gebrauch› named once as the church's term.
+- Watch who does what: «der seine Strafe trug» can mean a penalty Christ deserved, say «unsere Strafe»; "she did not love God" must not turn into «Gott liebte sie nicht»; God's saving work is finished in Christ, so not «sein Rettungswerk ist noch nicht vollendet» but «er will noch viele Menschen retten».
+- «Umsonst» means both "free" and "in vain": use «aus freier Gnade» near Galatians 2:21.
+- "In her thirties" is «mit über dreissig»; «die, die» becomes «Menschen, die».
+- A study title as the subject of a sentence needs «Die Studie …» before it.
