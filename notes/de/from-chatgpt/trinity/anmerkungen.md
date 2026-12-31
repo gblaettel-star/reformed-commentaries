@@ -115,3 +115,21 @@
 - Vorschlag (EN): Salvation flows from the Father's eternal love for the Son. Through the Spirit, we are united to Christ and share by grace, as adopted children, in the Father's love, without becoming sons in the unique sense in which Christ is the eternal Son.
 - Vorschlag (DE): Unsere Rettung entspringt der ewigen Liebe des Vaters zum Sohn. Durch den Geist werden wir mit Christus vereinigt und haben als angenommene Kinder aus Gnade an der Liebe des Vaters teil, ohne in demselben einzigartigen Sinn Söhne zu werden, in dem Christus der ewige Sohn ist.
 - Gewicht: wichtig
+
+## Teil 6
+
+### Teil 6, Liebe
+- Im Englischen steht: “God is love” (1 John 4:8), and this is true because God has always been a fellowship of love.
+- Problem: Der Gedanke, dass Gott nicht erst die Schöpfung brauchte, um in Liebe zu sein, ist wertvoll und biblisch begründet. Das because kann jedoch so gelesen werden, als sei Gottes Wesenseigenschaft Liebe durch die Beziehung mehrerer zunächst eigenständiger Personen verursacht. Im klassischen reformierten Verständnis ist Gott wesentlich und ewig Liebe; die ewige Liebe des Vaters und des Sohnes bezeugt diese Wirklichkeit. Die Dreieinigkeit ist kein Zusammenschluss von drei göttlichen Wesen, aus dem Liebe hervorgeht. Auch die Analogie zur menschlichen Gemeinschaft sollte diese Unterscheidung schützen.
+- Beleg: 1. Johannes 4,8–10; Johannes 17,24; Apostelgeschichte 17,25; Bekenntnis von 1689, Kapitel 2.1–3.
+- Vorschlag (EN): God is eternally love in his very being. The eternal love of the Father for the Son shows that he never needed to create anyone in order to love. Our creaturely love for one another reflects his love, without making human community a precise analogy of the Trinity.
+- Vorschlag (DE): Gott ist seinem Wesen nach ewig Liebe. Die ewige Liebe des Vaters zum Sohn zeigt, dass Gott niemanden erschaffen musste, um zu lieben. Unsere geschöpfliche Liebe zueinander spiegelt seine Liebe wider, ohne dass die menschliche Gemeinschaft ein genaues Abbild der Dreieinigkeit wäre.
+- Gewicht: wichtig
+
+### Teil 6, Anbetung
+- Im Englischen steht: In John’s vision of heaven, God sits on the throne, the Lamb who was slain stands before it, and the seven spirits of God (which many take to mean the Holy Spirit) burn before the throne (Revelation 4–5).
+- Problem: Die vorsichtige Deutung der sieben Geister ist gut. Offenbarung 5,6 beschreibt das Lamm aber inmitten des Thrones, der lebendigen Wesen und der Ältesten, nicht einfach vor dem Thron. In Vers 7 kommt es zu dem auf dem Thron Sitzenden, und in Vers 13 gilt ihm gemeinsam mit diesem der Lobpreis. Gerade diese Nähe und gemeinsame Anbetung sind ein starkes Argument.
+- Beleg: Offenbarung 4,5; 5,6–7.13–14; 7,17.
+- Vorschlag (EN): In John's vision, the slain Lamb stands amid the throne and the heavenly assembly, and receives praise together with the One seated on the throne. The seven spirits of God (which many take to represent the Holy Spirit) are pictured as burning lamps before the throne (Revelation 4–5).
+- Vorschlag (DE): In der Schau des Johannes steht das geschlachtete Lamm inmitten des Thrones und der himmlischen Versammlung und empfängt zusammen mit dem, der auf dem Thron sitzt, den Lobpreis. Die sieben Geister Gottes, unter denen viele den Heiligen Geist verstehen, werden als brennende Lampen vor dem Thron dargestellt (Offenbarung 4–5).
+- Gewicht: kleiner Hinweis
