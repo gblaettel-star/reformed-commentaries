@@ -17,6 +17,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | christian-liberty * | Christliche Freiheit und das Gewissen |
 | biblical-wisdom * | Biblische Weisheit |
 | gods-will * | Gottes Willen erkennen |
+| spiritual-warfare * | Der geistliche Kampf |
 | providence-of-god | Gottes Vorsehung |
 | holy-spirit | Der Heilige Geist |
 | sovereignty-of-god | Die Souveränität Gottes |

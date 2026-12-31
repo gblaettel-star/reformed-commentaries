@@ -299,3 +299,12 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - «Stelle» can mean a Bible passage or a place: write «Arbeitsstelle» or «Arbeitsplatz» where that is meant.
 - Psalm 139,16 in the Elberfelder speaks of the body's members, not of days: say the point in our own words and name the other translations.
 - Where the English gives British and American helplines, give the emergency number 112 and the helplines for Germany (0800 111 0 111), Austria (142) and Switzerland (143).
+
+### From «Der geistliche Kampf» (31 Dec 2026)
+- «versuchen» without an object means "to try". For temptation say «in Versuchung führen» or «verleiten».
+- "Never worshipped" as a rule needs «dürfen nie angebetet werden»; «werden nie angebetet» states a fact, and a false one.
+- "Complete in principle" (already and not yet): «Die Entscheidung ist gefallen, der Sieg steht fest», then what is still to come.
+- "From victory": «vom Sieg her kämpfen».
+- Where the Elberfelder has another number or reading than the ESV (Luke 10: seventy), use the Elberfelder's and name the other briefly.
+- «ausgezogen» (Kolosser 2,15) and «Handschrift» (2,14) need a short gloss: entwaffnet, Schuldschein.
+- "Psychological" causes: «psychische», not «seelische».
