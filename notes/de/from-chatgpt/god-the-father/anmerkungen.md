@@ -95,3 +95,45 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): The incarnate Son truly bore the judgment our sins deserved and voiced his forsakenness in the words of Psalm 22, without the eternal relation between Father and Son being broken. Because he bore that judgment, we who trust him may call God Father without fear of condemnation.
 - Vorschlag (DE): Der menschgewordene Sohn trug wirklich das Gericht, das unsere Sünden verdient hatten, und sprach seine Gottverlassenheit mit den Worten von Psalm 22 aus. Die ewige Beziehung zwischen Vater und Sohn wurde dabei nicht aufgehoben. Weil er das Gericht trug, dürfen wir, die ihm vertrauen, Gott ohne Furcht vor Verdammnis Vater nennen.
 - Gewicht: wichtig
+
+## Teil 4
+
+### Teil 4, What adoption meant in Rome
+- Im Englischen steht: In that world it was usually sons who inherited.
+- Problem: Das ist für römisches Erbrecht zu pauschal; Töchter waren ebenfalls gesetzliche Erben unter der väterlichen Gewalt. Männliche Nachfolger waren für Weiterführung des Namens und der Familie besonders wichtig. Der Punkt der Gleichstellung bleibt richtig, braucht aber die fragliche Behauptung nicht.
+- Beleg: Gaius, Institutiones III, 1–2 (https://peacefromharmony.org/docs/institutes-of-gaius-zlt-1.pdf); Galater 3,28–29; 4,7.
+- Vorschlag (EN): The language of sonship evokes the standing of a recognised heir. In Christ, Paul gives that full standing to every believer, male and female.
+- Vorschlag (DE): Die Rede von der Sohnschaft erinnert an die Stellung eines anerkannten Erben. In Christus spricht Paulus diese volle Stellung jedem Glaubenden zu, Männern wie Frauen.
+- Gewicht: wichtig
+
+### Teil 4, What adoption meant in Rome
+- Im Englischen steht: The most famous case was Octavian, later the emperor Augustus, who was adopted in the will of Julius Caesar and so became heir to Caesar’s name and fortune.
+- Problem: Der Fall ist real, aber die testamentarische Adoption Octavians stellt einen rechtlich atypischen Sonderfall dar; als einfaches Beispiel der gewöhnlichen Adoption sollte er gekennzeichnet werden.
+- Beleg: Hugh Lindsay, Adoption in the Roman World, Kap. 15, Cambridge University Press, https://doi.org/10.1017/CBO9780511657399.017.
+- Vorschlag (EN): A famous, though legally unusual, example was Octavian, later Augustus, whom Julius Caesar named in his will as an heir and adoptive son.
+- Vorschlag (DE): Ein berühmtes, rechtlich allerdings ungewöhnliches Beispiel war Octavian, der spätere Augustus: Julius Caesar setzte ihn in seinem Testament als Erben und Adoptivsohn ein.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Heirs of God
+- Im Englischen steht: Whatever the Father gives his eternal Son, he shares with those who are in him.
+- Problem: «Whatever» könnte auch die dem eingeborenen Sohn eigene ewige Gottheit oder einzigartige Herrschaft als Mittler einschliessen. Römer 8,17.29 spricht vom Miterben und Mitverherrlichtwerden, nicht davon, dass alle Vorrechte Christi übertragbar wären.
+- Beleg: Römer 8,17.29; Johannes 17,5.22–24; Kolosser 1,15–18.
+- Vorschlag (EN): As fellow heirs we share in the glory and blessings of salvation that the Father gives us in Christ, though the Son’s unique divine sonship is his alone.
+- Vorschlag (DE): Als Miterben haben wir Anteil an der Herrlichkeit und am Segen des Heils, die der Vater uns in Christus schenkt. Die einzigartige göttliche Sohnschaft aber gehört ihm allein.
+- Gewicht: wichtig
+
+### Teil 4, “And so we are”
+- Im Englischen steht: Those last four words matter.
+- Problem: Die Worte „and so we are“ stehen in der zugrunde gelegten Elberfelder 1905 nicht; sie beruhen auf einer anderen griechischen Textüberlieferung. Die Aussage selbst ist durch 1. Johannes 3,2 klar belegt. Die deutsche Übersetzung verwendet deshalb das vorhandene Zitat und lässt die Bemerkung zu den vier englischen Wörtern weg.
+- Beleg: Gelieferter Bibeltext 1. Johannes 3,1; 3,2.
+- Vorschlag (EN): John is not describing a polite title or a pious way of speaking. As he goes on to say in verse 2, we truly are God’s children.
+- Vorschlag (DE): Johannes beschreibt nicht bloss einen höflichen Titel oder eine fromme Redensart. Wie er in Vers 2 weiter sagt, sind wir wirklich Gottes Kinder.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, When you feel unworthy
+- Im Englischen steht: The Father chose you “in the Beloved” (Ephesians 1:6).
+- Problem: In Vers 6 steht das Begnadigtwerden, die Erwählung in Christus in Vers 4. Beide gehören zusammen, sind jedoch nicht dasselbe.
+- Beleg: Epheser 1,4–6.
+- Vorschlag (EN): The Father chose you in Christ (Ephesians 1:4) and lavished his grace on you in the Beloved (1:6).
+- Vorschlag (DE): Der Vater hat dich in Christus erwählt (Epheser 1,4) und dich in dem Geliebten begnadigt (1,6).
+- Gewicht: kleiner Hinweis
