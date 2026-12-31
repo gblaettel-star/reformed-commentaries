@@ -121,3 +121,45 @@
 - Gewicht: kleiner Hinweis
 
 Die Keller-Zuschreibung im Abschnitt zum älteren Bruder ist in seinem Buch The Prodigal God und seiner Predigt The Two Prodigal Sons bestätigt; keine Änderung erforderlich.
+
+## Teil 4
+
+### Teil 4, The Word became flesh
+- Im Englischen steht: He emptied himself by taking, not by losing: he added a real human nature to his divine nature, and became one person who is both.
+- Problem: Die Erklärung der Kenosis durch Annahme statt Verlust ist sehr gut. «Became one person» könnte aber suggerieren, der ewige Sohn sei erst in der Menschwerdung eine Person geworden oder die beiden Naturen hätten eine neue zusammengesetzte Person erzeugt. Der ewige Sohn war immer eine Person; er nahm eine vollständige menschliche Natur an, ohne seine göttliche Natur zu verändern. Die Zuschreibung an Calvin ist in der Institutio II.13.4 bestätigt (er spricht von der Empfängnis, dem irdischen Leben und Kreuz, nicht ausdrücklich vom Kind auf Marias Armen).
+- Beleg: Johannes 1,1.14; Philipper 2,6–8; Bekenntnis von Chalcedon (451); 1689, 8.2; Calvin, Institutio II.13.4, https://www.ccel.org/ccel/calvin/institutes/formats/institutes.pdf, S. 414 der gedruckten Ausgabe.
+- Vorschlag (EN): The eternal person of the Son humbled himself by taking a complete human nature, not by giving up anything of his deity. The one Son is truly God and truly man.
+- Vorschlag (DE): Die ewige Person des Sohnes erniedrigte sich, indem er eine vollständige menschliche Natur annahm, nicht indem er etwas von seiner Gottheit aufgab. Der eine Sohn ist wahrhaft Gott und wahrhaft Mensch.
+- Gewicht: wichtig
+
+### Teil 4, Hungry, tired and thirsty
+- Im Englischen steht: He received in order to give.
+- Problem: Johannes erzählt, dass Jesus um Wasser bat und der Frau lebendiges Wasser anbot, aber nicht, dass sie ihm tatsächlich Wasser gab. Die Wirkung seiner Bitte auf das Gespräch ist eine naheliegende Beobachtung.
+- Beleg: Johannes 4,7–15.28.
+- Vorschlag (EN): He humbled himself to ask for a drink, opening the conversation in which he offered her living water.
+- Vorschlag (DE): Er erniedrigte sich dazu, um etwas zu trinken zu bitten, und eröffnete so das Gespräch, in dem er ihr lebendiges Wasser anbot.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, I thirst
+- Im Englischen steht: The fountain of life was dry. Why? Because he was taking our place, entering our lack, our curse and our death, so that we could share his fullness.
+- Problem: Das Bild ist bewegend, aber im Zusammenhang der Studie besonders missverständlich. Die göttliche Lebensquelle ist am Kreuz nicht versiegt; der Sohn erlitt wirklichen menschlichen Durst. Johannes nennt ausdrücklich die Erfüllung der Schrift. Die stellvertretende Deutung ist aus dem weiteren biblischen Zeugnis gut begründet, nicht allein aus dem Durstwort.
+- Beleg: Johannes 19,28–30; Psalm 69,21; Galater 3,13; 2. Korinther 8,9; Hebräer 2,14–18.
+- Vorschlag (EN): The source of life himself truly knew bodily thirst. In fulfilling Scripture and bearing the curse for us he entered the depths of human need, without his divine life ever running dry.
+- Vorschlag (DE): Die Quelle des Lebens selbst erlebte wirklichen körperlichen Durst. Indem Christus die Schrift erfüllte und für uns den Fluch trug, erfuhr er die Tiefe menschlicher Bedürftigkeit, ohne dass sein göttliches Leben je versiegte.
+- Gewicht: wichtig
+
+### Teil 4, Life laid down, not taken
+- Im Englischen steht: Every other person who has ever died had their life taken from them. […] He did not die because he ran out of strength or because events overpowered him.
+- Problem: Auch Menschen können freiwillig ihr Leben für andere hingeben (Johannes 15,13). Christi Einzigartigkeit liegt nicht allein in seiner Freiwilligkeit, sondern in seiner göttlichen Vollmacht, sein Leben wiederzunehmen, im Auftrag des Vaters. Seine freiwillige Hingabe verneint auch nicht die physischen Ursachen seines wirklichen menschlichen Todes oder die Verantwortung derer, die ihn töteten.
+- Beleg: Johannes 10,17–18; 15,13; Apostelgeschichte 2,23–24; Hebräer 5,7–9.
+- Vorschlag (EN): Others may willingly sacrifice their lives, but Jesus uniquely has authority both to lay his life down and to take it up again, in obedience to his Father. The suffering and killing inflicted on him were real, yet he freely gave himself for us.
+- Vorschlag (DE): Auch andere Menschen können ihr Leben freiwillig opfern. Doch Jesus allein hat im Gehorsam gegenüber seinem Vater die Vollmacht, sein Leben hinzugeben und es wieder an sich zu nehmen. Das Leiden und die Tötung waren wirklich, und doch gab er sich für uns aus freien Stücken hin.
+- Gewicht: wichtig
+
+### Teil 4, Life that death could not hold
+- Im Englischen steht: Death works by draining. It starves the body of breath and blood until nothing is left. But on Good Friday death met someone who did not draw his life from anything outside himself.
+- Problem: Der physiologische Satz ist zu pauschal (nicht jeder Tod verläuft durch Blut- oder Atemverlust). Vor allem hatte Jesus als wahrer Mensch einen Leib, der Atem und Nahrung benötigte und wirklich starb. Der Tod konnte den menschgewordenen Sohn nicht festhalten, aber seine Unabhängigkeit als Gott sollte nicht unmittelbar auf sein menschliches körperliches Leben übertragen werden.
+- Beleg: Johannes 19,30–35; Apostelgeschichte 2,24–32; Hebräer 2,14–15; 1689 Bekenntnis 8.2,8.4.
+- Vorschlag (EN): Death ends a creature’s bodily life. Jesus truly died in his human nature, yet the eternal Son did not cease to live as God. The Father raised him bodily, fulfilling his promise; death could not hold him.
+- Vorschlag (DE): Der Tod beendet das leibliche Leben eines Geschöpfes. Jesus starb wirklich in seiner menschlichen Natur, doch der ewige Sohn hörte nicht auf, als Gott zu leben. Der Vater erweckte ihn leiblich und erfüllte seine Verheissung: Der Tod konnte ihn nicht festhalten.
+- Gewicht: wichtig
