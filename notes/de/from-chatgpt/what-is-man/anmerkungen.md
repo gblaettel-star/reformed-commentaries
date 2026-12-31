@@ -102,3 +102,36 @@
 - Gewicht: wichtig
 
 - Übersetzungshinweis: Die englischsprachigen Organisationen wurden gemäss Auftrag durch die allgemeine Formulierung ersetzt.
+
+## Teil 3
+
+### Teil 3, Male and female / Made for relationship: Dreieinigkeit als Analogie
+- Im Englischen steht: The Father, Son and Spirit are equal in glory and distinct as persons. Unity without sameness is woven into the life of God. ... Because we image a God who is never alone. “God is love” (1 John 4:8), and love needs someone to love.
+- Problem: Es ist wahr, dass die Personen der Dreieinigkeit in der einen göttlichen Wesenheit gleich sind. Die Analogie belegt aber weder Geschlechterunterschiede noch bestimmte Ehe- und Gemeindefunktionen. Die Unterschiede zwischen göttlichen Personen sind nicht gleichartig mit Unterschieden geschaffener Menschen; der eine Gott braucht auch kein von ihm verschiedenes Gegenüber, um Liebe sein zu können. 1. Mose 2,18 nennt konkret das Alleinsein Adams und seine ihm entsprechende Hilfe. Die allgemeine Anwendung auf Gemeinschaft ist sinnvoll, die behauptete kausale Herleitung aus dem innergöttlichen Leben zu bestimmt.
+- Beleg: 1. Mose 2,18–24; 1. Johannes 4,7–12 (Gottes Liebe in der Sendung seines Sohnes); Johannes 17,24; Bekenntnis von 1689, 2.2–3.
+- Vorschlag EN: Equality does not require sameness. We see this supremely, though only by analogy, in the one God who eternally exists in three distinct, equally glorious persons. Scripture shows God's eternal love and creates a context for our calling to love, but the distinct callings of men and women must be established from the passages that address them directly.
+- Vorschlag DE: Gleichwertigkeit setzt keine Gleichförmigkeit voraus. In höchster, wenn auch nur analoger Weise sehen wir das in dem einen Gott, der ewig in drei unterschiedenen, gleich herrlichen Personen existiert. Gottes ewige Liebe gibt unserem Liebesauftrag seinen Rahmen. Die unterschiedlichen Aufgaben von Mann und Frau müssen jedoch aus den Stellen begründet werden, die unmittelbar von ihnen handeln.
+- Gewicht: wichtig
+
+### Teil 3, Made for relationship: Familie Gottes und Einsamkeit
+- Im Englischen steht: Marriage is the first answer to Adam’s loneliness, but not the only one. ... And it gives every believer a family in the church.
+- Problem: Sehr gut, dass Ehelosigkeit wertgeschätzt wird. Eine kleine Präzisierung: Gott gibt Adam in 1. Mose 2 eine ihm entsprechende Hilfe und stiftet die Ehe; der Text beschreibt nicht ausdrücklich Adams subjektives Gefühl der Einsamkeit. Der Gemeindeauftrag bedeutet zudem nicht, dass jeder Christ die verheissene Gemeinschaft bereits erfährt.
+- Beleg: 1. Mose 2,18–24; Markus 3,31–35; 1. Korinther 7,32–35; 12,12–27.
+- Vorschlag EN: Marriage is God's first answer to Adam's being alone, but marriage is not the only form of human fellowship. ... In the church God gives believers a family, which we are called to make a lived reality for those who are alone.
+- Vorschlag DE: Die Ehe ist Gottes erste Antwort auf Adams Alleinsein, aber sie ist nicht die einzige Form menschlicher Gemeinschaft. ... In der Gemeinde gibt Gott den Gläubigen eine Familie. Wir sind gerufen, diese Gemeinschaft für Menschen, die allein sind, erfahrbar zu machen.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Made to work: Offenbarung 21,24
+- Im Englischen steht: something of the world’s best work seems to be gathered into the new creation.
+- Problem: Die Vorsicht ‹seems› ist wichtig und wurde erhalten. Johannes greift Jesaja 60 auf, wo Völker und Könige ihre Herrlichkeit nach Zion bringen. Ob damit die Kontinuität konkreter kultureller Werke gemeint ist, wird nicht gesagt. Der sichere Schwerpunkt liegt in der eschatologischen Ehre Gottes und des Lammes und der gereinigten Völkerwelt.
+- Beleg: Jesaja 60,3–14; Offenbarung 21,22–27.
+- Vorschlag EN: The kings' glory may suggest continuity between human cultural life and the new creation, although the vision does not specify which works endure. Its clear point is that the nations' glory belongs in God's holy city.
+- Vorschlag DE: Die Herrlichkeit der Könige könnte auf eine Verbindung zwischen dem menschlichen Kulturleben und der neuen Schöpfung hinweisen, doch die Vision sagt nicht, welche Werke bleiben. Klar ist: Die Herrlichkeit der Völker gehört in Gottes heilige Stadt.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Studientitel
+- Im Englischen steht: Biblical Manhood; Biblical Womanhood; Singleness.
+- Problem: Kein sachliches Problem. Die vorläufigen Titel sind verständlich. Alternativen kommen ohne englisches Fremdwort oder klingen weniger nach einer Gebrauchsanleitung.
+- Vorschlag EN: Original beibehalten.
+- Vorschlag DE: ‹Mann sein nach Gottes Plan› und ‹Frau sein nach Gottes Plan› bilden ein gutes Paar; alternativ ‹Mannsein nach der Bibel› und ‹Frausein nach der Bibel›. Für ‹Als Single leben› wäre ‹Unverheiratet leben› möglich, auch für Verwitwete.
+- Gewicht: Geschmackssache
