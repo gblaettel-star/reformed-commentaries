@@ -263,3 +263,48 @@ Auch unter den deutschen Bibelübersetzungen gibt es verschiedene Ansätze. Die 
 - Vorschlag EN: In 1841, at the age of thirty-five, Müller described how he began his mornings by meditating on Scripture, letting the text lead him into confession, thanksgiving and prayer.
 - Vorschlag DE: 1841, im Alter von fünfunddreissig Jahren, beschrieb Müller, wie er den Morgen mit Nachsinnen über die Schrift begann und sich vom Text zum Bekenntnis, zum Dank und zum Gebet führen liess.
 - Gewicht: kleiner Hinweis
+
+### Teil 7, History and archaeology: Politarchen, Bethesda, Pilatus, Mescha und Tel Dan
+- Im Englischen steht: Titles of officials in Acts once thought mistaken ... The pool of Bethesda ... once dismissed as a theological invention ... The Tel Dan inscription (1993) mentions the “house of David” ...
+- Prüfung: Die Politarchen (Apostelgeschichte 17,6.8) sind epigraphisch belegt, Bethesda als Anlage mit fünf Säulenhallen ist archäologisch plausibel identifiziert. Der Pilatusstein bezeugt den Namen und Titel Präfekt; die Inschrift wurde 1961 in Caesarea gefunden. Die Mescha-Stele wurde 1868 in Diban entdeckt und erwähnt die Rückgewinnung israelitisch beherrschter Gebiete; die Datierung auf das 9. Jahrhundert v. Chr. ist belegt. Das erste Fragment von Tel Dan wurde 1993 gefunden, die weiteren 1994; die Lesung ‹Haus David› ist die weit überwiegende Forschungsmeinung. Der Satz, Bethesda sei einst als theologische Erfindung abgetan worden, sollte nur mit konkretem Beleg bleiben. Diese Funde unterstützen die Historizität bestimmter Angaben, nicht unmittelbar jedes Ereignis der jeweiligen Erzählung.
+- Beleg: Israel Museum, https://www.imj.org.il/en/node/6580989 ; Louvre, https://collections.louvre.fr/ark%3A/53355/cl010120339 ; Jewish Museum, https://thejewishmuseum.org/wp-content/uploads/2025/07/JM_Collection_Tel_Dan_Section_Text_FINAL-2.pdf ; New Testament Studies, https://www.cambridge.org/core/journals/new-testament-studies/article/pre70-ce-dating-of-the-gospel-of-john-there-is-in-jerusalem-a-pool-which-has-five-porticoes-52/6EB521B72901E535E1BB31A1A1473C94
+- Vorschlag EN: Archaeology independently confirms a number of historical details: the title of the politarchs, the pool complex at Bethesda, Pilate's name and office, Mesha of Moab, and, on the widely accepted reading of the Tel Dan inscription, the house of David.
+- Vorschlag DE: Archäologische Funde bestätigen unabhängig eine Reihe geschichtlicher Einzelheiten: den Titel der Politarchen, die Teichanlage von Bethesda, den Namen und das Amt des Pilatus, Mesa von Moab und, nach der weithin anerkannten Lesung der Inschrift von Tel Dan, das Haus David.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, History and archaeology: Hiskiatunnel und Kores-Zylinder
+- Im Englischen steht: Hezekiah’s tunnel and the Cyrus Cylinder, recording Cyrus’s policy of returning exiled peoples (compare Ezra 1), add to a growing case.
+- Problem: Der Siloamtunnel ist eisenzeitlich datiert und wird häufig mit Hiskia verbunden, doch die Siloaminschrift nennt keinen König und neuere Forschungsbeiträge erwägen ein höheres Alter. Der Kores-Zylinder erwähnt die Rückführung von Kultbildern und Bewohnern von Orten in Mesopotamien bzw. benachbarten Regionen, nicht ausdrücklich Juda, Jerusalem oder die jüdischen Exilierten. Er ist ein wichtiger Kontext für Esra 1, kein unabhängiges Protokoll des dort genannten Erlasses.
+- Beleg: Frumkin et al., Nature (2003), https://www.nature.com/articles/nature01875 ; Reich und Shukron (2011), https://www.tandfonline.com/doi/abs/10.1179/033443511x13099584885268 ; British Museum, Cyrus Cylinder, Objekt 1880,0617.1941.
+- Vorschlag EN: The ancient Siloam Tunnel, commonly associated with Hezekiah, illustrates Jerusalem's Iron Age engineering. The Cyrus Cylinder documents a Persian policy of restoring sanctuaries and resettling some populations, consistent with the setting of Ezra 1, although it does not mention Judah or Jerusalem.
+- Vorschlag DE: Der alte Siloamtunnel, der gewöhnlich mit Hiskia verbunden wird, veranschaulicht die Ingenieurskunst des eisenzeitlichen Jerusalem. Der Kores-Zylinder bezeugt die persische Politik der Wiederherstellung von Heiligtümern und der Rückführung einiger Bevölkerungsgruppen. Das passt zum geschichtlichen Umfeld von Esra 1, obwohl er Juda und Jerusalem nicht erwähnt.
+- Gewicht: wichtig
+
+### Teil 7, Prophecy fulfilled
+- Im Englischen steht: Isaiah 53 was written centuries before Jesus: the Great Isaiah Scroll from Qumran, copied around 125 BC, puts that beyond doubt. ... no bone broken (Psalm 34:20). Coincidence is a hard explanation to sustain.
+- Problem: Die Handschrift belegt, dass Jesaja 53 bereits vor Jesus existierte, bestimmt aber nicht den Zeitpunkt der ursprünglichen Abfassung. Johannes 19,36 greift in der Aussage über die nicht zerbrochenen Knochen wahrscheinlich die Passahvorschrift (2. Mose 12,46; 4. Mose 9,12) auf, möglicherweise zugleich Psalm 34,20. Psalm 34 verheisst im ursprünglichen Zusammenhang Gottes Fürsorge für den Gerechten, keine isolierte direkte Vorhersage. Auch Sacharja 9,9 könnte Jesus bewusst erfüllen; deshalb nicht alle Lehrbeispiele als gleichartige statistisch unabhängige Vorhersagen behandeln.
+- Beleg: Jesaja 53; Johannes 12,12–16; 19,36; 2. Mose 12,46; Psalm 34; Israel Museum, Great Isaiah Scroll.
+- Vorschlag EN: The Great Isaiah Scroll establishes that this prophecy predates Jesus by well over a century. The New Testament presents a convergence of fulfilled promises and patterns, including the unbroken bones of the Passover lamb (Exodus 12:46; John 19:36), with a possible echo of Psalm 34:20.
+- Vorschlag DE: Die grosse Jesajarolle belegt, dass diese Weissagung mehr als ein Jahrhundert vor Jesus vorlag. Das Neue Testament zeigt das Zusammenlaufen erfüllter Verheissungen und Vorausbilder, etwa die nicht zerbrochenen Knochen des Passahlamms (2. Mose 12,46; Johannes 19,36), möglicherweise auch einen Anklang an Psalm 34,20.
+- Gewicht: wichtig
+
+### Teil 7, One story, many authors
+- Im Englischen steht: Some forty authors wrote over about fifteen hundred years, in three languages, on three continents.
+- Problem: Verfasserzahl und Zeitraum sind ungefähre Schätzungen, die von Autorschaftsannahmen und Datierungen abhängen. Die drei Sprachen sind gut belegt. Die drei Kontinente sind für die Schauplätze der Bibel richtig, aber nicht als gesicherte Aussage über alle Abfassungsorte; etwa ein ägyptischer Abfassungsort bestimmter Bücher lässt sich nicht sicher belegen. Johannes 1,29 erinnert an die breite alttestamentliche Opferthematik, nicht ausschliesslich das Passah; 1. Korinther 5,7 bezeichnet Christus ausdrücklich als Passah.
+- Vorschlag EN: Many authors wrote across centuries, in Hebrew, Aramaic and Greek, in widely different historical settings. ... Christ is our Passover lamb (1 Corinthians 5:7).
+- Vorschlag DE: Viele Verfasser schrieben über Jahrhunderte hinweg auf Hebräisch, Aramäisch und Griechisch in sehr unterschiedlichen geschichtlichen Verhältnissen. ... Christus ist unser Passahlamm (1. Korinther 5,7).
+- Gewicht: kleiner Hinweis
+
+### Teil 7, The resurrection
+- Im Englischen steht: ... very likely in Jerusalem when he met Peter and James ... so that they could still be asked. In Jerusalem even Jesus’ opponents did not deny the empty tomb; they tried to explain it away ...
+- Problem: Die frühe Tradition in 1. Korinther 15,3–8 ist ein sehr starker Beleg für den frühen Auferstehungsglauben. Paulus nennt den Ort und Zeitpunkt des Empfangs nicht. Jerusalem ist plausibel, Damaskus ebenfalls möglich. Die noch lebenden Zeugen können eine Einladung zur Nachprüfung darstellen, doch der Text berichtet nicht, ob die Korinther tatsächlich einzelne Zeugen aufsuchten. Matthäus bezeugt die Gegenerzählung der Hohenpriester und Ältesten; uns liegt kein selbständiges zeitgenössisches gegnerisches Zeugnis vor. Nicht verallgemeinern auf alle Gegner Jesu.
+- Vorschlag EN: Paul passes on an early tradition he had received, possibly when he met Peter and James in Jerusalem. He notes that most of the five hundred witnesses were still alive. According to Matthew 28:11–15, some of Jesus' opponents in Jerusalem sought to explain the empty tomb rather than deny it.
+- Vorschlag DE: Paulus gibt eine frühe Überlieferung weiter, die er empfangen hatte, möglicherweise bei seiner Begegnung mit Petrus und Jakobus in Jerusalem. Er bemerkt, dass die meisten der fünfhundert Zeugen noch lebten. Nach Matthäus 28,11–15 versuchten einige Gegner Jesu in Jerusalem, das leere Grab zu erklären, statt es zu bestreiten.
+- Gewicht: wichtig
+
+### Teil 7, The witness of the Spirit
+- Im Englischen steht: Calvin taught ... “the same Spirit, therefore, who has spoken through the mouths of the prophets must penetrate into our hearts to persuade us that they faithfully proclaimed what had been divinely commanded” ... he was baptised at the first water they came to.
+- Prüfung: Das Calvin-Zitat ist korrekt der Institutio I,7,4 zugeordnet; vgl. die Übersetzung von Henry Beveridge, https://www.calvininstitutes.org/book-1/1-7 . Apostelgeschichte 8,36 sagt, dass sie an ein Wasser kamen, nicht ausdrücklich, dass dies die erste Wasserstelle war. Der Geist wirkt im Geschehen (8,29.39); Lukas sagt nicht ausdrücklich, der Geist sei ‹in den Worten› gewesen. Es ist eine plausible theologische Deutung.
+- Vorschlag EN: The Spirit directed Philip to the official, and Philip proclaimed Jesus to him from the Scripture. When they came to some water, the official was baptised.
+- Vorschlag DE: Der Geist führte Philippus zu dem Hofbeamten, und Philippus verkündigte ihm von der Schrift ausgehend Jesus. Als sie an ein Wasser kamen, liess sich der Beamte taufen.
+- Gewicht: kleiner Hinweis
