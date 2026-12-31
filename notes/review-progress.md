@@ -109,7 +109,7 @@ Single notes in other chapters were corrected in the trial (v5683–5684). That 
 - How it works: `data/de/<study>.json` in the shape of the English; add the study to `DE_BOOKS` and its German title and subtitle to `DE_STUDIES` in index.html; name other studies as `<em data-study="id">German title</em>` (the app links them and adds «auf Englisch» while they have no German). Then de_check and `de_track.py baseline`.
 - `grace-and-effort` (Aus Gnade mit ganzer Kraft): Garry has started reading it and finds it good (31 Dec 2026). ChatGPT checked parts 3 and 4; the corrections are in.
 - Agreed with Garry (31 Dec 2026): go on, the shelf Growing in Christ first; ChatGPT checks every part (method at the end of `notes/de/TRANSLATE.md`), with special care for titles and introductions. Titles: `notes/de/study-titles.md`.
-- Done and fully checked: `grace-and-effort`, `new-believer`, `prayer`, `spiritual-disciplines`, `more-than-imagined`.
+- Done and fully checked: `grace-and-effort`, `new-believer`, `prayer`, `spiritual-disciplines`, `more-than-imagined`, `discipleship`.
 
 ## Light pass over the Old Testament with the new rules (30 Dec 2026)
 - Asked for by Garry: do the summaries and bold openings say more than the notes beneath them? English, all 39 books (rules 60–74).

@@ -242,3 +242,10 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - «Hand und Fuss haben» means to be well thought out, not to be physical; «an Leib und Leben» means danger. «Durchsichtig für Gott» means God sees through us: «In unserem Leben scheint er durch».
 - A woman is «Christin», not «Christ».
 - Add no safeguard the English doesn't have (such as «und an ihn glauben»).
+
+### From «Jesus nachfolgen» (31 Dec 2026)
+- "Discipleship" has no single German word: «Nachfolge» for following Jesus, «jemanden in der Nachfolge begleiten» for helping another; not «Jüngerschaft» in running text.
+- "Make disciples" needs an object: «Menschen zu Jüngern machen».
+- Ages: «Mitte fünfzig», not «in den Fünfzigern» (the decade). A «guter Ruf» is moral, "reputation" here is «Ansehen».
+- Watch «ihre/seine» with two women or two men in a sentence: «als deren Gesundheit nachliess».
+- When ChatGPT follows the English against the Bible, the Bible wins: the Bereans of Acts 17:11 were Jews in a synagogue (the English was corrected).

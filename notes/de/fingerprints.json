@@ -2915,6 +2915,64 @@
    ]
   }
  },
+ "discipleship": {
+  "0": {
+   "fields": {
+    "essay": "a36b236871e6",
+    "ref": "954624537485",
+    "title": "fb6226dd22c5"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "0e52a814a25a",
+    "ref": "22d60c4223e8",
+    "title": "3e07bb8e1bc2"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "e6b8208ebf9e",
+    "ref": "16daf8549c22",
+    "title": "bd0cc315a9c4"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "773791572aec",
+    "ref": "4bf5d4f68274",
+    "title": "2c8de1ac01b2"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "0293d5c9a83a",
+    "ref": "2e00a11533b5",
+    "title": "aaac74f5a0b5"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "f9ef049a228c",
+    "ref": "b7a048ef7fb4",
+    "title": "6d59c5ecd9d3"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "31999f6bd4ba",
+    "ref": "03b33afdbece",
+    "title": "ec7120d81611"
+   },
+   "vbv": []
+  }
+ },
  "ephesians": {
   "0": {
    "fields": {

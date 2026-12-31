@@ -10,6 +10,13 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | good-works | Gute Werke |
 | more-than-imagined * | Mehr, als du denkst |
 | spiritual-disciplines * | Geistliche Übungen |
+| discipleship * | Jesus nachfolgen |
+| union-with-christ | Mit Christus vereint |
+| missions-nations | Mission und die Völker |
+| courage | Mut |
+| fear-of-man | Menschenfurcht |
+| christian-parenting | Christliche Erziehung |
+| busy-tired | Gehetzt, müde und rastlos |
 | perfectionism | Perfektionismus und Selbstverurteilung |
 | grace-of-god | Die Gnade Gottes |
 | person-work-of-christ | Wer Christus ist und was er getan hat |
