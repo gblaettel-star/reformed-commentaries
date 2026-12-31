@@ -95,3 +95,35 @@
 - Vorschlag EN: Peter calls believers to reverent, holy conduct both because their Father judges impartially and because they have been redeemed from their former empty way of life with Christ's precious blood (1 Peter 1:17–19).
 - Vorschlag DE: Petrus ruft die Gläubigen zu einem ehrfürchtigen, heiligen Lebenswandel auf, weil ihr Vater ohne Ansehen der Person richtet und weil sie mit Christi kostbarem Blut aus ihrem früheren vergeblichen Wandel erlöst wurden (1. Petrus 1,17–19).
 - Gewicht: wichtig
+
+### Teil 3, The fear that love casts out
+- Im Englischen steht: The answer is in John’s own explanation: the fear that love casts out is the fear that “has to do with punishment”.
+- Problem: Die Deutung ist im Gerichtszusammenhang richtig. Das griechische kolasis bezeichnet Strafe; die Elberfelder 1905 hat ‹Pein›. Johannes spricht von der Vervollkommnung der Liebe und Freimut am Gerichtstag, nicht von einem Test, ob jemand überhaupt noch Angst empfindet. Die Übersetzung erklärt den Elberfelder-Wortlaut.
+- Beleg: 1. Johannes 4,15–19.
+- Vorschlag EN: John addresses fear of punishment in view of the day of judgment, and shows how God's prior love brings growing confidence. He is not saying that a believer will never experience fear.
+- Vorschlag DE: Johannes spricht von der Angst vor Strafe angesichts des Gerichtstages und zeigt, wie Gottes vorausgehende Liebe uns wachsende Zuversicht schenkt. Er sagt nicht, dass Gläubige nie mehr Angst empfinden.
+- Gewicht: wichtig
+
+### Teil 3, Those he draws near
+- Im Englischen steht: It is not a barrier to grace but the posture in which grace is received.
+- Problem: Gute seelsorgerliche Absicht, doch leicht als zusätzliche Vorbedingung für den Gnadenempfang zu verstehen. In Psalm 130,4 bringt gerade die Vergebung Gottesfurcht hervor, und Jeremia 32,40 bezeichnet sie als Gottes Gabe.
+- Beleg: Psalm 130,4; Jeremia 32,40; Epheser 2,8–9.
+- Vorschlag EN: It is not a barrier to grace or a condition we must meet before receiving it; it is a reverent response that God's grace produces.
+- Vorschlag DE: Sie ist weder ein Hindernis für die Gnade noch eine Bedingung, die wir vor ihrem Empfang erfüllen müssten. Sie ist die ehrfürchtige Antwort, die Gottes Gnade hervorbringt.
+- Gewicht: wichtig
+
+### Teil 3, Fear grows with love
+- Im Englischen steht: Mature Christians do not fear God less than new believers; they fear him more, and love him more, at the same time.
+- Problem: Als Ideal richtig, aber geistliches Wachstum ist nicht immer geradlinig. Ein reifer Gläubiger kann zeitweise schwache Gefühle oder Anfechtungen erleben; die Reife darf nicht am Ausmass empfundenen Erzitterns festgemacht werden.
+- Beleg: Psalm 42,5–11; 2. Petrus 3,18.
+- Vorschlag EN: Christian maturity normally deepens both reverence and love, even in seasons when our feelings are weak.
+- Vorschlag DE: Geistliche Reife vertieft gewöhnlich Ehrfurcht und Liebe zugleich, selbst in Zeiten, in denen unsere Gefühle schwach sind.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Three people
+- Im Englischen steht: Abraham’s fear was not terror. It was a love for God greater than his love for the son he had waited for, and a trust that God would provide.
+- Problem: 1. Mose 22,12 bestätigt Abrahams Gottesfurcht durch seinen Gehorsam. Der Erzähler beschreibt nicht seine genaue emotionale Erfahrung oder einen quantitativen Vergleich seiner Liebe. Hebräer 11,17–19 bezeugt sein Vertrauen auf Gottes Macht, Isaak aufzuerwecken.
+- Beleg: 1. Mose 22,8–12; Hebräer 11,17–19.
+- Vorschlag EN: Abraham's obedience showed that he feared God even when surrendering his beloved son. Hebrews tells us that he trusted God's power even to raise the dead.
+- Vorschlag DE: Abrahams Gehorsam zeigte, dass er Gott selbst dann fürchtete, als er bereit war, seinen geliebten Sohn hinzugeben. Der Hebräerbrief sagt, dass er sogar auf Gottes Macht vertraute, Tote aufzuerwecken.
+- Gewicht: wichtig
