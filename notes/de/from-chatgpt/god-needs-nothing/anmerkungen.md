@@ -93,3 +93,31 @@
 - Vorschlag (EN): God chose Israel out of his own love and faithfulness to his promise. So too, in Christ, the ground of his saving love for us is in him, not in our usefulness.
 - Vorschlag (DE): Gott erwählte Israel aus eigener Liebe und in Treue zu seiner Verheissung. Auch für uns in Christus liegt der Grund seiner rettenden Liebe in ihm selbst und nicht in unserer Nützlichkeit.
 - Gewicht: wichtig
+
+## Teil 3
+
+### Teil 3, Unworthy servants
+- Im Englischen steht: Augustine said that when God crowns our good works, he is crowning his own gifts.
+- Problem: Die Zuschreibung ist bestätigt; Augustinus macht den Gedanken ausdrücklich in De gratia et libero arbitrio, Kap. 6 (Abschnitt 15), und Brief 194,5,19 geltend. Eine Präzisierung mit Quellenangabe wäre für den Leser hilfreich. Er schliesst nicht die wirkliche Verantwortung und das Wirken der Menschen aus, sondern bestreitet, dass diese unabhängig von der Gnade einen Anspruch erwürben.
+- Beleg: Augustinus, On Grace and Free Will, Kap. 6, https://www.newadvent.org/fathers/1510.htm.
+- Vorschlag (EN): As Augustine explains in On Grace and Free Will (chapter 6), God crowns his own gifts when he rewards the good works his grace has enabled.
+- Vorschlag (DE): Wie Augustinus in Über Gnade und freien Willen (Kapitel 6) erklärt, krönt Gott seine eigenen Gaben, wenn er die guten Werke belohnt, die seine Gnade ermöglicht hat.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, The elder brother
+- Im Englischen steht: A God who needs nothing cannot pay wages. He can only give.
+- Problem: Gottes Unabhängigkeit bedeutet nicht, dass er keine Belohnung gewähren oder sich durch frei gegebene Verheissungen zu etwas verpflichten könnte. Der Kommentar hat mit Matthäus 25,21 selbst gezeigt, dass Gott den Dienst belohnt. Römer 4,4–5 schliesst die Rechtfertigung aufgrund eines erworbenen Lohnanspruchs aus. Ein Lohn aus Gnade bleibt dennoch möglich.
+- Beleg: Römer 4,4–5; Matthäus 25,21; Hebräer 6,10; Bekenntnis von 1689, 7.1 und 16.5–6.
+- Vorschlag (EN): No creature can earn a claim on the God who needs nothing. Even the rewards he has freely promised are gifts of grace.
+- Vorschlag (DE): Kein Geschöpf kann sich beim Gott, der nichts braucht, einen Anspruch verdienen. Selbst die Belohnungen, die er aus freien Stücken verheissen hat, sind Geschenke der Gnade.
+- Gewicht: wichtig
+
+### Teil 3, Worship and service as receiving
+- Im Englischen steht: The God who needs nothing is glorified most when we come to him as needy people and go away filled.
+- Problem: Der Psalm verheisst Gottes Rettung und fordert Dank (Verse 14–15.23). Die Steigerung «most» ist aus diesem Text nicht ableitbar und könnte den Eindruck vermitteln, Gott werde bei andauernder Bedrängnis weniger verherrlicht. Auch vertrauensvolles, beharrliches Dienen ohne erfahrbare Erleichterung ehrt ihn. Anbetung schliesst nicht nur Empfangen, sondern auch die Antwort in Lob, Dank und Gehorsam ein.
+- Beleg: Psalm 50,14–15.23; Habakuk 3,17–19; Hebräer 13,15–16.
+- Vorschlag (EN): The God who needs nothing is glorified when needy people call on him in faith, thank him for his gifts, and trust him even while waiting for deliverance.
+- Vorschlag (DE): Der Gott, der nichts braucht, wird verherrlicht, wenn Bedürftige ihn im Glauben anrufen, ihm für seine Gaben danken und ihm auch dann vertrauen, wenn sie noch auf Rettung warten.
+- Gewicht: kleiner Hinweis
+
+Die Keller-Zuschreibung im Abschnitt zum älteren Bruder ist in seinem Buch The Prodigal God und seiner Predigt The Two Prodigal Sons bestätigt; keine Änderung erforderlich.
