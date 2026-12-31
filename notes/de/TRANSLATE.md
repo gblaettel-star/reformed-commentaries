@@ -364,3 +364,13 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - "Wesleyan" is wider than «methodistisch»: «in der Tradition John Wesleys».
 - «Keine lehrt die Schrift so klar» can be read the wrong way round: use the passive.
 - Famous words of the Heidelberg Catechism, Luther and Augustine: give their usual German form in ‹…›.
+
+### From «Rechtfertigung allein aus Glauben» (31 Dec 2026)
+- The verdict: «gerecht sprechen», «das Urteil ‹gerecht›», «aufgrund dessen, was Christus getan hat». Imputed: «als unser eigenes anrechnen», not «als wäre es unseres» (that sounds like pretending).
+- «Ein Urteil über einen Menschen sprechen» (accusative), not «über ihm».
+- Where the Elberfelder already has the literal word the English explains (Lukas 7,29; 1. Timotheus 3,16; Römer 3,25), turn the explanation round: do not say “literally”.
+- Römer 4,19 in the Elberfelder reads «sah er nicht … an»; the oldest manuscripts have no «nicht». Say so in half a sentence when the English builds on it.
+- “Marked on a curve”: «Gott vergleiche uns miteinander».
+- «Wie prägt X die Art, wie …», «Was ändert sich, wenn …», not «Wie prägt X, wie …».
+- Known German originals: Heidelberger Katechismus 60 and 61; «Christi Blut und Gerechtigkeit, das ist mein Schmuck und Ehrenkleid»; «Wie bekomme ich einen gnädigen Gott?»; «gerecht und Sünder zugleich».
+- `uses-of-the-law` is called «Wozu Gott sein Gesetz gibt»: always look a title up in study-titles.md first.
