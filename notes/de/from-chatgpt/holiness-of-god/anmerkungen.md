@@ -43,3 +43,37 @@
 - Vorschlag (EN): Despite Israel’s repeated rebellion, the Holy One refuses to destroy Ephraim utterly. His holy compassion transcends human vindictiveness; the wider gospel shows the fullness of that mercy in forgiveness.
 - Vorschlag (DE): Trotz Israels wiederholter Auflehnung weigert sich der Heilige, Ephraim ganz zu vernichten. Sein heiliges Erbarmen übersteigt menschliche Vergeltungssucht. Im ganzen Evangelium erkennen wir die Fülle dieses Erbarmens in der Vergebung.
 - Gewicht: kleiner Hinweis
+
+## Teil 2
+
+### Teil 2, Boundaries, curtains and blood
+- Im Englischen steht: Only priests could enter the Holy Place; only the high priest could enter the Most Holy Place, once a year, on the Day of Atonement, “and not without taking blood” (Hebrews 9:7).
+- Problem: Hebräer 9,7 spricht von einmal jährlich. 3. Mose 16 beschreibt jedoch mehrere Handlungen hinter dem Vorhang am selben Versöhnungstag (Räucherwerk, Blut des Stieres, Blut des Bockes). Gemeint ist ein Tag im Jahr, nicht zwingend ein einziger Eintritt in den Raum.
+- Beleg: 3. Mose 16,2.12–15; Hebräer 9,6–7.
+- Vorschlag (EN): Only the high priest could enter the Most Holy Place, on the one appointed day each year, the Day of Atonement, and he could not approach without the prescribed sacrifices.
+- Vorschlag (DE): Das Allerheiligste durfte nur der Hohepriester betreten, am einen dafür bestimmten Tag im Jahr, dem Versöhnungstag. Er durfte Gott nicht ohne die vorgeschriebenen Opfer nahen.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Two shocking stories
+- Im Englischen steht: Their sin was not that they worshipped too much, but that they worshipped on their own terms.
+- Problem: 3. Mose 10,1 benennt ausdrücklich fremdes, nicht gebotenes Feuer. Die genaue Art der Übertretung und ihre Motive werden nicht erklärt; etwaige Vermutungen über die Herkunft der Glut oder Alkoholkonsum sind keine sicheren Tatsachen. Die Anwendung, Gott nicht nach eigenem Gutdünken anzubeten, ist textnah, sofern sie vom konkret berichteten kultischen Vergehen ausgeht.
+- Beleg: 3. Mose 10,1–3.8–11; NET Bible, Übersetzungsanmerkung zu 10,1, https://classic.net.bible.org/passage.php/passage.php?mode=print&passage=Lev+10%3A1-7.
+- Vorschlag (EN): Scripture does not explain every detail of their offence. It tells us that their offering was unauthorized, something God had not commanded, and that those who approached him were to treat him as holy.
+- Vorschlag (DE): Die Schrift erklärt nicht jede Einzelheit ihres Vergehens. Sie sagt uns, dass ihre Darbringung eigenmächtig und nicht von Gott geboten war und dass Gott von denen, die ihm nahen, als heilig geehrt werden will.
+- Gewicht: wichtig
+
+### Teil 2, Two shocking stories
+- Im Englischen steht: The story is not about a small slip, but about a people who had grown casual about the presence of God. […] Uzzah meant well.
+- Problem: Die Erklärung aus dem ganzen falschen Transport ist richtig und wird durch 1. Chronika 15,13 bestätigt. Der unmittelbare Anlass von Ussas Tod ist nach 1. Chronika 13,10 jedoch gerade seine Hand an der Lade; 4. Mose 4,15 warnt ausdrücklich davor, das Heilige zu berühren. 2. Samuel 6,7 nennt das Vergehen, ohne Ussas Motive zu erklären. Die Aussage, er habe es gut gemeint, ist plausibel, aber nicht erwiesen. «Gewachsen nachlässig» beschreibt auch eine nicht erzählte Entwicklung der inneren Haltung.
+- Beleg: 2. Samuel 6,3–7; 1. Chronika 13,9–10; 15,13–15; 4. Mose 4,15.
+- Vorschlag (EN): Uzzah reached out when the oxen stumbled, and Chronicles explicitly says that God struck him because he put his hand on the ark. The broader procession also disregarded the prescribed way of carrying it. His intention may have seemed good, but Israel had not sought God according to his ordinance.
+- Vorschlag (DE): Ussa streckte die Hand aus, als die Rinder ins Straucheln gerieten. Die Chronika sagt ausdrücklich, dass Gott ihn schlug, weil er seine Hand an die Lade gelegt hatte. Auch der ganze übrige Transport missachtete die vorgeschriebene Art des Tragens. Seine Absicht mag gut gewesen sein, doch Israel hatte Gott nicht nach seiner Vorschrift gesucht.
+- Gewicht: wichtig
+
+### Teil 2, Our worship today
+- Im Englischen steht: Leviticus 10 still speaks to the believer who drifts into casual worship: arriving late, scrolling a phone during prayer, singing words without thinking.
+- Problem: Die praktische Mahnung ist verständlich. Angesichts der tödlichen Gerichtserzählung können verspätetes Erscheinen (auch aus unverschuldeten Gründen) und Ablenkung jedoch fälschlich wie gleichartige kultische Vergehen Nadabs und Abihus wirken. Der Übergang sollte bewusst die Andersartigkeit des alten Kultdienstes und die heutige, durch Christus eröffnete Nähe samt Ehrfurcht unterscheiden.
+- Beleg: 3. Mose 10,1–3; Hebräer 10,19–22; 12,28–29.
+- Vorschlag (EN): The judgment in Leviticus 10 warns us not to treat worship thoughtlessly. Though we approach God confidently through Christ rather than under the old priestly arrangements, we should still worship with reverence and gratitude.
+- Vorschlag (DE): Das Gericht in 3. Mose 10 warnt uns davor, den Gottesdienst gedankenlos zu behandeln. Obwohl wir Gott mit Zuversicht durch Christus nahen und nicht unter den alten priesterlichen Anordnungen stehen, beten wir ihn weiterhin mit Ehrfurcht und Dankbarkeit an.
+- Gewicht: kleiner Hinweis
