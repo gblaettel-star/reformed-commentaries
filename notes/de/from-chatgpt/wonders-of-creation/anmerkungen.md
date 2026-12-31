@@ -236,3 +236,24 @@
 - Vorschlag EN: Around three weeks after fertilisation, the developing heart tube begins to contract rhythmically. Fingerprints develop in the womb and are remarkably individual, even in identical twins.
 - Vorschlag DE: Etwa drei Wochen nach der Befruchtung beginnt der sich entwickelnde Herzschlauch, sich rhythmisch zusammenzuziehen. Fingerabdrücke bilden sich im Mutterleib und sind erstaunlich individuell, selbst bei eineiigen Zwillingen.
 - Gewicht: kleiner Hinweis
+
+### Teil 6, What creation cannot tell us: Tod und Verderben
+- Im Englischen steht: when sin came into the world, “death through sin” came with it.
+- Problem: Römer 5,12–21 handelt ausdrücklich vom Tod der Menschen in Adam und der Gnade in Christus. Römer 8,20–22 lehrt die Unterwerfung der Schöpfung unter Vergänglichkeit, legt aber die naturgeschichtlichen Einzelheiten nicht dar. Es ist sinnvoll, die feste Überzeugung über den menschlichen Tod ausdrücklich zu benennen, damit nicht der Eindruck entsteht, Römer 5,12 entscheide allein die Frage nach jedem vor dem Fall auftretenden biologischen Tod oder nach Erdbeben.
+- Vorschlag EN: When human sin came into the world, death came to humanity through sin (Romans 5:12). Creation too has been subjected to futility and groans awaiting its liberation (Romans 8:20–22).
+- Vorschlag DE: Als die Sünde des Menschen in die Welt kam, kam durch die Sünde auch der Tod zu allen Menschen (Römer 5,12). Auch die Schöpfung ist der Nichtigkeit unterworfen und seufzt in Erwartung ihrer Befreiung (Römer 8,20–22).
+- Gewicht: wichtig
+
+### Teil 6, The Maker came: Stall und Offenbarung Gottes
+- Im Englischen steht: The One who named the stars was born in a stable. ... Creation shows us God's hands. Only Jesus shows us God's heart.
+- Problem: Lukas 2,7 sagt, dass Jesus in eine Krippe gelegt wurde; ein Stall ist naheliegend, wird aber nicht ausdrücklich erwähnt. Die Gegenüberstellung von Händen und Herz ist eingängig, aber zu absolut: Die Schöpfung zeigt bereits Gottes Güte, wie der Teil selbst sagt (Apostelgeschichte 14,17); auch die alttestamentlichen Offenbarungen haben Gottes Herz wirklich gezeigt. In Christus tritt diese Offenbarung in ihrer Fülle und in rettender Weise hervor (Johannes 1,14–18; Hebräer 1,1–3).
+- Vorschlag EN: The One who named the stars was laid in a manger. ... Creation shows us God's power, wisdom and kindness. In Jesus Christ we see the fullness of God's glory and learn his saving love.
+- Vorschlag DE: Der den Sternen ihre Namen gab, wurde in eine Krippe gelegt. ... Die Schöpfung zeigt uns Gottes Macht, Weisheit und Güte. In Jesus Christus sehen wir Gottes Herrlichkeit in ihrer Fülle und lernen seine rettende Liebe kennen.
+- Gewicht: wichtig
+
+### Teil 6, Living with wonder: Sprecher und Psalmschluss
+- Im Englischen steht: Even the wonders in this study, God says, “are but the outskirts of his ways” (Job 26:14). ... Psalm 104 ends, “I will sing ...” (Psalm 104:33).
+- Problem: In Hiob 26,14 spricht Hiob, nicht Gott (26,1). Psalm 104,33 steht im Schlussabschnitt; danach folgen noch die Verse 34–35. Auch Offenbarung 4,11 zeichnet die Ältesten als Sprechende, nicht ausdrücklich als Singende (das neue Lied folgt in 5,9). Der Sinn der jeweiligen Anwendungen stimmt.
+- Vorschlag EN: Even the wonders in this study, as Job says, “are but the outskirts of his ways” (Job 26:14). ... Near the end of Psalm 104 we read (Psalm 104:33) ... The elders in heaven declare (Revelation 4:11) ...
+- Vorschlag DE: Selbst die Wunder in dieser Studie sind, wie Hiob sagt, nur die Säume von Gottes Wegen (Hiob 26,14). ... Gegen Ende von Psalm 104 lesen wir (Psalm 104,33) ... Die Ältesten im Himmel rufen aus (Offenbarung 4,11) ...
+- Gewicht: wichtig
