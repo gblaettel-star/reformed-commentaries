@@ -36,3 +36,39 @@
 - Vorschlag EN: Calvin compares Scripture to spectacles (Institutes I.6.1); the Westminster Confession (1.1) speaks of preserving and spreading the truth through its written form.
 - Vorschlag DE: Calvin vergleicht die Schrift mit einer Brille (Institutio I,6,1); das Westminster-Bekenntnis (1,1) spricht von der Bewahrung und Verbreitung der Wahrheit durch ihre schriftliche Gestalt.
 - Gewicht: kleiner Hinweis
+
+### Teil 2, Breathed out, not breathed into: theopneustos
+- Im Englischen steht: He says that Scripture itself, the written thing, came out from God. Second, it describes all of it.
+- Problem: Theopneustos ist ein prädikatives Adjektiv und bezeichnet die Schrift als von Gott gehaucht (Elberfelder: eingegeben). Die Metapher beschreibt göttlichen Ursprung; sie ist keine vollständige Erklärung des Mechanismus. Grammatisch ist pasa graphē theopneustos kai ōphelimos überwiegend als ‹alle/jede Schrift ist von Gott gehaucht und nützlich› zu verstehen; die mögliche attributive Lesart ‹jede von Gott gehauchte Schrift ist auch nützlich› verschiebt den Schwerpunkt. Der unmittelbare Bezug ist auf die heiligen Schriften, die Timotheus von Kindheit kannte; die Anwendung auf die neutestamentlichen Schriften setzt zusätzlich ihre Anerkennung als Schrift voraus (2. Petrus 3,15–16). Die Elberfelder gibt die übliche Lesart treffend wieder.
+- Vorschlag EN: Paul describes Scripture itself as God-breathed: it has its origin in God. The phrase is most naturally read as “every Scripture is God-breathed and useful”. In context Paul has especially the sacred writings Timothy knew from childhood in mind; the same principle applies to writings recognised as Scripture in the New Testament.
+- Vorschlag DE: Paulus bezeichnet die Schrift selbst als von Gott gehaucht: Sie hat ihren Ursprung in Gott. Die Wendung versteht man am natürlichsten so, dass jede Schrift von Gott eingegeben und nützlich ist. Im Zusammenhang denkt Paulus besonders an die heiligen Schriften, die Timotheus seit seiner Kindheit kannte; derselbe Grundsatz gilt für die im Neuen Testament als Schrift anerkannten Schriften.
+- Gewicht: wichtig
+
+### Teil 2, Down to the words: Matthäus 22,32 und Galater 3,16
+- Im Englischen steht: Jesus argued for the resurrection from three words ... “I am the God of Abraham”, not that he had been ... Paul built an argument on a singular noun.
+- Problem: Die Anzahl der Wörter stimmt weder im englischen Zitat noch im Griechischen (egō eimi ho theos Abraam). Der hebräische Text von 2. Mose 3,6 hat keinen ausdrücklichen Gegenwartsverbalsatz: ‹Ich [bin] der Gott deines Vaters ...›. Die Argumentation Jesu beruht auf Gottes bleibender Bundesbeziehung zu den Patriarchen und Gottes Macht, nicht allein auf der Präsensform. In Galater 3,16 sind hebräisches zera und griechisches sperma kollektiv gebrauchte Einzahlformen. Paulus identifiziert Christus als den entscheidenden Nachkommen, in dem viele zu Abrahams Nachkommen werden (3,29); blosse Grammatik beweist das nicht. Beide Stellen zeigen dennoch Jesu und des Paulus Aufmerksamkeit für den Wortlaut.
+- Vorschlag EN: Jesus grounds the resurrection in God's continuing covenant relationship with Abraham, Isaac and Jacob (Exodus 3:6; Matthew 22:32). Paul attends to the precise wording of the promise, reading its offspring as ultimately fulfilled in Christ, in whom many share that promise.
+- Vorschlag DE: Jesus begründet die Auferstehung mit Gottes bleibender Bundesbeziehung zu Abraham, Isaak und Jakob (2. Mose 3,6; Matthäus 22,32). Paulus achtet auf den genauen Wortlaut der Verheissung und versteht den verheissenen Nachkommen als letztlich in Christus erfüllt, in dem viele an der Verheissung teilhaben.
+- Gewicht: wichtig
+
+### Teil 2, Men spoke from God / Many ways: Textvarianten und Entstehung
+- Im Englischen steht: “who through the mouth of our father David, your servant, said by the Holy Spirit” (Acts 4:25). ... Luke did research. He talked to eyewitnesses ... John wrote from memory.
+- Problem: Die Elberfelder 1905 hat in Apostelgeschichte 4,25 die kürzere Textform ohne ausdrückliche Erwähnung des Heiligen Geistes, daher indirekte Wiedergabe; die längere Lesart ist im kritischen Text gut belegt. Lukas 1,1–4 bezeugt sorgfältige Nachforschung und die Überlieferung der Augenzeugen, sagt aber nicht ausdrücklich, welche er selbst interviewt hat. Auch die genaue Rolle persönlicher Erinnerung bei der Abfassung des Johannesevangeliums lässt sich nicht vollständig rekonstruieren. Johannes 14,26 ist die Verheissung an Jesu Jünger; sie passt gut zur apostolischen Überlieferung.
+- Vorschlag EN: Luke investigated carefully, using testimony handed down by eyewitnesses. The apostolic testimony was also sustained by Christ's promise that the Holy Spirit would remind his disciples of his words.
+- Vorschlag DE: Lukas forschte sorgfältig nach und benutzte die von Augenzeugen überlieferte Kunde. Auch das apostolische Zeugnis wurde durch Christi Verheissung getragen, dass der Heilige Geist seine Jünger an seine Worte erinnern würde.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, God prepared the writers: Warfield
+- Im Englischen steht: B. B. Warfield made the point well: if God wanted to give his people letters like Paul’s, he prepared a Paul to write them.
+- Problem: Sinngemässe Wiedergabe ist gut belegt. Warfield, ‹Inspiration› (International Standard Bible Encyclopaedia, 1915), behandelt ausdrücklich die lange vor Paulus' Bekehrung beginnende Vorbereitung, unterscheidet jedoch Inspiration von blosser Vorsehung: Letztere allein reicht nicht aus, um die göttliche Urheberschaft zu erklären.
+- Beleg: https://bbwarfield.com/works/inspiration/ .
+- Vorschlag EN: Warfield explained that God prepared the biblical writers providentially before the Spirit carried them along in the act of writing.
+- Vorschlag DE: Warfield erklärte, dass Gott die Verfasser durch seine Vorsehung vorbereitete, bevor der Geist sie beim Schreiben leitete.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Jesus' Bible: Erfüllung und Autorität
+- Im Englischen steht: He quoted the narrator of Genesis as the voice of the Creator ... He went to the cross because the Bible said he would.
+- Problem: Matthäus 19,4–5 stellt die Aussage aus 1. Mose 2,24 unter Gottes Autorität (in 1. Mose spricht der Erzähler). Matthäus 5,17–18 bekräftigt die Verbindlichkeit des Gesetzes bis zur Erfüllung, nicht die unveränderte Weitergeltung aller einzelnen Bundesbestimmungen; Johannes 10,35 die Unauflöslichkeit der Schrift. Jesu Tod geschah gemäss dem Heilswillen des Vaters, dem die Schrift Ausdruck gibt, nicht weil ein äusserliches Buch ihn unabhängig von Gottes Willen verpflichtete.
+- Vorschlag EN: Jesus went to the cross in obedience to his Father's saving will, which the Scriptures had foretold and which he came to fulfil.
+- Vorschlag DE: Jesus ging ans Kreuz im Gehorsam gegenüber dem rettenden Willen seines Vaters, den die Schriften vorausgesagt hatten und den er erfüllen wollte.
+- Gewicht: wichtig
