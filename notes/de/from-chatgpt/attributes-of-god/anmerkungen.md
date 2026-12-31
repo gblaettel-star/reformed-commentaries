@@ -105,3 +105,29 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): Jesus repeatedly warned people about hell, yet he wept over Jerusalem as he announced its coming judgment (Luke 19:41–44).
 - Vorschlag (DE): Jesus warnte die Menschen wiederholt vor der Hölle, und doch weinte er über Jerusalem, als er sein kommendes Gericht ankündigte (Lukas 19,41–44).
 - Gewicht: kleiner Hinweis
+
+## Teil 5
+
+### Teil 5, Gott ist Liebe
+- Im Englischen steht: God’s love is not a feeling we must detect in our hearts; it is a fact accomplished in history.
+- Problem: Der seelsorgerliche Punkt ist sehr gut. Doch Gottes Liebe entstand nicht erst in der Geschichte; in 1. Johannes 4,9–10 wird die bereits bestehende Liebe Gottes durch die Sendung des Sohnes offenbart und kommt im Sühnopfer zum Ausdruck. Das entspricht auch der Aussage über die ewige Liebe im vorhergehenden Satz.
+- Beleg: Johannes 17,24; 1. Johannes 4,9–10; Römer 5,8.
+- Vorschlag (EN): God’s love is not a feeling we must detect in our hearts; it has been decisively revealed and demonstrated in history, through the sending and sacrifice of his Son.
+- Vorschlag (DE): Gottes Liebe ist kein Gefühl, nach dem wir in unserem Herzen suchen müssen. Sie ist in der Geschichte durch die Sendung und das Opfer seines Sohnes entscheidend offenbart und erwiesen worden.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Gott ist geduldig
+- Im Englischen steht: Every day the world goes on is a day of God’s patience, and God takes no pleasure in the death of the wicked (Ezekiel 33:11).
+- Problem: Die Aussage über Gottes Geduld ist richtig. Der unmittelbar vorangehende Beleg 2. Petrus 3,9 hat aber eine wichtige Adressierung: gegen euch. Im reformierten Verständnis wird häufig betont, dass die Verzögerung Raum zur Umkehr für die Menschen lässt, die Gott retten wird; andere Ausleger verstehen die Aussage allgemeiner als Ausdruck von Gottes Willen zur Busse aller. Der Text ist kein Beweis, dass Gott seine Erwählung aufgebe oder dass alle gerettet werden. Die Anwendung auf die Geduld gegenüber dem ungläubigen Bruder ist durch Hesekiel 33 und Römer 2 gut getragen und benötigt keinen voreiligen Entscheid über die umstrittene Reichweite des Petruswortes.
+- Beleg: 2. Petrus 3,1.8–10.15; Hesekiel 33,11; Römer 2,4–5; Bekenntnis von 1689, Kapitel 3.6.
+- Vorschlag (EN): Peter particularly assures his beloved readers of God's patience toward them (2 Peter 3:8–9). Every day that judgment is delayed gives room for repentance; God's call to turn from evil is sincere (Ezekiel 33:11; Romans 2:4).
+- Vorschlag (DE): Petrus versichert seinen geliebten Lesern besonders Gottes Geduld mit ihnen (2. Petrus 3,8–9). Jeder Tag, an dem das Gericht noch nicht eintritt, gibt Raum zur Busse. Gottes Ruf zur Umkehr vom Bösen ist aufrichtig (Hesekiel 33,11; Römer 2,4).
+- Gewicht: wichtig
+
+### Teil 5, Liebe und Zorn gehören zusammen
+- Im Englischen steht: At the cross, God’s love bore God’s wrath.
+- Problem: Das ist eine prägnante rhetorische Aussage, doch Eigenschaften tragen nicht selbst eine Strafe; der Sohn, der sich aus Liebe hingab, trug als Mensch stellvertretend das Gericht. Der eine Gott ist in seinem Heilswillen nicht geteilt. Eine kleine Präzisierung verhindert, dass Leser sich Liebe und Zorn als zwei streitende Kräfte vorstellen oder das Leiden der göttlichen Natur zuschreiben.
+- Beleg: Römer 5,8–9; Johannes 10,17–18; 1. Johannes 4,10; 1. Petrus 2,24; Bekenntnis von 1689, Kapitel 8.4–7.
+- Vorschlag (EN): At the cross, the Son of God, in love, bore in our place the judgment our sins deserved.
+- Vorschlag (DE): Am Kreuz trug der Sohn Gottes aus Liebe an unserer Stelle das Gericht, das unsere Sünden verdient hatten.
+- Gewicht: wichtig
