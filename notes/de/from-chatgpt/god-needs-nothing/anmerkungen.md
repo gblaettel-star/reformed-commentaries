@@ -59,3 +59,37 @@
 - Vorschlag (EN): We understand aseity and impassibility together: God’s perfect life depends on nothing outside himself, and his love is not a response that creatures can force upon him or extinguish.
 - Vorschlag (DE): Wir verstehen Gottes Unabhängigkeit und Leidensunfähigkeit zusammen: Sein vollkommenes Leben hängt von nichts ausserhalb seiner selbst ab, und seine Geschöpfe können ihm seine Liebe weder aufzwingen noch sie zum Erlöschen bringen.
 - Gewicht: kleiner Hinweis
+
+## Teil 2
+
+### Teil 2, What was God doing before the world?
+- Im Englischen steht: Augustine records a joking answer someone gave, that God was preparing hell for people who ask such questions, and says he would rather not answer that way.
+- Problem: Kein sachlicher Fehler; die Zuschreibung ist bestätigt. Augustinus argumentiert im folgenden Abschnitt auch, dass mit der Schöpfung die Zeit entstand: Gottes Ewigkeit ist kein zeitlich ausgedehntes Warten vor der Welt. Das passt besonders gut zu dieser Studie.
+- Beleg: Augustinus, Confessiones XI, 12.14 und 13.15–16, https://www.newadvent.org/fathers/110111.htm.
+- Vorschlag (EN): Augustine declined to answer with that joke and went on to explain that time itself belongs to creation. God did not spend empty ages waiting for the world.
+- Vorschlag (DE): Augustinus wollte nicht mit diesem Scherz antworten und erklärte im Anschluss, dass die Zeit selbst zur Schöpfung gehört. Gott verbrachte keine leeren Zeitalter damit, auf die Welt zu warten.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Overflow and delight
+- Im Englischen steht: Think of a spring high in the hills that simply cannot help overflowing.
+- Problem: Das Bild der Quelle ist schön; die Zuschreibung des Hauptgedankens an Edwards ist in seiner Dissertation ausdrücklich belegt. «Cannot help» lässt die Schöpfung jedoch als zwangsläufige Ausströmung der göttlichen Natur erscheinen. Der Text will gerade die freie Gnade betonen. Edwards' eigene komplexe Freiheitslehre sollte nicht mit einem notwendigen physischen Überlaufen gleichgesetzt werden.
+- Beleg: Jonathan Edwards, The End for Which God Created the World, Kap. I, Abschnitt II, https://www.doxologypress.org/theology/edwards/works/volume_1/theend.php; Offenbarung 4,11; Epheser 1,11; Bekenntnis von 1689, 4.1.
+- Vorschlag (EN): Think of a spring with more than enough water to give. Unlike a spring, however, God freely wills to share his fullness; creating a world is no necessity imposed on him.
+- Vorschlag (DE): Denk an eine Quelle, die mehr als genug Wasser zu geben hat. Anders als eine Quelle will Gott jedoch aus freien Stücken seine Fülle weitergeben. Er ist nicht gezwungen, eine Welt zu schaffen.
+- Gewicht: wichtig
+
+### Teil 2, His glory is his joy shared
+- Im Englischen steht: His glory is his joy, shared.
+- Problem: Johannes 17 verbindet Gottes Herrlichkeit, Liebe und die Freude der Glaubenden wunderbar. Die bündige Gleichsetzung könnte jedoch Gottes Herrlichkeit auf seine mitgeteilte Freude beschränken. Seine Herrlichkeit umfasst die Offenbarung all seiner Vollkommenheiten, auch in Schöpfung und Gericht; die Freude der Erlösten ist eine Frucht ihres Anteils an seiner Herrlichkeit, nicht deren vollständige Definition.
+- Beleg: Johannes 17,5.22–24.26; Römer 9,22–23; Offenbarung 4,11; 19,1–2.
+- Vorschlag (EN): His glory and our joy are not rivals: in Christ, to behold and delight in his glory is our highest joy.
+- Vorschlag (DE): Seine Herrlichkeit und unsere Freude stehen nicht im Widerstreit: In Christus ist es unsere höchste Freude, seine Herrlichkeit zu schauen und uns an ihr zu freuen.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Wanted, not needed
+- Im Englischen steht: The reason God loves you is not in you. It is in him.
+- Problem: Die freie erwählende Liebe ist der Punkt. 5. Mose 7,8 nennt unmittelbar neben Gottes Liebe auch den Eid an die Väter. Dieser Bundesbezug gehört zum Argument. Die Anwendung auf heute Lesende sollte im Zusammenhang der rettenden Liebe Gottes zu den Seinen in Christus stehen, nicht unterschiedslos jedem Leser die Heilsgewissheit zusagen.
+- Beleg: 5. Mose 7,7–9; Epheser 1,4–6; Johannes 17,20–26.
+- Vorschlag (EN): God chose Israel out of his own love and faithfulness to his promise. So too, in Christ, the ground of his saving love for us is in him, not in our usefulness.
+- Vorschlag (DE): Gott erwählte Israel aus eigener Liebe und in Treue zu seiner Verheissung. Auch für uns in Christus liegt der Grund seiner rettenden Liebe in ihm selbst und nicht in unserer Nützlichkeit.
+- Gewicht: wichtig
