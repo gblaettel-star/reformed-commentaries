@@ -167,3 +167,51 @@
 - Vorschlag EN: Just as God promised to be a wall of fire around restored Jerusalem, believers can trust his presence and ultimate protection in Christ.
 - Vorschlag DE: Wie Gott dem wiederhergestellten Jerusalem verhiess, eine feurige Mauer zu sein, dürfen Gläubige auf seine Gegenwart und seinen endgültigen Schutz in Christus vertrauen.
 - Gewicht: wichtig
+
+### Teil 5, The faithful husband and the unfaithful wife
+- Im Englischen steht: He married Gomer, who was unfaithful to him. Then God said… Hosea bought her back.
+- Problem: Hosea 1 nennt Gomer; die Frau in Hosea 3 bleibt unbenannt. Dass es sich wiederum um Gomer handelt, ist eine verbreitete und plausible Lesart, aber nicht ausdrücklich gesagt. Der Kaufpreis ist bezeugt, seine rechtliche Funktion wird nicht näher erklärt.
+- Beleg: Hosea 1,2–3; 3,1–3.
+- Vorschlag EN: Hosea married Gomer. Later he was told to love an adulterous woman, most naturally understood as Gomer herself, and paid a price for her.
+- Vorschlag DE: Hosea heiratete Gomer. Später sollte er eine ehebrecherische Frau lieben, wahrscheinlich Gomer selbst, und bezahlte einen Preis für sie.
+- Gewicht: wichtig
+
+### Teil 5, Christ and his bride
+- Im Englischen steht: God did not invent the gospel to fit marriage. He made marriage to point to the gospel.
+- Problem: Epheser 5,31–32 verbindet die in der Schöpfung eingesetzte Ehe mit Christus und der Gemeinde. Der Vers trägt die typologische Beziehung, aber nicht ausdrücklich eine zeitliche Aussage darüber, wie oder wann Gott die Ehe oder sein Heil plante. Die bildhafte Formulierung ist theologisch verständlich, sollte als Schlussfolgerung erkennbar sein.
+- Beleg: 1. Mose 2,24; Epheser 5,25–33.
+- Vorschlag EN: The created marriage bond points beyond itself to the greater mystery of Christ's union with his church.
+- Vorschlag DE: Der in der Schöpfung gestiftete Ehebund weist über sich hinaus auf das grössere Geheimnis der Vereinigung Christi mit seiner Gemeinde.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, A jealous God
+- Im Englischen steht: Because God is a husband, he is jealous.
+- Problem: Gottes Eifer gründet in seinem eigenen heiligen Wesen und seinem Bundesanspruch, nicht in einem menschlichen Rollenbild. Das Ehemannbild macht seinen Eifer anschaulich. Die Analogie darf nicht als Rechtfertigung kontrollierenden oder gewalttätigen Verhaltens eines Ehepartners dienen.
+- Beleg: 2. Mose 34,10–16; 5. Mose 4,24; Epheser 5,25.
+- Vorschlag EN: The picture of a faithful husband helps us understand God's holy covenant jealousy: his zeal for our undivided worship, not human possessiveness or control.
+- Vorschlag DE: Das Bild eines treuen Ehemannes hilft uns, Gottes heiligen Bundeseifer zu verstehen: seinen Eifer um unsere ungeteilte Anbetung, nicht menschliche Besitzgier oder Kontrolle.
+- Gewicht: wichtig
+
+### Teil 5, The Redeemer
+- Im Englischen steht: In Israel a redeemer, often called a kinsman-redeemer, was a close relative who stepped in … or keeping a dead man's name alive by marrying his widow.
+- Problem: Landlösung und Loskauf eines verarmten Verwandten sind Aufgaben des gōʾēl nach 3. Mose 25. Die Leviratsehe nach 5. Mose 25,5–10 oblag spezifisch dem Bruder des Verstorbenen. Ruth 4 verbindet die Lösung des Grundstücks und den Erhalt des Namens durch Heirat auf besondere Weise; die beiden Institutionen sollten nicht allgemein gleichgesetzt werden.
+- Beleg: 3. Mose 25,25.47–49; 5. Mose 25,5–10; Ruth 4,1–10.
+- Vorschlag EN: A kinsman-redeemer could redeem family property or a relative sold into servitude. Ruth uniquely links redemption of the property with marriage to preserve the deceased man's name.
+- Vorschlag DE: Ein verwandter Löser konnte Familienbesitz zurückkaufen oder einen in Knechtschaft geratenen Verwandten lösen. Im Buch Ruth ist die Lösung des Besitzes auf besondere Weise mit der Heirat verbunden, um den Namen des Verstorbenen zu erhalten.
+- Gewicht: wichtig
+
+### Teil 5, The Redeemer
+- Im Englischen steht: Boaz paid the price, married her and brought her into the family. The women said to Naomi…
+- Problem: Ruth 4,9–10 bezeugt den Erwerb, aber keinen konkreten gezahlten Betrag. Die Bezeichnung ‹Löser› in 4,14 bezieht sich im unmittelbaren Zusammenhang wahrscheinlich auf den neugeborenen Obed, der Naomi erhält (4,15–17), nicht allein auf Boas.
+- Beleg: Ruth 4,9–17.
+- Vorschlag EN: Boaz acquired the family property and married Ruth. At Obed's birth the women blessed God for not leaving Naomi without a redeemer.
+- Vorschlag DE: Boas erwarb den Familienbesitz und heiratete Ruth. Bei Obeds Geburt priesen die Frauen Gott dafür, dass er Naomi nicht ohne einen Löser gelassen hatte.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, The Friend
+- Im Englischen steht: “Thus the LORD used to speak to Moses face to face, as a man speaks to his friend” (Exodus 33:11).
+- Problem: Das Zitat ist richtig, aber der Ausdruck ‹von Angesicht zu Angesicht› beschreibt hier die unmittelbare Art der Gottesrede; 33,20 schliesst das Sehen seines Angesichts ausdrücklich aus. Das ist für eine Studie über Gottesbilder bedeutsam.
+- Beleg: 2. Mose 33,11.18–23; 4. Mose 12,6–8.
+- Vorschlag EN: God spoke to Moses with remarkable directness, like a friend, although Moses could not see God's face (Exodus 33:20).
+- Vorschlag DE: Gott redete mit Mose in bemerkenswerter Unmittelbarkeit, wie mit einem Freund, obwohl Mose Gottes Angesicht nicht sehen konnte (2. Mose 33,20).
+- Gewicht: wichtig
