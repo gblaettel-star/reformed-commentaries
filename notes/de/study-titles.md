@@ -15,6 +15,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | ten-commandments * | Die Zehn Gebote |
 | uses-of-the-law * | Wozu Gott sein Gesetz gibt |
 | christian-liberty * | Christliche Freiheit und das Gewissen |
+| biblical-wisdom * | Biblische Weisheit |
 | technology-mind | Technik und christliches Denken |
 | fear-of-the-lord | Die Furcht des Herrn |
 | shame | Scham |

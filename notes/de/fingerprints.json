@@ -2772,6 +2772,88 @@
    ]
   }
  },
+ "biblical-wisdom": {
+  "0": {
+   "fields": {
+    "essay": "4df5cedd824f",
+    "ref": "954624537485",
+    "title": "2dc605ca2051"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "a4979deeb6f9",
+    "ref": "22d60c4223e8",
+    "title": "0edb1fa825f8"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "94cb32bdb4a6",
+    "ref": "16daf8549c22",
+    "title": "36ff4913856c"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "61372fb11bc3",
+    "ref": "4bf5d4f68274",
+    "title": "30e0fe34b3af"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "e5057de11f6a",
+    "ref": "2e00a11533b5",
+    "title": "477554141c27"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "769d38080f8a",
+    "ref": "b7a048ef7fb4",
+    "title": "0d57cfd32b04"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "5a90519b5f23",
+    "ref": "03b33afdbece",
+    "title": "09dc7999c8cc"
+   },
+   "vbv": []
+  },
+  "7": {
+   "fields": {
+    "essay": "7af7d5adf247",
+    "ref": "ea91f30f110c",
+    "title": "398a8f8f98ae"
+   },
+   "vbv": []
+  },
+  "8": {
+   "fields": {
+    "essay": "d0ab4a9bfbd8",
+    "ref": "80b12e8898b7",
+    "title": "cd9f5755379d"
+   },
+   "vbv": []
+  },
+  "9": {
+   "fields": {
+    "essay": "e913fcd90f2e",
+    "ref": "a5fbb0447493",
+    "title": "0421db5fb36f"
+   },
+   "vbv": []
+  }
+ },
  "christian-liberty": {
   "0": {
    "fields": {

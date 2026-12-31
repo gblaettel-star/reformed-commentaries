@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<script src="display.js?v=5871"></script>
+<script src="display.js?v=5872"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#1d2937">
 <link rel="manifest" href="manifest.json">
@@ -845,8 +845,8 @@ body.reading header{display:none}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=5871"></script>
-<script src="semantic.js?v=5871"></script>
+<script src="scripture-links.js?v=5872"></script>
+<script src="semantic.js?v=5872"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1106,7 +1106,7 @@ var LANG = (function(){ try { return localStorage.getItem('lang') === 'de' ? 'de
 // A list in place of 1 means only those chapters are translated (data/de/<id>.json holds just them):
 // the rest of the book stays English, and the German switch shows only on those chapters.
 var DE_BOOKS = { matthew: 1, mark: 1, acts: 1, hebrews: 1, exodus: [12], psalms: [17], luke: 1, john: 1, romans: 1, '1corinthians': 1, '2corinthians': 1, galatians: 1, ephesians: 1, philippians: 1, colossians: 1, '1thessalonians': 1, '2thessalonians': 1, '1timothy': 1, '2timothy': 1, 'titus': 1, 'philemon': 1, 'james': 1, '1peter': 1, '2peter': 1, '1john': 1, '2john': 1, '3john': 1, 'jude': 1, 'revelation': 1,
-  'grace-and-effort': 1, 'new-believer': 1, 'prayer': 1, 'spiritual-disciplines': 1, 'more-than-imagined': 1, 'discipleship': 1, 'greatest-commandment': 1, 'ten-commandments': 1, 'uses-of-the-law': 1, 'christian-liberty': 1 };
+  'grace-and-effort': 1, 'new-believer': 1, 'prayer': 1, 'spiritual-disciplines': 1, 'more-than-imagined': 1, 'discipleship': 1, 'greatest-commandment': 1, 'ten-commandments': 1, 'uses-of-the-law': 1, 'christian-liberty': 1, 'biblical-wisdom': 1 };
 // The German titles of the translated studies.
 var DE_STUDIES = { 'grace-and-effort': ['Aus Gnade mit ganzer Kraft', 'Heilig leben, weil Gott in uns wirkt'],
   'new-believer': ['Neu im Glauben', 'Erste Schritte in der Nachfolge Jesu'],
@@ -1114,7 +1114,7 @@ var DE_STUDIES = { 'grace-and-effort': ['Aus Gnade mit ganzer Kraft', 'Heilig le
   'spiritual-disciplines': ['Geistliche Übungen', 'Wie Gottes Gnade uns wachsen lässt'],
   'more-than-imagined': ['Mehr, als du denkst', 'Das christliche Leben in seiner ganzen Fülle'],
   'discipleship': ['Jesus nachfolgen', 'Ihm ähnlich werden und andere mitnehmen'],
-  'greatest-commandment': ['Liebe – das grösste Gebot', 'Gott von ganzem Herzen lieben und deinen Nächsten wie dich selbst'], 'ten-commandments': ['Die Zehn Gebote', 'Das Gesetz der Liebe für Menschen, die aus Gnade leben'], 'uses-of-the-law': ['Wozu Gott sein Gesetz gibt', 'Spiegel, Zaun und Wegweiser'], 'christian-liberty': ['Christliche Freiheit und das Gewissen', 'Frei in Christus, gebunden durch Liebe'] };
+  'greatest-commandment': ['Liebe – das grösste Gebot', 'Gott von ganzem Herzen lieben und deinen Nächsten wie dich selbst'], 'ten-commandments': ['Die Zehn Gebote', 'Das Gesetz der Liebe für Menschen, die aus Gnade leben'], 'uses-of-the-law': ['Wozu Gott sein Gesetz gibt', 'Spiegel, Zaun und Wegweiser'], 'christian-liberty': ['Christliche Freiheit und das Gewissen', 'Frei in Christus, gebunden durch Liebe'], 'biblical-wisdom': ['Biblische Weisheit', 'Die Kunst, in der Furcht des Herrn zu leben'] };
 Object.keys(DE_STUDIES).forEach(function(id) { DE_BOOK_NAMES[id] = DE_STUDIES[id][0]; });
 var DE_PART = null;   // { id, data } for a partly translated book read in German
 var curLang = 'en';   // the language of the chapter now shown

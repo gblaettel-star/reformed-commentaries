@@ -281,3 +281,11 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - «Gott allein ist Herr des Gewissens» for "God alone is Lord of the conscience".
 - "What is the difference between doing A and doing B?" is best as two questions: «Wann tust du A, und wann nur B?»
 - «Regeln zu Alkohol», not «Regeln über»; «rechnete halb damit», not «erwartete halb»; «über Nacht änderte sich nichts».
+
+### From «Biblische Weisheit» (31 Dec 2026)
+- "Skill for living" is «die Kunst, gut zu leben»; the craftsmen's *hokmah* is their «Können». Where the English shows that the same Hebrew word stands behind two translations, say so in German too.
+- Folly's characters: «der Einfältige, der Tor, der Spötter, der Faule»; Lady Wisdom is «Frau Weisheit».
+- "Guilt" that weighs on someone is «Schuld», never «Schuldenlast» (that is money). "Tidy theology" is «allzu glatt», because «sauber» is praise.
+- "Discipline" of children: «Zucht» near the Bible words, «zurechtweisen» in our own; discipline that harms is «Misshandlung».
+- A Bible quotation cut into pieces makes the sentence stumble. Quote a whole clause, or say it in our own words.
+- "His teenager": «sein halbwüchsiger Sohn» or an age («eine Sechzehnjährige»), not «Mädchen im Teenageralter».
