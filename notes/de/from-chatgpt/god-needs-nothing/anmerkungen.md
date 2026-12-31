@@ -189,3 +189,29 @@ Die Keller-Zuschreibung im Abschnitt zum älteren Bruder ist in seinem Buch The 
 - Vorschlag (EN): A good biblical counsellor will open God’s Word with you and encourage appropriate medical assessment and treatment where needed. If symptoms are severe or your safety is at risk, seek professional help without delay. Pastoral care and medical or psychological care may continue alongside each other.
 - Vorschlag (DE): Ein guter biblischer Seelsorger wird mit dir Gottes Wort aufschlagen und dich bei Bedarf zu einer angemessenen ärztlichen Abklärung und Behandlung ermutigen. Wenn die Beschwerden schwer sind oder deine Sicherheit gefährdet ist, suche ohne Verzögerung fachliche Hilfe. Seelsorge und medizinische oder psychotherapeutische Behandlung können nebeneinander weitergeführt werden.
 - Gewicht: wichtig
+
+## Teil 6
+
+### Teil 6, Worship
+- Im Englischen steht: In John’s vision of heaven, the twenty-four elders “cast their crowns before the throne” (Revelation 4:10). Every crown was his gift first. And they sing, […]
+- Problem: Die Szene ist hervorragend gewählt. Vers 10 sagt allerdings, dass die Ältesten die Worte von Vers 11 sprechen; ausdrücklich als Gesang bezeichnet wird das neue Lied in 5,9. Dass jede Krone Gottes Geschenk war, ist eine theologische Schlussfolgerung, die gut zum Niederwerfen passt.
+- Beleg: Offenbarung 4,10–11; 5,9; 1. Korinther 4,7.
+- Vorschlag (EN): They lay their crowns before the throne in worship, acknowledging that all they have comes from him. And they say […]
+- Vorschlag (DE): Anbetend legen sie ihre Kronen vor dem Thron nieder und erkennen an, dass alles, was sie haben, von Gott kommt. Und sie sagen […]
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Daily habits
+- Im Englischen steht: This commentary holds that the Sabbath is fulfilled in Christ, and that Sunday is a gift, gladly set apart for worship, fellowship and rest, out of joy and wisdom rather than as a law with rules about work. Others, with the Westminster and 1689 Confessions, keep Sunday as the Christian Sabbath, and no one should bind another’s conscience here.
+- Problem: Die Abweichung vom Bekenntnis von 1689 ist erfreulich offen benannt. Die andere Sicht versteht den Ruhetag jedoch nicht bloss als Arbeitsregeln, sondern als bleibendes moralisches Gebot, das am Sonntag einen Raum für Gottesdienst schafft. Die eigene Sicht verdient eine kurze exegetische Begründung; eine blosse Berufung auf Gewissensfreiheit würde die Streitfrage voraussetzen, statt sie zu begründen.
+- Beleg: Kolosser 2,16–17; Römer 14,5–6; Hebräer 4,9–11; Apostelgeschichte 20,7; 1. Korinther 16,2; Westminster 21.7–8; 1689, 22.7–8.
+- Vorschlag (EN): We understand the Sabbath’s shadow as fulfilled in Christ (Colossians 2:16–17) and gladly set apart the first day for gathered worship and wise rest. Those who follow the Westminster and 1689 Confessions regard a weekly day of rest as a continuing moral command, now observed on the Lord’s Day. We respect that view but do not understand Sunday observance as a binding code of work restrictions.
+- Vorschlag (DE): Wir verstehen den Sabbat als Schatten, der in Christus seine Erfüllung gefunden hat (Kolosser 2,16–17), und nehmen uns den ersten Tag der Woche gern für gemeinsamen Gottesdienst und weise Ruhe frei. Andere verstehen mit dem Westminster-Bekenntnis und dem Bekenntnis von 1689 den wöchentlichen Ruhetag als bleibendes moralisches Gebot, das nun am Tag des Herrn gehalten werde. Wir achten diese Sicht, verstehen den Sonntag aber nicht als verbindliches Regelwerk über die Arbeit.
+- Gewicht: wichtig
+
+### Teil 6, When God is all in all
+- Im Englischen steht: It belongs to his work as our Mediator: the Son, having finished the work of salvation he freely took on, hands the rescued kingdom to the Father.
+- Problem: Die Unterscheidung von göttlicher Wesensgleichheit und der heilsgeschichtlichen Mittleraufgabe ist richtig. Die Vollendung des Sieges ist aber nicht das Ende des ewigen Königtums Jesu oder seiner Menschheit. Es wäre sinnvoll, den unaufgebbaren biblischen Befund seines ewigen Reiches ausdrücklich einzubinden.
+- Beleg: 1. Korinther 15,24–28; Lukas 1,32–33; Daniel 7,14; Offenbarung 22,1–5.
+- Vorschlag (EN): The Son brings his mediatorial mission of subduing every enemy to its consummation and presents the kingdom to the Father. This does not end his eternal reign or diminish his deity.
+- Vorschlag (DE): Der Sohn bringt seinen Mittlerauftrag, jeden Feind zu unterwerfen, zur Vollendung und übergibt dem Vater das Reich. Das beendet weder seine ewige Herrschaft noch mindert es seine Gottheit.
+- Gewicht: wichtig
