@@ -73,3 +73,5 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | holiness-of-god | Die Heiligkeit Gottes |
 | christian-work | Als Christ im Beruf |
 | jesus-and-apostles * | Jesus und die Apostel |
+| incarnation * | Gott wird Mensch |
+| life-of-jesus | Das Leben, die Gleichnisse und die Wunder Jesu |

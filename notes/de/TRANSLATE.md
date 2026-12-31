@@ -426,3 +426,11 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - “Jewish believers” in Paul’s churches: «Judenchristen», since «gläubige Juden» means devout Jews.
 - «Paulus wendet sich gegen eine Sünde», not «widerspricht einer Sünde». “Turns to David”: «kommt auf David zu sprechen».
 - Someone else’s view stays in the Konjunktiv to the end of the paragraph.
+
+### From «Gott wird Mensch» (31 Dec 2026)
+- “Incarnation”: «Menschwerdung»; «Inkarnation» explained once. “The first Christmas”: «die erste Weihnacht»; «an Weihnachten», «an der ersten Weihnacht».
+- Luke 2’s prophetess is «Anna» in the Elberfelder; «Hanna» is Samuel’s mother.
+- “Second advent” as a heading: «Das zweite Kommen»; «der zweite Advent» is the second Sunday of Advent.
+- “Emptied himself”: quote «sich selbst zu nichts machte», then explain ‹entleerte›.
+- «Er, der … geboren wurde, …», not a bare «Der … geboren wurde».
+- The ChatGPT credit ran out in the second reading: only unit 6 had one; the rest was read again by me alone.
