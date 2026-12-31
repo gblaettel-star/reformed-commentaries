@@ -105,3 +105,13 @@
 - Vorschlag (EN): His hearers took these words as a claim to deity (John 10:33). Jesus' response appeals to Scripture and culminates in his assertion of mutual indwelling with the Father (John 10:34–38), not in an admission that he is a lesser being.
 - Vorschlag (DE): Seine Zuhörer verstanden diese Worte als Anspruch auf Gottheit (Johannes 10,33). Jesus antwortete mit der Schrift und schliesslich mit der Aussage, dass der Vater in ihm und er im Vater ist (Johannes 10,34–38), nicht mit dem Eingeständnis, er sei ein geringeres Wesen.
 - Gewicht: wichtig
+
+## Teil 5
+
+### Teil 5, In die ewige Liebe hineingenommen
+- Im Englischen steht: Salvation flows from the eternal love of the Father for the Son in the Spirit, and brings us into it.
+- Problem: Johannes 17,23–26 ist ein wunderbarer Beleg dafür, dass die Glaubenden an der Liebe teilhaben, die der Vater dem Sohn erweist. Der Geist wird hier aber nicht ausdrücklich genannt, und die ewige Beziehung des Sohnes zum Vater ist einzigartig: Wir sind in Christus aus Gnade angenommene Kinder, nicht ewige, wesensgleiche Söhne. Die folgende Formulierung we share his relationship with the Father sollte diese Unterscheidung wahren. Der Gesamtzusammenhang des Johannesevangeliums und Galater 4 zeigen, dass der Geist uns in diese Gemeinschaft hineinführt.
+- Beleg: Johannes 14,16–17.23; 17,23–26; Galater 4,4–7; Römer 8,14–17; Bekenntnis von 1689, Kapitel 12.
+- Vorschlag (EN): Salvation flows from the Father's eternal love for the Son. Through the Spirit, we are united to Christ and share by grace, as adopted children, in the Father's love, without becoming sons in the unique sense in which Christ is the eternal Son.
+- Vorschlag (DE): Unsere Rettung entspringt der ewigen Liebe des Vaters zum Sohn. Durch den Geist werden wir mit Christus vereinigt und haben als angenommene Kinder aus Gnade an der Liebe des Vaters teil, ohne in demselben einzigartigen Sinn Söhne zu werden, in dem Christus der ewige Sohn ist.
+- Gewicht: wichtig
