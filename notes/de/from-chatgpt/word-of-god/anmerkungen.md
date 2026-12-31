@@ -72,3 +72,47 @@
 - Vorschlag EN: Jesus went to the cross in obedience to his Father's saving will, which the Scriptures had foretold and which he came to fulfil.
 - Vorschlag DE: Jesus ging ans Kreuz im Gehorsam gegenüber dem rettenden Willen seines Vaters, den die Schriften vorausgesagt hatten und den er erfüllen wollte.
 - Gewicht: wichtig
+
+### Teil 3, What inerrancy does not claim: Chicago-Erklärung und Zahlen
+- Im Englischen steht: Paul may count one day only, or both may be round figures; neither offers a census.
+- Problem: Die Chicago-Erklärung (1978), Artikel XII–XIII, bestätigt die Behandlung von runden Zahlen, freien Zitaten, Alltagsbeschreibungen und Berichten falscher Aussagen. 4. Mose 25,9 nennt die Gesamtzahl der Plage, 1. Korinther 10,8 ausdrücklich einen Tag. Die Differenz könnte sich dadurch erklären lassen, aber der Text sagt nicht, dass noch weitere tausend an anderen Tagen starben; Rundung allein muss plausibilisiert werden, weil beide Zahlen auf Tausender gerundet sind und sich unterscheiden. Es bleiben mögliche Erklärungen, keine nachgewiesene Lösung.
+- Beleg: https://bibelbund.de/der-bibelbund/uber-uns/bekenntnis/chicago-statement-on-biblical-inerrancy-with-exposition/ .
+- Vorschlag EN: The distinction between the total and one day may explain the difference; approximate numbers or a difference in the transmitted tradition may also be involved. We do not know for certain.
+- Vorschlag DE: Der Unterschied zwischen der Gesamtzahl und einem einzigen Tag könnte die Abweichung erklären; möglicherweise spielen auch gerundete Angaben oder ein Unterschied in der Überlieferung eine Rolle. Wir wissen es nicht sicher.
+- Gewicht: wichtig
+
+### Teil 3, What inerrancy does not claim: Senfkorn und Zitate
+- Im Englischen steht: the smallest a Galilean farmer sowed ... The meaning is identical.
+- Problem: Die Deutung auf die bekannten Samen des bäuerlichen Alltags ist plausibel (Matthäus 13,31–32), aber ein botanischer Nachweis, dass kein Galiläer einen kleineren Samen säte, ist nicht möglich; es handelt sich um eine anschauliche sprichwörtliche Kleinheit. Bei der Taufe Jesu ist der sachliche Gehalt derselbe, jedoch ändert die Anredeform den literarischen Adressaten. Die Evangelisten geben die Stimme entsprechend ihrem Berichtsinteresse wieder; das ist eine sachlich bessere Formulierung als identische Bedeutung in jeder Hinsicht. Die Kreuzesinschriften stimmen in der zentralen Aussage überein.
+- Vorschlag EN: Jesus uses the familiar tiny mustard seed as a proverbial contrast with its growth. The baptism accounts convey the same affirmation of Jesus' sonship, with different forms of address.
+- Vorschlag DE: Jesus verwendet das vertraute winzige Senfkorn als sprichwörtlichen Gegensatz zu seinem späteren Wachstum. Die Taufberichte vermitteln dieselbe Bestätigung der Sohnschaft Jesu, mit unterschiedlicher Anredeform.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Two hard places: Blinde bei Jericho
+- Im Englischen steht: Jericho in Jesus’ day had two sites ... Mark gives the name of the one the church later knew ... Others think Luke’s phrase can simply mean “while he was near Jericho”.
+- Problem: Die Siedlungs- und Palastareale bei Jericho sind archäologisch belegt, doch daraus folgt nicht, dass zur Zeit Jesu beide als eigenständige zeitgleich bewohnte Städte ‹Jericho› hiessen oder die Heilung genau dazwischen geschah. Das griechische engizō (Lukas 18,35) bedeutet sich nähern; die Auslegung ‹in der Nähe sein› muss begründet werden, sie liegt nicht ohne Weiteres nahe. Warum Markus Bartimäus nennt oder ob die Gemeinde ihn persönlich kannte, ist nicht gesagt; auch die Identität von Lukas' ungenanntem Blinden mit Bartimäus ist wahrscheinlich, nicht ausdrücklich. Die Hypothesen gehören als Möglichkeiten genannt, nicht als bewiesene Lösung. Unterschiedliche Berichte beweisen weder absichtliche Abstimmung noch Unabhängigkeit.
+- Vorschlag EN: Archaeology confirms distinct settlement areas around ancient and Herodian Jericho, so some suggest the healing occurred between areas referred to as Jericho. Others propose different ways of reading the narrative sequence. The text does not establish which solution is right, and we should leave the precise location open.
+- Vorschlag DE: Die Archäologie bestätigt verschiedene Siedlungsbereiche beim alten und herodianischen Jericho. Manche vermuten deshalb, die Heilung sei zwischen Bereichen geschehen, die als Jericho bezeichnet wurden. Andere erklären die Reihenfolge der Berichte anders. Der Text entscheidet nicht, welche Lösung stimmt; wir sollten den genauen Ort offenlassen.
+- Gewicht: wichtig
+
+### Teil 3, Two hard places: Salomos Pferde
+- Im Englischen steht: Four thousand fits his “1,400 chariots” ... such differences ... are copying slips, not errors in Scripture as first given.
+- Problem: Ein Zahlendreher im Überlieferungsprozess ist sehr plausibel (vgl. Textzeugen von 1. Könige 4,26, in hebräischer Zählung 5,6). 4000 Ställe bei 1400 Wagen sind plausibel, aber die Zahl der Wagen allein beweist die ursprüngliche Zahl nicht. Man sollte nicht alle Zahlenunterschiede unterschiedslos als Abschreibfehler erklären; chronologische Perspektiven, Zählweisen und verschiedene Ereignisse können ebenso eine Rolle spielen.
+- Vorschlag EN: A copying error is a plausible explanation for this difference, and the figure of four thousand appears reasonable in light of the chariot total. We cannot reconstruct the transmission with absolute certainty.
+- Vorschlag DE: Ein Abschreibfehler ist eine plausible Erklärung für diesen Unterschied, und viertausend erscheint angesichts der Wagenzahl vernünftig. Den Überlieferungsvorgang können wir nicht mit letzter Sicherheit rekonstruieren.
+- Gewicht: wichtig
+
+### Teil 3, Humility and patience: Augustinus und Belsazar
+- Im Englischen steht: Augustine once wrote to Jerome ... Belshazzar was long unknown outside Daniel ... which explains why he could make Daniel only “the third ruler in the kingdom”.
+- Problem: Augustinus, Brief 82 an Hieronymus, 1,3, bestätigt die sinngemässe Wiedergabe. Keilschrifttexte bestätigen Belsazar als Sohn Nabonids und als mit königlichen Aufgaben betrauten Kronprinzen während dessen Abwesenheit. Die Erklärung der dritten Position ist plausibel, jedoch ist die genaue aramäische Amtsbezeichnung umstritten (möglicherweise Mitglied einer Dreiergruppe); ein formal gleichberechtigter Mitkönigstitel ist in den babylonischen Quellen nicht erwiesen. ‹Nur› als maximal mögliche Stellung ist deshalb nicht sicher.
+- Beleg: Augustinus, Epistula 82,1,3; https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Belshazzar (mit Verweis auf BM 91125).
+- Vorschlag EN: Babylonian records confirmed Belshazzar's existence and his exercise of royal authority during Nabonidus's absence. This provides a plausible background to Daniel's appointment as third ruler, though the precise title remains debated.
+- Vorschlag DE: Babylonische Texte bestätigten Belsazars Existenz und seine Ausübung königlicher Vollmacht während Nabonids Abwesenheit. Das bietet einen plausiblen Hintergrund für Daniels Ernennung zum dritten Herrscher, obwohl die genaue Amtsbezeichnung umstritten bleibt.
+- Gewicht: wichtig
+
+### Teil 3, Where Christians differ: stärkste Gegenposition
+- Im Englischen steht: They ... may contain incidental mistakes of history or science ... Jesus himself drew no line ... he spoke of Noah and of Jonah as real history.
+- Problem: Vertreter einer zweckbezogenen Irrtumslosigkeit argumentieren auch aus Gottes Herablassung, literarischer Gattung und der Unterscheidung zwischen Kommunikation der Heilswahrheit und antiken Weltvorstellungen; sie bestreiten nicht notwendigerweise die geschichtliche Auferstehung Jesu. Jesu Bezugnahmen auf Noah und Jona sind gewichtige Belege für die Verbindlichkeit ihres Zeugnisses und plausibel historisch gelesen; die Gegenseite verweist darauf, dass ein Vergleich allein die Historizität seines Bildes nicht logisch beweist. Johannes 3,12 handelt im Kontext zunächst von Nikodemus und der Wiedergeburt, nicht unmittelbar von der Überprüfbarkeit alttestamentlicher Geschichte. Die Auferstehung selbst ist ein klarer Beleg, dass biblischer Glaube nicht von Geschichte getrennt werden kann. Eine kumulative, nicht ausschliesslich auf einzelne Vergleichstexte gestützte Argumentation ist stärker.
+- Vorschlag EN: Some hold that God faithfully communicates the saving truth he intends through culturally situated writers, without guaranteeing every incidental assertion. Many firmly affirm Christ's historical resurrection. We nevertheless understand Jesus' comprehensive affirmation of Scripture, his use of its narratives and the inseparability of redemptive truth from God's acts in history as supporting the trustworthiness of all Scripture actually affirms.
+- Vorschlag DE: Manche verstehen Gottes Reden so, dass er seine rettende Wahrheit durch zeitlich und kulturell geprägte Verfasser zuverlässig vermittelt, ohne jede beiläufige Aussage zu garantieren. Viele bekennen die geschichtliche Auferstehung Christi ausdrücklich. Wir verstehen aber Jesu umfassende Bestätigung der Schrift, seinen Umgang mit ihren Erzählungen und die Untrennbarkeit der Heilswahrheit von Gottes Taten in der Geschichte als Begründung für die Zuverlässigkeit alles dessen, was die Schrift tatsächlich bezeugt.
+- Gewicht: wichtig
