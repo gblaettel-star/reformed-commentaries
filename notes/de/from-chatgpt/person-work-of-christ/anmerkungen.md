@@ -133,3 +133,29 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): In this encounter the risen Christ restored Peter publicly to his calling and entrusted his sheep to his care.
 - Vorschlag (DE): In dieser Begegnung bestätigte der auferstandene Christus Petrus vor den anderen Jüngern erneut in seiner Berufung und vertraute ihm seine Schafe an.
 - Gewicht: kleiner Hinweis
+
+## Teil 6
+
+### Teil 6, Was geschehen wird
+- Im Englischen steht: Believers still alive will be transformed and caught up to meet the Lord (1 Thessalonians 4:17).
+- Problem: Die Entrückung steht in der angegebenen Stelle, die Verwandlung der lebenden Gläubigen jedoch ausdrücklich in 1. Korinther 15,51–52. Die Ergänzung macht den Beleg vollständig.
+- Beleg: 1. Thessalonicher 4,17; 1. Korinther 15,51–52.
+- Vorschlag (EN): Believers still alive will be transformed and caught up to meet the Lord (1 Corinthians 15:51–52; 1 Thessalonians 4:17).
+- Vorschlag (DE): Die Gläubigen, die noch leben, werden verwandelt und dem Herrn entgegen entrückt werden (1. Korinther 15,51–52; 1. Thessalonicher 4,17).
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Die Reihenfolge der Ereignisse
+- Im Englischen steht: [...] for Jesus puts the raising of both in one “hour” (John 5:28–29).
+- Problem: Die gemeinsame Stunde ist ein gutes Argument für die amillennialistische Lesart. Das Wort Stunde allein schliesst jedoch keinen längeren Zeitraum zwingend aus (Johannes 5,25). Es empfiehlt sich, die Beweisführung als eine aus dem Gesamtzusammenhang gewonnene Lesart zu kennzeichnen, statt den Eindruck zu erwecken, ein einziges Wort entscheide die Frage.
+- Beleg: Johannes 5,25.28–29; Apostelgeschichte 24,15; Matthäus 25,31–46.
+- Vorschlag (EN): [...] a reading supported by Jesus’ description of the resurrection of both groups together (John 5:28–29).
+- Vorschlag (DE): [...] für dieses Verständnis spricht, dass Jesus die Auferstehung beider Gruppen zusammen beschreibt (Johannes 5,28–29).
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Die Reihenfolge der Ereignisse
+- Im Englischen steht: Believers too will stand before Christ, not to be condemned, [...] but to have their lives revealed and their faithfulness rewarded (2 Corinthians 5:10).
+- Problem: Der Trost aus Römer 8,1 muss unbedingt bleiben. 2. Korinther 5,10 nennt aber ausdrücklich beide Seiten der Rechenschaft, das Gute und das Böse. Es ist nicht bloss eine Lohnverteilung, auch wenn die Gläubigen keinerlei Verdammnis mehr zu fürchten haben.
+- Beleg: 2. Korinther 5,10; Römer 8,1; 1. Korinther 3,12–15; Römer 14,10–12.
+- Vorschlag (EN): Believers too will stand before Christ, not to be condemned, but to have their lives revealed, to give account for their deeds and to receive the reward of their faithfulness.
+- Vorschlag (DE): Auch die Gläubigen werden vor Christus stehen, nicht um verdammt zu werden, sondern damit ihr Leben offenbar wird, sie über ihr Handeln Rechenschaft ablegen und ihre Treue Lohn empfängt.
+- Gewicht: wichtig
