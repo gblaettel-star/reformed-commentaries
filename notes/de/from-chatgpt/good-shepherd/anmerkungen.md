@@ -35,3 +35,29 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): No change needed.
 - Vorschlag (DE): Keine Änderung nötig.
 - Gewicht: kleiner Hinweis
+
+## Teil 2
+
+### Teil 2, Führen, rufen und zählen
+- Im Englischen steht: In the East the shepherd usually went in front of the flock and the sheep followed.
+- Problem: Johannes 10,4 setzt diese Art, Schafe zu führen, klar voraus. Andere biblische Berichte kennen aber das Treiben der Herde, etwa durch Jakob oder Mose. Zudem ist der Orient eine sehr grosse Region mit verschiedenen Weidewirtschaften. Die historische Behauptung usually lässt sich allein aus Beobachtungen späterer Reisender nicht für die gesamte Region und Zeit ableiten.
+- Beleg: Johannes 10,3–4; 1. Mose 31,18; 2. Mose 3,1; 1. Mose 33,13–14.
+- Vorschlag (EN): A familiar way of shepherding in Bible lands was to walk in front of the flock, calling the sheep to follow.
+- Vorschlag (DE): Eine vertraute Art der Schafhaltung in den Ländern der Bibel bestand darin, der Herde vorauszugehen und die Schafe zu rufen, damit sie folgten.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Geräte und Nächte im Freien
+- Im Englischen steht: Out in the hills, later travellers report, the shepherd might lie down across the gap in the wall, so that nothing went in or out except over him.
+- Problem: Hier ist die Vorsicht der Vorlage zu loben. Die Praxis ist aus späteren Berichten tatsächlich belegt, etwa bei John Van Ess; eine durchgehende Praxis seit biblischer Zeit lässt sich daraus jedoch nicht beweisen. Eine konkrete Quellenangabe würde die Aussage besser absichern und zugleich die Verbindung zu Johannes 10 als Illustration kennzeichnen.
+- Beleg: Bericht von John Van Ess, zitiert in The Expository Times (1960), https://journals.sagepub.com/doi/10.1177/001452466007101005.
+- Vorschlag (EN): Later travellers, including John Van Ess, reported that a shepherd sometimes slept across the entrance to a fold, guarding it himself.
+- Vorschlag (DE): Spätere Reisende, darunter John Van Ess, berichteten, dass ein Hirte manchmal quer im Eingang der Hürde schlief und ihn selbst bewachte.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Warum Gott Hirten zu Führern berief
+- Im Englischen steht: God wanted leaders like that, because he is like that.
+- Problem: Das Bild ist warm und gut begründet, gerade in Psalm 78,72 und Hesekiel 34. Allerdings beruft Gott nicht nur aus dem Hintergrund eines Hirten heraus und die Schrift stellt Führung nicht als natürliche Folge eines Berufs dar. Die Überschrift und die Nähe zum vorangehenden Satz könnten bei Lesern den Eindruck erwecken, ein Hirtenberuf erkläre Gottes Berufung. Der Text braucht nicht auf das schöne Bild zu verzichten, doch Gottes Massstab sollte klarer sein.
+- Beleg: Psalm 78,70–72; 1. Samuel 16,7; Hesekiel 34,11–16; 1. Petrus 5,2–4.
+- Vorschlag (EN): These are qualities God calls for in his people’s leaders, because their care is meant to reflect his own.
+- Vorschlag (DE): Solche Eigenschaften erwartet Gott von den Führern seines Volkes, denn ihre Fürsorge soll seine eigene widerspiegeln.
+- Gewicht: kleiner Hinweis
