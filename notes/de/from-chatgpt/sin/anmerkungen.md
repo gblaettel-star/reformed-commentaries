@@ -193,3 +193,39 @@
 - Vorschlag EN: God does not overlook sin in the act of forgiving. The cross reveals the righteous and gracious way he has chosen to justify sinners through the willing sacrifice of his Son.
 - Vorschlag DE: Gott übergeht die Sünde nicht, wenn er vergibt. Das Kreuz offenbart den gerechten und gnädigen Weg, den er gewählt hat, um Sünder durch das freiwillige Opfer seines Sohnes zu rechtfertigen.
 - Gewicht: kleiner Hinweis
+
+## Teil 6
+
+### Teil 6, Still sinners: Empfinden der Sünde
+- Im Englischen steht: The godliest people usually feel their sin most keenly.
+- Problem: Die Nähe zu Gottes Licht fördert Erkenntnis der Sünde. Die Stärke von Schuldgefühlen ist aber kein zuverlässiger Gradmesser für geistliche Reife. Auch Zwangsstörungen und Depressionen können besonders starke Schuldgefühle hervorrufen. Der Rest des Teils mahnt gerade zur Unterscheidung.
+- Beleg: Jesaja 6,5–7; 1. Johannes 3,19–20; Römer 8,1; 2. Korinther 7,10.
+- Vorschlag EN: As believers grow in godliness, they often recognise sin more clearly, even as they grow in confidence in Christ's forgiveness. The intensity of guilt feelings alone does not measure spiritual maturity.
+- Vorschlag DE: Wenn Gläubige in der Gottesfurcht wachsen, erkennen sie die Sünde oft klarer und gewinnen zugleich mehr Vertrauen in Christi Vergebung. Die Stärke der Schuldgefühle allein ist kein Mass geistlicher Reife.
+- Gewicht: wichtig
+
+### Teil 6, Conviction or condemnation?: Stimmen und Gefühle
+- Im Englischen steht: Conviction ends when you confess and believe the promise; accusation never ends, because it wants your ruin. ... One said ... The other was quieter ... He had learned the difference between the accuser and the Spirit.
+- Problem: Die Gegenüberstellung ist seelsorgerlich nützlich, aber zu absolut. Auch nach dem Bekenntnis kann die berechtigte Trauer über Folgen der Sünde bestehen und der Geist weiter zur Wiedergutmachung leiten. Die inneren Worte können auch aus Erinnerung, Gewissen oder Krankheit kommen; ihre Lautstärke und der Verlauf der Gefühle beweisen nicht ihre übernatürliche Quelle. Massstab ist Gottes Wort.
+- Beleg: Psalm 51,12–15; 2. Korinther 7,8–11; 1. Johannes 3,19–24; Römer 8,33–34.
+- Vorschlag EN: The Spirit leads us through Scripture to repentance, assurance and, where possible, restitution. Feelings of grief may remain, but they do not overturn Christ's forgiveness. Test inner impressions by God's Word rather than by their tone or duration.
+- Vorschlag DE: Der Geist führt uns durch die Schrift zur Busse, zur Gewissheit der Vergebung und, wo möglich, zur Wiedergutmachung. Trauer kann bleiben, doch sie hebt Christi Vergebung nicht auf. Prüfe innere Eindrücke an Gottes Wort, nicht an ihrer Lautstärke oder Dauer.
+- Gewicht: wichtig
+
+### Teil 6, Conviction or condemnation?: psychische Erkrankung und Akuthilfe
+- Im Englischen steht: If you begin to think life is not worth living, please speak to someone straight away: your doctor, a trusted friend or pastor, or, if you are in danger, emergency services or a crisis line. Depression can make every sin look unforgivable; that is the illness speaking, not God.
+- Problem: Die dringende Hilfe bleibt vollständig erhalten. Bei unmittelbarer Selbstgefährdung sollte der Notruf sofort erfolgen; der deutsche Text ergänzt, nicht allein zu bleiben. Nicht jede quälende Überzeugung lässt sich eindeutig auf Depression zurückführen; eine medizinische und ggf. psychotherapeutische Abklärung kann hilfreich sein. Unabhängig vom Gefühl bleibt Christi Zusage verlässlich.
+- Beleg: WHO, Suicide: https://www.who.int/news-room/questions-and-answers/item/suicide; NICE NG222, Depression in adults, https://www.nice.org.uk/guidance/ng222; Römer 8,1.33–34.
+- Vorschlag EN: Depression and anxiety can distort our perception of guilt and forgiveness. Such feelings do not cancel God's promises. Seek pastoral support and medical or psychological assessment; if you are in immediate danger, call emergency services immediately and do not stay alone.
+- Vorschlag DE: Depressionen und Ängste können unsere Wahrnehmung von Schuld und Vergebung verzerren. Solche Gefühle heben Gottes Verheissungen nicht auf. Suche seelsorgerliche Hilfe und eine ärztliche oder psychotherapeutische Abklärung. Wenn du in unmittelbarer Gefahr bist, ruf sofort den Notruf und bleib nicht allein.
+- Gewicht: wichtig
+
+### Teil 6, When others sin against us: Versöhnung und Schutz
+- Im Englischen steht: full restoration of the relationship waits for repentance.
+- Problem: Sehr gut, dass Schutz und Anzeige nicht mit Vergebung verwechselt werden. Ergänzung: Selbst glaubwürdige Busse eines Täters garantiert nicht sofortige oder vollständige Wiederherstellung der früheren Beziehung; Vertrauen kann lange Zeit brauchen, und dauerhafte Schutzgrenzen oder rechtliche Folgen können notwendig bleiben.
+- Beleg: Lukas 17,3–4; Matthäus 3,8; Römer 12,18–19; 13,1–4.
+- Vorschlag EN: Reconciliation requires repentance, and restored trust may take time. Even where repentance occurs, appropriate safeguarding boundaries and legal consequences may remain necessary.
+- Vorschlag DE: Versöhnung setzt Busse voraus, und neues Vertrauen kann Zeit brauchen. Auch wenn ein Täter Busse tut, können angemessene Grenzen zum Schutz der Betroffenen und rechtliche Folgen weiterhin notwendig sein.
+- Gewicht: wichtig
+
+- Übersetzungshinweis: Englische Seelsorgeorganisationen gemäss Auftrag durch die allgemeine Formulierung ersetzt.
