@@ -74,3 +74,41 @@
 - Vorschlag EN: The Moon marks appointed times in God's ordered world. In a clear northern winter sky, look for the Pleiades and Orion and remember God's rule over the heavens.
 - Vorschlag DE: Der Mond kennzeichnet bestimmte Zeiten in Gottes geordneter Welt. Suche in einer klaren Winternacht auf der Nordhalbkugel die Plejaden und den Orion und denk an Gottes Herrschaft über die Himmel.
 - Gewicht: kleiner Hinweis
+
+### Teil 2, Water: Dichte statt Gewicht
+- Im Englischen steht: Almost everything gets smaller and heavier ... the ice is about a tenth lighter ... lakes and seas would freeze from the bottom up ... the bottom of a deep lake stays at about that temperature all winter.
+- Problem: Masse und Gewicht bleiben beim Gefrieren gleich; die Dichte des Eises ist rund 9 % geringer. Bei vielen tiefen Süsswasserseen bleibt Wasser am Grund ungefähr 4 °C warm, nicht bei allen Seen und nicht generell in Salzwasser. Das Gedankenexperiment des vollständigen Zufrierens hängt auch von Wärmeflüssen, Durchmischung und Salzgehalt ab.
+- Beleg: USGS, Water Density, https://www.usgs.gov/water-science-school/science/water-density .
+- Vorschlag EN: Most liquids become denser as they cool. Fresh water does too, until about 4 °C. Below that it expands; ordinary ice is about 9 per cent less dense than liquid water. In many deep freshwater lakes, water near the bottom remains close to 4 °C through winter. Floating ice also insulates the water beneath, helping life survive.
+- Vorschlag DE: Die meisten Flüssigkeiten werden beim Abkühlen dichter. Auch Süsswasser wird bis etwa 4 °C dichter. Kühlt es weiter ab, dehnt es sich aus; gewöhnliches Eis hat eine rund neun Prozent geringere Dichte als flüssiges Wasser. In vielen tiefen Süsswasserseen bleibt das Wasser am Grund im Winter etwa 4 °C warm. Die schwimmende Eisdecke schützt das Wasser darunter vor weiterer Abkühlung und hilft den Lebewesen zu überleben.
+- Gewicht: wichtig
+
+### Teil 2, Air: Herkunft des Sauerstoffs und Ozonschicht
+- Im Englischen steht: carbon dioxide, which they turn back into oxygen ... [ozone] absorbs most of the sun's harmful ultraviolet light.
+- Problem: Der freigesetzte Sauerstoff entsteht bei der Fotosynthese aus Wasser, nicht aus Kohlendioxid (dessen Kohlenstoff in organische Verbindungen eingebaut wird). Die Atmosphäre enthält trocken etwa 78 % Stickstoff und 21 % Sauerstoff; die Mengen variieren mit Feuchte. Ozon absorbiert insbesondere UV-B und UV-C, aber der grösste Teil des ebenso gesundheitsschädlichen UV-A erreicht die Oberfläche.
+- Beleg: NASA, Ultraviolet Radiation: How It Affects Life on Earth, https://science.nasa.gov/earth/earth-observatory/ultraviolet-radiation/ ; NOAA, https://oceanservice.noaa.gov/facts/ocean-oxygen.html .
+- Vorschlag EN: Plants use carbon dioxide and water in photosynthesis and release oxygen from the water. The ozone layer absorbs most UV-B and almost all incoming UV-C radiation, though much UV-A still reaches the ground.
+- Vorschlag DE: Pflanzen nutzen Kohlendioxid und Wasser bei der Fotosynthese und geben Sauerstoff aus dem Wasser frei. Die Ozonschicht absorbiert den grössten Teil der UV-B- und fast die gesamte einfallende UV-C-Strahlung, doch viel UV-A erreicht weiterhin die Erdoberfläche.
+- Gewicht: wichtig
+
+### Teil 2, An invisible shield: Erdkern und Atmosphäre
+- Im Englischen steht: a core of hot, molten metal ... The magnetic field turns most of them aside, protecting the air we breathe.
+- Problem: Der innere Erdkern ist fest; der äussere ist flüssig. Die Magnetosphäre lenkt viele geladene Teilchen ab, doch ihre Wirkung auf den langfristigen Verlust der Atmosphäre ist komplex und hängt u. a. vom Teilchenfluss und verschiedenen Fluchtmechanismen ab. Polarlichter sind ein sichtbares Zeichen dieses unsichtbaren Feldes.
+- Beleg: Gunell et al., Why an intrinsic magnetic field does not protect a planet against atmospheric escape, Astronomy & Astrophysics 614, L3 (2018), doi:10.1051/0004-6361/201832934.
+- Vorschlag EN: The movement of electrically conducting liquid metal in Earth's outer core generates a magnetic field that deflects many solar-wind particles. This field shapes how the solar wind interacts with our atmosphere; auroras are one visible sign.
+- Vorschlag DE: Die Bewegung des elektrisch leitfähigen flüssigen Metalls im äusseren Erdkern erzeugt ein Magnetfeld, das viele Teilchen des Sonnenwinds ablenkt. Dieses Feld beeinflusst, wie der Sonnenwind auf unsere Atmosphäre einwirkt; die Polarlichter sind ein sichtbares Zeichen dafür.
+- Gewicht: wichtig
+
+### Teil 2, The seasons: Achsneigung
+- Im Englischen steht: Without the tilt there would be no seasons.
+- Problem: Die Achsneigung verursacht die vertrauten vier Jahreszeiten. Ohne sie bliebe eine schwächere jährliche Änderung der Einstrahlung durch die leicht elliptische Erdbahn.
+- Vorschlag EN: Without this tilt, the familiar seasons caused by the changing angle of sunlight would disappear.
+- Vorschlag DE: Ohne diese Neigung gäbe es die vertrauten Jahreszeiten nicht, die durch den wechselnden Einfallswinkel des Sonnenlichts entstehen.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, The rules: Feinabstimmung und Multiversum
+- Im Englischen steht: Physicists have found that many of these are set within very narrow limits ... Sir Martin Rees, Britain's Astronomer Royal ... the idea only moves the question back.
+- Problem: Die für Leben zulässigen Bereiche hängen vom Modell, der gleichzeitigen Veränderung von Parametern und der Definition von Leben ab. Rees war Astronomer Royal bis 2025; sein agnostischer Standpunkt ist nicht mit striktem Atheismus gleichzusetzen. Die Multiversumshypothese ist nicht direkt bestätigt; manche Modelle könnten jedoch über ihre physikalischen Folgen indirekt prüfbar sein. Der anthropische Einwand verdient die bereits vorhandene faire Darstellung. Die Frage nach dem letzten Grund eines Systems ist von der naturwissenschaftlichen Erklärung zu unterscheiden; Jeremia 33,25 gebraucht die kosmische Ordnung als Bild für Gottes Bundestreue.
+- Vorschlag EN: Calculations in many physical models suggest that some constants and initial conditions lie in ranges favourable to complex life. Martin Rees, formerly Britain's Astronomer Royal, has discussed this striking feature. A multiverse may offer a physical account of why observers find themselves in a life-permitting universe, though other universes have not been directly observed. It still leaves the deeper question of why any such ordered reality exists. Christians see that order as the work of a faithful Creator.
+- Vorschlag DE: Berechnungen in vielen physikalischen Modellen legen nahe, dass manche Konstanten und Anfangsbedingungen in Bereichen liegen, die komplexes Leben begünstigen. Martin Rees, der frühere königliche Astronom Grossbritanniens, hat diese erstaunliche Tatsache erörtert. Ein Multiversum könnte eine physikalische Erklärung dafür bieten, warum Beobachter sich in einem lebensfreundlichen Universum wiederfinden, auch wenn andere Universen nicht direkt beobachtet wurden. Die tiefere Frage bleibt, warum eine solche geordnete Wirklichkeit überhaupt existiert. Christen sehen in dieser Ordnung das Werk eines treuen Schöpfers.
+- Gewicht: wichtig
