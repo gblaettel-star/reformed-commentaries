@@ -175,3 +175,46 @@
 - Vorschlag EN: “It means someone like me can be forgiven too, doesn't it?” he asked. Yes: the Jesus who forgave that man still receives all who come to him in faith.
 - Vorschlag DE: ‹Das heisst, dass auch einem Menschen wie mir vergeben werden kann, nicht wahr?›, fragte er. Ja: Der Jesus, der diesem Mann vergab, nimmt noch immer alle an, die im Glauben zu ihm kommen.
 - Gewicht: wichtig
+
+### Teil 6, Einleitung und Was Genügsamkeit bedeutet
+- Im Englischen steht: Phones need apps, diets need supplements ...; The Westminster Confession puts it this way ...
+- Problem: Nahrungsergänzungsmittel sind nicht allgemein notwendig. Das Bild liesse sich ohne diese sachliche Behauptung verwenden. Westminster I,6 wird korrekt zitiert; der anschliessende Satz über die Erleuchtung des Geistes und die Regelung gewisser Umstände durch natürliche Einsicht und christliche Klugheit ist für das Thema geradezu ideal. Auch das Bekenntnis von 1689 I,6 hält diese Punkte fest.
+- Vorschlag EN: We live in an age of add-ons. We install apps on our phones and are offered supplements for our diets. ... The Confession also recognises our need for the Spirit's illumination and for ordinary wisdom in applying biblical principles.
+- Vorschlag DE: Wir leben in einer Zeit der Ergänzungen. Wir installieren Apps auf unseren Mobiltelefonen, und für unsere Ernährung werden Ergänzungsmittel angeboten. ... Das Bekenntnis hält auch fest, dass wir die Erleuchtung des Geistes brauchen und dass wir biblische Grundsätze mit gewöhnlicher Weisheit anwenden.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Complete, equipped
+- Im Englischen steht: A Bible that needed supplementing would imply a Christ who needed supplementing.
+- Problem: 2. Petrus 1,3 und Kolosser 2,9–10 bezeugen die Fülle Christi und die Gaben Gottes durch die Erkenntnis Christi, nicht unmittelbar die Abgeschlossenheit des schriftlichen Kanons. 2. Timotheus 3,15–17 bezeugt die Eignung der Schrift zur Rettung und Ausrüstung. Man sollte nicht den Eindruck erwecken, jemand, der eine andere Auffassung von Offenbarung vertritt, halte damit Christus für ungenügend.
+- Vorschlag EN: Christ himself is all we need for salvation and godliness. Scripture makes him known and equips us for every good work. We therefore need no additional revelation to complete the saving truth God has given us.
+- Vorschlag DE: Christus selbst genügt uns zur Rettung und zu einem gottgefälligen Leben. Die Schrift macht ihn uns bekannt und rüstet uns zu jedem guten Werk aus. Deshalb brauchen wir keine zusätzliche Offenbarung, um die rettende Wahrheit zu vervollständigen, die Gott uns gegeben hat.
+- Gewicht: wichtig
+
+### Teil 6, The freedom of enough
+- Im Englischen steht: Such rules, he says, look wise but “are of no value in stopping the indulgence of the flesh” (Colossians 2:23).
+- Problem: Der griechische Schluss von Kolosser 2,23 ist syntaktisch schwierig; die Elberfelder 1905 gibt ihn anders wieder als die ESV. Deshalb ist die englische Schlussfolgerung im Deutschen als indirekte Wiedergabe formuliert. Beide Lesarten stehen im Zusammenhang der Kritik an selbstgemachten Frömmigkeitsregeln (2,16–23).
+- Vorschlag EN: Such rules have an appearance of wisdom, Paul says, but cannot provide what we have in Christ (Colossians 2:19–23).
+- Vorschlag DE: Solche Regeln haben, wie Paulus sagt, einen Schein von Weisheit. Doch sie können uns nicht schenken, was wir in Christus haben (Kolosser 2,19–23).
+- Gewicht: kleiner Hinweis
+
+### Teil 6, What sufficiency does not mean
+- Im Englischen steht: It gives you wisdom, boundaries and a Father who cares, and then gives you freedom to choose.
+- Problem: Gut gesagt, wenn es um mehrere erlaubte Optionen geht. Nicht alle erlaubten Entscheidungen sind gleich weise; 1. Korinther 6,12; 10,23–24. Die beiden historischen Beispiele medizinischer Mittel zeigen, dass Gottes Fürsorge und gewöhnliche Mittel vereinbar sind; sie sind keine heutige Empfehlung, Wein oder Feigen als Therapie einzusetzen.
+- Vorschlag EN: Within biblical boundaries, you are free to weigh lawful options wisely and choose, trusting your Father's care.
+- Vorschlag DE: Innerhalb der biblischen Grenzen darfst du erlaubte Möglichkeiten weise abwägen und dich entscheiden, im Vertrauen auf die Fürsorge deines Vaters.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Sufficient for the soul: geistliche Not und Krankheit
+- Im Englischen steht: Our deepest problem is always spiritual, and no therapy can forgive sin or give a new heart. Yet the body matters too, and much suffering, including much depression, is suffering, not sin.
+- Problem: Der zweite Satz ist wichtig. Der erste kann trotzdem im seelsorgerlichen Zusammenhang so gehört werden, als sei jeder konkrete psychische Zustand im Grunde ein geistliches Problem. Johannes 9,1–3 warnt vor einer vorschnellen Verknüpfung von Krankheit und persönlicher Sünde. Das Evangelium beantwortet unsere grundlegende Not vor Gott; medizinische Behandlung beantwortet andere, ebenfalls wirkliche Nöte.
+- Vorschlag EN: Our deepest need as sinners is reconciliation with God, and no therapy can forgive sin or give a new heart. But a particular illness or psychological struggle is not necessarily caused by personal sin or weak faith, and deserves appropriate care.
+- Vorschlag DE: Unsere tiefste Not als Sünder ist die fehlende Versöhnung mit Gott. Keine Therapie kann Sünde vergeben oder ein neues Herz schenken. Doch eine konkrete Krankheit oder psychische Not ist nicht unbedingt durch persönliche Sünde oder schwachen Glauben verursacht und braucht angemessene Hilfe.
+- Gewicht: wichtig
+
+### Teil 6, Sufficient for the soul: Zugang zu Hilfe
+- Im Englischen steht: So for an ongoing struggle, such as anxiety, depression, an addiction or the effects of past abuse, go first to a biblical counsellor ... And in an emergency, if you are thinking of ending your life or someone is in danger, get help the same day ...
+- Problem: Die theologische Bedeutung der Seelsorge bleibt gewahrt. Die Formulierung darf aber gerade bei schwerer Depression, Sucht oder Missbrauchsfolgen nicht als Voraussetzung für ärztliche oder psychotherapeutische Hilfe verstanden werden. Bei akuter Gefahr ist unverzügliche Hilfe erforderlich. Deshalb habe ich im Deutschen die genannten angelsächsischen Organisationen wie beauftragt verallgemeinert, direkten Zugang zu medizinischer Hilfe ausdrücklich offengelassen und den Notfallrat präzisiert (sofortiger Notruf bei unmittelbarer Gefahr, nicht allein bleiben).
+- Beleg: WHO, Suicide: https://www.who.int/news-room/questions-and-answers/item/suicide
+- Vorschlag EN: For an ongoing struggle, seek support from a pastor or biblical counsellor, and seek appropriate medical or psychological care without delay where needed. Neither is a failure of faith. If you have thoughts of ending your life, reach out today. If you or someone else is in immediate danger, call emergency services now and do not remain alone.
+- Vorschlag DE: Suche bei anhaltender Not Unterstützung bei einem Pastor oder biblischen Seelsorger und nimm bei Bedarf ohne Verzögerung ärztliche oder psychotherapeutische Hilfe in Anspruch. Beides ist kein Mangel an Glauben. Wenn du daran denkst, dir das Leben zu nehmen, suche noch heute Hilfe. Bei unmittelbarer Gefahr ruf sofort den Notruf und bleib nicht allein.
+- Gewicht: wichtig
