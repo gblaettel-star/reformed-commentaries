@@ -45,3 +45,29 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): His love, joy, compassion and righteous anger are real and perfect; he does not acquire them or undergo involuntary changes, but expresses his eternal character in his dealings with creatures in time.
 - Vorschlag (DE): Seine Liebe, Freude, sein Erbarmen und sein gerechter Zorn sind wirklich und vollkommen. Sie entstehen nicht erst in ihm, und er unterliegt keinen unfreiwilligen inneren Veränderungen. Vielmehr bringt er sein ewiges Wesen in seinem Handeln an den Geschöpfen in der Zeit zum Ausdruck.
 - Gewicht: wichtig
+
+## Teil 3
+
+### Teil 3, Der Gott, der alles weiss
+- Im Englischen steht: A God who did not know the future could promise nothing with certainty.
+- Problem: Diese Schlussfolgerung ist zu absolut und gibt die stärkste Form des offenen Theismus nicht fair wieder. Dessen Vertreter meinen, Gott kenne alles Erkennbare einschliesslich aller Möglichkeiten und bestimme zumindest manche künftigen Ereignisse selbst; deshalb könne er gewisse Verheissungen garantieren. Die Schrift geht darüber hinaus: Sie zeigt, dass Gott auch künftige menschliche Handlungen kennt und seinen ganzen Ratschluss sicher vollführt. Besonders Jesaja 46,9–11 verbindet beides.
+- Beleg: Jesaja 41,22–23; 46,9–11; Matthäus 26,34; Apostelgeschichte 2,23; zum Selbstverständnis des offenen Theismus Greg Boyd, https://reknew.org/2008/01/what-is-open-theism-2/.
+- Vorschlag (EN): Open theists maintain that God can guarantee what he himself determines. But Scripture goes further: God knows even future human actions and can assure us that his entire purpose will stand.
+- Vorschlag (DE): Anhänger des offenen Theismus meinen, Gott könne das garantieren, was er selbst festlege. Die Schrift geht weiter: Gott kennt auch künftige menschliche Handlungen und versichert uns, dass sein ganzer Ratschluss zustande kommen wird.
+- Gewicht: wichtig
+
+### Teil 3, Der Gott, der alles weiss
+- Im Englischen steht: God predicts free human actions long in advance: Cyrus by name, more than a century before he ruled (Isaiah 45:1), and Peter’s denial that very night (Matthew 26:34).
+- Problem: Das Argument ist stark im Rahmen der traditionellen Datierung von Jesajas Weissagungen ins 8. Jahrhundert v. Chr. Die historische Zeitangabe setzt diese Datierung voraus, die in der Forschung umstritten ist. Zudem beschreibt Jesaja Kores ausdrücklich als Gottes beauftragtes Werkzeug; es ist besser, menschliche Handlungen zu sagen, ohne mit dem Wort free die umstrittene libertarische Definition von Freiheit vorauszusetzen. Bei Petrus ist das Argument einer konkreten Vorhersage besonders deutlich.
+- Beleg: Jesaja 1,1; 44,28–45,7; Matthäus 26,34.69–75; Bekenntnis von 1689, Kapitel 3.1; 5.2.
+- Vorschlag (EN): Scripture foretells human actions: in Isaiah’s eighth-century prophetic setting, Cyrus is named more than a century before his reign (Isaiah 45:1); Jesus foretells Peter’s denial that very night (Matthew 26:34).
+- Vorschlag (DE): Die Schrift sagt menschliche Handlungen voraus: Im prophetischen Rahmen Jesajas im 8. Jahrhundert v. Chr. wird Kores mehr als ein Jahrhundert vor seiner Herrschaft beim Namen genannt (Jesaja 45,1); Jesus sagt die Verleugnung des Petrus noch in derselben Nacht voraus (Matthäus 26,34).
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Der Gott, der überall ist
+- Im Englischen steht: There the angel of the LORD found her, and she named God: “You are a God of seeing” (Genesis 16:13).
+- Problem: Die Elberfelder 1905 übersetzt hier anders als die englische Vorlage: Gott lässt sich schauen. Der hebräische Gottesname El-Roi ist mehrdeutig; das Sehen Gottes durch Hagar und Gottes Sehen Hagars sind beide plausible Aspekte. Der Kontext (Vers 7 und 11) trägt die Anwendung, dass Gott die geflohene Hagar wahrnimmt, auch bei der deutschen Übersetzung. Die Anwendung muss also nicht geändert werden.
+- Beleg: 1. Mose 16,7.11.13; NET Bible, Übersetzungsanmerkung zu 1. Mose 16,13 (https://www.biblegateway.com/passage/?search=Genesis+16%3A13-15&version=NET).
+- Vorschlag (EN): No change needed; the context supports the application.
+- Vorschlag (DE): Keine Änderung nötig; der bereitgestellte Wortlaut bleibt unverändert, und die Anwendung ergibt sich aus dem Zusammenhang.
+- Gewicht: kleiner Hinweis
