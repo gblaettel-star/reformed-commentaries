@@ -107,3 +107,29 @@ Teil 0: keine Anmerkungen.
 - Vorschlag (EN): The Reformed answer is that Christ’s death actually secured the salvation of all the elect and is sufficient for all; Christ and the benefits of his death are freely offered to all in the gospel.
 - Vorschlag (DE): Nach reformiertem Verständnis hat der Tod Christi die Rettung aller Erwählten tatsächlich erwirkt und ist für alle hinreichend. Christus und die Wohltaten seines Todes werden im Evangelium allen Menschen frei angeboten.
 - Gewicht: kleiner Hinweis
+
+## Teil 5
+
+### Teil 5, Die Himmelfahrt
+- Im Englischen steht: Forty days after his resurrection, Jesus was taken up into heaven before his disciples’ eyes (Acts 1:9).
+- Problem: Die Zeitangabe von vierzig Tagen steht in Vers 3. Vers 9 berichtet die Himmelfahrt. Die Aussage ist inhaltlich richtig; der Beleg muss beide Verse umfassen.
+- Beleg: Apostelgeschichte 1,3.9.
+- Vorschlag (EN): Forty days after his resurrection, Jesus was taken up into heaven before his disciples’ eyes (Acts 1:3, 9).
+- Vorschlag (DE): Vierzig Tage nach seiner Auferstehung wurde Jesus vor den Augen seiner Jünger in den Himmel aufgenommen (Apostelgeschichte 1,3.9).
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Was Christus heute tut
+- Im Englischen steht: Each of those four facts answers a different accusation.
+- Problem: Römer 8,34 benennt keine vier verschiedenen Anklagen. Die vier Tatsachen bilden zusammen die Antwort auf die eine rhetorische Frage, wer die Erwählten verdammen könne. Das ist bereits ermutigend genug.
+- Beleg: Römer 8,31–39, besonders Verse 33–34.
+- Vorschlag (EN): Those four facts together answer every charge that could be brought against us.
+- Vorschlag (DE): Diese vier Tatsachen bilden zusammen die Antwort auf jede Anklage, die gegen uns erhoben werden könnte.
+- Gewicht: wichtig
+
+### Teil 5, Frühstück am See
+- Im Englischen steht: It was the beginning of Peter’s restoration.
+- Problem: Johannes 21 zeigt Petrus’ öffentliche Wiederbeauftragung, das Gespräch am See muss aber nicht der Anfang seiner Wiederherstellung gewesen sein. Lukas 24,34 und 1. Korinther 15,5 berichten von einer früheren Begegnung mit dem Auferstandenen, über deren Inhalt nichts bekannt ist.
+- Beleg: Johannes 21,15–19; Lukas 24,34; 1. Korinther 15,5.
+- Vorschlag (EN): In this encounter the risen Christ restored Peter publicly to his calling and entrusted his sheep to his care.
+- Vorschlag (DE): In dieser Begegnung bestätigte der auferstandene Christus Petrus vor den anderen Jüngern erneut in seiner Berufung und vertraute ihm seine Schafe an.
+- Gewicht: kleiner Hinweis
