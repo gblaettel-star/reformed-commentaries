@@ -9,3 +9,53 @@
 - Vorschlag (EN): If God depended on us, we might wonder whether his love served a need of his own. But the God who needs nothing loves us freely, not to make up a lack in himself.
 - Vorschlag (DE): Wäre Gott von uns abhängig, könnten wir uns fragen, ob er mit seiner Liebe ein eigenes Bedürfnis stillt. Doch der Gott, der nichts braucht, liebt uns aus freien Stücken, nicht um einen eigenen Mangel auszugleichen.
 - Gewicht: kleiner Hinweis
+
+## Teil 1
+
+### Teil 1, The fire that needs no fuel
+- Im Englischen steht: Before God told Moses his name, he showed him a picture of it. Here was a fire that fed on nothing.
+- Problem: Das ist eine treffende Meditation über das Zeichen, aber 2. Mose 3 erklärt nicht ausdrücklich, dass das Feuer von nichts gespeist wurde oder dass die Unversehrtheit des Busches die Unabhängigkeit Gottes symbolisierte. Der Busch und die Flamme sind ein Zeichen seiner Gegenwart; die konkrete Deutung sollte als solche erkennbar bleiben. Auch die Behauptung gewöhnlicher Brände im Wüstengestrüpp beschreibt eine mögliche Alltagserfahrung, nicht etwas, das der Text von Mose erzählt.
+- Beleg: 2. Mose 3,2–6.14; Apostelgeschichte 7,30–33.
+- Vorschlag (EN): Before God told Moses his name, he showed him a remarkable sign. The fire that did not consume the bush offers a picture of the truth that God does not depend on his creatures for life.
+- Vorschlag (DE): Bevor Gott Mose seinen Namen nannte, zeigte er ihm ein erstaunliches Zeichen. Das Feuer, das den Busch nicht verzehrte, kann uns die Wahrheit vor Augen führen, dass Gott für sein Leben nicht auf seine Geschöpfe angewiesen ist.
+- Gewicht: kleiner Hinweis
+
+### Teil 1, A name that is a sentence
+- Im Englischen steht: The gods of the nations around were usually named for what they did or ruled: a storm, a river, a harvest. […] It is about being itself.
+- Problem: Die breite Aussage über die Namen der Gottheiten ist historisch nicht hinreichend belegt; Titel, Eigennamen und Funktionen müssen unterschieden werden. Zudem ist die Bedeutung von ehyeh asher ehyeh nicht auf abstraktes Sein zu reduzieren. Das hebräische Imperfekt lässt auch die Wiedergabe «Ich werde sein, der ich sein werde» zu, und dasselbe Verb erscheint in 3,12 in der Zusage von Gottes Gegenwart. Die sprachliche Verbindung des Gottesnamens mit dem Verb «sein» ist plausibel, die genaue Etymologie des Tetragramms aber umstritten. Der Kontext trägt sowohl Gottes souveräne Identität als auch seine treue Gegenwart.
+- Beleg: 2. Mose 3,12–15; Übersetzungsanmerkungen der NET Bible zu 3,14–15, https://classic.net.bible.org/passage.php?passage=Exo+3%3A14%2C15.
+- Vorschlag (EN): God’s answer reveals who he is, not a sphere in which he happens to rule. The Hebrew can also carry the sense “I will be who I will be”, recalling God’s promise to be with Moses. The name YHWH is closely associated with the Hebrew verb for being; God is sovereignly and faithfully present with his people.
+- Vorschlag (DE): Gottes Antwort offenbart, wer er ist, und nicht bloss einen Bereich, über den er herrscht. Das Hebräische lässt auch den Sinn ‹Ich werde sein, der ich sein werde› zu und erinnert an die Zusage, bei Mose zu sein. Der Gottesname JHWH ist eng mit dem hebräischen Verb für ‹sein› verbunden. Gott ist souverän und treu bei seinem Volk.
+- Gewicht: wichtig
+
+### Teil 1, Life in himself
+- Im Englischen steht: It describes the eternal relation of the Son to the Father: the Son is eternally begotten, sharing the one undivided life of God.
+- Problem: Die klassische Deutung von Johannes 5,26 im Sinn der ewigen Zeugung ist gut begründbar und wahrt die volle Gottheit des Sohnes. Im unmittelbaren Zusammenhang geht es jedoch um die Vollmacht des Sohnes, Tote lebendig zu machen und zu richten (Verse 21–29). Manche Ausleger verstehen das Geben deshalb primär heilsgeschichtlich. Die ewige Beziehung sollte als begründete theologische Lesart, nicht als einzig mögliche lexikalische Bedeutung des Verses vorgestellt werden. Der Sohn empfängt nicht einen Anteil an einem teilbaren göttlichen Leben, sondern besitzt dasselbe eine göttliche Wesen ganz.
+- Beleg: Johannes 1,1–4; 5,19–29; https://www.thegospelcoalition.org/themelios/article/granted-life-in-himself-is-it-plausible-to-see-eternal-generation-in-john-526/; Bekenntnis von 1689, 2.3.
+- Vorschlag (EN): The immediate point is the Son’s authority to give life. We understand the grant of life in himself in light of his eternal relation to the Father: eternally begotten, he possesses the same undivided divine life, not life received as a creature.
+- Vorschlag (DE): Unmittelbar geht es um die Vollmacht des Sohnes, Leben zu schenken. Wir verstehen die Gabe des Lebens in sich selbst im Licht seiner ewigen Beziehung zum Vater: Ewig gezeugt, besitzt er dasselbe ungeteilte göttliche Leben, nicht ein Leben, das er wie ein Geschöpf empfängt.
+- Gewicht: wichtig
+
+### Teil 1, If I were hungry
+- Im Englischen steht: Israel sometimes treated their sacrifices as if they were feeding God.
+- Problem: Psalm 50 weist eine solche Vorstellung ausdrücklich zurück, doch der Psalm sagt nicht, dass die Israeliten tatsächlich glaubten, Gott ernähren zu müssen. Er kritisiert ein Opferverständnis, das Gottes Anspruch auf dankbares und gehorsames Leben verkennt.
+- Beleg: Psalm 50,7–15.23.
+- Vorschlag (EN): Psalm 50 rules out the idea that Israel’s sacrifices might supply a need in God.
+- Vorschlag (DE): Psalm 50 schliesst die Vorstellung aus, Israels Opfer könnten einen Mangel bei Gott stillen.
+- Gewicht: kleiner Hinweis
+
+### Teil 1, What aseity is not
+- Im Englischen steht: The old confessions describe God as being without body, parts or passions, which is called impassibility. […] Some modern theologians reject this, fearing it makes God a cold statue, and argue that a God who truly loves must be moved and even suffer in his divine nature, just as we are.
+- Problem: Die drei Aussagen der Bekenntnisse unterscheiden Leiblosigkeit, Einfachheit und Leidensunfähigkeit; nur die letzte betrifft die Leidenschaften. Die stärkere Gegenposition zu Gottes Leidensunfähigkeit behauptet nicht unbedingt, Gott leide «genauso wie wir» oder werde wider seinen Willen überwältigt. Manche (etwa Moltmann) betonen ein freiwilliges Mitleiden aus göttlicher Liebe. Die klassische Position kann gerade diese These bestreiten, ohne den Gegnern eine Ohnmacht Gottes zuzuschreiben.
+- Beleg: Bekenntnis von 1689, 2.1–2; Jürgen Moltmann, The Passibility or Impassibility of God, https://www.oikoumene.org/sites/default/files/2021-04/Hope_in_These_Troubled_Times_Full_0.pdf, S. 169ff.; https://plato.stanford.edu/entries/immutability/.
+- Vorschlag (EN): The historic confessions say God is without body, parts or passions. The last expression concerns impassibility. Some modern theologians argue that perfect love includes freely chosen divine suffering in solidarity with creatures, rather than suffering imposed on God against his will. Classical theology understands God’s compassion as real and active without a change or suffering in his divine nature.
+- Vorschlag (DE): Die alten Glaubensbekenntnisse sagen, Gott sei ohne Körper, Teile oder Leidenschaften. Die letzte Aussage betrifft seine Leidensunfähigkeit. Manche modernen Theologen meinen, vollkommene Liebe schliesse ein frei gewähltes göttliches Mitleiden mit den Geschöpfen ein, statt Gott gegen seinen Willen auferlegtes Leid. Die klassische Theologie versteht Gottes Erbarmen als wirklich und wirksam, ohne eine Veränderung oder ein Leiden seiner göttlichen Natur.
+- Gewicht: wichtig
+
+### Teil 1, What aseity is not
+- Im Englischen steht: Aseity and impassibility belong together. A God who needed something could be wounded at the core by its loss and might, in the end, give up.
+- Problem: Der Zusammenhang ist theologisch sinnvoll, aber kein zwingender logischer Beweis: Ein Vertreter freiwilliger Leidensfähigkeit kann Gottes Unabhängigkeit und Treue behaupten und bestreiten, dass Mitleiden einen Mangel oder ein Aufgeben impliziert. Der Satz sollte die positive Begründung der eigenen Lehre aus Gottes Fülle und Unveränderlichkeit entfalten.
+- Beleg: Maleachi 3,6; Jakobus 1,17; Bekenntnis von 1689, 2.1–2.
+- Vorschlag (EN): We understand aseity and impassibility together: God’s perfect life depends on nothing outside himself, and his love is not a response that creatures can force upon him or extinguish.
+- Vorschlag (DE): Wir verstehen Gottes Unabhängigkeit und Leidensunfähigkeit zusammen: Sein vollkommenes Leben hängt von nichts ausserhalb seiner selbst ab, und seine Geschöpfe können ihm seine Liebe weder aufzwingen noch sie zum Erlöschen bringen.
+- Gewicht: kleiner Hinweis
