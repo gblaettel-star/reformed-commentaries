@@ -146,3 +146,32 @@
 - Vorschlag EN: Christ's sheep recognise his voice; the Spirit enables believers to recognise God's trustworthy speech in Scripture.
 - Vorschlag DE: Die Schafe Christi erkennen seine Stimme; der Geist befähigt die Gläubigen, Gottes zuverlässiges Reden in der Schrift zu erkennen.
 - Gewicht: kleiner Hinweis
+
+### Teil 5, Near, not far: 5. Mose 30 und Römer 10
+- Im Englischen steht: The clarity of Scripture is part of the good news: God has made the way to himself plain.
+- Problem: 5. Mose 30,11–14 betont die Nähe und Zugänglichkeit des konkret gebotenen Wortes, gerade nicht eine einfache Erfüllbarkeit des Gesetzes durch gefallene Menschen (30,6 verheisst die Beschneidung des Herzens). Paulus liest den Text christologisch: Christus ist gekommen und auferstanden, das Wort des Glaubens wird verkündigt (Römer 10,6–10). Die Klarheit des rettenden Evangeliums wird gut veranschaulicht, aber die Texte formulieren nicht unmittelbar eine allgemeine Doktrin der Klarheit des schriftlichen Kanons.
+- Vorschlag EN: Moses stresses the nearness of God's covenant word; Paul applies that nearness to the gospel because Christ has come and risen. Together they illustrate that God makes his saving message accessible, without implying that every passage is easy.
+- Vorschlag DE: Mose betont die Nähe von Gottes Bundeswort; Paulus wendet diese Nähe auf das Evangelium an, weil Christus gekommen und auferstanden ist. Beide zeigen, dass Gott seine rettende Botschaft zugänglich macht, ohne dass deshalb jede Schriftstelle leicht verständlich wäre.
+- Gewicht: wichtig
+
+### Teil 5, Honest about hard things: Westminster und Petrus
+- Im Englischen steht: It is comforting that even an apostle found Paul hard going at times. ... Often the deepest difficulty is not in the lamp but in our eyes.
+- Problem: Petrus erkennt an, dass manche Aussagen des Paulus schwer verständlich sind, sagt aber nicht ausdrücklich, dass er selbst an ihnen scheiterte. Westminster I,7 ist korrekt zitiert; die Schwierigkeit der Texte und die Verantwortung uneinsichtiger Leser werden beide klar anerkannt. Nicht jede exegetische Unsicherheit ist ein Symptom geistlicher Blindheit.
+- Vorschlag EN: It is comforting that an apostle acknowledged genuine difficulties in Paul's letters. We should neither blame every difficulty on the reader's heart nor excuse deliberate distortion of the text.
+- Vorschlag DE: Es ist tröstlich, dass ein Apostel wirkliche Schwierigkeiten in den Briefen des Paulus anerkennt. Wir sollten weder jede Schwierigkeit dem Herzen des Lesers anlasten noch ein bewusstes Verdrehen des Textes entschuldigen.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Teachers and the church: Tyndale und Gregor
+- Im Englischen steht: William Tyndale ... is reported to have told a learned opponent ... Gregory the Great ... compared Scripture to a river ...
+- Problem: Tyndales Wort ist in John Foxes Acts and Monuments überliefert, nicht als zeitgenössisches wörtliches Protokoll; die Vorsicht is reported ist richtig. Die Hinrichtung 1536 und seine Übersetzungsarbeit stimmen. Gregors Bild steht im Widmungsbrief an Leander zu den Moralia in Iob, §4. Die Formulierung über das Ertränken des stolzesten Gelehrten ist eine Zuspitzung des Verfassers, nicht Gregors eigene Aussage. Das Bild bei Gregor drückt zugleich die Zugänglichkeit und die Tiefe der Schrift aus.
+- Beleg: https://tyndale.org/journals/tsj44/TSJ44.pdf (Foxe-Zitat); https://faculty.georgetown.edu/jod/texts/moralia1.html (Gregor).
+- Vorschlag EN: Gregory compared Scripture to a river in which both a lamb can walk and an elephant can swim: accessible to the simple and deep enough to engage the learned.
+- Vorschlag DE: Gregor verglich die Schrift mit einem Fluss, in dem sowohl ein Lamm waten als auch ein Elefant schwimmen kann: zugänglich für Unerfahrene und tief genug, um die Gelehrten zu beschäftigen.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, An example: Markus 2,5
+- Im Englischen steht: “It means me, doesn’t it?” he said. It did.
+- Problem: Jesus spricht in Markus 2,5 ausdrücklich zu dem Gelähmten, dessen Geschichte seine Autorität zur Sündenvergebung zeigt (2,10). Das unmittelbare Wort ist nicht ohne Weiteres eine individuelle Zusage an jeden Leser. Wer zu Christus kommt und ihm vertraut, darf die Vergebung für sich in Anspruch nehmen (Markus 1,15; Apostelgeschichte 10,43).
+- Vorschlag EN: “It means someone like me can be forgiven too, doesn't it?” he asked. Yes: the Jesus who forgave that man still receives all who come to him in faith.
+- Vorschlag DE: ‹Das heisst, dass auch einem Menschen wie mir vergeben werden kann, nicht wahr?›, fragte er. Ja: Der Jesus, der diesem Mann vergab, nimmt noch immer alle an, die im Glauben zu ihm kommen.
+- Gewicht: wichtig
