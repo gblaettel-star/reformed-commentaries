@@ -116,3 +116,33 @@
 - Vorschlag EN: Some hold that God faithfully communicates the saving truth he intends through culturally situated writers, without guaranteeing every incidental assertion. Many firmly affirm Christ's historical resurrection. We nevertheless understand Jesus' comprehensive affirmation of Scripture, his use of its narratives and the inseparability of redemptive truth from God's acts in history as supporting the trustworthiness of all Scripture actually affirms.
 - Vorschlag DE: Manche verstehen Gottes Reden so, dass er seine rettende Wahrheit durch zeitlich und kulturell geprägte Verfasser zuverlässig vermittelt, ohne jede beiläufige Aussage zu garantieren. Viele bekennen die geschichtliche Auferstehung Christi ausdrücklich. Wir verstehen aber Jesu umfassende Bestätigung der Schrift, seinen Umgang mit ihren Erzählungen und die Untrennbarkeit der Heilswahrheit von Gottes Taten in der Geschichte als Begründung für die Zuverlässigkeit alles dessen, was die Schrift tatsächlich bezeugt.
 - Gewicht: wichtig
+
+### Teil 4, Authority follows authorship: 1. Thessalonicher 2,13
+- Im Englischen steht: Paul thanked God that the Thessalonians had received his preaching ... the word of God.
+- Problem: Paulus spricht von der empfangenen apostolischen Verkündigung, nicht unmittelbar vom schriftlichen Kanon. Die Anwendung auf apostolische Schrift ist berechtigt, wenn die gemeinsame apostolische Autorität begründet wird (vgl. 2. Thessalonicher 2,15; 2. Petrus 3,15–16). Heute ist nicht jede Predigt selbst in diesem umfassenden Sinne Gottes Wort.
+- Vorschlag EN: Paul calls his apostolic proclamation the word of God. The same divine authority stands behind the apostolic message preserved for us in Scripture; our preaching has authority insofar as it faithfully conveys that message.
+- Vorschlag DE: Paulus nennt seine apostolische Verkündigung Gottes Wort. Dieselbe göttliche Autorität steht hinter der für uns in der Schrift bewahrten apostolischen Botschaft; unsere Predigt hat Autorität, soweit sie diese Botschaft treu weitergibt.
+- Gewicht: wichtig
+
+### Teil 4, Over tradition: katholische und orthodoxe Sicht
+- Im Englischen steht: Roman Catholic teaching ... Scripture and Tradition as flowing from the same divine source ... Orthodox Christians speak of Scripture as the heart of Holy Tradition.
+- Problem: Die Darstellung entspricht Dei Verbum 9–10, das Schrift und apostolische Tradition als einander eng verbunden und einen heiligen Schatz des Wortes Gottes bildend versteht; das Lehramt dient diesem Wort. Die orthodoxe Tradition versteht Schrift innerhalb der lebendigen apostolischen Überlieferung (Gottesdienst, Konzile, Väter), nicht als beliebige spätere Gewohnheit. Markus 7,13 richtet sich gegen eine Überlieferung, die Gottes Gebot aufhebt, nicht gegen jede mündliche apostolische Tradition (2. Thessalonicher 2,15). Die Reformatoren bestreiten nicht die Autorität des mündlichen Apostelworts, sondern dass eine weitere unfehlbare Norm neben der Schrift erkennbar fortbesteht. Diese Differenz stärkt die faire Darstellung.
+- Beleg: Dei Verbum 9–10, https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html .
+- Vorschlag EN: We agree that genuine apostolic teaching, whether originally spoken or written, is authoritative. The question is whether an unwritten apostolic deposit can now be identified with the same final, infallible authority as Scripture, and whether any human teaching office can settle its meaning infallibly.
+- Vorschlag DE: Wir stimmen zu, dass echte apostolische Lehre Autorität hat, ob sie ursprünglich mündlich oder schriftlich weitergegeben wurde. Die Frage ist, ob sich heute ein ungeschriebenes apostolisches Glaubensgut mit derselben letzten, unfehlbaren Autorität wie die Schrift erkennen lässt und ob ein menschliches Lehramt dessen Bedeutung unfehlbar bestimmen kann.
+- Gewicht: wichtig
+
+### Teil 4, Over experience: 2. Petrus 1,19
+- Im Englischen steht: “we have the prophetic word more fully confirmed” ... Peter, who heard God speak from heaven, points his readers to the written word.
+- Problem: Das englische more fully confirmed folgt der plausiblen Auffassung, dass die Verklärung das prophetische Wort bestätigt. Das Griechische (bebaioteron) lässt auch die Auslegung ‹ein noch sichereres prophetisches Wort› im Vergleich zur Erfahrung zu. Die Elberfelder 1905 ‹befestigt› lässt diese Frage offen. Petrus spielt die beiden Zeugnisse nicht gegeneinander aus; er weist die Leser auf das verlässliche prophetische Wort im Einklang mit dem apostolischen Augenzeugenbericht hin.
+- Vorschlag EN: Peter's experience on the mountain confirms the reliability of the prophetic word, on which he asks his readers to fix their attention. The passage can also be read as emphasising the greater certainty of the written prophecy; either way, the two testimonies agree.
+- Vorschlag DE: Petrus' Erlebnis auf dem Berg bestätigt die Zuverlässigkeit des prophetischen Wortes, auf das seine Leser achten sollen. Die Stelle kann auch im Sinn der noch grösseren Gewissheit des geschriebene Prophetenwortes verstanden werden. In beiden Fällen stimmen die beiden Zeugnisse überein.
+- Gewicht: wichtig
+
+### Teil 4, How we come to be sure: Westminster
+- Im Englischen steht: “our full persuasion and assurance ... bearing witness by and with the Word in our hearts.”
+- Problem: Westminster I,4–5 ist zutreffend wiedergegeben. Das innere Zeugnis ist nicht bloss ein subjektives Gefühl, sondern das Wirken des Geistes durch und mit der objektiven Schrift. Die Analogie mit Johannes 10,27 illustriert diese Gewissheit, der Vers selbst handelt primär von den Menschen, die Jesu Stimme hören und ihm folgen.
+- Beleg: Westminster I,4–5.
+- Vorschlag EN: Christ's sheep recognise his voice; the Spirit enables believers to recognise God's trustworthy speech in Scripture.
+- Vorschlag DE: Die Schafe Christi erkennen seine Stimme; der Geist befähigt die Gläubigen, Gottes zuverlässiges Reden in der Schrift zu erkennen.
+- Gewicht: kleiner Hinweis
