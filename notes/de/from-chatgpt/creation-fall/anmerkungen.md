@@ -39,3 +39,67 @@
 - Vorschlag EN: Scripture is our final authority for what God reveals about origins and purpose. Scientific investigation of natural processes is not itself a claim that life lacks meaning; that conclusion belongs to a philosophical worldview.
 - Vorschlag DE: Die Schrift ist unsere letzte Autorität dafür, was Gott über Ursprung und Ziel offenbart. Die naturwissenschaftliche Untersuchung natürlicher Vorgänge behauptet nicht an sich, das Leben sei bedeutungslos. Dieser Schluss gehört zu einer philosophischen Weltanschauung.
 - Gewicht: wichtig
+
+### Teil 2, Mature from the start
+- Im Englischen steht: He treats Genesis 1 and 2 as real history, and places humanity at the beginning of creation, not at the end of billions of years.
+- Problem: Markus 10,6 begründet den Ehebund mit der Schöpfung von Mann und Frau. ‹Von Anfang der Schöpfung› ist ein starkes Argument für die Stiftung der Ehe am Anfang der Menschheitsgeschichte; der Vers misst jedoch nicht den Zeitraum zwischen der Entstehung des Kosmos und der Menschen. Auch in der Sechs-Tage-Lesart entstanden Menschen erst am sechsten Tag.
+- Beleg: Markus 10,2–9; 1. Mose 1,26–28; 2,24.
+- Vorschlag EN: Jesus treats God's creation of male and female as the foundational reality for marriage. We understand this to fit the creation-week chronology, although the passage does not quantify the age of the universe.
+- Vorschlag DE: Jesus behandelt Gottes Schöpfung von Mann und Frau als grundlegende Wirklichkeit für die Ehe. Wir verstehen das als gut vereinbar mit der Abfolge der Schöpfungswoche, obwohl die Stelle das Alter des Universums nicht bestimmt.
+- Gewicht: wichtig
+
+### Teil 2, Death before the fall?
+- Im Englischen steht: Many Christians believe this rules out long ages of animal death, disease and suffering before Adam’s sin, when God had called his creation very good. This study agrees: the world God called very good was not already marked by death.
+- Problem: Römer 5,12 nennt ausdrücklich den Tod aller Menschen; Römer 8,20–21 beschreibt die gesamte Schöpfung unter Vergänglichkeit, nennt aber weder den genauen Zeitpunkt noch ausdrücklich erstmals auftretenden Tiertod. Die Verbindung mit dem Fall ist plausibel; das vollständige Fehlen tierischen Todes bedarf eines zusätzlichen Arguments. 1. Mose 1,29–30 kann als Hinweis herangezogen werden, ohne damit alle biologischen Formen von Tod zu definieren.
+- Beleg: Römer 5,12–21; 8,18–25; 1. Mose 1,29–31; 3,17–19.
+- Vorschlag EN: Romans 5 directly connects human death to Adam’s sin, and Romans 8 describes the wider creation's bondage to decay. We infer from these passages together with Genesis 1:29–31 that animal suffering and death were not part of the original very good order, while recognizing that neither Romans passage explicitly settles the question.
+- Vorschlag DE: Römer 5 verbindet unmittelbar den Tod der Menschen mit Adams Sünde; Römer 8 beschreibt die Vergänglichkeit der ganzen Schöpfung. Aus diesen Stellen zusammen mit 1. Mose 1,29–31 folgern wir, dass tierisches Leiden und tierischer Tod nicht zur ursprünglichen sehr guten Ordnung gehörten. Keine der beiden Römerbriefstellen entscheidet jedoch ausdrücklich diese Frage.
+- Gewicht: wichtig
+
+### Teil 2, The views
+- Im Englischen steht: Its holders point … to Genesis 2:5, which seems to assume that God was working through ordinary means such as rain.
+- Problem: Das Rahmenargument lautet konkreter: 1. Mose 2,5 erklärt das Fehlen bestimmter Pflanzen durch fehlenden Regen und fehlende menschliche Bebauung. Vertreter der Sicht folgern, dass gewöhnliche Vorsehung im Schöpfungsgeschehen wirksam gewesen sei. Andere Ausleger verstehen ‹Gesträuch/Kraut des Feldes› als eine eingeschränkte Kategorie (Acker- oder Wildpflanzen) und beziehen die Aussage auf den Gartenkontext. Die Stelle sagt nicht, dass es zu diesem Zeitpunkt schon geregnet habe.
+- Beleg: 1. Mose 2,4–9; 3,18–19; Meredith G. Kline, Because It Had Not Rained (Westminster Theological Journal 20, 1958).
+- Vorschlag EN: Framework interpreters argue from the absence of rain and human cultivation in Genesis 2:5 that ordinary providential means were already operative; six-day interpreters often understand the vegetation specified there more narrowly.
+- Vorschlag DE: Vertreter der Rahmensicht folgern aus dem fehlenden Regen und der fehlenden menschlichen Bebauung in 1. Mose 2,5, dass gewöhnliche Mittel der Vorsehung bereits wirksam gewesen seien. Vertreter der Sechs-Tage-Sicht verstehen die dort genannten Pflanzen häufig enger.
+- Gewicht: wichtig
+
+### Teil 2, The views
+- Im Englischen steht: Theistic evolution holds that God created through evolution over billions of years, often treating Adam as a representative figure rather than the first man.
+- Problem: Die Bandbreite ist grösser: Evolutionäre Schöpfungsmodelle unterscheiden die naturwissenschaftliche Erklärung gemeinsamer Abstammung von Gottes schöpferischer Vorsehung. Manche vertreten einen historischen Adam und Eva, auch als ausgewählte Vertreter oder genealogische Vorfahren; andere lesen sie archetypisch. Vertreter behaupten nicht zwingend eine ungelenkte Evolution im metaphysischen Sinn.
+- Beleg: BioLogos, What is Evolutionary Creation?; Römer 5,12–21.
+- Vorschlag EN: Evolutionary creation holds that God sovereignly created through long evolutionary processes. Its Christian proponents differ on Adam and Eve: some affirm a historical representative couple, while others read them primarily as archetypal figures. We disagree with this account of human origins.
+- Vorschlag DE: Die evolutionäre Schöpfungssicht versteht lange evolutionäre Prozesse als Mittel des souveränen Schöpfers. Ihre christlichen Vertreter verstehen Adam und Eva unterschiedlich: Manche bekennen ein historisches Vertreterpaar, andere lesen sie hauptsächlich als Urbilder der Menschheit. Wir teilen diese Sicht des menschlichen Ursprungs nicht.
+- Gewicht: wichtig
+
+### Teil 2, This study’s view
+- Im Englischen steht: Exodus 20:11 grounds Israel’s week of six days’ work and one day’s rest in God’s own six days and seventh day, and the commandment’s argument only works if his days and theirs correspond.
+- Problem: Die Übereinstimmung des Sechs-und-eins-Musters ist eindeutig. Die analogische Sicht behauptet gerade, die Entsprechung des Musters erfordere keine Identität der jeweiligen Dauer. Das Wort ‹only› setzt den zu beweisenden Punkt voraus.
+- Beleg: 2. Mose 20,8–11; 31,17; Hebräer 4,3–10.
+- Vorschlag EN: Exodus 20:11 gives particularly strong support to the six-day reading because Israel's ordinary week is patterned on God's work and rest. Other interpreters understand the correspondence analogically; we find the ordinary-day reading more natural.
+- Vorschlag DE: 2. Mose 20,11 stützt die Sechs-Tage-Lesart besonders, weil Israels gewöhnliche Woche nach Gottes Arbeit und Ruhe gestaltet ist. Andere Ausleger verstehen diese Entsprechung analogisch; wir halten gewöhnliche Tage für die naheliegendere Lesart.
+- Gewicht: wichtig
+
+### Teil 2, This study’s view
+- Im Englischen steht: When yom comes with a number and with evening and morning, it almost always means an ordinary day elsewhere in the Old Testament.
+- Problem: Bei nummerierten Tagen ist der gewöhnliche Tag häufig naheliegend, aber die exakte Kombination aus Zahl, Abend und Morgen als wiederholter Tagesabschluss ist gerade für 1. Mose 1 charakteristisch. Die behauptete Häufigkeit ausserhalb dieses Kapitels bedarf eines klar definierten und belegten Korpus. Zahl allein erzwingt nicht die Dauer (Hosea 6,2 ist poetisch). Abend und Morgen sind ein starkes Kontextargument, kein mechanisches lexikalisches Gesetz.
+- Beleg: 1. Mose 1,5.8.13.19.23.31; 2,4; Hosea 6,2.
+- Vorschlag EN: In Genesis 1 the numbered sequence and repeated evening-and-morning formula strongly favor our reading as ordinary days. The word yom itself has a range of meanings, and the whole context must determine its sense.
+- Vorschlag DE: In 1. Mose 1 sprechen die gezählte Abfolge und die wiederholte Formel von Abend und Morgen stark für unsere Lesart gewöhnlicher Tage. Das Wort yom selbst hat mehrere Bedeutungen; der ganze Zusammenhang muss entscheiden.
+- Gewicht: wichtig
+
+### Teil 2, This study’s view
+- Im Englischen steht: And God’s ongoing rest shows that his days are the pattern for ours, not that his work-days were longer than ours.
+- Problem: Hebräer 4 verwendet Gottes Ruhe als bleibende heilsgeschichtliche Verheissung des Eingehens in seine Ruhe. Der Text sagt nicht ausdrücklich, dass der siebte Schöpfungstag als Zeitabschnitt noch andauert, und legt die Dauer der ersten sechs Tage nicht fest.
+- Beleg: 1. Mose 2,1–3; Hebräer 4,3–10.
+- Vorschlag EN: Hebrews 4 develops God's creation rest as the pattern and promise of the rest into which his people enter. Whether the seventh day itself continues is debated; that passage does not establish the length of the preceding days.
+- Vorschlag DE: Hebräer 4 entfaltet Gottes Schöpfungsruhe als Vorbild und Verheissung der Ruhe, in die sein Volk eingeht. Ob der siebte Tag selbst fortdauert, ist umstritten; die Stelle bestimmt die Länge der vorherigen Tage nicht.
+- Gewicht: wichtig
+
+### Teil 2, Faith and science
+- Im Englischen steht: Much of the pull toward a long timescale has come from outside the text, from estimates of the earth’s age. / …science has limits when it speaks of unrepeatable past events…
+- Problem: Die wissenschaftliche Altersbestimmung ist nicht bloss eine wechselnde Schätzung oder unüberprüfbare Spekulation. Mehrere voneinander unabhängige Messverfahren (radiometrische Datierungen, Meteoriten, Astronomie) stützen eine Erde von rund 4,54 Milliarden Jahren; Vergangenheitsereignisse lassen überprüfbare Spuren zurück. Die Sechs-Tage-Position sollte als exegetisch-konfessionelle Überzeugung erkennbar und der Konflikt mit dem naturwissenschaftlichen Konsens ehrlich benannt werden. Auch lange bzw. nichtchronologische Lesarten haben textinterne Gründe.
+- Beleg: US Geological Survey, Geologic Time: Age of the Earth, https://pubs.usgs.gov/gip/geotime/age.html; National Academies, Evolution Resources, https://www.nationalacademies.org/evolution-resources.
+- Vorschlag EN: We recognize that several independent lines of scientific evidence support an ancient earth. Historical science tests explanations against present evidence even when the past events themselves cannot be repeated. Our six-day conviction is an exegetical and confessional judgment, and we acknowledge the genuine tension with the prevailing scientific account.
+- Vorschlag DE: Wir erkennen an, dass mehrere unabhängige naturwissenschaftliche Beweislinien für eine alte Erde sprechen. Historische Naturwissenschaft prüft Erklärungen anhand gegenwärtiger Spuren, auch wenn vergangene Ereignisse selbst nicht wiederholbar sind. Unsere Überzeugung von sechs Schöpfungstagen ist eine exegetische und bekenntnismässige Entscheidung; wir erkennen die wirkliche Spannung zur vorherrschenden naturwissenschaftlichen Erklärung an.
+- Gewicht: wichtig
