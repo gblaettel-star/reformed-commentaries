@@ -269,3 +269,46 @@
 - Vorschlag EN: In Amos the famine is God's judgment. By analogy, we can deprive ourselves of the nourishment of the word even with four Bibles on the shelf.
 - Vorschlag DE: Bei Amos ist der Hunger ein Gericht Gottes. Doch auch wir können uns der Nahrung des Wortes berauben, selbst wenn vier Bibeln auf unserem Regal stehen.
 - Gewicht: kleiner Hinweis
+
+### Teil 8, Einleitung und The Bible study on the road
+- Im Englischen steht: On the first Easter evening two disciples walked home to Emmaus ... Those were the three parts of the Hebrew Bible. All of it, he said, is about him.
+- Problem: Lukas 24,13 sagt, die beiden seien nach Emmaus gegangen; 24,29–30 berichtet von der Einkehr, aber nicht ausdrücklich, dass sie dort wohnten. Lukas 24,44 lässt sich gut als Bezug auf die dreifache Gliederung Gesetz, Propheten, Schriften verstehen, wobei die Psalmen die dritte Gruppe repräsentieren. Über den genauen Umfang dieser Gruppe zur Zeit Jesu entscheidet der Vers allein nicht. Vor allem aber sagt Jesus, dass alles, was in diesen Schriften über ihn geschrieben steht, erfüllt werden muss; nicht dass jeder einzelne Vers unmittelbar eine Aussage über ihn ist. Die christologische Einheit des Alten Testaments bleibt auch ohne diese Überdehnung bestehen.
+- Vorschlag EN: On the first Easter evening two heartbroken disciples walked towards Emmaus. ... Jesus referred to the Law, the Prophets and the Psalms, reflecting the threefold shape of the Hebrew Scriptures. All that they foretold concerning him had to be fulfilled; the Scriptures as a whole find their fulfilment in him.
+- Vorschlag DE: Am Abend des ersten Ostertages gingen zwei traurige Jünger nach Emmaus. ... Jesus nannte das Gesetz, die Propheten und die Psalmen, entsprechend der dreifachen Gliederung der hebräischen Schriften. Alles, was darin über ihn geschrieben stand, musste erfüllt werden. In ihm findet die Schrift als Ganzes ihre Erfüllung.
+- Gewicht: wichtig
+
+### Teil 8, An example
+- Im Englischen steht: ... ask one question of every passage: what does this show me of Jesus?
+- Problem: Als Ergänzung zur sorgfältigen Auslegung eine ausgezeichnete Frage. Für ungeübte Leser könnte sie eine Suche nach verborgenen Hinweisen auf Jesus in jedem Detail fördern, statt zunächst nach der ursprünglichen Aussage des Abschnitts zu fragen. Lukas 24 zeigt die Erfüllung der Schrift in Christus, ohne ihren ursprünglichen Sinn aufzuheben.
+- Vorschlag EN: ... first ask what the passage says in its own setting, then ask how it belongs to the story that finds its fulfilment in Jesus.
+- Vorschlag DE: ... frage zuerst, was der Abschnitt in seinem eigenen Zusammenhang sagt, und dann, wie er zu der Geschichte gehört, die in Jesus ihre Erfüllung findet.
+- Gewicht: kleiner Hinweis
+
+### Teil 8, The Word made flesh: Johannes 1,18
+- Im Englischen steht: “No one has ever seen God; the only God, who is at the Father’s side, he has made him known” ... The Greek word for “made him known” is the root of our word exegesis ... Jesus is the explanation of God.
+- Problem: Die Wortverwandtschaft ist richtig: exegeomai bedeutet erzählen, berichten, bekannt machen oder erklären (Lukas 24,35; Apostelgeschichte 10,8; 15,12; 21,19). Unser Exegese ist über das verwandte griechische Substantiv exegesis gebildet. Nicht die moderne technische Methode der Textauslegung ist die Bedeutung des Verbs in Johannes 1,18. Der Sohn offenbart den unsichtbaren Gott persönlich. Ferner unterscheiden sich die Textlesarten: monogenes theos (ESV) und monogenes huios (Elberfelder 1905). Das deutsche Zitat folgt genau der bereitgestellten Fassung; Johannes 1,1 bezeugt die Gottheit des Wortes ohnehin ausdrücklich.
+- Beleg: https://classic.net.bible.org/passage.php?passage=john+1%3A18 (Textanmerkungen); die oben genannten neutestamentlichen Belege.
+- Vorschlag EN: The verb translated “made him known” is related to our word exegesis. Here it means that the Son has made the unseen God known to us. He does so not merely by explaining God in words but in his own person.
+- Vorschlag DE: Das Verb, das hier mit ‹kundgemacht› wiedergegeben ist, ist mit unserem Wort Exegese verwandt. Hier bedeutet es, dass der Sohn uns den unsichtbaren Gott bekannt gemacht hat: nicht bloss durch eine Erklärung in Worten, sondern in seiner eigenen Person.
+- Gewicht: kleiner Hinweis
+
+### Teil 8, The Word made flesh: Analogie zur Menschwerdung
+- Im Englischen steht: There is a likeness here, not an identity. Christ is fully God and fully man, without sin. Scripture is fully God’s word and fully human words, without error. We worship Christ, not the book.
+- Problem: Der ausdrückliche Vorbehalt und die Unterscheidung der Anbetung sind sehr gut. Trotzdem darf das Verhältnis von göttlicher Urheberschaft und menschlichen Verfassern der Schrift nicht als zweite hypostatische Union verstanden werden. Christus ist eine göttliche Person in zwei Naturen; die Schrift ist kein personales göttlich-menschliches Wesen. Seine Sündlosigkeit ist kein unmittelbarer Beweis der Irrtumslosigkeit eines Textes. Zudem meint Irrtumslosigkeit in der Studie ausdrücklich die ursprüngliche Gestalt der Schrift (Teil 3).
+- Vorschlag EN: The analogy is limited: only Christ is one person in two natures, fully God and fully man, without sin. Scripture is not a person, but in its human words God truly speaks; in its original form it is without error. We worship Christ, and treasure the Scripture that bears witness to him.
+- Vorschlag DE: Der Vergleich hat seine Grenzen: Nur Christus ist eine Person in zwei Naturen, ganz Gott und ganz Mensch, ohne Sünde. Die Schrift ist keine Person. Doch in ihren menschlichen Worten spricht Gott wahrhaftig; in ihrer ursprünglichen Gestalt ist sie ohne Irrtum. Wir beten Christus an und schätzen die Schrift, die von ihm zeugt.
+- Gewicht: wichtig
+
+### Teil 8, Every promise, yes
+- Im Englischen steht: The title of this study is, in the end, a name. The Word of God is a person, and he is coming back.
+- Problem: Der schöne Abschluss könnte trotz der vorausgehenden Unterscheidung den Eindruck erwecken, jede Verwendung von Wort Gottes bezeichne Jesus als Person. Offenbarung 19,13 verwendet die Bezeichnung als Titel Christi, während etwa 1. Petrus 1,25 die verkündigte Botschaft meint. Die beiden Bezeichnungen sind eng verbunden, aber nicht austauschbar.
+- Vorschlag EN: At the end of the Bible, the very phrase that names this study is also a name of Christ. The written word bears witness to the living Word, who is coming back.
+- Vorschlag DE: Am Ende der Bibel begegnet uns der Titel dieser Studie auch als Name Christi. Das geschriebene Wort zeugt von dem lebendigen Wort, das wiederkommt.
+- Gewicht: kleiner Hinweis
+
+### Teil 8, Until the day dawns
+- Im Englischen steht: A lamp is for the night. One day we will not need it. ... because on every page the one who loved us and gave himself for us is speaking.
+- Problem: Offenbarung 22,4–5 spricht von der unmittelbaren Gegenwart Gottes und dem fehlenden Bedarf an geschaffenen Lichtquellen. Daraus folgt nicht, dass die Schrift in der neuen Schöpfung keine Bedeutung mehr haben wird; vgl. die eben genannte bleibende Geltung des Wortes. Der Gedanke, dass wir jetzt auf schriftliches Zeugnis angewiesen sind und Christus dann von Angesicht sehen, ist dagegen gut begründet (1. Korinther 13,12). Bei jedem Abschnitt spricht Gott durch die Schrift; nicht jede Stelle ist ein direktes Christuswort oder eine direkte Aussage über ihn.
+- Vorschlag EN: A lamp is for the night. One day we will see the Lord himself, without the darkness in which we now need the lamp's guidance. Until then, every page of this God-given book belongs to the testimony that leads us to the one who loved us and gave himself for us.
+- Vorschlag DE: Eine Lampe brauchen wir in der Nacht. Eines Tages werden wir den Herrn selbst sehen; dann wird es die Dunkelheit nicht mehr geben, in der wir jetzt das Licht der Lampe brauchen. Bis dahin gehört jede Seite dieses von Gott gegebenen Buches zu dem Zeugnis, das uns zu dem führt, der uns geliebt und sich für uns hingegeben hat.
+- Gewicht: kleiner Hinweis
