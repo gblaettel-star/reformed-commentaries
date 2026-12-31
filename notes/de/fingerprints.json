@@ -6057,7 +6057,7 @@
     "154062b77fdc",
     "6f9f5a494fe9",
     "344e2a66609b",
-    "2937e42f28c9",
+    "579e7bc2ae04",
     "1160ee74726c",
     "bf9b13ec5039",
     "d1260591e1e5",
@@ -6297,7 +6297,7 @@
     "05963b04ebd6",
     "3fd68eee742c",
     "c0a31cca1bdf",
-    "5a19043c6f40",
+    "f6046a9744cb",
     "a56afdaffab3",
     "98f370433e8b",
     "beed25f3cf5e"
@@ -7270,7 +7270,7 @@
     "475e572055ea",
     "e646547026be",
     "abe3f98a3fda",
-    "ab194682651d",
+    "193679f6fc25",
     "f360d0c529e9",
     "d299e7a31ae2",
     "6ddf968b23ab",
@@ -8434,6 +8434,64 @@
     "essay": "1b42fcce5909",
     "ref": "80b12e8898b7",
     "title": "c5a115ece520"
+   },
+   "vbv": []
+  }
+ },
+ "person-work-of-christ": {
+  "0": {
+   "fields": {
+    "essay": "5b080970b8ca",
+    "ref": "954624537485",
+    "title": "f6aa64c7442c"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "841314a956eb",
+    "ref": "22d60c4223e8",
+    "title": "f5539bc40363"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "4590c7aaeb31",
+    "ref": "16daf8549c22",
+    "title": "9f048edeffeb"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "3ff73b3ea0f0",
+    "ref": "4bf5d4f68274",
+    "title": "705989f6c139"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "96f32d8fc925",
+    "ref": "2e00a11533b5",
+    "title": "85a9f5303f69"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "f1268e29682b",
+    "ref": "b7a048ef7fb4",
+    "title": "8d7f8057b3f4"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "c1436d6759bc",
+    "ref": "03b33afdbece",
+    "title": "444fb3f6341f"
    },
    "vbv": []
   }

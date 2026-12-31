@@ -55,7 +55,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | new-perspective * | Die Neue Paulusperspektive |
 | god-the-father | Gott der Vater |
 | death-dying-heaven | Sterben, Tod und Himmel |
-| person-work-of-christ | Wer Christus ist und was er getan hat |
+| person-work-of-christ * | Wer Christus ist und was er getan hat |
 | assurance * | Heilsgewissheit |
 | prayer * | Beten |
 | big-story | Die grosse Geschichte der Bibel |
