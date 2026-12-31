@@ -103,3 +103,27 @@
 - Vorschlag EN: We recognize that several independent lines of scientific evidence support an ancient earth. Historical science tests explanations against present evidence even when the past events themselves cannot be repeated. Our six-day conviction is an exegetical and confessional judgment, and we acknowledge the genuine tension with the prevailing scientific account.
 - Vorschlag DE: Wir erkennen an, dass mehrere unabhängige naturwissenschaftliche Beweislinien für eine alte Erde sprechen. Historische Naturwissenschaft prüft Erklärungen anhand gegenwärtiger Spuren, auch wenn vergangene Ereignisse selbst nicht wiederholbar sind. Unsere Überzeugung von sechs Schöpfungstagen ist eine exegetische und bekenntnismässige Entscheidung; wir erkennen die wirkliche Spannung zur vorherrschenden naturwissenschaftlichen Erklärung an.
 - Gewicht: wichtig
+
+### Teil 3, What the image means
+- Im Englischen steht: We are made to rule creation as God’s representatives, like the statues ancient kings set up to show where their rule extended.
+- Problem: Die königliche Repräsentation ist ein gut begründeter altorientalischer Vergleich, aber ihre genaue Übertragung auf die Präposition und Bildterminologie von 1. Mose 1,26 ist umstritten. Könige wurden auch selbst als Bilder der Gottheit bezeichnet. Die Statuenanalogie sollte als mögliche Veranschaulichung, nicht als bewiesene Herkunft des biblischen Bildbegriffs dienen.
+- Beleg: 1. Mose 1,26–28; Journal of Theological Studies 61 (2010), Genesis 1:26–7 As a statement of humanity’s divine parentage, https://academic.oup.com/jts/article/61/1/1/1673983; Tyndale Bulletin 69.2 (2018), https://www.tyndalebulletin.org/article/27690.pdf.
+- Vorschlag EN: The royal imagery of the ancient Near East may help illustrate human representation of God's rule, though the precise connection between royal statues and Genesis is debated.
+- Vorschlag DE: Die königliche Bildsprache des alten Orients kann uns helfen, die Vertretung von Gottes Herrschaft durch die Menschen zu veranschaulichen. Der genaue Zusammenhang zwischen Königsstatuen und 1. Mose 1 ist jedoch umstritten.
+- Gewicht: wichtig
+
+### Teil 3, What the image means
+- Im Englischen steht: We have reason, moral awareness, creativity and the capacity for love.
+- Problem: Diese Eigenschaften bezeichnen die menschliche Natur und Berufung, nicht Fähigkeiten, die jeder Einzelne aktuell ausüben muss, um Gottes Bild zu tragen. Der folgende Abschnitt über Demenz zeigt dies vorbildlich; ein kurzer Satz hier schützt vor einem funktionalistischen Missverständnis.
+- Beleg: 1. Mose 1,26–27; 9,6; Jakobus 3,9.
+- Vorschlag EN: These are characteristic capacities of humanity, not criteria individuals must meet in order to bear God's image.
+- Vorschlag DE: Das sind charakteristische Fähigkeiten der Menschheit, nicht Voraussetzungen, die einzelne Menschen erfüllen müssen, um Gottes Bild zu tragen.
+- Gewicht: wichtig
+
+### Teil 3, Dominion as stewardship
+- Im Englischen steht: Work, science, art and culture are all part of that calling.
+- Problem: Die Anwendung ist gut, doch die konkreten modernen Tätigkeiten werden nicht direkt genannt. Sie sind legitime Entfaltungen des Schöpfungsauftrags; Herrschaft und Bewahrung müssen gemeinsam betrachtet werden.
+- Beleg: 1. Mose 1,28; 2,15; Psalm 24,1.
+- Vorschlag EN: We understand work, scientific investigation, art and culture as legitimate ways of developing this stewardship under God.
+- Vorschlag DE: Wir verstehen Arbeit, naturwissenschaftliche Forschung, Kunst und Kultur als legitime Weisen, diese Verantwortung unter Gott auszuüben.
+- Gewicht: kleiner Hinweis
