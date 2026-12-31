@@ -308,3 +308,13 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - Where the Elberfelder has another number or reading than the ESV (Luke 10: seventy), use the Elberfelder's and name the other briefly.
 - «ausgezogen» (Kolosser 2,15) and «Handschrift» (2,14) need a short gloss: entwaffnet, Schuldschein.
 - "Psychological" causes: «psychische», not «seelische».
+
+### From «Zweifel und Glaube» (31 Dec 2026)
+- "Unanswered prayer": «unbeantwortetes Gebet». «Unerhört» also means "outrageous" and can sound as if God did not hear. God "refused" a request: «Gott lehnte die Bitte ab».
+- "Doubt is faith struggling": «Zweifel ist ringender Glaube, Unglaube ist verweigerter Glaube».
+- Dry Bible reading is «trocken»; a dry season is «eine dürre Zeit».
+- "Means of grace": «Gnadenmittel». "Heart" beside mind and will: «Herz», not «Gefühl».
+- «nicht davon …, sondern davon, wie …»: the second «davon» may not be left out.
+- «Gott scheint uns zu schweigen» is wrong: «Gott scheint uns gegenüber zu schweigen».
+- Words of ordinary people and thoughts in examples take ‹…›, never «…».
+- When a quotation runs from speech into narrative (Matthäus 14,30–31), close the speech first and start the narrative anew.
