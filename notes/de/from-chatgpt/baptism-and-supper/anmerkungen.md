@@ -457,3 +457,110 @@
 - Beleg: 2. Mose 12,26–27. Keine Herkunftsangabe für den Bericht.
 - Vorschlag: EN Imagine a man who grew up asking the Passover questions. He knew the story of Israel’s rescue. At his first Lord’s Supper he recognised in Jesus the fulfilment of that story. DE Stell dir einen Mann vor, der schon als Kind die Passahfragen stellte. Die Geschichte von Israels Rettung kannte er gut. Bei seinem ersten Abendmahl erkannte er, wie sie sich in Jesus erfüllte.
 - Gewicht: kleiner Hinweis
+
+## Teil 5
+
+### Teil 5, Vier Antworten
+- Im Englischen steht: Christians who differ here agree that Christ gave the Supper, that it proclaims his death until he returns, and that in some real way he meets his people in it.
+- Problem: Eine hilfreiche gemeinsame Basis, sofern ‹meets› nicht bereits eine besondere Gegenwart durch die Elemente voraussetzt. Manche evangelikale Christen bejahen die Gegenwart Jesu in der versammelten Gemeinde, ohne eine dem Mahl eigene Gegenwart zu lehren. Die vier Antworten sind eine westliche Auswahl. Orthodoxe Christen sind keine Untergruppe Roms.
+- Beleg: Matthäus 18,20. 1. Korinther 11,23–26. Zum orthodoxen Verständnis siehe unten.
+- Vorschlag: EN Christians agree that Christ gave this meal to his church to proclaim his death until he returns. Does he give himself to us in a special way at the table? Here are four influential Western answers. DE Christus gab seiner Gemeinde dieses Mahl, damit sie seinen Tod bis zu seiner Wiederkunft verkündigt. Darin sind wir uns einig. Schenkt er sich uns am Tisch auf besondere Weise? Vier Antworten haben die westlichen Kirchen geprägt.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Lateran und Trient
+- Im Englischen steht: The term was used by the Fourth Lateran Council in 1215, and the Council of Trent defined the doctrine.
+- Problem: Die Jahreszahl stimmt. Das vierte Laterankonzil verwendet in der ersten Konstitution die lateinische Verbform transsubstantiatis. Die spätere Fachbezeichnung als Substantiv sollte man ihm nicht wörtlich in den Mund legen. Trient spricht von der Verwandlung der ganzen Substanz bei bleibenden Gestalten. ‹Appearance› meint mehr als das Aussehen. Im Deutschen deshalb die sinnlich wahrnehmbaren Eigenschaften.
+- Beleg: [Lateran IV, Konstitution 1](https://www.papalencyclicals.net/councils/ecum12-2.htm). Trient, Sitzung XIII, Kapitel 4 und Kanon 2. KKK 1375–1377.
+- Vorschlag: EN The Fourth Lateran Council spoke of this change in 1215 using the Latin verb behind the term transubstantiation. Trent defined the change as one of the whole substance, while the sensible properties remain. DE Das Vierte Laterankonzil beschrieb die Verwandlung 1215 mit dem lateinischen Verb, von dem das Wort ‹Transsubstantiation› abgeleitet ist. Nach Trient verwandelt sich das ganze Wesen von Brot und Wein, während die wahrnehmbaren Eigenschaften bleiben.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Worin der Streit um das Messopfer liegt
+- Im Englischen steht: Catholic teaching also holds that the Mass makes present the one sacrifice of Calvary in an unbloody way, not a new sacrifice.
+- Problem: Die Vorlage vermeidet erfreulicherweise den Vorwurf einer erneuten Kreuzigung. Der spätere Satz über ein weiteres Opfer trifft Rom trotzdem nicht hinreichend. Trient versteht die Messe als wirkliches Sühnopfer für Lebende und Verstorbene, gerade weil Opfergabe und Opfernder dieselben seien. Der reformierte Einwand betrifft die sakramentale Darbringung als Sühnopfer. Hebräer 10,18 ist dafür noch direkter als Vers 12.
+- Beleg: [Trient, Sitzung XXII, Kapitel 2 und Kanon 3](https://www.papalencyclicals.net/councils/trent/twenty-second-session.htm). KKK 1366–1367. Hebräer 9,24–28 und 10,10–18. 1689, 30.2.
+- Vorschlag: EN Catholics teach that the same Christ offers the same sacrifice in the Mass in an unbloody manner for the living and the dead. We believe that where sins have been forgiven, the church has no sacrifice for sin to offer, even sacramentally. DE Nach katholischer Lehre bringt Christus in der Messe dasselbe Opfer auf unblutige Weise für Lebende und Verstorbene dar. Wir sind überzeugt, dass die Gemeinde dort, wo Sünden vergeben sind, auch sakramental kein Sühnopfer darzubringen hat.
+- Gewicht: wichtig
+
+### Teil 5, Die orthodoxen Kirchen
+- Im Englischen steht: The Orthodox also believe the bread and wine truly become Christ’s body and blood, but prefer to call it a mystery rather than define it.
+- Problem: Die Betonung des Geheimnisses ist berechtigt. Sie unterscheidet aber nicht zuverlässig zwischen Ost und West. Auch Rom beansprucht keine physikalische Erklärung. Die orthodoxe Synode von Jerusalem gebrauchte sogar ausdrücklich den Begriff der Wesensverwandlung und unterschied diesen vom unergründlichen Wie. Der Ruf um das Wirken des Geistes ist für eine positive Darstellung ergiebiger.
+- Beleg: Synode von Jerusalem 1672, Bekenntnis des Dositheos, Dekret 17. [Orthodox Church in America, The Divine Liturgy](https://www.oca.org/questions/divineliturgy/the-divine-liturgy).
+- Vorschlag: EN Orthodox Christians confess a real change and pray for the Holy Spirit to make the bread and wine Christ’s body and blood. How God does this remains a mystery. Some Orthodox texts also speak of transubstantiation. DE Orthodoxe Christen bekennen eine wirkliche Verwandlung. Sie bitten darum, dass der Heilige Geist Brot und Wein zu Christi Leib und Blut mache. Wie Gott das tut, bleibt ein Geheimnis. Auch orthodoxe Texte sprechen bisweilen von Wesensverwandlung.
+- Gewicht: wichtig
+
+### Teil 5, Marburg und die Kreide
+- Im Englischen steht: At Marburg in 1529 he met the Swiss Reformer Ulrich Zwingli; they agreed on almost every point of doctrine, but not this one, and Luther is said to have chalked “This is my body” in Latin on the table.
+- Problem: Ort und Jahr stimmen. Die Einigung betrifft die verhandelten Artikel, nicht beinahe die gesamte christliche Lehre. Selbst Artikel 15 enthält bemerkenswerte Gemeinsamkeiten, darunter die Notwendigkeit des geistlichen Genusses. Umstritten blieb die leibliche Gegenwart in Brot und Wein. Die Kreidegeschichte wird unterschiedlich erzählt. Einen sicheren zeitgenössischen Nachweis für Tisch statt Tischdecke konnte ich nicht bestätigen. Das vorsichtige ‹soll› beibehalten.
+- Beleg: [Marburger Artikel, besonders Art. 15](https://germanhistorydocs.ghi-dc.org/pdf/deu/Doc.44-GER-MarburgArticles_ge.pdf#page=1).
+- Vorschlag: EN At Marburg in 1529 they agreed on fourteen articles and much of the fifteenth. They agreed on the need to feed on Christ spiritually but differed over the bodily presence of Christ in the bread and wine. DE In Marburg einigten sie sich 1529 auf vierzehn Artikel und weite Teile des fünfzehnten. Beide hielten es für nötig, Christus geistlich zu empfangen. Uneins blieben sie über seine leibliche Gegenwart in Brot und Wein.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Luthers stärkste Gründe
+- Im Englischen steht: Lutherans teach that Christ’s true body and blood are present “in, with and under” the bread and wine, which remain bread and wine (they dislike the label “consubstantiation”).
+- Problem: ‹In, mit und unter› ist eine verbreitete Kurzformel. Der lutherische Eigenbegriff ist sakramentale Vereinigung. Die Zusage Christi erklärt die Gewissheit, aber der Leser erfährt noch nicht, warum Luther die Gegenwart des Leibes für möglich hält. Die rechte Hand Gottes bezeichnet seine überall wirksame Herrschaft. Aufgrund der personalen Einheit hat nach lutherischer Lehre auch die menschliche Natur Christi an der göttlichen Majestät teil. Die Naturen werden dabei nicht vermischt. Wo Christus seinen Leib gibt, bestimmen seine Worte.
+- Beleg: [Konkordienformel, Solida Declaratio VII, besonders 35–39 und 92–103](https://bookofconcord.org/solid-declaration/the-holy-supper/). [VIII, Person Christi](https://bookofconcord.org/solid-declaration/person-of-christ/).
+- Vorschlag: EN For Luther, God’s right hand is his power at work everywhere. Because the eternal Son and the man Jesus are one person, Christ shares his divine majesty with his human nature. His words tell us where he promises to give us his body. DE Für Luther ist Gottes rechte Hand seine überall wirksame Macht. Der ewige Sohn und der Mensch Jesus seien eine Person. Darum habe auch Christi menschliche Natur an seiner göttlichen Majestät teil. Wo er uns seinen Leib zu geben verheisse, sagen uns seine Worte.
+- Gewicht: wichtig
+
+### Teil 5, Zehntausend Orte
+- Im Englischen steht: A body in ten thousand places at once would hardly be human like ours.
+- Problem: Diesen Einwand in der jetzigen Form streichen. Er setzt eine räumliche Vervielfältigung voraus, die Luther ausdrücklich nicht lehren will. Auch reformiert müssen wir die Besonderheit des Auferstehungsleibes ernst nehmen. Der Streit dreht sich darum, welche Eigenschaften der menschlichen Natur zukommen und was die Einsetzungsworte verheissen. Die Himmelfahrt allein entscheidet nicht über jede denkbare Form der Gegenwart.
+- Beleg: Lukas 24,36–43. Apostelgeschichte 1,9–11 und 3,21. Konkordienformel VII, 95–103. Heidelberger Katechismus, Fragen 47–48 und 76.
+- Vorschlag: EN Lutherans affirm a supernatural bodily presence without dividing Christ’s body. We agree that Christ is one person. We understand his glorified body to retain the limits of a human body, and his Spirit to unite us to him in heaven. DE Lutheraner bekennen eine übernatürliche leibliche Gegenwart, bei der Christi Leib ungeteilt bleibt. Auch wir bekennen den einen, ungeteilten Christus. Wir verstehen die Schrift so, dass sein verherrlichter Leib die Grenzen eines menschlichen Leibes behält und sein Geist uns mit ihm im Himmel vereint.
+- Gewicht: wichtig
+
+### Teil 5, Was empfangen Ungläubige?
+- Im Englischen steht: Their concern is precious: Christ’s gift at the table is objective, there because he promised it, not because we feel the right things.
+- Problem: Die Frage legt den Unterschied besser frei als jede Ortsangabe. Lutherisch empfangen auch Ungläubige im eingesetzten Mahl Leib und Blut mit dem Mund, aber zum Gericht. Katholisch hängt die Gegenwart ebenfalls nicht vom Glauben des Empfängers ab. Reformiert empfangen Ungläubige die äusseren Zeichen, ohne Christus im Glauben zu geniessen. Sie können sich dennoch schuldig machen. Unwürdig essen ist im Korintherbrief eine Handlungsweise und kein Synonym für schwachen Glauben.
+- Beleg: 1. Korinther 11,20–22.27–32. Konkordienformel VII. Trient XIII, Kapitel 8. Westminster 29.8. 1689, 30.7–8.
+- Vorschlag: EN What if someone eats without faith? Lutherans say that even then the person receives Christ’s body and blood, but to judgment. We believe that such a person receives the bread and wine without feeding on Christ. That too can bring judgment. A weak faith is still faith. DE Was empfängt ein Mensch, der ohne Glauben isst? Lutheraner sagen, er empfange auch dann Christi Leib und Blut, aber zum Gericht. Wir glauben, dass er Brot und Wein empfängt, ohne sich von Christus zu nähren. Auch das kann Gericht nach sich ziehen. Ein schwacher Glaube ist immer noch Glaube.
+- Gewicht: wichtig
+
+### Teil 5, Zwingli und Johannes 6,63
+- Im Englischen steht: Christ’s body, he said, is in heaven, and “the flesh is no help at all” (John 6:63).
+- Problem: Die Wiedergabe als Zwinglis Argument ist möglich. Vers 63 darf aber nicht so stehen bleiben, als sei das Fleisch des menschgewordenen Sohnes wertlos. Vers 51 spricht gerade von der Hingabe seines Fleisches für das Leben der Welt. Zwinglis eigene Rede von einer Gegenwart für den betrachtenden Glauben hilft, ihn aus dem Klischee des blossen Erinnerns herauszuholen.
+- Beleg: Johannes 6,51–63. Zwingli, Fidei ratio 1530, Abschnitt VIII, [Textauszug](https://davidould.net/zwingli-on-the-eucharist/).
+- Vorschlag: EN Zwingli could speak of Christ’s body as present to the contemplation of faith. John 6:63 cannot mean that the flesh Jesus gives for the life of the world is worthless. We depend on the Spirit to receive life. DE Zwingli konnte davon sprechen, dass Christi Leib dem betrachtenden Glauben gegenwärtig sei. Johannes 6,63 kann nicht bedeuten, das Fleisch, das Jesus für das Leben der Welt gibt, sei wertlos. Wir sind darauf angewiesen, dass der Geist uns Leben schenkt.
+- Gewicht: wichtig
+
+### Teil 5, Calvin und das Erheben der Herzen
+- Im Englischen steht: Calvin made much of the ancient call in the church’s liturgy, “Lift up your hearts”: Christ does not come down into the bread; by the Spirit our hearts are lifted up to him.
+- Problem: Der liturgische Ruf ist bei Calvin tatsächlich belegt. Er greift ihn auf, um die Anbetung des sichtbaren Zeichens abzuweisen. Der Ruf gehört auch zur katholischen Liturgie und beweist als solcher keine reformierte Lehre. Beim abschliessenden Bild das Wirken des Geistes ausdrücklich nennen, damit kein innerer Kraftakt des Gläubigen daraus wird.
+- Beleg: [Calvin, Institutio IV.17.36](https://ccel.org/ccel/calvin/institutes/institutes.vi.xviii.html), dazu IV.17.10–12. Römisches Messbuch, Dialog vor der Präfation.
+- Vorschlag: EN Calvin drew on the ancient call to lift up our hearts. For him it expressed our dependence on the Spirit, who unites us to Christ in heaven. DE Calvin griff den alten Ruf auf, die Herzen zu erheben. Für ihn brachte er zum Ausdruck, wie sehr wir auf den Geist angewiesen sind, der uns mit Christus im Himmel vereint.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Das Zitat aus 1689
+- Im Englischen steht: The 1689 Baptist Confession, following the Westminster Confession almost word for word, teaches that believers who receive the bread and wine in faith inwardly feed on Christ crucified and all the benefits of his death, “really and indeed, yet not carnally and corporally, but spiritually”.
+- Problem: Der zitierte englische Wortlaut stimmt. ‹Almost word for word› trifft auf diesen Abschnitt weitgehend zu, nicht pauschal auf beide Kapitel. Bei 1689 steht ordinance statt sacrament. Im zweiten Satzteil fehlt die ausdrückliche Westminster-Abgrenzung in, with, or under the bread and wine. Die geistliche Gegenwart für den Glauben bleibt bestehen. Der Schluss des Artikels wäre für den Trost der Leser noch wertvoller als die negative Abgrenzung.
+- Beleg: [1689, 30.7](https://www.the1689confession.com/1689/chapter-30) und [Westminster 29.7](https://opc.org/wcf.html#Chapter_XXIX), Wortlaut verglichen.
+- Vorschlag: EN Here the Baptist Confession follows Westminster closely. Christ’s body and blood are as truly present to the believer’s faith as the bread and wine are to the senses. DE Hier folgt das baptistische Bekenntnis dem Westminster-Bekenntnis eng. Christi Leib und Blut sind dem Glauben so wirklich gegenwärtig wie Brot und Wein unseren Sinnen.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Zeichen und bezeichnete Sache
+- Im Englischen steht: God called circumcision “my covenant” (Genesis 17:10), though it was the sign of the covenant.
+- Problem: 1. Mose 17,10–11 liefert eine echte Analogie und ist stärker als Tür und Weinstock. Doch Vers 10 spricht auch von der einzuhaltenden Bundesverpflichtung. Dass eine solche Redeweise möglich ist, erklärt noch nicht, weshalb sie hier vorliegt. Der Kelch als neuer Bund ist die nähere Parallele aus denselben Einsetzungsworten. Lutheraner können Bildrede an anderen Stellen anerkennen und gerade hier bestreiten.
+- Beleg: 1. Mose 17,9–11. Lukas 22,19–20. 1. Korinther 11,23–28 und 10,16.
+- Vorschlag: EN Genesis shows that a sign can bear the name of what it signifies. At the same table Jesus calls the cup the new covenant. This is why we believe the bread can bear the name of Christ’s body while remaining bread. DE Die Geschichte Abrahams zeigt, dass ein Zeichen den Namen dessen tragen kann, worauf es hinweist. Am selben Tisch nennt Jesus den Kelch den neuen Bund. Darum verstehen wir, wie das Brot Christi Leib heissen und doch Brot bleiben kann.
+- Gewicht: wichtig
+
+### Teil 5, Johannes 6,35 und 53
+- Im Englischen steht: In John 6, eating Christ is explained as coming to him and believing: “whoever comes to me shall not hunger, and whoever believes in me shall never thirst” (John 6:35).
+- Problem: Die Parallele von Kommen und Glauben ist stark. Noch deutlicher ist die gleiche Verheissung von Leben und Auferstehung in Vers 40 und 54. Die andere Sicht stützt sich auch auf den Wechsel zur ausdrücklichen Rede von Fleisch und Blut in Vers 51–58. Die geistliche Deutung schliesst einen Bezug zum späteren Mahl nicht aus. Katholiken lesen Vers 53 zudem nicht als blosse Aufforderung zum körperlichen Kauen.
+- Beleg: Johannes 6,35.40.47.51–58.63. KKK 1384 und 1391–1392.
+- Vorschlag: EN Those who hear an echo of the Supper point to Jesus’ insistence on eating his flesh and drinking his blood. Notice that he promises the same eternal life and resurrection to those who believe in verse 40 and those who eat in verse 54. We understand the meal to portray and nourish this faith. DE Wer hier das Abendmahl anklingen hört, verweist auf den Nachdruck, mit dem Jesus vom Essen seines Fleisches und Trinken seines Blutes spricht. In Vers 40 verheisst er den Glaubenden dasselbe ewige Leben und dieselbe Auferstehung wie in Vers 54 den Essenden. Wir verstehen das Mahl als sichtbaren Ausdruck und Stärkung dieses Glaubens.
+- Gewicht: wichtig
+
+### Teil 5, Gemeinschaft am Tisch
+- Im Englischen steht: Paul calls it “a participation in the body of Christ” (1 Corinthians 10:16).
+- Problem: Der stärkste positive Beleg wird nur zitiert. In den Versen 18–22 begründet Paulus mit der tatsächlichen Teilhabe, weshalb der Tisch des Herrn und der Götzentisch unvereinbar sind. Das ist mehr als Erinnerung. Die genaue Weise der Gegenwart ergibt sich damit noch nicht. Johannes 16,7 verheisst den Geist im Abschiedsrahmen, ohne direkt vom Abendmahl zu handeln.
+- Beleg: 1. Korinther 10,14–22. Johannes 16,7–15.
+- Vorschlag: EN Paul warns that we cannot share the Lord’s table and the table of demons. His warning makes sense because eating together expresses a real share in Christ. How this happens calls for a wider reading of Scripture. DE Paulus warnt davor, zugleich am Tisch des Herrn und am Tisch der Dämonen teilzunehmen. Seine Warnung hat Gewicht, weil im gemeinsamen Essen wirkliche Gemeinschaft mit Christus zum Ausdruck kommt. Wie das geschieht, erschliesst sich im Zusammenhang der Schrift.
+- Gewicht: wichtig
+
+### Teil 5, Die katholisch aufgewachsene Frau
+- Im Englischen steht: A woman raised a devout Catholic joined an evangelical church and was troubled by how casual the Supper seemed.
+- Problem: Für den Dialog liegt mir keine Herkunftsangabe vor. Als Illustration kennzeichnen, falls es keine belegte Erinnerung ist. Die Frau bemerkt eine echte Schwäche der Gemeinde. Der Schluss sollte auch den Ältesten prüfen. Wer aus der Messe kommt, hört sonst leicht, die bisherige Ehrfurcht habe lediglich einer richtigen Erklärung bedurft.
+- Beleg: 1. Korinther 11,20–22.33. Kein Herkunftsnachweis für das Gespräch.
+- Vorschlag: EN Imagine a woman who grew up Catholic asking an elder whether Christ is really present. He explains what the church believes. Her question stays with him. Could anyone tell from the way they celebrated? DE Stell dir vor, eine katholisch aufgewachsene Frau fragt einen Ältesten, ob Christus wirklich gegenwärtig sei. Er erklärt ihr, was die Gemeinde glaubt. Ihre Frage geht ihm nach. Konnte man das ihrer Feier anmerken?
+- Gewicht: kleiner Hinweis
