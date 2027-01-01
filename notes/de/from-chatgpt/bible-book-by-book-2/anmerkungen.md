@@ -143,3 +143,59 @@
 - Vorschlag EN: Proverbs poetically portrays the wisdom with which God created the world. The eternal Son, through whom all things were made, became man, and in him God’s wisdom is revealed to us.
 - Vorschlag DE: Die Sprüche beschreiben in dichterischer Sprache die Weisheit, mit der Gott die Welt erschuf. Der ewige Sohn, durch den alles geschaffen wurde, wurde Mensch. In ihm offenbart Gott uns seine Weisheit.
 - Gewicht: wichtig
+
+### Teil 21, Einleitung
+- Im Englischen steht: Ecclesiastes is an honest look at life without God at the centre.
+- Problem: Das ist eine verbreitete evangelikale Deutung, greift aber zu kurz. Der Prediger spricht nicht nur über die Erfahrung eines Menschen, der Gott ausklammert. Gerade der Gottesfürchtige erfährt unter der Sonne Vergänglichkeit, Unrecht und Grenzen des Verstehens. Gott gibt mitten darin Gaben, deren Freude nicht geleugnet werden soll. Eine zu scharfe Formulierung könnte Leidende glauben lassen, ihre Erfahrung der Nichtigkeit sei ein Zeichen mangelnden Glaubens.
+- Beleg: Prediger 2,24–26; 3,10–15; 5,18–20; 7,13–15; 8,14–17; 9,1–3.7–10.
+- Vorschlag EN: Ecclesiastes looks honestly at the fleeting and often puzzling life we all live under the sun. It exposes the limits of human striving and teaches us to fear God and receive his gifts with gratitude.
+- Vorschlag DE: Das Buch Prediger betrachtet ehrlich das vergängliche und oft rätselhafte Leben, das wir alle unter der Sonne führen. Es zeigt die Grenzen unseres Strebens und lehrt uns, Gott zu fürchten und seine Gaben dankbar zu empfangen.
+- Gewicht: wichtig
+
+### Teil 21, Einleitung
+- Im Englischen steht: Work, pleasure, wisdom and wealth all prove to be “vanity”, a breath or vapour.
+- Problem: Die Grundbildlichkeit von hebel als Hauch oder Dunst trifft zu. In den verschiedenen Zusammenhängen kann das Bild aber Vergänglichkeit, vergebliches Mühen, Widersprüchlichkeit oder eine schwer begreifliche Erfahrung bezeichnen. Es bedeutet nicht durchgehend, dass etwas wertlos oder sinnlos sei. Der Prediger hält Weisheit ausdrücklich für besser als Torheit und nennt Freude an der Arbeit Gottes Gabe.
+- Beleg: Prediger 1,2; 2,13–16.24; 6,12; 8,14; 9,9. Eine hilfreiche Übersicht über die Bedeutungsfelder: Jason DeRouchie, Lehrunterlagen zu Prediger, https://jasonderouchie.com/wp-content/uploads/2014/09/Lect-23-Ecclesiastes-1.pdf.
+- Vorschlag EN: Work, pleasure, wisdom and wealth cannot give us lasting gain. The Preacher repeatedly calls life hebel, a breath or vapour: fleeting, elusive and sometimes deeply frustrating.
+- Vorschlag DE: Arbeit, Vergnügen, Weisheit und Reichtum können uns keinen bleibenden Gewinn geben. Immer wieder nennt der Prediger das Leben einen Hauch: Es ist vergänglich, schwer zu fassen und manchmal zutiefst enttäuschend.
+- Gewicht: wichtig
+
+### Teil 21, Der Hintergrund
+- Im Englischen steht: The author calls himself “the Preacher, the son of David, king in Jerusalem” (Ecclesiastes 1:1), traditionally Solomon.
+- Problem: Die traditionelle Einordnung ist sachgerecht und bereits vorsichtig wiedergegeben. Allerdings bezeichnet sich der Sprecher des Buches als Davidsohn und König, während der Rahmen von ihm in der dritten Person spricht. Salomos Name fällt nicht ausdrücklich. Die Darstellung einer salomonischen Gestalt und die Frage nach dem Verfasser bzw. der Endgestalt des Buches sind zu unterscheiden. Eine klare Formulierung bewahrt die traditionelle Sicht, ohne die Identität als ausdrücklich genannt auszugeben.
+- Beleg: Prediger 1,1.12.16; 2,4–9; 12,8–14.
+- Vorschlag EN: The book presents the words of a Davidic king in Jerusalem, traditionally understood to be Solomon, though he is not named explicitly.
+- Vorschlag DE: Das Buch gibt die Worte eines Königs aus der Linie Davids in Jerusalem wieder. Seit alters wird damit Salomo verbunden, obwohl sein Name im Buch nicht ausdrücklich genannt wird.
+- Gewicht: kleiner Hinweis
+
+### Teil 21, Der Aufbau: Zeit, Unrecht und Mühe
+- Im Englischen steht: There is a time for everything, and God “has put eternity into man’s heart” (Ecclesiastes 3:11).
+- Problem: Die Elberfelder 1905 stützt das Zitat. Entscheidend ist der unmittelbar folgende Gedanke: Der Mensch kann Gottes Werk nicht in seiner Gesamtheit erfassen. Der genaue hebräische Ausdruck für Ewigkeit ist umstritten. Der Vers ist kein isolierter Beweis für ein eingeborenes bewusstes Wissen um das ewige Leben, sondern steht im Kontrast zwischen Gottes Zeiten und der begrenzten menschlichen Erkenntnis.
+- Beleg: Prediger 3,1–15, besonders 3,11; 8,16–17.
+- Vorschlag EN: There is a time for everything. God has set eternity in the human heart, yet we cannot grasp his work from beginning to end (Ecclesiastes 3:11).
+- Vorschlag DE: Alles hat seine Zeit. Gott hat den Menschen die Ewigkeit ins Herz gelegt, und doch können wir sein Werk nicht von Anfang bis Ende erfassen (Prediger 3,11).
+- Gewicht: wichtig
+
+### Teil 21, Der Aufbau: Zeit, Unrecht und Mühe
+- Im Englischen steht: The best we can do is enjoy God’s gifts.
+- Problem: Die Formulierung kann in diesem Kontext wie resignierter Privatgenuss angesichts von Unterdrückung klingen. Der Prediger empfiehlt Freude als Gottes Gabe, ohne moralische Verantwortung und Gottes Gericht aufzuheben. In 3,12 steht im Umfeld der Freude auch das Gute, und die abschliessende Aufforderung des Buches verlangt Gottesfurcht und Gehorsam.
+- Beleg: Prediger 3,12–17; 4,1; 5,8; 11,9; 12,13–14.
+- Vorschlag EN: Amid toil and injustice, the Preacher urges us to receive God’s gifts with joy, knowing that God will judge the righteous and the wicked.
+- Vorschlag DE: Mitten in Mühe und Unrecht ermutigt der Prediger uns, Gottes Gaben mit Freude zu empfangen, im Wissen, dass Gott die Gerechten und die Gottlosen richten wird.
+- Gewicht: wichtig
+
+### Teil 21, Der Aufbau: Weise leben
+- Im Englischen steht: The conclusion: “Fear God and keep his commandments, for this is the whole duty of man” (Ecclesiastes 12:13).
+- Problem: Die abschliessende Begründung in 12,14 fehlt. Gerade in einem Buch, das immer wieder erfahrenes Unrecht und den Tod beklagt, ist Gottes kommendes Gericht entscheidend. Die Elberfelder 1905 übersetzt ausserdem den letzten Ausdruck von 12,13 mit ‹das ist der ganze Mensch›. Das englische ‹duty› ist eine mögliche Erklärung, nicht ein ausdrücklich vorhandenes hebräisches Wort.
+- Beleg: Prediger 12,13–14; 3,17; 8,12–14; 11,9.
+- Vorschlag EN: The conclusion is to fear God and keep his commandments, for this concerns everyone, and God will bring every deed into judgment (Ecclesiastes 12:13–14).
+- Vorschlag DE: Am Ende steht der Aufruf, Gott zu fürchten und seine Gebote zu halten. Das gilt jedem Menschen, denn Gott wird jedes Werk vor Gericht bringen (Prediger 12,13–14).
+- Gewicht: wichtig
+
+### Teil 21, Christus im Prediger
+- Im Englischen steht: The world was “subjected to futility” (Romans 8:20), and Christ came to redeem it.
+- Problem: Der Zusammenhang mit Römer 8 ist gut gewählt. Für die zeitliche Spannung wäre es hilfreich zu sagen, dass die Schöpfung noch unter der Vergänglichkeit seufzt, obwohl Christus auferstanden ist. Die endgültige Befreiung steht noch aus. So bleibt die Mühsal gläubiger Christen verständlich, ohne die Erlösung zu verkleinern.
+- Beleg: Römer 8,18–25; 1. Korinther 15,20–28.58.
+- Vorschlag EN: Creation was subjected to futility (Romans 8:20), but Christ’s resurrection assures us that it will one day be freed from its bondage to decay. Meanwhile, our labour in the Lord is not in vain.
+- Vorschlag DE: Die Schöpfung wurde der Nichtigkeit unterworfen (Römer 8,20). Doch Christi Auferstehung verbürgt uns, dass sie eines Tages von der Knechtschaft der Vergänglichkeit befreit wird. Bis dahin ist unsere Mühe im Herrn nicht vergeblich.
+- Gewicht: kleiner Hinweis
