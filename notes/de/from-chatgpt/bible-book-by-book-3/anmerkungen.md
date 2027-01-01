@@ -1231,3 +1231,59 @@
 - Vorschlag EN: The missionaries went out for Christ’s name and accepted nothing from the Gentiles to whom they went (3 John 7). By providing for them, believers share in the work of the truth.
 - Vorschlag DE: Die Missionare zogen um des Namens Christi willen aus und nahmen nichts von den Menschen aus den Völkern an, zu denen sie gingen (3. Johannes 7). Indem die Gläubigen für sie sorgen, haben sie Anteil am Dienst der Wahrheit.
 - Gewicht: kleiner Hinweis
+
+### Teil 65, Einleitung
+- Im Englischen steht: Jude intended to write about salvation, but felt compelled instead to urge believers “to contend for the faith that was once for all delivered to the saints” (Jude 3), because ungodly people had crept into the church.
+- Problem: Die Aussage ist zutreffend. Der Glaube meint hier besonders das einmal überlieferte Glaubensgut, nicht bloss subjektives Vertrauen. Das gemeinsame Heil ist weiterhin der Ausgangspunkt der Mahnung; Judas wechselt also nicht zu einem vom Heil unabhängigen Thema. Sein Kampf gilt den falschen Lehren und deren gottlosen Folgen, nicht einem streitsüchtigen Umgang mit angefochtenen Menschen.
+- Beleg: Judas 3–4.20–23.
+- Vorschlag EN: Jude wanted to write about our common salvation, but had to urge believers to defend the faith once delivered to the saints because people were distorting that very message of grace.
+- Vorschlag DE: Judas wollte über unser gemeinsames Heil schreiben, musste die Gläubigen aber ermahnen, für den einmal den Heiligen überlieferten Glauben einzustehen. Denn Menschen hatten sich eingeschlichen, die gerade diese Botschaft der Gnade verdrehten.
+- Gewicht: kleiner Hinweis
+
+### Teil 65, Der Aufbau, Verse 5–16
+- Im Englischen steht: Israel in the wilderness, the angels who sinned, Sodom and Gomorrah, Cain, Balaam and Korah.
+- Problem: Die Beispiele sollten als Argument und nicht nur als Aufzählung sichtbar werden. Judas 5 stellt Rettung aus Ägypten und anschliessendes Gericht über Unglauben gegenüber, V. 6–7 zeigen Grenzüberschreitung und Gericht. Die Wortlautvariante in V. 5 hat christologisches Gewicht: Die gelieferte Elberfelder 1905 liest Herr, moderne kritische Ausgaben lesen Jesus. Letzteres würde ausdrücken, dass Christus schon beim Auszug wirkte; keine der Lesarten ändert die Warnung vor Unglauben.
+- Beleg: Judas 5–7.11; 1. Korinther 10,1–12; zur Variante siehe die Textausgabe Nestle-Aland 28 und die Elberfelder 1905.
+- Vorschlag EN: Jude recalls God’s judgment on the unbelieving Israelites after the exodus, on angels who abandoned their proper place, and on Sodom and Gomorrah. He also invokes Cain, Balaam and Korah as warnings for the present intruders.
+- Vorschlag DE: Judas erinnert an Gottes Gericht über die ungläubigen Israeliten nach dem Auszug, über die Engel, die ihren eigenen Bereich verliessen, und über Sodom und Gomorra. Auch Kain, Bileam und Korah nennt er als Warnbilder für die Menschen, die sich jetzt eingeschlichen haben.
+- Gewicht: wichtig
+
+### Teil 65, Der Aufbau, Verse 17–23
+- Im Englischen steht: Build yourselves up in faith, pray in the Spirit, wait for mercy, and have mercy on those who doubt.
+- Problem: Richtig nach einem verbreiteten kritischen Text. Die Elberfelder 1905 gibt V. 22 jedoch als Zurechtweisung Streitender wieder; die Handschriften unterscheiden sich auch in der Einteilung der betroffenen Gruppen. Deshalb ist die Übersetzung der englischen Paraphrase hier keine wörtliche Wiedergabe der gelieferten Elberfelder. Die Verse umfassen neben Barmherzigkeit auch das Retten Gefährdeter und die Vorsicht vor der Sünde. Es wäre wichtig, dass der kämpferische und der barmherzige Auftrag nicht gegeneinander ausgespielt werden.
+- Beleg: Judas 20–23; Wortlautvarianten in V. 22–23; vgl. Elberfelder 1905 und Elberfelder 2006.
+- Vorschlag EN: Build yourselves up in your most holy faith, pray in the Spirit, await Christ’s mercy, and show mercy to the wavering while urgently seeking to rescue those in danger, without becoming compromised by sin yourselves.
+- Vorschlag DE: Baut euch auf eurem allerheiligsten Glauben auf, betet im Geist und erwartet Christi Barmherzigkeit. Erweist den Schwankenden Barmherzigkeit und sucht die Gefährdeten zu retten, ohne euch selbst in die Sünde hineinziehen zu lassen.
+- Gewicht: wichtig
+
+### Teil 65, Judas und andere Bücher
+- Im Englischen steht: Jude quotes 1 Enoch and alludes to a story about Michael and the body of Moses.
+- Problem: Die Anspielung in Judas 9 wird schon von frühen christlichen Autoren mit der Himmelfahrt Moses verbunden. Der betreffende Abschnitt ist im erhaltenen fragmentarischen lateinischen Testament Moses nicht vorhanden. Man kann daher nicht sicher sagen, ob Judas genau diese Schrift vor sich hatte oder eine gemeinsame Überlieferung kannte. Die Nähe von Judas 14–15 zu 1. Henoch 1,9 ist hingegen deutlich.
+- Beleg: Judas 9.14–15; 1. Henoch 1,9; Marinus de Jonge / John J. Collins, The Testament (Assumption) of Moses, https://doi.org/10.1017/CBO9780511621505.010.
+- Vorschlag EN: Jude cites a prophecy also found in 1 Enoch and refers to a dispute about Moses’ body, associated by early Christian writers with a work known as the Assumption of Moses. The precise literary source of the latter episode cannot be verified from the surviving manuscripts.
+- Vorschlag DE: Judas zitiert eine Weissagung, die auch im ersten Buch Henoch steht, und erwähnt den Streit um den Leib Moses. Frühe christliche Autoren verbinden diese Geschichte mit der sogenannten Himmelfahrt Moses. Aus den erhaltenen Handschriften lässt sich die genaue schriftliche Quelle dieser Geschichte nicht nachweisen.
+- Gewicht: wichtig
+
+### Teil 65, Judas und andere Bücher
+- Im Englischen steht: This does not make those books Scripture, any more than Paul’s quoting of pagan poets made them Scripture (Acts 17:28).
+- Problem: Das kanonische Prinzip stimmt: Eine autoritative Verwendung einzelner Aussagen durch einen inspirierten Autor verleiht nicht automatisch dem ganzen übernommenen Werk kanonische Autorität. Die Analogie zu Paulus ist aber begrenzt, weil Judas Henoch ausdrücklich als prophetischen Sprecher einführt, Paulus die Dichter dagegen als solche benennt. Zudem hat 1. Henoch im Kanon der äthiopisch-orthodoxen Kirche eine andere Stellung als im protestantischen Kanon; eine pauschale Aussage über alle christlichen Kanones wäre zu weitgehend.
+- Beleg: Judas 14–15; Apostelgeschichte 17,28; Bekenntnis 1689, 1.2–3.
+- Vorschlag EN: Jude’s use of these traditions does not establish the authority of the works as a whole or add them to the Protestant canon. An inspired writer may use true material from outside Scripture, as Paul also does with pagan poets (Acts 17:28), though Jude presents Enoch’s statement as prophecy.
+- Vorschlag DE: Dass Judas diese Überlieferungen verwendet, begründet nicht die Autorität der ganzen Werke und nimmt sie nicht in den protestantischen Kanon auf. Ein inspirierter Verfasser kann wahre Aussagen ausserhalb der Schrift aufnehmen, wie auch Paulus bei heidnischen Dichtern (Apostelgeschichte 17,28). Judas führt Henochs Worte allerdings ausdrücklich als Weissagung an.
+- Gewicht: wichtig
+
+### Teil 65, Judas und andere Bücher
+- Im Englischen steht: Jude uses a true statement from a known source.
+- Problem: Der Satz greift zu kurz. Judas benutzt zwei unterschiedliche Arten von Material: eine ausdrückliche Weissagung und eine erzählte Auseinandersetzung. Er nennt kein Buch als Quelle, und bei der Geschichte um Mose ist die schriftliche Vorlage nicht sicher. Die Inspiration gewährleistet die Wahrheit dessen, was Judas selbst lehrt, ohne die gesamte ausserbiblische Überlieferung zu beglaubigen.
+- Beleg: Judas 9.14–15; 2. Timotheus 3,16; vgl. Apostelgeschichte 17,28.
+- Vorschlag EN: Jude incorporates these traditions into his inspired warning against the intruders. The authority of his letter guarantees the teaching he gives, not every claim in the surrounding literature or a precise theory of its transmission.
+- Vorschlag DE: Judas nimmt diese Überlieferungen in seine inspirierte Warnung vor den eingedrungenen Lehrern auf. Die Autorität seines Briefs verbürgt die Wahrheit seiner Lehre, nicht jede Behauptung in den ausserbiblischen Schriften oder eine bestimmte Annahme über die Weitergabe der Geschichten.
+- Gewicht: wichtig
+
+### Teil 65, Christus im Judasbrief
+- Im Englischen steht: Believers are “kept for Jesus Christ” (Jude 1), and wait for his mercy that leads to eternal life.
+- Problem: Der englische Text gibt den Dativ in V. 1 mit für Jesus Christus wieder, die Elberfelder 1905 mit in Jesu Christo. Auch die Deutung durch Christus ist grammatisch möglich. Wichtig ist das Zusammenspiel der Bewahrung in V. 1.24 mit dem Auftrag in V. 21, sich in Gottes Liebe zu bewahren. Gottes Handeln macht das Ausharren nicht überflüssig, sondern trägt es.
+- Beleg: Judas 1.20–25; NET-Anmerkung zu Judas 1, https://classic.net.bible.org/bible.php?book=Jud&chapter=1&verse=1.
+- Vorschlag EN: Believers are called and kept for Jesus Christ, who will bring them to eternal life. They are therefore to keep themselves in God’s love, relying on the God who can keep them from stumbling (Jude 1, 21, 24).
+- Vorschlag DE: Die Gläubigen sind berufen und für Jesus Christus bewahrt, der sie zum ewigen Leben führen wird. Darum sollen sie sich in Gottes Liebe bewahren und auf den Gott vertrauen, der sie vor dem Straucheln bewahren kann (Judas 1.21.24).
+- Gewicht: kleiner Hinweis
