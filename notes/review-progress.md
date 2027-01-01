@@ -109,6 +109,8 @@ Single notes in other chapters were corrected in the trial (v5683–5684). That 
 4. Then a full review of the New Testament commentary by ChatGPT, German and theology, one book at a time.
 5. Then the Old Testament. Its German translation stays on hold until Garry says so.
 
+Done 1 Jan 2027, asked for by Garry: `lies-men` and `lies-women` each have four new chapters (6–9) of short lies, 24 in each study, grouped by theme (lie, truth, “Say instead”); the closing chapter is now chapter 10. He wants a subject kept in one place, so add to these two studies and don’t start a third. Their German comes with the shelf Relationships, Marriage & Family.
+
 ## German: the studies and reference guides (from 30 Dec 2026)
 - Garry chose these before the Old Testament. The German Old Testament and Malachi stay on hold.
 - One study at a time, no groups of helpers. The first is a trial: he reads it before a second is started.
