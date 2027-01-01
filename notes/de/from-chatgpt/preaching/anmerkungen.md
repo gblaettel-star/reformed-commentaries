@@ -187,3 +187,82 @@
 - Beleg: Nehemia 8,8. 1. Korinther 7,1 und 12,1. 2. Timotheus 3,16–4,2.
 - Vorschlag: EN A lectionary can lead a congregation through Christ’s life over the church year. A topical sermon can answer a painful question the church is asking. Whatever guides our choice of readings, their meaning must guide what we say. DE Eine Perikopenordnung, also ein Plan für die Bibeltexte im Kirchenjahr, kann die Gemeinde durch das Leben Jesu führen. Eine Themapredigt kann eine drängende Frage der Gemeinde aufgreifen. Wie immer wir die Texte auswählen, ihr Sinn muss bestimmen, was wir sagen.
 - Gewicht: wichtig
+
+## Teil 3
+
+### Teil 3, Auf dem Weg nach Emmaus
+- Im Englischen steht: On the evening of the first Easter Sunday, the risen Jesus walked with two discouraged disciples and gave them the most wonderful Bible study ever taught: “And beginning with Moses and all the Prophets, he interpreted to them in all the Scriptures the things concerning himself” (Luke 24:27).
+- Problem: Die beiden brechen am Auferstehungstag auf. Beim Erreichen des Dorfes geht es auf den Abend zu. Das Gespräch selbst muss nicht erst am Abend begonnen haben. Später sind neben den Elf ausdrücklich weitere Menschen versammelt. Das öffnet die Szene für gewöhnliche Hörer.
+- Beleg: Lukas 24,13–16.28–33.36.44.
+- Vorschlag: EN On the day he rose, Jesus walked with two discouraged disciples. That evening he spoke to the eleven and the others gathered with them. DE Am Tag seiner Auferstehung ging Jesus mit zwei mutlosen Jüngern ein Stück Weg. Am Abend sprach er mit den Elf und den anderen, die bei ihnen versammelt waren.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Was die ganze Schrift bezeugt
+- Im Englischen steht: Every faithful sermon follows where he led.
+- Problem: Jesus erklärt in allen Schriften, was ihn betrifft. Daraus folgt die Mitte der ganzen Schrift, aber nicht ohne weiteren Beleg, dass jeder einzelne Vers eine eigene Voraussage enthält. In Johannes 5 ist das Problem die Weigerung, zum Sohn zu kommen. Die persönliche Einladung fehlt gerade hier.
+- Beleg: Lukas 24,25–27.44–48. Johannes 5,37–40.45–47.
+- Vorschlag: EN Jesus shows how the Scriptures bear witness to his suffering and glory. He also warns that we can study them and still refuse to come to him for life. Will we come? DE Jesus zeigt, wie die Schriften sein Leiden und seine Herrlichkeit bezeugen. Er warnt uns auch davor, die Schrift zu erforschen und uns dennoch zu weigern, bei ihm das Leben zu suchen. Kommen wir zu ihm?
+- Gewicht: wichtig
+
+### Teil 3, Paulus in Korinth
+- Im Englischen steht: Paul could sum up his whole ministry in one sentence: “For I decided to know nothing among you except Jesus Christ and him crucified” (1 Corinthians 2:2).
+- Problem: Die Aussage bezieht sich zunächst auf Paulus unter den Korinthern und den Gegensatz zur Selbstdarstellung durch Redekunst. Die weitere Folgerung ist gut, wenn man sie am Brief zeigt. Beim Streit um Essen war für Paulus entscheidend, dass Christus für den schwachen Bruder starb.
+- Beleg: 1. Korinther 1,17–2,5 und 8,9–13.
+- Vorschlag: EN Paul is describing his ministry in Corinth. Even when discussing what to eat, he asks his readers to remember the brother for whom Christ died. DE Paulus beschreibt seinen Dienst in Korinth. Selbst bei der Frage nach dem Essen erinnert er seine Leser daran, dass Christus für den schwachen Bruder gestorben ist.
+- Gewicht: wichtig
+
+### Teil 3, Die Predigten der Apostel
+- Im Englischen steht: The sermons in Acts are our best models.
+- Problem: Apostelgeschichte 17,2–3 ist ein Bericht über das Vorgehen, kein Predigtwortlaut. In Antiochien ist Vers 38 Teil des Schlusses, nach dem noch Rechtfertigung und Warnung folgen. Auch zu Pfingsten ist Betroffenheit kein Endpunkt. Petrus ruft zur Busse. Vers 36 im Licht von Vers 33 auf die Erhöhung beziehen, damit niemand an eine erst dort entstandene Gottheit Jesu denkt.
+- Beleg: Apostelgeschichte 2,32–39 und 13,38–41 und 17,2–3. Lukas 2,11.
+- Vorschlag: EN Peter announced that the crucified Jesus had been exalted as Lord and Messiah. When the crowd asked what to do, he called them to repent. In Antioch Paul offered forgiveness and warned against unbelief. DE Petrus verkündigte, dass der gekreuzigte Jesus als Herr und Messias erhöht worden war. Als die Menge fragte, was sie tun solle, rief er sie zur Busse. In Antiochien verkündigte Paulus Vergebung und warnte vor Unglauben.
+- Gewicht: wichtig
+
+### Teil 3, Rahabs Schnur und die fünf Steine
+- Im Englischen steht: Not by allegory, where every detail becomes a hidden symbol (the scarlet cord of Rahab as the blood of Christ, the five smooth stones as five wounds).
+- Problem: Die Deutung der Schnur ist alt und verdient respektvolle Einordnung. Der erste Clemensbrief 12 verbindet sie mit der Erlösung durch Christi Blut. Josua erklärt ihre Funktion als Erkennungszeichen. Hebräer und Jakobus heben Rahabs Glauben und Handeln hervor. Für die fünf Wunden sehe ich im Samuelbuch keine Stütze. Die Gefahr ist die unbegründete Festlegung von Details, keine pauschale Verwerfung jeder bildhaften Deutung.
+- Beleg: [Erster Clemensbrief 12](https://www.newadvent.org/fathers/1010.htm). Josua 2,17–21. Hebräer 11,31. Jakobus 2,25. 1. Samuel 17,40.49. Galater 4,24.
+- Vorschlag: EN As early as 1 Clement, readers saw a reminder of Christ’s blood in Rahab’s scarlet cord. We can appreciate the association without claiming that Joshua teaches it. Nothing in David’s story identifies his five stones with five wounds. DE Schon der erste Clemensbrief verbindet Rahabs rote Schnur mit dem Blut Christi. Wir können diese Erinnerung würdigen, ohne sie als Aussage des Josuabuches auszugeben. In Davids Geschichte deutet nichts darauf hin, dass die fünf Steine für fünf Wunden stehen.
+- Gewicht: wichtig
+
+### Teil 3, Wege zu Christus
+- Im Englischen steht: And there is the need that every passage exposes, which only the gospel meets.
+- Problem: Die fünf Wege sind hilfreich, aber keine vollständige oder trennscharfe Liste. Die ausdrückliche Wiederaufnahme eines Textes im Neuen Testament und sein Platz im Fortgang der Heilsgeschichte verdienen Vorrang vor frei entdeckten Parallelen. Ein Lobpsalm kann zuerst Gottes Güte feiern. Nicht jeder Text muss ein eigenes Defizit benennen. Wer auf einen ausdrücklichen Christusbezug in jeder Einzelpredigt verzichtet, kann damit gerade den ursprünglichen Sinn schützen wollen.
+- Beleg: Psalm 150. Lukas 24,44–47. Apostelgeschichte 8,30–35. Hebräer 2,6–9.12.
+- Vorschlag: EN These are examples, not a checklist. Ask first whether the New Testament takes up this passage and where it belongs in the story of redemption. Some faithful preachers fear that requiring a separate link in every sermon can silence the passage itself. We share that concern. DE Das sind Beispiele, keine Pflichtliste. Frage zuerst, ob das Neue Testament diesen Abschnitt aufgreift und wo er in der Geschichte der Erlösung steht. Manche treuen Prediger fürchten, ein vorgeschriebener Christusbezug in jeder Predigt könne den Text selbst zum Schweigen bringen. Diese Sorge teilen wir.
+- Gewicht: wichtig
+
+### Teil 3, Josef und die Beförderung
+- Im Englischen steht: Joseph becomes “stay pure and you will be promoted”.
+- Problem: Der nachfolgende Satz könnte ausgerechnet das Erfolgsversprechen halb bestätigen. Josefs Treue führt zunächst ins Gefängnis. Die Geschichte ermutigt zum Gehorsam ohne garantierten beruflichen Vorteil. Auch eine unvollständige Predigt über ein Gebot lehrt nicht zwangsläufig Selbsterlösung.
+- Beleg: 1. Mose 39,7–23 und 41,39–44. 1. Korinther 10,6–13.
+- Vorschlag: EN Joseph’s integrity is worth imitating. It cost him his freedom before he ever gained a position of honour. Scripture gives us examples, but it does not promise promotion in return for purity. DE Josefs Lauterkeit ist vorbildlich. Sie kostete ihn zunächst die Freiheit, lange bevor er zu Ehren kam. Die Bibel gibt uns Vorbilder, verspricht uns aber keine Beförderung als Lohn für Reinheit.
+- Gewicht: wichtig
+
+### Teil 3, Keller und die beiden Wege
+- Im Englischen steht: Timothy Keller often pointed out that there are two ways to miss the gospel: by irreligion, which ignores God’s law, and by religion, which tries to keep it in order to earn God’s favour.
+- Problem: Beide Keller-Hinweise sind sinngemäss gut belegt. Mit Religion meint er hier den Versuch, sich Gottes Annahme zu verdienen. Ein schlichter Hinweis auf die beiden Söhne macht das verständlicher. Wer regelmässig zur Gemeinde kommt, kann sich im älteren Bruder erkennen. Der Vater geht beiden entgegen.
+- Beleg: Lukas 15,11–32. [Keller, Three Ways to Live](https://gospelinlife.com/sermon/three-ways-to-live-2/). [Keller, How Gospel-Shaped Ministry Looks](https://www.thegospelcoalition.org/podcasts/tgc-podcast/tim-keller-gospel-shaped-ministry/).
+- Vorschlag: EN Keller often illustrated this with the two brothers in Jesus’ parable. One went far from home. The other stayed and thought his obedience put his father in his debt. DE Timothy Keller hat oft darauf hingewiesen, dass beide Söhne im Gleichnis das Herz ihres Vaters verfehlten. Der eine zog weit weg. Der andere blieb und meinte, der Vater schulde ihm etwas für seinen Gehorsam.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, David und Goliath
+- Im Englischen steht: David is not first our example; he is the anointed king who fights the enemy his people cannot face, and so points to the greater Son of David who won the decisive battle for us.
+- Problem: David ist bereits gesalbt, doch Saul ist noch der regierende König. Die Erzählung hebt hervor, dass der Herr rettet und der Kampf ihm gehört. Goliaths Herausforderung und die Flucht der Philister begründen den stellvertretenden Zug. Der Bezug auf Christus ist eine begründete Lesart der Davidslinie, keine ausdrückliche neutestamentliche Auslegung dieser Szene.
+- Beleg: 1. Samuel 16,1–13 und 17,8–11.37.45–52. 2. Samuel 7,12–16. Lukas 1,32–33.
+- Vorschlag: EN David has been anointed, though Saul still reigns. He trusts the Lord to save, and his victory benefits the people who stood afraid. Here we see a pointer to the greater Son of David. DE David ist schon gesalbt, obwohl Saul noch regiert. Er vertraut darauf, dass der Herr rettet. Sein Sieg kommt dem ganzen verängstigten Volk zugute. Darin sehen wir einen Hinweis auf den grösseren Sohn Davids.
+- Gewicht: wichtig
+
+### Teil 3, Josef als Bruder und Retter
+- Im Englischen steht: A preacher once preached the Joseph story as a lesson in resisting temptation.
+- Problem: Zwei verschiedene Abschnitte beantworten verschiedene Fragen. In Kapitel 39 ist Widerstand gegen Versuchung sachgerecht. In Kapitel 50 weint Josef, spricht den Brüdern Mut zu und verspricht Versorgung. Eine direkte Vergebungsformel steht dort nicht. Die Parallele zu Jesus ist plausibel, zumal Stephanus das Muster abgelehnter Retter entfaltet. Schuldgefühl kann ein heilsamer Anfang sein. Die Empfindung eines Hörers entscheidet nicht über die Treue der Auslegung. Für die Anekdote fehlt mir ein Herkunftsbeleg.
+- Beleg: 1. Mose 39,9 und 45,4–8 und 50,15–21. Apostelgeschichte 7,9–14.35.51–52. 2. Korinther 7,9–10.
+- Vorschlag: EN A sermon on Genesis 39 can rightly confront us with sin. Later we see how God used the very brother they rejected to preserve their lives. This helps us recognise a pattern that reaches its fullness in Jesus. DE Eine Predigt über 1. Mose 39 darf uns mit unserer Sünde konfrontieren. Später sehen wir, wie Gott gerade den Bruder gebrauchte, den sie verstossen hatten, um ihr Leben zu retten. Darin erkennen wir ein Muster, das sich in Jesus erfüllt.
+- Gewicht: wichtig
+
+### Teil 3, Perkins am Schluss
+- Im Englischen steht: The Puritan William Perkins ended his manual on preaching with a sentence every preacher could pin above his desk: “Preach one Christ by Christ to the praise of Christ.”
+- Problem: Der englische Merksatz ist in dieser Form belegt. Er steht in der abschliessenden Zusammenfassung. Je nach Ausgabe folgt noch eine Doxologie oder ein Verzeichnis. Einen etablierten deutschen Wortlaut konnte ich nicht bestätigen. Die Fassung im Lesetext ist eine eigene Übersetzung.
+- Beleg: [Perkins, The Art of Prophesying, Schlusszusammenfassung](https://www.onthewing.org/user/Perkins%20-%20Art%20of%20Prophesying.pdf#page=39).
+- Vorschlag: EN William Perkins summed up his advice to preachers in these words: ‘Preach one Christ by Christ to the praise of Christ.’ DE William Perkins fasste seinen Rat an Prediger so zusammen: ‹Predige den einen Christus durch Christus zum Lob Christi.›
+- Gewicht: kleiner Hinweis
