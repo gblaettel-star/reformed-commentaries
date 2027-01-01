@@ -432,7 +432,7 @@
 
 ### Teil 4, Was hindert mich? – Vers 37
 - Im Englischen steht: Faith, then baptism, then joy.
-- Problem: Die Abfolge ist als Schluss aus der Verkündigung Jesu, der Taufbitte und der Freude plausibel. Ein ausdrückliches Bekenntnis in Vers 37 fehlt im bereitgestellten Text. Die Elberfelder 1905 kennzeichnet die Stelle in der überprüften Ausgabe als nicht ursprünglich. Die längere Lesart ist alt, aber in frühen wichtigen griechischen Zeugen nicht belegt. Daher keinen Wortlaut ergänzen. Vers 35 sollte als Brücke zum Glauben sichtbar werden.
+- Problem: Die Abfolge ist als Schluss aus der Verkündigung Jesu, der Taufbitte und der Freude plausibel. Im bereitgestellten Abschnitt Apostelgeschichte 8,34–39 steht anstelle eines Bekenntnisses in Vers 37 ein textkritischer Hinweis. Die Elberfelder 1905 kennzeichnet die Stelle in der überprüften Ausgabe als nicht ursprünglich. Die längere Lesart ist alt, aber in frühen wichtigen griechischen Zeugen nicht belegt. Daher keinen Wortlaut ergänzen. Vers 35 sollte als Brücke zum Glauben sichtbar werden.
 - Beleg: Apostelgeschichte 8,35–39. [Elberfelder 1905, Hinweis zu Vers 37](https://biblia.com/bible/elberfelder1905/apostelgeschichte/8/36-37), [Metzger, Textual Commentary](https://www.bibliaplus.org/en/commentaries/428/a-textual-commentary-on-the-greek-new-testament-by-bruce-m-metzger/acts/8/37).
 - Vorschlag: EN Philip told him the good news about Jesus. His request for baptism shows how he responded, and after his baptism he went on his way with joy. DE Philippus verkündigte ihm das Evangelium von Jesus. Wie der Mann darauf antwortete, zeigt seine Bitte um die Taufe. Nach seiner Taufe zog er voller Freude weiter.
 - Gewicht: kleiner Hinweis
@@ -462,7 +462,7 @@
 
 ### Teil 5, Wir schauen zurück – Überlieferung
 - Im Englischen steht: Paul hands on what he “received from the Lord” (among the oldest written words about the Supper) and adds, “For as often as you eat this bread and drink the cup, you proclaim the Lord’s death until he comes” (1 Corinthians 11:26).
-- Problem: Die frühe schriftliche Bezeugung ist sachgerecht. Der Empfang vom Herrn steht in Vers 23, der angeführte Vers 26 enthält die Folgerung des Paulus. Die Wendung allein entscheidet nicht, ob Paulus den Bericht unmittelbar durch Offenbarung oder durch Überlieferung empfangen hat. Der Wortlaut von Vers 23 fehlt in bibelstellen.md. Deshalb im Deutschen indirekt wiedergegeben. Bei der nächsten Zusammenstellung bitte Verse 23–26 aufnehmen.
+- Problem: Die frühe schriftliche Bezeugung ist sachgerecht. Der Empfang vom Herrn steht in Vers 23, der angeführte Vers 26 enthält die Folgerung des Paulus. Die Wendung allein entscheidet nicht, ob Paulus den Bericht unmittelbar durch Offenbarung oder durch Überlieferung empfangen hat. Der deutsche Wortlaut von Vers 23 ist dem vollständigen Abschnitt 1. Korinther 11,17–34 im Anhang von bibelstellen.md entnommen. Die Stellenangabe in der Vorlage sollte den Beginn des Zitats einschliessen.
 - Beleg: 1. Korinther 11,23–26 und 15,1–3.
 - Vorschlag: EN Paul passes on to the Corinthians what he received from the Lord (1 Corinthians 11:23–25). He then explains what the whole church proclaims when it eats and drinks (verse 26). DE Paulus gibt den Korinthern weiter, was er vom Herrn empfangen hat (1. Korinther 11,23–25). Dann erklärt er, was die ganze Gemeinde verkündigt, wenn sie isst und trinkt (Vers 26).
 - Gewicht: kleiner Hinweis
@@ -483,14 +483,14 @@
 
 ### Teil 5, Wie nehmen wir würdig teil? – den Leib unterscheiden
 - Im Englischen steht: It means coming without discerning the body: with careless contempt for Christ and his people, or with unrepented sin.
-- Problem: Drei Lesarten verdienen Beachtung. Vers 27 spricht für Christi hingegebenen Leib und sein Blut. Das Verhalten gegenüber Armen, das eine Brot in 10,17 und der Aufruf zum Warten in 11,33 sprechen für die Gemeinde als Leib. Beides kann zusammengehören, auch wenn das Wort in Vers 29 nur einen unmittelbaren Bezug haben sollte. ‹Unbereute Sünde› ist eine weitere Anwendung. Sie darf die konkrete Sünde der Korinther nicht verdrängen oder bei angefochtenen Christen die Suche nach jeder vergessenen Sünde auslösen. Der entscheidende Vers 29 fehlt im Stellenverzeichnis.
+- Problem: Drei Lesarten verdienen Beachtung. Vers 27 spricht für Christi hingegebenen Leib und sein Blut. Das Verhalten gegenüber Armen, das eine Brot in 10,17 und der Aufruf zum Warten in 11,33 sprechen für die Gemeinde als Leib. Beides kann zusammengehören, auch wenn das Wort in Vers 29 nur einen unmittelbaren Bezug haben sollte. ‹Unbereute Sünde› ist eine weitere Anwendung. Sie darf die konkrete Sünde der Korinther nicht verdrängen oder bei angefochtenen Christen die Suche nach jeder vergessenen Sünde auslösen. Vers 29 steht im Anhang unter 1. Korinther 11,17–34. Im Lesetext sollte er ausdrücklich als Beleg hinzukommen.
 - Beleg: 1. Korinther 10,16–17 und 11,17–22.27–29.33–34, 12,12–27.
 - Vorschlag: EN Some understand the body here as Christ’s body given for us, others as the church. The two belong together. How can we honour the body Christ gave for us while humiliating those who share the same bread? DE Manche verstehen unter dem Leib hier den Leib Christi, den er für uns hingegeben hat. Andere denken an die Gemeinde. Beides gehört zusammen. Wie können wir den Leib Christi ehren und zugleich Menschen beschämen, die mit uns von demselben Brot essen?
 - Gewicht: wichtig
 
 ### Teil 5, Wie nehmen wir würdig teil? – Krankheit und Tod
 - Im Englischen steht: The Corinthians had been doing exactly that, and God had disciplined some with sickness and even death.
-- Problem: Paulus stellt in Korinth ausdrücklich einen Zusammenhang her. Die Deutung des Entschlafens als Tod ist richtig. Der Brief gibt uns aber keine Vollmacht, aus einer bestimmten Krankheit oder einem Todesfall auf unwürdige Teilnahme zu schliessen. Vers 32 erklärt den rettenden Zweck dieser Zurechtweisung. Die vorsichtige Begrenzung auf Korinth sollte neben der ernsten Aussage stehen, nicht erst weit entfernt in einer Anmerkung. Bitte Vers 30 in das Stellenverzeichnis aufnehmen.
+- Problem: Paulus stellt in Korinth ausdrücklich einen Zusammenhang her. Die Deutung des Entschlafens als Tod ist richtig. Der Brief gibt uns aber keine Vollmacht, aus einer bestimmten Krankheit oder einem Todesfall auf unwürdige Teilnahme zu schliessen. Vers 32 erklärt den rettenden Zweck dieser Zurechtweisung. Die vorsichtige Begrenzung auf Korinth sollte neben der ernsten Aussage stehen, nicht erst weit entfernt in einer Anmerkung. Vers 30 steht im Anhang unter 1. Korinther 11,17–34. Bitte auch im Lesetext auf ihn verweisen.
 - Beleg: 1. Korinther 11,29–32. Zum unzulässigen Rückschluss von Leid auf persönliche Schuld vgl. Johannes 9,1–3.
 - Vorschlag: EN Paul tells the Corinthians that this was why many among them were weak or ill and some had died (1 Corinthians 11:30–32). We have no warrant to infer from someone’s illness or death that they took the Supper unworthily. DE Paulus erklärt den Korinthern, dass deshalb viele unter ihnen schwach oder krank und einige gestorben waren (1. Korinther 11,30–32). Daraus dürfen wir nicht schliessen, jemand habe unwürdig am Abendmahl teilgenommen, weil er krank wird oder stirbt.
 - Gewicht: wichtig
@@ -647,7 +647,7 @@
 ### Teil 6, Gemeinsam reif werden – wer dient?
 - Im Englischen steht: God gives the church teachers “to equip the saints for the work of ministry, for building up the body of Christ” (Ephesians 4:12), so that the whole body grows to maturity, “speaking the truth in love” (Ephesians 4:15).
 - Problem: Der Geber ist im Zusammenhang der erhöhte Christus. Lehrer sind nur eine der genannten Gaben. Nach einer Lesart stehen drei Aufgaben der Beauftragten nebeneinander. Nach der hier vorzuziehenden Lesart befähigen sie die Heiligen zum Dienst, durch den der Leib aufgebaut wird. Die unterschiedlichen Präpositionen stützen diese Lesart, entscheiden sie aber nicht allein. Vers 16 ist das stärkste Argument für die Beteiligung jedes Gliedes. Die alte deutsche Formulierung ‹Vollendung› braucht die im Lesetext ergänzte Erklärung. ‹Die Wahrheit festhaltend› erfasst mehr als höfliches Reden.
-- Beleg: Epheser 4,7–16, besonders Verse 11–12 und 16. Zur Gegenlesart T. David Gordon, Equipping Ministry in Ephesians 4?, JETS 37 (1994), S. 69–78.
+- Beleg: Epheser 4,7–16, besonders Verse 11–12 und 16. Zur Gegenlesart T. David Gordon, [Equipping Ministry in Ephesians 4?](https://etsjets.org/wp-content/uploads/2010/07/files_JETS-PDFs_37_37-1_JETS_37-1_069-078_Gordon.pdf), JETS 37 (1994), S. 69–78.
 - Vorschlag: EN The risen Christ gives his church shepherds and teachers, among others, to equip his people to serve. As each part does its work, the whole body grows in love under Christ its head (Ephesians 4:11–16). DE Der auferstandene Christus schenkt seiner Gemeinde unter anderem Hirten und Lehrer. Sie befähigen die Gläubigen zum Dienst. Wo jedes Glied seine Aufgabe wahrnimmt, wächst der ganze Leib in Liebe unter Christus, seinem Haupt (Epheser 4,11–16).
 - Gewicht: wichtig
 
@@ -657,3 +657,60 @@
 - Beleg: Epheser 5,25–27, Teil 2, Schwierige Fragen.
 - Vorschlag: EN Christ already loved the church and gave himself for her. He is making her holy and will one day present her to himself in glory. His love gives us reason to love one another even now. DE Christus hat die Gemeinde geliebt und sich für sie hingegeben. Er heiligt sie und wird sie eines Tages in ihrer ganzen Herrlichkeit vor sich stellen. Seine Liebe gibt uns Grund, einander schon heute zu lieben.
 - Gewicht: kleiner Hinweis
+
+## Gesamtprüfung der Studie «Die Gemeinde»
+
+Die Einleitung verspricht sechs Antworten. Die sechs Teile geben sie in derselben Reihenfolge. Alle 89 englischen Absatzblöcke sind berücksichtigt. Der Überblick ist wie vereinbart in sechs Punkte und einen abschliessenden Hinweis auf die Gottesdienststudie gegliedert. Die 50 Zwischenüberschriften, Hervorhebungen und Stellenangaben wurden abgeglichen. Die Zitate wurden auch gegen den Anhang mit den vollständigen Abschnitten geprüft. Das Türwort aus Johannes 10 wird mangels Wortlaut in der Datei indirekt wiedergegeben.
+
+Die Studie eignet sich als Einführung. Ein siebtes Kapitel ist aus meiner Sicht nicht nötig. Am stärksten ist der Bogen von Christus, der seine Gemeinde erkauft, bis zu Christus, der sie vollenden wird. Die folgenden Punkte sollten vor der Veröffentlichung zusammen mit den Einzelanmerkungen entschieden werden. Die theologischen Änderungsvorschläge sind noch keine Änderungen der englischen oder deutschen Lehraussagen.
+
+### 1. Wo beginnt die Zugehörigkeit? Einleitung und Teile 1, 2 und 4
+- Problem: Ein Leser kann drei verschiedene Antworten hören. Christus macht uns zu den Seinen, erst der Anschluss an eine Gemeinde macht uns zu den Seinen, oder erst die Wassertaufe macht uns zu den Seinen. Der stärkste Widerspruch besteht zwischen dem absoluten Satz in Teil 1 und der Anerkennung verhinderter Christen in Teil 2. In Teil 4 muss zudem erklärt werden, was die Taufe mit der Eingliederung durch den Geist zu tun hat.
+- Beleg: Apostelgeschichte 10,44–48, 1. Korinther 12,13.27, Bekenntnis von 1689, 26.1.5–6.12 und 29.1.
+- Vorschlag: EN Christ makes us his own and joins us to his people. Baptism marks that belonging publicly. Wherever possible we live it out by committing ourselves to a local church. DE Christus macht uns zu den Seinen und fügt uns in sein Volk ein. In der Taufe wird diese Zugehörigkeit öffentlich sichtbar. Wo immer wir können, leben wir sie, indem wir uns einer Gemeinde am Ort anschliessen und füreinander Verantwortung übernehmen.
+- Gewicht: wichtig
+
+### 2. Welcher Wortlaut prägt die Studie? Einleitung und Teil 3
+- Problem: Beide deutschen Zitate aus Apostelgeschichte 20,28 stimmen überein. Ihre Auslegungen wechseln jedoch. Der Hirtendienst gewinnt, wenn dieselbe Formulierung den Gedanken der Einleitung wieder aufnimmt. Siehe die beiden Einzelanmerkungen zu den Lesarten und zur Menschwerdung.
+- Beleg: Apostelgeschichte 20,28, Epheser 5,25.
+- Vorschlag: EN The flock entrusted to you belongs to God. He made it his own at the cost of his Son’s blood. DE Die Herde, die euch anvertraut ist, gehört Gott. Er hat sie durch das Blut seines Sohnes erworben.
+- Gewicht: wichtig
+
+### 3. An wen kann ich mich wenden? Teile 2, 3 und 6
+- Problem: Die allgemeinen Ratschläge zum direkten Gespräch in Teil 3 und zum Gespräch unter vier Augen in Teil 6 können isoliert gelesen werden. Die bereits vorhandene Schutzregel muss von dort aus erreichbar sein. Die Gemeinde darf die Wiederherstellung der Beziehung zu Christus nicht mit der Rückkehr in eine Vertrauensstellung verwechseln. Die vorhandenen Warnungen in beiden Teilen vollständig stehen lassen.
+- Beleg: Matthäus 18,15–17, Römer 13,4, 1. Timotheus 3,2.7. Die beiden Schutzabsätze in Teil 2 und Teil 6.
+- Vorschlag: EN For abuse or another crime, see the guidance in the section on protecting those harmed in Part 6. DE Bei Missbrauch oder einer anderen Straftat beachte die Hinweise zum Schutz der Betroffenen in Teil 6. Als internen Verweis nach dem allgemeinen Rat in Teil 3 verwenden. In Teil 6 den bestehenden Absatz nach vorn holen.
+- Gewicht: wichtig
+
+### 4. Was geschieht nach einem Ausschluss? Teile 1, 2, 5 und 6
+- Problem: Teil 1 nennt Gemeindezucht ein Kennzeichen. Teil 6 führt von der ersten Hilfe bis zum Ausschluss. Teil 5 sagt wenig darüber, was am Tisch sichtbar wird. Wer über Vergebung liest, sollte auch verstehen, wie die Gemeinde einem Menschen ihre Liebe erneut konkret zeigt. Die Art der Massnahme in 2. Korinther 2 ist nicht so genau überliefert, dass sich daraus ein festes Wiederaufnahmeverfahren gewinnen liesse.
+- Beleg: 1. Korinther 5,11–13, 2. Korinther 2,6–8. Unterscheidung zwischen Vergebung und Eignung für ein Amt in 1. Timotheus 3,1–7.
+- Vorschlag: EN When correction has achieved its purpose, the church must know when to stop. Forgive, offer comfort and show the person by your actions that you love them. DE Wenn die Zurechtweisung ihr Ziel erreicht hat, muss die Gemeinde wissen, wann sie damit aufhören soll. Vergebt, tröstet und zeigt dem Menschen durch euer Verhalten, dass ihr ihn liebt.
+- Gewicht: wichtig
+
+### 5. Wer ist am Tisch willkommen? Teile 4, 5 und 6
+- Problem: Der Verweis auf die eine Taufe in Teil 6 beantwortet die Frage eines als Säugling getauften Gastes nicht. Die Entscheidung für Gläubigentaufe allein legt noch keine konkrete Gästepraxis fest. Vor Veröffentlichung getrennt klären, welche Taufe die Gemeinde selbst vollzieht, wen sie als Mitglied aufnimmt und wen sie als Gast zum Mahl einlädt. Die beiden folgenden Formulierungen sind Alternativen für die Redaktion. Keine von beiden wird hier als bereits beschlossene Praxis vorausgesetzt.
+- Beleg: Apostelgeschichte 2,41–42, Epheser 4,4–6, 1. Korinther 11,27–29. Siehe die Einzelanmerkung zur Zulassung in Teil 5.
+- Vorschlag A bei vorausgesetzter Gläubigentaufe: EN We invite believers who have been baptised on profession of faith and are living in repentance to share the Lord’s Supper. DE Wir laden zum Abendmahl ein, wer auf das Bekenntnis seines Glaubens hin getauft worden ist und in der Busse lebt.
+- Vorschlag B bei entsprechender Gastregelung: EN We practise believers’ baptism. We also welcome guests who trust Christ, live in repentance and in good conscience regard their infant baptism as their baptism. DE Wir praktizieren die Gläubigentaufe. Als Gäste heissen wir auch Christen willkommen, die auf Christus vertrauen, in der Busse leben und ihre Säuglingstaufe vor Gott als ihre Taufe anerkennen.
+- Gewicht: wichtig
+
+### 6. Was schulden wir anderen Konfessionen? Einleitung und Teile 3–6
+- Problem: Die Einleitung verspricht die wichtigsten Positionen vor der eigenen Begründung. Am deutlichsten bleibt Teil 4 hinter diesem Versprechen zurück. Gemeinsame Praxis ist noch keine gemeinsame Begründung. Teil 5 muss das katholische Selbstverständnis vor der reformierten Kritik wiedergeben. Die lutherische Position sollte bei der tatsächlichen Gabe von Leib und Blut an alle Empfänger ansetzen. Teil 3 sollte die stärkste Begründung für überörtliche Verbindlichkeit behandeln. Das wäre zugleich eine praktische Anwendung der Einheit aus Teil 6.
+- Beleg: Quellen und ausformulierte Alternativen in Teil 3 zu Jerusalem, in Teil 4 zu den drei Taufbegründungen und in Teil 5 zu Messe und Gegenwart Christi.
+- Vorschlag: EN Christians may agree on whom to baptise and yet differ on what God gives in baptism. We therefore need to hear their reasons as well as describe their practice. DE Christen können sich darin einig sein, wen sie taufen, und doch verschieden verstehen, was Gott in der Taufe schenkt. Darum fragen wir auch, wie sie ihre Praxis begründen.
+- Gewicht: wichtig
+
+### 7. Was fehlt im gelebten Gemeindeleben? Teile 2, 3 und 6
+- Befund: Geben und Beten fehlen nicht. Teil 2 nennt beides ausdrücklich und beschreibt die erste Gemeinde. Teil 3 bittet um Gebet für Älteste. Vergleichsweise blass bleiben das gemeinsame Gebet für den Auftrag, die Freude am Teilen und die Verantwortung der Gemeinde für Menschen, die selbst nicht kommen können. Die beiden ersten Ergänzungen passen in Teil 2, die letzte in Teil 6. Sie können bestehende allgemeine Sätze ersetzen.
+- Beleg: Apostelgeschichte 2,42–47 und 4,23–31, 2. Korinther 9,7.12, 1. Korinther 12,22–26, Jakobus 5,14.
+- Vorschlag zum Geben: EN When we give gladly, a need is met and someone else has a reason to thank God. DE Wenn wir gerne geben, bekommt ein anderer, was er braucht, und hat Grund, Gott zu danken.
+- Vorschlag zur Fürsorge: EN If illness keeps someone from coming to us, who will go to them, listen and pray with them? DE Wenn jemand wegen einer Krankheit nicht zu uns kommen kann, wer geht dann hin, hört zu und betet mit ihm?
+- Vorschlag zum gemeinsamen Gebet: EN When the believers in Jerusalem were threatened, they prayed together for courage to speak about Jesus. What could we ask God for together this week? DE Als die Gläubigen in Jerusalem bedroht wurden, baten sie Gott gemeinsam um Mut, von Jesus zu reden. Worum könnten wir Gott diese Woche gemeinsam bitten?
+- Gewicht: kleiner Hinweis
+
+### 8. Wie klingt das letzte Wort der Studie? Einleitung und Teil 6
+- Befund: Die letzte persönliche Frage stellt den Leser vor zwei mögliche Fehler. Das ist nützlich zur Selbstprüfung. Als letzter Ton könnte die Freude an einem konkreten Menschen mitschwingen. Der Einstieg erwähnt verletzte Leser. Für sie kann auch eine kleine Erfahrung von Fürsorge ein guter Anfang sein. Die Fragen unter ‹Zum Nachdenken› bleiben in einem Absatz.
+- Beleg: Epheser 5,25–27, Philipper 1,3–5, Römer 15,7.
+- Vorschlag: EN Think of someone through whom Christ has shown you his care. What could you thank God for today? Whom could you welcome as Christ welcomed you? DE Denk an einen Menschen, durch den Christus dir seine Fürsorge gezeigt hat. Wofür kannst du Gott heute danken? Wen könntest du so aufnehmen, wie Christus dich aufgenommen hat?
+- Gewicht: Geschmackssache
