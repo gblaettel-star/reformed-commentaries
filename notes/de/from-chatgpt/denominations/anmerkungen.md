@@ -930,3 +930,95 @@ Die dreizehn Gruppen entsprechen den dreizehn Kapiteln der Vorlage. Die Zahl bes
 **EN** Jesus calls me to give up revenge. He does not give me the right to offer someone else’s cheek to an abuser. If someone confides in you about violence, listen, help them reach safety and never use this verse to silence them.
 
 **DE** Jesus ruft mich dazu auf, auf Rache zu verzichten. Er gibt mir kein Recht, einem Gewalttäter die Wange eines anderen hinzuhalten. Vertraut dir jemand an, dass er Gewalt erlebt, dann hör zu, hilf ihm, sich in Sicherheit zu bringen, und bring ihn nie mit diesem Vers zum Schweigen.
+
+## Teil 11 – Kongregationalisten
+
+### Teil 11, Pilgerväter
+- Im Englischen steht: The Pilgrim Fathers who sailed on the Mayflower in 1620 were Congregationalists, Separatists fleeing persecution to plant a covenant community in New England.
+- Problem: Ein Teil der Reisegruppe gehörte zur separatistischen Gemeinde in Leiden. Sie hatte England wegen Verfolgung verlassen und in den Niederlanden bereits Zuflucht gefunden. Die Überfahrt war also keine unmittelbare Flucht aus England. Der Vertrag war eine bürgerliche Vereinbarung. Weder eine Abstimmung aller Passagiere noch eine direkte Abschrift des Gemeindebundes ist belegt.
+- Beleg: [Plimoth Patuxet, John Robinson](https://plimoth.org/faith-spirituality/communities-of-faith/john-robinson-pastor-of-the-pilgrims-1575-1625), [Gemeinde in Leiden](https://plimoth.org/faith-spirituality/communities-of-faith/the-mayflower-compact), [Unterzeichnung](https://plimoth.org/for-students/homework-help/mayflower-and-mayflower-compact), [Vertragstext](https://avalon.law.yale.edu/17th_century/mayflower.asp).
+- Vorschlag: EN Among those who sailed on the Mayflower in 1620 were English Separatists who had found refuge in Leiden. Before settling at Plymouth, men from the ship’s company agreed to form a civil community and submit to laws made for the common good. DE Auf der Mayflower reisten 1620 auch englische Separatisten, die in Leiden Zuflucht gefunden hatten. Noch vor der Ansiedlung in Plymouth vereinbarten Männer an Bord, ein bürgerliches Gemeinwesen zu bilden und sich Gesetzen zum Wohl aller zu unterstellen.
+- Gewicht: wichtig
+
+### Teil 11, Die Stadt auf dem Hügel
+- Im Englischen steht: The Great Migration of the 1630s brought thousands more and founded Massachusetts Bay Colony, which John Winthrop called “a city upon a hill”.
+- Problem: Die königliche Urkunde datiert bereits von 1629. Die Formulierung trennt Plymouth und Massachusetts Bay zu wenig. Winthrop gebraucht in der Schlusspassage ein Gleichnis in der Zukunftsform. Das Bild ist eine Warnung an seine Hörer, kein Ehrenname der Kolonie. Den Ort des Vortrags würde ich offenlassen.
+- Beleg: [National Park Service](https://www.nps.gov/bost/learn/historyculture/puritans.htm), [zur Grössenordnung der Auswanderung](https://www.sharonjames.org/wp-content/uploads/2022/08/The-Pilgrim-Fathers-Before-the-New-World.pdf#page=6), John Winthrop, [A Modell of Christian Charity, Schluss](https://history.hanover.edu/texts/winthmod.html), Matthäus 5,14.
+- Vorschlag: EN Massachusetts Bay received its charter in 1629. Thousands came to New England in the 1630s. John Winthrop warned his fellow settlers that they would be ‘as a city upon a hill’. Everyone would see how they treated one another. DE Massachusetts Bay erhielt 1629 die königliche Urkunde. In den 1630er-Jahren kamen Tausende nach Neuengland. John Winthrop mahnte seine Mitsiedler, sie würden ‹wie eine Stadt auf einem Hügel› sein. Alle würden sehen, wie sie miteinander umgingen.
+- Gewicht: kleiner Hinweis
+
+### Teil 11, Welche Kongregationalisten?
+- Im Englischen steht: Its theology is fully Reformed: Calvinist in its teaching on salvation and covenantal in its reading of Scripture, while insisting that the local church is the basic unit of church government.
+- Problem: Für die klassischen Bekenntnisse trifft das zu. Die Leitungsform garantiert keine bestimmte Heilslehre. Auch der Gemeindebund ist nicht überall eine eigene schriftliche Gründungsurkunde. Sichtbare Heilige meint Menschen mit glaubwürdigem Bekenntnis, keine zweifelsfreie Kenntnis ihrer Wiedergeburt.
+- Beleg: [Congregational Library & Archives](https://congregationallibrary.org/congregational-christian-tradition), [United Church of Christ, Geschichte](https://www.ucc.org/who-we-are/about/history/), [Savoy, Gemeindeordnung](https://quintapress.webmate.me/PDF_Books/Matthews_Savoy_Declaration.pdf#page=128).
+- Vorschlag: EN The Congregationalists who drew up the Savoy Declaration were thoroughly Reformed. Churches with congregational government today vary in theology. DE Die Kongregationalisten, die die Savoy-Erklärung verfassten, waren durch und durch reformiert. Heute unterscheiden sich Gemeinden mit kongregationalistischer Leitung in ihrer Theologie.
+- Gewicht: wichtig
+
+### Teil 11, Savoy 1658
+- Im Englischen steht: The Savoy Declaration of 1658, drawn up by an assembly including Owen and Goodwin, adopted the Westminster Confession almost word for word, replacing only its chapters on presbyterian government with congregational ones.
+- Problem: Das Wort only ist sachlich falsch. Savoy bearbeitet auch die Busse und fügt mit Kapitel XX ein Kapitel über das Evangelium und die Reichweite seiner Gnade ein. Die kirchliche Ordnung folgt in einem eigenen Text. Savoy kennt sogar beratende Synoden für Konflikte und ungerechte Zuchtmassnahmen. Es geht um deren fehlende richterliche Gewalt über die Gemeinden.
+- Beleg: [Bibliographischer Nachweis 1658](https://catalog.library.tamu.edu/Record/in00000951054/Description), [Goodwin und Owen, Vergleich der Kapitel](https://www.alopen.org/Portals/0/Downloads/%E5%8F%A4%E5%BE%B7%E6%BA%AB%E8%AB%96%E5%9F%BA%E7%9D%A3%E5%BE%92%E9%9D%88%E5%91%BD%EF%BC%88%E5%BC%B5%E9%BA%9F%E8%87%B3%E5%8D%9A%E5%A3%AB%EF%BC%89.pdf#page=73), [Savoy XV](https://www.reformedontheweb.com/confessions/savoy-declaration-of-faith.pdf#page=24), [Of the Institution of Churches](https://quintapress.webmate.me/PDF_Books/Matthews_Savoy_Declaration.pdf#page=128), [Westminster, ursprüngliche Fassung](https://opc.org/documents/WCF_orig.html).
+- Vorschlag: EN Savoy retained much of Westminster, revised its chapter on repentance and added one on the gospel and the extent of its grace. Its separate account of church order gave synods an advisory role without jurisdiction over local churches. DE Die Savoy-Erklärung übernahm viel aus dem Westminster-Bekenntnis, überarbeitete das Kapitel über die Busse und fügte eines über das Evangelium und die Reichweite seiner Gnade ein. Die gesonderte Gemeindeordnung wies Synoden eine beratende Aufgabe zu, ohne ihnen richterliche Gewalt über Ortsgemeinden zu geben.
+- Gewicht: wichtig
+
+### Teil 11, Zwei oder drei
+- Im Englischen steht: That is not a consolation prize for small congregations; it is the definition of the church.
+- Problem: Matthäus 18,20 ist eine Verheissung der Gegenwart Christi im Zusammenhang von Zurechtweisung, Zeugen, Gemeinde und gemeinsamem Gebet. Die zwei oder drei erinnern an Vers 16. Vers 17 unterscheidet den kleineren Kreis gerade von der Versammlung. Aus dem Vers folgt weder eine vollständige Definition der Gemeinde noch die Unfehlbarkeit ihrer Beschlüsse. In der Merkmalsliste der Vorlage fehlen Taufe und Abendmahl. Dieselbe Grenze sollte in Teilen 4 und 6 gelten.
+- Beleg: Matthäus 18,12–22. 5. Mose 19,15. Matthäus 28,19–20. Apostelgeschichte 2,41–42. 1. Korinther 11,17–34.
+- Vorschlag: EN As his people seek to restore a brother or sister, Jesus promises to be present even with two or three gathered in his name. Verse 17 gives the church a real responsibility. Verse 20 assures us of Christ’s presence without defining the whole order of a church. DE Wenn seine Jünger einen Bruder oder eine Schwester zurückgewinnen wollen, verspricht Jesus, selbst bei zweien oder dreien zu sein, die sich in seinem Namen versammeln. Vers 17 überträgt der Gemeinde wirkliche Verantwortung. Vers 20 sichert uns Christi Gegenwart zu, ohne die ganze Gemeindeordnung festzulegen.
+- Gewicht: wichtig
+
+### Teil 11, Petrus und die Schlüssel
+- Im Englischen steht: The power to bind and loose (to admit and exclude members) belongs to the assembled church acting under Christ.
+- Problem: In 16,19 wird Petrus persönlich angesprochen. In 18,18 stehen die entsprechenden Verben im Plural, das Bild der Schlüssel wird dort nicht wiederholt. Lehrautorität und die Entscheidung über Zugehörigkeit lassen sich nicht auf das Führen einer Mitgliederliste verkürzen. Ein Presbyterianer kann die Gemeinde durch ihre Ältesten handeln sehen. Der stärkere kongregationalistische Beleg für das Mitwirken der Versammlung ist 1. Korinther 5.
+- Beleg: Matthäus 16,16–19 und 18,15–20. Jesaja 22,22. 1. Korinther 5,4–5.12–13. 2. Korinther 2,6. Westminster XXX.1–2.
+- Vorschlag: EN Jesus addresses Peter personally in Matthew 16. In Matthew 18 he speaks of binding and loosing in the plural. Reading these texts with Paul’s appeal to the assembled Corinthians, we believe the whole congregation shares responsibility for whom it receives and excludes. DE In Matthäus 16 spricht Jesus Petrus persönlich an. In Matthäus 18 spricht er beim Binden und Lösen mehrere an. Zusammen mit der Aufforderung des Paulus an die versammelten Korinther führt uns das zur Überzeugung, dass die ganze Gemeinde für Aufnahme und Ausschluss mitverantwortlich ist.
+- Gewicht: wichtig
+
+### Teil 11, Owen und die Ältesten
+- Im Englischen steht: Elders lead, but the members hold final authority in discipline, doctrine and government.
+- Problem: Unmittelbar nach Owen liest sich dieser Satz wie dessen eigene Zusammenfassung. Owen unterscheidet die Leitungsgewalt der Ältesten von der notwendigen freien Zustimmung der Glieder. Eine unbeschränkte letzte Lehrgewalt der Mehrheit lässt sich ihm so nicht zuschreiben. Der Vergleich, niemand habe das umfassender verteidigt, ist nicht nachweisbar.
+- Beleg: John Owen, [The True Nature of a Gospel Church and Its Government, zur Zustimmung der Gemeinde](https://www.digitalpuritan.net/Digital%20Puritan%20Resources/Owen%2C%20John/The%20Works%20of%20John%20Owen%20%28vol.20%29/%5BJO%5D%20The%20True%20Nature%20of%20a%20Gospel%20Church%20and%20Its%20Government.pdf#page=167). Hebräer 13,17. Galater 1,8–9.
+- Vorschlag: EN For Owen, Christ entrusts real authority to the elders and requires the free consent of the congregation. Both remain subject to his word. DE Für Owen vertraut Christus den Ältesten wirkliche Leitungsverantwortung an und verlangt die freie Zustimmung der Gemeinde. Beide bleiben an sein Wort gebunden.
+- Gewicht: wichtig
+
+### Teil 11, Antiochien
+- Im Englischen steht: The church sent its two best leaders, not at Jerusalem’s direction, but at the Spirit’s call, discerned and confirmed by the gathered community.
+- Problem: Der nächste Bezug von sie in Vers 2 sind die fünf Propheten und Lehrer aus Vers 1. Die ganze Gemeinde kann beteiligt gewesen sein. Lukas schildert weder eine förmliche Bestätigung durch alle noch eine Rangfolge noch einen Gegensatz zu Jerusalem. Er nennt in Vers 4 ausdrücklich den Geist als den Sendenden. Die Rückkehr zur Gemeinde ist der stärkere Beleg für bleibende Verbundenheit.
+- Beleg: Apostelgeschichte 13,1–4 und 14,26–28. Vgl. 11,22–26 zur früheren Initiative Jerusalems.
+- Vorschlag: EN While prophets and teachers in Antioch were serving the Lord and fasting, the Spirit called Barnabas and Saul. After prayer and the laying on of hands they set out, sent by the Spirit. On their return they gathered the church to report what God had done. DE Während Propheten und Lehrer in Antiochien dem Herrn dienten und fasteten, berief der Geist Barnabas und Saulus. Nach Gebet und Handauflegung zogen die beiden aus, gesandt vom Geist. Nach ihrer Rückkehr riefen sie die Gemeinde zusammen und berichteten, was Gott getan hatte.
+- Gewicht: wichtig
+
+### Teil 11, Jonathan Edwards und Venus
+- Im Englischen steht: Jonathan Edwards’s preaching sparked the Northampton revival of 1734–35, and he became the leading theologian of the Great Awakening that followed.
+- Problem: Ja, die Sklaverei gehört hier in den Haupttext. Gerade ein Abschnitt über gegenseitige Rechenschaft und Kennzeichen echter Liebe darf Betroffene nicht unsichtbar lassen. Die Quittung von 1731 nennt Venus. Die Dokumentation nennt daneben weitere Menschen. Das Wort sparked reduziert zudem die Erweckung leicht auf die Wirkung eines Predigers. Keine Spekulation darüber, was Venus glaubte oder ob die Gemeinde je Einspruch erhob.
+- Beleg: [Princeton & Slavery, Anmerkung zu Jonathan Edwards](https://slavery.princeton.edu/stories/princeton-and-slavery-holding-the-center) mit Verweis auf Receipt for Slave Venus in A Jonathan Edwards Reader, S. 296–297, und Kenneth P. Minkema, Jonathan Edwards’s Defense of Slavery. [Library of Congress, The Revival of Northampton](https://www.loc.gov/exhibits/religion/rel02). Jakobus 2,1–9 und Philemon 16. [Historic Northampton, Kaufbeleg mit Altersangabe](https://historicnorthampton.org/wp-content/uploads/teaching_slavery_freedom_through_primary_sources_full.pdf#page=28).
+- Vorschlag: EN During Edwards’s ministry Northampton experienced a revival in 1734–35. Edwards also held people in slavery. In 1731 he bought a girl named Venus who was about fourteen years old. A church that takes mutual accountability seriously must ask how Christians could profess love for their neighbours while treating them as property. DE Während Edwards’ Dienst erlebte Northampton 1734 und 1735 eine Erweckung. Edwards hielt auch Menschen in Sklaverei. 1731 kaufte er ein etwa vierzehnjähriges Mädchen namens Venus. Eine Gemeinde, die gegenseitige Rechenschaft ernst nimmt, muss fragen, wie Christen sich zur Nächstenliebe bekennen und zugleich Menschen als Eigentum behandeln konnten.
+- Gewicht: wichtig
+
+### Quellenprüfung
+
+- Die Anfänge im England Elisabeths I. und die 1580er-Jahre sind gut belegt. [Robert Browne, Schrift von 1582](https://christianhistoryinstitute.org/study/module/browne), [John Greenwood und Henry Barrow](https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580522763), [Barrows Schriften 1587–1590](https://api.pageplace.de/preview/DT0400.9781134362929_A23775151/preview-9781134362929_A23775151.pdf#page=26). Das einleitende Kirchenverständnis ist eine Zusammenfassung. Greenwood bestritt eine direkte Verbindung zu Browne. Keinen gemeinsamen Gründungsakt unterstellen.
+- [Isaac Watts, Oxford DNB](https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/583015261) belegt den Dienst in der Londoner Independent-Gemeinde. Zu Thomas Goodwin und John Owen siehe die Belege zu Savoy. Für Owens Werk konnte ich keine deutsche Ausgabe sicher nachweisen. Der englische Kurztitel der Vorlage bleibt mit Erklärung stehen. Jonathan Edwards, [deutscher Titel beim 3L Verlag](https://www.3lverlag.de/kategorien/439-sind-religiose-gefuhle-zuverlassige-anzeichen-fur-wahren-glauben.html), [Zuordnung zu Religious Affections](https://www.evangelium21.net/media/198/buchauszug-sind-religioese-gefuehle-zuverlaessige-anzeichen-fuer-wahren-glauben). Ob die deutsche Ausgabe textlich vollständig ist, habe ich nicht verifiziert. ‹Affections› umfasst mehr als momentane Gefühle, auch die bleibende Ausrichtung von Liebe und Willen.
+- Northampton, Massachusetts, 1734–35 und Edwards’ Bedeutung für die nachfolgende Erweckung sind durch die oben verlinkte Library of Congress belegt. Die Rangfolge unter Amerikas Theologen und Predigern bleibt ein Urteil. Winthrops englischer Vergleich ist im Schluss seines Textes nachgewiesen, die deutsche Wiedergabe ist eine eigene Übersetzung.
+- Bibelwortlaut nach der Projektdatei. Hebräer 10,24–25 trägt die gegenseitige Verantwortung, legt aber keine bestimmte Entscheidungsordnung fest. Für den ersten Ergänzungsvorschlag siehe den oben verlinkten Abschnitt über Synoden in Savoy. Die unabhängige Prüfung ist eine heutige Anwendung.
+
+### Was hier fehlt
+
+#### Wenn die Gemeinde irrt
+
+**EN** What can you do if the very people judging your case have wronged you? The Savoy Declaration encouraged churches to seek counsel from other congregations when someone had suffered an injustice in church discipline. A local church can invite independent scrutiny without giving another church control over it.
+
+**DE** Was kannst du tun, wenn gerade die Menschen, die über deinen Fall entscheiden, dir Unrecht getan haben? Die Savoy-Erklärung ermutigte Gemeinden, bei Unrecht in der Gemeindezucht den Rat anderer Gemeinden einzuholen. Eine Ortsgemeinde kann ihr Vorgehen unabhängig prüfen lassen, ohne einer anderen Gemeinde die Leitung zu übertragen.
+
+#### Was entscheidet die Gemeindeversammlung?
+
+**EN** In Switzerland, Germany or Austria the word ‘Gemeindeversammlung’ alone tells you little about how a church is governed. Ask who calls the pastor, who receives new members and where someone can turn if the elders act unjustly. The answers will tell you more than the name on the building.
+
+**DE** Wenn in der Schweiz, in Deutschland oder in Österreich von einer Gemeindeversammlung die Rede ist, weisst du noch wenig darüber, wer die Gemeinde leitet. Frag, wer den Pastor beruft, wer Mitglieder aufnimmt und an wen sich jemand wenden kann, wenn die Ältesten Unrecht tun. Die Antworten sagen dir mehr als der Name an der Tür.
+
+#### Ein Versprechen für den Alltag
+
+**EN** When a member has been absent for weeks, who notices? A church covenant takes shape when you call, listen without drawing conclusions and ask what help would be welcome. This is one way to encourage one another to love and good works.
+
+**DE** Wenn jemand seit Wochen fehlt, wer merkt es? Der Gemeindebund wird konkret, wenn du anrufst, ohne vorschnelles Urteil zuhörst und fragst, welche Hilfe willkommen wäre. So können wir einander zur Liebe und zu guten Werken ermutigen.
