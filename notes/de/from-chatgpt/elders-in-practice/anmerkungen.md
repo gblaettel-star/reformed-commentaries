@@ -237,3 +237,40 @@
 **EN** When a member points out a mistake, go back to that person and say what you have changed. If you gave the whole congregation wrong information, correct it before the same people. A shepherd can set an example by being the first to ask forgiveness.
 
 **DE** Wenn dich ein Gemeindeglied auf einen Fehler aufmerksam macht, geh nochmals zu ihm und sag ihm, was du geändert hast. Hast du der ganzen Gemeinde eine falsche Auskunft gegeben, stelle sie vor der ganzen Gemeinde richtig. Auch darin kann ein Hirte ein Vorbild sein, dass er als Erster um Vergebung bittet.
+
+## Teil 4 – Wie lange dient ein Ältester und wann tritt er zurück?
+
+### Teil 4, Was die Schrift offenlässt
+- Im Englischen steht: Many churches serve for life; others use renewable terms of three to five years.
+- Problem: Im Englischen dienen versehentlich die Gemeinden auf Lebenszeit. Das Subjekt ist in der Übersetzung berichtigt. Für die Häufigkeit liegt mir keine Erhebung vor. Die Zahlen sind als Beispiele hilfreich. Aus dem Schweigen über Fristen folgt weder ein lebenslanger Anspruch noch die Pflicht zur Wiederwahl.
+- Beleg: Apostelgeschichte 14,23; Titus 1,5–9; 1. Petrus 5,1–4. Auch das Bekenntnis von 1689, 26.8–9, nennt keine Amtsdauer.
+- Vorschlag: EN Some churches appoint elders without a fixed end date. Others appoint them for renewable terms of, for example, three to five years. In either case elders remain accountable throughout their service. DE Manche Gemeinden berufen Älteste ohne feste zeitliche Begrenzung. Andere berufen sie zum Beispiel für drei bis fünf Jahre mit der Möglichkeit einer weiteren Amtszeit. In beiden Fällen bleiben die Ältesten während ihres ganzen Dienstes rechenschaftspflichtig.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Altwerden und Mitsprache
+- Im Englischen steht: Shift them toward prayer, counsel and mentoring rather than administration.
+- Problem: Das Alter allein zeigt weder, welche Aufgaben einem Bruder noch liegen, noch ob er noch seelsorgerlich begleiten kann. Ein Mann kann die Finanzen zuverlässig ordnen, während ihn schwere Gespräche überfordern. Auch das Gebet gehört von Anfang an zum Hirtendienst. Ein gemeinsam geführtes Gespräch bewahrt vor Bevormundung.
+- Beleg: 1. Petrus 5,2–3; Jakobus 5,14. Das Gespräch ist ein Vorschlag zur Anwendung.
+- Vorschlag: EN Ask an older elder which tasks he can still carry gladly and well, and which he would like help with. Consider together whether he could give more time to prayer, counsel or helping a younger brother grow. DE Fragt einen älteren Bruder, welche Aufgaben er noch gern und gut tragen kann und wo er sich Hilfe wünscht. Überlegt gemeinsam, ob er mehr Zeit für Gebet, Beratung oder die Begleitung eines jüngeren Bruders einsetzen könnte.
+- Gewicht: wichtig
+
+### Teil 4, Öffentliche Erklärung
+- Im Englischen steht: Say so publicly when it happens.
+- Problem: Vor der Gemeinde den Eindruck eines Versagens auszuräumen ist hilfreich. Das setzt keine Bekanntgabe der gesundheitlichen oder familiären Gründe voraus. Umgekehrt darf eine Auszeit wegen ernsthafter Vorwürfe nicht als blosse Erholung ausgegeben werden.
+- Beleg: Sprüche 11,13; 1. Timotheus 5,19–21. Zu unterscheiden sind die Situationen in Teil 4 und Teil 6.
+- Vorschlag: EN Agree with him what can be shared. Honour his service without disclosing private family matters. If concerns about misconduct are being examined, do not give a misleading reason for his absence. DE Sprecht mit ihm ab, was ihr mitteilen könnt. Würdigt seinen Dienst und wahrt dabei die Privatsphäre seiner Familie. Werden Vorwürfe gegen ihn geprüft, gebt keinen irreführenden Grund für seine Abwesenheit an.
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+#### Wenn die Besuche ausbleiben
+
+**EN** For years he knew who had been missing on Sunday and went to see them. Now he is the one who cannot come. Who will sit beside him, read a psalm with him and listen when he wants to talk about what he misses?
+
+**DE** Jahrelang hat er darauf geachtet, wer am Sonntag fehlte, und diese Menschen besucht. Jetzt kann er selbst nicht mehr kommen. Wer setzt sich zu ihm, liest mit ihm einen Psalm und hört ihm zu, wenn er erzählen möchte, was ihm fehlt?
+
+#### Den Dienst wirklich abgeben
+
+**EN** Before a brother takes time off, decide who will visit the people he has been caring for. Tell them whom they can call and introduce them to that elder if they do not know him well. Otherwise the telephone may keep ringing in the same home.
+
+**DE** Klärt vor der Auszeit eines Bruders, wer die Menschen besucht, die er bisher begleitet hat. Sagt ihnen, an wen sie sich wenden können, und macht sie mit diesem Ältesten bekannt, wenn sie ihn noch kaum kennen. Sonst klingelt das Telefon womöglich weiterhin beim selben Bruder.
