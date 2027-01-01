@@ -559,3 +559,59 @@
 - Vorschlag EN: Philippians 2 shows the humiliation and exaltation of Christ: every knee will bow and every tongue confess that Jesus Christ is Lord, to the glory of God the Father.
 - Vorschlag DE: Philipper 2 zeigt die Erniedrigung und Erhöhung Christi. Jedes Knie wird sich beugen und jede Zunge bekennen, dass Jesus Christus Herr ist, zur Ehre Gottes des Vaters.
 - Gewicht: kleiner Hinweis
+
+### Teil 51, Einleitung
+- Im Englischen steht: False teaching at Colossae suggested that Christ was not enough, and that believers needed extra knowledge, rules or spiritual experiences.
+- Problem: Die Stossrichtung stimmt. Die genaue Zusammensetzung der Irrlehre ist aber nicht sicher rekonstruierbar. Insbesondere die Rede von extra knowledge kann fälschlich eine klar identifizierbare später entwickelte Gnosis nahelegen. Paulus nennt konkret Menschenlehre, Speise- und Festvorschriften, scheinbare Demut, Engelverehrung und den Umgang mit Visionen.
+- Beleg: Kolosser 2,4.8.16–23.
+- Vorschlag EN: False teaching at Colossae seems to have suggested that Christ was not enough, drawing believers towards human traditions, religious regulations and spiritual experiences.
+- Vorschlag DE: Falsche Lehren in Kolossä erweckten offenbar den Eindruck, Christus allein genüge nicht. Sie wollten die Gläubigen zu menschlichen Überlieferungen, religiösen Vorschriften und geistlichen Erfahrungen hinziehen.
+- Gewicht: kleiner Hinweis
+
+### Teil 51, Der Hintergrund
+- Im Englischen steht: Written from prison, probably in Rome around AD 60–62, to a church Paul had not visited, which had learned the gospel from Epaphras.
+- Problem: Kolosser 2,1 legt einen fehlenden persönlichen Besuch nahe, sagt aber nicht ausdrücklich, dass Paulus niemals in Kolossä gewesen war. Die Aussage über Epaphras ist in 1,7 ausdrücklich begründet.
+- Beleg: Kolosser 1,7–8; 2,1; 4,3.12–13.18.
+- Vorschlag EN: Written from prison, probably in Rome around AD 60–62, to a church Paul apparently had not visited, which had learned the gospel from Epaphras.
+- Vorschlag DE: Paulus schrieb um 60–62 n. Chr. aus dem Gefängnis, wahrscheinlich in Rom, an eine Gemeinde, die er offenbar nicht besucht hatte und die durch Epaphras das Evangelium kennengelernt hatte.
+- Gewicht: kleiner Hinweis
+
+### Teil 51, Der Aufbau, Kapitel 1
+- Im Englischen steht: “He is the image of the invisible God, the firstborn of all creation. For by him all things were created” (Colossians 1:15–16).
+- Problem: Erstgeborener kann für unkundige Leser bedeuten, Christus sei das erste Geschöpf. Der begründende V. 16 zeigt gerade das Gegenteil: Alle Dinge sind durch ihn und für ihn erschaffen. Erstgeburt bezeichnet hier seinen Vorrang über die Schöpfung, nicht seine Erschaffung.
+- Beleg: Kolosser 1,15–18; Psalm 89,28 (89,27 in englischer Nummerierung); Johannes 1,1–3. Vgl. https://www.crossway.org/articles/was-christ-the-first-and-greatest-creation-of-god-colossians-1/.
+- Vorschlag EN: Christ is the image of the invisible God and the firstborn of all creation (Colossians 1:15–16). This means he has supremacy over creation, not that he was created: all things were created through him and for him.
+- Vorschlag DE: Christus ist das Bild des unsichtbaren Gottes und der Erstgeborene aller Schöpfung (Kolosser 1,15–16). Das bedeutet, dass er über der Schöpfung steht, nicht dass er erschaffen wurde. Alles wurde durch ihn und für ihn geschaffen.
+- Gewicht: wichtig
+
+### Teil 51, Der Aufbau, Kapitel 1
+- Im Englischen steht: He is the head of the church, and through his blood God has reconciled all things.
+- Problem: Das entspricht V. 20 und darf in seiner kosmischen Reichweite nicht auf einzelne Gläubige reduziert werden. Die Versöhnung aller Dinge bedeutet jedoch nicht, dass jedes einzelne Geschöpf gerettet wird. V. 21–23 unterscheidet die Versöhnung der Gläubigen, und 2,15 spricht vom Sieg über feindliche Mächte. Das Verhältnis der kosmischen Versöhnung zur Unterwerfung der Mächte ist nicht im Detail erklärt.
+- Beleg: Kolosser 1,19–23; 2,15; 3,5–6.
+- Vorschlag EN: He is the head of the church, and through the blood of his cross God purposes to reconcile all things to himself. This cosmic peace does not mean that every individual will be saved.
+- Vorschlag DE: Er ist das Haupt der Gemeinde. Durch das Blut seines Kreuzes will Gott alles mit sich versöhnen. Dieser Frieden, der die ganze Schöpfung umfasst, bedeutet nicht, dass jeder einzelne Mensch gerettet wird.
+- Gewicht: wichtig
+
+### Teil 51, Der Aufbau, Kapitel 2
+- Im Englischen steht: Do not be taken captive by philosophy, rules about food and festivals, or the worship of angels.
+- Problem: Paulus verwirft nicht Philosophie als solche, sondern eine täuschende Philosophie, die nicht Christus entspricht. Die Vorschriften in V. 16 werden nicht einfach alle als menschliche Erfindungen abgetan: Er bezeichnet die Speise- und Festbestimmungen einschliesslich der Sabbate als Schatten gegenüber der Wirklichkeit in Christus. V. 18 kann Verehrung von Engeln bedeuten; auch die Beteiligung an der Anbetung der Engel wird diskutiert.
+- Beleg: Kolosser 2,8.16–19.20–23.
+- Vorschlag EN: Resist deceptive philosophy that is not according to Christ. Do not let anyone judge you by food, drink or sacred days, which are shadows of what is found in Christ, or disqualify you through angel-related worship and visions.
+- Vorschlag DE: Widersteht einer täuschenden Philosophie, die nicht Christus entspricht. Lasst euch nicht wegen Speisen, Getränken oder heiligen Tagen richten. Sie sind Schatten dessen, was wir in Christus finden. Lasst euch auch nicht durch Engelverehrung oder Visionen um euren Siegespreis bringen.
+- Gewicht: wichtig
+
+### Teil 51, Der Aufbau, Kapitel 3–4
+- Im Englischen steht: Christ is Lord in the home and at work.
+- Problem: Die Anwendung auf Arbeit ist gut, doch die damaligen Verhältnisse zwischen Sklaven und Herren sollten nicht einfach modernen Arbeitsverhältnissen gleichgesetzt werden. Der Brief fordert Gerechtigkeit von den Herren und stellt beide unter den einen himmlischen Herrn.
+- Beleg: Kolosser 3,18–4,1.
+- Vorschlag EN: Christ is Lord in the household, including the relationships of enslaved people and their masters, who must treat them justly and fairly.
+- Vorschlag DE: Christus ist der Herr im Haus, auch über das Verhältnis zwischen Versklavten und ihren Herren. Diese sollen den Versklavten gegenüber gerecht und fair handeln.
+- Gewicht: kleiner Hinweis
+
+### Teil 51, Zum Nachdenken
+- Im Englischen steht: <em>Is there anything you are looking to, alongside Christ, to make you complete?</em>
+- Problem: Die Frage ist gut. Vollständig in Christus (2,10) darf jedoch nicht mit bereits erreichter Sündlosigkeit verwechselt werden. Die folgenden Aufforderungen zu Wachstum, Heiligkeit und Liebe zeigen, dass die Vollständigkeit in Christus weiteren Gehorsam nicht überflüssig macht.
+- Beleg: Kolosser 2,6–7.9–10; 3,5–17.
+- Vorschlag EN: Are you depending on anything alongside Christ for your standing before God, rather than growing in the fullness you already have in him?
+- Vorschlag DE: Verlässt du dich für dein Angenommensein bei Gott neben Christus noch auf etwas anderes, statt in der Fülle zu wachsen, die dir in ihm bereits geschenkt ist?
+- Gewicht: kleiner Hinweis
