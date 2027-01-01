@@ -231,3 +231,97 @@
 **EN** Whether your church in Switzerland, Germany or Austria recites a creed or sings a hymn to Jesus, ask whom you are worshipping. If the Son were a creature, how could we give him the honour that belongs to God alone? The confession of Nicaea reaches right into our prayers.
 
 **DE** Ob ihr in eurer Gemeinde in der Schweiz, in Deutschland oder in Österreich ein Glaubensbekenntnis sprecht oder ein Lied für Jesus singt, fragt euch, wen ihr da anbetet. Wäre der Sohn ein Geschöpf, wie könnten wir ihm die Ehre geben, die Gott allein gebührt? Das Bekenntnis von Nizäa reicht bis in unsere Gebete hinein.
+
+## Teil 3 – Augustinus und die Kirche des Westens (354–604)
+
+### Teil 3, Die namenlose Gefährtin
+- Im Englischen steht: He spent his young adulthood in restless intellectual and moral searching (through Manichaean dualism, through Neoplatonism, through a long relationship with a concubine and the son she bore him) until the grace of God arrested him in a garden in Milan in 386.
+- Problem: Die Reihung kann eine Frau und ihren Sohn wie Stationen eines moralischen Irrwegs klingen lassen. Augustinus betont die Treue in dieser Beziehung. Vor der geplanten Ehe wurde die Frau von ihm getrennt. Sie ging nach Afrika zurück, ihr Sohn blieb bei ihm. Er berichtet, wie schmerzlich die Trennung für ihn war. Was die Frau dabei empfand, wissen wir nicht. Zudem war sein Vater Patricius anfangs Heide, wurde aber später Christ.
+- Beleg: Bekenntnisse IV,2,2 und [VI,15,25](https://www.newadvent.org/fathers/110106.htm) sowie [IX,6,14 und IX,9,22](https://www.newadvent.org/fathers/110109.htm). [Stanford Encyclopedia, Leben](https://plato.stanford.edu/archives/spr2024/entries/augustine/).
+- Vorschlag: EN For many years Augustine lived with a woman whose name he never tells us. They had a son, Adeodatus. When plans were made for Augustine to marry someone else, she returned to Africa and their son stayed with him. Augustine tells us how deeply the separation wounded him. DE Viele Jahre lebte Augustinus mit einer Frau zusammen, deren Namen er uns nicht nennt. Sie hatten einen Sohn, Adeodatus. Als Augustinus eine andere Frau heiraten sollte, kehrte seine Gefährtin nach Afrika zurück. Ihr Sohn blieb bei ihm. Augustinus erzählt, wie tief ihn die Trennung verwundete.
+- Gewicht: wichtig
+
+### Teil 3, Was die Bekenntnisse sind
+- Im Englischen steht: The opening of his Confessions has become the most quoted sentence in Christian autobiography: “You have made us for yourself, and our heart is restless until it rests in you.
+- Problem: Eine Rangfolge nach Zitierhäufigkeit ist nicht belegbar. Der Satz steht im ersten Abschnitt, ist aber nicht dessen erster Satz. Die oft gebrauchte Bezeichnung erste Autobiografie hängt von der Definition dieser Gattung ab. Das Besondere des Buches liegt darin, dass es ein Gebet ist. Die späteren Bücher legen unter anderem die Schöpfungsgeschichte aus.
+- Beleg: [Bekenntnisse I,1,1](https://www.augustinus.it/latino/confessioni/conf_01_libro.htm) und X–XIII. [Stanford Encyclopedia, Werk und literarische Formen](https://plato.stanford.edu/archives/spr2026/entries/augustine/).
+- Vorschlag: EN Augustine tells his story by speaking to God. Near the beginning of his Confessions he prays, ‘You made us for yourself, and our heart is restless until it rests in you.’ DE Augustinus erzählt sein Leben, indem er mit Gott spricht. Gleich zu Beginn seiner Bekenntnisse betet er: ‹Du hast uns auf dich hin geschaffen, und unruhig ist unser Herz, bis es in dir ruht.›
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Monikas Tränen
+- Im Englischen steht: For every praying parent the lesson is plain: God’s grace is not bound by time, and the prayers of the faithful are never lost.
+- Problem: Der ungenannte Bischof hatte selbst Erfahrungen mit den Manichäern. Er wollte das Gespräch mit dem Sohn gerade nicht erzwingen. Augustinus gibt die Erinnerung seiner Mutter wieder. Der Satz ist ein persönliches Trostwort, keine biblische Zusage, die Bekehrung eines Kindes hänge von der Menge elterlicher Tränen ab.
+- Beleg: [Bekenntnisse III,12,21](https://www.newadvent.org/fathers/110103.htm), [lateinischer Text](https://www.unifr.ch/dogmatik/de/assets/public/files/Dokumentation/Online-Bibliothek/Klassiker/Augustinus_Bekenntnisse.pdf#page=111). 1. Johannes 5,14. Lukas 18,1. Römer 9,1–3.
+- Vorschlag: EN Monica took the bishop’s words to heart. Her story encourages us to keep praying, but it gives us no right to blame parents whose children have not come to faith. DE Monika nahm sich die Worte des Bischofs zu Herzen. Ihre Geschichte macht uns Mut, weiterzubeten. Sie gibt uns kein Recht, Eltern die Schuld zu geben, wenn ihre Kinder nicht zum Glauben gekommen sind.
+- Gewicht: wichtig
+
+### Teil 3, Pelagius und die Gnade
+- Im Englischen steht: That prayer infuriated Pelagius, a British monk who taught that human beings have the natural capacity to choose God and live righteously, so that grace assists but does not begin the work.
+- Problem: Die Reaktion berichtet Augustinus rückblickend aus zweiter Hand. Pelagius hielt die geschaffene Fähigkeit zum Guten bereits für eine Gabe Gottes. Er kannte auch Belehrung, Vergebung und das Vorbild Christi. Die Streitfrage ist präziser, ob Gott auch das konkrete gute Wollen und den Anfang des Glaubens innerlich wirkt. Der Begriff britischer Mönch ist geläufig, aber Herkunft und Lebensform sind nicht in allen Einzelheiten gesichert.
+- Beleg: [Augustinus, De dono perseverantiae 53](https://www.newadvent.org/fathers/15122.htm), [De gratia Christi I, besonders 4–5 und 26](https://www.newadvent.org/fathers/15061.htm), [Dictionary of Irish Biography](https://www.dib.ie/biography/pelagius-a7257). Bei der Rekonstruktion die polemische Überlieferung kennzeichnen.
+- Vorschlag: EN Augustine reports that Pelagius strongly objected to this prayer. Pelagius saw our capacity to choose the good as a gift of creation. Augustine pressed the question further. Must God also give us the very willingness to trust him? DE Augustinus berichtet, Pelagius habe diesem Gebet heftig widersprochen. Pelagius verstand schon unsere Fähigkeit, das Gute zu wählen, als Schöpfungsgabe Gottes. Augustinus fragte weiter. Muss Gott uns auch die Bereitschaft schenken, ihm zu vertrauen?
+- Gewicht: wichtig
+
+### Teil 3, Erbsünde
+- Im Englischen steht: Augustine’s most consequential teaching may be original sin: Adam’s sin corrupted not only his own nature but human nature as such, so that everyone born since inherits both its guilt and its corruption.
+- Problem: Die Darstellung trifft die augustinische Verbindung von Schuld und Verderben grundsätzlich. Everyone born since braucht eine ausdrückliche Ausnahme für Christus. Aus den Untaten der Geschichte allein folgt noch keine zugerechnete Schuld. Dafür ist die Gegenüberstellung von Adam und Christus entscheidend. Sie bringt den Retter in diesem Absatz selbst zur Sprache.
+- Beleg: Römer 5,12–21. Hebräer 4,15. [Augustinus, De nuptiis et concupiscentia I](https://www.newadvent.org/fathers/15071.htm). Bekenntnis von 1689, 6.3 und 8.2.
+- Vorschlag: EN Augustine taught that Adam’s descendants inherit guilt and corruption. Christ shared our humanity without sin. Paul sets one man’s disobedience beside the obedience of the one through whom sinners are made righteous. DE Augustinus lehrte, dass Adams Nachkommen Schuld und Verderben erben. Christus teilte unser Menschsein und blieb ohne Sünde. Paulus stellt dem Ungehorsam des einen Menschen den Gehorsam dessen gegenüber, durch den Sünder gerecht werden.
+- Gewicht: wichtig
+
+### Teil 3, Erwählung und Bekehrung
+- Im Englischen steht: He had not chosen God; God had chosen him, in a garden, in the middle of his rebellion, against the grain of his will.
+- Problem: Der Garten bezeichnet die Umkehr im Jahr 386, nicht den Zeitpunkt des ewigen Erwählungsbeschlusses. Gegen seinen Willen klingt zudem nach äusserem Zwang. Augustinus beschreibt einen zerrissenen Willen und schliesslich die Befreiung zum Wollen. Die spätere Auslegung von Römer 9 sollte nicht in die Gartenszene zurückverlegt werden. Dort liest er Römer 13.
+- Beleg: [Bekenntnisse VIII,9–12](https://www.newadvent.org/fathers/110108.htm), [Ad Simplicianum I,2 und Entwicklung der Gnadenlehre](https://plato.stanford.edu/archives/spr2026/entries/augustine/), [Über die Vorherbestimmung der Heiligen](https://www.newadvent.org/fathers/15121.htm). Epheser 1,4–5. Philipper 2,12–13.
+- Vorschlag: EN In the garden Augustine came to trust the God who, as he later understood, had chosen him before the world began. Grace freed his divided will to follow Christ. DE Im Garten fasste Augustinus Vertrauen zu dem Gott, der ihn, wie er später erkannte, schon vor Grundlegung der Welt erwählt hatte. Die Gnade befreite seinen zerrissenen Willen, sodass er Christus folgen konnte.
+- Gewicht: wichtig
+
+### Teil 3, Wie reformatorisch war Augustinus?
+- Im Englischen steht: Augustine is the father of the Reformed doctrine of grace.
+- Problem: Die Nähe zu Calvin in der Erwählungslehre rechtfertigt keine pauschale Gleichsetzung. Augustinus verbindet auch die Säuglingstaufe mit Vergebung und Wiedergeburt. Rechtfertigung schliesst bei ihm das wirkliche Gerechtmachen durch die Gabe des Geistes ein. Die reformatorische Unterscheidung von Zurechnung und innerer Erneuerung liegt hier nicht bereits fertig vor. Umgekehrt wäre auch die Gleichsetzung mit jeder späteren tridentinischen Bestimmung anachronistisch.
+- Beleg: [Augustinus über die Taufe von Kindern](https://www.newadvent.org/fathers/15071.htm), [De spiritu et littera, besonders die Erklärung von iustificari](https://www.newadvent.org/fathers/1502.htm), [Calvin, Institutio III,22](https://www.ccel.org/ccel/c/calvin/institutes/cache/institutes.pdf#page=785). Bekenntnis von 1689, 11.1, 13.1 und 29.2.
+- Vorschlag: EN The Reformers learned from Augustine that even the beginning of faith is God’s gift. Reformed Baptists differ from him on infant baptism and distinguish God’s verdict of justification from the inward renewal Augustine included in being made righteous. DE Die Reformatoren lernten von Augustinus, dass schon der Anfang des Glaubens Gottes Geschenk ist. Als reformierte Baptisten widersprechen wir ihm bei der Säuglingstaufe. Wir unterscheiden Gottes Freispruch in der Rechtfertigung von der inneren Erneuerung, die Augustinus zum Gerechtwerden rechnete.
+- Gewicht: wichtig
+
+### Teil 3, Die zwei Städte
+- Im Englischen steht: The two are intermingled in history and indistinguishable to the eye, but at the last day they will be separated for ever.
+- Problem: Ununterscheidbar geht über vermischt hinaus. Augustinus kann charakteristische Arten der Liebe und des Rühmens beschreiben, ohne alle Bürger endgültig zuordnen zu können. Selbstverachtung bezeichnet im Kontext die Absage an das Rühmen der eigenen Grösse. Der Ausdruck sollte nicht als Aufforderung zum Selbsthass stehen bleiben.
+- Beleg: [Vom Gottesstaat I,35](https://www.newadvent.org/fathers/120101.htm) und [XIV,28](https://www.newadvent.org/fathers/120114.htm), [deutsche Fassung](https://bkv.unifr.ch/de/works/cpl-313/versions/zweiundzwanzig-bucher-uber-den-gottesstaat-bkv/divisions/418).
+- Vorschlag: EN The two cities are interwoven until the final judgment. Augustine asks where we seek our glory. Do we boast in ourselves or in the Lord? DE Bis zum letzten Gericht sind die beiden Städte miteinander verflochten. Augustinus fragt, worin wir unsere Ehre suchen. Rühmen wir uns selbst oder rühmen wir uns des Herrn?
+- Gewicht: wichtig
+
+### Teil 3, Gregor in Rom
+- Im Englischen steht: Deeply Augustinian on grace and a brilliant administrator, he made the papacy a major temporal power, sent Augustine of Canterbury to evangelise England, and wrote the Pastoral Rule, a guide for bishops on the care of souls that is among the wisest practical books in church history.
+- Problem: Gregor übernahm in einer Krisenzeit erhebliche Versorgungs-, Verwaltungs- und Verhandlungsaufgaben. Das Papsttum als politische Macht entstand nicht durch einen Mann. Die Mission galt zunächst den Angelsachsen in Kent. Auf der Insel lebten bereits Christen. Die pauschale Abwertung kirchlicher Organisation erklärt nicht, was später reformbedürftig war.
+- Beleg: [Gregor und die Langobarden](https://www.vatican.va/content/benedict-xvi/de/audiences/2008/documents/hf_ben-xvi_aud_20080528.html), [Kathedrale von Canterbury, Kent und frühere Christen](https://learning.canterbury-cathedral.org/a-walk-through-time/st-augustine/), [Gregor über die Gnade](https://www.cambridge.org/core/books/abs/thought-of-gregory-the-great/moral-theology/971D9A34BD1F173A19C54EEA1524A804), [Buch der Pastoralregel](https://bkv.unifr.ch/de/works/cpl-1712/versions/buch-der-pastoralregel-bkv).
+- Vorschlag: EN Gregory helped feed Rome and negotiated with the Lombards. He sent Augustine of Canterbury to the Anglo-Saxons in Kent. In his Pastoral Rule he asked how a bishop could care wisely for people with very different needs. DE Gregor half, Rom mit Lebensmitteln zu versorgen, und verhandelte mit den Langobarden. Augustinus von Canterbury sandte er zu den Angelsachsen in Kent. In seiner Pastoralregel fragte er, wie ein Bischof Menschen mit ganz unterschiedlichen Bedürfnissen weise begleiten könne.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Pelagius heute
+- Im Englischen steht: Every self-help spirituality, every prosperity gospel, every “your best life now” Christianity is Pelagianism in modern dress.
+- Problem: Die Analogie trifft geistliches Leistungsdenken, die dreifache Gleichsetzung aber nicht jede moderne Lehre. Das Wohlstandsevangelium kann gerade mit einem vermeintlichen Anspruch aus Glauben operieren. Paulus begegnet in Korinth zunächst Parteienstreit und Überheblichkeit. Augustinus wendet die Frage dann ausdrücklich auf den Glauben selbst an.
+- Beleg: 1. Korinther 3,21–4,7. [De praedestinatione sanctorum I](https://www.newadvent.org/fathers/15121.htm), [Lausanner Erklärung](https://lausanne.org/content/a-statement-on-the-prosperity-gospel).
+- Vorschlag: EN Paul challenges Christians who boast about what they have received. Augustine heard a question for himself in those words. If my faith too is a gift, what room is left for pride? DE Paulus widerspricht Christen, die sich mit dem rühmen, was sie empfangen haben. Augustinus hörte darin eine Frage an sich selbst. Wenn auch mein Glaube ein Geschenk ist, worauf könnte ich dann stolz sein?
+- Gewicht: wichtig
+
+### Quellenprüfung
+
+- Lebensdaten 13. November 354 bis 28. August 430, Bekehrung in Mailand 386 mit 31 und Taufe 387 mit 32 stimmen zusammen. [Chronologie, Zentrum für Augustinus-Forschung](https://www.augustinus.de/images/pdf/HellebrandJ_Die-Retractationes-des-Augustinus.pdf#page=102), [Mailand und Ostia](https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080109.html). Monikas Tod in Ostia 387 ist [belegt](https://www.vaticannews.va/en/church/news/2026-08/the-adventure-of-the-translation-of-the-relics-of-st-monica.html). Die [Stanford-Fassung von 2024](https://plato.stanford.edu/archives/spr2024/entries/augustine/) nennt abweichend 388. Für 387 spricht auch Augustinus’ Angabe seines 33. Lebensjahres in Bekenntnisse IX,11,28. ‹In Frieden› deutet ihre Worte in IX,10–11 und beschreibt keinen schmerzlosen Tod.
+- Zu Manichäismus, neuplatonischer Lektüre und philosophischer Prägung [Stanford](https://plato.stanford.edu/archives/spr2026/entries/augustine/) sowie Bekenntnisse III und VII. Zur Birnengeschichte [II,4–10](https://www.newadvent.org/fathers/110102.htm). Die Rangbehauptungen über Geist und Wirksamkeit sind Wertungen, nicht messbar.
+- Eigene Übersetzungen aus den Bekenntnissen. [I,1,1](https://www.augustinus.it/latino/confessioni/conf_01_libro.htm) ‹fecisti nos ad te et inquietum est cor nostrum, donec requiescat in te›. [X,29,40](https://www.augustinus.it/latino/confessioni/conf_10_libro.htm) ‹da quod iubes et iube quod vis›, im Zusammenhang der Enthaltsamkeit. [III,12,21](https://www.unifr.ch/dogmatik/de/assets/public/files/Dokumentation/Online-Bibliothek/Klassiker/Augustinus_Bekenntnisse.pdf#page=111) ‹fieri non potest, ut filius istarum lacrimarum pereat›. Der Bischof bleibt ungenannt. Den Wortlaut kennen wir nur aus der Rückschau.
+- [Plünderung Roms 410 und Anlass des Gottesstaats](https://www.vatican.va/content/benedict-xvi/de/audiences/2008/documents/hf_ben-xvi_aud_20080220.html). Augustinus antwortete auf die Behauptung, die Abkehr vom alten Kult habe Rom schutzlos gemacht. Die beiden Städte sind nicht einfach Staat und sichtbare Kirche. [Gregor I., Amtszeit 590–604](https://www.vatican.va/content/vatican/de/holy-father/gregorio-i--magno.html) und die beiden verschiedenen Personen namens Augustinus sind sachlich auseinandergehalten.
+- Bibelzitat 1. Korinther 4,7 nach der Projektdatei. Das englische Schlagwort über das beste Leben ist in der Vorlage keinem Sprecher zugeschrieben und steht hier als Werbeformel, nicht als gesichertes Personenzitat.
+
+### Was hier fehlt
+
+#### Der Augenblick im Garten
+
+**EN** Augustine opened Paul’s letter and read Romans 13:13–14. The passage did more than name the habits he wanted to escape. It directed him to Jesus Christ, the Lord he was to put on. Grace gave him someone to follow.
+
+**DE** Augustinus schlug den Römerbrief auf und las Römer 13,13–14. Paulus nannte dort die Gewohnheiten, von denen Augustinus loskommen wollte. Er wies ihn zugleich auf Jesus Christus hin, den Herrn, den er anziehen sollte. Die Gnade schenkte ihm jemanden, dem er folgen konnte.
+
+#### Wessen Geschichte lesen wir?
+
+**EN** In Switzerland, Germany and Austria it is easy to tell the history of Western Christianity as a European story. Augustine came from what is now Algeria. After his baptism in Milan he returned to North Africa, where he spent decades preaching to a local congregation.
+
+**DE** In der Schweiz, in Deutschland und in Österreich liegt es nahe, die Geschichte der westlichen Kirche als europäische Geschichte zu erzählen. Augustinus stammte aus dem heutigen Algerien. Nach seiner Taufe in Mailand kehrte er nach Nordafrika zurück. Dort predigte er jahrzehntelang vor einer Ortsgemeinde.
