@@ -10,6 +10,9 @@ byte-identical files, so nothing new is committed.
   search/r-PAGE.json   the plain text of each entry on a Reference page, for result snippets
   search/p-XX.json     word pairs, for "exact phrase" searches (see pair_keys)
 
+The German commentary (data/de) has an index of its own in search/de/, made the same
+way but with German rules (see build_german); what is not in German is not in it.
+
 A "place" is one block of commentary as the reader shows it: a verse entry's
 commentary (or its study note), a section's overview / Theology / Then & Now,
 or a chapter's Overview / Theology / Then & Now / For Reflection / article.  On the
@@ -77,8 +80,8 @@ def fold(s):
     return ''.join(ch for ch in s if not unicodedata.combining(ch)).lower()
 
 
-def words(text):
-    return {w for w in re.findall(r'[a-z]+', fold(text)) if len(w) > 1 and w not in STOP}
+def words(text, stop=STOP):
+    return {w for w in re.findall(r'[a-z]+', fold(text)) if len(w) > 1 and w not in stop}
 
 
 # Phrases.  Each pair of neighbouring words, with the small words between them
@@ -94,10 +97,10 @@ PAIR_SHARD_BITS = 10          # 2^(18-10) = 256 files, search/p-00.json … p-ff
 MAX_GAP = 3                   # more small words than this in a row break the chain
 
 
-def pair_keys(text):
+def pair_keys(text, stop=STOP):
     keys, prev, gap = set(), None, []
     for t in re.findall(r'[a-z]+', fold(text)):
-        if len(t) > 1 and t not in STOP:
+        if len(t) > 1 and t not in stop:
             if prev:
                 keys.add(' '.join([prev] + gap + [t]))
             prev, gap = t, []
@@ -230,9 +233,93 @@ def main():
     known = sorted((w for w, ids in index.items() if len(w) > 3 and len(ids) > 2), key=lambda w: (-len(index[w]), w))
     write(os.path.join(OUT, 'spell.json'), ' '.join(known)); keep.add('spell.json')
     for old in os.listdir(OUT):
-        if old not in keep:
+        if old not in keep and old != 'de':
             os.remove(os.path.join(OUT, old))
+    build_german()
     print('search index: %d places, %d words, %d shards' % (len(places), len(index), len(shards)))
+
+
+def german_stop():
+    """The German small words: one list, kept in index.html (SX_STOP_DE)."""
+    src = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
+    return set(re.search(r"var SX_STOP_DE = '([a-z ]+)';", src).group(1).split())
+
+
+# First parts that do not make a compound noun (Untergang, Widerspruch, Nichtglaube)
+NO_HEAD = set('''unter uber wider wieder gegen nicht durch hinter zwischen hinaus hinein heraus herein zuruck zusammen
+voraus vorbei entgegen selbst'''.split())
+
+
+def compounds(index, caps):
+    """German compounds, by their last part: Sündenvergebung also stands under "vergebung~",
+    so that Vergebung finds it.  Only nouns, and only where both parts are words of the commentary."""
+    noun = {w for w in index if caps.get(w, (0, 1))[0] * 2 > caps.get(w, (0, 1))[1]}
+    heads = {w for w in noun if len(w) > 4 and len(index[w]) > 2}
+    extra = {}
+    for w in noun:
+        for i in range(4, len(w) - 4):
+            a, b = w[:i], w[i:]
+            if b not in heads or a in NO_HEAD: continue
+            if any(x in index for x in (a, a[:-1] if a[-1] in 'sne' else a, a[:-2] if a[-2:] in ('en', 'es', 'er') else a, a + 'e', a + 'en') if len(x) > 2):
+                extra.setdefault(b + '~', set()).update(index[w])
+                break
+    return {k: sorted(v) for k, v in extra.items()}
+
+
+def build_german():
+    """search/de/: the German chapters and studies. Places, words and pairs as in the English index."""
+    out = os.path.join(OUT, 'de'); os.makedirs(out, exist_ok=True)
+    stop, books, places, index, pairs, caps, forms = german_stop(), book_ids(), [], {}, {}, {}, {}
+
+    def add(b, k, i, f, label, text):
+        text = unicodedata.normalize('NFC', plain(text))
+        ws = words(text, stop)
+        if not ws: return
+        p = len(places); places.append([b, k, i, FIELDS.index(f), label])
+        for w in ws: index.setdefault(w, []).append(p)
+        for h in {fnv(key) % PAIR_BUCKETS for key in pair_keys(text, stop)}: pairs.setdefault(h, []).append(p)
+        for o in re.findall(r'[^\W\d_]+', text):
+            w = folded(o)
+            if len(w) > 3:
+                c = caps.setdefault(w, [0, 0]); c[0] += o[0].isupper(); c[1] += 1
+                fs = forms.setdefault(w, {}); fs[o] = fs.get(o, 0) + 1
+
+    for b, bid in enumerate(books):
+        path = os.path.join(ROOT, 'data', 'de', bid + '.json')
+        if not os.path.exists(path): continue
+        data = json.load(open(path, encoding='utf-8'))
+        for k in sorted(data, key=int):
+            ch = data[k]
+            add(b, k, -1, 'o', '', (ch.get('bigPicture') or '') + ' ' + (ch.get('overview') or ch.get('intro') or ''))
+            for i, v in enumerate(ch.get('verseByVerse') or []):
+                ref = re.sub(r'(\d),(?=\d)', r'\1:', plain(v.get('ref')))    # 9,11 -> 9:11, as in the English index
+                lab = verses(ref) or re.sub(r'\s+', ' ', plain(v.get('ref')))[:60].strip()
+                for key, f in (SECTION_FIELDS if v.get('sectionBreak') else VERSE_FIELDS):
+                    if isinstance(v.get(key), str): add(b, k, i, f, lab, v[key])
+            for f, key in CHAPTER_FIELDS:
+                if isinstance(ch.get(key), str):
+                    add(b, k, -1, f, plain(ch.get('title')).strip() if f == 'es' and k != '0' else '', ch[key])
+
+    for w, ids in compounds(index, caps).items(): index[w] = ids
+    keep = {'places.json', 'spell.json'}
+    pshards, shards = {}, {}
+    for h in sorted(pairs):
+        pshards.setdefault('%02x' % (h >> PAIR_SHARD_BITS), {})[base36(h & ((1 << PAIR_SHARD_BITS) - 1))] = deltas(pairs[h])
+    for w in sorted(index): shards.setdefault(w[:2], {})[w] = deltas(index[w])
+    for pre, group in (('p-', pshards), ('w-', shards)):
+        for key, d in group.items():
+            keep.add(pre + key + '.json'); write(os.path.join(out, pre + key + '.json'), d)
+    write(os.path.join(out, 'places.json'), {'v': 1, 'pairs': {'bits': PAIR_BITS, 'shardBits': PAIR_SHARD_BITS, 'gap': MAX_GAP, 'shards': sorted(pshards)},
+          'books': books, 'refs': [], 'fields': FIELDS, 'shards': sorted(shards), 'places': places})
+    # the commentary's own words as it writes them (Sünde), the commonest first, to put typing slips right
+    known = sorted((w for w, ids in index.items() if len(w) > 3 and len(ids) > 2 and w in forms), key=lambda w: (-len(index[w]), w))
+    write(os.path.join(out, 'spell.json'), ' '.join(min(forms[w], key=lambda o: (-forms[w][o], o)) for w in known))
+    for old in os.listdir(out):
+        if old not in keep: os.remove(os.path.join(out, old))
+    print('German search index: %d places, %d words, %d shards' % (len(places), len(index), len(shards)))
+
+
+folded = functools.lru_cache(maxsize=None)(fold)
 
 
 def deltas(ids):

@@ -135,3 +135,5 @@ Garry’s wish, for the whole commentary, New Testament first, English and Germa
 ## Abuse warnings cut back (30 Dec 2026)
 - Done in the whole Bible, English and German New Testament: about 470 removed in the Old Testament and about 450 in the New. One clear warning stays in a chapter where the text calls for it (rule 57 in `notes/content-check.md`).
 - Advice about thoughts of suicide was left as it was. The studies and the dictionary have not been checked.
+
+**Search in German (1 Jan 2027).** `scripts/build_search_index.py` also builds `search/de/` from `data/de`, so every newly published German study or chapter is found at once. The German word lists (small words, synonyms, German–English) are in index.html (`SX_STOP_DE`, `SX_SYN_DE`, `SX_DE_EN`). Search by meaning stays English: two small multilingual models were tried on 20 questions and answered too many of them badly; worth trying again with a better model.

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<script src="display.js?v=5924"></script>
+<script src="display.js?v=5925"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#1d2937">
 <link rel="manifest" href="manifest.json">
@@ -418,6 +418,7 @@ body.sx-open{overflow:hidden}
 .sx-in{max-width:720px;margin:0 auto}
 .sx-goto{display:flex;justify-content:space-between;align-items:center;gap:1rem;width:calc(100% - 2rem);min-height:3.4rem;margin:.9rem 1rem .4rem;padding:.8rem 1.1rem;background:var(--ink-2);color:inherit;border:1px solid var(--gold);border-radius:12px;font:inherit;font-size:1.15rem;text-align:left;cursor:pointer;touch-action:manipulation}
 .sx-words{display:block;margin:.3rem auto;min-height:2.75rem;padding:.4rem 1rem;background:none;border:none;color:var(--muted);font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;touch-action:manipulation}
+.sx-rest{color:var(--muted);text-align:center;padding:.9rem 1.2rem 1.1rem;font-size:.95rem;line-height:1.5}.sx-rest p{margin:0}
 .sx-hint{color:var(--muted);font-style:italic;text-align:center;line-height:1.6;padding:2.2rem 1.6rem}
 .sx-dict{margin:.6rem .9rem 1.1rem;border:1px solid var(--hair);border-radius:14px;padding:.9rem 1rem;background:rgba(200,169,90,.04)}
 .sx-dict .lbl{font-family:var(--display);letter-spacing:.24em;font-size:.7rem;color:var(--gold-soft);text-transform:uppercase}
@@ -847,8 +848,8 @@ body.reading header{display:none}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=5924"></script>
-<script src="semantic.js?v=5924"></script>
+<script src="scripture-links.js?v=5925"></script>
+<script src="semantic.js?v=5925"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -2196,7 +2197,7 @@ function dlRefresh() {
       dlStatus(L('saved', 'gespeichert'));
     } else {
       t.textContent = note + (n ? L(n + ' of ' + files.length + ' are saved so far. ', n + ' von ' + files.length + ' sind schon gespeichert. ') : '') + L('Save every book and study on this device (about 24 MB) so the whole app works without a connection, on a flight or wherever there is no signal.',
-        'Speichere alle B\u00fccher und Studien auf diesem Ger\u00e4t, auf Englisch und auf Deutsch (rund 35 MB). Dann kannst du \u00fcberall lesen, auch im Flugzeug oder ohne Empfang.');
+        'Speichere alle B\u00fccher und Studien auf diesem Ger\u00e4t, auf Englisch und auf Deutsch (rund 45 MB). Dann kannst du \u00fcberall lesen, auch im Flugzeug oder ohne Empfang.');
       btn.textContent = n ? L('Download the rest', 'Den Rest herunterladen') : L('Download everything', 'Alles herunterladen'); btn.disabled = false;
       dlStatus(n ? n + ' / ' + files.length + L(' saved', ' gespeichert') : L('not saved', 'nicht gespeichert'));
     }
@@ -2209,10 +2210,13 @@ function dlStart() {
   var files = dlFiles(), done = 0, failed = 0, next = 0;
   btn.disabled = true; bar.style.display = 'block';
   var rm0 = document.getElementById('dl-remove'); if (rm0) rm0.style.display = 'none';
-  sxMeta().catch(function(){ return null; }).then(function(m){
+  sxGet('search/places.json').catch(function(){ return null; }).then(function(m){
     if (m) files = files.concat(['search/places.json', 'search/related.json', 'search/spell.json'], m.shards.map(function(s){ return 'search/w-' + s + '.json'; }), (m.refs || []).map(function(r){ return 'search/r-' + r[0] + '.json'; }),
       m.pairs ? m.pairs.shards.map(function(s){ return 'search/p-' + s + '.json'; }) : []);
-    return caches.open(DL_CACHE);
+    return LANG === 'de' ? sxGet('search/de/places.json').then(function(g){
+      files = files.concat(['search/de/places.json', 'search/de/spell.json'], g.shards.map(function(s){ return 'search/de/w-' + s + '.json'; }), g.pairs.shards.map(function(s){ return 'search/de/p-' + s + '.json'; }));
+    }, function(){}) : null;
+  }).then(function(){ return caches.open(DL_CACHE);
   }).then(function(c){
     function step() {
       if (next >= files.length) return Promise.resolve();
@@ -2394,12 +2398,117 @@ var SX_SYN = {};
  ['guilt guilty shame ashamed', 'guilt shame asham'], ['temptation tempted tempt', 'tempt'], ['addiction addicted', 'addict'],
  ['rapture', 'rapture tribulation'], ['evolution', 'evolution darwin'], ['predestination election chosen', 'predestin elect chosen']
 ].forEach(function(e){ var to = e[1].split(' '); e[0].split(' ').forEach(function(w){ SX_SYN[w] = to; }); });
+/* ── German search. In German, Search reads an index of its own (search/de/), made from
+   data/de by scripts/build_search_index.py, with the rules German needs: umlauts may be
+   left out ("Sunde", "Suende"), a word also finds its other endings (Sorge, Sorgen, sorgt)
+   and the compounds that end in it (Vergebung: Sündenvergebung). What exists only in English
+   is searched with the English index, on request (sx.rest). build_search_index.py reads SX_STOP_DE. ── */
+var SX_STOP_DE = 'ab aber als am an auch auf aus bei beim bis da damit dann das dass dein deine deinem deinen deiner deines dem den denen denn der deren des dessen dich die dies diese diesem diesen dieser dieses dir doch du durch ein eine einem einen einer eines er es euch euer eure eurem euren eurer fur hat hatte hatten ich ihm ihn ihnen ihr ihre ihrem ihren ihrer ihres im in ins ist ja je mein meine meinem meinen meiner meines mich mir mit nach nicht noch nun nur ob oder ref sein seine seinem seinen seiner seines sich sie sind so uber um und uns unser unsere unserem unseren unserer unseres unter vom von vor war waren was weil wenn wer wie wir wird wurde wurden zu zum zur';
+SX_STOP_DE = sxSet(SX_STOP_DE);
+function sxSet(s) { var o = {}; s.split(' ').forEach(function(w){ o[w] = 1; }); return o; }
+var SX_FILLER_DE = sxSet('warum wieso weshalb wo wann woher wohin womit wozu worum welche welchem welchen welcher welches kann kannst konnen konnte konnten konnt soll solls sollen sollte sollten sollst muss muss musst mussen mochte mochten will willst wollen darf darfst durfen '
+ + 'bin bist seid habe hast haben habt werde werden wirst gibt geben gebe man jemand etwas alles wirklich eigentlich genau mal bitte danke umgehen umgang gehe gehen geht mache machen macht tun tue tut finde finden findet suche suchen weiss wissen '
+ + 'bibel bibeln biblisch biblische biblischen schrift vers verse bibelvers bibelverse bibelstelle bibelstellen stelle stellen kapitel sagt sagen sage lehrt lehre lehren steht stehen schreibt bedeutet bedeutung bedeuten heisst heissen meint gemeint erklare erklaren erklart '
+ + 'christ christen christlich christliche christlichen thema themen frage fragen denken denkt fuhle fuhlen standig immer wieder viel viele sehr ganz mehr hilf hilfe helfen hilft uberhaupt denn gerade heute lassen lasst lass passiert passieren geschieht geschehen dich');
+// Everyday words and the words the German commentary uses. "Heil=" stands for its own forms only, not for longer words; "sorge!" for exactly that form.
+var SX_SYN_DE = {};
+[['sorge sorgen besorgt', 'sorge! sorgen! besorgt! angst! angste! angsten! angstlich'], ['angst angste angstlich furcht furchten', 'angst furcht furchte='], ['traurig traurigkeit trauer trauern', 'trauer traurig'],
+ ['depression depressionen depressiv niedergeschlagen', 'depress schwermut niedergeschlagen verzweif'], ['einsam einsamkeit allein', 'einsam'], ['wut wutend zorn zornig arger argern', 'zorn wut= wutend'],
+ ['tod sterben gestorben tot tote', 'tod= tode= todes sterbe starb gestorben'], ['himmel jenseits ewigkeit', 'himmel jenseits ewigkeit paradies'],
+ ['gerettet rettung heil erlosung erlost', 'rettung gerettet erlos heil= heilsgewissheit'], ['vergeben vergebung verzeihen verzeihung', 'vergeb verzeih'],
+ ['beten gebet gebete bete betet gebeten', 'beten! bete! betet! betete! beteten! gebet! gebete! gebets! gebetet!'], ['glauben glaube glaubt', 'glaube= glaubig glaubens'],
+ ['homosexuell homosexualitat schwul lesbisch', 'homosex gleichgeschlecht'], ['alkohol trinken betrunken trunkenheit', 'alkohol betrunken trunken wein='],
+ ['geld reich reichtum finanzen besitz', 'geld= reichtum besitz='], ['arbeit beruf job', 'arbeit= beruf= job='], ['suizid selbstmord selbsttotung lebensmude', 'suizid selbstmord selbsttotung'],
+ ['missbrauch missbraucht', 'missbrauch'], ['porno pornografie pornographie', 'porno begierde'], ['kind kinder kindern erziehung erziehen eltern', 'kind= kinder= kindern erzieh eltern'],
+ ['zweifel zweifeln zweifle', 'zweif'], ['taufe taufen getauft', 'tauf getauft'], ['abendmahl kommunion eucharistie', 'abendmahl eucharist'], ['krank krankheit krankheiten heilung', 'krank heilung geheilt'],
+ ['alt alter altwerden', 'alter= altwerden greis'], ['scheidung geschieden scheiden', 'scheidung geschieden ehescheid'], ['ehe heiraten verheiratet hochzeit', 'ehe= ehen= ehefrau ehemann ehepaar heirat verheirat'],
+ ['mude mudigkeit erschopft erschopfung burnout', 'mude erschopf burnout'], ['schuld schuldgefuhle schuldig scham schamen', 'schuld scham= schame='], ['versuchung versuchungen versucht', 'versuchung'],
+ ['sucht suchtig abhangigkeit', 'suchtig abhangigkeit sucht='], ['entruckung', 'entruck'], ['evolution', 'evolution darwin'], ['erwahlung vorherbestimmung pradestination erwahlt', 'erwahl vorherbestimm pradestin'],
+ ['heiligung heilig', 'heilig'], ['gemeinde kirche', 'gemeinde kirche'], ['leid leiden leidet', 'leid= leiden leidet'], ['auferstehung auferstanden', 'aufersteh auferstand auferweck'],
+ ['wiederkunft wiederkommen', 'wiederkunft wiederkomm'], ['pastor pfarrer prediger', 'pastor pfarrer prediger'], ['altester alteste altesten', 'alteste='], ['sunde sunden sundigen', 'sunde= sunden sundig'],
+ ['heilsgewissheit gewissheit', 'gewissheit'], ['bekehrung bekehren busse umkehr', 'bekehr busse umkehr'], ['freude freuen froh', 'freude= freuden= freut= freuet froh'], ['friede frieden', 'friede= friedens'],
+ ['liebe lieben geliebt', 'liebe= geliebt'], ['hoffnung hoffen', 'hoffnung hoffe='], ['holle verdammnis', 'holle verdamm'], ['teufel satan', 'teufel satan'], ['damonen damon besessen', 'damon besessen']
+].forEach(function(e){ var to = e[1].split(' '); e[0].split(' ').forEach(function(w){ SX_SYN_DE[w] = to; }); });
+// German words with their English, to carry a search over to what exists only in English
+var SX_DE_EN = {};
+('gnade grace|glaube faith|glauben faith|liebe love|hoffnung hope|sunde sin|sunden sin|vergebung forgiveness|vergeben forgive|gebet prayer|beten prayer|sorge worry|sorgen worry|angst fear|furcht fear|trauer grief|zorn anger|wut anger|'
+ + 'tod death|himmel heaven|holle hell|taufe baptism|abendmahl supper|gemeinde church|kirche church|busse repentance|umkehr repentance|rechtfertigung justification|heiligung sanctification|heiligkeit holiness|heilig holy|erwahlung election|'
+ + 'vorherbestimmung predestination|auferstehung resurrection|kreuz cross|suhne atonement|suhnung atonement|bund covenant|gesetz law|opfer sacrifice|priester priest|tempel temple|stiftshutte tabernacle|schopfung creation|sundenfall fall|'
+ + 'dreieinigkeit trinity|geist spirit|engel angel|teufel devil|satan satan|damonen demons|wunder miracle|gleichnis parable|gleichnisse parable|prophet prophet|propheten prophets|konig king|weisheit wisdom|freude joy|friede peace|frieden peace|'
+ + 'geduld patience|demut humility|stolz pride|neid envy|gier greed|geld money|arbeit work|beruf vocation|ehe marriage|scheidung divorce|kinder children|eltern parents|leid suffering|leiden suffering|krankheit sickness|heilung healing|'
+ + 'zweifel doubt|versuchung temptation|schuld guilt|scham shame|einsamkeit loneliness|depression depression|sabbat sabbath|zehnten tithe|segen blessing|fluch curse|gericht judgment|gerechtigkeit righteousness|barmherzigkeit mercy|'
+ + 'treue faithfulness|wahrheit truth|wort word|schrift scripture|reich kingdom|erlosung redemption|rettung salvation|heil salvation|erloser redeemer|mittler mediator|menschensohn “son of man”|knecht servant|hirte shepherd|'
+ + 'altester elder|alteste elders|diakon deacon|diakone deacons|nachfolge discipleship|junger disciple|evangelium gospel|mission mission|verfolgung persecution|martyrer martyr|gotzen idols|gotzendienst idolatry|feste feasts|passa passover|'
+ + 'beschneidung circumcision|auszug exodus|wuste wilderness|flut flood|sintflut flood|mose moses|jesaja isaiah|jeremia jeremiah|hesekiel ezekiel|hiob job|noah noah|salomo solomon|elia elijah|elisa elisha|josua joshua|richter judges|'
+ + 'psalm psalm|mut courage|ruhe rest|zeit time|krieg war|armut poverty|arme poor|witwe widow|fasten fasting|anbetung worship|gottesdienst worship|lob praise|dank thanksgiving|dankbarkeit thanksgiving|vorsehung providence|souveranitat sovereignty|'
+ + 'herrlichkeit glory|ewigkeit eternity|seele soul|herz heart|leib body|fleisch flesh|gewissen conscience|bekehrung conversion|wiedergeburt regeneration|adoption adoption|heilsgewissheit assurance|wiederkunft return|missbrauch abuse|sexualitat sexuality|'
+ + 'homosexualitat homosexuality|alkohol alcohol|freundschaft friendship|vater father|mutter mother|mann man|frau woman|feinde enemies|rache vengeance|luge lying|lugen lying').split('|').forEach(function(x){ var i = x.indexOf(' '); SX_DE_EN[x.slice(0, i)] = x.slice(i + 1); });
+function sxDeEn(q) {   // the query in English, or '' if a word of it is not known
+  var ws = (sxFold(q).match(/[a-z]+/g) || []).filter(function(w){ return !SX_STOP_DE[w] && !SX_FILLER_DE[w]; });
+  var en = ws.map(function(w){ return SX_DE_EN[w] || ''; });
+  return en.length && en.every(Boolean) ? en.filter(function(w, i){ return en.indexOf(w) === i; }).join(' ') : '';
+}
+// The endings a German word may take on its stem; sxStem() takes the longest off the word typed.
+var SX_END = '(?:e|en|er|em|es|ern|ens|n|s|t|st|et|est|te|ten|ete|eten)?';
+function sxStem(w) {
+  var m = /^(.{3,}?)(?:eten|ete|ens|en|e)$/.exec(w) || /^(.{4,}[^aeiou])(?:s)$/.exec(w);
+  if (!m && !/(?:cht|ft|st|heit|keit|rt|nt|lt)$/.test(w)) m = /^(.{4,}?)(?:et|t)$/.exec(w);
+  return m ? m[1] : w;
+}
+// Every form of a German word, as the source of a regular expression: what begins with it, or its stem with another ending.
+// For marking the words in the text (mark) also the compounds that end in it; these are in the
+// index under "vergebung~", and in the text only nouns count (sxFind), so Licht does not mark "verherrlicht".
+function sxForms(w, mark) {
+  if (/!$/.test(w)) return w.slice(0, -1);
+  if (/=$/.test(w)) return sxStem(w.slice(0, -1)) + SX_END;
+  var s = sxStem(w);
+  return w + '[a-z]*' + (s !== w ? '|' + s + SX_END : '') + (mark === true && w.length > 4 ? '|([a-z]{4,}' + w + SX_END + ')' : '');
+}
+// The word lists of the language searched in. sx.lang is 'de' for the German index, 'en' for the English.
+function sxStop(w) { return sx.lang === 'de' ? SX_STOP_DE[w] : SX_STOP[w]; }
+function sxFiller(w) { return sx.lang === 'de' ? SX_FILLER_DE[w] : SX_FILLER[w]; }
+function sxSyn(w) { var t = sx.lang === 'de' ? SX_SYN_DE : SX_SYN; return Object.prototype.hasOwnProperty.call(t, w) ? t[w] : null; }
+// A word with its family; a word that stands there with "=" or "!" is not looked for on its own as well
+function sxAlts(w) { var s = sxSyn(w) || []; return s.indexOf(w) < 0 && s.indexOf(w + '=') < 0 && s.indexOf(w + '!') < 0 ? s.concat([w]) : s; }
+function sxDir() { return sx.lang === 'de' ? 'search/de/' : 'search/'; }
+// Put Search into the language chosen in the app; true if it changed
+function sxLang() {
+  if (LANG !== 'de') sx.rest = false;
+  var l = LANG === 'de' && !sx.rest ? 'de' : 'en', key = LANG + l;
+  if (sx.langKey === key) return false;
+  var first = !sx.langKey;
+  sx.langKey = key; sx.lang = l; sx.seq++;
+  sx.meta = sx.metaP = sx.spellP = sx.semMap = sx.res = null; sx.shards = {}; sx.pshards = {};
+  sx.filter = 'all'; sx.open = {}; sx.more = {}; sx.all = false;
+  return !first;
+}
+// From the German search to what exists only in English, and back
+function sxRest(on) {
+  var q = document.getElementById('sx-q');
+  if (on) { var en = sxDeEn(q.value); sx.deQ = en ? q.value : null; if (en) q.value = en; }
+  else if (sx.deQ) { q.value = sx.deQ; sx.deQ = null; }
+  sx.rest = on; sxLang(); sxChips(); sxRun(); if (!sxWords(q.value).length) sxDraw();
+  document.getElementById('sx-body').scrollTop = 0;
+}
+function sxRestHtml() {
+  if (LANG !== 'de') return '';
+  var en = sx.rest ? '' : sxDeEn(document.getElementById('sx-q').value);
+  return sx.rest ? '' : '<div class="sx-rest"><p>Das Alte Testament, ein Teil der Studien und die Nachschlagewerke gibt es bisher nur auf Englisch.</p><button type="button" class="sx-words" onclick="sxRest(true)">'
+    + (en ? 'Dort nach ‹' + sxEsc(en.replace(/[“”]/g, '')) + '› suchen' : 'Dort auf Englisch suchen') + '</button></div>';
+}
+function sxRestTop() {
+  return LANG === 'de' && sx.rest ? '<div class="sx-rest"><p>Du suchst in dem, was es nur auf Englisch gibt. Gib deine Wörter auf Englisch ein.</p><button type="button" class="sx-words" onclick="sxRest(false)">Zurück zur deutschen Suche</button></div>' : '';
+}
+// The words of q that were searched for, as they were typed
+function sxShown(q, ws) {
+  return (q.normalize('NFC').match(/\p{L}+/gu) || []).filter(function(w){ return ws.indexOf(sxFold(w)) >= 0; }).join(' ');
+}
 // The key words of a query: a question loses its filler words (but never all of them).
 function sxKeyWords(q) {
   var ws = sxWords(q), f = sxFold(q).trim();
-  var question = /\?\s*$/.test(f) || /^(how|what|why|who|where|when|which|is|are|can|could|should|does|do|did|will|was|tell|explain)\b/.test(f) || ws.length >= 4;
+  var question = /\?\s*$/.test(f) || (sx.lang === 'de' ? /^(wie|was|warum|wieso|weshalb|wer|wo|wann|woher|wohin|womit|wozu|welche[mnrs]?|ist|sind|kann|konnen|darf|durfen|soll|sollen|sollte|muss|mussen|gibt|hat|wird|war|erklare?)\b/ : /^(how|what|why|who|where|when|which|is|are|can|could|should|does|do|did|will|was|tell|explain)\b/).test(f) || ws.length >= 4;
   if (!question || sx.mode !== 'all') return { ws: ws, smart: false };
-  var keep = ws.filter(function(w){ return !SX_FILLER[w]; });
+  var keep = ws.filter(function(w){ return !sxFiller(w); });
   return keep.length ? { ws: keep, smart: keep.length < ws.length } : { ws: ws, smart: false };
 }
 // Studies whose title or subtitle speaks of the key words, best first
@@ -2407,12 +2516,13 @@ function sxStudies(ws) {
   var scored = [];
   BOOKS.forEach(function(b){
     if (!b.group || b.group === 'about') return;
-    var title = sxFold(b.title).match(/[a-z]+/g) || [], sub = sxFold(b.subtitle || '').match(/[a-z]+/g) || [];
+    var de = sx.lang === 'de', title = sxFold(de ? bTitle(b) : b.title).match(/[a-z]+/g) || [], sub = sxFold((de ? bSub(b) : b.subtitle) || '').match(/[a-z]+/g) || [];
+    if (sx.rest && DE_BOOKS[b.id]) return;
     var n = 0;
     ws.forEach(function(w){
-      if (w.length < 3 || SX_FILLER[w]) return;
-      var alts = (SX_SYN[w] || []).concat([w]);
-      function has(hay) { return hay.some(function(h){ return alts.some(function(a){ return h.lastIndexOf(a, 0) === 0; }); }); }
+      if (w.length < 3 || sxFiller(w)) return;
+      var alts = sxAlts(w), rx = de ? new RegExp('^(?:' + alts.map(function(a){ return sxForms(a); }).join('|') + ')$') : null;
+      function has(hay) { return hay.some(function(h){ return rx ? rx.test(h) : alts.some(function(a){ return h.lastIndexOf(a, 0) === 0; }); }); }
       n += has(title) ? 2 : has(sub) ? 1 : 0;   // a word in the title counts more than one in the subtitle
     });
     if (n) scored.push([n, b]);
@@ -2425,8 +2535,8 @@ function sxStudiesHtml(ws) {
   if (sx.filter !== 'all' && sx.filter !== 'SL') return '';
   var bs = sxStudies(ws);
   if (!bs.length) return '';
-  return '<div class="sx-studies"><div class="lbl">' + (bs.length === 1 ? 'A study on this' : 'Studies on this') + '</div>' + bs.map(function(b){
-    return '<a class="sx-study" href="#" onclick="sxClose();openBook(\'' + b.id + '\');return false"><b>' + b.title + '</b><i>' + (b.subtitle || '') + '</i></a>';
+  return '<div class="sx-studies"><div class="lbl">' + (bs.length === 1 ? L('A study on this', 'Eine Studie dazu') : L('Studies on this', 'Studien dazu')) + '</div>' + bs.map(function(b){
+    return '<a class="sx-study" href="#" onclick="sxClose();openBook(\'' + b.id + '\');return false"><b>' + bTitle(b) + enTag(b) + '</b><i>' + (bSub(b) || '') + '</i></a>';
   }).join('') + '</div>';
 }
 
@@ -2450,21 +2560,21 @@ function sxMicEnd(run) {
   document.getElementById('sx-mic').classList.remove('on');
   if (rec) { rec.onresult = rec.onerror = rec.onend = null; try { rec.abort(); } catch (e) {} }
   if (run) { sxSay(''); clearTimeout(sx.timer); sxRun(); }
-  else if (/^(Listening|One moment)/.test(document.getElementById('sx-say').textContent)) sxSay('');
+  else if (/^(Listening|One moment|Ich h|Einen Moment)/.test(document.getElementById('sx-say').textContent)) sxSay('');
 }
 // Asked to stop (a tap, or the 10-second limit): the iPhone often hands over the words
 // only now, after listening ends, so ask it to finish and wait a moment for them.
-var SX_MIC_NONE = 'No words came through. On the iPhone the keyboard’s own microphone is more reliable: tap the search box, then the microphone on the keyboard.';
+function sxMicNone() { return L('No words came through. On the iPhone the keyboard’s own microphone is more reliable: tap the search box, then the microphone on the keyboard.', 'Es kamen keine Wörter an. Tippe in das Suchfeld und dann auf das Mikrofon deiner Tastatur.'); }
 function sxMicStop() {
   var rec = sx.rec, q = document.getElementById('sx-q');
   if (!rec || sx.micStopping) return;
   sx.micStopping = true; clearTimeout(sx.micT1); clearTimeout(sx.micT2);
-  sxSay('One moment…');
+  sxSay(L('One moment…', 'Einen Moment …'));
   try { rec.stop(); } catch (e) {}
   sx.micT1 = setTimeout(function(){
     if (sx.rec !== rec) return;
     var got = !!q.value.trim(); sxMicEnd(got);
-    if (!got) sxSay(SX_MIC_NONE);
+    if (!got) sxSay(sxMicNone());
   }, 2500);
 }
 function sxMic() {
@@ -2472,7 +2582,7 @@ function sxMic() {
   if (!SR || !sxMicOk()) return;
   if (sx.rec) { sxMicStop(); return; }
   var rec = new SR(), heard = false; sx.micStopping = false;
-  rec.lang = /^en/i.test(navigator.language || '') ? navigator.language : 'en-GB';
+  rec.lang = sx.lang === 'de' ? (/^de/i.test(navigator.language || '') ? navigator.language : 'de-DE') : /^en/i.test(navigator.language || '') ? navigator.language : 'en-GB';
   rec.interimResults = true; rec.maxAlternatives = 1; rec.continuous = false;
   rec.onresult = function(e){
     var t = '', fin = false;
@@ -2487,42 +2597,44 @@ function sxMic() {
     sxMicEnd(false);
     if (e.error === 'aborted') return;
     sxSay(e.error === 'not-allowed' || e.error === 'service-not-allowed'
-      ? 'Voice search needs permission to use the microphone. You can also tap the microphone on your keyboard.'
-      : e.error === 'no-speech' ? 'Nothing heard. Tap the microphone and try again.'
-      : 'Voice search did not work here. You can tap the microphone on your keyboard instead.');
+      ? L('Voice search needs permission to use the microphone. You can also tap the microphone on your keyboard.', 'Für die Sprachsuche muss das Mikrofon erlaubt sein. Du kannst auch das Mikrofon deiner Tastatur benutzen.')
+      : e.error === 'no-speech' ? L('Nothing heard. Tap the microphone and try again.', 'Ich habe nichts gehört. Tippe auf das Mikrofon und versuche es noch einmal.')
+      : L('Voice search did not work here. You can tap the microphone on your keyboard instead.', 'Die Sprachsuche funktioniert hier nicht. Du kannst stattdessen das Mikrofon deiner Tastatur benutzen.'));
   };
   rec.onend = function(){
     if (sx.rec !== rec) return;
     var got = heard && !!q.value.trim(); sxMicEnd(got);
-    if (!got) sxSay(SX_MIC_NONE);
+    if (!got) sxSay(sxMicNone());
   };
-  try { rec.start(); } catch (e) { sxSay('Voice search did not work here. You can tap the microphone on your keyboard instead.'); return; }
-  sx.rec = rec; btn.classList.add('on'); sxSay('Listening… tap here to stop'); q.blur();
+  try { rec.start(); } catch (e) { sxSay(L('Voice search did not work here. You can tap the microphone on your keyboard instead.', 'Die Sprachsuche funktioniert hier nicht. Du kannst stattdessen das Mikrofon deiner Tastatur benutzen.')); return; }
+  sx.rec = rec; btn.classList.add('on'); sxSay(L('Listening… tap here to stop', 'Ich höre zu … Tippe hier, um zu beenden')); q.blur();
   sx.micT1 = setTimeout(function(){ if (sx.rec === rec) sxMicStop(); }, 10000);
 }
 document.addEventListener('visibilitychange', function(){ if (document.hidden && sx.rec) sxMicEnd(false); });
 
 var SX_FIELD = { es: '', n: ' · Note', st: ' · Theology', se: ' · Then & Now', o: ' · Overview', t: ' · Theology', e: ' · Then & Now', r: ' · For Reflection' };
-var sx = { meta: null, metaP: null, shards: {}, pshards: {}, books: {}, res: null, filter: 'all', mode: 'all', bad: {}, ok: {}, open: {}, more: {}, all: false, seq: 0, timer: null, scroll: 0 };
+var SX_FIELD_DE = { es: '', n: ' · Anmerkung', st: ' · Theologie', se: ' · Damals und heute', o: ' · Überblick', t: ' · Theologie', e: ' · Damals und heute', r: ' · Zum Nachdenken' };
+var sx = { lang: 'en', langKey: '', rest: false, meta: null, metaP: null, shards: {}, pshards: {}, books: {}, res: null, filter: 'all', mode: 'all', bad: {}, ok: {}, open: {}, more: {}, all: false, seq: 0, timer: null, scroll: 0 };
 
-function sxFold(s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
-function sxWords(q) { return (sxFold(q).match(/[a-z]+/g) || []).filter(function(w){ return w.length > 1 && !SX_STOP[w]; }); }
+function sxFold(s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/ß/g, 'ss'); }
+function sxWords(q) { return (sxFold(q).match(/[a-z]+/g) || []).filter(function(w){ return w.length > 1 && !sxStop(w); }); }
 function sxGet(url) { return fetch(url).then(function(r){ if (!r.ok) throw new Error(url); return r.json(); }); }
 function sxMeta() {
-  if (!sx.metaP) sx.metaP = sxGet('search/places.json').then(function(m){ sx.meta = m; return m; }, function(e){ sx.metaP = null; throw e; });
+  var key = sx.langKey;
+  if (!sx.metaP) sx.metaP = sxGet(sxDir() + 'places.json').then(function(m){ if (sx.langKey === key) sx.meta = m; return m; }, function(e){ if (sx.langKey === key) sx.metaP = null; throw e; });
   return sx.metaP;
 }
 function sxShard(key) {
   if (sx.meta.shards.indexOf(key) < 0) return Promise.resolve({});
-  if (!sx.shards[key]) sx.shards[key] = sxGet('search/w-' + key + '.json').catch(function(e){ delete sx.shards[key]; throw e; });
+  if (!sx.shards[key]) sx.shards[key] = sxGet(sxDir() + 'w-' + key + '.json').catch(function(e){ delete sx.shards[key]; throw e; });
   return sx.shards[key];
 }
 function sxDeltas(s, set) { var p = 0; (s || '').split(',').forEach(function(d){ if (d) { p += parseInt(d, 36); set.add(p); } }); return set; }
 // Every place holding a word that begins with w ("adopt" finds adoption, adopted…), or exactly w
 function sxPlaces(w, shard, exact) {
   if (exact) return sxDeltas(shard[w], new Set());
-  var set = new Set();
-  for (var word in shard) if (word.lastIndexOf(w, 0) === 0) sxDeltas(shard[word], set);
+  var set = new Set(), rx = sx.lang === 'de' ? new RegExp('^(?:' + sxForms(w) + ')~?$') : null;   // "vergebung~": compounds that end in Vergebung
+  for (var word in shard) if (rx ? rx.test(word) : word.lastIndexOf(w, 0) === 0) sxDeltas(shard[word], set);
   return set;
 }
 
@@ -2533,32 +2645,32 @@ function sxPlaces(w, shard, exact) {
    words in search/p-XX.json; sxPairKeys() and sxFnv() must match pair_keys()
    and fnv() in scripts/build_search_index.py.  The pairs narrow the places down
    (a few more than the exact ones), and sxVerify() checks the text itself. */
-var SX_MODES = [['all', 'All words'], ['whole', 'Whole words'], ['phrase', 'Exact phrase']];
+var SX_MODES = [['all', 'All words', 'Alle Wörter'], ['whole', 'Whole words', 'Ganze Wörter'], ['phrase', 'Exact phrase', 'Genauer Wortlaut']];
 function sxModes() {
   document.getElementById('sx-mode').innerHTML = SX_MODES.map(function(m){
-    return '<button class="' + (sx.mode === m[0] ? 'on' : '') + '" onclick="sxSetMode(\'' + m[0] + '\')">' + m[1] + '</button>';
+    return '<button class="' + (sx.mode === m[0] ? 'on' : '') + '" onclick="sxSetMode(\'' + m[0] + '\')">' + L(m[1], m[2]) + '</button>';
   }).join('');
 }
 function sxSetMode(m) { sx.mode = m; sxModes(); if (sx.res || document.getElementById('sx-q').value) sxRun(); }
 // The query as terms: { w, exact } for a word, { toks, ws, keys } for a phrase.
 function sxQuery(q) {
   var phrases = [], terms = [];
-  var rest = q.replace(/["\u201c\u201d\u201e]([^"\u201c\u201d\u201e]*)["\u201c\u201d\u201e]?/g, function(_, p){ phrases.push(p); return ' '; });
+  var rest = q.replace(/["\u201c\u201d\u201e\u00ab\u00bb]([^"\u201c\u201d\u201e\u00ab\u00bb]*)["\u201c\u201d\u201e\u00ab\u00bb]?/g, function(_, p){ phrases.push(p); return ' '; });
   if (sx.mode === 'phrase') { phrases.push(rest); rest = ''; }
   phrases.forEach(function(p){
     var toks = sxFold(p).match(/[a-z]+/g) || [];
-    var ws = toks.filter(function(t){ return t.length > 1 && !SX_STOP[t]; });
+    var ws = toks.filter(function(t){ return t.length > 1 && !sxStop(t); });
     if (!ws.length) return;
     if (toks.length === 1) terms.push({ w: toks[0], exact: true });
     else terms.push({ toks: toks, ws: ws, keys: sxPairKeys(toks) });
   });
   var seen = {};
   sxKeyWords(rest).ws.forEach(function(w){
-    var syn = sx.mode === 'all' && SX_SYN[w] ? SX_SYN[w].concat([w]).filter(function(a, i, all){ return all.indexOf(a) === i; }) : null;
+    var sy = sxSyn(w), syn = sx.mode === 'all' && sy ? sxAlts(w).filter(function(a, i, all){ return all.indexOf(a) === i; }) : null;
     // "drink alcohol": two words for one thing are searched as one
-    if (SX_SYN[w]) { var key = SX_SYN[w].join(' '); if (seen[key]) { if (syn && seen[key].syn.indexOf(w) < 0) seen[key].syn.push(w); return; } }
+    if (sy) { var key = sy.join(' '); if (seen[key]) { if (syn && seen[key].syn.indexOf(w) < 0) seen[key].syn.push(w); return; } }
     var t = { w: w, exact: sx.mode === 'whole', syn: syn };
-    if (SX_SYN[w]) seen[SX_SYN[w].join(' ')] = t;
+    if (sy) seen[sy.join(' ')] = t;
     terms.push(t);
   });
   return terms;
@@ -2566,7 +2678,7 @@ function sxQuery(q) {
 function sxPairKeys(toks) {
   var keys = [], prev = null, gap = [], max = sx.meta.pairs ? sx.meta.pairs.gap : 3;
   toks.forEach(function(t){
-    if (t.length > 1 && !SX_STOP[t]) { if (prev) keys.push([prev].concat(gap, [t]).join(' ')); prev = t; gap = []; }
+    if (t.length > 1 && !sxStop(t)) { if (prev) keys.push([prev].concat(gap, [t]).join(' ')); prev = t; gap = []; }
     else { gap.push(t); if (gap.length > max) { prev = null; gap = []; } }
   });
   return keys;
@@ -2580,12 +2692,13 @@ function sxFnv(s) {
 function sxPairPlaces(key) {
   var pm = sx.meta.pairs, h = sxFnv(key) % (1 << pm.bits), sk = ('0' + (h >>> pm.shardBits).toString(16)).slice(-2);
   if (pm.shards.indexOf(sk) < 0) return Promise.resolve(new Set());
-  if (!sx.pshards[sk]) sx.pshards[sk] = sxGet('search/p-' + sk + '.json').catch(function(e){ delete sx.pshards[sk]; throw e; });
+  if (!sx.pshards[sk]) sx.pshards[sk] = sxGet(sxDir() + 'p-' + sk + '.json').catch(function(e){ delete sx.pshards[sk]; throw e; });
   // unreachable (offline, not downloaded): no narrowing, sxVerify() still checks the text
   return sx.pshards[sk].then(function(d){ return sxDeltas(d[(h & ((1 << pm.shardBits) - 1)).toString(36)], new Set()); }, function(){ return null; });
 }
 // What to mark: the phrases whole and the words (as typed, or each word alone when a phrase spans several lines of markup)
 function sxRx(terms) {
+  if (sx.lang === 'de') return '(^|[^a-z])(' + terms.map(function(t){ return t.toks ? t.toks.join('[^a-z]+') : t.exact ? t.w : (t.syn || [t.w]).map(function(a){ return sxForms(a, true); }).join('|'); }).join('|') + ')(?![a-z])';
   return '(^|[^a-z])(' + terms.map(function(t){ return t.toks ? t.toks.join('[^a-z]+') : t.syn ? '(?:' + t.syn.join('|') + ')[a-z]*' : t.w + (t.exact ? '' : '[a-z]*'); }).join('|') + ')(?![a-z])';
 }
 function sxWordRx(terms) {
@@ -2597,14 +2710,16 @@ function sxWordRx(terms) {
 function sxIsOpen() { return document.getElementById('sx').classList.contains('open'); }
 function sxOpen(restore) {
   var el = document.getElementById('sx'), q = document.getElementById('sx-q');
+  if (sxLang()) restore = false;   // the app's language has changed since the last search
+  q.placeholder = L('Search, or ask a question', 'Suchen oder fragen'); q.setAttribute('aria-label', L('Search the commentary', 'Den Kommentar durchsuchen'));
   pkClose(); tsClose(); moClose(); closeVerseJump();
   el.classList.add('open'); document.body.classList.add('sx-open');
   // Opened from Where We Stand, search that page first; elsewhere, drop that filter.
-  if (!restore) { var onPos = currentBook && currentBook.id === 'positions' && document.body.classList.contains('reading');
+  if (!restore && sx.lang === 'en' && !sx.rest) { var onPos = currentBook && currentBook.id === 'positions' && document.body.classList.contains('reading');
     if (onPos && sx.filter !== 'POS') sxFilterSet('POS'); else if (!onPos && sx.filter === 'POS') sxFilterSet('all'); }
   sxModes(); sxChips(); sxMicInit();
   if (restore) { document.getElementById('sx-body').scrollTop = sx.scroll; return; }
-  if (!sx.res) sxDraw();
+  if (!sx.res) { sxDraw(); if (q.value) sxRun(); }
   q.focus(); q.select();
   sxMeta().catch(function(){});
 }
@@ -2670,7 +2785,8 @@ function sxNear(w, list) {
 // The query with each unknown word put right ("anxeity" → "anxiety"), so that the search simply finds it
 function sxRight(q) {
   var ws = (sxFold(q).match(/[a-z]+/g) || []).filter(function(w, i, all){
-    return w.length > 3 && !SX_STOP[w] && !SX_SYN[w] && !SX_FILLER[w] && all.indexOf(w) === i; });
+    return w.length > 3 && !sxStop(w) && !sxSyn(w) && !sxFiller(w) && all.indexOf(w) === i; });
+  if (sx.lang === 'de') return sxRightDe(q, ws);
   return Promise.all(ws.map(function(w){ return sxShard(w.slice(0, 2)).then(function(sh){
     for (var k in sh) if (k.lastIndexOf(w, 0) === 0) return null;
     return w; }); })).then(function(un){
@@ -2680,6 +2796,24 @@ function sxRight(q) {
       var f = sxFold(q);
       un.forEach(function(w){ var n = sxNear(w, list); if (n) f = f.replace(new RegExp('\\b' + w + '\\b', 'g'), n); });
       return f === sxFold(q) ? q : f;
+    });
+  });
+}
+// In German: "Suende" is read as "Sünde", and the word put in its place is written as the commentary writes it
+function sxRightDe(q, ws) {
+  function known(w) { return sxShard(w.slice(0, 2)).then(function(sh){ var rx = new RegExp('^(?:' + sxForms(w) + ')~?$'); for (var k in sh) if (rx.test(k)) return true; return false; }); }
+  return Promise.all(ws.map(function(w){ return known(w).then(function(ok){
+    if (ok) return null;
+    var u = w.replace(/([aou])e/g, '$1');
+    return u === w ? { w: w } : known(u).then(function(y){ return { w: w, u: y ? u : '' }; }); }); })).then(function(un){
+    un = un.filter(Boolean); if (!un.length) return q;
+    if (!sx.spellP) sx.spellP = sxGet(sxDir() + 'spell.json').then(function(s){ var o = s.split(' '); return { f: o.map(sxFold), o: o }; }, function(){ sx.spellP = null; return { f: [], o: [] }; });
+    return sx.spellP.then(function(list){
+      un.forEach(function(x){
+        var n = x.u && list.f.indexOf(x.u) >= 0 ? x.u : x.u || sxNear(x.w, list.f), i = n ? list.f.indexOf(n) : -1, to = i >= 0 ? list.o[i] : n;
+        if (to) q = q.normalize('NFC').replace(/\p{L}+/gu, function(y){ return sxFold(y) === x.w ? to : y; });
+      });
+      return q;
     });
   });
 }
@@ -2704,8 +2838,8 @@ function sxPassage(q) {
   if (!id) return null;
   var b = BOOKS.find(function(x){ return x.id === id; }), c = +m[4], v = m[5] ? +m[5] : 0;
   if (b.chapters === 1 && !v && c > 1) { v = c; c = 1; }
-  var de = LANG === 'de' && deHas(id, c), name = de ? DE_BOOK_NAMES[id] : id === 'psalms' ? 'Psalm' : b.title;
-  if (c < 1 || c > b.chapters) return { bad: b.title + (b.chapters === 1 ? ' has only one chapter.' : ' has ' + b.chapters + ' chapters.') };
+  var de = LANG === 'de', name = id === 'psalms' ? 'Psalm' : de && DE_BOOK_NAMES[id] || b.title;
+  if (c < 1 || c > b.chapters) return { bad: de ? (id === 'psalms' ? 'Es gibt ' + b.chapters + ' Psalmen.' : name + (b.chapters === 1 ? ' hat nur ein Kapitel.' : ' hat ' + b.chapters + ' Kapitel.')) : b.title + (b.chapters === 1 ? ' has only one chapter.' : ' has ' + b.chapters + ' chapters.') };
   return { id: id, c: c, v: v, label: name + ' ' + c + (v ? (de ? ',' : ':') + v : '') };
 }
 function sxPassageGo() {
@@ -2717,11 +2851,12 @@ function sxPassageGo() {
 }
 function sxPassageHtml(g) {
   return '<div class="sx-in">' + (g.bad ? '<div class="sx-hint">' + g.bad + '</div>'
-    : '<button type="button" class="sx-goto" onclick="sxPassageGo()"><span>Go to <b>' + sxEsc(g.label) + '</b></span><span aria-hidden="true">&#8250;</span></button>')
-    + '<button type="button" class="sx-words" onclick="sx.asWords=document.getElementById(\'sx-q\').value;sxRun()">Search for the words instead</button></div>';
+    : '<button type="button" class="sx-goto" onclick="sxPassageGo()"><span>' + L('Go to', 'Gehe zu') + ' <b>' + sxEsc(g.label) + '</b></span><span aria-hidden="true">&#8250;</span></button>')
+    + '<button type="button" class="sx-words" onclick="sx.asWords=document.getElementById(\'sx-q\').value;sxRun()">' + L('Search for the words instead', 'Stattdessen nach den Wörtern suchen') + '</button></div>';
 }
 // keep: the open groups and scroll to put back, when coming back from a Reference page
 function sxRun(keep) {
+  sxLang();
   var q = document.getElementById('sx-q').value, seq = ++sx.seq, terms;
   if (sx.asWords !== q) sx.asWords = null;
   sx.psg = sx.asWords ? null : sxPassage(q);
@@ -2756,19 +2891,19 @@ function sxRun(keep) {
       if (hits.length) partial = best;
     }
     hits.sort(function(a, b){ return a - b; });
-    var kw = sxKeyWords(q.replace(/["\u201c\u201d\u201e][^"\u201c\u201d\u201e]*["\u201c\u201d\u201e]?/g, ' '));
-    sx.res = { q: q, key: kw.smart ? kw.ws.join(' ') : q, right: q !== typed, ws: terms.filter(function(t){ return !t.toks; }).map(function(t){ return t.w; }), smart: kw.smart,
+    var kw = sxKeyWords(q.replace(/["\u201c\u201d\u201e\u00ab\u00bb][^"\u201c\u201d\u201e\u00ab\u00bb]*["\u201c\u201d\u201e\u00ab\u00bb]?/g, ' '));
+    sx.res = { q: q, key: !kw.smart ? q : sx.lang === 'de' ? sxShown(q, kw.ws) : kw.ws.join(' '), right: q !== typed, ws: terms.filter(function(t){ return !t.toks; }).map(function(t){ return t.w; }), smart: kw.smart,
                hits: hits, partial: partial, of: sets.length, rx: sxRx(terms), wrx: sxWordRx(terms),
                check: phrases.map(function(t){ return sxRx([t]); }) };
     sx.bad = {}; sx.ok = {};
     sx.open = keep ? keep.open : {}; sx.more = keep ? keep.more : {}; sx.all = keep ? keep.all : false;
     for (var b in sx.open) if (sx.open[b]) sxLoad(+b);
-    if (sxWords(q).length >= 2 && window.Sem) semRun(q, seq);
+    if (sx.lang === 'en' && sxWords(q).length >= 2 && window.Sem) semRun(q, seq);
     sxDraw(); document.getElementById('sx-body').scrollTop = keep ? keep.scroll : 0;
   }).catch(function(){
     if (seq !== sx.seq) return;
     sx.res = null;
-    document.getElementById('sx-body').innerHTML = '<div class="sx-in"><div class="sx-hint">Search could not load. Check the connection, or download everything for offline use under Settings.</div></div>';
+    document.getElementById('sx-body').innerHTML = '<div class="sx-in"><div class="sx-hint">' + L('Search could not load. Check the connection, or download everything for offline use under Settings.', 'Die Suche konnte nicht geladen werden. Prüfe die Verbindung, oder lade unter den Einstellungen alles für das Lesen ohne Internet herunter.') + '</div></div>';
   });
 }
 // Filters: All, a Testament, Studies, Reference (with a second row for each of
@@ -2797,7 +2932,7 @@ function semRun(q, seq) {
     var map = semMap(), out = [];
     r.forEach(function(x){
       var k = x.key, p = map[k[0] + '|' + k[1] + '|' + k[2] + '|' + k[3]];
-      if (p !== undefined && x.score >= 0.3 && out.length < 6) out.push({ p: p, t: k[5], s: x.score, b: k[0] });
+      if (p !== undefined && !(sx.rest && deHas(k[0], k[1])) && x.score >= 0.3 && out.length < 6) out.push({ p: p, t: k[5], s: x.score, b: k[0] });
     });
     sx.res.sem = out; semPaint();
   }).catch(function(){ clearTimeout(t0); if (sx.seq === seq && sx.res) { sx.res.sem = null; semPaint(); } });
@@ -2809,20 +2944,20 @@ function semPaint() {
 function semKind(b) {
   if (/^r:/.test(b)) { var r = sx.meta.refs.find(function(x){ return 'r:' + x[0] === b; }); return r ? r[1] : ''; }
   var bk = BOOKS.find(function(x){ return x.id === b; });
-  return !bk ? '' : bk.id === 'positions' ? 'Where we stand' : PK_ABBR[bk.id] ? 'Bible chapter' : 'Study';
+  return !bk ? '' : bk.id === 'positions' ? L('Where we stand', 'Unsere Standpunkte') : PK_ABBR[bk.id] ? L('Bible chapter', 'Bibelkapitel') : L('Study', 'Studie');
 }
 function semHtml() {
   var s = sx.res && sx.res.sem;
   if (!s || (s !== 'wait' && !s.length)) return '<div id="sx-sem"></div>';
-  if (s === 'wait') return '<div id="sx-sem" class="sx-hint" style="margin:0 0 .8rem">Understanding your question…</div>';
-  return '<div id="sx-sem" class="sx-studies"><div class="lbl">Closest in meaning</div>' + s.map(function(x){
+  if (s === 'wait') return '<div id="sx-sem" class="sx-hint" style="margin:0 0 .8rem">' + L('Understanding your question…', 'Ich versuche, deine Frage zu verstehen …') + '</div>';
+  return '<div id="sx-sem" class="sx-studies"><div class="lbl">' + L('Closest in meaning', 'Passt dem Sinn nach') + '</div>' + s.map(function(x){
     return '<a class="sx-study" href="#" onclick="sxGo(' + x.p + ');return false"><b>' + sxEsc(x.t || '') + '</b><i>' + sxEsc(semKind(x.b)) + '</i></a>';
   }).join('') + '</div>';
 }
 // Fetch the model quietly a few seconds after the app opens, so it is ready for the first question.
 window.addEventListener('load', function(){
   setTimeout(function(){
-    if (window.Sem && navigator.onLine !== false && !(navigator.connection && navigator.connection.saveData)) Sem.warm().catch(function(){});
+    if (window.Sem && LANG !== 'de' && navigator.onLine !== false && !(navigator.connection && navigator.connection.saveData)) Sem.warm().catch(function(){});
   }, 6000);
 });
 function sxInRef() { return sx.filter === 'REF' || (/^r:/.test(sx.filter) && sx.filter !== 'r:prayer'); }
@@ -2830,10 +2965,11 @@ function sxChips() {
   var chip = function(f, on){
     return '<button class="sx-chip' + (on ? ' on' : '') + '" onclick="sxFilter(\'' + f[0] + '\')">' + f[1] + '</button>';
   };
-  var fs = [['all', 'All'], ['DEF', 'Definitions'], ['OT', 'Old Testament'], ['NT', 'New Testament'], ['SL', 'Studies'], ['POS', 'Where We Stand'], ['REF', 'Reference'], ['r:prayer', 'Prayer']];
+  var fs = LANG === 'de' ? (sx.rest ? [['all', 'Alle'], ['DEF', 'Begriffe'], ['OT', 'Altes Testament'], ['SL', 'Studien'], ['POS', 'Unsere Standpunkte'], ['REF', 'Nachschlagen'], ['r:prayer', 'Gebete']]
+    : [['all', 'Alle'], ['NT', 'Neues Testament'], ['SL', 'Studien']]) : [['all', 'All'], ['DEF', 'Definitions'], ['OT', 'Old Testament'], ['NT', 'New Testament'], ['SL', 'Studies'], ['POS', 'Where We Stand'], ['REF', 'Reference'], ['r:prayer', 'Prayer']];
   var sub = document.getElementById('sx-chips2'), inRef = sxInRef();
   document.getElementById('sx-chips').innerHTML = fs.map(function(f){ return chip(f, sx.filter === f[0] || (f[0] === 'REF' && inRef)); }).join('');
-  sub.innerHTML = inRef ? [['REF', 'All reference']].concat(SX_REFS.map(function(r){ return ['r:' + r[0], r[1]]; }))
+  sub.innerHTML = inRef ? [['REF', L('All reference', 'Alle Nachschlagewerke')]].concat(SX_REFS.map(function(r){ return ['r:' + r[0], r[1]]; }))
     .map(function(f){ return chip(f, sx.filter === f[0]); }).join('') : '';
   sub.style.display = inRef ? '' : 'none';
   var on = document.querySelector('#sx-chips .sx-chip.on');
@@ -2844,7 +2980,7 @@ function sxFilter(f) { sx.filter = f; sx.open = {}; sx.more = {}; sx.all = false
 function sxBook(b) { var id = sx.meta.books[b]; return BOOKS.find(function(x){ return x.id === id; }); }
 // A Reference page (or Monthly Prayer) as [page, title, short name]: its places count on past the books.
 function sxRef(b) { var r = b - sx.meta.books.length; return r >= 0 && sx.meta.refs ? sx.meta.refs[r] || null : null; }
-function sxTitle(b) { var r = sxRef(b); return r ? r[1] : sxBook(b).title; }
+function sxTitle(b) { var r = sxRef(b); return r ? r[1] : bTitle(sxBook(b)); }
 function sxKeep(b) {
   var r = sxRef(b), bk = r ? null : sxBook(b);
   if (!r && !bk) return false;
@@ -2876,15 +3012,19 @@ function sxDict(q) {
   });
   if (!t) return '';
   var g = t.g.length > 240 ? t.g.slice(0, 240).replace(/\s+\S*$/, '') + '…' : t.g;
-  return '<div class="sx-dict"><div class="lbl">Dictionary</div><h3>' + sxEsc(t.n) + '</h3><div class="w">' + sxEsc(t.w) + '</div>'
-    + '<div class="g">' + sxEsc(g) + '</div><a href="dictionary.html#term-' + t.a + '">Read the full entry &#8594;</a></div>';
+  return '<div class="sx-dict"><div class="lbl">' + L('Dictionary', 'Wörterbuch') + '</div><h3>' + sxEsc(t.n) + '</h3><div class="w">' + sxEsc(t.w) + '</div>'
+    + '<div class="g">' + sxEsc(g) + '</div><a href="dictionary.html#term-' + t.a + '">' + L('Read the full entry', 'Ganzen Eintrag lesen') + ' &#8594;</a></div>';
 }
 
 function sxDraw() {
   var body = document.getElementById('sx-body');
   if (!sx.res && sx.psg) { body.innerHTML = sxPassageHtml(sx.psg); return; }
   if (!sx.res) {
-    body.innerHTML = '<div class="sx-in"><div class="sx-hint">To go to a verse, type it: &ldquo;Rom 8:28&rdquo;.<br><br>Search every book and study, the Reference pages and the monthly prayers.<br>'
+    body.innerHTML = LANG === 'de' ? '<div class="sx-in">' + sxRestTop() + (sx.rest ? '' : '<div class="sx-hint">Du möchtest zu einem Vers? Tippe ihn ein, zum Beispiel ‹Röm 8,28›.<br><br>Oder suche im ganzen deutschen Kommentar und in den deutschen Studien.<br>'
+      + '<b>Alle Wörter</b> findet Stellen, an denen alle deine Wörter vorkommen, auch in anderen Formen: ‹Sorge› findet auch ‹Sorgen›. '
+      + '<b>Ganze Wörter</b> sucht nur genau die Form, die du eingibst. <b>Genauer Wortlaut</b> findet die Wörter zusammen und in dieser Reihenfolge. '
+      + 'Du kannst Wörter auch in Anführungszeichen setzen: „Frucht des Geistes“.<br><br>'
+      + 'Du darfst auch einfach fragen: ‹Wie gehe ich mit Sorgen um?›' + (sxMicOk() ? ' Oder tippe auf das Mikrofon und sprich.' : '') + '</div>' + sxRestHtml()) + '</div>' : '<div class="sx-in"><div class="sx-hint">To go to a verse, type it: &ldquo;Rom 8:28&rdquo;.<br><br>Search every book and study, the Reference pages and the monthly prayers.<br>'
       + '<b>All words</b> finds places with every word, in any order; &ldquo;adopt&rdquo; also finds adoption. '
       + '<b>Whole words</b> leaves out the longer words. <b>Exact phrase</b> finds the words together, in that order &mdash; '
       + 'or put a phrase in quotes: &ldquo;fruit of the Spirit&rdquo; grace. '
@@ -2897,7 +3037,7 @@ function sxDraw() {
   sx.res.hits.forEach(function(p){
     var b = m.places[p][0];
     if (sx.filter === 'DEF' ? !sxDefScore(p) : !sxKeep(b)) return;
-    if (sx.bad[p]) return;
+    if (sx.bad[p] || (sx.rest && !sxRef(b) && deHas(m.books[b], m.places[p][1]))) return;
     if (!groups[b]) { groups[b] = []; order.push(b); }
     groups[b].push(p);
   });
@@ -2909,29 +3049,30 @@ function sxDraw() {
   order.sort(sx.filter === 'DEF' ? function(a, b){ return sxDefScore(groups[b][0]) - sxDefScore(groups[a][0]) || a - b; }
                                  : function(a, b){ return groups[b].length - groups[a].length || a - b; });
   var total = order.reduce(function(n, b){ return n + groups[b].length; }, 0);
-  var h = '<div class="sx-in">' + (sx.res.smart || sx.res.right ? '<div class="sx-hint" style="margin:0 0 .6rem">Searching for: <b>' + sxEsc(sx.res.key) + '</b></div>' : '')
-    + (sx.filter === 'all' ? semHtml() : '') + (sx.filter === 'POS' ? '' : sxDict(sx.res.key) + sxStudiesHtml(sx.res.ws));
+  var h = '<div class="sx-in">' + sxRestTop() + (sx.res.smart || sx.res.right ? '<div class="sx-hint" style="margin:0 0 .6rem">' + L('Searching for', 'Gesucht wird') + ': <b>' + sxEsc(sx.res.key) + '</b></div>' : '')
+    + (sx.filter === 'all' ? semHtml() : '') + (sx.filter === 'POS' ? '' : (sx.lang === 'de' ? '' : sxDict(sx.res.key)) + sxStudiesHtml(sx.res.ws));
   if (!total) {
-    h += '<div class="sx-hint">Nothing found for &ldquo;' + sxEsc(sx.res.q) + '&rdquo;' + (sx.filter === 'DEF' ? ': no article has it as its title. Try All.' : sx.filter !== 'all' ? ' here &mdash; try All.' : '.') + '</div></div>';
+    if (LANG === 'de') h += '<div class="sx-hint">Zu ‹' + sxEsc(sx.res.q) + '› ' + (sx.filter === 'DEF' ? 'gibt es keinen eigenen Eintrag. Versuche es mit ‹Alle›.' : sx.filter !== 'all' ? 'wurde hier nichts gefunden. Versuche es mit ‹Alle›.' : 'wurde nichts gefunden.') + '</div>' + sxRestHtml() + '</div>';
+    else h += '<div class="sx-hint">Nothing found for &ldquo;' + sxEsc(sx.res.q) + '&rdquo;' + (sx.filter === 'DEF' ? ': no article has it as its title. Try All.' : sx.filter !== 'all' ? ' here &mdash; try All.' : '.') + '</div></div>';
     body.innerHTML = h; return;
   }
-  if (sx.res.partial) h += '<div class="sx-hint" style="margin:0 0 .5rem">No place has all these words together, so here are the places with '
-    + (sx.res.partial === 1 ? 'one of them' : sx.res.partial + ' of the ' + sx.res.of) + '.</div>';
-  h += '<div class="sx-count">' + total + (total === 1 ? ' place' : ' places') + ' in '
-    + (order.length === 1 ? sxEsc(sxTitle(order[0])) : order.length + ' books, studies and pages') + '</div>';
+  if (sx.res.partial) h += '<div class="sx-hint" style="margin:0 0 .5rem">' + (LANG === 'de' ? 'An keiner Stelle kommen alle diese Wörter zusammen vor. Hier sind die Stellen mit ' + (sx.res.partial === 1 ? 'einem davon' : sx.res.partial + ' von ' + sx.res.of)
+    : 'No place has all these words together, so here are the places with ' + (sx.res.partial === 1 ? 'one of them' : sx.res.partial + ' of the ' + sx.res.of)) + '.</div>';
+  h += '<div class="sx-count">' + total + (total === 1 ? L(' place', ' Stelle') : L(' places', ' Stellen')) + ' in '
+    + (order.length === 1 ? L('', '‹') + sxEsc(sxTitle(order[0])) + L('', '›') : order.length + L(' books, studies and pages', ' Büchern und Studien')) + '</div>';
   var shown = sx.all ? order : order.slice(0, 8);
   shown.forEach(function(b){
     var ps = groups[b], op = !!sx.open[b];
     h += '<div class="sx-grp' + (op ? ' open' : '') + '"><button class="sx-gh" onclick="sxToggle(' + b + ')"><span class="sx-gt">' + sxEsc(sxTitle(b)) + '</span>'
-      + '<span class="sx-gc">' + ps.length + (ps.length === 1 ? ' place' : ' places') + '</span><span class="sx-chev">&#8250;</span></button>';
+      + '<span class="sx-gc">' + ps.length + (ps.length === 1 ? L(' place', ' Stelle') : L(' places', ' Stellen')) + '</span><span class="sx-chev">&#8250;</span></button>';
     if (op) h += sxHits(b, ps);
     h += '</div>';
   });
   if (shown.length < order.length) {
     var rest = order.length - shown.length;
-    h += '<div class="sx-grp"><button class="sx-gh" onclick="sx.all=true;sxDraw()"><span class="sx-gt" style="color:var(--muted)">&hellip;and ' + rest + ' more ' + (rest === 1 ? 'book, study or page' : 'books, studies and pages') + '</span><span class="sx-chev">&#8250;</span></button></div>';
+    h += '<div class="sx-grp"><button class="sx-gh" onclick="sx.all=true;sxDraw()"><span class="sx-gt" style="color:var(--muted)">' + L('&hellip;and ' + rest + ' more ' + (rest === 1 ? 'book, study or page' : 'books, studies and pages'), '&hellip; und ' + rest + (rest === 1 ? ' weiteres Buch oder eine weitere Studie' : ' weitere Bücher und Studien')) + '</span><span class="sx-chev">&#8250;</span></button></div>';
   }
-  body.innerHTML = h + '</div>';
+  body.innerHTML = h + sxRestHtml() + '</div>';
 }
 // For a phrase, drop the places whose text, once loaded, does not hold it word for word.
 function sxVerify() {
@@ -2950,17 +3091,17 @@ function sxToggle(b) {
   if (sx.open[b]) sxLoad(b);
 }
 // The text behind a group's snippets: the book's data, or a Reference page's search/r-PAGE.json
-function sxSrc(b) { var r = sxRef(b); return r ? 'search/r-' + r[0] + '.json' : 'data/' + sx.meta.books[b] + '.json'; }
+function sxSrc(b) { var r = sxRef(b); return r ? 'search/r-' + r[0] + '.json' : 'data/' + (sx.lang === 'de' ? 'de/' : '') + sx.meta.books[b] + '.json'; }
 function sxLoad(b) {
   var src = sxSrc(b);
   if (!sx.books[src]) sx.books[src] = sxGet(src).then(function(d){ sx.books[src] = d; sxDraw(); }, function(){ delete sx.books[src]; });
 }
 function sxHits(b, ps) {
   var d = sx.books[sxSrc(b)];
-  if (!d || typeof d.then === 'function') return '<div class="sx-wait">Loading&hellip;</div>';
+  if (!d || typeof d.then === 'function') return '<div class="sx-wait">' + L('Loading&hellip;', 'Wird geladen &hellip;') + '</div>';
   var n = sx.more[b] ? ps.length : Math.min(6, ps.length), h = '';
   for (var i = 0; i < n; i++) h += '<a class="sx-hit" href="#" onclick="sxGo(' + ps[i] + ');return false"><div class="sx-loc">' + sxEsc(sxLabel(ps[i])) + '</div><div class="sx-sn">' + sxSnippet(d, ps[i]) + '</div></a>';
-  if (n < ps.length) h += '<button class="sx-more" onclick="sx.more[' + b + ']=true;sxDraw()">Show ' + (ps.length - n) + ' more in ' + sxEsc(sxTitle(b)) + '</button>';
+  if (n < ps.length) h += '<button class="sx-more" onclick="sx.more[' + b + ']=true;sxDraw()">' + L('Show ' + (ps.length - n) + ' more in ' + sxEsc(sxTitle(b)), (ps.length - n === 1 ? 'Noch eine Stelle' : 'Noch ' + (ps.length - n) + ' Stellen') + ' in ‹' + sxEsc(sxTitle(b)) + '›') + '</button>';
   return h;
 }
 // "Romans 3:25", "Romans 3:21–31 · Theology", "Romans 3 · Overview", "Unit 2 · The Covenant of Grace"
@@ -2968,6 +3109,13 @@ function sxLabel(p) {
   if (sxRef(sx.meta.places[p][0])) return sx.meta.places[p][4];
   var pl = sx.meta.places[p], bk = sxBook(pl[0]), k = pl[1], f = sx.meta.fields[pl[3]], lab = pl[4];
   var bible = !!PK_ABBR[bk.id], base;
+  if (LANG === 'de') {   // "Römer 3,25", "Römer 3,21–31 · Theologie", "Teil 2 · Der Bund der Gnade"
+    var nm = bk.id === 'psalms' && k !== '0' ? 'Psalm' : bTitle(bk);
+    base = bible ? (k === '0' ? nm + ' · Einleitung' : nm + ' ' + k) : k === '0' ? 'Einleitung' : 'Teil ' + k;
+    if (bk.id === 'positions') { var pe = sx.books[sxSrc(pl[0])]; if (pe && pe[k] && pe[k].title) base = pe[k].title; }
+    if (lab) base = bible && /^\d/.test(lab) && k !== '0' ? (lab.indexOf(':') >= 0 ? nm + ' ' + lab.replace(/:/g, ',') : base + ',' + lab) : base + ' · ' + lab;
+    return base + (SX_FIELD_DE[f] || '');
+  }
   if (bible) base = k === '0' ? bk.title + ' · Introduction' : (bk.id === 'psalms' ? 'Psalm ' : bk.title + ' ') + k;
   else base = k === '0' ? 'Introduction' : 'Unit ' + k;
   if (bk.id === 'positions') { var pd = sx.books[sxSrc(pl[0])]; if (pd && pd[k] && pd[k].title) base = pd[k].title; }
@@ -2988,7 +3136,11 @@ function sxFind(t, rx) {
   var f = '';
   for (var i = 0; i < t.length; i++) { var c = sxFold(t[i]); f += c.length === 1 ? c : t[i].toLowerCase(); }
   var re = new RegExp(rx, 'g'), out = [], m;
-  while ((m = re.exec(f))) out.push([m.index + m[1].length, m.index + m[0].length]);
+  while ((m = re.exec(f))) {
+    var at = m.index + m[1].length, part = sx.lang === 'de' && m.slice(3).some(Boolean);
+    if (part && t[at] === f[at]) continue;   // a compound counts only as a noun, with a capital letter
+    out.push([at, m.index + m[0].length]);
+  }
   return out;
 }
 function sxSnippet(d, p) {
@@ -3011,7 +3163,7 @@ function sxGo(p) {
   if (ref) { sxGoRef(ref[0], pl[1]); return; }
   sxClose();
   var land = function(){ requestAnimationFrame(function(){ requestAnimationFrame(function(){ sxLand(pl); }); }); };
-  if (currentBook && currentBook.id === id && currentData && document.getElementById('reader-screen').style.display !== 'none') {
+  if (currentBook && currentBook.id === id && currentData && (sx.lang !== 'de' || curLang === 'de' || (DE_PART && DE_PART.id === id)) && document.getElementById('reader-screen').style.display !== 'none') {
     pendingScrollRestore = null;
     render(currentKeys.indexOf(k)); land();
   } else {
@@ -3025,7 +3177,7 @@ function sxGo(p) {
 // offers "Back to results", which comes back here and puts the results back (sxResume).
 function sxGoRef(page, id) {
   try {
-    sessionStorage.setItem('sx-back', JSON.stringify({ q: sx.res.q, filter: sx.filter, mode: sx.mode, open: sx.open, more: sx.more, all: sx.all,
+    sessionStorage.setItem('sx-back', JSON.stringify({ rest: sx.rest, q: sx.res.q, filter: sx.filter, mode: sx.mode, open: sx.open, more: sx.more, all: sx.all,
       scroll: document.getElementById('sx-body').scrollTop }));
     sessionStorage.setItem('sx-land', JSON.stringify({ id: id, rx: sx.res.rx, wrx: sx.res.wrx }));
   } catch (e) {}
@@ -3040,6 +3192,8 @@ function sxResume() {
   } catch (e) {}
   if (!st) return;
   if (sxIsOpen() && sx.res && sx.res.q === st.q) return;   // the page was kept as it was
+  if (LANG === 'de') { sx.rest = !!st.rest; }
+  sxLang();
   document.getElementById('sx-q').value = st.q; sx.filter = st.filter; sx.mode = st.mode || 'all';
   document.getElementById('sx-clear').classList.toggle('on', !!st.q);
   sxOpen(true); document.getElementById('sx-q').blur();
@@ -3048,7 +3202,8 @@ function sxResume() {
 window.addEventListener('pageshow', sxResume);
 function sxLand(pl) {
   var f = sx.meta.fields[pl[3]], i = pl[2], root = document.getElementById('content'), el = null;
-  var box = { o: 'Overview', t: 'Theology', e: 'Then & Now', r: 'For Reflection', st: 'Theology ·', se: 'Then & Now ·' }[f];
+  var box = isDe() ? { o: 'Überblick', t: 'Theologie', e: 'Damals und heute', r: 'Zum Nachdenken', st: 'Theologie ·', se: 'Damals und heute ·' }[f]
+    : { o: 'Overview', t: 'Theology', e: 'Then & Now', r: 'For Reflection', st: 'Theology ·', se: 'Then & Now ·' }[f];
   if (f === 'es') el = root.querySelector('.essay');
   else if (f === 'c' || f === 'n' || f === 'so') el = document.getElementById('vs' + i);
   else if (f === 'sec') el = document.getElementById('sec' + i);
