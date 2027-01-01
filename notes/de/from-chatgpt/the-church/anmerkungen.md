@@ -564,3 +564,96 @@
 - Beleg: 1. Korinther 11,23–29, Heidelberger Katechismus 81, Bekenntnis von 1689, 30.7–8.
 - Vorschlag: EN Repentance does not mean you have overcome every struggle. It means you turn from sin to Christ for forgiveness. Help children understand the meal and encourage them to bring their questions. As you eat and drink, are you looking to Christ to nourish you? DE Busse bedeutet nicht, dass du jeden Kampf schon gewonnen hast. Du wendest dich von der Sünde ab und suchst Vergebung bei Christus. Erkläre den Kindern das Mahl und ermutige sie, ihre Fragen zu stellen. Vertraust du beim Essen und Trinken darauf, dass Christus selbst dich stärkt?
 - Gewicht: kleiner Hinweis
+
+## Teil 6
+
+### Teil 6, Reinheit – der erste Schritt
+- Im Englischen steht: Church discipline is the loving correction of members who persist in serious sin.
+- Problem: Der erste Satz beschreibt einen fortgeschrittenen Fall. Galater 6 spricht schon vom einzelnen Fehltritt. Geistliche sind hier vom Geist geleitete Christen, keine eigene Berufsgruppe. Sanftmut und Selbstprüfung folgen aus Galater 5. Das Gespräch unter vier Augen stammt aus Matthäus 18. Korrektur beginnt lange vor einem Ausschluss.
+- Beleg: Galater 5,22–26 und 6,1–2, Matthäus 18,15.
+- Vorschlag: EN When someone stumbles, those who walk by the Spirit are to help them back gently, watching their own hearts. Persistent refusal to turn from serious sin may call for the whole church to act. DE Wenn jemand zu Fall kommt, sollen Christen, die sich vom Geist leiten lassen, ihm behutsam aufhelfen und auf ihr eigenes Herz achten. Wer hartnäckig an schwerer Sünde festhält, kann das Eingreifen der ganzen Gemeinde nötig machen.
+- Gewicht: wichtig
+
+### Teil 6, Reinheit – die fehlende Stufe
+- Im Englischen steht: If a member refuses to repent of serious, public sin, Jesus and Paul teach that the church must finally remove him from membership (Matthew 18:17; 1 Corinthians 5:13).
+- Problem: Zwischen dem persönlichen Gespräch und der Gemeinde fehlen ein oder zwei weitere Personen. Sie dienen der Klärung und Bestätigung des Sachverhalts, nicht der Bildung einer Mehrheit gegen den Bruder. Jesus nennt das Gewinnen des Bruders als Ziel. Seine Schlusswendung beschreibt einen Beziehungswechsel. Paulus nennt in einem bereits allgemein bekannten Fall ausdrücklich den Ausschluss. Nicht für jeden Fall einen starren Ablauf behaupten. Die vorhandene Ausnahme für Straftaten muss schon beim ersten Schritt erkennbar sein.
+- Beleg: Matthäus 18,12–17, 5. Mose 19,15, 1. Korinther 5,1–5.13. Der vollständige Abschnitt steht im Anhang der Bibelstellendatei.
+- Vorschlag: EN In the situation Jesus describes, speak first to your brother alone, hoping to win him back. If he will not listen, take one or two others along. Only then, if he still refuses to listen, bring the matter to the church (Matthew 18:15–17). DE In dem Fall, den Jesus beschreibt, sprich zuerst unter vier Augen mit deinem Bruder, um ihn zurückzugewinnen. Hört er nicht, nimm einen oder zwei andere mit. Erst wenn er auch auf sie nicht hört, sag es der Gemeinde (Matthäus 18,15–17).
+- Gewicht: wichtig
+
+### Teil 6, Reinheit – dem Satan überliefern
+- Im Englischen steht: It seeks to bring the sinner to repentance, “so that his spirit may be saved in the day of the Lord” (1 Corinthians 5:5).
+- Problem: Die Vorlage zitiert nur das Ziel von Vers 5. Das kann den Eindruck wecken, Paulus spreche bloss von einer Ermahnung. Im Zusammenhang geht es mindestens um den Ausschluss aus der versammelten Gemeinde. Der Betroffene wird nach einer verbreiteten Deutung wieder dem Machtbereich ausserhalb ihrer Gemeinschaft ausgesetzt. Ob das Verderben des Fleisches körperliches Leiden bis hin zum Tod oder die Zerstörung sündiger Selbstherrschaft meint, ist umstritten. Die erste Lesart nimmt den Gegensatz von Fleisch und Geist ernst, die zweite den rettenden Zweck. Paulus beschreibt ein Ziel, keine Erfolgsgarantie oder Vollmacht, körperliches Leid zuzufügen.
+- Beleg: 1. Korinther 5,2–5.12–13, 11,30–32, 1. Timotheus 1,20. [Text und Auslegungsfragen zu 1. Korinther 5,5](https://classic.net.bible.org/passage.php?passage=1Co+5%3A5).
+- Vorschlag: EN Paul describes this exclusion in stark terms as handing the man over to Satan. Christians differ on what the destruction of the flesh involves. The aim is clear. Paul longs for the man to be saved on the day of the Lord. DE Paulus beschreibt diesen Ausschluss mit erschreckenden Worten. Der Mann soll dem Satan überliefert werden. Was mit dem Verderben des Fleisches gemeint ist, wird unterschiedlich verstanden. Das Ziel ist klar. Paulus sehnt sich danach, dass der Mann am Tag des Herrn gerettet wird.
+- Gewicht: wichtig
+
+### Teil 6, Reinheit – Passah und Sauerteig
+- Im Englischen steht: Paul’s reason is that “Christ, our Passover lamb, has been sacrificed” (1 Corinthians 5:7): as Israel swept every bit of leaven out of their homes for the Passover, a church redeemed by Christ’s blood must clear out tolerated sin and live as his holy people.
+- Problem: Das Entscheidende fehlt zwischen Bild und Aufforderung. Paulus fordert sie auf, den alten Sauerteig hinauszutun, weil sie durch Christus bereits ungesäuert sind. Die neue Stellung begründet den Wandel. So vermeidet der Absatz den Eindruck, die Gemeinde müsse sich selbst durch den Ausschluss rein machen, um erlöst zu werden. Vers 8 beschreibt das positive Gegenstück.
+- Beleg: 1. Korinther 5,6–8, 2. Mose 12,15.19. Der bereitgestellte Abschnitt aus 2. Mose 12 endet vor Vers 15.
+- Vorschlag: EN Christ, our Passover lamb, has already been sacrificed. Paul therefore calls the church to live out what Christ has made it, putting away malice and evil and practising sincerity and truth. DE Christus, unser Passahlamm, ist schon geopfert worden. Darum soll die Gemeinde so leben, wie es dem entspricht, was Christus aus ihr gemacht hat. Sie soll Bosheit und Schlechtigkeit ablegen und in Aufrichtigkeit und Wahrheit leben.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Reinheit – Strafe und Wiederherstellung
+- Im Englischen steht: Discipline is not punishment.
+- Problem: Der absolute Satz widerspricht dem Sprachgebrauch von 2. Korinther 2,6. Die Elberfelder nennt die Massnahme ausdrücklich «diese Strafe, die von den vielen ist». Die entscheidende Unterscheidung verläuft zwischen einer wirklichen, begrenzten Sanktion und dem Sühnetragen vor Gott. Die Gemeinde kann Letzteres weder leisten noch ergänzen. Auch die bereits in Teil 5 behandelte Zurechtweisung durch den Herrn passt dazu.
+- Beleg: 2. Korinther 2,6–8, 1. Korinther 11,31–32, Hebräer 10,10–14 und 12,5–11.
+- Vorschlag: EN Paul can call the church’s action a punishment. It can never pay for sin. Christ alone has borne the penalty for his people. The church corrects in order to warn, protect and restore. DE Paulus kann die Massnahme der Gemeinde eine Strafe nennen. Sünde sühnen kann sie nie. Christus allein hat die Strafe für sein Volk getragen. Die Gemeinde weist zurecht, um zu warnen, zu schützen und den Menschen zurückzugewinnen.
+- Gewicht: wichtig
+
+### Teil 6, Reinheit – Missbrauch und staatliche Gewalt
+- Im Englischen steht: Where the sin is abuse or another crime, the elders must protect the one harmed, report it to the police (Romans 13:4), and never press the victim into a quick reconciliation.
+- Problem: Die Schutzanweisung uneingeschränkt erhalten. Römer 13 beschreibt die Aufgabe der staatlichen Gewalt. Der Vers formuliert weder einen Verfahrensablauf für Älteste noch eine in allen Ländern identische gesetzliche Anzeigepflicht. Die Studie kann die Meldung als eigene verbindliche Handlungsanweisung vertreten. Ihre Begründung und diese Anwendung in zwei Sätzen ausdrücken. Den gesamten vorhandenen Schutzabsatz vor die allgemeine Beschreibung des privaten Gesprächs ziehen oder dort auf ihn verweisen. Sonst widerspricht der erste Eindruck der ausdrücklichen Freiheit des Opfers in Teil 2.
+- Beleg: Römer 13,1–4, 1. Petrus 2,13–14. Teil 2, Schwierige Fragen. Hier geht es um die Reichweite des biblischen Belegs, nicht um eine länderspezifische Rechtsauskunft.
+- Vorschlag: EN God entrusts public authorities with the task of dealing with wrongdoing (Romans 13:4). In cases of abuse or another crime, elders must protect the person harmed, report the matter to the police and never press the victim into a quick reconciliation. Repentance opens the way back to Christ, not back into a home or ministry where the abuser could do harm again. DE Gott hat der staatlichen Gewalt aufgetragen, gegen Unrecht vorzugehen (Römer 13,4). Bei Missbrauch oder einer anderen Straftat müssen die Ältesten die betroffene Person schützen und die Tat der Polizei melden. Sie dürfen das Opfer niemals zu einer schnellen Versöhnung drängen. Wer Missbrauch begangen hat und umkehrt, dem steht die Tür zu Christus offen. Das berechtigt ihn nicht, in ein Zuhause oder einen Dienst zurückzukehren, wo er erneut Schaden anrichten könnte.
+- Gewicht: wichtig
+
+### Teil 6, Reinheit – worauf war Korinth stolz?
+- Im Englischen steht: In Corinth a man was living with his father’s wife, and the church was proud of its tolerance.
+- Problem: Paulus stellt den Hochmut der Gemeinde ihrer unterlassenen Trauer gegenüber. Er nennt nicht ausdrücklich ihre Toleranz als Gegenstand des Stolzes. Möglich ist auch, dass sie trotz des Skandals auf ihre Weisheit oder geistlichen Vorzüge stolz war. ‹Frau seines Vaters› ist präzise. Keine Vermutungen über den Vater oder den Personenstand hinzufügen.
+- Beleg: 1. Korinther 4,6–8.18–19 und 5,1–2.6.
+- Vorschlag: EN A man in Corinth was living with his father’s wife. Instead of grieving over what had happened, the church was full of pride. DE In Korinth lebte ein Mann mit der Frau seines Vaters zusammen. Statt über das Geschehene zu trauern, war die Gemeinde voller Hochmut.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Reinheit – der Mann im zweiten Brief
+- Im Englischen steht: In his next letter he speaks of a disciplined man, perhaps the same one, who had repented, and he urges the church to forgive and comfort him: “So I beg you to reaffirm your love for him” (2 Corinthians 2:8).
+- Problem: ‹Vielleicht derselbe› ist angemessen. ‹Im nächsten Brief› übersieht die mögliche Zwischenkorrespondenz. Manche Ausleger sehen hier einen Menschen, der Paulus persönlich verletzt hatte. Weder seine Identität noch ein ausdrückliches Bekenntnis der Busse wird berichtet. Die Wirkung der Massnahme lässt auf Umkehr schliessen. 2. Korinther 7,9–11 spricht zunächst von der Reaktion der Gemeinde. Paulus fürchtet hier, der Mann könnte an seiner Traurigkeit zerbrechen. Den Schlusssatz über den Erfolg darum ebenfalls anpassen.
+- Beleg: 2. Korinther 2,3–11 und 7,8–12, 1. Korinther 5,1–5.
+- Vorschlag: EN In 2 Corinthians Paul mentions a man whom the majority had disciplined. We do not know whether he was the same man. The punishment was enough. Now they were to forgive and comfort him so that grief would not overwhelm him. DE Im zweiten Korintherbrief erwähnt Paulus einen Mann, gegen den die Mehrheit der Gemeinde vorgegangen war. Ob es derselbe Mann war, wissen wir nicht. Die Strafe genügte. Nun sollten sie ihm vergeben und ihn trösten, damit er nicht an seiner Traurigkeit zerbrach.
+- Gewicht: wichtig
+
+### Teil 6, Einheit – drei Rangstufen
+- Im Englischen steht: That requires telling different kinds of truth apart.
+- Problem: Die Einteilung ist eine hilfreiche Orientierung, keine von Paulus aufgestellte Rangliste. Die Kategorien betreffen die Folgen von Uneinigkeit, nicht verschiedene Grade der Wahrheit. Die Auferstehung gehört zur Lehre von den letzten Dingen und ist grundlegend. Die Zeitfolge einzelner Ereignisse kann offenbleiben. Taufe und Leitung können die gemeinsame Praxis einer Ortsgemeinde verhindern, ohne die Anerkennung als Geschwister aufzuheben. Das verbindet die Aussage über eine Taufe mit den Teilen 3 bis 5.
+- Beleg: Epheser 4,4–6.13–15, 1. Korinther 15,1–5.12–19, Römer 14,1–6 und 15,7.
+- Vorschlag: EN One useful guide is to ask three questions. Does this disagreement change the gospel we confess? Does it prevent us from practising our convictions in the same congregation? Or can we gladly live with the difference, as we often can over the timing of events at Christ’s return? DE Drei Fragen können uns helfen. Verändert dieser Unterschied das Evangelium, das wir bekennen? Hindert er uns daran, unsere Überzeugungen in derselben Gemeinde zu leben? Oder können wir einander darin Freiheit lassen, etwa bei der zeitlichen Abfolge einzelner Ereignisse rund um die Wiederkunft Christi?
+- Gewicht: wichtig
+
+### Teil 6, Einheit – das Gebet Jesu
+- Im Englischen steht: On the night before he died, Jesus prayed for all who would believe through the apostles’ word, which includes us, that they would be one as the Father and the Son are one, “so that the world may believe that you have sent me” (John 17:21).
+- Problem: Die Anwendung auf das Zeugnis stimmt. Jesus bittet aber zuerst um eine Einheit, die in der Gemeinschaft der Glaubenden mit Vater und Sohn wurzelt. Das Wort der Apostel und die Heiligung in der Wahrheit gehören dazu. Der Vergleich setzt die Einheit der Jünger nicht mit der Wesenseinheit Gottes gleich. Das Ziel des Gebets ist keine empirische Zusage, jede harmonische Gemeinde werde Bekehrungen erleben. Auch das Schweigen über Unrecht ergibt keine solche Einheit.
+- Beleg: Johannes 17,17–23, besonders Verse 20–21 und 23, Johannes 13,34–35.
+- Vorschlag: EN Jesus prayed that all who believe through the apostles’ message would share in the fellowship of the Father and the Son. He asked that their unity would help the world believe that the Father sent him. DE Jesus betete für alle, die durch die Botschaft der Apostel zum Glauben kommen. Sie sollten an der Gemeinschaft des Vaters und des Sohnes teilhaben. An ihrer Einheit sollte die Welt erkennen, dass der Vater ihn gesandt hat.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Auftrag – Titus im Zusammenhang
+- Im Englischen steht: That happens through faithful preaching, through members speaking of Christ in daily life, through supporting missionaries and planting churches, and through deeds of love that “adorn the doctrine of God our Savior” (Titus 2:10).
+- Problem: Titus 2,9–10 richtet sich konkret an versklavte Menschen und nennt ihre Zuverlässigkeit. Die Übertragung auf Taten der Liebe ist berechtigt, aber eine Anwendung. Verse 11–14 und 3,8 tragen die Verallgemeinerung besser. Für den Auftrag selbst zu Teil 4 zurückführen. Der Auftrag endet nicht mit einer ersten Entscheidung für Christus.
+- Beleg: Titus 2,9–14 und 3,8, Matthäus 28,18–20, Apostelgeschichte 13,1–3 und 14,21–23.
+- Vorschlag: EN Paul shows how even people living in slavery could honour the gospel by their faithfulness (Titus 2:9–10). Christ calls all his people to do good (Titus 2:14) and sends us to make disciples who learn to obey him (Matthew 28:19–20). DE Paulus zeigt, wie selbst Menschen, die in Sklaverei lebten, durch ihre Treue dem Evangelium Ehre machen konnten (Titus 2,9–10). Christus ruft sein ganzes Volk zu guten Werken auf (Titus 2,14). Er sendet uns, damit Menschen seine Jünger werden und lernen, ihm zu gehorchen (Matthäus 28,19–20).
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Gemeinsam reif werden – wer dient?
+- Im Englischen steht: God gives the church teachers “to equip the saints for the work of ministry, for building up the body of Christ” (Ephesians 4:12), so that the whole body grows to maturity, “speaking the truth in love” (Ephesians 4:15).
+- Problem: Der Geber ist im Zusammenhang der erhöhte Christus. Lehrer sind nur eine der genannten Gaben. Nach einer Lesart stehen drei Aufgaben der Beauftragten nebeneinander. Nach der hier vorzuziehenden Lesart befähigen sie die Heiligen zum Dienst, durch den der Leib aufgebaut wird. Die unterschiedlichen Präpositionen stützen diese Lesart, entscheiden sie aber nicht allein. Vers 16 ist das stärkste Argument für die Beteiligung jedes Gliedes. Die alte deutsche Formulierung ‹Vollendung› braucht die im Lesetext ergänzte Erklärung. ‹Die Wahrheit festhaltend› erfasst mehr als höfliches Reden.
+- Beleg: Epheser 4,7–16, besonders Verse 11–12 und 16. Zur Gegenlesart T. David Gordon, Equipping Ministry in Ephesians 4?, JETS 37 (1994), S. 69–78.
+- Vorschlag: EN The risen Christ gives his church shepherds and teachers, among others, to equip his people to serve. As each part does its work, the whole body grows in love under Christ its head (Ephesians 4:11–16). DE Der auferstandene Christus schenkt seiner Gemeinde unter anderem Hirten und Lehrer. Sie befähigen die Gläubigen zum Dienst. Wo jedes Glied seine Aufgabe wahrnimmt, wächst der ganze Leib in Liebe unter Christus, seinem Haupt (Epheser 4,11–16).
+- Gewicht: wichtig
+
+### Teil 6, Liebe die Gemeinde – wer handelt?
+- Im Englischen steht: But Christ is making her holy, and one day she will be presented “without spot or wrinkle” (Ephesians 5:27).
+- Problem: Der Gedanke stimmt. Im Englischen verschwindet durch das Passiv der besonders tröstliche Zug, dass Christus selbst sich seine Gemeinde herrlich darstellen wird. Der Schlusssatz gewinnt, wenn seine schon erwiesene Liebe aus Vers 25 ebenso deutlich anklingt wie das zukünftige Ziel. Die Unvollkommenheit einer Gemeinde entschuldigt kein Unrecht. Der Schluss darf nicht als Widerruf der Freiheit zum Gehen in Teil 2 klingen.
+- Beleg: Epheser 5,25–27, Teil 2, Schwierige Fragen.
+- Vorschlag: EN Christ already loved the church and gave himself for her. He is making her holy and will one day present her to himself in glory. His love gives us reason to love one another even now. DE Christus hat die Gemeinde geliebt und sich für sie hingegeben. Er heiligt sie und wird sie eines Tages in ihrer ganzen Herrlichkeit vor sich stellen. Seine Liebe gibt uns Grund, einander schon heute zu lieben.
+- Gewicht: kleiner Hinweis
