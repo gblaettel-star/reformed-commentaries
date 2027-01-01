@@ -44,9 +44,10 @@ Every note should draw its reading from the text, give the strongest other view 
 **Positions.** `data/positions.json` (Positions at a Glance, with "The full case" sections) is the authority on every contested question.
 - Notes must agree with it. Only Garry changes a position: if a note seems to need one, ask him.
 - Keep only this one positions page.
-- The commentary is Reformed Baptist (1689 Confession). It openly differs from the 1689 in two places, and says so in the notes:
+- The commentary is Reformed Baptist (1689 Confession). It openly differs from the 1689 in three places, and says so in the notes:
   - the Sabbath is fulfilled in Christ, and the Lord's Day is a glad gift (1689 22.7–8);
-  - the man of lawlessness is a final individual, not the Pope (1689 26.4).
+  - the man of lawlessness is a final individual, not the Pope (1689 26.4);
+  - immersion is “the norm”, not “necessary” (1689 29.4).
 - Decisions Garry has made (also in positions.json):
   - Those not chosen are "left to act in their sin to their just condemnation" (1689 3.3), not Westminster 3.7's wording.
   - Immersion is "the norm", not "necessary".
