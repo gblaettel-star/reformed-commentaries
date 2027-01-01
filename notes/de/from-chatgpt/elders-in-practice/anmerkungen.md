@@ -345,3 +345,61 @@
 **EN** If you recognise yourself here, you need not spend your strength defending your reputation. Christ gave his life for his sheep (John 10:11). You can tell the truth about the harm you have done and accept help, even if you must lay down your office.
 
 **DE** Wenn du dich hier wiedererkennst, brauchst du deine Kraft nicht dafür aufzuwenden, deinen Ruf zu verteidigen. Christus hat sein Leben für seine Schafe gegeben (Johannes 10,11). Du darfst ehrlich aussprechen, welchen Schaden du angerichtet hast, und Hilfe annehmen, auch wenn du dein Amt niederlegen musst.
+
+## Teil 6 – Vorwürfe gegen einen Ältesten
+
+### Teil 6, Eine einzige Meldung
+- Im Englischen steht: One uncorroborated account is not enough to proceed formally, though it may still warrant a private conversation.
+- Problem: Dringend vor Veröffentlichung ersetzen und den Schutz an den Anfang stellen. Paulus spricht bereits vom Annehmen einer Anklage. Man darf seine Schwelle weder auf die blosse Verurteilung verengen noch auf das erste Zuhören, Dokumentieren, Schützen oder die Meldung an die Polizei ausdehnen. ‹Proceed formally› kann all das blockieren. Gerade bei Missbrauch unter vier Augen braucht die betroffene Person keine zweite Person beizubringen. Ein voreiliges Gespräch mit dem Beschuldigten kann sie gefährden.
+- Beleg: 1. Timotheus 5,19–21; 5. Mose 19,15–19 unterscheidet die Beweisanforderung von sorgfältiger Nachforschung. Zur ersten Reaktion vgl. Church of England, Resource 4, 4R’s, Recognise, Respond, Record, Refer.
+- Vorschlag: EN Take even a single report seriously. Listen, record it accurately and protect those at risk. Report suspected abuse or other crimes to the police immediately. Do not send anyone to find a second witness or confront the accused. Distinguish these steps from admitting a formal charge against an elder under 1 Timothy 5:19. DE Nehmt schon die erste Meldung ernst. Hört zu, haltet die Angaben sorgfältig fest und schützt gefährdete Menschen. Meldet den Verdacht auf Missbrauch oder andere Straftaten sofort der Polizei. Schickt niemanden los, einen zweiten Zeugen zu suchen oder den Beschuldigten zur Rede zu stellen. Unterscheidet diese Schritte von der förmlichen Annahme einer Klage gegen einen Ältesten nach 1. Timotheus 5,19.
+- Gewicht: wichtig
+
+### Teil 6, Zeugen und Belege
+- Im Englischen steht: Two or three witnesses can mean independent testimony, documents, or a pattern seen by several people.
+- Problem: Die Texte sprechen von Menschen, die Zeugnis ablegen. Sie erklären ein Dokument nicht zu einer Person. Ebenso wenig verlangen sie ausdrücklich, dass mehrere Personen denselben Übergriff mit eigenen Augen beobachtet haben. Einander unabhängige Berichte über ähnliche Vorgänge sind wichtig, aber nicht automatisch mehrere Zeugnisse über jede einzelne Tat. Auch die mehrfache Weitergabe desselben Berichts schafft keine voneinander unabhängigen Quellen.
+- Beleg: 1. Timotheus 5,19; 5. Mose 19,15–19. Vers 15 ist in der Zitatdatei zu diesem Teil nicht enthalten und wird hier nicht zitiert.
+- Vorschlag: EN Paul speaks of two or three witnesses. Ask what each person knows first-hand. Documents and independent reports of similar conduct may provide important corroboration. Explain what each piece of evidence supports and what remains uncertain. DE Paulus spricht von zwei oder drei Zeugen. Klärt, was jeder aus eigener Kenntnis sagen kann. Dokumente und unabhängige Berichte über ähnliches Verhalten können wichtige Hinweise bestätigen. Legt dar, was sich jeweils belegen lässt und was offenbleibt.
+- Gewicht: wichtig
+
+### Teil 6, Kein vorgeschriebenes Vieraugengespräch bei Gefahr
+- Im Englischen steht: A personal offence goes first to Matthew 18:15.
+- Problem: Ein Missbrauch ist häufig gerade eine Sünde gegen eine einzelne Person. Die Kategorien überschneiden sich. Der Beschuldigte darf aus der Weisung Jesu kein Recht ableiten, mit einem Betroffenen allein zu sein. Auch die Unabhängigkeit der Ansprechstelle muss vor der Meldung geklärt sein.
+- Beleg: Matthäus 18,6.10.15; 1. Timotheus 5,21; Römer 13,1–4.
+- Vorschlag: EN Matthew 18:15 guides us in ordinary personal wrongs. Where there is intimidation, abuse or danger, seek safe, independent help immediately. No one has to meet the accused first. DE Bei gewöhnlichem persönlichem Unrecht weist uns Matthäus 18,15 den Weg. Gibt es Einschüchterung, Missbrauch oder Gefahr, sucht sofort Hilfe an einer sicheren, unabhängigen Stelle. Niemand muss vorher mit dem Beschuldigten zusammentreffen.
+- Gewicht: wichtig
+
+### Teil 6, Den Beschuldigten hören
+- Im Englischen steht: Hear him fully before any conclusion (Proverbs 18:17).
+- Problem: Der Spruch warnt vor der Überzeugungskraft der ersten Darstellung, auch wenn der Älteste zuerst spricht. Er schreibt keine direkte Gegenüberstellung vor. Schutz und Polizeimeldung dürfen nicht bis zur Anhörung warten. Interne Befragungen dürfen Ermittlungen nicht gefährden.
+- Beleg: Sprüche 18,13.17; 1. Timotheus 5,21. Römer 13,1–4 begründet die Aufgabe der staatlichen Gewalt, formuliert jedoch selbst keine moderne Meldefrist.
+- Vorschlag: EN Give the accused a fair opportunity to respond before reaching a finding. Do not postpone protection or a police report. Coordinate any church inquiry with the authorities so that it does not interfere with their work. DE Gebt dem Beschuldigten Gelegenheit, sich umfassend zu äussern, bevor ihr ein Urteil fällt. Wartet damit weder beim Schutz der Betroffenen noch bei der Meldung an die Polizei. Stimmt die Abklärung der Gemeinde mit den Behörden ab, damit ihr deren Arbeit nicht behindert.
+- Gewicht: wichtig
+
+### Teil 6, Wenn sich der Vorwurf nicht klären lässt
+- Im Englischen steht: If unfounded, say so clearly and restore his name.
+- Problem: Zwischen widerlegt und erwiesen fehlt der offene Ausgang. Ein nicht erhärteter Vorwurf beweist keine Lüge. Selbst ein Irrtum ist noch keine wissentlich falsche Anschuldigung. Der Schlussabschnitt nennt diesen Unterschied richtig, doch er gehört schon an die Stelle, an der das Ergebnis mitgeteilt wird.
+- Beleg: 5. Mose 19,16–19 verlangt sorgfältige Prüfung auch des Verdachts auf Falschzeugnis; 1. Timotheus 5,21.
+- Vorschlag: EN If the allegation is disproved, correct the record. If the evidence is inconclusive, say so and review what protection is still needed. Never infer deliberate falsehood merely because a report could not be substantiated. DE Ist der Vorwurf widerlegt, stellt die Sache richtig. Bleibt die Beweislage offen, sagt das und prüft, welcher Schutz weiterhin nötig ist. Schliesst nie allein daraus, dass eine Meldung nicht bestätigt werden konnte, auf eine bewusste Lüge.
+- Gewicht: wichtig
+
+### Teil 6, Öffentliche Zurechtweisung
+- Im Englischen steht: If he does not repent, rebuke him before the congregation (1 Timothy 5:20).
+- Problem: ‹Verharren› ist eine mögliche Auslegung von «Die da sündigen». Der Vers nennt weder ausdrücklich eine vorausgegangene Weigerung zur Busse noch bestimmt er mit «vor allen» zweifelsfrei den Zuhörerkreis. Für die versammelte Gemeinde spricht die abschreckende Wirkung, für den Ältestenkreis der unmittelbare Zusammenhang. Ein Schuldbekenntnis hebt nötige öffentliche Richtigstellung nicht auf.
+- Beleg: 1. Timotheus 5,17–21, besonders die Zweckangabe in Vers 20.
+- Vorschlag: EN We understand Paul to require a public rebuke before the congregation when an elder persists in sin (1 Timothy 5:20). Even when he repents, correct any public deception and explain necessary safeguards without exposing those harmed. DE Wir verstehen Paulus so, dass ein Ältester, der in Sünde verharrt, vor der Gemeinde zurechtgewiesen werden soll (1. Timotheus 5,20). Auch wenn er Busse tut, stellt öffentliche Täuschungen richtig und erklärt die nötigen Schutzmassnahmen, ohne Betroffene blosszustellen.
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+#### Was der erste Zuhörer sagen kann
+
+**EN** ‘Thank you for telling me. I take this seriously. Are you safe right now? I will explain who needs to know and what happens next, so you are not left wondering what I did with what you told me.’
+
+**DE** ‹Danke, dass du mir das erzählt hast. Ich nehme das ernst. Bist du im Augenblick sicher? Ich erkläre dir, wen ich informieren muss und wie es weitergeht, damit du weisst, was mit dem geschieht, was du mir anvertraut hast.›
+
+#### Wer bleibt an ihrer Seite?
+
+**EN** Ask the person who spoke up whom they would trust to stay in touch, independently of the elder concerned. Agree when that person will call again. Ask specifically about pressure to withdraw the report, loss of responsibilities or exclusion from church life, and act promptly if any of these occur.
+
+**DE** Fragt den Menschen, der sich gemeldet hat, wer ihn unabhängig vom betroffenen Ältesten begleiten könnte und sein Vertrauen geniesst. Vereinbart, wann sich diese Person wieder meldet. Fragt ausdrücklich nach, ob jemand ihn zum Widerruf drängt, ihm Aufgaben wegnimmt oder ihn aus dem Gemeindeleben ausschliesst. Greift in solchen Fällen umgehend ein.
