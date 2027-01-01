@@ -381,3 +381,43 @@
 - Vorschlag EN: These spiritual sacrifices recall aspects of Israel's offerings (level two), without reproducing them. The businessman freely chose to add a fifth, although Christians are not bound to that particular rate of restitution.
 - Vorschlag DE: Diese geistlichen Opfer erinnern an Seiten der Opfer Israels (Stufe 2), ohne sie zu wiederholen. Der Geschäftsmann entschied sich freiwillig, ein Fünftel hinzuzufügen, obwohl Christen nicht an diesen bestimmten Wiedergutmachungssatz gebunden sind.
 - Gewicht: kleiner Hinweis
+
+### Teil 9, Einleitung / Was an diesem Tag geschah
+- Im Englischen steht: Nobody is working or eating. The nation waits in silence while one man goes where no one else may go, carrying blood. […] while the people fasted, did no work and humbled themselves before God.
+- Problem: 3. Mose 16,29 gebietet das Kasteien/Demütigen der Seele und Arbeitsruhe, auch für die Fremdlinge. Fasten ist eine gut belegte jüdische Auslegung (Apostelgeschichte 27,9; Mischna Joma 8,1), nicht an dieser Stelle ausdrücklich genannt. Landesweites Schweigen und die versammelte wartende Nation sind erzählerische Rekonstruktionen. Der Hohepriester betrat das Heiligtum am Tag mehrfach, einschliesslich mit Räucherwerk; «once a year» bezeichnet den einzigen zugelassenen Tag.
+- Beleg: 3. Mose 16,12–17.23–24.29–34; 23,27–32; Apostelgeschichte 27,9; Mischna Joma 8,1.
+- Vorschlag EN: On that day Israel was commanded to cease work and humble themselves before God, understood in Jewish tradition as fasting. Imagine the solemnity as the high priest alone went into the Most Holy Place with incense and blood.
+- Vorschlag DE: An diesem Tag sollte Israel von der Arbeit ruhen und sich vor Gott demütigen, was in der jüdischen Überlieferung als Fasten verstanden wird. Stell dir den Ernst vor, mit dem der Hohepriester allein mit Räucherwerk und Blut ins Allerheiligste ging.
+- Gewicht: wichtig
+
+### Teil 9, Zwei Böcke, eine Sühnung
+- Im Englischen steht: The first goat died, and its blood on the mercy seat showed that a life had been given in the sinners’ place, so that God’s just anger was turned away. […] Israel watched their sins walk away and not come back.
+- Problem: Die beiden Böcke werden zusammen als Sündopfer bezeichnet (16,5). Das erste Ritual sühnt ausdrücklich das durch Israels Sünden und Unreinheiten verunreinigte Heiligtum, nicht nur den Zorn gegen Sünder; das zweite trägt die bekannten Sünden fort. Das Bild von sichtbar weggetragenen Sünden ist treffend, doch es ist nicht erzählt, dass das gesamte Volk dem Bock zusah. Der konkrete Ablauf der beiden Rituale und ihre gemeinsame Reinigung sind stärker als die starre Aufteilung in zwei verschiedene Sündenprobleme.
+- Beleg: 3. Mose 16,5.15–22.30.
+- Vorschlag EN: The two goats formed one sin offering. The first goat’s blood made atonement for the sanctuary defiled by Israel’s sins and uncleanness; the living goat carried the confessed iniquities away. Together they show God's provision for dealing with guilt and defilement, and for removing sin from his people.
+- Vorschlag DE: Die beiden Böcke bildeten zusammen ein Sündopfer. Das Blut des ersten Bockes tat Sühnung für das durch Israels Sünden und Unreinheiten verunreinigte Heiligtum. Der lebende Bock trug die bekannten Sünden fort. Gemeinsam zeigen sie, wie Gott Schuld und Verunreinigung begegnete und die Sünde von seinem Volk entfernte.
+- Gewicht: wichtig
+
+### Teil 9, Asasel
+- Im Englischen steht: Later Jewish tradition made it a desert demon; this commentary thinks it most likely means the barren wilderness itself, cut off from God’s camp. Either way, the goat was sent, not sacrificed to anyone. (Our word “scapegoat” comes from Tyndale’s translation of 1530.)
+- Problem: Eine personale Deutung wird nicht nur durch spätere Überlieferung gestützt. Die unmittelbar parallelen Lose «für den Herrn» und «für Asasel» sind ihr stärkstes Argument. Die örtliche Deutung hat das öde Land in Vers 22 für sich, doch die Gleichsetzung ist nicht zwingend; eine dritte Deutung versteht das Wort als Wegschaffung. Der Text sagt, der Bock wird lebend vor den Herrn gestellt und fortgeschickt, sodass keine Anbetung oder Opferung an einen Dämon vorliegt. 3. Mose 17,7 verbietet Opfer an Bocksdämonen. Tyndales englisches Wort ist für deutsche Leser wenig hilfreich; Luther verwendet «Sündenbock».
+- Beleg: 3. Mose 16,8–10.21–22; 17,7; Lutherbibel 2017, 3. Mose 16,10 (Sündenbock); 1. Henoch 8–10 (spätere personale Überlieferung).
+- Vorschlag EN: Some understand Azazel as a wilderness being, especially because the two lots are described as “for the LORD” and “for Azazel”; later Jewish tradition supports a personal reading. Others take it as the deserted place or as a term for removal. We favour the wilderness interpretation, while admitting that the word is uncertain. The living goat was presented before the LORD and sent away, not sacrificed to another being.
+- Vorschlag DE: Manche verstehen Asasel als ein Wesen der Wüste, vor allem weil die beiden Lose ‹für den Herrn› und ‹für Asasel› lauten. Eine spätere jüdische Überlieferung stützt eine personale Deutung. Andere verstehen das Wort als Bezeichnung des öden Ortes oder des Wegschaffens. Wir halten die Deutung als Wüste für wahrscheinlicher, erkennen aber an, dass die Bedeutung unsicher ist. Der lebende Bock wurde vor den Herrn gestellt und fortgeschickt, nicht einem anderen Wesen geopfert. (Luthers Wort ‹Sündenbock› ist bis heute in unserer Sprache lebendig.)
+- Gewicht: wichtig
+
+### Teil 9, Als der Priester wieder herauskam
+- Im Englischen steht: When Israel saw the high priest step out alive, they knew the sacrifice had been accepted. Hebrews seems to have that waiting crowd in mind when it says […]
+- Problem: Die Rückkehr des Priesters war gewiss eine Erleichterung und wird in späteren jüdischen Quellen feierlich beschrieben, aber die wartende Menge als Hintergrund von Hebräer 9,28 ist ein möglicher, nicht im Text ausgewiesener Bezug. Vers 27–28 betont den einmaligen Tod und das hernach Geschehende. Der Hebräerbrief sagt, dass Christus in den Himmel eingegangen ist und bei seiner Wiederkunft erscheint. Im letzten Absatz wird sein Herauskommen aus dem Grab mit dem Heraustreten aus dem Heiligtum vermischt.
+- Beleg: 3. Mose 16,17.23–24; Hebräer 9,24–28; Apostelgeschichte 1,9–11; Mischna Joma 7,4.
+- Vorschlag EN: We may imagine Israel's relief when the high priest emerged alive. Some hear an echo of that scene in Hebrews 9:28, although the text does not say so. Christ rose from the dead, has entered heaven once for all, and will appear again to save those awaiting him. (End: because the true High Priest has offered his own blood and entered heaven for us.)
+- Vorschlag DE: Wir können uns Israels Erleichterung vorstellen, als der Hohepriester lebend heraustrat. Manche hören in Hebräer 9,28 einen Anklang an diese Szene, obwohl der Text dies nicht sagt. Christus ist von den Toten auferstanden und ein für alle Mal in den Himmel eingegangen. Er wird wieder erscheinen, um die zu retten, die ihn erwarten. (Schluss: Denn der wahre Hohepriester hat sein eigenes Blut dargebracht und ist für uns in den Himmel eingegangen.)
+- Gewicht: wichtig
+
+### Teil 9, Jom Kippur
+- Im Englischen steht: Jewish people still keep Yom Kippur with fasting and prayer […] But the Christian has no annual day of dread.
+- Problem: «day of dread» kann im unmittelbaren Kontrast den heutigen jüdischen Versöhnungstag auf Angst reduzieren. Er ist ein ernster Buss- und Fasttag, aber auch von Hoffnung auf Vergebung geprägt. Die christliche Abgrenzung ist theologisch richtig und kann ohne diese Beschreibung auskommen.
+- Beleg: 3. Mose 16,29–30; Mischna Joma 8,9; Hebräer 10,19–22.
+- Vorschlag EN: Jews still observe Yom Kippur as a solemn day of fasting, repentance and prayer. Christians need no annual rite of atonement, because Christ's sacrifice is complete.
+- Vorschlag DE: Juden begehen Jom Kippur noch heute als feierlichen Tag des Fastens, der Busse und des Gebets. Christen brauchen kein jährliches Sühnungsritual, denn das Opfer Christi ist vollbracht.
+- Gewicht: kleiner Hinweis
