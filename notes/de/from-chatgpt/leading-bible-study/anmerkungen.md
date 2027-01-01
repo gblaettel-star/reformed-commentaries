@@ -182,3 +182,40 @@
 **EN** Before a personal question, give everyone a moment to think. You can say, ‘You don’t have to tell us the story. You might want to take this question home and talk to God about it.’
 
 **DE** Lass vor einer persönlichen Frage allen einen Augenblick Zeit zum Nachdenken. Du kannst sagen: ‹Ihr müsst uns die Geschichte dahinter nicht erzählen. Vielleicht möchtet ihr die Frage mit nach Hause nehmen und mit Gott darüber sprechen.›
+
+## Teil 4 – Wie du das Gespräch leitest
+
+### Teil 4, Ein Abend von etwa 90 Minuten
+- Im Englischen steht: Discussion: observation, interpretation, application.
+- Problem: Die Zeiten ergeben genau 90 Minuten. Es bleibt kein Puffer für Übergänge. In Teil 3 sind sechs bis acht Fragen für eine volle Stunde vorgesehen. Für die hier angesetzten 40 Minuten wäre eine Auswahl hilfreich, damit Anwendung und Gebet wirklich Platz haben.
+- Beleg: 15 + 5 + 5 + 40 + 20 + 5 = 90. Vgl. Teil 3, letzter Tipp.
+- Vorschlag: EN For a forty-minute discussion, choose a few key questions and keep the others in reserve. If time runs short, drop a question rather than rushing the prayer time. DE Wähle für die vierzig Minuten einige Kernfragen aus und halte die übrigen in Reserve. Wird die Zeit knapp, lass lieber eine Frage weg, als beim Beten zu hetzen.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Während des Gesprächs
+- Im Englischen steht: Draw in the quiet, gently and by name, with an easy question.
+- Problem: Auch eine freundlich gestellte einfache Frage kann vor der Gruppe wie eine Prüfung wirken. Wer länger braucht, die Sprache noch lernt oder eine schwierige Woche hinter sich hat, hört vielleicht sehr aufmerksam zu. Die Einladung sollte eine echte Wahl lassen.
+- Beleg: Praktische Anwendung der Rücksichtnahme aus Römer 12,10.15–16, keine biblische Vorgabe zur Gesprächsform.
+- Vorschlag: EN Ask quieter members privately whether they like being invited by name. In the group, give everyone time to think and make it easy to pass. DE Frag stillere Teilnehmer unter vier Augen, ob sie gern mit Namen angesprochen werden. Lass in der Gruppe allen Zeit zum Nachdenken und mach es ihnen leicht, eine Frage auszulassen.
+- Gewicht: wichtig
+
+### Teil 4, Während des Gesprächs
+- Im Englischen steht: Affirm contributions before building on or correcting them.
+- Problem: Die Person und ihre Bereitschaft zum Mitdenken verdienen Wertschätzung. Ein sachlich falscher oder für andere verletzender Satz braucht keine inhaltliche Bestätigung. Ein konkretes Beispiel verbindet diesen Rat mit Teil 5.
+- Beleg: Epheser 4,15.29 und Teil 5, Umgang mit einer falschen Antwort.
+- Vorschlag: EN Thank the person for thinking it through. If you disagree, you can say, ‘I see how you got there. Could we read the previous sentence together?’ DE Danke dem anderen fürs Mitdenken. Wenn du es anders verstehst, kannst du sagen: ‹Ich sehe, wie du darauf kommst. Lesen wir den Satz davor noch einmal zusammen?›
+- Gewicht: kleiner Hinweis
+
+### Was hier fehlt
+
+#### Eine Einladung ohne Druck
+
+**EN** Try saying, ‘Let’s take a minute to read those two verses again. If you like, mark one word that caught your attention.’ Then ask who would like to share what they noticed.
+
+**DE** Versuch es einmal so: ‹Nehmen wir uns eine Minute Zeit, um die beiden Verse noch einmal zu lesen. Wer mag, kann ein Wort markieren, das ihm aufgefallen ist.› Frag dann, wer erzählen möchte, was ihm aufgefallen ist.
+
+#### Vom Gespräch ins Gebet
+
+**EN** Before you pray, ask, ‘What have we seen about God tonight that we can thank him for? Where do we need his help tomorrow?’ Let the first prayer grow out of one of the answers.
+
+**DE** Frag vor dem Gebet: ‹Was haben wir heute Abend über Gott erfahren, wofür wir ihm danken können? Wo brauchen wir morgen seine Hilfe?› Greif eine der Antworten im ersten Gebet auf.
