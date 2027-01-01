@@ -255,3 +255,67 @@
 - Vorschlag EN: Acts shows the power of the gospel. Through the unique testimony of the apostles we know the risen Christ, and every Christian is called to bear faithful witness to that message.
 - Vorschlag DE: Die Apostelgeschichte zeigt die Kraft des Evangeliums. Durch das einzigartige Zeugnis der Apostel kennen wir den auferstandenen Christus. Jeder Christ ist dazu berufen, diese Botschaft treu weiterzugeben.
 - Gewicht: wichtig
+
+### Teil 45, Einleitung
+- Im Englischen steht: “For I am not ashamed of the gospel, for it is the power of God for salvation to everyone who believes” (Romans 1:16).
+- Problem: Das Zitat trifft den Hauptgedanken, endet aber gerade vor der programmatischen Wendung ‹dem Juden zuerst als auch dem Griechen›. Diese ist für das Anliegen des Römerbriefs, Gottes Treue zu Israel und die Aufnahme der Völker in dasselbe Heil, zentral. Die Priorität ist heilsgeschichtlich, keine höhere Menschenwürde oder ein zweiter Heilsweg. Der volle Vers liegt in der bereitgestellten deutschen Bibeldatei vor und könnte nach Zustimmung vollständig zitiert werden.
+- Beleg: Römer 1,16–17; 2,9–11; 3,29–30; 9,4–5; 11,17–24; 15,8–12.
+- Vorschlag EN: The gospel is God’s power for salvation to all who believe, to the Jew first and also to the Greek (Romans 1:16).
+- Vorschlag DE: Das Evangelium ist Gottes Kraft zum Heil für alle Glaubenden, zuerst für den Juden und auch für den Griechen (Römer 1,16).
+- Gewicht: wichtig
+
+### Teil 45, Der Hintergrund
+- Im Englischen steht: Paul wrote from Corinth around AD 57 to the church in Rome, which he hoped to visit on his way to Spain.
+- Problem: Die Einordnung um 57 und Korinth sind sehr plausibel, aber der Brief nennt Korinth nicht ausdrücklich. Hinweise sind Phöbe aus Kenchreä (dem östlichen Hafen Korinths), Gajus als Gastgeber und die geplante Reise mit der Sammlung nach Jerusalem. Paulus schreibt an die Geliebten Gottes in Rom, die wahrscheinlich in mehreren Hausgemeinden zusammenkamen. Ob Paulus Spanien tatsächlich erreichte, wird im NT nicht erzählt; die Vorlage behauptet das auch nicht.
+- Beleg: Römer 1,7; 15,22–29; 16,1.5.23; 1. Korinther 1,14; Apostelgeschichte 20,2–3.
+- Vorschlag EN: Paul probably wrote from Corinth around AD 57, addressing the believers in Rome, whom he hoped to visit on his way to Spain after delivering the collection to Jerusalem.
+- Vorschlag DE: Paulus schrieb wahrscheinlich um 57 n. Chr. von Korinth aus an die Gläubigen in Rom. Er hoffte, sie auf dem Weg nach Spanien zu besuchen, nachdem er die Sammlung nach Jerusalem gebracht hatte.
+- Gewicht: kleiner Hinweis
+
+### Teil 45, Der Aufbau: Rechtfertigung durch Glauben
+- Im Englischen steht: God’s righteousness is given freely through faith in Christ, whose death satisfied God’s justice (Romans 3:24–26).
+- Problem: Die Lehre ist mit der reformierten Position vereinbar. Präziser unterscheidet Paulus Gottes eigene Gerechtigkeit, die im Kreuz erwiesen wird, und die dem Glaubenden geschenkte rechtliche Gerechtigkeit. Römer 3,23–26 stellt Gottes gnädige Rechtfertigung durch die Erlösung in Christus in den Mittelpunkt. Das griechische hilasterion kann den Sühnort (Gnadenstuhl) oder das Mittel der Sühne bezeichnen; der Kontext zeigt, dass Gott Sünde nicht einfach übersieht, sondern gerecht bleibt und den Glaubenden rechtfertigt. Nicht behaupten, dass die gesamte Bedeutung der stellvertretenden Strafsühne allein aus der Lexik des Wortes folgt; sie ist aus dem Gesamtzusammenhang gut begründet.
+- Beleg: Römer 1,17; 3,21–26; 4,5–8; 5,9; 8,3–4.33–34; 3. Mose 16,14–16; Hebräer 9,5; Bekenntnis von 1689, 11.1–2.
+- Vorschlag EN: God freely justifies sinners by grace through the redemption accomplished by Christ. His sacrificial death deals with our guilt and demonstrates that God is both righteous and the justifier of those who trust in Jesus (Romans 3:24–26).
+- Vorschlag DE: Gott rechtfertigt Sünder unverdient aus Gnade durch die Erlösung, die Christus vollbracht hat. Sein Opfertod sühnt unsere Schuld und erweist, dass Gott gerecht ist und den rechtfertigt, der auf Jesus vertraut (Römer 3,24–26).
+- Gewicht: wichtig
+
+### Teil 45, Der Aufbau: Rechtfertigung durch Glauben
+- Im Englischen steht: In Christ, the second Adam, grace reigns.
+- Problem: Kapitel 5 lässt sich gut als Abschluss des Rechtfertigungsabschnitts lesen, bildet zugleich aber eine Brücke zum neuen Leben: 5,1–11 schildert Frieden mit Gott, Hoffnung und Versöhnung, 5,12–21 die repräsentative Gegenüberstellung zwischen Adam und Christus. ‹Second Adam› ist eine gebräuchliche theologische Zusammenziehung, jedoch nicht Paulus’ genaue Formulierung; 1. Korinther 15,45 nennt Christus den letzten Adam, 15,47 den zweiten Menschen. Dies gilt auch für die Wiederholung unter ‹Christ in Romans›. Der Titel letzter Adam zeigt zudem die Endgültigkeit seines rettenden Werkes.
+- Beleg: Römer 5,1–21; 6,1–11; 1. Korinther 15,45–49.
+- Vorschlag EN: Justification brings peace with God and hope (Romans 5:1–11). In Christ, the last Adam, grace reigns over the sin and death that entered through the first man (Romans 5:12–21; 1 Corinthians 15:45).
+- Vorschlag DE: Die Rechtfertigung schenkt uns Frieden mit Gott und Hoffnung (Römer 5,1–11). In Christus, dem letzten Adam, herrscht die Gnade über Sünde und Tod, die durch den ersten Menschen in die Welt kamen (Römer 5,12–21; 1. Korinther 15,45).
+- Gewicht: wichtig
+
+### Teil 45, Der Aufbau: Neues Leben
+- Im Englischen steht: The law cannot sanctify, but the Spirit gives life.
+- Problem: Die wesentliche Aussage ist richtig, wenn mit ‹law› das Gesetz in seiner Unfähigkeit gemeint ist, den sündigen Menschen aus eigener Kraft zu heiligen. Paulus bezeichnet das Gesetz selbst als heilig, gerecht und gut; die Sünde missbraucht es, und die Unfähigkeit liegt am Fleisch. Die Erfüllung des gerechten Anspruchs des Gesetzes wird durch den Geist gewirkt. Kapitel 7 ist ein umstrittener Abschnitt: Das sprechende Ich wird unter anderem als Paulus bzw. der Gläubige im Kampf gegen Sünde, als Mensch unter dem Gesetz vor der Erlösung oder als repräsentative Stimme Israels/Adams verstanden. Der Überblick sollte keine dieser Positionen allein aus der Überschrift voraussetzen.
+- Beleg: Römer 7,4–13.14–25; 8,1–14; 13,8–10; Bekenntnis von 1689, 19.5–7.
+- Vorschlag EN: The holy law exposes sin but cannot deliver us from its power through our own flesh. God condemns sin in Christ and enables believers to walk in newness of life by the Spirit (Romans 7–8).
+- Vorschlag DE: Das heilige Gesetz deckt die Sünde auf, kann uns aber nicht durch unsere eigene Kraft von ihrer Macht befreien. Gott hat die Sünde in Christus verurteilt und befähigt die Gläubigen durch seinen Geist, in einem neuen Leben zu wandeln (Römer 7–8).
+- Gewicht: wichtig
+
+### Teil 45, Der Aufbau: Gott und Israel
+- Im Englischen steht: God’s promises have not failed. He chooses by grace, and “all Israel will be saved” (Romans 11:26), though Christians differ over what Paul means by all Israel.
+- Problem: Die Vorsicht ist vorbildlich. Für einen Überblick fehlen aber Paulus’ tiefer Schmerz um Israel (9,1–5), Gottes souveräne Erwählung, Israels Verantwortung und der allgemeine Ruf zum Glauben (9,30–10,21). In Römer 11,25–26 bedeutet die griechische Wendung kai houtos primär ‹und so/auf diese Weise›, nicht zwingend ‹und dann›. Drei verbreitete Auslegungen sind: eine künftige breite Hinwendung des ethnischen Israel zu Christus, die Gesamtheit der im Lauf der Geschichte geretteten Juden oder das gesamte Gottesvolk aus Juden und Nichtjuden. Die erste passt gut zur Unterscheidung von Israel und den Völkern im unmittelbaren Zusammenhang und zur Hoffnung dieser Studie; sie behauptet weder die Rettung jedes einzelnen Juden noch Erlösung ohne Christus. Die anderen Deutungen sind auch unter reformierten Auslegern vertreten und sollen nicht als Leugnung der Erwählung gelten.
+- Beleg: Römer 9,1–8.14–24.30–33; 10,9–13.21; 11,1–6.17–32; zur Auslegungsdebatte: https://www.thegospelcoalition.org/article/israel-saved-romans-11/.
+- Vorschlag EN: God’s promises have not failed. Paul grieves for Israel, teaches election by grace and calls all to faith in Christ. We humbly hope for a future widespread turning of Jewish people to Christ (Romans 11:25–29), while recognising that Christians interpret ‘all Israel’ differently.
+- Vorschlag DE: Gottes Verheissungen sind nicht hinfällig geworden. Paulus trägt Leid um Israel, lehrt die Erwählung aus Gnade und ruft alle zum Glauben an Christus. Wir hoffen demütig auf eine künftige Hinwendung vieler Juden zu Christus (Römer 11,25–29), im Wissen, dass Christen ganz Israel unterschiedlich verstehen.
+- Gewicht: wichtig
+
+### Teil 45, Der Aufbau: Aus dem Evangelium leben
+- Im Englischen steht: Offer your body as a living sacrifice, love one another, submit to authorities, and welcome one another across differences.
+- Problem: Die Zusammenfassung ist gut. Die Verbindung zur Barmherzigkeit Gottes in 12,1–2 ist theologisch zentral: Die Hingabe ist Antwort auf empfangene Gnade, nicht neue Bedingung der Rechtfertigung. Die Unterordnung unter staatliche Autoritäten in Kapitel 13 ist ein allgemeines christliches Gebot, keine Verpflichtung zum Gehorsam gegen jede sündhafte Forderung. In 14–15 geht es besonders um die Aufnahme von Starken und Schwachen in Gewissensfragen, nicht um Gleichgültigkeit gegenüber dem Evangelium selbst. Kapitel 16 zeigt zudem die persönlich-vielfältige Gemeinde.
+- Beleg: Römer 12,1–2; 13,1–10; 14,1–15,13; 16,1–16; Apostelgeschichte 5,29.
+- Vorschlag EN: Because of God’s mercies, believers offer themselves to him, love their neighbours, respect governing authorities and welcome one another in disputable matters, as Christ welcomed them (Romans 12–15).
+- Vorschlag DE: Aufgrund von Gottes Erbarmen geben die Gläubigen sich ihm hin, lieben ihre Nächsten, achten die staatlichen Autoritäten und nehmen einander in Gewissensfragen an, wie Christus sie angenommen hat (Römer 12–15).
+- Gewicht: kleiner Hinweis
+
+### Teil 45, Christus im Römerbrief
+- Im Englischen steht: Christ is the propitiation for our sins, the second Adam, and the Lord in whom we are united, justified and kept for ever.
+- Problem: Das ist eine gute Kurzfassung, doch die Formulierung ‹in whom we are united› bleibt grammatisch und theologisch offen: vereint miteinander oder mit Christus? Römer 6,5.11 betont die Vereinigung mit Christus in Tod und Auferstehung; daraus folgt Gemeinschaft der Gläubigen. Christi Auferstehung und Fürbitte (4,25; 8,34) sind auch für unsere Rechtfertigung und Bewahrung wesentlich. ‹Last Adam› ist der biblisch präzisere Ausdruck (vgl. oben).
+- Beleg: Römer 3,25; 4,25; 5,12–21; 6,5.11; 8,34–39; 12,5; 1. Korinther 15,45.
+- Vorschlag EN: Christ is our atoning sacrifice, the last Adam, and the risen Lord. United with him, we are justified and kept for ever through his saving work and intercession.
+- Vorschlag DE: Christus ist unser Sühnopfer, der letzte Adam und der auferstandene Herr. Mit ihm vereint, sind wir durch sein rettendes Werk gerechtfertigt und dank seiner Fürbitte für immer bewahrt.
+- Gewicht: wichtig
