@@ -863,3 +863,51 @@
 - Vorschlag EN: Titus 2:13 identifies Jesus Christ as our great God and Savior. He gave himself to redeem us from lawlessness and purify a people for himself who are zealous for good works (Titus 2:14).
 - Vorschlag DE: Titus 2,13 bezeichnet Jesus Christus als unseren grossen Gott und Retter. Er hat sich selbst hingegeben, um uns von der Gesetzlosigkeit loszukaufen und sich ein eigenes Volk zu reinigen, das eifrig gute Werke tut (Titus 2,14).
 - Gewicht: kleiner Hinweis
+
+### Teil 57, Einleitung
+- Im Englischen steht: Philemon is a short personal letter about a runaway slave, Onesimus, who had become a Christian through Paul.
+- Problem: Dass Onesimus Sklave war und durch Paulus zum Glauben kam, ist gut begründet. Dass er wirklich entlaufen war, bleibt eine mögliche Rekonstruktion, nicht eine ausdrückliche Angabe des Briefes. Paulus sagt vorsichtig, er sei für eine Zeit getrennt gewesen, und stellt einen Schaden oder eine Schuld nur bedingt in den Raum. Vielleicht suchte Onesimus einen Vermittler; andere Möglichkeiten bleiben offen.
+- Beleg: Philemon 10–12.15–18; A. E. Harvey, A Companion to the New Testament, Philemon (https://www.cambridge.org/core/books/abs/companion-to-the-new-testament/philemon/0BF5CCCCA85FC72DDED088AAE162C6AA).
+- Vorschlag EN: Philemon is a short personal letter about Onesimus, a slave who had been separated from Philemon, possibly having run away, and who became a Christian through Paul.
+- Vorschlag DE: Der Philemonbrief ist ein kurzer, persönlicher Brief über Onesimus, einen Sklaven, der für eine Zeit von Philemon getrennt war. Möglicherweise war er entlaufen. Durch Paulus kam er zum Glauben an Christus.
+- Gewicht: wichtig
+
+### Teil 57, Der Hintergrund
+- Im Englischen steht: Written from prison around AD 60–62, sent with the letter to the Colossians.
+- Problem: Die gemeinsame Versendung ist aufgrund der Erwähnung von Onesimus und der Überschneidungen der Grüsse sehr wahrscheinlich; ausdrücklich wird sie jedoch nicht gesagt. Die Datierung setzt die römische Gefangenschaft voraus, deren Ort der Brief nicht nennt.
+- Beleg: Philemon 1.9–10.23–24; Kolosser 4,7–14.
+- Vorschlag EN: Probably written from prison in Rome around AD 60–62 and sent with the letter to the Colossians.
+- Vorschlag DE: Paulus schrieb wahrscheinlich um 60–62 n. Chr. aus dem Gefängnis in Rom und sandte den Brief wohl zusammen mit dem Kolosserbrief.
+- Gewicht: kleiner Hinweis
+
+### Teil 57, Der Aufbau, Verse 8–20
+- Im Englischen steht: Paul appeals, rather than commands, for Onesimus.
+- Problem: Die Bemerkung ist treffend. Der entscheidende konkrete Inhalt der Bitte steht in V. 17: Philemon soll Onesimus wie Paulus selbst aufnehmen. Damit begründet Paulus die Gleichbehandlung nicht bloss abstrakt, sondern legt sein eigenes Verhältnis zu Philemon in die Waagschale.
+- Beleg: Philemon 8–10.16–19.
+- Vorschlag EN: Paul appeals, rather than commands, for Onesimus: Philemon is to receive him as he would receive Paul himself.
+- Vorschlag DE: Paulus befiehlt Philemon nicht, sondern bittet ihn um Onesimus. Philemon soll ihn so aufnehmen, wie er Paulus selbst aufnehmen würde.
+- Gewicht: kleiner Hinweis
+
+### Teil 57, Philemon und die Sklaverei
+- Im Englischen steht: Paul does not directly attack the institution of slavery here. But by calling master and slave brothers, equal in Christ, he plants a principle that undermines it.
+- Problem: Diese ausgewogene Grundrichtung ist gut. Paulus fordert nicht ausdrücklich die rechtliche Freilassung des Onesimus; das erhoffte Mehr in V. 21 kann sie einschliessen, beweist sie aber nicht. Dennoch ist der Zusatz sowohl im Fleisch als auch im Herrn in V. 16 bedeutsam: Die neue Bruderbeziehung soll sich im konkreten Umgang auswirken, nicht bloss im geistlichen Bereich. In 1. Timotheus 1,10 verurteilt Paulus Menschenraub bzw. Menschenhandel; 1. Korinther 7,21 ist gut als Ermutigung zu verstehen, die Möglichkeit der Freiheit zu nutzen, obwohl die genaue Satzdeutung diskutiert wird.
+- Beleg: Philemon 15–17.21; 1. Timotheus 1,10; 1. Korinther 7,21–23; Galater 3,28.
+- Vorschlag EN: Paul does not explicitly demand Onesimus’s legal manumission, but he calls Philemon to receive him as a beloved brother in the flesh as well as in the Lord. This challenges the very assumptions of slavery. Elsewhere Paul condemns slave traders and points enslaved believers towards freedom where possible (1 Timothy 1:10; 1 Corinthians 7:21–23).
+- Vorschlag DE: Paulus verlangt nicht ausdrücklich, dass Philemon Onesimus rechtlich freilässt. Doch er ruft ihn dazu auf, ihn als geliebten Bruder aufzunehmen, im alltäglichen Leben ebenso wie im Herrn. Das stellt die Grundlagen der Sklaverei infrage. An anderer Stelle verurteilt Paulus Menschenhändler und ermutigt versklavte Gläubige, die Möglichkeit zur Freiheit zu nutzen (1. Timotheus 1,10; 1. Korinther 7,21–23).
+- Gewicht: wichtig
+
+### Teil 57, Philemon und die Sklaverei
+- Im Englischen steht: Later Christians, like Wilberforce, drew on such truths in the fight against slavery.
+- Problem: Wilberforces christlich motivierter Einsatz gegen Sklavenhandel und Sklaverei ist historisch belegt. Die Quelle belegt allerdings nicht, dass er gerade den Philemonbrief als Argument anführte. Die weite Formulierung such truths ist deshalb sinnvoll. Der Kampf wurde von vielen getragen, darunter Quäker und Versklavte bzw. ehemals Versklavte selbst.
+- Beleg: UK Parliament, The abolitionists (https://www.parliament.uk/about/living-heritage/transformingsociety/tradeindustry/slavetrade/overview/the-abolitionists/); Hansard, 13.12.2005 (https://hansard.parliament.uk/Commons/2005-12-13/debates/c30a97ff-ba9d-4ce2-9e22-8ad156efaf52/details).
+- Vorschlag EN: Later Christians, including William Wilberforce, drew on biblical convictions about human dignity in the struggle against the slave trade and slavery.
+- Vorschlag DE: Später liessen sich Christen, darunter William Wilberforce, im Kampf gegen Sklavenhandel und Sklaverei von biblischen Überzeugungen über die Würde des Menschen leiten.
+- Gewicht: kleiner Hinweis
+
+### Teil 57, Christus im Philemonbrief
+- Im Englischen steht: Paul’s offer to pay Onesimus’s debt is a picture of Christ, who took our debt on himself and presents us to the Father as his own.
+- Problem: Das ist eine plausible Veranschaulichung, aber Paulus macht diese christologische Verbindung in Philemon nicht ausdrücklich. Auch eine tatsächliche Schuld des Onesimus wird nur unter einer Bedingung erwähnt. Es ist besser, die Analogie als Analogie zu kennzeichnen; während Paulus für mögliche materielle Verbindlichkeiten geradestehen will, hat Christus tatsächlich unsere Sündenschuld getragen.
+- Beleg: Philemon 17–19; Kolosser 2,13–14; Hebräer 2,11–13.
+- Vorschlag EN: Paul’s offer to take responsibility for any debt Onesimus may owe reminds us of Christ, who took our sin upon himself and brings us to God. Paul does not explicitly make this comparison, but it accords with the gospel.
+- Vorschlag DE: Das Angebot des Paulus, für eine mögliche Schuld des Onesimus aufzukommen, erinnert uns an Christus, der unsere Sünde auf sich nahm und uns zu Gott bringt. Paulus zieht diesen Vergleich im Brief nicht ausdrücklich, doch er passt zum Evangelium.
+- Gewicht: wichtig
