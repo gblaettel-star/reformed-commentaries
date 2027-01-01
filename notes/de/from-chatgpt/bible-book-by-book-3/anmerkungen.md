@@ -319,3 +319,51 @@
 - Vorschlag EN: Christ is our atoning sacrifice, the last Adam, and the risen Lord. United with him, we are justified and kept for ever through his saving work and intercession.
 - Vorschlag DE: Christus ist unser Sühnopfer, der letzte Adam und der auferstandene Herr. Mit ihm vereint, sind wir durch sein rettendes Werk gerechtfertigt und dank seiner Fürbitte für immer bewahrt.
 - Gewicht: wichtig
+
+### Teil 46, Der Hintergrund
+- Im Englischen steht: Paul wrote from Ephesus around AD 54–55 to the church he had planted in Corinth, a wealthy and immoral port city.
+- Problem: Die Datierung ist plausibel, aber die pauschale Charakterisierung der ganzen Stadt als sittenlos ist fragwürdig. Der berüchtigte Ruf des älteren griechischen Korinth darf nicht unbesehen auf die römische Neugründung übertragen werden.
+- Beleg: 1. Korinther 16,8; Apostelgeschichte 18. Delbert Burkett, An Introduction to the New Testament and the Origins of Christianity, Kap. 21 (https://doi.org/10.1017/CBO9780511801457); die konkreten Probleme der Gemeinde sind in 1. Korinther 5–6 belegt.
+- Vorschlag EN: Paul wrote from Ephesus around AD 54–55 to the church he had planted in Corinth, a prosperous commercial city with two nearby harbours.
+- Vorschlag DE: Paulus schrieb um 54–55 n. Chr. von Ephesus aus an die Gemeinde, die er in Korinth gegründet hatte, einer wohlhabenden Handelsstadt mit zwei nahe gelegenen Häfen.
+- Gewicht: kleiner Hinweis
+
+### Teil 46, Der Aufbau, Kapitel 5–7
+- Im Englischen steht: Paul confronts sexual sin, lawsuits between believers, and questions about marriage and singleness.
+- Problem: Die Zusammenfassung ist richtig, aber Kapitel 5 ist zugleich ein grundlegender Text zur Verantwortung der Gemeinde für die Zucht. Kapitel 7 behandelt nicht einfach den Gegensatz Ehe und Ehelosigkeit, sondern auch bestehende Ehen mit Ungläubigen.
+- Beleg: 1. Korinther 5,1–13; 7,10–16.25–40.
+- Vorschlag EN: Paul confronts sexual sin and calls the church to discipline, addresses lawsuits between believers, and answers questions about marriage, including mixed marriages, and singleness.
+- Vorschlag DE: Paulus spricht sexuelle Sünde an und fordert die Gemeinde zur Zucht auf. Er behandelt Rechtsstreitigkeiten unter Gläubigen und Fragen zum Ledigsein und zur Ehe, auch wenn ein Ehepartner nicht glaubt.
+- Gewicht: kleiner Hinweis
+
+### Teil 46, Der Aufbau, Kapitel 8–10
+- Im Englischen steht: Use your freedom in love, so as not to cause a weaker brother to stumble.
+- Problem: Das ist ein Hauptgedanke, darf aber die absolute Grenze der Freiheit nicht verdecken: Teilnahme am Götzendienst ist selbst dann untersagt, wenn niemand daran Anstoss nimmt.
+- Beleg: 1. Korinther 8,9–13; 10,14–22.23–33.
+- Vorschlag EN: Use your freedom in love, so as not to cause a weaker brother to stumble, and never take part in idolatry.
+- Vorschlag DE: Gebrauche deine Freiheit in Liebe, damit du einen schwächeren Bruder nicht zu Fall bringst. Am Götzendienst darfst du dich aber niemals beteiligen.
+- Gewicht: wichtig
+
+### Teil 46, Der Aufbau, Kapitel 11–14
+- Im Englischen steht: Order in worship, the Lord’s Supper, and spiritual gifts, all to be exercised in love (chapter 13).
+- Problem: Die umstrittene Kopfbedeckung und die beschämende Behandlung der Armen beim Mahl werden unter der allgemeinen Rubrik Ordnung leicht unsichtbar. Kapitel 14 betont den Aufbau der Gemeinde.
+- Beleg: 1. Korinther 11,2–16.17–34; 14,12.26.40.
+- Vorschlag EN: Paul addresses head coverings, the Lord’s Supper and spiritual gifts. Worship must build up the church and be governed by love (chapter 13).
+- Vorschlag DE: Paulus spricht über die Kopfbedeckung, das Mahl des Herrn und die geistlichen Gaben. Der Gottesdienst soll die Gemeinde aufbauen und von Liebe geprägt sein (Kapitel 13).
+- Gewicht: kleiner Hinweis
+
+### Teil 46, Der Aufbau, Kapitel 15
+- Im Englischen steht: “O death, where is your victory?” (1 Corinthians 15:55).
+- Problem: Die Vorlage ordnet Sieg und Stachel anders an als der vorgegebene deutsche Text. Es handelt sich um eine Textvariante, nicht um eine inhaltliche Differenz. Der zitierte Teilsatz steht in beiden Fassungen.
+- Beleg: 1. Korinther 15,55; Cambridge Greek Testament Commentary zu 15,55 (https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/1-corinthians/15/55).
+- Vorschlag EN: No change needed; the phrase occurs in both textual forms.
+- Vorschlag DE: Kein Änderungsbedarf; der Teilsatz ist wörtlich aus der gelieferten Fassung übernommen.
+- Gewicht: kleiner Hinweis
+
+### Teil 46, Zum Nachdenken
+- Im Englischen steht: <em>Read 1 Corinthians 13, putting your own name in place of “love.” Where do you fall short, and where do you need Christ’s love?</em>
+- Problem: Die Übung kann zur Selbstprüfung dienen, aber Paulus beschreibt Liebe im Zusammenhang der Gaben und des gemeinsamen Gemeindelebens, nicht primär als Liste individueller Eigenschaften. Die Übung darf weder zur Uminterpretation des Textes noch zur Selbstrechtfertigung führen.
+- Beleg: 1. Korinther 12,31–13,13; 14,1.
+- Vorschlag EN: Read 1 Corinthians 13. Where does the way you treat others, especially in your church, fall short of this love? Ask Christ to help you love them.
+- Vorschlag DE: Lies 1. Korinther 13. Wo bleibt dein Umgang mit anderen, besonders in deiner Gemeinde, hinter dieser Liebe zurück? Bitte Christus, dir zu helfen, sie zu lieben.
+- Gewicht: wichtig
