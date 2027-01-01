@@ -319,3 +319,27 @@
 - Vorschlag EN: Elisha’s miracles anticipate and resemble Christ’s greater works; Jesus explicitly recalls Naaman to expose unbelief and show God’s sovereign grace beyond Israel’s boundaries.
 - Vorschlag DE: Elisas Wunder weisen in ihrer Ähnlichkeit auf Christi grössere Werke voraus. Jesus erinnert ausdrücklich an Naaman, um Unglauben aufzudecken und Gottes souveräne Gnade über Israels Grenzen hinaus zu zeigen.
 - Gewicht: kleiner Hinweis
+
+### Teil 13, Verfasser
+- Im Englischen steht: perhaps by Ezra or someone close to him.
+- Problem: Esra wird traditionell mit Chronika in Verbindung gebracht, ist aber nicht als Verfasser bezeugt; sprachliche und inhaltliche Gemeinsamkeiten mit Esra-Nehemia entscheiden die Autorschaft nicht. Die Vorlage ist zu Recht vorsichtig, könnte aber die Ungewissheit ausdrücklich nennen.
+- Beleg: 1. Chronika 9; 2. Chronika 36,22–23; Esra 1,1–3; 1. Chronika 3,17–24.
+- Vorschlag EN: Its author is unknown; Jewish tradition associates Chronicles with Ezra, but the evidence does not establish this.
+- Vorschlag DE: Sein Verfasser ist unbekannt. Jüdische Überlieferung bringt die Chronik mit Esra in Verbindung, doch die Belege erlauben keine sichere Zuordnung.
+- Gewicht: kleiner Hinweis
+
+### Teil 13, Die Bundeslade und die Volkszählung
+- Im Englischen steht: 13–17 · The ark and the covenant.
+- Problem: Der Tod Ussas beim ersten Transport und Davids Korrektur danach (Kapitel 13 und 15) sind für das Thema der gottgemässen Anbetung wesentlich. Ebenso ist Kapitel 21 mit der Volkszählung der Übergang zur Tempelstätte. Im umfassenden Abschnitt 18–29 fehlt dieser Schlüsselgedanke.
+- Beleg: 1. Chronika 13,7–14; 15,11–15; 21,1–22,1; 2. Samuel 24,1.
+- Vorschlag EN: After Uzza’s death, David brings the ark in the way God commanded. Later the census brings judgment, and the place of sacrifice becomes the site of the future temple.
+- Vorschlag DE: Nach Ussas Tod bringt David die Lade auf die von Gott gebotene Weise nach Jerusalem. Später führt die Volkszählung zum Gericht, und der Ort des Opfers wird zur Stätte des künftigen Tempels.
+- Gewicht: wichtig
+
+### Teil 13, Der verheissene Sohn
+- Im Englischen steht: The promise of a son whose throne will be established for ever (1 Chronicles 17:12–14) is fulfilled only in him.
+- Problem: Das Hausbau-Motiv bezieht sich im unmittelbaren Zusammenhang auf Salomo; das ewige Königtum findet seine endgültige Erfüllung in Jesus. ‹Only› kann die ausdrücklich bezeugte erste Erfüllung in Salomo ausschliessen.
+- Beleg: 1. Chronika 17,11–14; 22,9–10; 28,5–7; Lukas 1,32–33.
+- Vorschlag EN: The promise has an initial realization in Solomon, who builds God’s house, and its final, everlasting fulfilment in Christ.
+- Vorschlag DE: Die Verheissung erfüllt sich zunächst in Salomo, der Gottes Haus baut, und findet ihre endgültige, ewige Erfüllung in Christus.
+- Gewicht: wichtig
