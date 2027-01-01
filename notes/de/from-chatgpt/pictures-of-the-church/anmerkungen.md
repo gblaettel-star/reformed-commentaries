@@ -810,3 +810,132 @@
 - Beleg: Johannes 8,12 und 20,21, Kolosser 2,15, 2. Korinther 3,3, Jesaja 53,3, Epheser 2,17–19.
 - Vorschlag: EN Each picture brings us back to Christ in a different way. He is the light we reflect, the victor in whose strength we stand and the author of the letter our neighbours read. DE Jedes Bild führt uns auf seine Weise zu Christus zurück. Er ist das Licht, das wir widerspiegeln, der Sieger, in dessen Kraft wir standhalten, und der Verfasser des Briefes, den unsere Nachbarn lesen.
 - Gewicht: wichtig
+
+## Teil 10
+
+### Teil 10, Einleitung – wie Johannes erzählt
+- Im Englischen steht: But the Bible lets us see the end of the story, and there the church is so glorious that John needs two pictures at once to describe her: a bride and a city.
+- Problem: Der Einstieg lebt vom Gegensatz zum unscheinbaren Versammlungsraum. Johannes erklärt aber nicht, dass ihm ein einziges Bild nicht ausgereicht hätte. Der Engel selbst führt ihn von der Braut zur Stadt. Diesen überraschenden Wechsel kann man erzählen, ohne Johannes ein Motiv zuzuschreiben.
+- Beleg: Offenbarung 21,2.9–10, im Kontrast zu 17,1–5.18.
+- Vorschlag: EN An angel offers to show John the bride of the Lamb. What John sees is a city coming down from heaven. DE Ein Engel will Johannes die Braut des Lammes zeigen. Was Johannes dann sieht, ist eine Stadt, die vom Himmel herabkommt.
+- Gewicht: kleiner Hinweis
+
+### Teil 10, Eine Braut und eine Stadt – die beiden Perspektiven
+- Im Englischen steht: The bride is the city, and the city is the bride.
+- Problem: Die Gleichsetzung ist in Vers 9–10 gut begründet. Vers 2 beginnt mit einem Vergleich, dann zeigt der Engel die Stadt selbst als Braut. Die Stadt ist zugleich Heimat der Erlösten. Das Bild darf weder zu einer reinen Ortsbeschreibung noch zu einer Aussage ausschliesslich über Menschen verengt werden. Die neue Erde gehört zur Vision. Der Gegenpol Babylon würde die Treue der Braut noch deutlicher machen.
+- Beleg: Offenbarung 17,1–5.18, 19,1–9 und 21,1–3.9–10.24–27.
+- Vorschlag: EN John sees both a people loved by the Lamb and a home where God lives with them on the new earth. DE Johannes sieht ein Volk, das vom Lamm geliebt wird, und zugleich eine Heimat auf der neuen Erde, wo Gott bei diesen Menschen wohnt.
+- Gewicht: kleiner Hinweis
+
+### Teil 10, Eine Braut und eine Stadt – Tore und Fundamente
+- Im Englischen steht: The people of the second chapter are gathered: on the gates are the names of Israel’s twelve tribes, and on the foundations “the twelve names of the twelve apostles of the Lamb” (Revelation 21:14).
+- Problem: Die Zuordnung stimmt. Vers 12 nennt die Stämme, Vers 14 die Apostel auf den Grundsteinen der Mauer. Der bisherige Beleg deckt nur die zweite Hälfte ab. Hesekiel 48 ist der naheliegende Hintergrund. Die Namen Israels bleiben sichtbar. Die eine Stadt stützt die Einheit in den Teilen 2 und 8. Sie ist keine selbständige Entscheidung aller Fragen zur Zukunft Israels. ‹At last› meint das Sichtbarwerden der Einheit, nicht deren erstmaliges Entstehen.
+- Beleg: Hesekiel 48,30–35, Offenbarung 21,12–14, Epheser 2,14–22. Vers 12 steht im Anhang unter Offenbarung 21,1–27.
+- Vorschlag: EN The gates bear the names of Israel’s twelve tribes. The foundations of the wall bear the names of the Lamb’s twelve apostles (Revelation 21:12–14). What Christ has made one is now visible in a single city. DE Die Tore tragen die Namen der zwölf Stämme Israels. Auf den Grundsteinen der Mauer stehen die Namen der zwölf Apostel des Lammes (Offenbarung 21,12–14). Was Christus vereint hat, wird jetzt in einer einzigen Stadt sichtbar.
+- Gewicht: wichtig
+
+### Teil 10, Eine Braut und eine Stadt – der Würfel
+- Im Englischen steht: The city is a cube, “its length and width and height are equal” (Revelation 21:16), like the Most Holy Place in Solomon’s temple (1 Kings 6:20).
+- Problem: Die quadratische Anlage und die gleichen drei Masse legen einen Würfel nahe. Salomos innerster Raum mass in allen Richtungen zwanzig Ellen. Der Zusammenhang von 1. Könige 6,16–20 klärt das alte Wort Sprachort. Johannes spricht nicht ausdrücklich vom Allerheiligsten. Die Deutung ist stark, denn Gott und das Lamm sind der Tempel, und die Knechte sehen Gottes Angesicht. Die bisherige Formulierung über den fertiggestellten Tempel könnte direkt nach Vers 22 wie ein Widerspruch klingen. Die Pointe ist die ungeteilte Gegenwart Gottes.
+- Beleg: 1. Könige 6,16–20, Offenbarung 21,16.22 und 22,3–4.
+- Vorschlag: EN The city is as long as it is wide and high. Its shape recalls the Most Holy Place in Solomon’s temple. Now the whole city is like that inner sanctuary. God’s servants see his face. DE Die Stadt ist so lang wie breit und hoch. Ihre Gestalt erinnert an das Allerheiligste in Salomos Tempel. Nun gleicht die ganze Stadt diesem innersten Heiligtum. Gottes Diener sehen sein Angesicht.
+- Gewicht: wichtig
+
+### Teil 10, Eine Braut und eine Stadt – Familie und Herde
+- Im Englischen steht: The family is there: “they will be his people, and God himself will be with them as their God” (Revelation 21:3).
+- Problem: Vers 3 bekräftigt die Bundesgemeinschaft. Das Familienbild steht noch deutlicher in Vers 7. Die Verbindung mit der Herde aus Teil 7 ist besonders treffend, weil das Lamm selbst weidet. Auch das Abwischen der Tränen verbindet die beiden Visionen und bereitet die Antwort an verletzte Leser vor.
+- Beleg: Offenbarung 7,17 und 21,3–4.7, vgl. Hesekiel 37,27.
+- Vorschlag: EN The God who promises to live among his people also promises to receive the one who overcomes as his own child. He himself will wipe away their tears. DE Gott verspricht, bei seinem Volk zu wohnen. Wer überwindet, darf als sein Kind bei ihm leben. Gott selbst wird die Tränen seiner Kinder abwischen.
+- Gewicht: kleiner Hinweis
+
+### Teil 10, Aus allen Völkern – Abraham und die grosse Schar
+- Im Englischen steht: Here is the promise kept.
+- Problem: Die Unzählbarkeit erinnert an die Nachkommensverheissung, die Vielfalt an den Segen für die Völker. Das ist eine starke gesamtbiblische Verbindung, kein ausdrückliches Abrahamzitat. Galater 3 begründet den Zusammenhang mit Christus. In Offenbarung 7 selbst erklärt der Älteste die weissen Gewänder durch das Blut des Lammes. Gerade dieser Vers fehlt als Brücke zu Teil 4 und zum Schluss. ‹Jedes Jahrhundert› ist eine Folgerung aus der Lesart der Schar als aller Erlösten. Über die Identität der Schar im Verhältnis zu den 144 000 entscheidet Vers 9 allein nicht.
+- Beleg: 1. Mose 12,3 und 15,5, Galater 3,8.14.29, Offenbarung 5,9 und 7,9–17.
+- Vorschlag: EN The people are beyond counting and come from every nation. We hear an echo of both promises to Abraham. What brings them together? They have washed their robes in the blood of the Lamb (Revelation 7:14). DE Die Menschen sind nicht zu zählen und kommen aus allen Völkern. Darin klingen beide Verheissungen an Abraham an. Was verbindet diese Menschen? Sie haben ihre Gewänder im Blut des Lammes gewaschen (Offenbarung 7,14).
+- Gewicht: wichtig
+
+### Teil 10, Ein ehrlicher Einwand – das Leinen
+- Im Englischen steht: Her splendour is a gift.
+- Problem: Unbedingt den zweiten Halbvers aufnehmen. Die Braut hat sich bereitet, und ihr wurde gegeben, sich zu kleiden. Johannes erklärt, wofür das Leinen steht. Die alte Wendung «die Gerechtigkeiten der Heiligen» meint hier ihre gerechten Taten. Diese Deutung passt zur Betonung der Werke in 14,13. Die Taten sind weder Kaufpreis der Erlösung noch blosse Dekoration. Der Vers darf auch nicht einfach auf zugerechnete Gerechtigkeit umgedeutet werden. Offenbarung 7,14 erklärt die Reinigung im Blut des Lammes, 19,8 hat einen eigenen Akzent. Die Verbindung mit der Gnade, die Frucht schafft, ist eine theologische Synthese. Mit Teil 4 gemeinsam ändern.
+- Beleg: Offenbarung 19,7–8, 7,14 und 14,13, Epheser 2,8–10. Bekenntnis von 1689, 16.2–6.
+- Vorschlag: EN The bride has made herself ready, yet even her wedding clothes are a gift. John tells us what the linen stands for. It is the righteous deeds of the saints. What Christ’s grace has brought to life in his people is now visible in all its beauty. DE Die Braut hat sich bereit gemacht, und doch ist selbst ihr Hochzeitskleid ein Geschenk. Johannes erklärt, wofür das feine Leinen steht. Es sind die gerechten Taten der Heiligen. Was die Gnade Christi in seinem Volk gewirkt hat, wird jetzt in seiner ganzen Schönheit sichtbar.
+- Gewicht: wichtig
+
+### Teil 10, Ein ehrlicher Einwand – wen trifft die Kritik?
+- Im Englischen steht: To say “I love Jesus, but not his bride” is to love him while despising what he died for.
+- Problem: Die stärkste seelsorgerliche Schwäche des Schlusses. Der Einwand beginnt mit Erfahrungen in der Kirche. Die Antwort ersetzt eine solche Klage unvermittelt durch Verachtung der gesamten Braut. Das kann genau diejenigen treffen, deren Klage Christus in den Sendschreiben bestätigt. Nicht alle sieben Gemeinden werden gerügt. Smyrna und Philadelphia erhalten keinen ausdrücklichen Tadel. Christus unterscheidet auch innerhalb einer Gemeinde. Der Schluss sollte die Gemeinde zur Umkehr und die Gleichgültigen zur Liebe rufen, ohne verletzten Menschen eine Haltung zu unterstellen.
+- Beleg: Offenbarung 2,2–5.8–11.20–25 und 3,7–13.19. Vgl. Teile 3 und 7 und ‹Die Gemeinde›, Teil 2.
+- Vorschlag: EN If a church has hurt you, your grief does not mean you despise Christ’s bride. Jesus himself calls churches to repent. Sometimes loving his church begins with listening to those we have failed and putting right what we can. DE Wenn eine Gemeinde dich verletzt hat, heisst deine Trauer darüber noch lange nicht, dass du Christi Braut verachtest. Jesus selbst ruft Gemeinden zur Umkehr. Manchmal beginnt die Liebe zu seiner Gemeinde damit, dass wir den Menschen zuhören, an denen wir schuldig geworden sind, und wiedergutmachen, was wir können.
+- Gewicht: wichtig
+
+### Teil 10, Was das Bild über Christus sagt – Blut und Wort
+- Im Englischen steht: He washed her with his blood and his word.
+- Problem: Der Satz verdichtet mehrere Bilder. Epheser 5 nennt Wasser und Wort. In Offenbarung 7 waschen die Erlösten ihre Gewänder im Blut des Lammes. In Epheser 2 waren Menschen in ihren Sünden tot. Diese Aussagen gehören zusammen, aber die Rollen in den Bildern sind verschieden. Auch beim Weinstock bleibt Christus der Weinstock, die Gläubigen sind die Reben.
+- Beleg: Epheser 2,1–5 und 5,25–27, Offenbarung 7,14, Johannes 15,5.
+- Vorschlag: EN Paul speaks of Christ washing his bride with water through the word. John sees people whose robes are white because they have washed them in the blood of the Lamb. DE Paulus beschreibt, wie Christus seine Braut durch die Waschung mit Wasser durch das Wort reinigt. Johannes sieht Menschen in weissen Gewändern. Sie haben ihre Gewänder im Blut des Lammes gewaschen.
+- Gewicht: kleiner Hinweis
+
+### Teil 10, Was das Bild über Christus sagt – das Lob
+- Im Englischen steht: On that day no one will look at the bride and praise her.
+- Problem: Der absolute Ausschluss ist weder belegt noch nötig. Johannes bestaunt die geschmückte Braut. Paulus erwartet sogar Lob von Gott für seine Diener. Das ist mit dem Lob des Lammes vereinbar. Offenbarung 19,7 setzt die beiden Aussagen positiv nebeneinander. Der Aufruf, Gott zu ehren, ergeht gerade angesichts der bereiten Braut. Der schöne Schlusssatz mit den vielen Gesichtern kann bleiben.
+- Beleg: Offenbarung 19,7–8 und 21,9–11, 1. Korinther 4,5, 2. Thessalonicher 1,10.
+- Vorschlag: EN The sight of the bride in all her beauty will give us every reason to praise the one who loved her and gave himself for her. DE Wenn wir die Braut in ihrer ganzen Schönheit sehen, werden wir allen Grund haben, den zu loben, der sie geliebt und sich für sie hingegeben hat.
+- Gewicht: wichtig
+
+### Teil 10, Für uns – Vergebung
+- Im Englischen steht: Forgive her.
+- Problem: Diese Aufforderung ist nach alltäglichen Enttäuschungen verständlich, nach dem vorangegangenen Einwand aber einseitig. Das Gegenüber kann selbst um Vergebung bitten müssen. Die einzelne Gemeinde auf dem Weg ist nicht mit der vollendeten Braut gleichzusetzen. Den Blick auf die Gesichter unbedingt behalten. Er beantwortet die erste Frage der Einleitung auf besonders schöne Weise.
+- Beleg: Epheser 4,31–32, Matthäus 5,23–24, Offenbarung 2,5.
+- Vorschlag: EN Look at the faces around you. Pray for these people and serve them. Whose forgiveness do you need to ask? Whom can you forgive? Love them for Christ’s sake. DE Schau in die Gesichter der Menschen um dich herum. Bete für sie und diene ihnen. Wen musst du um Vergebung bitten? Wem kannst du vergeben? Liebe diese Menschen um Christi willen.
+- Gewicht: wichtig
+
+### Teil 10, Ein Beispiel – die Sprache der Missionarin
+- Im Englischen steht: One day they will sing before the throne in their own language, and I will hear them.” Then she quotes, quietly, “from every nation, from all tribes and peoples and languages” (Revelation 7:9).
+- Problem: Die schöne Szene darf als persönliche Hoffnung stehen. Offenbarung 7 nennt die Herkunft der Menschen aus vielen Sprachgruppen und ihr gemeinsames lautes Rufen. Die Sprache des künftigen Gesangs wird dort nicht festgelegt. Offenbarung 5 belegt das Lied, aber ebenfalls keine genaue Sprachordnung. Das Beispiel als erfundene Szene kenntlich halten.
+- Beleg: Offenbarung 7,9–10 und 5,9–10.
+- Vorschlag: EN One day I’ll hear them praise the Lamb before his throne. Just think of it. People from the very nation where I first told them about him. DE Eines Tages werde ich hören, wie sie vor dem Thron das Lamm loben. Stell dir das vor. Menschen aus dem Volk, dem ich damals von ihm erzählt habe.
+- Gewicht: kleiner Hinweis
+
+## Gesamtprüfung von «Bilder der Gemeinde»
+
+### Redaktioneller Befund
+
+Die Einleitung und alle zehn Teile sind vollständig übertragen. Den 157 englischen Absatzblöcken entsprechen 156 deutsche Fliesstextabsätze und die vereinbarte Liste mit zehn Titeln. Alle 87 Zwischenüberschriften, die zehn Linkziele, die Hervorhebungen und die Zahlenangaben der Bibelstellen wurden abgeglichen. Die zehn Titel stimmen mit dem Überblick überein. Die 146 mit doppelten Guillemets markierten Zitate und Teilzitate wurden gegen die ganze Datei bibelstellen.md geprüft, einschliesslich des Anhangs. Der Wortlautabgleich ersetzt nicht die Prüfung des Zusammenhangs. Sonderfälle wie Epheser 4,25 und 1. Johannes 3,1 sind bei den jeweiligen Teilen dokumentiert.
+
+Die Studie hat einen eigenen Schwerpunkt. ‹Die Gemeinde› erläutert, wie eine Gemeinde lebt, entscheidet, tauft und das Abendmahl feiert. ‹Bilder der Gemeinde› hilft den Lesern, dieselben Menschen anders zu sehen. Den Weg von den ersten Vorstellungen beim Wort Kirche über die Gesichter im Raum bis zur unzählbaren Schar würde ich beibehalten. Die folgenden Vorschläge sind für die gemeinsame Überarbeitung beider Sprachen gedacht. Sie sind nicht stillschweigend in die Übersetzung eingeflossen.
+
+### 1. Vor der Veröffentlichung gemeinsam entscheiden
+
+- Teile 2 und 8. In Teil 2 den Gnadenbund nach der baptistischen Lesart erklären und die andere reformierte Sicht fair danebenstellen. Teil 8 muss die Systeme nicht erneut vergleichen. Dort soll der nichtjüdische Leser die Warnung und die Hoffnung von Römer 11,18–24 selbst hören. Die künftige Hinwendung vieler Juden ist eure begründete Erwartung. Weder das Wort Israel in Galater 6,16 noch die Wurzel des Ölbaums sollte als unbestrittene Definition erscheinen.
+- Teile 3, 7 und 10. Die abgetrennte Hand, das verirrte Schaf und der Einwand gegen die Kirche betreffen nicht automatisch denselben Fall. Ein Mensch kann eine Gemeinde aus guten Gründen verlassen haben. Wer fehlt, braucht zuerst jemanden, der zuhört. Die bestehenden Schutzabsätze in Teil 3 und 7 vollständig erhalten. Den Schluss von Teil 10 darauf abstimmen.
+- Teile 4 und 10. In Teil 4 die Vorbereitung der Braut bis Offenbarung 19,8 lesen. In Teil 10 erklären, was das Leinen bedeutet. So wird die Gabe Christi nicht gegen den gelebten Gehorsam ausgespielt. Die Szene mit der Witwe gewinnt noch an Tiefe, wenn Teil 10 den Gott zeigt, der die Tränen abwischt.
+- Teile 5 und 10. Die räumliche Sprache behutsam verwenden. Heute ist die Gemeinde selbst der Tempel. Am Ende sieht Johannes keinen gesonderten Tempelbau. Die Gestalt der Stadt erinnert an das Allerheiligste. Die Linie von der Stiftshütte zur neuen Erde erklärt, warum das ein Höhepunkt ist.
+- Teile 1, 8 und 9. Die Grenzen der Bilder aus Teil 1 selbst beachten. Jesus ist der Weinstock, wir sind die Reben. Das Heer ist eine Folgerung aus der Waffenrüstung. Christus schreibt den Brief, die Gemeinde ist der Brief. In Teil 8 vor der Anwendung auf schwere Zeiten unbedingt die fruchtlosen Reben und die Warnung in Johannes 15,6 aufnehmen.
+
+### 2. Wo die Schwesterstudie bereits genug sagt
+
+- ‹Die Gemeinde›, Teil 1 und ‹Bilder›, Teil 3. Das Bild der abgetrennten Hand wiederholt sich besonders deutlich. Hier den Fuss sprechen lassen, der sich unzugehörig fühlt und doch dazugehört (1. Korinther 12,15). Das gibt dem zweiten Text eine eigene seelsorgerliche Aufgabe.
+- ‹Die Gemeinde›, Teil 3 und ‹Bilder›, Teil 7. Apostelgeschichte 20 und 1. Petrus 5 gehören in beide Studien. Die Ämterfrage hier auf einen Satz begrenzen. Den gewonnenen Platz für Jesus und den ausgestossenen Mann in Johannes 9,34–35 verwenden. So führt eine konkrete Geschichte zur Hirtenrede.
+- ‹Die Gemeinde›, Teil 6 und ‹Bilder›, Teil 10. Beide schliessen mit fast demselben Appell, die Gemeinde heute wegen ihrer Zukunft zu lieben. In ‹Bilder› lieber mit den Gesichtern schliessen. Der Besucher in der Schulaula aus Teil 5 und die Missionarin aus Teil 10 sehen auf verschiedene Weise dieselbe Gemeinde.
+- Innerhalb der Studie. Die Aufzählung in Teil 1 ist als Wegweiser sinnvoll. In Teil 2 die Deutung des Ölbaums knapp ankündigen. In Teil 8 die schwierigen Verse auslegen. In Teil 10 genügen dann die Namen der Stämme und der Apostel. Kein weiterer Systemvergleich.
+
+### 3. Welches Bild fehlt?
+
+**Erste Wahl: der Leuchter.** In Teil 1 wird er bereits genannt. Offenbarung 1,20 deutet die Leuchter ausdrücklich auf die sieben Gemeinden. Christus ist mitten unter ihnen. An Ephesus zeigt sich, dass Lehrtreue, Ausdauer und das Verlassen der ersten Liebe zusammen vorkommen können. Christus ruft zur Umkehr. Seine Warnung an eine Ortsgemeinde hebt die Hoffnung für die vollendete Braut nicht auf. Ein kurzer Absatz in Teil 10 beim Einwand genügt, alternativ in Teil 9 beim Licht. Nicht an beiden Stellen einfügen.
+
+- Beleg: Offenbarung 1,12–13.20 und 2,1–5.
+- Vorschlag: EN Before John sees the bride, he sees Christ walking among the lampstands, the churches. In Ephesus Jesus praises their endurance and calls them back to their first love. The Lord who will make his bride beautiful already walks among his churches and tells them the truth. DE Bevor Johannes die Braut sieht, begegnet ihm Christus mitten unter den Leuchtern, den Gemeinden. In Ephesus lobt Jesus die Ausdauer der Gemeinde und ruft sie zu ihrer ersten Liebe zurück. Der Herr, der seine Braut schön machen wird, geht schon heute mitten unter seinen Gemeinden umher und sagt ihnen die Wahrheit.
+
+**Zweite Wahl: der eine neue Mensch.** Epheser 2,15 ist in Teil 2 bereits zitiert. Ein Satz zur Versöhnung genügt. Die Gemeinde wird sonst leicht als Sammlung einzelner Menschen verstanden, die jeweils für sich Zugang zu Gott erhalten. Paulus zeigt auch die Versöhnung zwischen Menschen, die zuvor getrennt waren.
+
+- Beleg: Epheser 2,14–18.
+- Vorschlag: EN Christ brings both groups to the Father. On the way he makes peace between them and creates one new humanity in himself. DE Christus führt beide zum Vater. Dabei stiftet er Frieden zwischen ihnen und schafft in sich selbst eine neue Menschheit.
+
+Ein eigenes elftes Kapitel ist aus meiner Sicht nicht nötig. Auch weitere Bilder wie der Pfeiler der Wahrheit und das königliche Priestertum sind bereits in Teil 6 beziehungsweise in den Teilen 2 und 5 verankert.
+
+### 4. Ein möglicher Schluss, der zur Einleitung zurückführt
+
+- Beleg: Epheser 5,25–27, Offenbarung 7,9–10 und 21,2–4.
+- Vorschlag: EN What comes to mind now when you hear the word church? Perhaps you see a face. Someone who made room for you at a table. Someone you have barely noticed. Someone whose forgiveness you need to ask. Look again on Sunday. Christ loved these people and gave himself for them. DE Was siehst du jetzt vor dir, wenn du das Wort ‹Kirche› hörst? Vielleicht ein Gesicht. Jemanden, der dir am Tisch Platz gemacht hat. Jemanden, den du bisher kaum wahrgenommen hast. Jemanden, den du um Vergebung bitten musst. Schau am Sonntag noch einmal hin. Christus hat diese Menschen geliebt und sich für sie hingegeben.
+- Einbau: als Ersatz für den allgemeinen Appell unter ‹Für uns›. Die Missionarin als letzte erzählte Szene und den einen Absatz unter ‹Zum Nachdenken› beibehalten.
