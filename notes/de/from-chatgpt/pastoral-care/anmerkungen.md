@@ -121,3 +121,74 @@
 **EN** You do not have to find a bright ending to every conversation. Paul tells us that Christ himself intercedes for us (Romans 8:34). When you leave the room, his care continues.
 
 **DE** Du musst nicht jedem Gespräch eine fröhliche Wendung geben. Paulus erinnert uns daran, dass Christus selbst für uns eintritt (Römer 8,34). Wenn du aus dem Zimmer gehst, hört seine Fürsorge nicht auf.
+
+## Teil 2 – Kranke besuchen
+
+### Teil 2, Gebet und Salbung mit Öl
+- Im Englischen steht: God heals in answer to prayer, but not always.
+- Problem: Der Übergang von V. 14 zum Vorbehalt übergeht die stärkste Zusage. Der Zusammenhang mit Krankheit, Salbung und Aufrichten legt leibliche Heilung nahe. Vergebung kommt ausdrücklich hinzu. Manche verstehen das Gebet des Glaubens als besondere Gewissheit, dass Gott in diesem Fall heilen wird. Jakobus erläutert eine solche Sondergewissheit nicht. Aus dem Zusammenhang des Briefes verstehen wir Vertrauen auf Gott als Bitte, die sich seinem Willen anvertraut. Die Ältesten sind die Betenden. Der Vers taugt keinesfalls dazu, den Glauben des Kranken zu beurteilen.
+- Beleg: Jakobus 5,13–18 im Anhang der Zitatdatei, Jakobus 4,13–16, 1. Johannes 5,14, 2. Timotheus 4,20.
+- Vorschlag: EN James goes on to promise that the prayer of faith will bring healing and that the Lord will raise the sick person up (James 5:15). So we ask for healing with confidence in the Lord. We cannot promise when he will heal, and we must never blame the sick person if the illness continues. DE Jakobus fährt fort: «Und das Gebet des Glaubens wird den Kranken heilen, und der Herr wird ihn aufrichten, und wenn er Sünden begangen hat, wird ihm vergeben werden» (Jakobus 5,15). Darum bitten wir den Herrn zuversichtlich um Heilung. Wann er heilt, können wir nicht versprechen. Bleibt die Krankheit, dürfen wir dem Kranken dafür nie die Schuld geben.
+- Gewicht: wichtig
+
+### Teil 2, Das Sühnopfer und die Hoffnung auf Heilung
+- Im Englischen steht: Healing now is not guaranteed by the atonement, and no one today can heal at will (2 Corinthians 12:7–10).
+- Problem: Paulus nennt seinen Dorn nicht eindeutig eine Krankheit. Die Antwort Christi trägt den Trost für einen Menschen, dessen Bitte um Befreiung unerfüllt bleibt. Sie beweist für sich weder den Umfang des Sühnopfers noch eine zeitliche Begrenzung der Heilungsgaben. Auch zur Zeit der Apostel waren Gaben dem Willen des Geistes unterstellt. Die Verbindung von Jesaja 53 mit leiblicher Heilung in Matthäus 8 verdient Anerkennung. Die Erlösung des Leibes steht noch aus.
+- Beleg: 2. Korinther 12,7–10, Jesaja 53,4–5, Matthäus 8,16–17, 1. Korinther 12,9–11, Römer 8,23–25 und 1. Korinther 15,42–44.
+- Vorschlag: EN Christ has secured the redemption of our bodies, and we still await its fullness at the resurrection. When Paul pleaded for his thorn to be removed, Christ gave him strength in weakness. If you are still ill, you have not been left to face it alone. DE Christus hat auch unseren Leib erlöst. Dass wir diese Erlösung in ihrer ganzen Fülle erfahren, erwarten wir bei der Auferstehung. Als Paulus darum bat, der Dorn möge weichen, schenkte Christus ihm Kraft in seiner Schwachheit. Wenn du noch krank bist, lässt er dich damit nicht allein.
+- Gewicht: wichtig
+
+### Teil 2, Die Krankensalbung
+- Im Englischen steht: Anointing is not a sacrament.
+- Problem: Das ist unsere reformiert-baptistische Überzeugung. Die nachfolgende Warnung vor einer Eigenkraft des Öls darf nicht als Beschreibung katholischer Lehre erscheinen. Diese versteht die Krankensalbung als von einem Priester gespendetes Sakrament zur Stärkung, zum Frieden und zur Vereinigung mit Christi Leiden. Körperliche Genesung wird nur erbeten, sofern sie dem Heil dient. Das Sakrament ist nicht auf die letzten Minuten des Lebens beschränkt. Die konfessionelle Differenz liegt im Sakramentsverständnis.
+- Beleg: [Bekenntnis von 1689, Kap. 28](https://www.the1689confession.com/1689/chapter-28), [Katechismus der Katholischen Kirche 1526–1532](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/in_brief.html).
+- Vorschlag: EN Roman Catholics understand anointing as a sacrament through which Christ strengthens seriously ill people, without promising recovery in every case. We believe Christ gave his church two ordinances, baptism and the Lord’s Supper. We understand anointing as an act of prayerful care. DE Nach katholischem Verständnis ist die Krankensalbung ein Sakrament, durch das Christus Schwerkranke stärkt. Eine Genesung ist damit nicht in jedem Fall zugesagt. Wir sind überzeugt, dass Christus seiner Gemeinde zwei Anordnungen gegeben hat, die Taufe und das Abendmahl. Die Salbung verstehen wir als Zeichen betender Fürsorge.
+- Gewicht: wichtig
+
+### Teil 2, Was das Öl bedeutet
+- Im Englischen steht: Elders may anoint when asked, without suggesting the oil has power of its own.
+- Problem: Der Kranke ruft die Ältesten. Eine gesonderte Bitte um Öl steht im Text nicht. Jakobus verbindet das Gebet ausdrücklich mit der Salbung im Namen des Herrn. Wer die Praxis bis heute bejaht, kann gut begründet fragen, warum sie nur als zulässige Möglichkeit erscheint. Der Gebrauch von Öl zur Wundpflege erklärt die medizinische Deutung, reicht aber kaum als Erklärung für die Beauftragung der Ältesten bei Krankheit allgemein. Die Zeichenhandlung ist eine plausible Auslegung, keine ausdrückliche Definition des Jakobus.
+- Beleg: Jakobus 5,14–15, Markus 6,13, Lukas 10,34, [Übersicht zu den Deutungen](https://www.thegospelcoalition.org/article/anoint-sick-with-oil-james-5/).
+- Vorschlag: EN James describes the elders praying over the sick person and anointing them in the Lord’s name. Explain what the oil means and ask whether the person would welcome anointing. It is the Lord who raises the sick person up. DE Jakobus beschreibt, wie die Ältesten über dem Kranken beten und ihn im Namen des Herrn mit Öl salben. Erklärt, was die Salbung bedeutet, und fragt den Kranken, ob er sie möchte. Der Herr ist es, der den Kranken aufrichtet.
+- Gewicht: wichtig
+
+### Teil 2, Sünde bekennen
+- Im Englischen steht: Not all sickness comes from sin (John 9:2–3), but a visit is a gentle opportunity to ask whether anything weighs on the conscience.
+- Problem: Jesus weist die Vermutung zurück, die angeborene Blindheit sei auf eine konkrete Sünde des Mannes oder seiner Eltern zurückzuführen. In Jakobus 5,15 steht die Vergebung unter einer Bedingung, und V. 16 beschreibt ein gegenseitiges Bekenntnis. Weder eine Suche nach verborgener Schuld noch ein einseitiges Verhör am Krankenbett lässt sich daraus ableiten. Der Übergang mit but kann trotz guter Absicht den gerade zurückgewiesenen Verdacht wieder wecken.
+- Beleg: Johannes 9,1–3, Jakobus 5,15–16, 1. Johannes 1,9.
+- Vorschlag: EN We must not infer personal guilt from illness. If someone wants to speak about a burden on their conscience, listen in private and point them to Christ’s forgiveness. A confession is not the price of healing. DE Aus einer Krankheit dürfen wir nicht auf persönliche Schuld schliessen. Möchte jemand darüber sprechen, was sein Gewissen belastet, hör ihm unter vier Augen zu und weise ihn auf die Vergebung bei Christus hin. Ein Bekenntnis ist nicht der Preis für Heilung.
+- Gewicht: wichtig
+
+### Teil 2, Das Abendmahl zu Hause
+- Im Englischen steht: Include them in church life by recording sermons, bringing the Lord’s Supper to the home where your church practises this, and asking them to pray for others.
+- Problem: Der Vorbehalt ist wichtig. Das Abendmahl ist gemeinsames Handeln der Gemeinde. Einige Gemeinden verstehen darunter zwingend die reguläre Versammlung, andere ermöglichen eine Feier mit einer kleinen Gruppe unter Leitung der Gemeinde am Krankenbett. Das Bekenntnis sagt nicht ausdrücklich, wie viele anwesend sein müssen. Die deutsche Formulierung betont das gemeinsame Feiern, damit kein blosser Transport der Elemente nahegelegt wird. Kein Besucher sollte zu einer eigenmächtigen Feier ermuntert werden.
+- Beleg: 1. Korinther 10,16–17 und 11,17–34, [Bekenntnis von 1689, Kap. 30, besonders Abs. 3](https://www.the1689confession.com/chapter-30).
+- Vorschlag: EN Ask the elders how your church includes those who cannot attend. Where the church celebrates the Lord’s Supper at home with a sick member, let it be a shared meal of remembrance under the church’s care. DE Frag die Ältesten, wie eure Gemeinde diejenigen einbezieht, die nicht mehr kommen können. Wo die Gemeinde mit einem Kranken zu Hause das Abendmahl feiert, soll es eine gemeinsame Feier unter ihrer Leitung sein, bei der ihr euch an Christus erinnert.
+- Gewicht: wichtig
+
+### Teil 2, Wenn eine Krankheit bleibt
+- Im Englischen steht: Those who suffer often have the deepest ministry of prayer.
+- Problem: Die Würdigung ist schön. Der Superlativ kann jedoch einen neuen geistlichen Leistungsdruck erzeugen. Gerade wer nicht mehr beten kann, ist in Römer 8,26 mitgemeint. Ebenso ist die nachlassende Aufmerksamkeit der Gemeinde eine Gefahr, kein unvermeidlicher Verlauf.
+- Beleg: Römer 8,26–27 und 34, 1. Korinther 12,22–26.
+- Vorschlag: EN Some who live with illness quietly sustain others in prayer. On days when you have no words to pray, the Spirit himself intercedes for you. DE Manche Menschen, die mit einer Krankheit leben, tragen andere in aller Stille im Gebet. An Tagen, an denen dir selbst die Worte zum Beten fehlen, tritt der Geist für dich ein.
+- Gewicht: kleiner Hinweis
+
+### Was hier fehlt
+
+#### Eine Frage, die ein Nein zulässt
+
+**EN** When you are alone together, you might ask, ‘Is there anything you’d like to talk about or pray about? It’s fine if you’d rather just have some company.’ If the person says no, stay just as gladly.
+
+**DE** Wenn ihr unter euch seid, kannst du fragen: ‹Gibt es etwas, worüber du gern reden oder beten möchtest? Wenn du lieber einfach ein bisschen Gesellschaft hättest, ist das auch gut.› Sagt der Kranke Nein, bleib genauso gern bei ihm.
+
+#### Ein Wort für den Kranken
+
+**EN** Perhaps you have prayed for years and still wake up in pain. Your pain is no measure of Christ’s love for you. The one who gave his life for you is praying for you even now (Romans 8:34–39).
+
+**DE** Vielleicht betest du schon seit Jahren und wachst immer noch mit Schmerzen auf. Wie sehr Christus dich liebt, lässt sich an deinen Schmerzen nicht ablesen. Der sein Leben für dich gegeben hat, tritt auch jetzt für dich ein (Römer 8,34–39).
+
+#### Wenn aus Wochen Monate werden
+
+**EN** Instead of leaving the next visit to chance, ask, ‘Would it help if I brought supper every other Tuesday? I can leave it at the door when you’re too tired for a visit.’ Check again after a few weeks to see what still helps.
+
+**DE** Überlass es nicht dem Zufall, wann ihr euch wiederseht. Frag zum Beispiel: ‹Wäre es dir eine Hilfe, wenn ich jeden zweiten Dienstag das Abendessen bringe? Wenn du zu müde für einen Besuch bist, stelle ich es dir gern vor die Tür.› Frag nach ein paar Wochen wieder, was noch hilfreich ist.
