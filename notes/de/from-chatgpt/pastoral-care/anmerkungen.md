@@ -192,3 +192,95 @@
 **EN** Instead of leaving the next visit to chance, ask, ‘Would it help if I brought supper every other Tuesday? I can leave it at the door when you’re too tired for a visit.’ Check again after a few weeks to see what still helps.
 
 **DE** Überlass es nicht dem Zufall, wann ihr euch wiederseht. Frag zum Beispiel: ‹Wäre es dir eine Hilfe, wenn ich jeden zweiten Dienstag das Abendessen bringe? Wenn du zu müde für einen Besuch bist, stelle ich es dir gern vor die Tür.› Frag nach ein paar Wochen wieder, was noch hilfreich ist.
+
+## Teil 3 – Sterbende begleiten
+
+### Teil 3, Der Tod als besiegter Feind
+- Im Englischen steht: The Christian faces death as a defeated enemy (1 Corinthians 15:54–57).
+- Problem: Die Gewissheit ist gut begründet. V. 54 setzt die volle Erfüllung aber ausdrücklich bei der Verwandlung des sterblichen Leibes an. Der Tod bleibt bis dahin ein Feind. Ein Sterbender, der sich fürchtet, braucht den Sieg Christi nicht durch eigene Furchtlosigkeit zu beweisen.
+- Beleg: 1. Korinther 15,20–26.50–57, Hebräer 2,14–15.
+- Vorschlag: EN Christ is risen, and his victory is sure. Death is still an enemy, and you may be afraid. When Christ raises us, death will have lost its last hold on us. DE Christus ist auferstanden, und sein Sieg steht fest. Der Tod ist noch ein Feind, und du darfst Angst haben. Wenn Christus uns auferweckt, wird der Tod auch seine letzte Macht über uns verlieren.
+- Gewicht: wichtig
+
+### Teil 3, Bei Christus sein
+- Im Englischen steht: “To depart and be with Christ … is far better” (Philippians 1:23).
+- Problem: Der Kern des Zitats stimmt. Das alte abscheiden meint sterben. Im Zusammenhang ringt Paulus zwischen der Aussicht, bei Christus zu sein, und dem fruchtbaren Dienst für andere. Er spricht keinem Kranken die Pflicht zu, möglichst bald sterben zu wollen. Gerade vor dem Abschnitt zur Suizidhilfe sollte klar sein, worin das Bessere liegt.
+- Beleg: Philipper 1,20–26.
+- Vorschlag: EN What Paul longs for is to be with Christ. In the very next breath he tells his friends how much it matters to him to go on living for their sake. DE Paulus sehnt sich danach, bei Christus zu sein. Im selben Atemzug sagt er seinen Freunden, wie wichtig es ihm ist, um ihretwillen weiterzuleben.
+- Gewicht: wichtig
+
+### Teil 3, Versöhnung
+- Im Englischen steht: Reconciliation with family, blessing children and grandchildren, and putting affairs in order are all acts of faith.
+- Problem: Ein guter Hinweis kann am Sterbebett zur letzten Aufgabenliste werden. Versöhnung hängt nicht von einem Menschen allein ab. Bei früherem Missbrauch darf niemand eine Begegnung erzwingen. Auch wer nicht mehr sprechen oder Angelegenheiten ordnen kann, darf in Christus ruhen.
+- Beleg: Römer 12,18, Epheser 2,8–10, Lukas 23,42–43.
+- Vorschlag: EN Ask whether there is anyone they would like to see or anything they would like help with. Respect their answer. Their peace with God does not depend on finishing every task or repairing every relationship before they die. DE Frag, wen der Sterbende gern noch sehen möchte und wobei er Hilfe wünscht. Achte seine Antwort. Sein Friede mit Gott hängt nicht davon ab, dass er vor seinem Tod alles erledigt und jede Beziehung in Ordnung bringt.
+- Gewicht: wichtig
+
+### Teil 3, Vertraute Lieder
+- Im Englischen steht: Familiar hymns reach people when words no longer do, even in dementia or near unconsciousness.
+- Problem: Die Formulierung ist zu sicher. Musik kann Erinnerungen und Gefühle wecken, auch schmerzliche. Aus fehlender Reaktion wissen wir weder, dass jemand nichts hört, noch, dass ihn das Lied tröstet. Die Quelle zu Demenz begründet keine Aussage über die bewusste Wahrnehmung bei Sterbenden.
+- Beleg: [Alzheimer’s Society, The activities handbook, Musik und Gesang](https://www.alzheimers.org.uk/sites/default/files/2020-11/AS_77AC_The-Activities-Handbook.pdf#page=39).
+- Vorschlag: EN A familiar hymn may still bring comfort when conversation is difficult. Ask which songs the person loves. Sing softly, and be ready to stop if it seems tiring or upsetting. DE Ein vertrautes Glaubenslied kann noch trösten, wenn ein Gespräch schwerfällt. Frag, welche Lieder dem Menschen lieb sind. Sing leise und hör auf, wenn es ihn anzustrengen oder zu beunruhigen scheint.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Wenn der Glaube unklar ist
+- Im Englischen steht: The thief on the cross was saved in his last hours (Luke 23:42–43); it is never too late while there is breath.
+- Problem: Die Rettung gründet in Jesu eigener Zusage. Lukas nennt den Mann einen Verbrecher, ohne seine Tat als Diebstahl zu bestimmen. Er bekennt seine Schuld und wendet sich vertrauensvoll an Jesus. Die Geschichte ermutigt zum Vertrauen bis zuletzt, garantiert aber weder eine spätere Gelegenheit noch die Rettung durch eine nachgesprochene Formel. Manche Angehörige wissen schlicht nicht, was der Sterbende glaubt. Ein Nein oder Schweigen ist zu respektieren.
+- Beleg: Lukas 23,39–43, Johannes 6,37, 2. Korinther 6,2.
+- Vorschlag: EN Jesus welcomed a dying man who turned to him in the last hours of his life. Ask, ‘Would you like to hear what Jesus promised him?’ If the answer is no, stay and care for the person just as warmly. DE Jesus nahm einen Sterbenden an, der sich in seinen letzten Stunden an ihn wandte. Frag: ‹Möchtest du hören, was Jesus ihm versprochen hat?› Auch wenn der andere Nein sagt, bleib ihm mit derselben Wärme zugewandt.
+- Gewicht: wichtig
+
+### Teil 3, Behandlungsentscheidungen
+- Im Englischen steht: Help them with decisions about treatment, which Christians may weigh with freedom.
+- Problem: Der Absatz spricht zu Angehörigen, doch solange der Patient selbst entscheiden kann, ist sein Wille massgeblich. Andernfalls sind die Patientenverfügung und die zuständige Vertretung zu berücksichtigen. Seelsorger dürfen beim Fragen helfen, aber die medizinische Beurteilung nicht übernehmen. Die Ablehnung belastender Massnahmen bedeutet kein Ende der Fürsorge.
+- Beleg: [Schweizer Bundesamt für Justiz, Formen der Sterbehilfe](https://www.bj.admin.ch/de/die-verschiedenen-formen-der-sterbehilfe), [gesund.bund.de, Patientenverfügung](https://gesund.bund.de/vorsorge-fuer-den-ernstfall).
+- Vorschlag: EN Help the patient and family ask the care team what a treatment can achieve and what burdens it brings. Listen to the patient’s wishes. If treatment that merely prolongs dying is declined, relief of distress and loving care continue. DE Hilf dem Kranken und seinen Angehörigen, das Behandlungsteam zu fragen, was eine Behandlung erreichen kann und wie belastend sie wäre. Achte auf den Willen des Kranken. Wird eine Behandlung abgelehnt, die nur das Sterben verlängert, gehen die Linderung der Beschwerden und die liebevolle Begleitung weiter.
+- Gewicht: wichtig
+
+### Teil 3, Beihilfe zum Suizid in der Schweiz
+- Im Englischen steht: Assisted suicide is legal in Switzerland and elsewhere.
+- Problem: Unbedingt präzisieren. Art. 115 StGB stellt die Verleitung oder Beihilfe aus selbstsüchtigen Beweggründen bei versuchtem oder vollendetem Suizid unter Strafe. Für straflose Hilfe sind insbesondere die Urteilsfähigkeit der betroffenen Person, ihre eigene Ausführung der entscheidenden Handlung und das Fehlen selbstsüchtiger Beweggründe beim Helfer wesentlich. Hinzu kommen bei ärztlicher Mitwirkung weitere rechtliche und standesrechtliche Vorgaben. Tötung auf Verlangen bleibt nach Art. 114 strafbar. Die pauschale englische Formulierung ist in der Übersetzung bewusst erkennbar geblieben, sollte aber vor Veröffentlichung ersetzt werden.
+- Beleg: [Bundesamt für Justiz, Art. 114–115 StGB](https://www.bj.admin.ch/de/die-verschiedenen-formen-der-sterbehilfe), [Schweizerische Akademie der Medizinischen Wissenschaften, Rechtsrahmen und ärztliche Richtlinien](https://www.samw.ch/de/Ethik/Themen-A-bis-Z/Sterben-und-Tod/Suizidhilfe.html).
+- Vorschlag: EN In Switzerland, assisting a person’s suicide can be lawful under certain conditions. Intentionally killing someone at their request remains a criminal offence. DE In der Schweiz kann Beihilfe zum Suizid unter bestimmten Voraussetzungen straffrei sein. Einen Menschen auf sein Verlangen hin zu töten bleibt strafbar.
+- Gewicht: wichtig
+
+### Teil 3, Deutschland und Österreich
+- Im Englischen steht: Assisted suicide is legal in Switzerland and elsewhere.
+- Problem: Deutschland: Das Bundesverfassungsgericht erklärte 2020 § 217 StGB für nichtig. Das Recht auf selbstbestimmtes Sterben umfasst die Freiheit, freiwillig angebotene Hilfe zu suchen und anzunehmen. Niemand ist zur Hilfe verpflichtet. Tötung auf Verlangen bleibt strafbar. Österreich: Die seit 2022 geltende Regelung unterscheidet strafbare Verleitung und unter Voraussetzungen straflose Hilfe. Für eine Sterbeverfügung verlangt das Gesetz unter anderem Volljährigkeit, Entscheidungsfähigkeit, einen freien Entschluss, eine qualifizierende Erkrankung und ärztliche Aufklärung durch zwei Ärzte, davon einer mit palliativmedizinischer Qualifikation. Die Voraussetzungen der Verfügung sind nicht mit sämtlichen Strafbarkeitsgrenzen des § 78 gleichzusetzen. Auch hier bleibt Tötung auf Verlangen strafbar. Für den Lesetext genügt die kurze Unterscheidung.
+- Beleg: Deutschland: [BVerfG, 26.2.2020, 2 BvR 2347/15](https://www.bundesverfassungsgericht.de/e/rs20200226_2bvr234715.html), [§ 216 StGB](https://www.gesetze-im-internet.de/stgb/__216.html). Österreich: [Sterbeverfügungsgesetz §§ 6–8](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011782), [amtliche Übersicht](https://www.oesterreich.gv.at/de/lexicon/S/Seite.992481), [§ 78 StGB](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002296&Paragraf=78) und [§ 77 StGB](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002296&Paragraf=77).
+- Vorschlag: EN Germany protects the freedom to seek and accept voluntary assistance with a freely chosen suicide. Austria permits assistance under legally defined conditions. Neither country permits one person to kill another at their request. DE In Deutschland ist die Freiheit geschützt, bei einem freiverantwortlichen Suizid freiwillig angebotene Hilfe zu suchen und anzunehmen. In Österreich kann Beihilfe unter gesetzlich geregelten Voraussetzungen straffrei sein. In beiden Ländern bleibt die Tötung auf Verlangen strafbar.
+- Gewicht: wichtig
+
+### Teil 3, Leben und Sterben vor Gott
+- Im Englischen steht: Gently and clearly, the church holds that life belongs to God and we may not take it (Exodus 20:13); see the study Life &amp; Death Ethics.
+- Problem: Das Gebot schützt das Leben vor widerrechtlicher Tötung. Es handelt nicht ausdrücklich von moderner Suizidhilfe. Die Überzeugung, dass unser Leben Gott gehört, lässt sich besonders gut mit Römer 14 begründen. Ein geäusserter Sterbewunsch darf nicht nur mit einer ethischen Position beantwortet werden. Nach der Not fragen und die Person in der Suche nach Hilfe begleiten. Palliativpflege ist auch vor einer solchen Krise wertvoll.
+- Beleg: 2. Mose 20,13, 1. Mose 9,6, Römer 14,7–9. [Bundesamt für Justiz zur Palliativmedizin](https://www.bj.admin.ch/de/die-verschiedenen-formen-der-sterbehilfe).
+- Vorschlag: EN We believe our lives belong to God, and we may not deliberately end a life even at someone’s request. If someone says they want to die, listen. Ask what has become unbearable and help them tell the palliative care team. Stay with them as a church. DE Wir sind überzeugt, dass unser Leben Gott gehört. Darum dürfen wir es auch auf Wunsch eines Menschen nicht gezielt beenden. Wenn jemand sagt, er möchte sterben, hör ihm zu. Frag, was für ihn unerträglich geworden ist, und hilf ihm, es dem Palliativteam zu sagen. Bleibt ihm als Gemeinde nahe.
+- Gewicht: wichtig
+
+### Teil 3, Die Trauerfeier
+- Im Englischen steht: Help plan a service that honours the person and proclaims Christ’s resurrection clearly, for many hear the gospel at funerals who hear it nowhere else.
+- Problem: Die Zeitangabe ein bis zwei Tage ist ein sinnvoller Anhaltspunkt für eine erste Kontaktaufnahme. Ein Besuch braucht das Einverständnis der Familie. Bei unklarem Glauben des Verstorbenen weder eine unbelegte Heilsgewissheit vermitteln noch ein Verdammungsurteil sprechen. Die Hoffnung darf konkret sein, weil sie in der Auferstehung Jesu gründet. Die Familie ist keine Gelegenheit für Druck auf ein gefangenes Publikum.
+- Beleg: 1. Korinther 15,1–8.20–23, Johannes 11,21–27.32–36, 1. Korinther 4,5.
+- Vorschlag: EN Ask the family when a visit would help. At the funeral, speak truthfully and gratefully about the person who died. Where their faith is unknown, leave judgment to God and speak clearly of the risen Christ and his invitation to those who are grieving. DE Frag die Angehörigen, wann ihnen ein Besuch guttun würde. Sprich bei der Trauerfeier ehrlich und dankbar über den verstorbenen Menschen. Wo du seinen Glauben nicht kennst, überlass das Urteil Gott. Sprich klar davon, dass Christus auferstanden ist und Trauernde zu sich einlädt.
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+#### Wenn ein Christ Angst vor dem Sterben hat
+
+**EN** If someone whispers, ‘I thought I would have more faith than this,’ sit with them. You might say, ‘You can tell Jesus how afraid you are. He gave his life for you and rose again. Even now he is praying for you’ (Romans 8:34–39).
+
+**DE** Wenn jemand flüstert: ‹Ich dachte, mein Glaube wäre stärker›, bleib bei ihm. Vielleicht kannst du sagen: ‹Du darfst Jesus sagen, wie viel Angst du hast. Er hat sein Leben für dich gegeben und ist auferstanden. Auch jetzt tritt er für dich ein› (Römer 8,34–39).
+
+#### Das Evangelium in wenigen Worten
+
+**EN** If the person would like to hear about Jesus, you might say, ‘Jesus Christ died for our sins and rose again. You can come to him as you are and ask him to forgive you. Would you like me to read what he said to the man beside him on the cross?’ Then give them time to answer.
+
+**DE** Wenn der Sterbende von Jesus hören möchte, kannst du sagen: ‹Jesus Christus ist für unsere Sünden gestorben und auferstanden. Du darfst so zu ihm kommen, wie du bist, und ihn um Vergebung bitten. Möchtest du hören, was er dem Mann neben ihm am Kreuz gesagt hat?› Lass ihm Zeit zu antworten.
+
+#### Für Angehörige nach einem Suizid
+
+**EN** If someone you love has died by suicide, you may be replaying your last conversation and wondering what you missed. Those questions are not proof that you are to blame. You do not owe the church an account of the death. Tell a trusted pastor or biblical counsellor what you are carrying, and ask someone to stay with you today.
+
+**DE** Wenn sich ein Mensch, den du liebst, das Leben genommen hat, gehst du vielleicht euer letztes Gespräch immer wieder durch und fragst dich, was du übersehen hast. Diese Fragen beweisen nicht, dass du schuld bist. Du musst der Gemeinde nicht erklären, wie es dazu kam. Erzähl einem Pastor oder biblischen Seelsorger deines Vertrauens, was dich belastet, und bitte jemanden, heute bei dir zu bleiben.
