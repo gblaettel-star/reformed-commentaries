@@ -141,3 +141,51 @@
 - Vorschlag EN: Jesus' words to Peter may also remind us of the distinction, although John does not identify the basin as their background. The priests were washed at ordination and washed their hands and feet whenever their service required it.
 - Vorschlag DE: Jesu Worte an Petrus können uns ebenfalls an diesen Unterschied erinnern, obwohl Johannes das Waschbecken nicht als Hintergrund nennt. Die Priester wurden bei ihrer Weihe gewaschen und wuschen Hände und Füsse, wann immer ihr Dienst es erforderte.
 - Gewicht: kleiner Hinweis
+
+### Teil 4, Der Leuchter
+- Im Englischen steht: On the left as you entered, on the south side (Exodus 40:24), stood the lampstand […] hammered from a single block of pure gold weighing a talent, over thirty kilograms […] The priests tended the lamps “from evening to morning before the LORD” (Exodus 27:21), trimming and refilling them each morning and lighting them each evening.
+- Problem: Ein Talent umfasst ausdrücklich auch die Geräte (25,39), nicht den Leuchter allein. Die ungefähren Gewichts- und Längenangaben sind plausibel. Die Dauer des Brennens ist nicht ganz eindeutig: 27,20 spricht von beständigem Licht, 27,21 von Abend bis Morgen. 3. Mose 24,2–4 wiederholt dies. Der Text beschreibt morgens das Zurichten, abends das Anzünden, nicht ausdrücklich das tägliche Nachfüllen.
+- Beleg: 2. Mose 25,39; 27,20–21; 30,7–8; 3. Mose 24,2–4; 1. Samuel 3,3.
+- Vorschlag EN: The lampstand and its tools were made from a talent of pure gold, over thirty kilograms. The priests tended the lamps in the morning and lit them in the evening; Scripture requires regular light before God from evening to morning.
+- Vorschlag DE: Der Leuchter und seine Geräte wurden aus einem Talent reinen Goldes gefertigt, über dreissig Kilogramm. Die Priester richteten die Lampen morgens her und zündeten sie abends an. Die Schrift gebietet das regelmässige Licht vor Gott von Abend bis Morgen.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Der Räucheraltar
+- Im Englischen steht: Coals came from the bronze altar, so the fire of sacrifice lit the incense. […] This altar belonged closely to the inner room, and Hebrews mentions it with the Most Holy Place (Hebrews 9:4).
+- Problem: Der Versöhnungstag bezeugt das Holen von Kohlen vom Altar (3. Mose 16,12), aber das tägliche Räuchern wird nicht in diesem Detail beschrieben. Hebräer 9,4 hat thymiatērion, entweder Räucherfass (Elberfelder 1905) oder Räucheraltar; falls Altar gemeint, erklärt die kultische Zugehörigkeit zum Allerheiligsten plausibel, warum er hier erwähnt wird, obwohl er davor stand. Diese Frage sollte gerade auf Deutsch genannt werden.
+- Beleg: 2. Mose 30,6–10; 40,26; 3. Mose 16,12–13; Hebräer 9,3–4; 1. Könige 6,22.
+- Vorschlag EN: On the Day of Atonement the priest took coals from the altar. Hebrews 9:4 mentions a golden incense vessel or altar in connection with the Most Holy Place. The altar itself stood outside the veil but was closely associated with the inner room.
+- Vorschlag DE: Am grossen Versöhnungstag nahm der Priester Kohlen vom Altar. Hebräer 9,4 nennt im Zusammenhang mit dem Allerheiligsten ein goldenes Räucherfass oder einen Räucheraltar. Der Altar selbst stand vor dem Vorhang, gehörte aber eng zum inneren Raum.
+- Gewicht: wichtig
+
+### Teil 4, In Christus erfüllt: Das Licht und das Räucherwerk
+- Im Englischen steht: Revelation names the lampstand directly. […] That is level one. The churches are the lampstands, and the risen Christ, dressed like a priest, walks among them as the priests walked among the lamps, trimming and tending.
+- Problem: Offenbarung 1,20 deutet sieben einzelne Leuchter ausdrücklich als sieben Gemeinden; den einen siebenarmigen Leuchter der Stiftshütte nennt sie nicht. Die priesterliche Gewandung ist eine mögliche Anspielung neben Daniel 7 und 10. Das Kürzen der Dochte durch Christus ist eine Anwendung, keine ausdrückliche Deutung. Ähnlich wird das Räucherwerk der himmlischen Vision ausdrücklich als Gebete gedeutet, der mosaische Räucheraltar aber nicht direkt.
+- Beleg: 2. Mose 25,31–40; Sacharja 4; Daniel 10,5–6; Offenbarung 1,12–20; 2,1.5; 5,8; Psalm 141,2.
+- Vorschlag EN: Revelation explicitly identifies its seven lampstands with the churches (level one). This imagery recalls the sanctuary lampstand, and the priestly care of the lamps offers a fitting picture of Christ's care for his churches (level two).
+- Vorschlag DE: Die Offenbarung bezeichnet ihre sieben Leuchter ausdrücklich als die Gemeinden (Stufe 1). Dieses Bild erinnert an den Leuchter des Heiligtums. Wie die Priester für die Lampen sorgten, so sorgt Christus für seine Gemeinden: ein gut begründetes Bild (Stufe 2).
+- Gewicht: wichtig
+
+### Teil 4, In Christus erfüllt: Fürbitte
+- Im Englischen steht: In heaven an angel is given “much incense to offer with the prayers of all the saints” (Revelation 8:3), as if something must be added to make them fragrant.
+- Problem: Der Text zeigt Räucherwerk mit den Gebeten, sagt aber nicht, dass ihre Qualität erst durch einen Zusatz ausreicht. Auch wird der Engel nicht mit Christus identifiziert. Die unmittelbar folgende Antwort auf die Gebete (8,5) ist Gericht. Christi Fürbitte ist gewiss, die Zuordnung in dieser Vision bleibt eine vorsichtige Anwendung.
+- Beleg: Offenbarung 8,3–5; Hebräer 7,25; 4,14–16.
+- Vorschlag EN: The vision shows the prayers of the saints rising before God together with incense. It may remind us of Christ's intercession, though Revelation does not identify the incense with it. Hebrews assures us that Christ always intercedes for his people.
+- Vorschlag DE: In der Vision steigen die Gebete der Heiligen zusammen mit Räucherwerk vor Gott auf. Das kann uns an Christi Fürbitte erinnern, auch wenn die Offenbarung das Räucherwerk nicht damit gleichsetzt. Der Hebräerbrief versichert uns, dass Christus immer für die Seinen eintritt.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Die kleinen Geräte: Anzahl
+- Im Englischen steht: when the exiles returned, Cyrus sent the vessels home, 5,400 of them, counted one by one (Ezra 1:7–11).
+- Problem: Die Gesamtsumme von 5400 ist richtig wiedergegeben; die in 1,9–10 aufgezählten Zahlen ergeben allerdings 2499. Möglich sind eine unvollständige Liste oder Überlieferungsprobleme. «Counted one by one» ist nicht ausgesprochen, wohl aber das Zählen.
+- Beleg: Esra 1,8–11.
+- Vorschlag EN: When the exiles returned, Cyrus sent the vessels home; Ezra records a total of 5,400.
+- Vorschlag DE: Als die Weggeführten zurückkehrten, liess Kores die Gefässe zurückbringen. Esra nennt eine Gesamtzahl von 5400.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Die kleinen Geräte: Sacharja 14
+- Im Englischen steht: That day has dawned. In Christ the whole church is God’s temple, and every task done for him is holy.
+- Problem: Die Anwendung aus dem Priestertum aller Gläubigen ist gut; Sacharja 14 schildert aber umfassender den endzeitlichen Tag des Herrn, einschliesslich Gericht und universaler Heiligkeit. «That day has dawned» kann ohne «already and not yet» eine zu vollständige Erfüllung suggerieren.
+- Beleg: Sacharja 14,1–21; 1. Korinther 3,16–17; Kolosser 3,17.23; Offenbarung 21,22–27.
+- Vorschlag EN: In Christ we already see a foretaste of that promised holiness. The whole church is God's temple, and every task done for him is holy. We still await the day when all will be holy to the Lord.
+- Vorschlag DE: In Christus erfahren wir schon einen Vorgeschmack dieser verheissenen Heiligkeit. Die ganze Gemeinde ist Gottes Tempel, und jede Aufgabe, die für ihn getan wird, ist heilig. Noch warten wir auf den Tag, an dem alles dem Herrn heilig sein wird.
+- Gewicht: wichtig
