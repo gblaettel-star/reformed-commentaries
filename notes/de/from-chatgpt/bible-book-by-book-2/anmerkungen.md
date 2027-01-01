@@ -983,3 +983,59 @@
 - Vorschlag EN: As one of Christ’s redeemed people, do you trust that God delights in his people and welcomes you in his beloved Son, even when you do not feel it?
 - Vorschlag DE: Vertraust du als einer der Erlösten Christi darauf, dass Gott sich an seinem Volk freut und dich in seinem geliebten Sohn annimmt, auch wenn du dies gerade nicht empfindest?
 - Gewicht: wichtig
+
+### Teil 37, Einleitung
+- Im Englischen steht: The returned exiles had laid the temple’s foundation and then stopped, busy with their own houses.
+- Problem: Haggai benennt falsche Prioritäten ausdrücklich, doch Esra 4,1–5.24 zeigt, dass auch der Widerstand der umliegenden Bevölkerung und politischer Druck zum Baustopp beitrugen. Das Volk war nicht einfach nur am eigenen Wohl interessiert. Eine ausgewogene Darstellung berücksichtigt den äusseren Widerstand, ohne die Verantwortung für die späteren Prioritäten abzuschwächen.
+- Beleg: Esra 3,8–13; 4,1–5.24; 5,1–2; Haggai 1,2–11.
+- Vorschlag EN: The returned exiles had laid the temple’s foundation, but opposition halted the work. Years later, Haggai challenged them for neglecting God’s house while attending to their own.
+- Vorschlag DE: Die Heimgekehrten hatten den Grund zum Tempel gelegt, doch Widerstand brachte die Arbeit zum Stillstand. Jahre später hielt Haggai ihnen vor, dass sie Gottes Haus vernachlässigten, während sie sich um ihre eigenen Häuser kümmerten.
+- Gewicht: kleiner Hinweis
+
+### Teil 37, Der Hintergrund
+- Im Englischen steht: Haggai’s four messages are precisely dated to 520 BC, about eighteen years after the first return.
+- Problem: Die vier Hauptbotschaften sind tatsächlich datiert: Haggai 1,1; 2,1.10.20, alle im zweiten Jahr des Darius I. Auch der Wiederbeginn der Arbeit ist datiert (1,15). 520 v. Chr. ist gesichert; Kores’ Erlass wird gewöhnlich auf 538 v. Chr. datiert, die Rückkehr kann 538/537 erfolgt sein. Die ungefähren achtzehn Jahre sind daher vertretbar, aber präziser auf den Erlass zu beziehen.
+- Beleg: Esra 1,1–5; Haggai 1,1.15; 2,1.10.20; https://www.thegospelcoalition.org/commentary/haggai/.
+- Vorschlag EN: Haggai’s four principal messages are dated to 520 BC, roughly eighteen years after Cyrus’s decree permitting the return.
+- Vorschlag DE: Haggais vier Hauptbotschaften sind auf das Jahr 520 v. Chr. datiert, rund achtzehn Jahre nach dem Erlass des Kores, der die Heimkehr erlaubte.
+- Gewicht: kleiner Hinweis
+
+### Teil 37, Der Aufbau: Grössere Herrlichkeit
+- Im Englischen steht: The new temple seems poor compared with Solomon’s. But God says, “The latter glory of this house shall be greater than the former” (Haggai 2:9).
+- Problem: Die Gegenüberstellung ist richtig. Der Abschnitt verheisst aber gerade auch Gottes Gegenwart und seinen Geist, das Erschüttern von Himmel, Erde und Völkern, die Schätze der Völker sowie Frieden. Haggai 2,7 wurde traditionell mit dem persönlich verstandenen Ersehnten der Völker auf Christus bezogen. Das hebräische Kollektivwort zusammen mit dem Verb im Plural und 2,8 sprechen stark für die Kostbarkeiten bzw. Schätze der Völker. Damit bleibt die christologische Erfüllung möglich, ohne dass das einzelne Wort eine direkte Messiasbezeichnung sein muss.
+- Beleg: Haggai 2,3–9; Esra 6,8–10; Hebräer 12,26–28; https://www.thegospelcoalition.org/commentary/haggai/.
+- Vorschlag EN: The temple looks insignificant beside Solomon’s. Yet God promises his presence, the shaking of the nations, their treasures brought in, greater glory and peace (Haggai 2:4–9).
+- Vorschlag DE: Neben Salomos Tempel erscheint der Neubau unbedeutend. Doch Gott verheisst seine Gegenwart, die Erschütterung der Völker, die Schätze, die sie bringen werden, grössere Herrlichkeit und Frieden (Haggai 2,4–9).
+- Gewicht: wichtig
+
+### Teil 37, Der Aufbau: Rein und unrein
+- Im Englischen steht: Their work had been defiled by their disobedience, but from now on God will bless them.
+- Problem: Haggais Fragen an die Priester zeigen die entscheidende Asymmetrie: Heiligkeit überträgt sich nicht automatisch durch Kontakt, kultische Unreinheit hingegen verunreinigt. Das Volk kann nicht allein durch äusserlichen Tempeldienst heilig werden. Gott verheisst im konkreten Zusammenhang Segen für das Land nach dem Wendepunkt; dies ist keine allgemeine Garantie für Reichtum bei Gehorsam. Die exakte chronologische Zuordnung von 2,18 zum früheren Fundament oder zur Erneuerung der Bauarbeiten ist ebenfalls umstritten.
+- Beleg: Haggai 2,10–19; 1,5–11; 3. Mose 6,27; 4. Mose 19,22; vgl. Hiob 1–2; Philipper 4,11–13.
+- Vorschlag EN: The priests’ answers illustrate that holy work cannot automatically make a disobedient people holy. Yet from this turning point God promises blessing to the returned community (Haggai 2:10–19).
+- Vorschlag DE: Die Antworten der Priester zeigen, dass heilige Arbeit ein ungehorsames Volk nicht von selbst heilig macht. Doch von diesem Wendepunkt an verheisst Gott den Heimgekehrten seinen Segen (Haggai 2,10–19).
+- Gewicht: wichtig
+
+### Teil 37, Der Aufbau: Zorobabel
+- Im Englischen steht: God will make Zerubbabel, of David’s line, like a signet ring.
+- Problem: Die Aussage ist korrekt, doch die Bedeutung des Siegelrings bleibt ohne Gegenüberstellung unklar. Jeremia 22,24–30 bezeichnet Konja (Jechonia) als Siegelring, den Gott von seiner Hand abziehen würde. Bei dessen Nachkommen Zorobabel wird das Bild der göttlichen Erwählung wieder aufgenommen. Zorobabel ist Statthalter, nicht nachweislich König, und das verheissene Erschüttern der Reiche wird nicht als seine eigene Inthronisation erzählt. Das Bild hält die Hoffnung auf Gottes davidische Verheissung offen.
+- Beleg: Haggai 1,1; 2,20–23; Jeremia 22,24–30; 1. Chronika 3,17–19; Matthäus 1,12–13.
+- Vorschlag EN: God chooses Zerubbabel, a Davidic descendant and governor, as his signet ring, recalling and reversing the image of judgment on Jeconiah (Jeremiah 22:24–30; Haggai 2:23). David’s royal hope continues.
+- Vorschlag DE: Gott erwählt Zorobabel, einen Nachkommen Davids und Statthalter, als seinen Siegelring. Damit greift er das Bild des Gerichts über Jechonia auf und kehrt es um (Jeremia 22,24–30; Haggai 2,23). Die Hoffnung auf Davids Königtum bleibt bestehen.
+- Gewicht: wichtig
+
+### Teil 37, Christus im Buch Haggai
+- Im Englischen steht: The greater glory of the second temple came when Christ, God in the flesh, walked in its courts.
+- Problem: Das ist eine traditionsreiche und theologisch schöne Auslegung. Kein NT-Text erklärt jedoch Jesu Betreten des Tempels ausdrücklich zur vollständigen Erfüllung von Haggai 2,9. Ausserdem handelt es sich im NT um den stark umgebauten und erweiterten zweiten Tempel. Haggai 2,6–9 enthält auch die Verheissung des Friedens und die Erschütterung aller Dinge; Hebräer 12,26–28 zitiert ausdrücklich Haggai 2,6 und deutet das Erschüttern auf das bleibende Reich. Johannes 2,19–22 identifiziert Christus selbst als den Tempel. Eine mehrstufige kanonische Erfüllung ist besser begründet als eine ausschliessliche Beschränkung auf seinen Besuch in den Vorhöfen.
+- Beleg: Haggai 2,6–9; Johannes 1,14; 2,19–22; 4,21–24; Hebräer 12,26–28; Offenbarung 21,22.
+- Vorschlag EN: The glory promised by Haggai finds a far greater expression in Christ, who came to the second temple and is himself the true temple (John 2:19–22). Hebrews applies Haggai’s promise of shaking to God’s unshakable kingdom (Hebrews 12:26–28).
+- Vorschlag DE: Die von Haggai verheissene Herrlichkeit findet in Christus einen noch viel grösseren Ausdruck. Er kam in den zweiten Tempel und ist selbst der wahre Tempel (Johannes 2,19–22). Der Hebräerbrief bezieht Haggais Verheissung der Erschütterung auf Gottes unerschütterliches Reich (Hebräer 12,26–28).
+- Gewicht: wichtig
+
+### Teil 37, Zur Anbetung
+- Im Englischen steht: Haggai calls us to put God’s kingdom first, and promises that he is with us in the work: “I am with you, declares the LORD” (Haggai 1:13).
+- Problem: Die heutige Anwendung ist passend, sofern die ursprüngliche Zusage an die mit dem Tempelbau beauftragten Heimgekehrten erkennbar bleibt. Ein heutiges Bauprojekt einer Gemeinde ist nicht mit dem Aufbau dieses Tempels gleichzusetzen, und Gottes Gegenwart garantiert nicht den Erfolg jedes Vorhabens. Das NT begründet die Gegenwart Christi bei den Seinen und bezeichnet die Gemeinde als geistlichen Tempel. Der Reflexionssatz ‹consider your ways› (Haggai 1,5.7) wurde mangels vorgegebenen deutschen Verswortlauts sinngemäss ohne Anführungszeichen wiedergegeben.
+- Beleg: Haggai 1,5.7.13–14; Matthäus 6,33; 28,18–20; Epheser 2,19–22; 1. Petrus 2,4–5; bereitgestellte bibelstellen.md, Teil 37.
+- Vorschlag EN: God assured the returning exiles of his presence as they rebuilt his temple. We likewise put his kingdom first, trusting Christ’s promise to be with us as he builds his people into a spiritual house (Matthew 28:20; 1 Peter 2:5).
+- Vorschlag DE: Gott versicherte den Heimgekehrten beim Wiederaufbau des Tempels seine Gegenwart. Auch wir setzen sein Reich an die erste Stelle und vertrauen Christi Zusage, bei uns zu sein, während er sein Volk zu einem geistlichen Haus aufbaut (Matthäus 28,20; 1. Petrus 2,5).
+- Gewicht: wichtig
