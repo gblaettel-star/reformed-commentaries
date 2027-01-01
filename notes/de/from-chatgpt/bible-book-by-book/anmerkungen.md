@@ -159,3 +159,27 @@
 - Vorschlag EN: Jesus answered each temptation from Deuteronomy (8:3; 6:16; 6:13), obeying where Israel failed.
 - Vorschlag DE: Jesus beantwortete jede Versuchung mit Worten aus dem fünften Buch Mose (8,3; 6,16; 6,13) und blieb dort gehorsam, wo Israel versagte.
 - Gewicht: kleiner Hinweis
+
+### Teil 6, Die Erfüllung der Landverheissung
+- Im Englischen steht: The land is given to the tribes by lot.
+- Problem: Josua 21,45 bezeugt Gottes erfüllte Verheissung, obwohl Josua 13,1 und 23,4–5 noch einzunehmendes Gebiet nennen. Erfüllung im Sinn gewährter Ruhe und zugesprochener Landgabe ist von der noch unvollständigen Besitznahme zu unterscheiden.
+- Beleg: Josua 13,1–7; 21,43–45; 23,4–5.
+- Vorschlag EN: God gives Israel the land and the promised rest, and the tribes receive their allotments, although some territory remains to be possessed.
+- Vorschlag DE: Gott gibt Israel das Land und die verheissene Ruhe, und die Stämme empfangen ihr Erbteil, obwohl noch Gebiete in Besitz zu nehmen sind.
+- Gewicht: wichtig
+
+### Teil 6, Josua und Jesus
+- Im Englischen steht: Joshua and Jesus are the same name, “the LORD saves”. Christ is the greater Joshua who leads his people into the true rest (Hebrews 4:8–10).
+- Problem: Jesus ist die griechische Form des hebräischen Kurznamens Jeschua, verwandt mit Jehoschua; in der griechischen Bibel werden Josua und Jesus mit demselben Namen Iēsous bezeichnet. Hebräer 4 kontrastiert ausdrücklich die durch Josua erreichte Ruhe mit der bleibenden Gottesruhe, nennt Jesus aber hier nicht unmittelbar den grösseren Josua.
+- Beleg: 4. Mose 13,16; Matthäus 1,21; Hebräer 4,8–16.
+- Vorschlag EN: Joshua and Jesus bear the same name in Greek, recalling that the LORD saves. Hebrews contrasts Joshua’s limited rest with the greater rest God provides through Christ.
+- Vorschlag DE: Josua und Jesus tragen im Griechischen denselben Namen, der daran erinnert, dass der Herr rettet. Der Hebräerbrief stellt Josuas begrenzte Ruhe der grösseren Ruhe gegenüber, die Gott durch Christus schenkt.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Anwendung Jerichos
+- Im Englischen steht: What promise of God do you need to trust as you face your own “Jericho” this week?
+- Problem: Die Frage macht eine einmalige heilsgeschichtliche Eroberung leicht zum allgemeinen Bild für persönliche Hindernisse. Sie könnte die gerade ausgesprochene Abgrenzung zum heutigen Kampf unterlaufen und einen Sieg über beliebige Schwierigkeiten suggerieren.
+- Beleg: Josua 6; Hebräer 11,30–31; Epheser 6,10–18.
+- Vorschlag EN: When obedience seems difficult, what has God actually promised his people in Christ, and how can you trust him this week?
+- Vorschlag DE: Wenn dir Gehorsam schwerfällt, was hat Gott seinem Volk in Christus wirklich verheissen, und wie kannst du ihm diese Woche vertrauen?
+- Gewicht: wichtig
