@@ -1095,3 +1095,67 @@
 - Vorschlag EN: Jesus’ entry on a donkey and his piercing fulfil Zechariah’s words. Judas’s thirty pieces of silver also recall Zechariah 11:12–13, though Matthew expressly names Jeremiah in his prophetic quotation (Matthew 27:9–10). Jesus identifies himself with the struck shepherd (Matthew 26:31).
 - Vorschlag DE: Jesu Einzug auf einem Esel und seine Durchbohrung erfüllen Sacharjas Worte. Auch die dreissig Silberstücke des Judas erinnern an Sacharja 11,12–13, obwohl Matthäus in seinem Prophetenzitat ausdrücklich Jeremia nennt (Matthäus 27,9–10). Jesus selbst bezieht das Wort vom geschlagenen Hirten auf sich (Matthäus 26,31).
 - Gewicht: wichtig
+
+### Teil 39, Der Hintergrund
+- Im Englischen steht: Malachi prophesied around 450–430 BC, probably close to Nehemiah’s time, when the temple was rebuilt but zeal had faded.
+- Problem: Die Datierung auf das fünfte Jahrhundert ist plausibel: Der Tempeldienst war wieder eingerichtet, ein persischer Landpfleger wird erwähnt, und die Missstände ähneln denen in Nehemia 13. Ein bestimmtes Verhältnis zu Nehemias Amtszeiten ist jedoch nicht gesichert; das Buch nennt weder einen König noch ein Jahr. So bleibt 450–430 eine häufige Annäherung, nicht ein präziser Befund.
+- Beleg: Maleachi 1,7–8; 2,10–16; 3,8–10; Esra 6,15; Nehemia 13,4–31.
+- Vorschlag EN: Malachi probably prophesied in the fifth century BC, in circumstances resembling Nehemiah’s time. The temple had been rebuilt, but devotion had waned.
+- Vorschlag DE: Maleachi wirkte wahrscheinlich im fünften Jahrhundert v. Chr. unter ähnlichen Verhältnissen wie Nehemia. Der Tempel war wieder aufgebaut, doch die Hingabe hatte nachgelassen.
+- Gewicht: kleiner Hinweis
+
+### Teil 39, Der Aufbau: Gottes Liebe
+- Im Englischen steht: “I have loved you, says the LORD.” The people reply, “How have you loved us?”
+- Problem: Die beiden Fragen geben die Form des Buches gut wieder. Der Kontext setzt die Liebe zu Jakob in Gegensatz zum Gericht über Edom und beginnt damit bei Gottes freier Bundestreue, nicht beim Verdienst Israels. Die Fortführung in Römer 9 betont Gottes Freiheit in der Erwählung. Es handelt sich nicht um einen Aufruf, das heutige jüdische oder irgendein anderes Volk zu verachten.
+- Beleg: Maleachi 1,2–5; 1. Mose 25,23; Römer 9,10–16; 11,28–29.
+- Vorschlag EN: God begins by affirming his covenant love for Israel. When the people question it, he recalls his free choice of Jacob and his judgment on Edom (Malachi 1:2–5).
+- Vorschlag DE: Gott beginnt mit der Zusicherung seiner Bundesliebe zu Israel. Als das Volk diese in Frage stellt, erinnert er an seine freie Erwählung Jakobs und sein Gericht über Edom (Maleachi 1,2–5).
+- Gewicht: kleiner Hinweis
+
+### Teil 39, Der Aufbau: Gebrochene Treue
+- Im Englischen steht: The people marry idolaters and divorce their wives. “For the man who does not love his wife but divorces her, says the LORD, the God of Israel, covers his garment with violence” (Malachi 2:16).
+- Problem: Der erste Satz ist grundsätzlich richtig, aber der Konflikt ist religiöse Untreue und der Bruch des Ehebundes, nicht ethnische Herkunft. Die hebräische Syntax von 2,16 ist schwierig: Die bereitgestellte Elberfelder 1905 folgt der traditionellen Lesart, in der Gott die Entlassung hasst; die englische Vorlage folgt der alternativen Lesart über den Mann, der seine Frau hasst und verstösst. Beide betonen die Treulosigkeit und Gewalt gegen die Ehefrau. Nicht aus der schwierigen Syntax ein absolutes Verbot jeder Scheidung ableiten: Matthäus 19,9 und 1. Korinther 7,15 sind mitzulesen. Niemand muss in einer gefährlichen Situation bleiben. Die deutsche Übersetzung verwendet den vorgegebenen Wortlaut, nicht eine Rückübersetzung der englischen Version.
+- Beleg: Maleachi 2,10–16; Matthäus 19,3–9; 1. Korinther 7,12–15; NET Bible, textkritische Anmerkung: https://classic.net.bible.org/verse.php?book=mal&chapter=2&verse=16.
+- Vorschlag EN: Malachi condemns religious unfaithfulness and the treacherous dismissal of wives (Malachi 2:10–16). The difficult Hebrew wording in verse 16 is translated differently, but it clearly condemns covenant-breaking and violence.
+- Vorschlag DE: Maleachi verurteilt religiöse Untreue und das treulose Verstossen der Ehefrauen (Maleachi 2,10–16). Der schwierige hebräische Wortlaut in Vers 16 wird unterschiedlich übersetzt. Klar ist jedoch, dass Gott den Bundesbruch und die Gewalttat verurteilt.
+- Gewicht: wichtig
+
+### Teil 39, Der Aufbau: Der Bote
+- Im Englischen steht: God will send his messenger to prepare the way, and the Lord will come suddenly to his temple, to refine his people.
+- Problem: Die Zusammenfassung trifft. Wichtig ist der ursprüngliche Perspektivwechsel: Gott sendet den Boten, um seinen eigenen Weg vorzubereiten; dann kommt der Herr bzw. der Bote des Bundes zu seinem Tempel. Die neutestamentliche Anwendung auf Johannes als Wegbereiter Jesu ist ein gewichtiges Zeugnis für Jesu göttliche Identität. 3,5 nennt auch das Gericht über Ehebruch, falsche Eide und die Unterdrückung von Tagelöhnern, Witwen, Waisen und Fremden. Das Kommen des Herrn ist keine blosse tröstliche Tempelvisitation.
+- Beleg: Maleachi 3,1–5; Matthäus 11,10; Markus 1,2–3; Lukas 7,27.
+- Vorschlag EN: God will send his messenger before him; then the Lord, the messenger of the covenant, will come to purify his people and judge injustice (Malachi 3:1–5).
+- Vorschlag DE: Gott wird seinen Boten vor sich her senden. Dann wird der Herr, der Bote des Bundes, kommen, um sein Volk zu reinigen und Unrecht zu richten (Maleachi 3,1–5).
+- Gewicht: wichtig
+
+### Teil 39, Der Aufbau: Kehrt um zu mir
+- Im Englischen steht: They are robbing God in tithes and offerings.
+- Problem: Der Zehnte und die Hebopfer stehen im Zusammenhang des mosaischen Bundes und der Versorgung von Leviten und Tempel. 3,10 ist eine konkrete Zusage an das damalige Bundesvolk, keine allgemeine Finanzregel, nach der Christen durch einen Zehnten Wohlstand beanspruchen können. Das Neue Testament ruft zu grosszügigem, freudigem und verantwortlichem Geben auf, ohne den Zehnten als Pflichtgesetz auf die Gemeinde zu übertragen.
+- Beleg: Maleachi 3,6–12; 4. Mose 18,21–24; 5. Mose 14,22–29; Nehemia 13,10–13; 1. Korinther 16,1–2; 2. Korinther 8–9.
+- Vorschlag EN: Israel has withheld the tithes and offerings required under its covenant (Malachi 3:8–10). Christians likewise honour God by generous, willing giving, but this passage is not a promise of financial prosperity or a binding tithe law for the church.
+- Vorschlag DE: Israel enthält Gott die Zehnten und Hebopfer vor, die sein Bund verlangte (Maleachi 3,8–10). Auch Christen ehren Gott durch grosszügiges und freiwilliges Geben. Die Stelle verheisst aber keinen finanziellen Wohlstand und setzt für die Gemeinde kein verbindliches Zehntengebot ein.
+- Gewicht: wichtig
+
+### Teil 39, Der Aufbau: Kehrt um zu mir
+- Im Englischen steht: A book of remembrance is written for those who fear him. The sun of righteousness will rise with healing, and Elijah will come before the great day.
+- Problem: Der Abschnitt beantwortet die Frage, weshalb der Dienst für Gott scheinbar vergeblich sei (3,13–15). Gott versichert, zwischen den Gerechten und Gottlosen zu unterscheiden. Die Sonne der Gerechtigkeit steht in 4,1–3 im Kontrast zum brennenden Gerichtstag und verheisst endgültige Rettung für Gottesfürchtige, nicht körperliche Heilung jedes einzelnen Gläubigen in diesem Leben. Der Schluss verbindet das Gedenken an Moses Gesetz mit der Elia-Erwartung; die Kapitelzählung ist in der bereitgestellten 1905-Datei vier Kapitel, in vielen modernen deutschen Bibeln drei.
+- Beleg: Maleachi 3,13–18; 4,1–6 (andere Zählung 3,19–24); Lukas 1,17; Offenbarung 21,4.
+- Vorschlag EN: God remembers those who fear him and promises to distinguish the righteous from the wicked. The day will bring judgment and healing deliverance; Israel is to remember Moses’ law and await the promised Elijah (Malachi 3:16–4:6).
+- Vorschlag DE: Gott gedenkt derer, die ihn fürchten, und wird zwischen Gerechten und Gottlosen unterscheiden. Der Tag wird Gericht und heilende Rettung bringen. Israel soll an das Gesetz Moses denken und den verheissenen Elia erwarten (Maleachi 3,16–4,6).
+- Gewicht: wichtig
+
+### Teil 39, Christus im Buch Maleachi
+- Im Englischen steht: Jesus identified John the Baptist as the promised messenger and Elijah (Matthew 11:10, 14). Christ is the Lord who came suddenly to his temple, and the sun of righteousness.
+- Problem: Die Identifikation des Täufers ist ausdrücklich neutestamentlich bezeugt, und Lukas 1,17 ergänzt, dass er im Geist und in der Kraft Elias kommt (keine Reinkarnation). Jesu Erfüllung der Verheissung des kommenden Herrn ist gut begründet. Das NT nennt Jesus hingegen nicht ausdrücklich mit der Bezeichnung Sonne der Gerechtigkeit aus Maleachi; dies ist eine gut begründete christliche Deutung des Bildes der rettenden Ankunft, nicht ein direktes neutestamentliches Zitat. Die Läuterung und das Gericht finden ihre volle Erfüllung nicht allein in Jesu erstem Tempelbesuch.
+- Beleg: Maleachi 3,1–5; 4,2.5–6; Matthäus 11,10.14; 17,10–13; Lukas 1,17.78–79; Hebräer 9,28.
+- Vorschlag EN: Jesus identifies John the Baptist with the promised messenger and with Elijah’s prophetic role. Christ is the coming Lord, and in him we see the ultimate fulfilment of the saving light pictured by the sun of righteousness.
+- Vorschlag DE: Jesus bezeichnet Johannes den Täufer als den verheissenen Boten und als den, der Elias Auftrag erfüllt. Christus ist der kommende Herr. In ihm sehen wir die endgültige Erfüllung des rettenden Lichts, das Maleachi im Bild der Sonne der Gerechtigkeit verheisst.
+- Gewicht: kleiner Hinweis
+
+### Teil 39, Christus im Buch Maleachi
+- Im Englischen steht: After Malachi, there were four hundred years of prophetic silence until John came.
+- Problem: Die rund vier Jahrhunderte bezeichnen sinnvoll die Zeit zwischen dem letzten prophetischen Buch des Alten Testaments in der evangelischen Kanonordnung und Johannes. Die Aussage darf aber nicht bedeuten, Gott habe in dieser Zeit überhaupt nichts getan oder geredet, es habe keine jüdische Glaubensgeschichte und Literatur gegeben oder die genaue Abwesenheit jeglicher prophetischer Rede sei historisch nachgewiesen. 1. Makkabäer 4,46 und 14,41 sind ausserkanonische Zeugnisse einer damaligen Erwartung eines Propheten. Das Buch Maleachi selbst datiert sein Wirken nicht exakt. Auch im NT gibt es prophetische Rede vor der öffentlichen Verkündigung des Täufers (Lukas 1–2).
+- Beleg: Maleachi 4,5–6; Matthäus 11,13–14; Lukas 1,67; 2,25–38; 1. Makkabäer 4,46; 14,41 (als historisches Zeugnis, nicht als kanonische Autorität).
+- Vorschlag EN: About four centuries separate Malachi’s ministry from the coming of John the Baptist. No further prophetic books belong to the Old Testament canon in this intervening period, though God’s people continued to live, pray and wait for his promises.
+- Vorschlag DE: Zwischen Maleachis Dienst und dem Kommen Johannes des Täufers liegen ungefähr vier Jahrhunderte. Aus dieser Zwischenzeit sind uns keine weiteren prophetischen Bücher des alttestamentlichen Kanons überliefert. Gottes Volk lebte, betete und wartete weiterhin auf seine Verheissungen.
+- Gewicht: wichtig
