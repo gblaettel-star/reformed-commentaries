@@ -277,3 +277,59 @@
 - Vorschlag EN: They point to Ezekiel's explicit language of sacrifice and atonement; on the ceremonial reading these rites would purify ritual uncleanness, not secure eternal redemption (compare Hebrews 9:13–14). Some also understand the temple passages in 2 Thessalonians 2 and Revelation 11 literally. We do not think those passages establish a future sacrificial sanctuary, and Hebrews locates the fulfilment of the old worship in Christ's definitive offering. The New Testament nowhere institutes future animal sacrifices as memorials. We therefore read Ezekiel's sacrifices within the prophetic imagery of restored fellowship with God.
 - Vorschlag DE: Sie verweisen darauf, dass Hesekiel ausdrücklich von Opfern und Sühnung spricht. Nach der zeremoniellen Deutung würden diese Handlungen kultische Unreinheit beseitigen, nicht ewige Erlösung erwerben (vgl. Hebräer 9,13–14). Manche verstehen auch die Tempelstellen in 2. Thessalonicher 2 und Offenbarung 11 wörtlich. Wir sind nicht überzeugt, dass diese Stellen ein künftiges Opferheiligtum begründen. Der Hebräerbrief sieht die Erfüllung des früheren Gottesdienstes im endgültigen Opfer Christi. Nirgends setzt das Neue Testament künftige Tieropfer als Gedächtniszeichen ein. Darum lesen wir Hesekiels Opfer in der prophetischen Bildsprache der wiederhergestellten Gemeinschaft mit Gott.
 - Gewicht: wichtig
+
+### Teil 7, Der Stamm Levi
+- Im Englischen steht: They lived on the people’s tithes in forty-eight towns scattered through the tribes (Numbers 35:7), so that God’s word was never far from anyone.
+- Problem: 48 Städte sind richtig, mit Weideland (35,2–7). Die Lehrfunktion ist bezeugt, aber eine garantierte örtliche Nähe des Wortes für jeden Israeliten wird nicht als Zweck der Verteilung genannt. Die Priester waren ebenfalls im Stamm Levi; ihr Anteil an den Zehnten und die übrigen priesterlichen Einkünfte sind zu unterscheiden.
+- Beleg: 4. Mose 18,8–32; 35,1–8; 5. Mose 33,10; Josua 21; Nehemia 8,7–8.
+- Vorschlag EN: They received the people's tithes and were allotted forty-eight towns with pasturelands throughout Israel. Their teaching ministry was thus spread across the nation.
+- Vorschlag DE: Sie erhielten die Zehnten des Volkes und achtundvierzig Städte mit Weideland in ganz Israel. So war ihr Lehrdienst über das Land verteilt.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Der Hohepriester: Schellen
+- Im Englischen steht: so that when he served in the Holy Place the people outside could hear him (Exodus 28:35).
+- Problem: Der Vers sagt, dass der Klang beim Hinein- und Hinausgehen vor dem Herrn gehört werden sollte, damit Aaron nicht sterbe. Wer genau hören sollte, wird nicht gesagt. Das Hören durch das Volk ist möglich, aber nicht ausdrücklich der Grund.
+- Beleg: 2. Mose 28,33–35.
+- Vorschlag EN: The bells were to be heard whenever Aaron entered or left the sanctuary before the Lord, so that he would not die. The text does not specify who heard them.
+- Vorschlag DE: Die Schellen sollten zu hören sein, wenn Aaron vor dem Herrn ins Heiligtum hineinging oder es verliess, damit er nicht sterben musste. Wer sie hören sollte, sagt der Text nicht.
+- Gewicht: wichtig
+
+### Teil 7, Der Hohepriester: Kopfbund
+- Im Englischen steht: Even Israel’s gifts to God were stained with sin, and the high priest’s holiness covered them.
+- Problem: Aaron trägt die Schuld der heiligen Gaben, damit sie vor Gott wohlgefällig sind. Der Text führt dies nicht auf Aarons persönliche Heiligkeit zurück, sondern auf Gottes Einrichtung des geweihten Amtes und Stirnblattes. Die genaue Funktion von Urim und Thummim ist hingegen angemessen vorsichtig dargestellt.
+- Beleg: 2. Mose 28,36–38; 3. Mose 16,6; Hebräer 7,26–27.
+- Vorschlag EN: Even Israel's holy gifts needed to be accepted through God's appointed priest, who bore their guilt. Only Christ, the sinless High Priest, could do this perfectly.
+- Vorschlag DE: Selbst Israels heilige Gaben bedurften der Annahme durch Gottes eingesetzten Priester, der ihre Schuld trug. Nur Christus, der sündlose Hohepriester, konnte dies vollkommen tun.
+- Gewicht: wichtig
+
+### Teil 7, Geweiht und doch schuldig geworden
+- Im Englischen steht: Moses put blood on the right ear, the right thumb and the big toe of the right foot (Leviticus 8:23–24): all that they heard, did and walked towards belonged to God.
+- Problem: Die geistliche Anwendung ist treffend, aber die Deutung wird im Text nicht genannt. Auch bei der Reinigung von Aussatz begegnet dasselbe Ritual (3. Mose 14,14). Nach der Regel aus Teil 1 sollte sie als Stufe 2 oder als anschauliche Anwendung markiert werden.
+- Beleg: 3. Mose 8,23–24.33–35; 14,14; Römer 12,1.
+- Vorschlag EN: The blood was placed on the ear, thumb and toe. This can remind us that the priest's whole life belonged to God, though Leviticus does not explain the individual details.
+- Vorschlag DE: Das Blut wurde an Ohr, Daumen und Zehe gestrichen. Das kann uns daran erinnern, dass das ganze Leben des Priesters Gott gehörte, obwohl das 3. Buch Mose die einzelnen Einzelheiten nicht deutet.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Geweiht und doch schuldig geworden: Elis Söhne und Kaiphas
+- Im Englischen steht: The sons of Eli “treated the offering of the LORD with contempt” (1 Samuel 2:17). And the high priest Caiaphas presided over the trial of Jesus, saying […] “it is better for you that one man should die for the people” (John 11:50).
+- Problem: Elberfelder 1905 liest in 2,17 «die Leute verachteten die Opfergabe Jehovas», während die ESV die Priestersöhne versteht. Deshalb wurde die Aussage indirekt übersetzt; der Kontext 2,12–16.29 trägt sie. Johannes 11,50 stammt aus einer früheren Beratung des Hohen Rates, nicht aus dem Verhör Jesu. Die Pointe, dass Kaiphas unwissentlich prophetisch sprach, ist richtig.
+- Beleg: 1. Samuel 2,12–17.29; Johannes 11,47–53; 18,13–24; Matthäus 26,57–66.
+- Vorschlag EN: Eli's sons treated the offerings with contempt. Caiaphas, who later presided over Jesus' trial, had already said at an earlier council meeting, without grasping its full meaning, that it was better for one man to die for the people.
+- Vorschlag DE: Elis Söhne behandelten die Opfergaben verächtlich. Kaiphas, der später das Verhör Jesu leitete, hatte schon bei einer früheren Beratung des Hohen Rates gesagt, es sei besser, wenn ein Mensch für das Volk sterbe. Die volle Bedeutung seiner Worte verstand er nicht.
+- Gewicht: wichtig
+
+### Teil 7, Christus, der grosse Hohepriester
+- Im Englischen steht: Aaron carried the names of God’s people on his shoulders, the place of strength, and over his heart, the place of love, whenever he went in before God.
+- Problem: Die Namen und das Gedächtnis vor Gott stehen ausdrücklich im Text. Schulter als Kraft und Herz als Liebe sind nachvollziehbare geistliche Bilder, doch nicht die ausdrücklich erklärte Bedeutung. Aarons Kleidung am grossen Versöhnungstag bestand aus Leinen (3. Mose 16,4), nicht aus allen hier beschriebenen Gewändern. «Whenever» sollte eingeschränkt werden.
+- Beleg: 2. Mose 28,12.29–30; 3. Mose 16,4.23–24; Hebräer 9,24.
+- Vorschlag EN: In his regular sanctuary service Aaron bore Israel’s names upon his shoulders and his heart before God. This can remind us of Christ's strong and loving intercession (level two).
+- Vorschlag DE: Bei seinem gewöhnlichen Heiligtumsdienst trug Aaron die Namen Israels auf seinen Schultern und auf seinem Herzen vor Gott. Das kann uns an Christi kraftvolle und liebevolle Fürbitte erinnern (Stufe 2).
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Das Priestertum aller Gläubigen
+- Im Englischen steht: But in this commentary’s understanding ministers are elders, not priests: they offer no sacrifices, but teach and shepherd a people who are all priests.
+- Problem: Im Zusammenhang sind kultische, sühnende Opfer gemeint. Absolut formuliert widerspricht «offer no sacrifices» dem geistlichen Opferdienst aller Gläubigen, der gerade im vorhergehenden Absatz erklärt wurde. Die reformiert-baptistische Unterscheidung der Ämter bleibt unberührt.
+- Beleg: 1. Petrus 2,5.9; Römer 12,1; Hebräer 10,18; 13,15–16.
+- Vorschlag EN: Ministers are elders, not a separate sacrificing priesthood: they offer no atoning sacrifices, but teach and shepherd a people who are all priests in Christ.
+- Vorschlag DE: Die Pastoren sind Älteste, kein besonderes Opferpriestertum. Sie bringen keine Sühnopfer dar, sondern lehren und hüten ein Volk, das in Christus ganz aus Priestern besteht.
+- Gewicht: kleiner Hinweis
