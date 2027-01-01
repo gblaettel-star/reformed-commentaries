@@ -480,3 +480,96 @@
 - Beleg: 5. Mose 5,14–15. Markus 3,1–5. Matthäus 12,11–12. Galater 6,2.
 - Vorschlag: EN Perhaps you work a hospital shift on Sunday or care for someone who cannot be left alone. Your service matters to Christ. How could our church help you find time to rest and worship with others? Whose rest could we make possible this week? DE Vielleicht hast du sonntags Dienst im Spital oder sorgst für jemanden, der nicht allein bleiben kann. Dein Dienst ist Christus kostbar. Wie könnte unsere Gemeinde dir Zeit zum Ausruhen und zum gemeinsamen Gottesdienst ermöglichen? Wem könnten wir diese Woche Ruhe verschaffen?
 - Gewicht: wichtig
+
+## Teil 6
+
+### Teil 6, Der vernünftige Dienst
+- Im Englischen steht: Gathered worship matters, but it is not the whole of worship. “I appeal to you therefore, brothers, by the mercies of God, to present your bodies as a living sacrifice, holy and acceptable to God, which is your spiritual worship” (Romans 12:1).
+- Problem: Die Elberfelder übersetzt logikē latreia mit ‹vernünftiger Dienst›. Der englische Ausdruck ist eine mögliche Deutung. Weder rein verstandesmässige Leistung noch körperlose Innerlichkeit trifft die Pointe. Gottes Erbarmen geht voran, der Leib wird ausdrücklich einbezogen, das Denken erneuert. Das Bild eines lebendigen Schlachtopfers überrascht. Gerade dieses alte Wort verdient eine Erklärung. Es geht nicht um eine Ergänzung des Sühnopfers Christi.
+- Beleg: Römer 11,30–36 und 12,1–2.6–13. Hebräer 10,10–14.
+- Vorschlag: EN In view of God’s mercy it makes sense to give him our whole selves. A living sacrifice means we serve him with the very bodies in which we work, rest and care for others. DE Angesichts von Gottes Erbarmen ist es nur folgerichtig, dass wir ihm uns selbst schenken. Ein lebendiges Opfer bringen wir ihm mit dem Leib dar, mit dem wir arbeiten, ausruhen und für andere sorgen.
+- Gewicht: wichtig
+
+### Teil 6, Wie Gnade uns verändert
+- Im Englischen steht: And the means is transformation: “Do not be conformed to this world, but be transformed by the renewal of your mind” (Romans 12:2).
+- Problem: Die Verwandlung ist das, wozu Paulus auffordert. Als Mittel nennt er die Erneuerung des Denkens und als Ziel das Prüfen des Willens Gottes. ‹Practical part› bezeichnet einen Schwerpunktwechsel. Auch die ersten elf Kapitel enthalten bereits konkrete Ermahnungen. Die ersten Beispiele nach Vers 2 betreffen den Umgang mit anderen Gliedern der Gemeinde. Das ist eine schöne Brücke zurück zu Teil 3.
+- Beleg: Römer 6,11–14 und 12,2–8.
+- Vorschlag: EN Paul urges us to be transformed as our minds are renewed so that we learn to discern God’s will. His first examples concern how we see ourselves and serve one another in the church. DE Paulus ruft uns auf, uns durch die Erneuerung unseres Denkens verändern zu lassen. So lernen wir zu prüfen, was Gott will. Zuerst zeigt er, wie wir uns selbst sehen und einander in der Gemeinde dienen sollen.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Gerechtigkeit bei Amos
+- Im Englischen steht: He rejected their offerings and would not listen to their songs, because the worshippers were trampling the poor.
+- Problem: Der Zusammenhang stützt die Aussage über die Armen ausdrücklich. Die konkrete Anklage ist schärfer als ein allgemeiner Unterschied zwischen Sonntag und Montag. Abgaben auf Getreide, Bestechung und die Verdrängung der Armen aus der Rechtsprechung stehen im Blick. ‹Instead› sollte nicht so klingen, als ersetze korrektes soziales Handeln nun die Anbetung. Die Parallelen bei Jesaja und Micha lassen sich genau belegen.
+- Beleg: Amos 5,10–15.21–24. Jesaja 1,11–17. Micha 6,6–8.
+- Vorschlag: EN The same people who sang at the feasts took bribes and denied the poor justice in court. God would not accept their songs as a substitute for putting that right. DE Dieselben Menschen, die bei den Festen sangen, liessen sich bestechen und verweigerten den Armen vor Gericht ihr Recht. Gott nahm ihre Lieder nicht als Ersatz dafür an, dieses Unrecht zu beenden.
+- Gewicht: wichtig
+
+### Teil 6, Essen zur Ehre Gottes
+- Im Englischen steht: Paul wrote that after a long discussion of food offered to idols.
+- Problem: Der allgemeine Grundsatz stimmt. Paulus zeigt aber im unmittelbaren Zusammenhang, wie Gottes Ehre und das Wohl des anderen zusammengehören. Je nach Situation kann man dankbar essen oder auf etwas Erlaubtes verzichten. Ohne diese Konkretisierung wird der Vers leicht zu einer Aufforderung, ohnehin getane Dinge mit frommen Gedanken zu begleiten.
+- Beleg: 1. Korinther 8,9–13 und 10,23–11,1.
+- Vorschlag: EN At one table Paul can eat with thanks. At another he can leave the food untouched for the sake of someone else’s conscience. Seeking the other person’s good is part of glorifying God. DE An einem Tisch kann Paulus dankbar essen. An einem anderen lässt er das Essen stehen, weil er auf das Gewissen eines anderen Rücksicht nimmt. Auch darin ehren wir Gott, dass wir das Wohl des anderen suchen.
+- Gewicht: wichtig
+
+### Teil 6, Daniel unter Darius
+- Im Englischen steht: Daniel, a senior official in Babylon, kept praying three times a day toward Jerusalem even when it became a crime punishable by death (Daniel 6:10).
+- Problem: Babylon kann den Ort meinen, aber die Herrschaft Belsazars ist bereits zu Ende. Der Erzähler nennt Darius den Meder als König und verweist auf das Recht der Meder und Perser. Nicht mit Darius I. gleichsetzen. Die genaue ausserbiblische Identifikation bleibt umstritten. Das Verbot betrifft für dreissig Tage Bitten an andere als den König. Die gewohnte Treue ist belegt, ihre psychologische Wirkung auf Daniels Mut bleibt eine Folgerung. Daniel 6,10 entspricht der gelieferten Vorlage, in anderen deutschen Ausgaben 6,11.
+- Beleg: Daniel 5,30–6,10 und 6,25–28 nach Zählung der Vorlage. [Zürcher Bibel, Daniel 6](https://www.die-bibel.de/bibel/ZB/DAN.6).
+- Vorschlag: EN Daniel was a senior official under Darius the Mede. His opponents found no corruption in his work. When the king’s decree put his life at risk, Daniel continued to pray towards Jerusalem three times a day as before. DE Daniel hatte unter Darius dem Meder ein hohes Amt inne. Seine Gegner fanden in seiner Amtsführung keine Spur von Bestechlichkeit. Als der königliche Erlass sein Leben bedrohte, betete Daniel wie bisher dreimal täglich in Richtung Jerusalem.
+- Gewicht: wichtig
+
+### Teil 6, Die Pflegefachfrau
+- Im Englischen steht: Her pastor reminds her that caring for the sick, done for Christ, is worship, and helps her find a midweek Bible study and a way to be at church at least twice a month.
+- Problem: Die Szene ist eine hilfreiche Ergänzung zum frei gestaltbaren Familiensonntag in Teil 5. Zweimal im Monat darf nicht als geistliche Mindestleistung erscheinen. Ein Bibelkreis ist wertvoll und ersetzt nicht automatisch die versammelte Gemeinde. Die Verantwortung darf auch bei den anderen liegen. Gerade nach einer Nachtschicht kann praktische Hilfe ein Ausdruck des Gottesdienstes sein.
+- Beleg: Markus 3,4. Hebräer 10,24–25. Galater 6,2. Vgl. Teil 5, ‹Ruhe als Geschenk›.
+- Vorschlag: EN Her pastor asks how the church can help her rest after night shifts and share in worship. For her, two Sundays a month become possible. That is a gift, not a measure of her faith. DE Ihr Pastor fragt, wie die Gemeinde ihr nach den Nachtschichten Ruhe und die Teilnahme am Gottesdienst ermöglichen kann. Für sie werden zwei Sonntage im Monat möglich. Das ist ein Geschenk und kein Mass für ihren Glauben.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Was die Gemeinde nur gemeinsam tun kann
+- Im Englischen steht: All of life can be worship, but not everything is equally so.
+- Problem: ‹Not everything is equally so› kann nach einer Rangordnung geistlich wertvoller Tätigkeiten klingen. Das schwächt gerade die Aussage zur Pflegefachfrau. Der Unterschied liegt im besonderen Auftrag der Versammlung. Am gemeinsamen Brot lässt sich zeigen, warum der einzelne Dienst am Krankenbett und das Mahl der Gemeinde je ihren eigenen Platz haben.
+- Beleg: 1. Korinther 10,16–17 und 11,18–26. Hebräer 10,24–25. 1689, 22.6.
+- Vorschlag: EN We can honour God at a patient’s bedside. There are also gifts Christ gives us as we gather. We hear his word together, encourage one another and share the bread at his table. DE Am Bett eines Kranken können wir Gott ehren. Manche Gaben schenkt uns Christus gerade dann, wenn wir zusammenkommen. Wir hören gemeinsam sein Wort, ermutigen einander und teilen das Brot an seinem Tisch.
+- Gewicht: wichtig
+
+### Teil 6, Was Hiob verloren hatte
+- Im Englischen steht: Job, having lost everything, “fell on the ground and worshiped. And he said, ‘Naked I came from my mother’s womb, and naked shall I return. The LORD gave, and the LORD has taken away; blessed be the name of the LORD’” (Job 1:20–21).
+- Problem: Hiob verliert seine Kinder und gewaltigen Besitz. Seine Frau lebt und die Krankheit folgt erst in Kapitel 2. ‹Everything› ist verständliche Trauersprache, als Erzählerangabe jedoch ungenau. Im deutschen Zitat habe ich den Anfang von Vers 20 aus der bereitgestellten Datei mit aufgenommen. Zerrissenes Gewand und geschorener Kopf sind Zeichen der Trauer. Gerade sie helfen, die Anbetung nicht als Gefühllosigkeit zu missverstehen.
+- Beleg: Hiob 1,13–22 und 2,4–10.
+- Vorschlag: EN When Job heard that his children had died and his herds were gone, he tore his robe and shaved his head in grief. Then he fell to the ground and worshipped. DE Als Hiob erfuhr, dass seine Kinder tot und seine Herden verloren waren, zerriss er vor Trauer sein Gewand und schor sich den Kopf. Dann fiel er zu Boden und betete Gott an.
+- Gewicht: wichtig
+
+### Teil 6, Die reinste Anbetung?
+- Im Englischen steht: Worship in suffering may be the purest worship of all, because it honours God for who he is, not for what he gives.
+- Problem: Der Gedanke greift die Anklage des Widersachers in 1,9–11 treffend auf. Aber ein Vergleich der Reinheit verschiedener Gebete geht über das Buch hinaus. Der Dank für Gottes Gaben ist selbst gebotene Anbetung. Ein Mensch, der gerade nur klagen kann, darf sich nicht als zweitrangig verstehen. Hiob 3 und die Klagepsalmen bewahren vor einer Verkürzung auf den ersten Trauertag.
+- Beleg: Hiob 1,9–11 und 3,1–26 und 7,11–21. Psalm 13 und 88 und 103,1–5.
+- Vorschlag: EN Job’s worship answers the accusation that he loved God only for his gifts. Later Job also cries out in anguish. When grief leaves us only a lament, we can bring that lament to God. DE Hiobs Anbetung antwortet auf den Vorwurf, er liebe Gott nur wegen seiner Gaben. Später schreit Hiob auch seine Not heraus. Wenn uns in der Trauer nur noch eine Klage bleibt, dürfen wir mit dieser Klage zu Gott kommen.
+- Gewicht: wichtig
+
+### Teil 6, Wortlaut bei John Piper
+- Im Englischen steht: John Piper has put it memorably: mission exists because worship does not.
+- Problem: Als sinngemässe Wiedergabe inhaltlich richtig. Der gedruckte Wortlaut verwendet ‹Missions› und ‹doesn’t›. Im Deutschen ist der knappe Satz eine eigene Übertragung. Zur Vermeidung des Missverständnisses, es gebe überhaupt keine Anbetung, kann man das noch ausstehende Lob unter den Völkern betonen.
+- Beleg: [John Piper, Let the Nations Be Glad!, Kapitel 1, erster Absatz](https://document.desiringgod.org/let-the-nations-be-glad-en.pdf#page=9).
+- Vorschlag: EN John Piper writes, “Missions exists because worship doesn’t.” DE John Piper schreibt: ‹Mission gibt es, weil Anbetung fehlt.›
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Römer 15 im Zusammenhang
+- Im Englischen steht: The goal of evangelism is to bring more worshippers to God from every nation, “in order that the Gentiles might glorify God for his mercy” (Romans 15:9).
+- Problem: Die missionarische Anwendung passt zu Paulus. Vers 9 ist aber zuerst Teil der Begründung, warum Juden und Christen aus den Völkern einander annehmen sollen. Christus dient Israel und bestätigt die Verheissungen an die Väter. Die Völker loben Gott für seine Barmherzigkeit. Dieser Zusammenhang verbindet die Mission mit der Gemeinde, die bereits miteinander singt. Der vorgegebene Wortlaut ‹Begnadigung› ist im Lesetext kurz erklärt.
+- Beleg: Römer 15,5–13 und 15,16–21.
+- Vorschlag: EN Christ confirms God’s promises to Israel, and the nations praise God for his mercy. Paul calls believers to welcome one another so that this shared praise can already be heard in the church. DE Christus bestätigt Gottes Verheissungen an Israel, und die Völker loben Gott für sein Erbarmen. Paulus ruft die Gläubigen dazu auf, einander anzunehmen, damit dieses gemeinsame Lob schon jetzt in der Gemeinde zu hören ist.
+- Gewicht: wichtig
+
+### Teil 6, Dienen und sein Angesicht sehen
+- Im Englischen steht: The curse is gone, and “the throne of God and of the Lamb will be in it, and his servants will worship him. They will see his face” (Revelation 22:3–4).
+- Problem: Die Elberfelder gibt latreuō mit ‹dienen› wieder. Der gottesdienstliche Sinn ist gut begründet, gerade neben dem Thron. Eine Beschränkung der Ewigkeit auf ununterbrochenes Singen wäre zu eng. Das Dienen, das Schauen und das Herrschen gehören zusammen. Die Stadt mit Strom und Baum greift Eden auf. Johannes beschreibt keine einfache Rückkehr zum Anfang. Der Bogen zu Römer 12,1 ist im Deutschen besonders schön, weil Dienst und dienen hörbar zusammengehören.
+- Beleg: 1. Mose 2,8–10 und 3,22–24. Römer 12,1. Offenbarung 7,15 und 21,22–22,5.
+- Vorschlag: EN At the beginning of this chapter Paul spoke of our service to God. At the end of the Bible his servants serve him and see his face. The curse is gone, and nothing separates them from him. DE Am Anfang dieses Kapitels sprach Paulus von unserem Dienst für Gott. Am Ende der Bibel dienen ihm seine Knechte und sehen sein Angesicht. Der Fluch ist verschwunden. Nichts trennt sie mehr von ihm.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Schluss der Studie
+- Im Englischen steht: If someone watched your life this week, would they see a worshipper of God?
+- Problem: Die Frage ist legitim, endet aber mit dem Urteil eines Beobachters. Nach sechs Teilen über die rechte Anbetung tut es gut, die letzte Zusage nicht sofort wieder in einen Leistungstest zu verwandeln. Der stärkste Rahmen verbindet den suchenden Vater aus der Einleitung, den im Lob der Gemeinde gegenwärtigen Sohn und die Hoffnung, Gottes Angesicht zu sehen. Die Selbstprüfung kann davor stehen bleiben.
+- Beleg: Johannes 4,23. Hebräer 2,11–12 und 13,15. Offenbarung 22,3–4.
+- Vorschlag: EN The Father seeks worshippers. Christ himself sings in the midst of his people. And one day we shall see God’s face. That is the joy for which we were made. DE Der Vater sucht Menschen, die ihn anbeten. Christus selbst singt mitten unter seinem Volk. Und eines Tages werden wir Gottes Angesicht sehen. Zu dieser Freude sind wir geschaffen.
+- Gewicht: kleiner Hinweis
