@@ -279,3 +279,19 @@
 - Vorschlag EN: 21–24 · A concluding collection. Famine, warriors, songs and the census bring the reign into theological focus; the altar site is later identified with the temple.
 - Vorschlag DE: 21–24 · Eine abschliessende Sammlung. Hungersnot, Krieger, Lieder und die Volkszählung werfen ein theologisches Licht auf Davids Herrschaft. Der Altarplatz wird später als Ort des Tempels erkannt.
 - Gewicht: wichtig
+
+### Teil 11, Entstehung der Königsbücher
+- Im Englischen steht: 1 and 2 Kings were originally one book, written during the exile to explain why Israel and Judah fell.
+- Problem: Die Endfassung nach der Freilassung Jojakins um 561/560 v. Chr. ist plausibel. Der Verfasser bleibt anonym; das Buch nennt ältere Quellen, etwa die Chronik der Könige. Nicht alle Entstehungsschritte sind sicher datierbar.
+- Beleg: 1. Könige 14,19.29; 2. Könige 25,27–30.
+- Vorschlag EN: Originally one book, Kings draws on earlier records and reached its final form no earlier than the exile, interpreting the fall of both kingdoms in light of God's covenant.
+- Vorschlag DE: Ursprünglich ein einziges Buch, greifen die Königsbücher auf ältere Aufzeichnungen zurück und erhielten ihre endgültige Form frühestens im Exil. Sie deuten den Fall beider Reiche im Licht von Gottes Bund.
+- Gewicht: kleiner Hinweis
+
+### Teil 11, Elia am Horeb
+- Im Englischen steht: God meets him in a low whisper.
+- Problem: Das hebräische qol demamah daqqah ist schwer wörtlich wiederzugeben, etwa ‹Stimme feiner Stille› oder ‹leises Säuseln›. Der Text kontrastiert die vorangehenden Naturereignisse damit und berichtet dann Gottes Rede. Daraus sollte kein allgemeines Gebot abgeleitet werden, auf eine innere leise Stimme zu hören.
+- Beleg: 1. Könige 19,11–18.
+- Vorschlag EN: At Horeb, after wind, earthquake and fire, Elijah hears a faint sound or profound stillness, and God speaks to him.
+- Vorschlag DE: Am Horeb hört Elia nach Wind, Erdbeben und Feuer ein leises Geräusch oder tiefe Stille, und Gott redet zu ihm.
+- Gewicht: wichtig
