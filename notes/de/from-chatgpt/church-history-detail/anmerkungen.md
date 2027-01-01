@@ -142,3 +142,115 @@ Die drei Bibelzitate sind mit bibelstellen.md abgeglichen. In Apg 1,8 beginnt de
 **EN** We know the names of the emperors. We do not know the names of the people from Cyprus and Cyrene who spoke about the Lord Jesus in Antioch. Luke tells us what mattered most to him. The Lord was at work through them.
 
 **DE** Die Namen der Kaiser kennen wir. Wie die Männer aus Zypern und Kyrene hiessen, die in Antiochien vom Herrn Jesus erzählten, wissen wir nicht. Lukas sagt uns, worauf es ihm vor allem ankam. Der Herr selbst wirkte durch sie.
+
+## Teil 2 · Märtyrer, Irrlehrer und der Kanon
+
+### Teil 2, Einleitung
+- Im Englischen steht: In the two centuries after the apostles the church had no buildings to speak of, no legal standing and no Christian emperor. It faced outward pressure from persecution and inward pressure from false teaching. Out of both came a clearer grasp of the faith.
+- Problem: 100–300 sind rund zwei Jahrhunderte, doch der Text reicht über 303 bis 397. Rechtslage und Versammlungsorte änderten sich.
+- Beleg: [Yale, Dura-Europos](https://duraeuropos.artgallery.yale.edu/christian-building), christlich genutztes Gebäude im dritten Jahrhundert. Eusebius, Kirchengeschichte VII,13 und VIII,1 über Gallienus und Kirchenbauten. Ein christlicher Kaiser als Schutzherr fehlt in dieser Zeit.
+- Vorschlag EN: Christians often met in homes. By the third century some communities had buildings of their own, but their security could change with the emperor.
+- Vorschlag DE: Christen trafen sich oft in Häusern. Im dritten Jahrhundert besassen manche Gemeinden eigene Gebäude. Wie sicher sie waren, konnte sich mit jedem Kaiserwechsel ändern.
+- Gewicht: wichtig
+
+### Teil 2, Vorwürfe
+- Im Englischen steht: Pagans accused Christians of atheism, because they rejected the gods. They accused them of cannibalism, because they spoke of eating Christ’s body, and of immorality, because they called one another brother and sister and met in secret. Above all, they were blamed for disasters. Tertullian, writing around 197, complained that if the Tiber flooded or the rains failed, the cry went up at once: “The Christians to the lion!”
+- Problem: Belegt sind die Vorwürfe, nicht die behauptete eindeutige Entstehung oder Rangfolge. Atheismus meint hier Ablehnung der verehrten Götter.
+- Beleg: [Athenagoras, Legatio 3 und 31–36](https://www.newadvent.org/fathers/0205.htm), Minucius Felix, Octavius 9. [Tertullian, Apologeticum 40](https://www.newadvent.org/fathers/0301.htm), gewöhnlich um 197 datiert. Christianos ad leonem hat einen Löwen im Singular. Die anschliessende Pointe fragt, ob alle einem einzigen vorgeworfen werden sollen.
+- Vorschlag EN: Some accused Christians of atheism, cannibalism and incest. We cannot always trace how such rumours arose. Tertullian recalls the cry, “Christians to the lion!”
+- Vorschlag DE: Manche warfen Christen Gottlosigkeit, Menschenfresserei und Blutschande vor. Wie solche Gerüchte aufkamen, lässt sich nicht immer sagen. Tertullian erinnert an den Ruf: ‹Die Christen dem Löwen vorwerfen!›
+- Gewicht: wichtig
+
+### Teil 2, Trajan
+- Im Englischen steht: Persecution in this period was mostly local and occasional. A governor might act if someone accused a Christian. Around 112 the emperor Trajan told Pliny, governor of Bithynia, not to hunt Christians down, but to punish them if they were accused and refused to offer sacrifice.
+- Problem: Eine Anzeige allein genügte nach der Antwort nicht. Die Opferprobe erläutert vor allem Plinius.
+- Beleg: [Plinius der Jüngere, Briefe X,96–97](https://www.earlychristianwritings.com/text/pliny.html), Bithynien und Pontus, um 112, kein gesichertes Briefdatum.
+- Vorschlag EN: Trajan told Pliny not to seek Christians out or accept anonymous accusations. If the charge was proved, they were to be punished unless they denied being Christians and worshipped the gods.
+- Vorschlag DE: Trajan wies Plinius an, Christen weder aufzuspüren noch anonyme Anzeigen anzunehmen. War die Anklage erwiesen, sollten sie bestraft werden. Wer sein Christsein bestritt und die Götter verehrte, sollte jedoch begnadigt werden.
+- Gewicht: wichtig
+
+### Teil 2, Ignatius
+- Im Englischen steht: Ignatius, bishop of Antioch, was taken to Rome around 110 to be thrown to the beasts. On the way he wrote seven letters to churches, urging unity around their bishops and warning against false teaching. Polycarp, bishop of Smyrna and a disciple of John, was burned around 155. Told to curse Christ, he answered that he had served him eighty-six years, and Christ had done him no wrong. Perpetua, a young mother, and her slave Felicity died in the arena at Carthage in 203.
+- Problem: Sechs Gemeinden und ein persönlicher Adressat. Der erwartete Tod in der Arena ist kein Augenzeugenbericht. Um 110 ist eine herkömmliche Schätzung.
+- Beleg: [Eusebius III,36](https://www.newadvent.org/fathers/250103.htm). Ignatius an die Römer 4–5. Ephesus, Magnesia, Tralles, Rom, Philadelphia, Smyrna und Polykarp von Smyrna ergeben die sieben Briefe der mittleren Rezension.
+- Vorschlag EN: On his way to Rome, Ignatius of Antioch wrote to six churches and to Polycarp, bishop of Smyrna. He expected to face wild beasts.
+- Vorschlag DE: Auf dem Weg nach Rom schrieb Ignatius von Antiochien an sechs Gemeinden und an Polykarp, den Bischof von Smyrna. Er rechnete damit, wilden Tieren vorgeworfen zu werden.
+- Gewicht: wichtig
+
+### Teil 2, Polykarp und Felicitas
+- Im Englischen steht: Ignatius, bishop of Antioch, was taken to Rome around 110 to be thrown to the beasts. On the way he wrote seven letters to churches, urging unity around their bishops and warning against false teaching. Polycarp, bishop of Smyrna and a disciple of John, was burned around 155. Told to curse Christ, he answered that he had served him eighty-six years, and Christ had done him no wrong. Perpetua, a young mother, and her slave Felicity died in the arena at Carthage in 203.
+- Problem: Das Feuer tötete Polykarp laut Bericht gerade nicht. 86 bezeichnet seine Dienstzeit, nicht zwingend sein Alter. Johannes ist Überlieferung. Felicitas wird als Mitsklavin des Revocatus bezeichnet. Wem sie gehörte, erfahren wir nicht.
+- Beleg: Martyrium Polycarpi 9,3 und 15–16 sowie 21, Datierung um 155/156 umstritten. [Eusebius IV,14–15](https://www.newadvent.org/fathers/250104.htm) und V,20. Passio Perpetuae et Felicitatis 2.15.20–21, Karthago, gewöhnlich 203. [Überlieferung und Datierung](https://www.newadvent.org/cathen/06029a.htm). Die Kurzstudie Teil 2 bitte beim Scheiterhaufen mitpräzisieren.
+- Vorschlag EN: According to the account, Polycarp survived the flames and was stabbed to death. In Carthage in 203 two young mothers died in the arena, Perpetua and Felicity, an enslaved woman who had just given birth.
+- Vorschlag DE: Dem Bericht zufolge überlebte Polykarp die Flammen und wurde erstochen. In Karthago starben 203 zwei junge Mütter in der Arena. Die eine war Perpetua, die andere Felicitas, eine versklavte Frau, die kurz zuvor ein Kind geboren hatte.
+- Gewicht: wichtig
+
+### Teil 2, Decius und Diokletian
+- Im Englischen steht: Then persecution became empire-wide. In 250 the emperor Decius ordered everyone to sacrifice and obtain a certificate to prove it. Many died, many fled, and many gave in. The worst persecution came under Diocletian, beginning in 303: churches were destroyed, Scriptures burned and leaders imprisoned.
+- Problem: Der Erlass ist nicht erhalten. Umfang und Ausnahmen lassen sich aus den Bescheinigungen allein nicht rekonstruieren. Schlimmste und die dreifache Mengenangabe sind nicht überprüfbar. Die Durchsetzung variierte regional.
+- Beleg: [Berliner Papyrusdatenbank, Opferbescheinigung](https://berlpap.smb.museum/opferbescheinigung/?lang=en), 250. Cyprian, De lapsis 7–10. Eusebius VIII,2 und Laktanz, De mortibus persecutorum 12–15 zu 303 und den aufeinanderfolgenden Anordnungen.
+- Vorschlag EN: Under Decius people across the empire were required to sacrifice. Certificates survive from Egypt dated 250. In 303 a severe persecution began under Diocletian, with widely varying effects across the empire.
+- Vorschlag DE: Unter Decius mussten Menschen im ganzen Reich opfern. Aus Ägypten sind Opferbescheinigungen aus dem Jahr 250 erhalten. Unter Diokletian begann 303 eine schwere Verfolgung, die sich von Region zu Region sehr unterschiedlich auswirkte.
+- Gewicht: wichtig
+
+### Teil 2, Die Abgefallenen
+- Im Englischen steht: Persecution raised a painful question. What should be done with those who denied Christ under pressure and then wanted to return? Some, like Novatian in Rome, said they could never be restored. Cyprian, bishop of Carthage (died 258), argued that they could be restored after real repentance. Later, after Diocletian, the Donatists in North Africa insisted that clergy who had handed over Scriptures were no longer valid ministers. The church as a whole rejected this. The worth of the sacraments rests on Christ, not on the purity of the minister.
+- Problem: Novatian bestritt die kirchliche Wiederaufnahme nach Abfall. Daraus folgt kein Urteil über Gottes letzte Entscheidung. Cyprian unterschied Fälle. Donatisten stritten auch über die Grenzen der wahren Kirche. Die Schlussfolgerung ist unser theologisches Urteil.
+- Beleg: Eusebius VI,43, ein gegnerisches Zeugnis. Cyprian, Brief 55 an Antonianus und Acta proconsularia Cypriani 3–5 zum Tod 258. [Augustinus, De baptismo III](https://www.newadvent.org/fathers/14083.htm). Vgl. 1Kor 3,5–7.
+- Vorschlag EN: Novatian opposed restoring those who had denied Christ to communion. Cyprian allowed a way back through repentance. Later the Donatists asked where the true church could be found after betrayal. We believe that the efficacy of baptism rests on Christ.
+- Vorschlag DE: Novatian lehnte es ab, Menschen nach der Verleugnung Christi wieder zum Abendmahl zuzulassen. Cyprian sah nach der Busse einen Weg zurück. Später fragten die Donatisten, wo nach solchem Verrat die wahre Kirche zu finden sei. Wir sind überzeugt, dass die Wirksamkeit der Taufe auf Christus beruht.
+- Gewicht: wichtig
+
+### Teil 2, Gnosis
+- Im Englischen steht: Gnosticism was the most serious threat. It taught that the material world was evil, made by a lesser god, and that salvation came through secret knowledge. So Christ could not truly have taken a body or died. John had already warned against those who deny “that Jesus Christ has come in the flesh” (1 John 4:2).
+- Problem: Gnosis bezeichnet unterschiedliche Strömungen. Der Superlativ und die zwangsläufige Folgerung sind zu stark. Vers 2 formuliert positiv, Vers 3 erst die Warnung. Johannes nennt keine Schule des zweiten Jahrhunderts.
+- Beleg: 1Joh 4,1–6, 2Joh 7. [Irenäus I](https://www.newadvent.org/fathers/0103100.htm), besonders 1,24 und 1,26. Der Lesetext gibt den positiven Wortlaut aus bibelstellen.md wieder.
+- Vorschlag EN: Some teachers distinguished the creator from the highest God. Some denied that Christ really suffered. John gives us a test for such teaching (1 John 4:1–3).
+- Vorschlag DE: Manche Lehrer unterschieden den Schöpfer vom höchsten Gott. Manche bestritten, dass Christus wirklich gelitten habe. Johannes zeigt uns, wie wir solche Lehren prüfen können (1. Johannes 4,1–3).
+- Gewicht: wichtig
+
+### Teil 2, Marcion und die Neue Prophetie
+- Im Englischen steht: Marcion, around 140, rejected the God of the Old Testament as harsh and inferior, and kept only an edited Luke and ten of Paul’s letters. Montanism, from the 150s, claimed new prophecies from the Spirit that went beyond the apostles, and called for ever stricter rules.
+- Problem: Marcions Evangelium ist aus Gegnern rekonstruiert. Das literarische Verhältnis zu Lukas ist umstritten. Der Beginn der Bewegung um Montanus ist unsicher. Die Behauptung, über die Apostel hinauszugehen, gibt die Kritik als Selbstverständnis aus.
+- Beleg: Tertullian, Adversus Marcionem IV,2–5 und V,2–21, zehn Paulusbriefe ohne Pastoralbriefe. Um 140 als grobe Einordnung in Rom. Eusebius V,16–18 und Epiphanius, Panarion 48, zur Datierung konkurrieren 150er- und 170er-Jahre. [Wiley, Montanism](https://onlinelibrary.wiley.com/doi/abs/10.1002/9780470670606.wbecc0929).
+- Vorschlag EN: Marcion used a Gospel closely related to Luke and ten letters of Paul. Later in the second century Montanus, Prisca and Maximilla believed the Spirit was speaking through them. Other Christians challenged their claim.
+- Vorschlag DE: Marcion gebrauchte ein dem Lukasevangelium eng verwandtes Evangelium und zehn Paulusbriefe. Im zweiten Jahrhundert waren Montanus, Prisca und Maximilla überzeugt, der Geist rede durch sie. Andere Christen bestritten diesen Anspruch.
+- Gewicht: wichtig
+
+### Teil 2, Irenäus
+- Im Englischen steht: Irenaeus of Lyons, writing Against Heresies around 180, answered the Gnostics. He argued that the true faith was public, not secret. It was taught openly by the apostles and handed down in the churches they founded. He summed it up in a “rule of faith”, a short statement of belief in one God the Father, Creator of all, in Christ his Son who became flesh for our salvation, and in the Holy Spirit. Such summaries became the seed of the creeds. Irenaeus also showed that the whole Bible tells one story, as God recovers in Christ what was lost in Adam.
+- Problem: Die Glaubensregel war schon überliefert. Irenäus gibt sie wieder. Das Verhältnis zu späteren Bekenntnissen ist keine einfache Abstammungslinie.
+- Beleg: Irenäus von Lyon, Gegen die Häresien I,10,1–2, III,3,1–3 und III,18,1. Um 180 ist eine Näherung, vgl. III,3,3 zu Eleutherus. Deutscher Titel nach der Bibliothek der Kirchenväter. Die drei Glaubensaussagen sind eine Zusammenfassung.
+- Vorschlag EN: Irenaeus set out the faith he had received. Early creeds expressed much of the same faith.
+- Vorschlag DE: Irenäus legte den Glauben dar, den er selbst empfangen hatte. Vieles davon begegnet uns auch in den frühen Glaubensbekenntnissen.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Kanon
+- Im Englischen steht: Marcion’s edited Bible forced the church to say clearly which books were Scripture. The church did not create the canon. It recognised books that bore the marks of apostolic authority and were already received and read in the churches. By around 200 the four Gospels, Acts and Paul’s letters were accepted almost everywhere. A few books, such as Hebrews, James, 2 Peter and Revelation, took longer to be accepted everywhere. In 367 Athanasius listed the twenty-seven books of our New Testament, and councils in North Africa confirmed them in 393 and 397.
+- Problem: Ein Zwang durch Marcion ist nicht nachweisbar. Um 200 sind vier Evangelien gut bezeugt, fast überall ist nicht messbar. Hebräer, Jakobus, 2. Petrus und Offenbarung hatten regional unterschiedliche Geschichten. Die Synoden waren regional.
+- Beleg: Irenäus III,11,8 und III,14. Eusebius III,3 und III,25. [Athanasius, 39. Festbrief 5, 367](https://www.newadvent.org/fathers/2806039.htm), alle 27. Hippo 393 ist über die spätere Zusammenfassung greifbar, [Breviarium Hipponense](https://data.mgh.de/databases/clavis/wiki/index.php?title=Breviarium_Hipponense) 36, Karthago 397. Die Überlieferung der afrikanischen Kanones ist mehrstufig. Zwei unabhängig erhaltene gleichlautende Originalprotokolle konnte ich nicht bestätigen.
+- Vorschlag EN: The dispute with Marcion sharpened a question churches were already facing. In 367 Athanasius named the same twenty-seven books we read today. Regional synods in North Africa also endorsed this collection.
+- Vorschlag DE: Der Streit mit Marcion verschärfte eine Frage, die sich den Gemeinden schon stellte. Im Jahr 367 nannte Athanasius dieselben siebenundzwanzig Bücher, die wir heute lesen. Auch regionale Synoden in Nordafrika bestätigten diese Sammlung.
+- Gewicht: wichtig
+
+### Teil 2, Für heute
+- Im Englischen steht: The church of the martyrs teaches us what it costs to confess that Jesus, not Caesar, is Lord. It also teaches us that heresy usually begins with a reasonable-sounding idea: that the body does not matter, that the Old Testament God is too severe, or that the Spirit is saying something new. The answer then and now is the same: the public, apostolic word, read as one story.
+- Problem: Eine neue Einsicht oder Anwendung ist noch keine Irrlehre. Die Prüfung muss an der Botschaft von Christus ansetzen.
+- Beleg: 1Thess 5,19–22 und Gal 1,6–9. Die 86 Jahre in der Schlussfrage entsprechen Martyrium Polycarpi 9,3.
+- Vorschlag EN: When someone claims to speak by the Spirit, ask whether the message agrees with the gospel the apostles proclaimed.
+- Vorschlag DE: Wenn jemand beansprucht, durch den Geist zu reden, prüfe, ob seine Botschaft mit dem Evangelium der Apostel übereinstimmt.
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+**1. Die Stimme der Mutter** (Passio 3)
+
+**EN** In prison Perpetua was anxious about her hungry baby. She describes the relief of being allowed to keep him with her. Her trust in Christ did not make her any less a mother.
+
+**DE** Im Gefängnis sorgte sich Perpetua um ihr hungriges Kind. Sie erzählt, wie erleichtert sie war, als sie es bei sich behalten durfte. Ihr Vertrauen auf Christus machte sie nicht weniger zur Mutter.
+
+**2. Ein Weg zurück** (Johannes 21,15–19)
+
+**EN** In Switzerland, Germany or Austria you may find it easier to imagine keeping quiet about Jesus at work than facing an arena. The cost is different. If you kept silent out of fear, remember how the risen Jesus met Peter after his denial and entrusted him with the care of his sheep.
+
+**DE** In der Schweiz, in Deutschland oder in Österreich kannst du dir vielleicht eher vorstellen, am Arbeitsplatz über Jesus zu schweigen, als in einer Arena zu stehen. Der Preis ist ein anderer. Hast du aus Angst geschwiegen? Denk daran, wie der auferstandene Jesus Petrus nach seiner Verleugnung begegnete und ihm seine Schafe anvertraute.
