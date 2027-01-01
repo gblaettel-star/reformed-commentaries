@@ -196,7 +196,7 @@
 - Gewicht: wichtig
 
 ### Teil 2, Die sanfte Taufe
-- Im Englischen steht: When a believer goes down under the water, it is like a burial.
+- Im Englischen steht: When a believer goes under the water of baptism, he is not drowned, because Christ has already gone under the real waters for him.
 - Problem: Hier kippt das Bild in eine körperliche Ursache. Dass niemand ertrinkt, ist keine Verheissung des Kreuzes. Der Schlusssatz ist als dichterische Verdichtung stark, wenn klar ist, dass der Gegensatz zwischen dem erlittenen Gericht und dem empfangenen Zeichen liegt.
 - Beleg: Markus 10,38–39.45. Römer 8,1–4.
 - Vorschlag: EN Christ bore the judgment. What we receive in baptism is a gentle sign of his mercy. DE Christus hat das Gericht getragen. In der Taufe empfangen wir ein sanftes Zeichen seiner Barmherzigkeit.
@@ -242,4 +242,146 @@
 - Problem: Die Geschichte ist eindrücklich, aber als Tatsachenbericht samt innerem Monolog und späterer Erinnerung ohne Herkunft für mich nicht prüfbar. Falls konstruiert, am Anfang kennzeichnen. ‹Geburtstag› bleibt dann klar ein Bild für erlebte Freude.
 - Beleg: Keine Quellenangabe in der Vorlage.
 - Vorschlag: EN Imagine a man in his thirties who has come to faith after years of drug use and broken relationships. DE Stell dir einen Mann vor, der nach Jahren voller Drogen und zerbrochener Beziehungen zum Glauben kommt. Er ist über dreissig.
+- Gewicht: kleiner Hinweis
+
+## Teil 3
+
+### Teil 3, Was uns verbindet
+- Im Englischen steht: Reformed Christians on both sides agree on what baptism means, that it does not save by itself, and that the children of believers are greatly privileged.
+- Problem: Die Schnittmenge ist gross, aber ‹agree on what baptism means› behauptet zu viel. Westminster zählt die feierliche Aufnahme in die sichtbare Kirche und das Siegel des Gnadenbundes ausdrücklich zur Bedeutung. 1689 spricht von der Gemeinschaft des Getauften mit Christus und seiner Hingabe. Der Unterschied ist gerade für die Kinderfrage erheblich.
+- Beleg: Westminster 25.2 und 28.1.4–6. [1689, 29.1–2](https://www.the1689confession.com/1689/chapter-29).
+- Vorschlag: EN Both sides see baptism as a sign of union with Christ and forgiveness. They differ over how the sign relates to the children of believers. DE Beide Seiten verstehen die Taufe als Zeichen der Vereinigung mit Christus und der Vergebung. Sie beurteilen unterschiedlich, wie sich dieses Zeichen zu den Kindern der Gläubigen verhält.
+- Gewicht: wichtig
+
+### Teil 3, Das stärkste reformierte Argument
+- Im Englischen steht: The covenant of grace is one, and nowhere does the New Testament put children outside it.
+- Problem: Die These lebt von positiver Kontinuität, nicht nur vom Schweigen des Neuen Testaments. Gerade Römer 4,11 spielt eine Rolle. Ein Zeichen geistlicher Gerechtigkeit wurde auf Gottes Gebot auch Kindern gegeben. Für reformierte Befürworter gehören sie zur sichtbaren Bundesgemeinschaft, ohne damit alle wiedergeboren zu sein. Darum widerlegt der Hinweis auf die Gläubigentaufe von Bekehrten ihre Position noch nicht.
+- Beleg: 1. Mose 17,7–14 und 21,4. Römer 4,11–12. Heidelberger Katechismus, Frage 74. Westminster 25.2 und 28.4–6.
+- Vorschlag: EN Reformed defenders of infant baptism argue that God gave even infants a sign that spoke of righteousness by faith. They believe that believers’ children still belong to the visible covenant community, without assuming that every child is regenerate. DE Reformierte Befürworter der Säuglingstaufe betonen, Gott habe schon Säuglingen ein Zeichen gegeben, das von der Gerechtigkeit aus Glauben spricht. Kinder von Gläubigen gehörten weiterhin zur sichtbaren Bundesgemeinschaft. Damit sei noch nicht gesagt, jedes Kind sei wiedergeboren.
+- Gewicht: wichtig
+
+### Teil 3, Kinder und Verheissung
+- Im Englischen steht: Fourth, Peter said, “the promise is for you and for your children” (Acts 2:39), and Paul calls the children of a believing parent “holy” (1 Corinthians 7:14).
+- Problem: Apostelgeschichte 2,39 nicht in zwei Parolen zerschneiden. Die ausdrückliche Nennung der Kinder trägt Gewicht, der Ruf Gottes ebenso. In 1. Korinther 7 geht es um das Fortbestehen einer gemischten Ehe. Paulus nennt auch den ungläubigen Partner geheiligt, ohne ihn damit zur Taufe zuzulassen. Die besondere Stellung des Kindes bleibt. Markus 10 ist ein weiteres positives Argument, aber kein Taufbericht.
+- Beleg: Apostelgeschichte 2,38–41. 1. Korinther 7,12–16. Markus 10,13–16.
+- Vorschlag: EN Peter names the children expressly and extends the promise to all whom God calls. Paul gives children a special place in a household with a believing parent. Jesus welcomes little children. We gladly affirm all three points. Whether the children should receive baptism is the question still to be answered. DE Petrus nennt die Kinder ausdrücklich und bezieht alle ein, die Gott ruft. Paulus spricht Kindern mit einem gläubigen Elternteil eine besondere Stellung zu. Jesus heisst kleine Kinder willkommen. All das bejahen wir von Herzen. Ob die Kinder getauft werden sollen, bleibt zu klären.
+- Gewicht: wichtig
+
+### Teil 3, Die Haustaufen
+- Im Englischen steht: Credobaptists (from the Latin for “I believe”) see a different pattern: every baptism the New Testament describes follows hearing and believing. “Those who received his word were baptized” (Acts 2:41).
+- Problem: ‹Every baptism› ist der deutlichste exegetische Fehler. Bei Lydia erzählt Lukas ausdrücklich von ihrem geöffneten Herzen, danach von der Taufe ihres Hauses. Zum Alter und persönlichen Glauben der übrigen Personen schweigt er. Auch 1. Korinther 1 nennt ein getauftes Haus ohne die einzelnen Glaubenswege. Es ist legitim, ein Muster zu erkennen. Man darf die Lücken nicht mit dem Muster füllen.
+- Beleg: Apostelgeschichte 2,41 und 8,12 und 16,14–15. 1. Korinther 1,16 und 16,15.
+- Vorschlag: EN Where Acts describes how converts responded to the gospel, we repeatedly see them believe and then receive baptism. Luke does not tell us the ages or individual responses of the people in Lydia’s household. DE Wo die Apostelgeschichte erzählt, wie Menschen auf das Evangelium antworteten, begegnet uns immer wieder dieselbe Reihenfolge. Sie glaubten und liessen sich taufen. Wie alt die Menschen in Lydias Haus waren und wie jeder Einzelne antwortete, sagt Lukas nicht.
+- Gewicht: wichtig
+
+### Teil 3, Neuer Bund
+- Im Englischen steht: The new covenant is new in exactly this point.
+- Problem: Jeremia kontrastiert den neuen Bund mit dem beim Auszug geschlossenen Bund. Der Text sagt weder, dass Abraham durch natürliche Geburt gerettet wurde, noch dass die Gemeinde unfehlbar Wiedergeborene erkennen könne. Die Vergebung und das ins Herz geschriebene Gesetz gehören zur Neuheit dazu. Die baptistische Brücke zur Praxis ist das glaubwürdige Bekenntnis. Für die Gegenposition ist zwischen heilvoller Teilhabe und Zugehörigkeit zur sichtbaren Gemeinde zu unterscheiden.
+- Beleg: Jeremia 31,31–34. Hebräer 8,6–13. 1689, 7.3, 26.2 und 29.2.
+- Vorschlag: EN Jeremiah contrasts the new covenant with the covenant at the exodus. God promises forgiveness, his law within and personal knowledge of him for all who belong to the new covenant. That is why we look for a credible profession of faith before baptism. We cannot read hearts. DE Jeremia vergleicht den neuen Bund mit dem Bund beim Auszug aus Ägypten. Allen, die zum neuen Bund gehören, verheisst Gott Vergebung, sein Gesetz im Herzen und die persönliche Erkenntnis Gottes. Darum achten wir vor der Taufe auf ein glaubwürdiges Glaubensbekenntnis. Ins Herz sehen können wir nicht.
+- Gewicht: wichtig
+
+### Teil 3, Kolosser 2
+- Im Englischen steht: Second, baptism takes the place of circumcision.
+- Problem: Beide Seiten ziehen Folgerungen. Die enge Verbindung von Beschneidung und Taufe ist wirklich da. Paulus ordnet aber keine schlichte Ablösung zweier äusserer Zeichen an. Auch ‹circumcision of the heart› ist eine Deutung der nicht mit Händen vollzogenen Beschneidung. Der Genitiv bei der Beschneidung Christi kann auch auf seinen Tod bezogen werden. Der Glaube richtet sich ausdrücklich auf Gottes Auferweckungsmacht.
+- Beleg: Kolosser 2,9–15. Römer 2,28–29.
+- Vorschlag: EN Paul brings circumcision and baptism together as he describes what believers have in Christ. For us the decisive detail is that they were raised with Christ through faith in the power of God. Paul does not directly discuss the baptism of infants here. DE Paulus verbindet Beschneidung und Taufe, wenn er beschreibt, was die Gläubigen in Christus haben. Für uns wiegt besonders schwer, dass sie durch den Glauben an Gottes Kraft mit Christus auferweckt wurden. Die Säuglingstaufe behandelt Paulus hier nicht ausdrücklich.
+- Gewicht: wichtig
+
+### Teil 3, Der Gefängnisaufseher
+- Im Englischen steht: And in Philippi the word was spoken “to all who were in his house” (Acts 16:32), and the jailer rejoiced “along with his entire household that he had believed in God” (Acts 16:34).
+- Problem: In Vers 32 wird allen das Wort gesagt. In Vers 34 stehen Verb und Partizip im Singular. Das Adverb panoikei kann die gemeinsame Freude oder auch den Glauben einschliessen. Die englische Fassung ist möglich. Der deutsche Wortlaut lässt die Zuordnung offener. Weder ‹nur der Vater glaubte› noch ‹jeder Einzelne glaubte nachweislich vor der Taufe› ist grammatisch erzwungen.
+- Beleg: Apostelgeschichte 16,31–34. [Übersetzungskommentar zu Vers 34](https://tips.translation.bible/tip_verse/acts-1634/).
+- Vorschlag: EN Everyone in the house heard the word. Luke describes the jailer’s faith and the joy of the household. His wording may include the household in the believing as well. DE Alle im Haus hörten das Wort. Lukas berichtet vom Glauben des Gefängnisaufsehers und von der Freude des Hauses. Seine Worte können auch bedeuten, dass die anderen mit ihm glaubten.
+- Gewicht: wichtig
+
+### Teil 3, Was 1689 verlangt
+- Im Englischen steht: This commentary’s view: with the 1689 Confession, baptism is for those who credibly profess repentance towards God and faith in the Lord Jesus.
+- Problem: 29.2 nennt neben Busse und Glauben auch den Gehorsam gegenüber Jesus. Das ist keine Forderung nach erwiesener Reife oder Sündlosigkeit. ‹Credibly› ist eine sinnvolle pastorale Folgerung, kein wörtliches Zitat. Gerade bei Jugendlichen sollte klar sein, dass die Gemeinde ein Bekenntnis hört und keine Bewährungsfrist aus diesem Artikel ableitet.
+- Beleg: [1689, 29.2](https://www.the1689confession.com/1689/chapter-29), dazu 26.2.
+- Vorschlag: EN With the 1689 Confession we baptise those who profess repentance towards God, faith in the Lord Jesus and a willingness to obey him. DE Mit dem Bekenntnis von 1689 taufen wir Menschen, die bekennen, dass sie vor Gott umkehren, an den Herrn Jesus glauben und ihm gehorchen wollen.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Untertauchen und Sprachgebrauch
+- Im Englischen steht: The Greek word baptizō ordinarily means to dip or immerse.
+- Problem: Eintauchen ist gut belegt. Im religiösen Sprachgebrauch kann das Verb auch eine Waschung oder Taufe bezeichnen, ohne den Ablauf zu spezifizieren. In Apostelgeschichte 8 gehen beide ins Wasser und beide wieder heraus. Der eigentliche Taufvollzug steht dazwischen. Das ist mit Untertauchen gut vereinbar, beweist es aber so wenig für den Täufling wie für Philippus.
+- Beleg: [Griechisches Lexikon, baptizō](https://www.blueletterbible.org/lexicon/g907/vul/tr/0-1). Markus 7,4. Lukas 11,38. Apostelgeschichte 8,38–39.
+- Vorschlag: EN The verb can mean to immerse and is also used of ritual washing. Both men entered the water. Luke does not describe the movement of the actual baptism. We favour immersion because it so clearly pictures burial and resurrection. DE Das Verb kann ‹untertauchen› bedeuten und wird auch für rituelle Waschungen gebraucht. Beide Männer stiegen ins Wasser. Wie Philippus die Taufe selbst vollzog, beschreibt Lukas nicht. Wir geben dem Untertauchen den Vorzug, weil es Begräbnis und Auferstehung so deutlich zeigt.
+- Gewicht: wichtig
+
+### Teil 3, Eigene Position und Bekenntnis
+- Im Englischen steht: So this commentary holds that immersion is the norm.
+- Problem: 29.4 verlangt Untertauchen für den ordnungsgemässen Vollzug. Das ist stärker als eine Empfehlung. Die Studie lässt ausdrücklich Ausnahmen zu. Diese Nuance sollte offen benannt werden. Aus ‹due administration› folgt für sich noch kein Urteil über jeden Einzelfall der Anerkennung einer früheren Taufe. Die Didache bevorzugt fliessendes Wasser, erlaubt anderes, auch warmes Wasser, und zuletzt dreimaliges Giessen auf den Kopf. Sie spricht hier nicht von Besprengung.
+- Beleg: [1689, 29.4](https://www.the1689confession.com/1689/chapter-29). [Didache 7,1–3](https://www.newadvent.org/fathers/0714.htm).
+- Vorschlag: EN The 1689 Confession requires immersion for the proper administration of baptism. We regard it as the norm but allow exceptions. The Didache permits pouring water three times over the head when the preceding options are unavailable. DE Das Bekenntnis von 1689 verlangt für den ordnungsgemässen Vollzug der Taufe das Untertauchen. Wir halten es für die Regel, lassen aber Ausnahmen zu. Die Didache erlaubt, dreimal Wasser über den Kopf zu giessen, wenn die zuvor genannten Möglichkeiten fehlen.
+- Gewicht: wichtig
+
+### Teil 3, Drei verschiedene Begründungen
+- Im Englischen steht: Roman Catholic, Orthodox and Lutheran Christians, and some Anglicans, believe that baptism conveys new birth.
+- Problem: Das gemeinsame Ergebnis erklärt noch nicht, weshalb diese Kirchen Säuglinge taufen. Katholisch geht es um die unverdiente Befreiung von der Erbsünde und Wiedergeburt im Glauben der Kirche. Orthodox steht die Teilhabe an Tod und Auferstehung Christi im Zusammenhang mit anschliessender Myronsalbung und Kommunion. Lutherisch ist Gottes Wort mit dem Wasser verbunden. Der Glaube empfängt die Gabe und ein Kind ist für Gottes Wirken nicht zu klein. Keine dieser Positionen setzt auf eine natürliche Kraft des Wassers.
+- Beleg: Katechismus der Katholischen Kirche 1250–1255, 1262–1267. [Orthodox Church in America, Baptism](https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/baptism). [Grosser Katechismus, Taufe IV](https://bookofconcord.org/large-catechism/holy-baptism/), besonders 47–57.
+- Vorschlag: EN Catholics emphasise the sheer gift of cleansing and new birth for infants in the faith of the Church. Orthodox Christians stress sharing in Christ’s death and risen life from infancy. Lutherans trust God’s word joined to the water and believe that God can give faith even to a child. DE Katholiken betonen, schon dem Säugling werde im Glauben der Kirche Reinigung und neues Leben aus reiner Gnade geschenkt. Orthodoxe Christen heben die Teilhabe an Christi Tod und Auferstehung von Kindesbeinen an hervor. Lutheraner vertrauen auf Gottes Wort, das mit dem Wasser verbunden sei. Gott könne schon einem Kind Glauben schenken.
+- Gewicht: wichtig
+
+### Teil 3, Wasser und Geist
+- Im Englischen steht: They point to strong texts: “unless one is born of water and the Spirit, he cannot enter the kingdom of God” (John 3:5); “Repent and be baptized … for the forgiveness of your sins” (Acts 2:38); the “washing of regeneration” (Titus 3:5); “Baptism … now saves you” (1 Peter 3:21).
+- Problem: Die vier stärksten Texte der anderen Seite verdienen Auslegung vor den Gegenbeispielen. In Johannes 3 legt die Frage an den Lehrer Israels Hesekiel 36 nahe. Reinigung und Erneuerung gehören zusammen. Eine Anspielung auf die christliche Taufe bleibt für die Leser des Evangeliums möglich. Auch eine solche Anspielung legt den Zeitpunkt der Wiedergeburt nicht fest.
+- Beleg: Johannes 3,3–10 und 3,22–26. Hesekiel 36,25–27.
+- Vorschlag: EN Jesus expects a teacher of Israel to understand. We hear an echo of God’s promise to cleanse his people and give them his Spirit. Baptism portrays this one work of renewal. DE Jesus erwartet von einem Lehrer Israels, dass er ihn versteht. Wir hören darin Gottes Verheissung anklingen, sein Volk zu reinigen und ihm seinen Geist zu geben. Die Taufe stellt dieses eine Werk der Erneuerung dar.
+- Gewicht: wichtig
+
+### Teil 3, Busse, Taufe und Vergebung
+- Im Englischen steht: But Scripture does not tie new birth to the water.
+- Problem: Apostelgeschichte 2,38 bindet die Taufe eng an die Vergebung. Den Satz einfach so zu lesen, als werde ausschliesslich wegen bereits empfangener Vergebung getauft, schwächt die Gegenposition ohne Begründung. In den Parallelpredigten spricht Petrus von Umkehr und Glauben. Diese Zusammenschau erklärt unsere Unterscheidung von Zeichen und Wirklichkeit besser als eine isolierte Präposition.
+- Beleg: Apostelgeschichte 2,37–41, 3,19 und 10,43–48.
+- Vorschlag: EN Peter calls his hearers to turn to Christ and be baptised in his name for forgiveness. Elsewhere he promises forgiveness to everyone who believes. We understand baptism as the visible response that belongs with this turning to Christ. DE Petrus ruft seine Hörer auf, umzukehren und sich auf den Namen Jesu zur Vergebung taufen zu lassen. An anderer Stelle verheisst er jedem Glaubenden Vergebung. Wir verstehen die Taufe als die sichtbare Antwort, die zu dieser Umkehr zu Christus gehört.
+- Gewicht: wichtig
+
+### Teil 3, Die Waschung der Wiedergeburt
+- Im Englischen steht: This commentary agrees that God really acts in baptism: he signs and seals his promise.
+- Problem: Titus 3 lässt sich gut als Taufanspielung lesen. Der Hinweis auf die Rettung ohne Werke widerlegt eine sakramentale Auslegung nicht. Auch sie versteht die Taufe als Handeln Gottes. Der Text betont Barmherzigkeit und die Ausgiessung des Geistes durch Christus. Das sollte der Leser erfahren, bevor Teil 3 erneut ohne Erläuterung von ‹seals› spricht.
+- Beleg: Titus 3,3–7. 1689, 29.1. Zum Siegel siehe Teil 1.
+- Vorschlag: EN Paul may well be alluding to baptism. His emphasis is on the mercy of God, who washes and renews us by the Holy Spirit poured out through Jesus Christ. DE Paulus spielt hier möglicherweise auf die Taufe an. Im Mittelpunkt steht Gottes Erbarmen. Er wäscht und erneuert uns durch den Heiligen Geist, den er durch Jesus Christus ausgegossen hat.
+- Gewicht: wichtig
+
+### Teil 3, Wodurch rettet die Taufe?
+- Im Englischen steht: And Peter himself explains that baptism saves “not as a removal of dirt from the body but as an appeal to God for a good conscience” (1 Peter 3:21).
+- Problem: Petrus verneint das äussere Abwaschen als solches, nicht die Aussage über die rettende Taufe. Der wichtigste Satzteil fehlt erneut, die Auferstehung Jesu Christi. Das seltene Wort eperōtēma wird als Bitte oder Verpflichtung verstanden. Bei der Lesart der bereitgestellten Bibel bleiben, aber die baptistische Position nicht auf dieses eine Wort bauen.
+- Beleg: 1. Petrus 3,18–22. Siehe auch Teil 2 zur Sintflut.
+- Vorschlag: EN Peter speaks of baptism as saving us through the resurrection of Jesus Christ. The outward washing alone cannot save. In baptism we turn to God for a good conscience, trusting the risen Lord. DE Petrus spricht davon, dass die Taufe uns durch die Auferstehung Jesu Christi rettet. Die äussere Waschung allein kann uns nicht retten. In der Taufe bitten wir Gott um ein gutes Gewissen und vertrauen dem auferstandenen Herrn.
+- Gewicht: wichtig
+
+### Teil 3, Kornelius und der Verbrecher
+- Im Englischen steht: The thief on the cross was promised paradise without baptism.
+- Problem: Kornelius ist der stärkere Beleg. Petrus deutet die Gabe des Geistes später selbst im Zusammenhang mit der Reinigung durch Glauben. Der Verbrecher erhält die Zusage vor dem nachösterlichen Taufauftrag. Seine frühere Taufgeschichte kennen wir nicht. Auch katholisch ist Gott selbst nicht an das Sakrament gebunden. Aus einer Ausnahme folgt kein Urteil über Gottes gewöhnliches Handeln.
+- Beleg: Lukas 23,39–43. Matthäus 28,18–20. Apostelgeschichte 10,44–48, 11,15–18 und 15,7–9. [KKK 1257](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_1/vi_the_necessity_of_baptism.index.html).
+- Vorschlag: EN At Cornelius’s house God gave the Spirit before water baptism. Peter later spoke of hearts cleansed by faith. Jesus also promised paradise to the dying criminal, though that was before the risen Lord gave the baptismal commission. DE Im Haus des Kornelius schenkte Gott den Geist vor der Wassertaufe. Später sprach Petrus von Herzen, die Gott durch den Glauben gereinigt hatte. Auch dem sterbenden Verbrecher verhiess Jesus das Paradies. Das geschah noch vor dem Taufauftrag des Auferstandenen.
+- Gewicht: wichtig
+
+### Teil 3, Simon und die Korinther
+- Im Englischen steht: Paul could hardly have said, “Christ did not send me to baptize but to preach the gospel” (1 Corinthians 1:17), if baptism were the moment of new birth.
+- Problem: Lukas berichtet bei Simon auch von Glauben. Petrus diagnostiziert seinen gegenwärtigen Herzenszustand, ohne den Augenblick seiner Taufe rückblickend zu erklären. Wer einen Abfall für möglich hält, wird darin keinen Gegenbeweis sehen. In Korinth geht es darum, wer getauft hat. Paulus konnte die Ausführung anderen überlassen, auch wenn er der Taufe grosse Bedeutung beimass. Den rhetorischen Beweis aus Vers 17 würde ich streichen.
+- Beleg: Apostelgeschichte 8,13.18–24. 1. Korinther 1,10–18 und 3,4–9.
+- Vorschlag: EN Simon’s baptism did not put him beyond the need to repent. In Corinth Paul refused to let the identity of the baptiser divide the church. Neither passage tells us exactly when new birth takes place. DE Auch der getaufte Simon musste umkehren. In Korinth wollte Paulus verhindern, dass die Gemeinde sich darüber entzweite, wer wen getauft hatte. Keine der beiden Stellen bestimmt den Zeitpunkt der neuen Geburt.
+- Gewicht: wichtig
+
+### Teil 3, Ephesus und die erste Taufe
+- Im Englischen steht: When some disciples in Ephesus learned that the baptism they had received was not yet baptism into Jesus, “they were baptized in the name of the Lord Jesus” (Acts 19:5).
+- Problem: Die Männer hatten die Taufe des Johannes empfangen. Eine Säuglingstaufe auf den dreieinigen Namen gehört geschichtlich und inhaltlich in eine andere Kategorie. Der Vergleich setzt gerade das voraus, was strittig ist. Die Überzeugung der Studie ergibt sich aus ihrer Auslegung des Taufauftrags und der Frage nach dem Empfänger. Sie sollte nicht als direkte Anwendung von Apostelgeschichte 19 auftreten.
+- Beleg: Apostelgeschichte 19,1–7. Matthäus 28,19–20. 1689, 29.2.
+- Vorschlag: EN The disciples in Ephesus had received John’s baptism. Their case differs from yours. Our conviction that this is your first baptism rests on our understanding that Christ calls those who profess faith to receive the sign. DE Die Jünger in Ephesus hatten die Taufe des Johannes empfangen. Deine Geschichte ist anders. Wir verstehen diese Taufe als deine erste, weil Christus nach unserer Überzeugung das Zeichen denen gibt, die ihren Glauben bekennen.
+- Gewicht: wichtig
+
+### Teil 3, Konfirmation, Firmung und Eltern
+- Im Englischen steht: If you have come to believers’ baptism, being baptised now is not an insult to them; their prayers have been answered.
+- Problem: Wer bei der Konfirmation bewusst seinen Glauben bekannt hat, fragt zu Recht, weshalb dieses Bekenntnis nicht genügen soll. Eine katholische Firmung ist nach katholischem Verständnis mehr als ein nachgeholtes Bekenntnis. Auch ein aufrichtiges späteres Bekenntnis ändert nach baptistischem Verständnis nicht den Zeitpunkt des Zeichens. Die Gebete der Eltern auf den Glauben des Kindes beziehen. Verletzte Gefühle sind trotz liebevoller Absicht möglich.
+- Beleg: 1689, 29.2. KKK 1285 und 1302–1305. Seelsorgerliche Anwendung für den deutschen Sprachraum.
+- Vorschlag: EN Perhaps you publicly confessed Christ years ago at your confirmation. We gladly honour that confession. Our question is whether you received baptism as someone who already professed faith. If your parents prayed that you would trust Christ, your faith is an answer to those prayers. DE Vielleicht hast du schon vor Jahren bei deiner Konfirmation öffentlich deinen Glauben an Christus bekannt. Dieses Bekenntnis achten wir von Herzen. Unsere Frage ist, ob du die Taufe als jemand empfangen hast, der seinen Glauben bereits bekannte. Haben deine Eltern dafür gebetet, dass du Christus vertraust, dann ist dein Glaube eine Antwort auf ihre Gebete.
+- Gewicht: wichtig
+
+### Teil 3, Die Mutter bei der Taufe
+- Im Englischen steht: A woman in her forties had been baptised as a baby by parents who served their church faithfully for decades.
+- Problem: Der Herkunftsnachweis für die wörtliche Antwort fehlt mir. Falls es ein Beispiel ist, entsprechend einleiten. Gerade hier sollte eine versöhnliche Reaktion nicht wie eine Verheissung für alle Familien wirken.
+- Beleg: Keine Quellenangabe in der Vorlage.
+- Vorschlag: EN Imagine a woman who fears hurting her mother. Your own parents may need time, even when you explain your decision lovingly. DE Stell dir eine Frau vor, die fürchtet, ihrer Mutter wehzutun. Auch wenn du deine Entscheidung liebevoll erklärst, brauchen deine eigenen Eltern vielleicht Zeit.
 - Gewicht: kleiner Hinweis
