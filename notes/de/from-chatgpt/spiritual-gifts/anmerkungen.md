@@ -390,7 +390,7 @@
 
 ### Teil 4, Die Liebe bekommt ein Gesicht
 - Im Englischen steht: Every line is aimed at Corinth.
-- Problem: Die griechischen Verben sind gut beobachtet. Im Deutschen stehen auch Adjektive, darum ist die Sprachangabe hilfreich. Die Parallelen im Brief sind aufschlussreich, aber 12,15 nennt Neid nicht ausdrücklich, 8,1 formuliert einen Grundsatz und 14,26–33 ordnet Redebeiträge, ohne zu berichten, dass wirklich alle gleichzeitig sprachen. Der englische Ausdruck puffed up zu 8,1 ist im Deutschen als Erklärung wiedergegeben, da der Vers in der Zitatdatei dieses Teils fehlt.
+- Problem: Die griechischen Verben sind gut beobachtet. Im Deutschen stehen auch Adjektive, darum ist die Sprachangabe hilfreich. Die Parallelen im Brief sind aufschlussreich, aber 12,15 nennt Neid nicht ausdrücklich, 8,1 formuliert einen Grundsatz und 14,26–33 ordnet Redebeiträge, ohne zu berichten, dass wirklich alle gleichzeitig sprachen. Der englische Ausdruck puffed up zu 8,1 ist im Deutschen als Erklärung wiedergegeben, weil die Vorlage den Grundsatz auf die Korinther anwendet. Der genaue Wortlaut steht im Anhang von bibelstellen.md unter 1. Korinther 8,1–3.
 - Beleg: 1. Korinther 3,3, 4,6.18, 8,1.9–13, 11,20–22, 12,15 und 14,26–33.
 - Vorschlag: EN Corinth had seen jealousy, pride in knowledge and humiliation of the poor at the Lord’s Supper. Paul also had to tell speakers to take turns and make room for others. DE In Korinth gab es Eifersucht und Stolz auf das eigene Wissen. Beim Abendmahl wurden Arme beschämt. Paulus musste die Redenden auch dazu anhalten, nacheinander zu sprechen und anderen Raum zu lassen.
 - Gewicht: kleiner Hinweis
@@ -595,9 +595,9 @@
 
 ### Teil 5, Wovon wir überzeugt sind
 - Im Englischen steht: Christians of every view should do this, expectantly.
-- Problem: Jakobus 5,15 ist die stärkste Zusage des Abschnitts und fehlt vollständig. Wer nur V. 14 zitiert und dann zu Trophimus geht, lässt das stärkste Gegenargument aus. Das Retten und Aufrichten hat im Zusammenhang körperliche Heilung im Blick, auch wenn Vergebung hinzutritt. Der Text sagt nicht, jeder Krankheitsfall folge aus einer persönlichen Sünde. Die Ältesten beten. Ausbleibende Heilung ist kein Urteil über den Glauben des Kranken. V. 15 fehlt auch in bibelstellen.md, darum hier nur inhaltlich wiedergegeben. Für ein direktes Zitat zuerst den autorisierten Wortlaut ergänzen.
+- Problem: Jakobus 5,15 ist die stärkste Zusage des Abschnitts und fehlt vollständig. Wer nur V. 14 zitiert und dann zu Trophimus geht, lässt das stärkste Gegenargument aus. Das Retten und Aufrichten hat im Zusammenhang körperliche Heilung im Blick, auch wenn Vergebung hinzutritt. Der Text sagt nicht, jeder Krankheitsfall folge aus einer persönlichen Sünde. Die Ältesten beten. Ausbleibende Heilung ist kein Urteil über den Glauben des Kranken. Der genaue Wortlaut steht in bibelstellen.md unter Ganze Abschnitte zum Nachschlagen, Jakobus 5,13–18.
 - Beleg: Jakobus 5,13–18, 4,13–16 und 1,5–8, 1. Johannes 5,14, [Auslegung zu Jakobus 5](https://www.thegospelcoalition.org/commentary/james/).
-- Vorschlag: EN James goes on to promise that the prayer of faith will save the sick person and the Lord will raise them up. That gives us reason to ask boldly for healing. We entrust the outcome to the Lord. James does not tell us to blame the sick person when recovery does not come. DE Jakobus sagt weiter zu, dass das Gebet des Glaubens den Kranken retten und der Herr ihn aufrichten wird. Das macht uns Mut, zuversichtlich um Heilung zu bitten. Wie der Herr antwortet, vertrauen wir ihm an. Jakobus gibt uns keinen Auftrag, dem Kranken die Schuld zu geben, wenn er nicht gesund wird.
+- Vorschlag: EN James goes on to promise that the prayer of faith will save the sick person and the Lord will raise them up. That gives us reason to ask boldly for healing. We entrust the outcome to the Lord. James does not tell us to blame the sick person when recovery does not come. DE Jakobus fährt fort: «Und das Gebet des Glaubens wird den Kranken heilen, und der Herr wird ihn aufrichten, und wenn er Sünden begangen hat, wird ihm vergeben werden» (Jakobus 5,15). Das macht uns Mut, zuversichtlich um Heilung zu bitten. Wie der Herr antwortet, vertrauen wir ihm an. Jakobus gibt uns keinen Auftrag, dem Kranken die Schuld zu geben, wenn er nicht gesund wird.
 - Gewicht: wichtig
 
 ### Teil 5, Wovon wir überzeugt sind
@@ -619,4 +619,118 @@
 - Problem: Als Schluss sehr passend. Die Quelle der Szene ist in der Vorlage nicht erkennbar. Falls es ein Lehrbeispiel ist, genügt eine kleine Einladung zum Mitdenken. Die Freunde dürfen selbstverständlich beten, auch wenn sie keine Ältesten sind. Der ausdrücklich den Ältesten zugedachte Dienst in V. 14 und das gegenseitige Gebet in V. 16 sollten nicht ungewollt gleichgesetzt werden.
 - Beleg: Jakobus 5,14–16.
 - Vorschlag: EN Picture two Christians who have disagreed about healing for years sitting by a friend’s hospital bed. That evening they pray for him together, as James encourages believers to do. DE Stell dir zwei Christen vor, die seit Jahren über Heilung unterschiedlicher Meinung sind. Nun sitzen sie am Krankenbett eines Freundes. An diesem Abend beten sie gemeinsam für ihn, wie Jakobus uns zum Gebet füreinander ermutigt.
+- Gewicht: kleiner Hinweis
+
+## Teil 6
+
+### Teil 6, Wie du deine Gabe entdeckst und einsetzt
+- Im Englischen steht: The New Testament never actually tells you to discover your spiritual gift.
+- Problem: Der Schwerpunkt auf dem Gebrauch ist gut. Paulus fordert aber zur nüchternen Selbsteinschätzung auf, und 1. Korinther 14,1 setzt bewusstes Streben nach bestimmten Gaben voraus. Der Gegensatz gilt einem vorgeschalteten Verfahren zur Bestimmung der Gabe. In Römer 12,6 ergänzt die englische Fassung die allgemeine Aufforderung aus dem Zusammenhang. Die Elberfelder führt die Aufforderung an den einzelnen Gaben aus. Darum ist sie im Deutschen als Erklärung vom Zitat getrennt.
+- Beleg: Römer 12,3–8, 1. Korinther 14,1.12, 1. Petrus 4,10.
+- Vorschlag: EN You do not have to know the name of your gift before you begin to serve. Often it is as you serve that you and others learn what God has given you. DE Du musst deine Gabe nicht benennen können, bevor du anfängst zu dienen. Oft erkennst du erst beim Dienen zusammen mit anderen, was Gott dir geschenkt hat.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Was ein Gabentest leisten kann
+- Im Englischen steht: The Spirit sometimes gives gifts against the grain.
+- Problem: Mose spricht über Schwierigkeiten beim Reden. Ob es um eine körperliche Einschränkung, mangelnde Gewandtheit oder Unsicherheit ging, wird nicht entschieden. V. 12 verheisst Gottes Beistand, V. 14–16 stellen ihm Aaron zur Seite. Der Text sagt nicht, dass Mose daraufhin ein begnadeter Redner wurde. Gerade das Zusammenwirken ist für Menschen mit bleibenden Grenzen ermutigend.
+- Beleg: 2. Mose 4,10–16 und 7,1–2. Apostelgeschichte 7,22 beschreibt die Wirkung des Mose, ohne die Art der Schwierigkeit aufzuklären.
+- Vorschlag: EN Moses felt unequal to speaking. God promised to help him speak and gave him Aaron to speak alongside him. Sometimes God answers our limitations by giving us someone to work with. DE Mose traute sich das Reden nicht zu. Gott versprach, ihm beim Reden beizustehen, und stellte ihm Aaron zur Seite. Manchmal antwortet Gott auf unsere Grenzen, indem er uns jemanden zur Mitarbeit schenkt.
+- Gewicht: wichtig
+
+### Teil 6, Fang dort an, wo jemand Hilfe braucht
+- Im Englischen steht: Their great gifts came to light while they were carrying food to widows.
+- Problem: Bitte korrigieren. Lukas sagt weder, dass die beiden selbst Lebensmittel trugen, noch, dass man dabei ihre Gaben entdeckte. Guter Ruf, Geist und Weisheit waren schon Auswahlkriterien. Stephanus wird vor der Handauflegung als Mann voll Glaubens und Heiligen Geistes vorgestellt. Seine Rede und sein Tod folgen später. Philippus verkündigt in Samaria nach der Zerstreuung. Gerade die Witwen der griechischsprachigen Judenchristen wurden übergangen. V. 15 betrifft das Gesicht vor dem Hohen Rat, nicht den Märtyrertod.
+- Beleg: Apostelgeschichte 6,1–10.15, 7,54–60, 8,1–5 und 21,8.
+- Vorschlag: EN The church already recognised God’s work in these men when it chose them to oversee the care of neglected widows. Later Stephen bore witness to Christ at the cost of his life, and Philip preached in Samaria. DE Die Gemeinde erkannte schon bei der Auswahl dieser Männer, dass Gott in ihnen wirkte. Sie sollten dafür sorgen, dass die übergangenen Witwen versorgt wurden. Später bezeugte Stephanus Christus bis in den Tod, und Philippus predigte in Samaria.
+- Gewicht: wichtig
+
+### Teil 6, Fang dort an, wo jemand Hilfe braucht
+- Im Englischen steht: Offer yourself there.
+- Problem: Die Aufforderung ist für Unentschlossene hilfreich. Erschöpfte Mitarbeiter hören dagegen leicht, jede unbesetzte Aufgabe sei ihre Verantwortung. Es fehlt eine ebenso konkrete Aufforderung an die Gemeinde, Lasten neu zu verteilen und jemandem nach wiederholter Absage eine faire Gelegenheit zu geben. Nicht jede unbesetzte Aufgabe passt zu jedem Menschen.
+- Beleg: Apostelgeschichte 6,2–4, 1. Korinther 12,18–26, Galater 6,2.5, 2. Korinther 8,12–13.
+- Vorschlag: EN If you are exhausted, tell someone you trust what you need to lay down. If your offer to help has gone unnoticed, ask a leader to try a small task with you and talk it over afterwards. Leaders, whose help have you been overlooking? DE Wenn du erschöpft bist, sag einem Menschen deines Vertrauens, welche Aufgabe du abgeben musst. Wurde dein Angebot übersehen, bitte einen Leiter, mit dir eine kleine Aufgabe zu übernehmen und danach darüber zu sprechen. Und ihr Leiter, wessen Hilfe habt ihr bisher übersehen?
+- Gewicht: wichtig
+
+### Teil 6, Lass dir von der Gemeinde sagen, was sie sieht
+- Im Englischen steht: Sober judgment needs other people.
+- Problem: Römer 12,3 warnt vor Selbstüberschätzung und nennt Gottes Zuteilung als Massstab. Die Rückmeldung durch andere ist eine gute Anwendung aus dem Leibzusammenhang, keine direkte Anweisung dieses Verses. Auch eine Gemeinde kann falsch urteilen. Aufbau ist nicht dasselbe wie Beifall oder kurzfristig sichtbarer Erfolg. Gerade wer still dient oder unangenehme Wahrheiten ausspricht, braucht diesen Schutz.
+- Beleg: Römer 12,3–8, 1. Korinther 4,1–5, 12,7.22–26 und 14,12.
+- Vorschlag: EN Ask a mature Christian for a specific example of how your service helped someone. Take the answer seriously, but remember that some fruit takes time to appear. DE Bitte einen reifen Christen um ein konkretes Beispiel dafür, wie dein Dienst jemandem geholfen hat. Nimm die Antwort ernst und bedenke, dass manche Frucht erst mit der Zeit sichtbar wird.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Lass dir von der Gemeinde sagen, was sie sieht
+- Im Englischen steht: Timothy’s gift was recognised by the elders, who laid hands on him (1 Timothy 4:14).
+- Problem: Beide Briefe sagen mehr als blosse Anerkennung. In 1. Timotheus 4,14 ist die Gabe durch Weissagung unter Handauflegung der Ältestenschaft gegeben. In 2. Timotheus 1,6 nennt Paulus seine eigenen Hände mit der Präposition dia. Die erste Stelle hat bei der Handauflegung meta. Eine gemeinsame Beauftragung ist plausibel, aber die Texte datieren die Vorgänge nicht. Timotheus ist kein unmittelbares Beispiel für ein blosses Rückmeldegespräch. Gerade nach Teil 5 sollte der Bezug zur Prophetie nicht verschwinden.
+- Beleg: 1. Timotheus 1,18 und 4,13–16, 2. Timotheus 1,6–8.
+- Vorschlag: EN Paul links Timothy’s gift with prophecy and the laying on of hands by the elders. In his second letter he mentions his own hands. Timothy did not have to discern his calling alone. DE Paulus verbindet die Gabe des Timotheus mit einer Weissagung und der Handauflegung durch die Ältesten. Im zweiten Brief erwähnt er seine eigenen Hände. Timotheus musste seine Berufung nicht allein erkennen.
+- Gewicht: wichtig
+
+### Teil 6, Fache die Glut wieder an
+- Im Englischen steht: Paul wrote to a timid Timothy, “I remind you to fan into flame the gift of God, which is in you through the laying on of my hands, for God gave us a spirit not of fear but of power and love and self-control” (2 Timothy 1:6–7).
+- Problem: Die Aufforderung zur Furchtlosigkeit belegt keine schüchterne Persönlichkeit. Paulus spricht im Plural von uns und nennt in V. 8 als konkrete Bewährungsprobe das Zeugnis für Christus und die Solidarität mit dem Gefangenen. Auch ein mutiger Mitarbeiter braucht diesen Zuspruch. Die Aussage über Wachsen und Verkümmern beschreibt eine mögliche Erfahrung, kein geistliches Naturgesetz.
+- Beleg: 2. Timotheus 1,5–8.15–18, 1. Korinther 16,10–11, Philipper 2,19–22.
+- Vorschlag: EN Paul urged Timothy to keep using God’s gift even when speaking about Christ and standing by a prisoner could cost him dearly. DE Paulus ermutigte Timotheus, Gottes Gabe weiter einzusetzen, auch wenn es ihn viel kosten konnte, Christus zu bezeugen und einem Gefangenen zur Seite zu stehen.
+- Gewicht: wichtig
+
+### Teil 6, Fache die Glut wieder an
+- Im Englischen steht: Fear was exactly the problem of the third servant in Jesus’ parable of the talents.
+- Problem: Ein Talent ist im Gleichnis eine beträchtliche Geldsumme. Der Herr teilt sein Vermögen nach den Fähigkeiten der Knechte zu. V. 15 unterscheidet also ausdrücklich zwischen dem anvertrauten Geld und der vorhandenen Fähigkeit. Die Anwendung auf Geistesgaben ist berechtigt, wenn der Leser diesen Schritt versteht. Die Verlinkung allein genügt dafür beim Lesen auf dem Handy kaum.
+- Beleg: Matthäus 25,14–18.27, im Anhang vollständig enthalten.
+- Vorschlag: EN A talent here is a large sum of money. The master entrusts different amounts to his servants according to their abilities. The same question of faithfulness faces us when we use our gifts. DE Ein Talent ist hier eine grosse Geldsumme. Der Herr vertraut seinen Knechten je nach ihren Fähigkeiten unterschiedlich viel Geld an. Auch beim Einsatz unserer Gaben stellt sich die Frage, ob wir treu mit dem umgehen, was uns anvertraut ist.
+- Gewicht: wichtig
+
+### Teil 6, Fache die Glut wieder an
+- Im Englischen steht: His real trouble was not his small gift but his false picture of his master.
+- Problem: Angst ist die Erklärung des Knechts. Der Herr nennt ihn böse und faul und zeigt, dass selbst nach seiner eigenen Darstellung mindestens die Anlage bei den Wechslern folgerichtig gewesen wäre. Dass sein Bild vom Herrn falsch war, ist eine mögliche Deutung der Anklage, keine ausdrückliche Erzähleraussage. V. 30 darf nicht fehlen. Jesus warnt im Zusammenhang seiner Wiederkunft vor endgültigem Gericht. Er erklärt weder den überforderten Mitarbeiter zum Verworfenen noch die Leistung zum Kaufpreis des Heils.
+- Beleg: Matthäus 24,42–51 und 25,1–30, besonders 25,19.24–30.
+- Vorschlag: EN The servant blamed fear. His master showed that even on his own account he could have acted, and the parable ends in judgment. Jesus warns us against refusing to serve while we wait for him. He is not condemning a weary disciple who needs rest. DE Der Knecht berief sich auf seine Angst. Sein Herr zeigte ihm, dass er selbst dann hätte handeln können. Das Gleichnis endet mit dem Gericht. Jesus warnt uns davor, ihm den Dienst zu verweigern, während wir auf ihn warten. Damit verurteilt er keinen müden Jünger, der Ruhe braucht.
+- Gewicht: wichtig
+
+### Teil 6, Was zählt, ist Treue
+- Im Englischen steht: It is word for word the same.
+- Problem: Geprüft. Die Antworten in Matthäus 25,21 und 23 sind in der gelieferten Elberfelder tatsächlich Wort für Wort gleich. Die Übertragung auf den Helfer und den Prediger ist schön. Identical praise geht einen Schritt weiter, als ob wir den Wortlaut individueller künftiger Anreden wüssten. Entscheidend ist das gleich herzliche Willkommen des Herrn bei verschiedenem Umfang des Anvertrauten.
+- Beleg: Matthäus 25,20–23, 1. Korinther 4,1–5.
+- Vorschlag: EN The master gives both servants exactly the same welcome. A quiet helper need not become a famous preacher to please the Lord. DE Der Herr heisst beide Knechte mit genau denselben Worten willkommen. Wer in aller Stille hilft, muss kein berühmter Prediger werden, um dem Herrn zu gefallen.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Was zählt, ist Treue
+- Im Englischen steht: The believer confined to bed who prays, or whose patient trust strengthens every visitor, still serves the body.
+- Problem: Der Absatz ist wichtig. Every visitor ist unnötig absolut. Wer nicht einmal beten kann oder vor Schmerzen ungeduldig wird, darf wissen, dass er weiterhin dazugehört. Die Verheissung in 1. Korinther 15,58 ruht auf dem Sieg Christi über den Tod, nicht auf unserer Fähigkeit, noch Nutzen zu stiften. Hier lässt sich das Anliegen aus Teil 2 besonders warm aufnehmen.
+- Beleg: 1. Korinther 12,22–26 und 15,54–58, Römer 8,26–27.
+- Vorschlag: EN Even if today you cannot find words to pray, you still belong to Christ and to us. Today we can sit beside you and pray for you. Our hope rests on Christ’s victory over death. DE Auch wenn du heute keine Worte zum Beten findest, gehörst du weiterhin zu Christus und zu uns. Heute dürfen wir bei dir sitzen und für dich beten. Unsere Hoffnung ruht auf dem Sieg Christi über den Tod.
+- Gewicht: wichtig
+
+### Teil 6, Donnerstag für Donnerstag
+- Im Englischen steht: A man in his forties had spent years wondering what his gift was, taking every questionnaire he could find.
+- Problem: Der freundliche Humor funktioniert. Die konkreten Zeitangaben wirken wie eine überprüfbare Fallgeschichte. Falls es ein frei gestaltetes Beispiel ist, bitte das zu Beginn deutlich machen. Damit lässt sich auch vermeiden, dass der Erfolg innerhalb eines Monats als Erwartung für andere Helfer erscheint.
+- Beleg: Teil 6, Abschnitt über die Notschlafstelle. In der Vorlage fehlt eine Herkunftsangabe.
+- Vorschlag: EN Imagine a man in his forties who has tried every gifts questionnaire he could find. Then his church needs someone for the Thursday night shift. DE Stell dir einen Mann zwischen vierzig und fünfzig vor, der schon jeden Gabentest ausprobiert hat, den er finden konnte. Dann sucht seine Gemeinde jemanden für die Nachtwache am Donnerstag.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Wer uns beschenkt
+- Im Englischen steht: Before Christ could go up and give gifts, he had to come down and give himself.
+- Problem: Die englische Übersetzung deutet die tieferen Regionen als die Erde selbst. Die vorgegebene Elberfelder lässt eher an die Tiefen der Erde denken. Möglich sind die Menschwerdung im Gegensatz zum Himmel, die Erniedrigung bis zum Grab oder ein Bezug auf das Totenreich. Manche verstehen einen Abstieg nach der Erhöhung im Geist. V. 10 betont die Identität des Hinabgestiegenen und des Erhöhten. Ein detaillierter Reiseweg oder eine zwingende zeitliche Abfolge aller Einzelheiten ist nicht der Schwerpunkt. Die Linie der Erniedrigung bis zum Kreuz ist durch Philipper 2 gut gestützt.
+- Beleg: Epheser 4,8–10, Philipper 2,6–11, [Übersetzungsanmerkung zu Epheser 4,9](https://classic.net.bible.org/passage.php?passage=Eph+4%3A9).
+- Vorschlag: EN Some understand the descent as Christ coming to earth, others as his going down into death. What Paul makes clear is that the Lord who ascended above all the heavens is the very one who came down to us. DE Manche verstehen unter dem Hinabsteigen das Kommen Christi auf die Erde, andere seinen Weg bis in den Tod. Eines macht Paulus deutlich. Der Herr, der über alle Himmel hinaufgestiegen ist, ist derselbe, der zu uns herabkam.
+- Gewicht: wichtig
+
+### Teil 6, Wer uns beschenkt
+- Im Englischen steht: He came down into a manger, down into a carpenter’s life, down to his knees with a towel to wash his disciples’ feet, down into death on a cross.
+- Problem: Das Tuch und die Fusswaschung sind ausdrücklich berichtet. Dass Jesus dazu auf die Knie ging, ist anschaulich und möglich, aber Johannes gibt keine genaue Körperhaltung an. Markus bezeichnet Jesus als tektōn, traditionell Zimmermann, allgemeiner Handwerker. Auch die Krippe bezeichnet zunächst den Ort, an den Maria das Kind legte. Das Gefälle von der Krippe bis zum Kreuz lässt sich ohne neue Einzelheiten erhalten.
+- Beleg: Lukas 2,7, Markus 6,3, Johannes 13,3–5, Philipper 2,8.
+- Vorschlag: EN He was laid in a manger and worked as a craftsman. He took a towel and washed his disciples’ feet. He humbled himself even to death on a cross. DE Man legte ihn in eine Krippe, und er arbeitete als Handwerker. Er nahm ein Tuch und wusch seinen Jüngern die Füsse. Er erniedrigte sich bis zum Tod am Kreuz.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Wer uns beschenkt
+- Im Englischen steht: So the order of grace is this: first he gave himself, then he gave his gifts.
+- Problem: Der Schluss mit den durchbohrten Händen ist stark. Die Abfolge trifft die hier behandelten Gaben des erhöhten Christus. Als allgemeine Chronologie wäre sie zu weit. Schon Bezaleel in Teil 1 und die Jünger während Jesu irdischen Dienstes wurden befähigt. Unmittelbar vor dem letzten Lob würde ich den Blick nochmals auf Christus richten. Seine Hingabe begründet unsere Annahme. Der Wert des Dienstes ist nicht der Grund unserer Rechtfertigung.
+- Beleg: 2. Mose 31,1–6, Lukas 9,1–2, Galater 2,16.19–21, Epheser 2,8–10 und 4,7–11, Matthäus 25,21.
+- Vorschlag: EN The Lord who now gives gifts from his throne first gave himself for us on the cross. We serve because he loved us. We do not serve to win his love. DE Der Herr, der uns jetzt von seinem Thron aus beschenkt, hat sich zuerst am Kreuz für uns gegeben. Wir dienen, weil er uns geliebt hat. Seine Liebe müssen wir uns nicht erst verdienen.
+- Gewicht: wichtig
+
+### Teil 6, Gesamtprüfung der Studie
+- Im Englischen steht: You learn to swim by getting into the water, not by filling in a form about water.
+- Problem: Der Vergleich mit Der Heilige Geist, Teil 5, zeigt echte Überschneidungen bei Leib, Liebe, Dauer der Zeichengaben und besonders beim Rat, statt langer Fragebögen praktisch zu dienen und reife Glaubende zu fragen. Bilder der Gemeinde, Teil 3, behandelt bereits Zugehörigkeit, Verschiedenheit, gegenseitige Abhängigkeit und gemeinsame Freude und Not. Ich würde die Grundgedanken knapp beibehalten. Eigenständig wird diese Studie durch die konkreten Dienste in Teil 3, die Prüfung der Argumente in Teil 5 und einen praktischen nächsten Schritt mit Rückmeldung in Teil 6. Keine zusätzliche Wiederholung der Lehre über die Geistestaufe nötig.
+- Beleg: [Der Heilige Geist, deutsche Studienfassung, Teil 5](https://github.com/gblaettel-star/reformed-commentaries/blob/3d7e6098caad558534833fc1961a0c1aaebf2d4a/data/de/holy-spirit.json), [Bilder der Gemeinde, englische Vorlage, Teil 3](https://github.com/gblaettel-star/reformed-commentaries/blob/chatgpt/notes/de/from-chatgpt/pictures-of-the-church/englisch.txt).
+- Vorschlag: EN Choose one need you can meet for a few weeks with someone else. Then ask each other what helped, what proved too much and what you might do differently. DE Sucht euch zu zweit eine Aufgabe, die ihr für einige Wochen übernehmen könnt. Sprecht anschliessend darüber, was geholfen hat, was zu viel war und was ihr anders machen würdet.
 - Gewicht: kleiner Hinweis
