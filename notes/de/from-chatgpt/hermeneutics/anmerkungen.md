@@ -295,3 +295,43 @@
 - Vorschlag EN: These passages establish equal inheritance in Christ and one reconciled people. We infer the covenantal reading of the promises from this wider pattern and understand Romans 11 as holding out a future widespread turning of ethnic Jews to Christ, through the same gospel of grace.
 - Vorschlag DE: Diese Stellen begründen das gemeinsame Erbe in Christus und das eine versöhnte Volk. Aus diesem umfassenderen Muster folgern wir die bundesbezogene Auslegung der Verheissungen und verstehen Römer 11 als Aussicht auf eine künftige Hinwendung vieler Juden zu Christus durch dasselbe Evangelium der Gnade.
 - Gewicht: wichtig
+
+### Teil 6, Drei Fragen
+- Im Englischen steht: A sermon or Bible study that answers all three, from the text, is a biblical one.
+- Problem: Hilfreiche Fragen sind kein hinreichendes Kriterium einer biblischen Predigt. Einige Texte beantworten nicht alle drei unmittelbar; ihre eigene Absicht darf nicht einem vorgegebenen Raster untergeordnet werden.
+- Beleg: Epheser 4,11–16; 2. Timotheus 3,16–17; 4,1–2.
+- Vorschlag EN: These questions help keep application faithful, provided the passage’s own purpose governs the answers and we make clear when a connection comes from the wider canon.
+- Vorschlag DE: Diese Fragen helfen uns, dem Text bei der Anwendung treu zu bleiben, sofern seine eigene Absicht die Antworten bestimmt und wir deutlich machen, wann eine Verbindung aus dem weiteren Zusammenhang der Schrift stammt.
+- Gewicht: wichtig
+
+### Teil 6, Robinson, Chapell und Spurgeon
+- Im Englischen steht: Spurgeon is often quoted as saying that from any text he would make a beeline to the cross, not by skipping the text, but because every text belongs to the story of the cross.
+- Problem: Spurgeon berichtet die bekannte Weg-nach-London-Geschichte in einer Predigt als Ausspruch eines älteren Predigers an einen jungen Prediger. Es ist treffender, die von Spurgeon erzählte Geschichte zu nennen, statt ihm das Wort als persönliche Aussage zuzuschreiben. Robinsons Hauptgedankenmethode und Chapells christuszentrierter Ansatz sind sachgerecht dargestellt.
+- Beleg: C. H. Spurgeon, Christ Precious to Believers (1859), Predigt Nr. 242, https://biblehub.com/library/spurgeon/spurgeons_sermons_volume_5_1859/christ_precious_to_believers.htm ; Haddon W. Robinson, Biblical Preaching; Bryan Chapell, Christ-Centered Preaching.
+- Vorschlag EN: Spurgeon retold an older preacher’s illustration of making one’s way from the text to Christ, just as roads lead toward London. The task is to follow the text’s own route, not leap over it.
+- Vorschlag DE: Spurgeon erzählte das Bild eines älteren Predigers nach: Vom Text soll der Weg zu Christus führen, wie die Strassen nach London führen. Unsere Aufgabe ist es, dem Weg des Textes selbst zu folgen, statt ihn zu überspringen.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Gesetz und Evangelium
+- Im Englischen steht: God’s people need both, rightly proportioned, from every text.
+- Problem: Nicht jede Stelle enthält unmittelbar beides; die Forderung kann Predigern verleiten, einen zweiten Gedanken künstlich einzubauen. Zudem hat das Gesetz in reformierter Theologie nicht nur die Funktion, Schuld aufzudecken, sondern leitet Erlöste zum dankbaren Gehorsam (dritter Gebrauch). Evangelium ist nicht mit jeder Ermutigung gleichzusetzen.
+- Beleg: Römer 3,19–26; 7,12; 8,1–4; Epheser 2,8–10; Bekenntnis 1689, 19.6–7.
+- Vorschlag EN: God’s people need both law and gospel, rightly distinguished and related, across the whole ministry of the word. Let each passage speak with its own emphasis; the law also guides the redeemed in grateful obedience.
+- Vorschlag DE: Gottes Volk braucht Gesetz und Evangelium, recht unterschieden und aufeinander bezogen, im gesamten Dienst am Wort. Lass jede Stelle mit ihrem eigenen Schwerpunkt sprechen. Das Gesetz leitet auch die Erlösten zum dankbaren Gehorsam.
+- Gewicht: wichtig
+
+### Teil 6, Matthäus 5,30
+- Im Englischen steht: The point is not self-harm but radical seriousness about sin, dealing ruthlessly with whatever leads us into temptation.
+- Problem: Die Abgrenzung ist gut. Noch eindeutiger wäre, dass der Leib nicht die Quelle der Sünde ist und körperliche Verstümmelung weder geboten ist noch Sünde beseitigt. Besonders verletzliche Leser sollten die geistliche Dringlichkeit nicht als Auftrag zur Selbstverletzung missverstehen.
+- Beleg: Matthäus 5,27–30; 15,18–20.
+- Vorschlag EN: Jesus does not command anyone to injure their body. Sin comes from the heart, and the image calls us to decisive repentance and to removing occasions for sin, not to bodily mutilation.
+- Vorschlag DE: Jesus befiehlt niemandem, seinem Leib Schaden zuzufügen. Sünde kommt aus dem Herzen. Das Bild ruft zu entschiedener Busse und zum Beseitigen der Gelegenheiten zur Sünde auf, nicht zu körperlicher Verstümmelung.
+- Gewicht: wichtig
+
+### Teil 6, Jesaja 55,11
+- Im Englischen steht: The sermon or study that is faithful to the text, however imperfectly delivered, however small the group, is a word sent by God.
+- Problem: Jesaja 55 verheisst die Wirksamkeit von Gottes eigenem Wort gemäss seiner Absicht. Eine treue Predigt vermittelt dieses Wort, aber ihre menschlichen Erklärungen sind nicht selbst inspiriert. Gottes Ziel muss nicht sichtbare Bekehrung oder sofortiger Gehorsam sein.
+- Beleg: Jesaja 55,6–13; 1. Thessalonicher 2,13; 1. Korinther 3,5–9; 2. Korinther 2,15–17.
+- Vorschlag EN: A faithful sermon or study serves the word God has given; its authority and hope lie in that word, not in the preacher’s own words or in immediately visible results.
+- Vorschlag DE: Eine treue Predigt oder Bibelstunde dient dem Wort, das Gott gegeben hat. Ihre Autorität und Hoffnung liegen in diesem Wort, nicht in den eigenen Worten des Predigers oder in unmittelbar sichtbaren Ergebnissen.
+- Gewicht: wichtig
