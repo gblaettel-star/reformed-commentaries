@@ -1015,3 +1015,59 @@
 - Vorschlag EN: James calls himself a servant of God and the Lord Jesus Christ (1:1), speaks of Jesus as the Lord of glory (2:1) and urges patience until his coming (5:7–9). Much of the letter echoes the Sermon on the Mount.
 - Vorschlag DE: Jakobus nennt sich einen Knecht Gottes und des Herrn Jesus Christus (1,1). Er spricht von Jesus als dem Herrn der Herrlichkeit (2,1) und ruft dazu auf, bis zu seiner Wiederkunft geduldig zu sein (5,7–9). Vieles im Brief erinnert an Jesu Bergpredigt.
 - Gewicht: kleiner Hinweis
+
+### Teil 60, Einleitung
+- Im Englischen steht: He calls them “elect exiles” and gives them a living hope, a new identity and a pattern for suffering well.
+- Problem: Petrus gibt ihnen nicht selbst die lebendige Hoffnung: Gott hat sie durch Christi Auferstehung dazu wiedergeboren. Der Ausdruck elect exiles wurde ohne Anführungszeichen wiedergegeben, weil 1. Petrus 1,1–2 nicht als wörtlicher Beleg in der gelieferten Zitatdatei stand. Die Fremdlingschaft beruht auf ihrer Zugehörigkeit zu Gott; eine buchstäbliche Vertreibung aller Empfänger ist nicht belegt.
+- Beleg: 1. Petrus 1,1–5.17; 2,11.
+- Vorschlag EN: He addresses them as God’s elect exiles, reminds them of the living hope God has given them through Christ’s resurrection, and shows how they can live faithfully amid suffering.
+- Vorschlag DE: Er spricht sie als Gottes auserwählte Fremdlinge an, erinnert sie an die lebendige Hoffnung, die Gott ihnen durch Christi Auferstehung geschenkt hat, und zeigt ihnen, wie sie mitten im Leiden treu leben können.
+- Gewicht: kleiner Hinweis
+
+### Teil 60, Der Hintergrund
+- Im Englischen steht: Written by Peter from “Babylon”, probably Rome, around AD 62–64, shortly before Nero’s persecution.
+- Problem: Rom ist eine gut begründete Deutung von Babylon; die Datierung vor der neronischen Verfolgung ist jedoch eine Rekonstruktion. Der Brief beschreibt konkrete Anfeindungen und Leiden in Kleinasien, identifiziert sie aber nicht mit einer reichsweiten staatlichen Verfolgung durch Nero.
+- Beleg: 1. Petrus 1,1.6; 2,12.19–20; 3,14–16; 4,12–16; 5,13.
+- Vorschlag EN: Written by Peter from ‘Babylon’, probably Rome, around AD 62–64. The precise relationship to Nero’s persecution is uncertain.
+- Vorschlag DE: Petrus schrieb aus ‹Babylon›, wahrscheinlich aus Rom, um 62–64 n. Chr. Wie genau der Brief zeitlich zur Verfolgung unter Nero steht, ist unsicher.
+- Gewicht: kleiner Hinweis
+
+### Teil 60, Der Aufbau, 2,11–4,11
+- Im Englischen steht: Submit to authorities, masters and husbands, following the pattern of Christ, who suffered without retaliating.
+- Problem: Die Gruppen sollten ausdrücklich unterschieden werden. Petrus fordert Bürger zur Unterordnung unter die Obrigkeit, Haussklaven unter ihre Herren und Ehefrauen unter ihre eigenen Ehemänner auf. Er gebietet auch den Ehemännern, ihren Frauen mit Erkenntnis und Ehre zu begegnen, als Miterbinnen des Lebens. Der wertvolle Schutzsatz im nächsten Satz ist vollständig erhalten; diese Ergänzung würde zusätzlich verhindern, dass nur den untergeordneten Gruppen moralische Verantwortung zugeschrieben wird.
+- Beleg: 1. Petrus 2,13–25; 3,1–7; Apostelgeschichte 5,29.
+- Vorschlag EN: Peter urges believers to honour governing authorities, enslaved household servants to submit to their masters, and wives to submit to their own husbands, following Christ’s example of suffering without retaliation. Husbands must honour their wives as fellow heirs of the grace of life.
+- Vorschlag DE: Petrus fordert die Gläubigen auf, die Obrigkeit zu ehren, versklavte Hausdiener, sich ihren Herren unterzuordnen, und Ehefrauen, sich ihren eigenen Männern unterzuordnen. Christus ist ihr Vorbild im Leiden ohne Vergeltung. Ehemänner sollen ihre Frauen als Miterbinnen der Gnade des Lebens ehren.
+- Gewicht: wichtig
+
+### Teil 60, Eine schwierige Stelle
+- Im Englischen steht: Some think Christ preached through Noah to his generation; others that the risen Christ proclaimed his victory to the fallen angels imprisoned since Noah’s day.
+- Problem: Die beiden Sichten sind gut benannt. Die erste versteht die Geister als heute gefangene Menschen, denen Christus durch Noah damals predigte; 1. Petrus 1,11 und 2. Petrus 2,5 werden als Stützen angeführt. Die zweite sieht einen Zusammenhang mit den gefangenen Engeln in 2. Petrus 2,4 und Judas 6. Historisch vertreten ist ausserdem die Sicht einer Verkündigung Christi an die verstorbenen Menschen der Noahzeit zwischen Tod und Auferstehung, ohne dass damit notwendig eine zweite Heilschance behauptet wird. Der Ort, Zeitpunkt und genaue Inhalt der Verkündigung bleiben im Text teilweise offen.
+- Beleg: 1. Petrus 1,11; 3,18–22; 2. Petrus 2,4–5; Judas 6; SIL Translator’s Notes, https://tips.translation.bible/story/sil-translators-notes-on-1-peter-319/.
+- Vorschlag EN: Some understand the spirits as Noah’s contemporaries, now imprisoned, to whom Christ preached through Noah. Others understand them as fallen angels to whom the risen Christ proclaimed his triumph. A further view sees a proclamation to the dead between Christ’s death and resurrection. The timing and content are disputed.
+- Vorschlag DE: Manche verstehen die Geister als Noahs Zeitgenossen, die jetzt gefangen sind und denen Christus damals durch Noah predigte. Andere sehen darin gefallene Engel, denen der Auferstandene seinen Sieg verkündete. Eine weitere Sicht nimmt eine Verkündigung an die Toten zwischen Christi Tod und Auferstehung an. Zeitpunkt und Inhalt der Verkündigung sind umstritten.
+- Gewicht: kleiner Hinweis
+
+### Teil 60, Eine schwierige Stelle
+- Im Englischen steht: This commentary’s view, held without dogmatism: a proclamation of triumph, because “proclaimed” is a herald’s word rather than the word for preaching good news, and Peter goes straight on to “angels, authorities, and powers having been subjected to him” (1 Peter 3:22).
+- Problem: Die bevorzugte Deutung ist gut vertretbar, das lexikalische Argument aber zu stark. Das griechische kēryssō bedeutet öffentlich verkündigen und kann auch Evangeliumsverkündigung bezeichnen (z. B. Markus 1,14; 1. Korinther 15,11–12; Galater 2,2). Das Wort allein sagt nicht, was verkündigt wurde. Das stärkere Argument ist der Kontext: Auferweckung, Gefangenschaft der Geister und die Unterwerfung der Mächte in V. 22. Die zwei Verwendungen von hinging in V. 19 und 22 können ebenfalls auf den Zusammenhang der Erhöhung hinweisen, ohne die Deutung zu beweisen.
+- Beleg: 1. Petrus 3,18–22; Markus 1,14; 1. Korinther 15,11–12; Galater 2,2.
+- Vorschlag EN: We understand this, without dogmatism, as the risen Christ proclaiming his triumph to imprisoned spirits. The verb ‘proclaimed’ does not by itself identify the message, but the context culminates in the subjection of angels, authorities and powers to Christ (1 Peter 3:22).
+- Vorschlag DE: Wir verstehen dies, ohne darauf bestehen zu wollen, so, dass der auferstandene Christus den gefangenen Geistern seinen Sieg verkündet hat. Das Verb verkündigen bestimmt den Inhalt der Botschaft nicht von sich aus. Doch der Abschnitt mündet in die Unterwerfung der Engel, Gewalten und Mächte unter Christus (1. Petrus 3,22).
+- Gewicht: wichtig
+
+### Teil 60, Eine schwierige Stelle
+- Im Englischen steht: It does not teach a second chance after death.
+- Problem: Richtig. Der folgende Vers über die Taufe gehört aber zur gleichen Argumentation und darf im Überblick über diese schwierige Stelle nicht ganz untergehen. Noahs Rettung durch das Wasser bildet das Gegenbild zur Taufe, deren rettender Bezug in der Auferstehung Jesu liegt. Petrus grenzt sie vom bloss äusseren Entfernen von Schmutz ab. Der umstrittene Ausdruck für Gewissensbitte bzw. Verpflichtung sollte vorsichtig wiedergegeben werden; es geht nicht um automatische Wiedergeburt durch den äusseren Taufakt.
+- Beleg: 1. Petrus 3,20–22; 1,3; Bekenntnis 1689, 29.1.
+- Vorschlag EN: The passage does not teach a second chance after death. Peter then relates Noah’s deliverance to baptism (3:21): the saving significance of baptism lies not in outward washing but in its relation to a good conscience before God through Christ’s resurrection.
+- Vorschlag DE: Die Stelle lehrt keine zweite Heilsgelegenheit nach dem Tod. Petrus verbindet anschliessend Noahs Rettung mit der Taufe (3,21). Ihre rettende Bedeutung liegt nicht in einer äusseren Waschung, sondern im Bezug auf ein gutes Gewissen vor Gott durch Christi Auferstehung.
+- Gewicht: wichtig
+
+### Teil 60, Christus im 1. Petrusbrief
+- Im Englischen steht: “He himself bore our sins in his body on the tree” (1 Peter 2:24).
+- Problem: Der richtige Hinweis auf das stellvertretende Sündentragen sollte den ausdrücklich genannten Zweck nicht verlieren: Wir sollen der Sünde abgestorben der Gerechtigkeit leben. Christi Sündentragen ist die Grundlage unseres erneuerten Wandels, während sein leidender Gehorsam das Vorbild gibt. Beides ist zu unterscheiden.
+- Beleg: 1. Petrus 2,21–25; Jesaja 53,4–6.11–12.
+- Vorschlag EN: Christ bore our sins on the cross so that we might die to sins and live to righteousness (1 Peter 2:24). His saving work is the foundation of our new life, and his patient suffering is its pattern.
+- Vorschlag DE: Christus trug unsere Sünden am Kreuz, damit wir der Sünde abgestorben der Gerechtigkeit leben (1. Petrus 2,24). Sein Erlösungswerk ist die Grundlage unseres neuen Lebens, und sein geduldiges Leiden ist unser Vorbild.
+- Gewicht: kleiner Hinweis
