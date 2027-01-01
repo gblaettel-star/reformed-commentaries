@@ -645,3 +645,82 @@
 - Beleg: 1. Thessalonicher 5,14, Römer 12,15. Vgl. ‹Die Gemeinde›, Teil 2.
 - Vorschlag: EN The elder does not assume he knows why the man has stayed away. In the kitchen he takes time to listen. DE Der Älteste meint nicht, schon zu wissen, warum der Mann fortgeblieben ist. In der Küche nimmt er sich Zeit, ihm zuzuhören.
 - Gewicht: kleiner Hinweis
+
+## Teil 8
+
+### Teil 8, Israel als Weinstock – Psalm 80
+- Im Englischen steht: Israel was often called God’s <a href="bible-world.html#term-vine-and-vineyard">vine</a>. “You brought a vine out of Egypt; you drove out the nations and planted it” (Psalm 80:8).
+- Problem: Im Psalm steht der Weinstock für das aus Ägypten geführte Israel. Anders als im anschliessenden Weinberglied klagt die Gemeinde hier über die zerstörte Umfriedung und bittet Gott um seine Rückkehr. Mit einem Satz über diese Bitte bekommen beide Texte ihre eigene Stimme. Bei Ausgaben mit anderer Zählung ist der Anfang häufig Vers 9.
+- Beleg: Psalm 80,8–19 nach der Vorlage, besonders Verse 12–15.19.
+- Vorschlag: EN The psalm recalls how God planted the vine. Now its walls are broken down, and the people plead with God to come back and care for it. DE Der Psalm erinnert daran, wie Gott den Weinstock pflanzte. Nun ist die Mauer eingerissen, und das Volk bittet Gott, zurückzukehren und sich um seinen Weinstock zu kümmern.
+- Gewicht: kleiner Hinweis
+
+### Teil 8, Israel als Weinstock – das Lied
+- Im Englischen steht: Isaiah sang a love song about God’s vineyard: he cleared the stones, planted choice vines, built a watchtower, “and he looked for it to yield grapes, but it yielded wild grapes” (Isaiah 5:2).
+- Problem: Jesaja 5 entfaltet ein Lied über den Weinberg, nicht nur über eine einzelne Rebe. Das Urteil trifft ausdrücklich Israel und Juda. Der Schrei der Opfer macht die fehlende Gerechtigkeit hörbar. Die Anklage gegen das Anhäufen von Häusern und Land folgt unmittelbar. Dieser konkrete Bezug würde die Brücke zu den guten Werken stärken.
+- Beleg: Jesaja 5,1–8.
+- Vorschlag: EN The owner listens for justice and hears the cries of those who suffer wrong. Isaiah goes on to speak of people who take house after house and field after field. DE Der Besitzer erwartet Recht und hört die Schreie derer, denen Unrecht geschieht. Gleich darauf spricht Jesaja von Menschen, die Haus an Haus und Feld an Feld reihen.
+- Gewicht: kleiner Hinweis
+
+### Teil 8, Der wahre Weinstock – Erfüllung
+- Im Englischen steht: Where Israel failed to be the fruitful vine, Jesus is the vine that does not fail.
+- Problem: Die Verbindung zu Israels Berufung ist plausibel. Johannes 15 nennt Israel nicht ausdrücklich. ‹Wahr› bezeichnet bei Johannes auch die endgültige Wirklichkeit, etwa beim Brot. Es bedeutet nicht, Israel sei eine Fälschung gewesen. Die spätere Formulierung über das völlige Ausbleiben von Frucht darf den gläubigen Überrest nicht ausblenden.
+- Beleg: Psalm 80, Jesaja 5, Johannes 6,32 und 15,1–5, Römer 11,1–5.
+- Vorschlag: EN Against the background of Israel’s vineyards we see Jesus fulfilling Israel’s calling. He is the true vine from whom all the branches draw their life. DE Vor dem Hintergrund der biblischen Bilder von Israel als Weinstock erkennen wir, wie Jesus Israels Berufung erfüllt. Er ist der wahre Weinstock, von dem alle Reben ihr Leben empfangen.
+- Gewicht: wichtig
+
+### Teil 8, Der wahre Weinstock – die fehlende Warnung
+- Im Englischen steht: Second, the vinedresser prunes: “every branch that does bear fruit he prunes, that it may bear more fruit” (John 15:2).
+- Problem: Hier fehlt eine ganze Hälfte des Bildes. Der Vater nimmt die fruchtlose Rebe weg und reinigt die fruchttragende. Die Deutung von airei als blosses Anheben ist angesichts von Vers 6 wenig überzeugend. Das Feuer warnt vor Gericht. Die Wendung ‹an mir› darf nicht übergangen werden. In reformierter Lesart kann äussere Jüngerzugehörigkeit ohne bleibende Lebensgemeinschaft bestehen. Das ist eine Auslegung im Licht des ganzen Evangeliums. Der Vers erklärt keine Abfolge von Wiedergeburt und Heilsverlust. Die Warnung gilt den Hörern selbst. Eine angefochtene Rebe mit wenig Frucht ist nicht mit einer Rebe gleichzusetzen, die nicht bleibt. Der folgende einzelne Satz gehört unmittelbar vor die Erklärung des Zurückschneidens.
+- Beleg: Johannes 15,2.4–6, 13,10–11.30, 10,27–29, 1. Johannes 2,19. Beide Warnverse stehen im Anhang unter Johannes 15,1–17.
+- Vorschlag: EN Jesus also warns us that the Father removes fruitless branches and that those who do not remain in him wither like branches thrown into the fire (John 15:2, 6). DE Jesus warnt uns auch, dass der Vater fruchtlose Reben wegnimmt und dass jeder, der nicht in ihm bleibt, wie eine Rebe verdorrt und ins Feuer geworfen wird (Johannes 15,2.6).
+- Gewicht: wichtig
+
+### Teil 8, Der wahre Weinstock – reinigen und beschneiden
+- Im Englischen steht: Hard seasons, in a believer and in a church, are often the Father’s careful knife, not his rejection.
+- Problem: Das Wortspiel zwischen kathairei in Vers 2 und katharoi in Vers 3 ist in der Elberfelder besonders deutlich. Das Beschneiden ist die gärtnerische Seite, das Reinigen führt zum Wort Jesu. Die Verbindung mit schweren Zeiten kann trösten, ist aber eine Anwendung. Wir wissen nicht, welche konkrete Not Gott zu welchem Zweck zulässt. Auch ist Bleiben im Zusammenhang mehr als eine private Andacht. Es zeigt sich im Halten der Gebote und in gegenseitiger Liebe.
+- Beleg: Johannes 15,2–3.7–12.17, vgl. Hebräer 12,10–11.
+- Vorschlag: EN A vine grower prunes fruitful branches. Jesus immediately tells his disciples that his word has made them clean. In hard times we can ask the Father to make us fruitful without pretending to know why this particular trial came. DE Ein Weingärtner schneidet fruchttragende Reben zurück. Gleich darauf sagt Jesus seinen Jüngern, dass sein Wort sie rein gemacht hat. Auch in schweren Zeiten dürfen wir den Vater um Frucht bitten, ohne zu wissen, warum uns gerade diese Not getroffen hat.
+- Gewicht: wichtig
+
+### Teil 8, Der Ölbaum – ein Gerichtswort
+- Im Englischen steht: Jeremiah once called Israel “a green olive tree, beautiful with good fruit” (Jeremiah 11:16).
+- Problem: Der Herr selbst hatte diesen Namen gegeben. Noch im selben Vers legt er Feuer an den Baum. Vers 17 nennt Israel und Juda und begründet das Gericht mit dem Baalsdienst. Die halbe Zeile klingt isoliert wie ein Kompliment. Paulus verwendet ein verwandtes Bild, aber ein direktes Zitat oder eine ausschliessliche Abhängigkeit von Jeremia lässt sich nicht nachweisen.
+- Beleg: Jeremia 11,15–17, Hosea 14, Römer 11,17–24.
+- Vorschlag: EN Through Jeremiah the Lord recalls the beautiful olive tree he planted. Then comes a warning. Its branches break under judgement because Israel and Judah have served Baal. Paul also uses the picture of an olive tree. DE Durch Jeremia erinnert der Herr an den schönen Ölbaum, den er gepflanzt hat. Dann folgt ein Gerichtswort. Die Äste brechen, weil Israel und Juda dem Baal gedient haben. Auch Paulus gebraucht das Bild vom Ölbaum.
+- Gewicht: wichtig
+
+### Teil 8, Der Ölbaum – die Wurzel
+- Im Englischen steht: The root of the olive tree is God’s covenant promise, fulfilled in Christ.
+- Problem: Die Deutung sollte als solche kenntlich sein. Am ehesten stehen die Erzväter mit den ihnen gegebenen Verheissungen im Blick. Vers 28 erklärt die bleibende Liebe Gottes um der Väter willen, Vers 29 seine Treue. Andere verstehen die Wurzel als Christus oder den gläubigen Anfang Israels. Die Erfüllung in Christus ist gut belegt, doch die Rollen der Bilder nicht mechanisch übertragen. In Johannes 15 nennt sich Jesus selbst den Weinstock, in Römer 11 benennt Paulus die Wurzel nicht ausdrücklich.
+- Beleg: Römer 11,16–18.28–29, 9,4–5 und 15,8–12, Galater 3,16.
+- Vorschlag: EN We understand the root to point to the patriarchs and the promises God gave them. Christ has confirmed those promises. Paul’s point is unmistakable. The root sustains the grafted branches. DE Wir verstehen die Wurzel als Hinweis auf die Erzväter und die Verheissungen, die Gott ihnen gab. Christus hat diese Zusagen bestätigt. Worauf Paulus hinauswill, ist unmissverständlich. Die Wurzel trägt die eingepfropften Zweige.
+- Gewicht: wichtig
+
+### Teil 8, Der Ölbaum – Warnung und Hoffnung
+- Im Englischen steht: There is one tree, not two.
+- Problem: Der eine Baum und das Verbot der Überheblichkeit sind gut getroffen. Es fehlen aber die Verse 20–23. Die Eingepfropften stehen durch Glauben und werden selbst vor dem Abhauen gewarnt. Die natürlichen Zweige können wieder eingepfropft werden, wenn sie nicht im Unglauben bleiben. Gottes Macht steht im Mittelpunkt. Keine pauschale Verwerfung der Juden, kein zweiter Heilsweg und keine automatische Heilsgarantie für nichtjüdische Kirchen. Die Zukunftserwartung von Teil 2 stützt sich zusätzlich auf Verse 25–29. Die Eigenleistung dieses Teils wäre, die Warnung ganz auszulegen.
+- Beleg: Römer 11,1–5.17–29, besonders 20–23.
+- Vorschlag: EN You stand by faith, Paul tells Gentile believers. So do not boast. Take God’s kindness and severity seriously. God can graft the natural branches back in if they do not persist in unbelief. DE Ihr steht durch den Glauben, sagt Paulus den Gläubigen aus den anderen Völkern. Darum überhebt euch nicht. Nehmt Gottes Güte und seine Strenge ernst. Gott kann die natürlichen Zweige wieder einpfropfen, wenn sie nicht im Unglauben bleiben.
+- Gewicht: wichtig
+
+### Teil 8, Gottes Ackerfeld – die Mitarbeiter
+- Im Englischen steht: Ministers are farm workers, nothing more. “For we are God’s fellow workers.
+- Problem: Das ‹wir› bezeichnet zunächst Paulus und Apollos, das ‹ihr› die Korinther. Das dreifache Gottes in Vers 9 betont die Zugehörigkeit. Ob der erste Genitiv die Mitarbeit mit Gott oder die gemeinsame Arbeit in seinem Dienst ausdrückt, muss hier nicht entschieden werden. ‹Weiter nichts› unterschlägt die von Gott anvertraute Verantwortung und Vers 8. Wachstum ist weder Beweis der Überlegenheit noch ein versprochener messbarer Erfolg jeder Tätigkeit.
+- Beleg: 1. Korinther 3,4–10 und 4,1–5.
+- Vorschlag: EN Paul and Apollos work together in God’s service. Each answers to God for his work. Neither can give life to the field that belongs to God. DE Paulus und Apollos arbeiten gemeinsam im Dienst Gottes. Jeder verantwortet seine Arbeit vor ihm. Keiner von beiden kann dem Acker, der Gott gehört, Leben geben.
+- Gewicht: wichtig
+
+### Teil 8, Was das Bild über Christus sagt – verdorrte Reben
+- Im Englischen steht: The Son came to do what the old vine never did: to bear the fruit of perfect righteousness, and then to share his life with withered branches like us.
+- Problem: In Vers 6 sind verdorrte Reben das Bild des Gerichts über das Nichtbleiben. Sie ohne Erklärung zum Bild der Gläubigen vor ihrer Bekehrung zu machen, kehrt die Bewegung der Szene um. In Vers 8 ist ausserdem der englische Ausdruck ‹prove to be› erklärender als der gelieferte deutsche Wortlaut. Die bereits angesprochenen Jünger werden in ihrer Nachfolge sichtbar. Die Frucht erkauft ihre Zugehörigkeit nicht.
+- Beleg: Johannes 15,3–8.16, vgl. Johannes 13,35.
+- Vorschlag: EN Jesus perfectly fulfilled the Father’s will. As branches draw life from the vine, so we depend on him for every fruit that brings the Father glory. DE Jesus hat den Willen des Vaters vollkommen erfüllt. Wie die Reben vom Weinstock leben, so verdanken wir ihm jede Frucht, die den Vater ehrt.
+- Gewicht: wichtig
+
+### Teil 8, Welche Frucht sucht Gott? – das Beispiel
+- Im Englischen steht: It is new disciples.
+- Problem: Im unmittelbaren Kontext sind bleibende Liebe, Gehorsam und die Liebe der Jünger zueinander besonders deutlich. Mission als Frucht ist eine weiterführende Anwendung. Das Beispiel könnte den gerade abgelehnten Zahlenmassstab wieder einführen, wenn erst die vier Taufen die jahrelange Arbeit bestätigen. Die Besuche und die Gastfreundschaft sind selbst schon Frucht. Das lässt sich in der Geschichte zeigen, ohne die Freude über die Taufen zu mindern.
+- Beleg: Johannes 15,8–17, Galater 5,22–23, Kolosser 1,10, Römer 1,13.
+- Vorschlag: EN Long before the baptisms, fruit was already growing. People who were lonely received visits, and neighbours found a place at the table. Three years later the church also rejoiced at four baptisms. DE Schon lange vor den Taufen wuchs Frucht. Einsame Menschen bekamen Besuch, und Nachbarn fanden am Tisch einen Platz. Drei Jahre später konnte sich die Gemeinde auch über vier Taufen freuen.
+- Gewicht: kleiner Hinweis
