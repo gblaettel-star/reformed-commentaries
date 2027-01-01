@@ -71,3 +71,59 @@
 - Vorschlag EN: The Westminster Confession and the Second London Baptist Confession (both 1.7) affirm that the things necessary for salvation are sufficiently clear.
 - Vorschlag DE: Das Westminster-Bekenntnis und das Zweite Londoner Baptistenbekenntnis von 1689 (beide 1.7) bekennen, dass das zum Heil Notwendige hinreichend klar ist.
 - Gewicht: kleiner Hinweis
+
+### Teil 2, Präsens in Römer 3,23
+- Im Englischen steht: In Romans 3:23, “all have sinned and fall short of the glory of God”, the verb “fall short” is present tense: we keep falling short.
+- Problem: Das Präsens von hystereō beschreibt hier ein gegenwärtiges Mangeln oder Zurückbleiben. Die Zeitform allein beweist nicht, dass Paulus das beständige Begehen neuer Sünden ausdrückt. Auch der verlorene Zugang zur Herrlichkeit Gottes beziehungsweise die ausstehende Herrlichkeit kommen als Bedeutungsaspekte in Betracht.
+- Beleg: Römer 3,21–26; 5,2; 8,18.30.
+- Vorschlag EN: The present tense describes humanity’s present lack of God’s glory; in the context it is the plight from which God’s gracious justification rescues sinners.
+- Vorschlag DE: Das Präsens beschreibt den gegenwärtigen Mangel des Menschen an Gottes Herrlichkeit. Im Zusammenhang ist das die Not, aus der Gottes gnädige Rechtfertigung Sünder rettet.
+- Gewicht: wichtig
+
+### Teil 2, Epheser 2,8
+- Im Englischen steht: So “this” refers to the whole package (salvation by grace through faith) rather than to faith alone.
+- Problem: Der Bezug auf die gesamte Aussage ist sehr plausibel, doch das unterschiedliche grammatische Geschlecht schliesst nicht logisch jede Bezugnahme auf einen einzelnen vorausgehenden Gedanken aus. Philipper 1,29 spricht unmittelbar sowohl vom Glauben als auch vom Leiden als Gabe.
+- Beleg: Epheser 2,8–10; Philipper 1,29.
+- Vorschlag EN: The neuter pronoun most naturally summarizes the preceding statement as a whole, salvation by grace through faith, rather than taking faith alone as its grammatical antecedent.
+- Vorschlag DE: Das sächliche Fürwort fasst am ehesten die ganze vorangehende Aussage zusammen, die Rettung aus Gnade durch Glauben, statt sich grammatisch allein auf den Glauben zu beziehen.
+- Gewicht: wichtig
+
+### Teil 2, Philippi
+- Im Englischen steht: When the Philippians heard Paul say “our citizenship is in heaven” (Philippians 3:20), they heard it as people proud of belonging to a Roman colony.
+- Problem: Philippi war eine römische Kolonie, doch nicht alle Einwohner waren römische Bürger, und die individuelle Haltung der Gemeindeglieder ist unbekannt. Die politische Umgebung macht die Anspielung verständlich, ohne dass wir den Lesern einen bestimmten Stolz zuschreiben müssen.
+- Beleg: Apostelgeschichte 16,12.20–21.37; Philipper 3,20–21.
+- Vorschlag EN: In Philippi, a Roman colony, the language of citizenship would have had particular resonance, even for residents who lacked Roman citizenship themselves.
+- Vorschlag DE: In Philippi, einer römischen Kolonie, hatte die Sprache des Bürgerrechts ein besonderes Gewicht, auch für Bewohner, die selbst kein römisches Bürgerrecht besassen.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Psalmen und Lehre
+- Im Englischen steht: Reading the Psalms as if they were doctrinal statements misses their character as inspired prayers.
+- Problem: Die Unterscheidung zwischen Textarten ist richtig; Psalmen vermitteln aber tatsächlich Lehre, auch weil sie Gottes Wesen, Gesetz und Verheissungen zum Ausdruck bringen. Das Neue Testament argumentiert ausdrücklich aus ihnen.
+- Beleg: Psalm 1; 2; 110; Römer 3,10–18; Hebräer 1,5–13.
+- Vorschlag EN: Reading the Psalms merely as abstract doctrinal propositions misses their character as inspired prayers and songs, through which they also teach profound truths.
+- Vorschlag DE: Wer die Psalmen lediglich als abstrakte Lehraussagen liest, verkennt ihren Charakter als von Gott eingegebene Gebete und Lieder, durch die sie uns zugleich tiefe Wahrheiten lehren.
+- Gewicht: wichtig
+
+### Teil 2, Hirsch und Bedeutung
+- Im Englischen steht: The literary scholar E. D. Hirsch put it well: meaning belongs to the author; significance belongs to the reader.
+- Problem: Hirsch unterscheidet die stabile verbale Bedeutung von ihrer Beziehung zu einem Menschen, einer Situation oder einem anderen Sachverhalt. Die zugespitzte Formulierung kann den Eindruck erwecken, Bedeutsamkeit sei nach Hirsch rein subjektiv. Die Stelle ist eine Paraphrase, kein verifiziertes wörtliches Zitat.
+- Beleg: E. D. Hirsch, Validity in Interpretation (1967), Kap. 1.
+- Vorschlag EN: E. D. Hirsch distinguished the author’s intended verbal meaning from its significance in relation to a reader or a new situation.
+- Vorschlag DE: E. D. Hirsch unterschied zwischen der vom Verfasser beabsichtigten sprachlichen Bedeutung und ihrer Bedeutsamkeit für einen Leser oder eine neue Situation.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Der dreschende Ochse
+- Im Englischen steht: He does not deny that God cares for oxen; he draws out the principle already in the law (workers deserve to share in the fruit of their labour) and applies it to gospel workers.
+- Problem: Die Anwendung ist überzeugend. Paulus' rhetorische Frage und die Antwort in Vers 10 gehen aber über ein blosses Anwendungsbeispiel hinaus: Paulus versteht die Schrift als auch um der menschlichen Arbeiter willen geschrieben. Das ist ein gutes Beispiel für die Tragweite göttlicher Absicht aus Teil 1.
+- Beleg: 5. Mose 25,4; 1. Korinther 9,8–14; 1. Timotheus 5,18.
+- Vorschlag EN: Paul argues from the principle already embodied in the law, seeing a divine purpose extending to human workers and applying it to those who preach the gospel.
+- Vorschlag DE: Paulus argumentiert aus dem bereits im Gesetz verkörperten Grundsatz. Er erkennt eine göttliche Absicht, die auch menschliche Arbeiter umfasst, und bezieht sie auf die Verkündiger des Evangeliums.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Pfingsten
+- Im Englischen steht: At Pentecost, was the miracle in the speaking or in the hearing? Acts 2 says both.
+- Problem: Lukas bezeugt ein Wunder im Sprechen und dass die Zuhörer die Sprachen verstanden. Er sagt nicht, dass über das übernatürliche Reden hinaus ein zweites, selbständiges Hörwunder stattfand.
+- Beleg: Apostelgeschichte 2,4.6–11.
+- Vorschlag EN: Acts explicitly locates the Spirit’s extraordinary work in the disciples’ speaking and reports that the hearers understood their own languages. It does not require us to posit a separate miracle of hearing.
+- Vorschlag DE: Die Apostelgeschichte nennt ausdrücklich das aussergewöhnliche Wirken des Geistes beim Reden der Jünger und berichtet, dass die Zuhörer ihre eigenen Sprachen verstanden. Ein gesondertes Hörwunder müssen wir daraus nicht ableiten.
+- Gewicht: wichtig
