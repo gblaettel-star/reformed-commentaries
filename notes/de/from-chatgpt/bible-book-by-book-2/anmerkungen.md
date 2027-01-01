@@ -1039,3 +1039,59 @@
 - Vorschlag EN: God assured the returning exiles of his presence as they rebuilt his temple. We likewise put his kingdom first, trusting Christ’s promise to be with us as he builds his people into a spiritual house (Matthew 28:20; 1 Peter 2:5).
 - Vorschlag DE: Gott versicherte den Heimgekehrten beim Wiederaufbau des Tempels seine Gegenwart. Auch wir setzen sein Reich an die erste Stelle und vertrauen Christi Zusage, bei uns zu sein, während er sein Volk zu einem geistlichen Haus aufbaut (Matthäus 28,20; 1. Petrus 2,5).
 - Gewicht: wichtig
+
+### Teil 38, Der Hintergrund
+- Im Englischen steht: Zechariah began prophesying in 520 BC, alongside Haggai. His later chapters may come from later in his life.
+- Problem: 520 v. Chr. ist durch 1,1 gut belegt; die letzte ausdrücklich datierte Botschaft steht in 7,1 (518 v. Chr.). Kapitel 9–14 sind undatiert. Die spätere Lebenszeit Sacharjas ist eine plausible Erklärung für die veränderte Form, aber nicht gesichert. Die Datierungsangabe ist schon angemessen vorsichtig; eine Erwähnung der fehlenden Datierung könnte dem Leser helfen.
+- Beleg: Sacharja 1,1.7; 7,1; 9,1; 12,1.
+- Vorschlag EN: Zechariah began prophesying alongside Haggai in 520 BC. Chapters 9–14 are undated and may come from later in his ministry.
+- Vorschlag DE: Sacharja begann 520 v. Chr. zusammen mit Haggai als Prophet zu wirken. Die undatierten Kapitel 9–14 stammen möglicherweise aus einer späteren Zeit seines Dienstes.
+- Gewicht: kleiner Hinweis
+
+### Teil 38, Der Aufbau: Acht nächtliche Visionen
+- Im Englischen steht: Horsemen, horns, a measuring line, the high priest Joshua given clean garments, a lampstand, a flying scroll and chariots: God will restore Jerusalem, remove sin and empower his people.
+- Problem: Die Aufzählung enthält trotz der Überschrift nur sieben Visionen. Es fehlt die siebte: die Frau im Epha (ein Hohlmass), die Gesetzlosigkeit darstellt und weggebracht wird. Die zweite Vision enthält auch vier Werkleute; die fünfte zwei Ölbäume. Auf die achte Vision folgt die symbolische Krönung Josuas, die wegen des verheissenen Sprosses und des Verhältnisses von König und Priester wichtig ist.
+- Beleg: Sacharja 1,7–17; 1,18–21; 2; 3; 4; 5,1–4; 5,5–11; 6,1–15 (Kapitelzahlen entsprechend der bereitgestellten Ausgabe).
+- Vorschlag EN: Horsemen, horns and craftsmen, a measuring line, Joshua’s clean garments, a lampstand, a flying scroll, a woman in a basket and four chariots portray God’s restoration and cleansing. A symbolic crowning then points to the promised Branch (Zechariah 6:9–15).
+- Vorschlag DE: Reiter, Hörner und Werkleute, eine Messschnur, Josua in reinen Kleidern, ein Leuchter, eine fliegende Schriftrolle, eine Frau in einem Hohlmass und vier Streitwagen zeigen Gottes Wiederherstellung und Reinigung. Dann weist eine symbolische Krönung auf den verheissenen Spross hin (Sacharja 6,9–15).
+- Gewicht: wichtig
+
+### Teil 38, Der Aufbau: Acht nächtliche Visionen
+- Im Englischen steht: “Not by might, nor by power, but by my Spirit, says the LORD of hosts” (Zechariah 4:6).
+- Problem: Das Zitat ist richtig. Es ist im unmittelbaren Zusammenhang an den Statthalter Serubbabel gerichtet und ermutigt ihn, trotz Hindernissen den Tempelbau zu vollenden. Die Anwendung auf Erlösung und geistlichen Dienst ist gut begründet, sollte aber nicht den ursprünglichen Auftrag verdrängen oder den Einsatz menschlicher Arbeit ausschliessen: Gerade Serubbabel wird bauen, indem Gott ihn befähigt.
+- Beleg: Sacharja 4,6–10; Esra 5,1–2; 6,14–15; Philipper 2,12–13.
+- Vorschlag EN: God assures Zerubbabel that he will complete the temple, not by reliance on human power but by God’s Spirit (Zechariah 4:6–10).
+- Vorschlag DE: Gott versichert Serubbabel, dass er den Tempel vollenden wird, nicht im Vertrauen auf menschliche Macht, sondern durch Gottes Geist (Sacharja 4,6–10).
+- Gewicht: kleiner Hinweis
+
+### Teil 38, Der Aufbau: Wahres Fasten
+- Im Englischen steht: God wants justice and mercy, not empty rituals. One day many nations will seek him in Jerusalem.
+- Problem: Die Aussage trifft, doch Kapitel 7–8 antworten auf eine konkrete Frage nach den Fastentagen, die an die Katastrophe Jerusalems erinnerten. Gott verheisst deren künftige Verwandlung in frohe Feste und die Hinwendung vieler Völker. Das bedeutet nicht, dass jede äussere gottesdienstliche Handlung wertlos wäre oder Israel aus der Verheissung verschwindet. 8,23 betont gerade die Verbindung der Völker mit dem jüdischen Volk.
+- Beleg: Sacharja 7,1–14; 8,18–23; Römer 11,17–29.
+- Vorschlag EN: God calls for justice and mercy rather than self-centred fasting. He promises to turn Judah’s fasts into feasts, and many nations will come to seek the LORD (Zechariah 8:18–23).
+- Vorschlag DE: Gott ruft zu Gerechtigkeit und Erbarmen statt zu einem Fasten, das sich nur um uns selbst dreht. Er verheisst, Judas Fastentage in Freudenfeste zu verwandeln, und viele Völker werden den Herrn suchen (Sacharja 8,18–23).
+- Gewicht: kleiner Hinweis
+
+### Teil 38, Der Aufbau: Der kommende König
+- Im Englischen steht: The people will look on him whom they have pierced and mourn (Zechariah 12:10). A fountain will be opened to cleanse sin, and the LORD will be king over all the earth.
+- Problem: Die Verheissungen sind richtig erfasst. Der Wortlaut von 12,10 ist bemerkenswert: Der Herr spricht in der ersten Person von dem Durchbohrten und danach in der dritten Person von der Klage über ihn. Johannes 19,37 identifiziert den Durchbohrten mit Jesus; Offenbarung 1,7 greift das Motiv erneut auf. Der unmittelbare Bezug auf Davids Haus und Jerusalem sowie Gottes Gabe des Geistes des Flehens sollten sichtbar sein. In Kapitel 14 stehen Gericht, Rettung und Herrschaft des Herrn zusammen; die reformierte Lesart versteht das Ziel in Christi Reich und der neuen Schöpfung, ohne die Hoffnung auf eine künftige Hinwendung vieler Juden aufzugeben.
+- Beleg: Sacharja 12,10–14; 13,1; 14,9.16–21; Johannes 19,37; Römer 11,25–29; Offenbarung 1,7; 21,22–27.
+- Vorschlag EN: God promises to pour out a spirit of grace and pleading on David’s house and Jerusalem. They will mourn over the pierced one, a fountain will be opened for cleansing, and the LORD will reign over all the earth (Zechariah 12:10; 13:1; 14:9).
+- Vorschlag DE: Gott verheisst dem Haus Davids und Jerusalem den Geist der Gnade und des Flehens. Sie werden um den Durchbohrten klagen, eine Quelle wird zur Reinigung geöffnet werden, und der Herr wird König über die ganze Erde sein (Sacharja 12,10; 13,1; 14,9).
+- Gewicht: wichtig
+
+### Teil 38, Christus im Buch Sacharja
+- Im Englischen steht: Zechariah is quoted in the Gospels more than almost any other prophet in the passion narratives.
+- Problem: Sacharja prägt die Texte über Jesu letzte Tage tatsächlich stark. Die Rangbehauptung ist aber ohne eine transparente Zählweise nicht belastbar: direkte Zitate, Anspielungen und kombinierte Prophetenzitate werden unterschiedlich gezählt; zudem prägen Jesaja und die Psalmen die Leidensgeschichten in besonderem Mass. Der inhaltliche Punkt kann ohne statistische Behauptung ebenso klar formuliert werden.
+- Beleg: Matthäus 21,4–5; 26,31; 27,9–10; Johannes 12,14–15; 19,37.
+- Vorschlag EN: Zechariah’s prophecies are repeatedly recalled in the Gospel accounts of Jesus’ entry into Jerusalem and his suffering.
+- Vorschlag DE: Sacharjas Verheissungen werden in den Berichten der Evangelien über Jesu Einzug in Jerusalem und sein Leiden mehrfach aufgegriffen.
+- Gewicht: kleiner Hinweis
+
+### Teil 38, Christus im Buch Sacharja
+- Im Englischen steht: Jesus rode into Jerusalem on a donkey, was betrayed for thirty pieces of silver, and was pierced (John 19:37).
+- Problem: Die ersten und dritten Bezüge sind ausdrücklich belegt (Matthäus 21,4–5 und Johannes 19,37). Bei den dreissig Silberstücken nennt Matthäus 27,9 jedoch Jeremia, obwohl der Silberpreis und die Töpferhandlung deutlich an Sacharja 11,12–13 erinnern. Möglicherweise verbindet der Evangelist Sacharjas Worte mit Jeremias Töpfer-, Gerichts- und Ackerbildern (Jeremia 18–19; 32). Die genaue Herkunft der Zuschreibung ist umstritten; nicht behaupten, Matthäus selbst nenne Sacharja oder es liege schlicht ein Abschreibfehler vor. Auch die Verknüpfung des geschlagenen Hirten mit Jesus wird in Matthäus 26,31 ausdrücklich vorgenommen.
+- Beleg: Sacharja 9,9; 11,12–13; 12,10; 13,7; Matthäus 21,4–5; 26,15.31; 27,3–10; Johannes 19,37; Jeremia 18–19; 32,6–15.
+- Vorschlag EN: Jesus’ entry on a donkey and his piercing fulfil Zechariah’s words. Judas’s thirty pieces of silver also recall Zechariah 11:12–13, though Matthew expressly names Jeremiah in his prophetic quotation (Matthew 27:9–10). Jesus identifies himself with the struck shepherd (Matthew 26:31).
+- Vorschlag DE: Jesu Einzug auf einem Esel und seine Durchbohrung erfüllen Sacharjas Worte. Auch die dreissig Silberstücke des Judas erinnern an Sacharja 11,12–13, obwohl Matthäus in seinem Prophetenzitat ausdrücklich Jeremia nennt (Matthäus 27,9–10). Jesus selbst bezieht das Wort vom geschlagenen Hirten auf sich (Matthäus 26,31).
+- Gewicht: wichtig
