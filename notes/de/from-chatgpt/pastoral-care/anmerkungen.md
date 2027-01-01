@@ -284,3 +284,67 @@
 **EN** If someone you love has died by suicide, you may be replaying your last conversation and wondering what you missed. Those questions are not proof that you are to blame. You do not owe the church an account of the death. Tell a trusted pastor or biblical counsellor what you are carrying, and ask someone to stay with you today.
 
 **DE** Wenn sich ein Mensch, den du liebst, das Leben genommen hat, gehst du vielleicht euer letztes Gespräch immer wieder durch und fragst dich, was du übersehen hast. Diese Fragen beweisen nicht, dass du schuld bist. Du musst der Gemeinde nicht erklären, wie es dazu kam. Erzähl einem Pastor oder biblischen Seelsorger deines Vertrauens, was dich belastet, und bitte jemanden, heute bei dir zu bleiben.
+
+## Teil 4 – Trauernde begleiten
+
+### Teil 4, Trauer und Hoffnung
+- Im Englischen steht: Christians grieve, but “not … as others do who have no hope” (1 Thessalonians 4:13).
+- Problem: Paulus will die Gemeinde über das Geschick der in Christus Verstorbenen aufklären. Die Begründung in V. 14–18 gehört zum Trost. Der auferstandene Jesus wird die Verstorbenen bei seiner Wiederkunft nicht zurücklassen. Der Gegensatz ist keine Skala für die Stärke der Trauer. Wer weint, muss nicht erst weniger weinen, um die Hoffnung zu bezeugen. Die Zusage gilt den in Christus Verstorbenen und darf nicht pauschal jedem Hinterbliebenen als Auskunft über den Verstorbenen gegeben werden.
+- Beleg: 1. Thessalonicher 4,13–18, besonders V. 14.16–18.
+- Vorschlag: EN Paul comforts a church mourning believers who have died. Jesus died and rose again. When he returns, those who died in Christ will rise, and together we shall be with him for ever. That hope leaves room for tears. DE Paulus tröstet eine Gemeinde, die um verstorbene Glaubensgeschwister trauert. Jesus ist gestorben und auferstanden. Wenn er wiederkommt, werden die in Christus Verstorbenen auferstehen, und wir werden gemeinsam für immer bei ihm sein. Diese Hoffnung lässt Raum für Tränen.
+- Gewicht: wichtig
+
+### Teil 4, Die Tränen Jesu
+- Im Englischen steht: Jesus wept at Lazarus’s tomb though he was about to raise him (John 11:35).
+- Problem: Der Ablauf ist feiner. Jesus sieht Maria und die anderen weinen, wird tief bewegt, fragt nach dem Ort und weint. Erst V. 38 berichtet ausdrücklich von seiner Ankunft am Grab. Der Text verbindet die Tränen mit Liebe und Erschütterung. Manche Ausleger hören in seiner heftigen inneren Bewegung auch Empörung angesichts des Todes. Worauf sich eine solche Empörung richtet, sagt Johannes nicht. Die Tränen sollten nicht auf ein einziges Motiv festgelegt werden.
+- Beleg: Johannes 11,5.11–15.32–38.43–44. Der ganze Abschnitt steht im Anhang der Zitatdatei.
+- Vorschlag: EN Jesus knew he was about to raise Lazarus. Yet when he saw Mary and the others weeping, he was deeply moved and wept too. You can trust him and still grieve deeply. DE Jesus wusste, dass er Lazarus gleich auferwecken würde. Doch als er Maria und die anderen weinen sah, war er tief bewegt und weinte selbst. Du kannst ihm vertrauen und trotzdem tief trauern.
+- Gewicht: wichtig
+
+### Teil 4, Die langen Monate danach
+- Im Englischen steht: Mark in the church calendar:
+- Problem: Mit einem Gemeindekalender kann auch ein öffentlicher Kalender gemeint sein. Geburtstag, Hochzeitstag und Todestag machen persönliche Lebensumstände sichtbar. Die Zeitpunkte sind hilfreiche Erinnerungen für Begleiter, keine allgemeingültigen Trauerphasen. Manche Menschen wünschen sich gerade an diesen Tagen Ruhe. Besser vorher fragen und eine persönliche Erinnerung einrichten.
+- Beleg: Praktische Anwendung der Vertraulichkeit aus Teil 7, vgl. Römer 12,15 und Sprüche 11,13.
+- Vorschlag: EN Ask which days may be especially hard and whether a call or visit would help. With permission, set a private reminder for the person who will get in touch. Remember ordinary days too. DE Frag, welche Tage besonders schwer werden könnten und ob ein Anruf oder Besuch dann guttäte. Wer sich melden wird, kann sich mit Einverständnis der Betroffenen eine private Erinnerung eintragen. Denkt auch an die ganz gewöhnlichen Tage.
+- Gewicht: wichtig
+
+### Teil 4, An einem besseren Ort
+- Im Englischen steht: “They’re in a better place” to someone whose loved one’s faith was unclear.
+- Problem: Die Einschränkung ist theologisch wichtig, seelsorgerlich aber zu eng. Auch bei begründeter Hoffnung kann der Satz die Klage abbrechen. Die konkrete Hoffnung, bei Christus zu sein, ist reicher als die unbestimmte Ortsangabe. Ist der Glaube unklar, weder Rettung behaupten noch das Gegenteil nahelegen. Man kann ehrlich würdigen, was man an diesem Menschen vermisst.
+- Beleg: Philipper 1,23, Römer 12,15, vgl. Teil 3 zur Trauerfeier.
+- Vorschlag: EN Even when you have good reason to believe someone is with Christ, let the family speak about how much they miss them. If you do not know what the person believed, do not claim to know their eternal destiny. DE Auch wenn du guten Grund hast zu glauben, dass jemand bei Christus ist, lass die Angehörigen erzählen, wie sehr er ihnen fehlt. Wenn du nicht weisst, was der Verstorbene geglaubt hat, beanspruche kein Wissen über sein ewiges Geschick.
+- Gewicht: wichtig
+
+### Teil 4, Der Himmel brauchte einen Engel
+- Im Englischen steht: “God needed another angel.”
+- Problem: Ich habe die im Deutschen belegte Trostformel ‹Der Himmel brauchte einen Engel› gewählt. Sie kann besonders nach dem Tod eines Kindes den Eindruck wecken, Gott habe es gebraucht und deshalb den Eltern genommen. Jesus vergleicht die Auferstandenen in einer bestimmten Hinsicht mit Engeln. Er sagt nicht, Menschen würden zu Engeln. Es geht hier um unsere eigenen Trostversuche, nicht darum, trauernde Eltern wegen ihrer Worte zurechtzuweisen.
+- Beleg: Matthäus 22,30, Hebräer 12,22–23, Apostelgeschichte 17,24–25. [Beispiel für den deutschen Sprachgebrauch](https://trauer.merkur.de/traueranzeige/franz-xaver-haller).
+- Vorschlag: EN Avoid saying that heaven needed another angel. We have not been told why this person died. A simple ‘I miss her too’ may be kinder. DE Vermeide den Satz ‹Der Himmel brauchte einen Engel›. Wir wissen nicht, warum gerade dieser Mensch sterben musste. Ein schlichtes ‹Sie fehlt mir auch› kann mehr trösten.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Wenn die Trauer lange lähmt
+- Im Englischen steht: When grief becomes prolonged and disabling, gently suggest further help: a pastor or biblical counsellor first, then a medical check.
+- Problem: Die Reihenfolge der Vorlage bleibt erhalten. Entscheidend ist die Verbindung von Dauer und starker Beeinträchtigung. Ein Jahrestag, neue Tränen nach Jahren oder das bleibende Vermissen sind für sich keine Diagnose. Umgekehrt darf jemand schon früh um Begleitung bitten. Bei akuter Gefahr ist sofortige Notfallhilfe nötig, ohne einen Gesprächstermin abzuwarten.
+- Beleg: [Öffentliches Gesundheitsportal Österreich, Trauer bewältigen](https://www.gesundheit.gv.at/leben/psyche-seele/psychische-belastungen/trauer.html), [NHS, Grief after bereavement or loss](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/).
+- Vorschlag: EN There is no deadline for grief. You can ask for company and support from the first day. If for a long time grief makes daily life almost impossible, speak first with a pastor or biblical counsellor and then arrange a medical check. In immediate danger, get emergency help at once. DE Trauer hat keine Frist. Du darfst vom ersten Tag an um Begleitung bitten. Wenn dir die Trauer lange Zeit den Alltag fast unmöglich macht, sprich zuerst mit einem Pastor oder biblischen Seelsorger und lass dich anschliessend ärztlich untersuchen. Bei akuter Gefahr hol sofort Notfallhilfe.
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+#### Ein Angebot, das leicht anzunehmen ist
+
+**EN** ‘I’m cooking tomorrow. Could I bring you some supper around six? I can leave it at the door if you’d rather have a quiet evening.’
+
+**DE** ‹Ich koche morgen. Darf ich dir gegen sechs etwas zum Abendessen vorbeibringen? Wenn du lieber einen ruhigen Abend hättest, stelle ich es dir gern vor die Tür.›
+
+#### Wenn du unsicher bist, ob du den Namen nennen sollst
+
+**EN** ‘I thought of Anna this morning when I walked past the bakery. Would you like to hear what I remembered?’ If today is too hard, you can simply sit together.
+
+**DE** ‹Als ich heute Morgen an der Bäckerei vorbeikam, musste ich an Anna denken. Magst du hören, was mir da eingefallen ist?› Wenn es heute zu schwer ist, könnt ihr auch einfach still beieinandersitzen.
+
+#### Für den Trauernden selbst
+
+**EN** You may have sung about the resurrection on Sunday and cried at the empty place at breakfast on Monday. Both can be true of the same faithful heart. Jesus, who wept with Mary, will not turn you away because you come to him in tears (John 11:32–36).
+
+**DE** Vielleicht hast du am Sonntag von der Auferstehung gesungen und am Montag beim Frühstück geweint, als du den leeren Platz gesehen hast. Beides hat im Herzen eines Menschen Platz, der Christus vertraut. Jesus hat mit Maria geweint. Er weist dich nicht ab, wenn du unter Tränen zu ihm kommst (Johannes 11,32–36).
