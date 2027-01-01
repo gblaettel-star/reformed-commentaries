@@ -47,3 +47,59 @@
 - Vorschlag EN: Christ is the perfectly innocent sufferer, numbered with transgressors and bearing our sins in our place. God vindicated him by raising him from the dead.
 - Vorschlag DE: Christus ist der vollkommen unschuldige Leidende. Er wurde zu den Gesetzlosen gerechnet und trug stellvertretend unsere Sünden. Gott bestätigte sein Recht, indem er ihn aus den Toten auferweckte.
 - Gewicht: wichtig
+
+### Teil 19, Der Hintergrund
+- Im Englischen steht: David wrote about half of them.
+- Problem: Die Grössenordnung stimmt: 73 Psalmen tragen in der hebräischen Sammlung eine David zugeordnete Überschrift. Die Überschrift bezeichnet zumindest die Verbindung mit David, und das NT schreibt ihm zusätzlich Psalm 2 und 95 zu. Es ist genauer, von Zuschreibung zu sprechen, statt die Zahl als unabhängig gesicherte Autorschaftsstatistik darzustellen.
+- Beleg: Psalmüberschriften im masoretischen Text; Apostelgeschichte 4,25–26; Hebräer 4,7. Die verbreitete Zählung von 73 bezieht sich auf den hebräischen Psalter, nicht auf die abweichenden Überschriften der Septuaginta.
+- Vorschlag EN: About half the psalms are attributed to David, seventy-three in their Hebrew headings; the New Testament also associates other psalms with him.
+- Vorschlag DE: Etwa die Hälfte der Psalmen wird David zugeschrieben. In den hebräischen Überschriften tragen dreiundsiebzig seinen Namen, und das Neue Testament verbindet weitere Psalmen mit ihm.
+- Gewicht: kleiner Hinweis
+
+### Teil 19, Der Hintergrund
+- Im Englischen steht: They were collected over centuries, finishing after the exile.
+- Problem: Die Sammlung über Jahrhunderte und ihre Endgestalt nach dem Exil sind plausibel. Die genaue Datierung der Endredaktion ist aber nicht bekannt. Psalm 137 setzt das Exil voraus, belegt allein jedoch keinen genauen Zeitpunkt der Fertigstellung.
+- Beleg: Psalm 137; Psalm 126; Psalm 72,20 als Hinweis auf eine frühere Teilsammlung.
+- Vorschlag EN: The psalms were collected over centuries, probably reaching their final form after the exile.
+- Vorschlag DE: Die Psalmen wurden im Lauf von Jahrhunderten gesammelt und erhielten ihre endgültige Gestalt wahrscheinlich nach dem Exil.
+- Gewicht: kleiner Hinweis
+
+### Teil 19, Der Aufbau
+- Im Englischen steht: The Psalms are arranged in five books, each ending with a doxology.
+- Problem: Bei den ersten vier Büchern stehen klar erkennbare Schlusslobpreise, bei Buch 5 bildet Psalm 150 insgesamt den abschliessenden Lobpreis. Der Einleitungssatz stimmt im weiteren Sinn, die unterschiedliche Form ist für ein Lehrbuch erwähnenswert.
+- Beleg: Psalm 41,13; 72,18–19; 89,52; 106,48; 150.
+- Vorschlag EN: The first four books end with short doxologies, and Psalm 150 brings the fifth book and the whole Psalter to a close in praise.
+- Vorschlag DE: Die ersten vier Bücher enden mit kurzen Lobpreisen. Psalm 150 beschliesst das fünfte Buch und den ganzen Psalter mit einem grossen Lobpreis.
+- Gewicht: kleiner Hinweis
+
+### Teil 19, Der Aufbau: Buch 1
+- Im Englischen steht: Psalm 1 sets the theme: the blessed person delights in God’s law. Psalm 2 introduces God’s anointed King.
+- Problem: Psalmen 1 und 2 bilden zusammen eine programmatische Einleitung zum gesamten Psalter und nicht nur zu Buch 1. Die bereits gute Beobachtung könnte so ihre ganze Tragweite erhalten.
+- Beleg: Psalm 1–2; die Schlussaussage in Psalm 2,12 greift das Glücksmotiv aus Psalm 1,1 auf.
+- Vorschlag EN: Together Psalms 1 and 2 introduce the whole Psalter: delight in God’s instruction and trust in his anointed King.
+- Vorschlag DE: Die Psalmen 1 und 2 bilden zusammen die Einleitung zum ganzen Psalter: Freude an Gottes Weisung und Vertrauen auf seinen gesalbten König.
+- Gewicht: kleiner Hinweis
+
+### Teil 19, Christus in den Psalmen
+- Im Englischen steht: He is the anointed King (Psalm 2), the suffering one who cries, “My God, my God, why have you forsaken me?” (Psalm 22:1), the risen one who will not see corruption (Psalm 16:10), and the priest-king at God’s right hand (Psalm 110).
+- Problem: Die vier Bezüge sind neutestamentlich gut begründet. Für das Anliegen der Studie fehlt aber ein Satz über ihren ersten Sinn. Psalm 22 ist zunächst die Klage eines leidenden Beters, die in Lob mündet; Psalm 16 drückt Davids Vertrauen auf Gottes Bewahrung aus. Petrus und Paulus begründen dann gerade anhand von Davids Tod, warum die volle Erfüllung in Christus liegt. Psalm 110 richtet sich an Davids Herrn, einen königlichen und priesterlichen Herrscher. Über seinen ursprünglichen historischen Bezug besteht keine Einigkeit. Die NT-Bezüge sind stärker als eine blosse Analogie.
+- Beleg: Matthäus 22,41–46; 27,46; Apostelgeschichte 2,25–36; 4,25–28; 13,35–37; Hebräer 5,5–6; 7,17; 10,12–13.
+- Vorschlag EN: These psalms first speak in the language of Israel’s worship, its suffering and its hopes for God’s King. The New Testament shows how those hopes find their fulfilment in Jesus: in his kingship (Psalm 2), suffering (Psalm 22), resurrection (Psalm 16) and royal priesthood (Psalm 110).
+- Vorschlag DE: Diese Psalmen sprechen zunächst in der Sprache von Israels Gottesdienst, seinem Leid und seiner Hoffnung auf Gottes König. Das Neue Testament zeigt, wie diese Hoffnung in Jesus erfüllt wird: in seinem Königtum (Psalm 2), seinem Leiden (Psalm 22), seiner Auferstehung (Psalm 16) und seinem königlichen Priestertum (Psalm 110).
+- Gewicht: wichtig
+
+### Teil 19, Christus in den Psalmen
+- Im Englischen steht: He prayed the Psalms, and he prays them with us.
+- Problem: Dass Jesus Psalmen betete, ist durch die Evangelien belegt. Die gegenwärtige Aussage ist dagegen unbestimmt: Betet Christus jeden Psalm gleichzeitig mit uns? Wie wären dabei Schuldbekenntnisse eines sündigen Beters im Munde des sündlosen Christus zu verstehen? Hebräer 2,12 spricht vom Lob Gottes durch den Sohn inmitten seiner Brüder, und 7,25 bezeugt seine Fürbitte. Das ist eine tragfähigere Grundlage.
+- Beleg: Matthäus 26,30; 27,46; Lukas 23,46; Hebräer 2,12; 4,15; 7,25.
+- Vorschlag EN: Jesus prayed the Psalms, and our risen Lord leads his redeemed people in praise and intercedes for them.
+- Vorschlag DE: Jesus betete die Psalmen. Als auferstandener Herr führt er sein erlöstes Volk zum Lob Gottes und tritt für uns ein.
+- Gewicht: wichtig
+
+### Teil 19, Zur Anbetung
+- Im Englischen steht: The Psalms give us words for every season, and they always lead us back to God, even from the darkest places.
+- Problem: Die wichtige Frage nach den Gerichts- und Rachebitten bleibt offen. Gerade Psalm 137 kann Erstleser verstören. Ein kurzer Hinweis hilft: Die Beter bringen die schreckliche Gewalt vor Gott und bitten ihn um Gericht, statt private Rache als christliches Handeln zu empfehlen. Auch Psalm 88 endet ohne eine im Text schon sichtbare Wende; seine Klage ist dennoch an Gott gerichtet.
+- Beleg: Psalm 35; 69; 88; 109; 137; Römer 12,19–21; Offenbarung 6,9–11.
+- Vorschlag EN: Even the psalms that end in darkness or cry out for judgment teach us to bring our pain before God and leave vengeance to him, rather than taking it into our own hands.
+- Vorschlag DE: Selbst die Psalmen, die in der Dunkelheit enden oder nach Gottes Gericht rufen, lehren uns, unseren Schmerz vor Gott zu bringen und die Vergeltung ihm zu überlassen.
+- Gewicht: wichtig
