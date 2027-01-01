@@ -274,3 +274,74 @@
 **EN** Before a brother takes time off, decide who will visit the people he has been caring for. Tell them whom they can call and introduce them to that elder if they do not know him well. Otherwise the telephone may keep ringing in the same home.
 
 **DE** Klärt vor der Auszeit eines Bruders, wer die Menschen besucht, die er bisher begleitet hat. Sagt ihnen, an wen sie sich wenden können, und macht sie mit diesem Ältesten bekannt, wenn sie ihn noch kaum kennen. Sonst klingelt das Telefon womöglich weiterhin beim selben Bruder.
+
+## Teil 5 – Wenn der Umgang mit einem Ältesten schwierig wird
+
+### Teil 5, Wann die Bezeichnung ‹schwierig› verharmlost
+- Im Englischen steht: A difficult elder is not yet a disqualified one.
+- Problem: Als Warnung vor vorschnellen Urteilen richtig. Als Eingangssatz ohne Einschränkung gefährlich. Wer mit dem Ausschluss droht, um eine Beschwerde zu unterdrücken, missbraucht bereits seine Stellung. Ein einzelner schwerer Vorfall kann sofortige Schutzmassnahmen erfordern. Die Frage der Eignung stellt sich dann schon am Anfang.
+- Beleg: 1. Petrus 5,2–3; Titus 1,7; 3. Johannes 9–10. Die folgenden Schritte sollten ausdrücklich auf gewöhnliche Konflikte begrenzt werden.
+- Vorschlag: EN A disagreement alone does not disqualify an elder. If he uses his office to intimidate, isolate or silence someone, address the abuse of authority at once. Protect those affected and arrange a review by people independent of him before considering the steps below. DE Eine Meinungsverschiedenheit allein macht einen Ältesten noch nicht ungeeignet. Nutzt er sein Amt, um jemanden einzuschüchtern, zu isolieren oder zum Schweigen zu bringen, müsst ihr diesen Machtmissbrauch sofort angehen. Schützt die Betroffenen und sorgt für eine von ihm unabhängige Prüfung, bevor ihr die folgenden Schritte erwägt.
+- Gewicht: wichtig
+
+### Teil 5, Eine unbelegte Häufigkeitsangabe
+- Im Englischen steht: Most cases are a slow drift in character: harshness, stubbornness, controlling behaviour, or withdrawal.
+- Problem: Für ‹most› fehlt eine Grundlage. Rückzug kann eine Reaktion auf erlittenes Unrecht sein. Dass andere das Verhalten erst jetzt bemerken, bedeutet auch nicht, dass es neu ist.
+- Beleg: Der Abschnitt ‹Listen› nennt selbst andere Erklärungen. Matthäus 7,3–5 mahnt zur Selbstprüfung, liefert aber keine Häufigkeitsangaben.
+- Vorschlag: EN Sometimes a man grows harsh or controlling over time. If he withdraws, ask what has happened before judging his character. DE Manchmal wird ein Mann mit der Zeit hart oder versucht zunehmend, andere zu kontrollieren. Zieht er sich zurück, fragt zuerst, was geschehen ist, bevor ihr über seinen Charakter urteilt.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Was Titus verbietet
+- Im Englischen steht: An elder must remain not quarrelsome, gentle, not arrogant, not quick-tempered (1 Timothy 3:3; Titus 1:7).
+- Problem: ‹Not arrogant› ist als Wiedergabe vertretbar. Die Elberfelder trifft mit «nicht eigenmächtig» hier eine wichtige Seite des Problems. Ein Ältester kann höflich auftreten und dennoch ständig seinen Willen durchsetzen. Die positiven und negativen Anforderungen gelten fortlaufend, wie die Vorlage richtig betont.
+- Beleg: 1. Timotheus 3,3; Titus 1,7; 1. Petrus 5,3.
+- Vorschlag: EN An elder must remain gentle and peaceable. He must not insist on his own way or be quick to anger (1 Timothy 3:3; Titus 1:7). DE Ein Ältester muss sanftmütig und friedfertig bleiben. Er darf weder eigenmächtig handeln noch schnell zornig werden (1. Timotheus 3,3; Titus 1,7).
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Diotrephes
+- Im Englischen steht: The dominator: must win every argument; treats disagreement as disloyalty (3 John 9–10, Diotrephes).
+- Problem: Johannes nennt kein Amt des Diotrephes und beschreibt keine Debatte. Er berichtet konkret von böser Rede, verweigerter Gastfreundschaft und dem Ausschluss anderer. Den Wunsch nach Vorrang benennt der Text. Wie Diotrephes innerlich jeden Widerspruch deutete, erfahren wir nicht. Das Beispiel ist ernster als der Typus.
+- Beleg: 3. Johannes 9–10, in der Zitatdatei unter 3. Johannes 1,9–11.
+- Vorschlag: EN Diotrephes wanted first place. He refused to welcome the brothers and expelled those who wished to do so (3 John 9–10). Whatever office he held, his conduct warns us how far the desire to control others can go. DE Diotrephes wollte der Erste sein. Er nahm die Brüder nicht auf und stiess die aus der Gemeinde, die sie aufnehmen wollten (3. Johannes 9–10). Sein Verhalten warnt uns, wie weit das Verlangen gehen kann, über andere zu bestimmen. Welches Amt er hatte, erfahren wir nicht.
+- Gewicht: wichtig
+
+### Teil 5, Was Galater 6,1 verlangt
+- Im Englischen steht: Speak to him privately, one or two elders who have his trust (Galatians 6:1).
+- Problem: Paulus nennt Ziel, Haltung und eigene Versuchlichkeit der Helfenden. Anzahl, Vertraulichkeit und Zusammensetzung sind ein praktischer Vorschlag. Bei Einschüchterung können seine engsten Vertrauten befangen sein. Kein Betroffener darf zu einer persönlichen Konfrontation verpflichtet werden.
+- Beleg: Galater 6,1–2; 1. Timotheus 5,21.
+- Vorschlag: EN Galatians 6:1 calls us to gentleness and self-watchfulness. In an ordinary disagreement, one or two trusted elders may speak with him privately. Never make a person facing intimidation confront him as a condition of receiving help. DE Galater 6,1 mahnt uns zur Sanftmut und dazu, auf uns selbst zu achten. Bei einer gewöhnlichen Meinungsverschiedenheit können ein oder zwei Älteste seines Vertrauens mit ihm persönlich sprechen. Macht Hilfe für einen Menschen, der eingeschüchtert wird, nie davon abhängig, dass er den Ältesten selbst zur Rede stellt.
+- Gewicht: wichtig
+
+### Teil 5, Schutz darf nicht vom Einverständnis des Ältesten abhängen
+- Im Englischen steht: Ask him to step back if the pattern continues and is damaging the flock.
+- Problem: Der Ablauf setzt voraus, dass der Älteste kooperiert und dass man eine Wiederholung abwarten kann. Wenn er weiter Zugang zu gefährdeten Personen hat oder Zeugen unter Druck setzen kann, genügt eine Bitte nicht. Eine vorsorgliche Entbindung vom Dienst entscheidet die Schuldfrage nicht vorab.
+- Beleg: Apostelgeschichte 20,28–31; 1. Timotheus 5,19–21. Schutzmassnahmen als Anwendung, keine aus dem Text abgeleitete Verfahrensordnung.
+- Vorschlag: EN If people may be at risk, those responsible must act immediately to prevent further harm, even if the elder refuses to step aside. Relieve him of duties that put others at risk while the matter is examined fairly. Report suspected abuse or other crimes to the police immediately. The church’s response proceeds alongside this. DE Sind Menschen möglicherweise gefährdet, müssen die Verantwortlichen sie sofort vor weiterem Schaden schützen, auch wenn der Älteste sich weigert zurückzutreten. Entbindet ihn während der ergebnisoffenen Prüfung von Aufgaben, durch die er andere gefährden könnte. Meldet den Verdacht auf Missbrauch oder andere Straftaten sofort der Polizei. Die Gemeinde geht der Sache parallel nach.
+- Gewicht: wichtig
+
+### Teil 5, Schweigen gegenüber der Gemeinde
+- Im Englischen steht: Do not discuss him with members while the elders are still working with him.
+- Problem: Diesen Satz würde ich vor Veröffentlichung unbedingt ersetzen. Er kann ausgerechnet die Menschen ausschliessen, die Auskunft geben können oder Hilfe brauchen. Er widerspricht auch dem Beispiel mit Thomas. Ob Thomas vor den Diakonen gedemütigt wurde und was es für ihn bedeutet hat, erfährt man kaum, wenn man nur den Ältesten anhört.
+- Beleg: 3. Johannes 9–10; 1. Timotheus 5,20–21; Sprüche 18,17. Weder öffentliche Vorverurteilung noch pauschale Geheimhaltung folgt aus diesen Stellen.
+- Vorschlag: EN Guard everyone’s dignity and stop gossip. Listen to those affected, make it safe for witnesses to speak and tell people what they need to know for their protection. Never use confidentiality to prevent anyone from seeking help or reporting wrongdoing. DE Wahrt die Würde aller und tretet Gerüchten entgegen. Hört die Betroffenen an, sorgt dafür, dass Zeugen ohne Angst sprechen können, und sagt den Menschen, was sie zu ihrem Schutz wissen müssen. Vertraulichkeit darf niemanden daran hindern, Hilfe zu suchen oder Unrecht zu melden.
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+#### Was aus Thomas wurde
+
+**EN** Has anyone asked Thomas how he is? If you belittled him in front of the deacons, speak to him and put it right before the same men. ‘Thomas, I spoke about your proposal with contempt. I was wrong to treat you that way, and I ask you to forgive me.’
+
+**DE** Hat jemand Thomas gefragt, wie es ihm geht? Hast du ihn vor den Diakonen herabgesetzt, dann sprich mit ihm und bring die Sache auch vor den Diakonen in Ordnung. ‹Thomas, ich habe verächtlich über deinen Vorschlag gesprochen. Es war falsch, dich so zu behandeln. Bitte vergib mir.›
+
+#### Eine Frage, die der Ältestenkreis allein nicht beantworten kann
+
+**EN** A man may treat his fellow elders courteously while frightening people who have little influence. Ask those he has cared for, ‘What happened the last time you disagreed with him?’ Give them a way to answer without him being present or controlling who hears them.
+
+**DE** Ein Mann kann seinen Mitältesten höflich begegnen und zugleich Menschen einschüchtern, die wenig Einfluss haben. Fragt die Menschen, die er begleitet hat: ‹Was geschah, als du ihm das letzte Mal widersprochen hast?› Gebt ihnen Gelegenheit, darauf zu antworten, ohne dass er dabei ist oder bestimmt, wer ihnen zuhört.
+
+#### Hilfe annehmen
+
+**EN** If you recognise yourself here, you need not spend your strength defending your reputation. Christ gave his life for his sheep (John 10:11). You can tell the truth about the harm you have done and accept help, even if you must lay down your office.
+
+**DE** Wenn du dich hier wiedererkennst, brauchst du deine Kraft nicht dafür aufzuwenden, deinen Ruf zu verteidigen. Christus hat sein Leben für seine Schafe gegeben (Johannes 10,11). Du darfst ehrlich aussprechen, welchen Schaden du angerichtet hast, und Hilfe annehmen, auch wenn du dein Amt niederlegen musst.
