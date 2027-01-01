@@ -187,3 +187,103 @@
 - Beleg: Römer 11,1–5.17–32, besonders Verse 18.20.23.25–29, Epheser 2,12–19.
 - Vorschlag: EN Israel’s hope is fulfilled in its Messiah. Jewish believers already belong to the olive tree. Gentiles grafted in by faith have no grounds for boasting. We understand Romans 11:25–29 to hold out hope that many more Jewish people will turn to Christ and share in that same life. DE Israels Hoffnung erfüllt sich in seinem Messias. Gläubige Juden gehören schon jetzt zum Ölbaum. Wer aus den anderen Völkern durch den Glauben eingepfropft wurde, hat keinen Grund zur Überheblichkeit. Wir lesen Römer 11,25–29 mit der Hoffnung, dass sich noch viele Juden Christus zuwenden und an demselben Leben teilhaben werden.
 - Gewicht: wichtig
+
+## Teil 3
+
+### Teil 3, Einleitung – Vergleich und Zuspruch
+- Im Englischen steht: He does not say the church is like a body, or that Christians are like a club with Christ as its president.
+- Problem: Gerade in 1. Korinther 12,12 leitet Paulus mit einem Vergleich ein. Vers 27 ist dann der direkte Zuspruch an die konkrete Gemeinde. Die Pointe liegt im Übergang. Eine persönliche Rangfolge seiner Lieblingsbilder kennen wir nicht.
+- Beleg: 1. Korinther 12,12.27, Römer 12,4–5.
+- Vorschlag: EN Paul begins with a comparison. Then he turns to the Corinthians and tells them something startling. Together they are Christ’s body, and each of them belongs. DE Paulus beginnt mit einem Vergleich. Dann sagt er den Korinthern etwas Erstaunliches. Gemeinsam sind sie der Leib Christi, und jeder Einzelne gehört dazu.
+- Gewicht: wichtig
+
+### Teil 3, Wurzeln und Hintergrund – Israel und Adam
+- Im Englischen steht: The Old Testament has no direct picture of Israel as a body, though it often treats the people as one, standing or falling with their head, whether Adam or a king.
+- Problem: Jesaja zeichnet das sündige Volk ausdrücklich als einen vom Fuss bis zum Kopf verwundeten Körper. Das ist noch nicht das paulinische Bild des Zusammenwirkens der Glieder. Adam gehört als Repräsentant zur Menschheit, nicht in dieselbe Reihe wie Israels Könige. Die Parallele Adam und Christus wird erst bei Paulus entfaltet.
+- Beleg: Jesaja 1,4–6, 2. Samuel 24,10–17, Römer 5,12–19, 1. Korinther 15,21–22.
+- Vorschlag: EN Isaiah pictures the whole nation as a body covered in wounds. Paul draws our attention to another feature of a body. Its different members depend on one another. DE Jesaja zeichnet das Volk als einen Leib voller Wunden. Paulus lenkt unseren Blick auf eine andere Seite des Bildes. Die verschiedenen Glieder sind aufeinander angewiesen.
+- Gewicht: wichtig
+
+### Teil 3, Wurzeln und Hintergrund – Livius
+- Im Englischen steht: The Roman historian Livy tells how, when the common people of Rome once walked out of the city in protest, a senator named Menenius Agrippa won them back with a fable: the limbs rebelled against the belly, refused to feed it, and wasted away themselves.
+- Problem: Bei Livius entsendet der Senat Menenius Agrippa. Livius hebt hervor, dass er selbst aus dem einfachen Volk stammte und dort Vertrauen genoss. ‹Senator› ist als Kennzeichnung an dieser Stelle weniger treffend als ‹Gesandter des Senats›. Livius erzählt eine Überlieferung und berichtet anschliessend Verhandlungen und die Einrichtung des Volkstribunats. Der Redner holt die Menschen nicht allein durch eine Fabel zurück.
+- Beleg: Livius, [Ab urbe condita 2,32,7–2,33,3](https://cts.perseids.org/read/latinLit/phi0914/phi001/perseus-eng3/2.32.7-2.33.3).
+- Vorschlag: EN Livy tells how the Senate sent Menenius Agrippa to the people who had withdrawn from Rome. They trusted him because he came from their own ranks. According to the story, he told them a fable. DE Livius erzählt, wie der Senat Menenius Agrippa zu den Menschen schickte, die aus Rom ausgezogen waren. Sie vertrauten ihm, weil er aus ihren eigenen Reihen stammte. Der Überlieferung nach erzählte er ihnen eine Fabel.
+- Gewicht: wichtig
+
+### Teil 3, Wurzeln und Hintergrund – Pointe der Fabel
+- Im Englischen steht: Know your place; the lower orders exist to serve the whole.
+- Problem: Der entscheidende Schluss fehlt. Die Glieder entdecken, dass der Bauch Nahrung verarbeitet und das Blut im Körper verteilt. Das ist die antike Vorstellung in der Erzählung. Die Fabel verteidigt den Senat, indem sie ausgerechnet dem scheinbar untätigen Teil eine unentbehrliche Aufgabe zuschreibt. Die Forderung nach einseitigem Dienst der unteren Schichten ist keine angemessene Wiedergabe.
+- Beleg: Livius 2,32,9–12 und 2,33,1.
+- Vorschlag: EN The limbs thought the belly did nothing but eat. When they stopped feeding it, they grew weak. Only then did they realise that the belly fed them too. Menenius wanted the people to see why they needed the Senate. DE Die Glieder meinten, der Bauch tue nichts als essen. Als sie ihm keine Nahrung mehr gaben, wurden sie selbst schwach. Erst jetzt merkten sie, dass der Bauch auch sie ernährte. Menenius wollte dem Volk zeigen, weshalb es den Senat brauchte.
+- Gewicht: wichtig
+
+### Teil 3, Wurzeln und Hintergrund – der Vergleich mit Paulus
+- Im Englischen steht: Paul takes the same picture and turns it upside down.
+- Problem: Beide Erzählungen wenden sich gegen Spaltung und zeigen gegenseitige Abhängigkeit. Paulus verschiebt das Gewicht. Gerade die vermeintlich Starken müssen hören, dass sie die anderen brauchen. Gott gibt den bisher weniger Geehrten grössere Ehre. Eine bewusste Antwort des Paulus auf Livius ist nicht nachgewiesen. Auch die erste Reflexionsfrage besser auf die konkrete Fabel beziehen als auf eine einzige römische Sicht.
+- Beleg: 1. Korinther 12,21–26. Livius 2,32,11–12.
+- Vorschlag: EN Both pictures show that the members need one another. Menenius defends the Senate. Paul turns to those who feel superior and tells them that the members they think weak are indispensable. DE Beide Bilder zeigen, dass die Glieder einander brauchen. Menenius verteidigt den Senat. Paulus wendet sich an die, die sich überlegen fühlen. Gerade die Glieder, die ihnen schwach erscheinen, sind unentbehrlich.
+- Gewicht: wichtig
+
+### Teil 3, Korinth – Gaben und Ansehen
+- Im Englischen steht: Some members, probably those with the more striking gifts, looked down on others.
+- Problem: ‹Probably› bewahrt die richtige Vorsicht. Die Rede von Fuss, Ohr und Auge ist eine Personifikation, kein Protokoll von Aussagen bestimmter Gemeindeglieder. Kapitel 14 zeigt den hohen Stellenwert des Sprachenredens. Es beweist nicht, dass ausgerechnet diese Menschen alle anderen verachteten. Soziale Unterschiede beim Mahl gehören ebenfalls zum Hintergrund.
+- Beleg: 1. Korinther 1,5–7, 11,20–22, 12,14–21 und 14,1–5.12.26.
+- Vorschlag: EN Paul gives a voice both to those who may have felt useless and to those tempted to look down on others. Striking gifts may have played a part. DE Paulus gibt denen eine Stimme, die sich vielleicht nutzlos fühlten, und denen, die versucht waren, auf andere herabzusehen. Auffällige Gaben mögen dabei eine Rolle gespielt haben.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Korinth – Geist und Glieder
+- Im Englischen steht: The Spirit put each one there.
+- Problem: Vers 13 verbindet alle mit dem einen Geist und dem einen Leib. Vers 18 nennt ausdrücklich Gott als den, der jedes Glied an seinen Platz gesetzt hat. Vers 11 spricht vom Geist, der die Gaben zuteilt. Diese Akzente ergänzen sich. Die Studie braucht die umstrittene Frage nach dem Verhältnis von Wasser- und Geistestaufe hier nicht nebenbei zu entscheiden.
+- Beleg: 1. Korinther 12,4–6.11.13.18. Vgl. ‹Die Gemeinde›, Teil 4.
+- Vorschlag: EN We all share in one Spirit. God himself has given each member a place in the body. DE Wir alle haben an demselben Geist Anteil. Gott selbst hat jedem Glied seinen Platz am Leib gegeben.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Was das Bild über Christus sagt – das Haupt
+- Im Englischen steht: In Colossians and Ephesians Paul adds the head: Christ “is the head of the body, the church” (Colossians 1:18).
+- Problem: Schon 1. Korinther 12,21 nennt das Haupt. Dort ist es ein Glied im Gespräch mit den Füssen. In Kolosser und Epheser ist das Haupt Christus selbst. Das ist ein schöner konkreter Beleg für die Leseregel aus Teil 1, Bilder nicht in jedem Detail gleichzusetzen.
+- Beleg: 1. Korinther 12,21, Kolosser 1,18 und 2,19, Epheser 4,15–16.
+- Vorschlag: EN In Corinthians even the head needs the feet. In Colossians and Ephesians Paul uses the picture differently. Here the head is Christ himself. DE Im Korintherbrief braucht selbst das Haupt die Füsse. Im Kolosserbrief und im Epheserbrief gebraucht Paulus das Bild anders. Hier ist Christus selbst das Haupt.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Was das Bild über Christus sagt – Mitgefühl
+- Im Englischen steht: A head feels what is done to its body.
+- Problem: Apostelgeschichte 9 zeigt, dass Christus die Verfolgung der Seinen als gegen ihn selbst gerichtet ansieht. Das ist mehr als Beobachtung, aber keine Beschreibung seiner Schmerzempfindung. Nicht von den Nerven eines menschlichen Körpers auf den verherrlichten Herrn schliessen. Hebräer stellt gerade den erhöhten Hohenpriester als mitfühlend vor. Sein Mitgefühl setzt weder eine erneute Passion noch fortdauernde Sterblichkeit voraus. In der Schlussfrage besser fragen, wie eng Christus sich mit den Verfolgten verbindet.
+- Beleg: Apostelgeschichte 9,1–5, Hebräer 2,17–18 und 4,14–16, Römer 6,9–10, Epheser 5,29–30.
+- Vorschlag: EN The risen Jesus takes the persecution of his people personally. In glory he remains our compassionate high priest. We can come to him with our pain and find mercy. DE Der auferstandene Jesus nimmt die Verfolgung der Seinen persönlich. Auch in seiner Herrlichkeit ist er unser mitfühlender Hoherpriester. Wir dürfen mit unserem Schmerz zu ihm kommen und finden bei ihm Erbarmen.
+- Gewicht: wichtig
+
+### Teil 3, Was das Bild über Christus sagt – Bewahrung
+- Im Englischen steht: He feels their pain, and he will not lose a single part.
+- Problem: Der Trost entspricht der reformierten Lehre von der Bewahrung. Er folgt nicht aus der Anatomie des Leibes. Jesu Zusage gilt denen, die der Vater ihm gegeben hat. Das ist keine Garantie für jeden Eintrag in einem Mitgliederverzeichnis. Die Stelle aus Johannes trägt den Trost direkter als Epheser 5 allein.
+- Beleg: Johannes 6,37–40 und 10,27–30, [Bekenntnis von 1689, 17.1–3](https://www.the1689confession.com/1689/chapter-17).
+- Vorschlag: EN Christ has compassion on his people. He promises to lose none of those the Father has given him (John 6:39). DE Christus hat Erbarmen mit den Seinen. Er hat versprochen, keinen von denen zu verlieren, die der Vater ihm gegeben hat (Johannes 6,39).
+- Gewicht: wichtig
+
+### Teil 3, Was es über uns sagt – die abgetrennte Hand
+- Im Englischen steht: A hand cut off from the body does not become a free hand; it becomes a dead one.
+- Problem: Das Bild wiederholt das Beispiel in ‹Die Gemeinde›, Teil 1. Hier kann es gerade bei isolierten Christen den Eindruck erwecken, mit dem Verlust einer örtlichen Gemeinschaft sei ihr geistliches Leben erloschen. Paulus setzt anders an. Der Fuss hört trotz seines Gefühls, nicht dazuzugehören, nicht auf, Teil des Leibes zu sein. Diese Zusage bereitet den späteren Einwand besser vor.
+- Beleg: 1. Korinther 12,15–16.21–22 und 27.
+- Vorschlag: EN The foot may feel it does not belong. Paul says it still does. Even when you cannot see what you contribute, the other members need you. DE Der Fuss mag meinen, er gehöre nicht dazu. Paulus sagt, dass er trotzdem dazugehört. Auch wenn du selbst nicht siehst, was du beitragen kannst, brauchen dich die anderen.
+- Gewicht: wichtig
+
+### Teil 3, Ein Einwand – Verletzte
+- Im Englischen steht: The answer to a sick body is not to amputate yourself, but, where you can, to find a healthier part of the body, and to pray that Christ, the head, will heal what is broken.
+- Problem: Die Selbstamputation legt die Verantwortung für eine Trennung ausgerechnet dem verletzten Menschen auf. Der Wechsel einer Gemeinde ist kein Abfall von Christus. Das Bild übergeht zudem die Verantwortung der übrigen Glieder. Die beiden Sätze über Sicherheit und Meldung an die Polizei unverändert vor dem Ersatz stehen lassen. Der folgende Vorschlag ersetzt allein den letzten Satz.
+- Beleg: 1. Korinther 12,21–26, Hesekiel 34,4.15–16. Vgl. ‹Die Gemeinde›, Teil 2.
+- Vorschlag: EN Leaving a congregation that has hurt you does not mean leaving Christ. When you can, look for a church where people will care for you. Ask Christ, the head, to heal what is broken. DE Wenn du eine Gemeinde verlässt, die dich verletzt hat, verlässt du damit nicht Christus. Wenn es dir möglich ist, suche eine Gemeinde, in der Menschen für dich da sind. Bitte Christus, das Haupt, zu heilen, was zerbrochen ist.
+- Gewicht: wichtig
+
+### Teil 3, Für uns – wer gilt als schwach?
+- Im Englischen steht: And who in my church is a “weaker” part, easily overlooked, whom I could honour?
+- Problem: Paulus beschreibt unsere Wahrnehmung, keine feste Gruppe von schwachen Menschen. ‹Vermeintlich› in der Übersetzung nimmt diesen Unterschied auf. Die Frage gewinnt an Schärfe, wenn sie meinen Blick prüft. Das gilt ebenso für die letzte Frage unter ‹Zum Nachdenken›.
+- Beleg: 1. Korinther 12,22–24.
+- Vorschlag: EN Whose contribution have I overlooked? How could I show that person this week how much I need them? DE Wessen Beitrag habe ich übersehen? Wie könnte ich diesem Menschen diese Woche zeigen, wie sehr ich ihn brauche?
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Ein Beispiel – Würde des jungen Mannes
+- Im Englischen steht: The following Sunday the pastor thanks him publicly, reading 1 Corinthians 12:22.
+- Problem: Die Szene zeigt einen zuverlässigen Erwachsenen, der Aufgaben selbständig trägt. Das ist ihre Stärke. Die Verbindung von Lernbehinderung, öffentlicher Zuordnung zu den Schwächeren und abschliessendem Strahlen kann ihn jedoch auf eine Rolle festlegen. Der Text sagt nicht, ob er öffentlich genannt werden möchte. Die Ältesten sollten ihr eigenes Übersehen eingestehen, der junge Mann selbst mitentscheiden. Das Aufstellen der Stühle und die Begrüssung von Gästen gleich am Anfang verbinden.
+- Beleg: 1. Korinther 12,22–26. Die Anregung betrifft die erfundene Szene, nicht eine ausdrückliche Verfahrensregel des Verses.
+- Vorschlag: EN The elders tell him what they missed while he was away. They ask how he would like them to thank him. When the pastor reads 1 Corinthians 12:22, the congregation has reason to ask whose work they have taken for granted. DE Die Ältesten erzählen ihm, was ihnen während seiner Abwesenheit gefehlt hat. Sie fragen ihn, wie sie ihm eine Freude machen können. Als der Pastor 1. Korinther 12,22 liest, hat die Gemeinde Grund, sich zu fragen, wessen Dienst sie für selbstverständlich gehalten hat.
+- Gewicht: kleiner Hinweis
