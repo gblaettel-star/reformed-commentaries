@@ -66,7 +66,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | worship-lords-day | Der Gottesdienst und der Tag des Herrn |
 | biblical-sexuality | Sexualität, wie Gott sie gedacht hat |
 | the-tongue | Die Zunge |
-| reading-ot-well | Das Alte Testament gut lesen |
+| reading-ot-well * | Das Alte Testament gut lesen |
 | hermeneutics | Die Bibel richtig auslegen |
 | common-grace * | Gottes Güte zu allen Menschen |
 | wonders-of-creation * | Die Wunder der Schöpfung |
@@ -81,7 +81,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | life-of-jesus * | Das Leben, die Gleichnisse und die Wunder Jesu |
 | names-of-christ * | Die Namen und Ämter Christi |
 | resurrection * | Die Auferstehung Jesu |
-| reading-nt-well | Das Neue Testament gut lesen |
+| reading-nt-well * | Das Neue Testament gut lesen |
 | attributes-of-god * | Wie Gott ist |
 | trinity * | Die Dreieinigkeit |
 | pictures-of-god * | Bilder für Gott |
