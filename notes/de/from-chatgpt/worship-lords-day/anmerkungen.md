@@ -315,3 +315,68 @@
 - Beleg: Nehemia 8,8–12. Jakobus 1,21–25.
 - Vorschlag: EN As you listen, ask: What does this passage say? How is God calling me to respond? DE Frag dich beim Zuhören: Was sagt dieser Bibelabschnitt? Wie soll ich Gott darauf antworten?
 - Gewicht: kleiner Hinweis
+
+## Teil 4
+
+### Teil 4, Mose und Mirjam
+- Im Englischen steht: Moses and Miriam sang after the Red Sea.
+- Problem: Die knappe Aussage stimmt. Die Szene bietet mehr als zwei Namen. Mose und die Israeliten singen. Mirjam, ausdrücklich Prophetin genannt, führt die Frauen mit Tamburinen und Reigentanz an und antwortet mit dem Lob des Herrn. Ob ein bestimmter Wechselgesang durch das ganze Lied hindurch praktiziert wurde, erfahren wir nicht. Wegen Teil 2 den erzählten Anlass vom Auftrag für jede Gemeinde unterscheiden.
+- Beleg: 2. Mose 15,1.20–21.
+- Vorschlag: EN After the crossing of the Red Sea, Moses and the Israelites sang. Miriam the prophetess led the women out with tambourines and dancing and answered in praise of the Lord. DE Nach dem Durchzug durchs Rote Meer sangen Mose und die Israeliten. Die Prophetin Mirjam führte die Frauen mit Tamburinen und Tanz an und antwortete mit einem Loblied auf den Herrn.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Das Loblied vor dem Ölberg
+- Im Englischen steht: Jesus and his disciples sang a hymn after the Last Supper (Matthew 26:30).
+- Problem: Matthäus nennt keinen Liedtitel. Im Passahrahmen ist das Hallel aus den Psalmen 113–118 naheliegend. Welche Psalmen Jesus und die Jünger an diesem Abend sangen, lässt sich aus der später aufgezeichneten Festordnung nicht sicher zurückgewinnen. Der Weg zum Ölberg verbindet die Szene eindrücklich mit dem Singen im Leid.
+- Beleg: Matthäus 26,17–30 und Markus 14,26. [Mischna Pesachim 10,6–7](https://www.sefaria.org/Mishnah_Pesachim.10.7).
+- Vorschlag: EN Before they went out to the Mount of Olives, Jesus and his disciples sang praise, probably from the Passover Hallel, Psalms 113–118. DE Bevor Jesus und seine Jünger zum Ölberg hinausgingen, sangen sie Gott ein Loblied, wahrscheinlich aus dem Hallel, den Passahpsalmen 113–118.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Die Frau mit Demenz
+- Im Englischen steht: The truths she sang for decades are stored deeper than her memory can reach.
+- Problem: Das Beispiel ist möglich. Vertraute Melodien und Worte bleiben bei manchen Menschen lange zugänglich. Der letzte Satz erklärt das mit einer angeblichen Tiefe jenseits des Gedächtnisses und behauptet mehr, als wir über die Frau wissen. Für jede Strophe und die konkrete Begegnung fehlt mir ein Herkunftsnachweis. Angehörige, die keine erkennbare Reaktion erleben, brauchen ebenfalls Trost.
+- Beleg: [Alzheimer’s Society, Music and memories](https://www.alzheimers.org.uk/get-support/publications-and-factsheets/dementia-together/musical-ideas-prompt-conversation-memories-dementia). Vgl. ‹Taufe und Abendmahl›, Teil 6.
+- Vorschlag: EN A familiar hymn can sometimes reach a person who struggles to recognise loved ones. Even when no words come, we can sit beside them and sing. Christ’s care for them does not depend on what they can remember. DE Ein vertrautes Lied erreicht manchmal einen Menschen, der seine Angehörigen kaum noch erkennt. Auch wenn keine Worte mehr kommen, können wir bei ihm sitzen und singen. Christi Fürsorge hängt nicht davon ab, woran er sich noch erinnern kann.
+- Gewicht: wichtig
+
+### Teil 4, Wie der Satz in Kolosser 3 gebaut ist
+- Im Englischen steht: Singing is one way the word of Christ lives richly in a church.
+- Problem: Die Folgerung ist tragfähig. Die Elberfelder verbindet die Liedbegriffe unmittelbar mit dem gegenseitigen Lehren und Ermahnen, die englische Vorlage enger mit dem Singen. Beide Zuordnungen sind möglich. Der Hauptauftrag gilt dem Wort Christi in der Gemeinde. Auch ‹in Gnade› und ‹with thankfulness› spiegeln verschiedene Deutungen von charis. Der Dank ist durch die Verse 15 und 17 ohnehin gesichert. Im Deutschen steht der vorgegebene Wortlaut.
+- Beleg: Kolosser 3,12–17. [Sprachliche Anmerkungen zu 3,16](https://classic.net.bible.org/verse.php?book=Col&chapter=3&verse=16).
+- Vorschlag: EN Paul wants Christ’s word to be at home among us. In the same breath he speaks of teaching and correcting one another and of singing to God with grateful hearts. DE Paulus möchte, dass das Wort Christi bei uns zu Hause ist. In einem Atemzug spricht er davon, dass wir einander lehren und zurechtweisen und Gott von Herzen danken, wenn wir singen.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Woran der Geist zu erkennen ist
+- Im Englischen steht: In Ephesians, being filled with the Spirit shows itself in “addressing one another in psalms and hymns and spiritual songs, singing and making melody to the Lord with your heart” (Ephesians 5:19).
+- Problem: Die Verbindung ist richtig, steht aber grammatisch im Anschluss an die Aufforderung in Vers 18. Die Folgesätze nennen ausser dem Singen das Danken und die gegenseitige Unterordnung. Der Satz über die singende Gemeinde sollte nicht als Massstab für Lautstärke oder für das geistliche Leben eines einzelnen verstummten Menschen verstanden werden. Besonders wichtig nach der Demenzszene.
+- Beleg: Epheser 5,18–21.
+- Vorschlag: EN Paul calls the church to be filled with the Spirit. He describes people singing to the Lord, addressing one another, giving thanks and submitting to one another out of reverence for Christ. DE Paulus ruft die Gemeinde dazu auf, sich vom Geist erfüllen zu lassen. Er beschreibt Menschen, die dem Herrn singen, einander ansprechen, Gott danken und sich aus Ehrfurcht vor Christus einander unterordnen.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Gottes eigenes Liederbuch
+- Im Englischen steht: Churches that never sing psalms lose the language of lament and the honesty of the psalmists.
+- Problem: Die Metapher für den inspirierten Psalter ist gut. ‹Every human emotion› und ‹lose› sind zu absolut. Gemeinden können Psalmen lesen und beten oder andere biblische Klagen singen. Gerade Psalm 88 zeigt, dass ein gutes Lied ganz von der Not des Beters sprechen kann, ohne auf ein frohes Ende zuzusteuern. Das präzisiert das vorherige Kriterium zum Gefühl.
+- Beleg: Psalm 13, Psalm 42 und Psalm 88. 2. Samuel 1,17–27. Habakuk 3.
+- Vorschlag: EN The Psalms give us words even for anger, grief and unanswered questions. When we neglect them, we risk leaving people who suffer with little they can honestly sing. DE Die Psalmen geben uns sogar für Zorn, Trauer und offene Fragen Worte. Wenn wir sie vernachlässigen, finden leidende Menschen in unseren Liedern womöglich kaum noch etwas, das sie ehrlich mitsingen können.
+- Gewicht: wichtig
+
+### Teil 4, Warum manche nur Psalmen singen
+- Im Englischen steht: Some Reformed churches sing only the biblical Psalms in worship, reasoning that only inspired songs should be sung, and noting that “psalms”, “hymns” and “songs” are all titles used in the headings of the Psalms in the Greek Old Testament Paul’s readers knew.
+- Problem: Der sprachliche Kern stimmt. In der Septuaginta stehen alle drei Wörter sogar gemeinsam in einer Überschrift. Sie bezeichnen also nicht zwingend drei getrennte Liedgattungen. Das stärkste Argument verbindet diesen Befund mit dem regulativen Prinzip und dem geistgewirkten Charakter der Lieder. Allerdings beweist ‹nur inspiriert› noch nicht ‹nur der Psalter›, denn auch ausserhalb des Psalters gibt es inspirierte Lieder. Das Argument fair und mit seiner Grenze zeigen.
+- Beleg: [Psalm 75,1 der Septuaginta](https://www.septuagint.bible/-/psalmos-75), nach deutscher Zählung Psalm 76. Kolosser 3,16. Epheser 5,19. 2. Mose 15 und Offenbarung 5.
+- Vorschlag: EN Some Reformed Christians understand Paul to direct us to the inspired Psalter. All three terms occur together in the Greek heading of Psalm 76. That makes this reading possible, though it does not establish that Paul meant to exclude all other songs. DE Manche reformierte Christen verstehen Paulus als Verweis auf den vom Geist eingegebenen Psalter. In der griechischen Überschrift zu Psalm 76 stehen alle drei Begriffe zusammen. Das macht diese Lesart möglich. Ob Paulus damit jedes andere Lied ausschliessen wollte, ist noch offen.
+- Gewicht: wichtig
+
+### Teil 4, Hymnen und neue Lieder
+- Im Englischen steht: Paul’s phrase “psalms and hymns and spiritual songs” most naturally refers to a variety of songs, and the New Testament itself contains Christ-centred hymns (Philippians 2:6–11; Colossians 1:15–20; Revelation 5:9–10).
+- Problem: Philipper 2 und Kolosser 1 haben hymnische Züge. Weder ihre Herkunft aus älteren Liedern noch ihr Vortrag als Gesang ist gesichert. Offenbarung 5 nennt ausdrücklich ein Lied, bleibt aber eine himmlische Vision und ein inspirierter Text. Kein Beispiel beweist allein die Erlaubnis nachbiblischer Lieder. Die tragende Begründung im Rahmen von Teil 2 ist der gebotene Gesang als gegenseitige Lehre. So wie die Predigt darf auch das Lied die Schrift mit eigenen, prüfbaren Worten auslegen. Diese Analogie als eigene Folgerung markieren.
+- Beleg: Philipper 2,5–11. Kolosser 1,15–20 und 3,16. Offenbarung 5,9–10. [Studie zur Hymnenhypothese](https://journals.sagepub.com/doi/10.1177/0142064X14567054).
+- Vorschlag: EN Philippians 2 and Colossians 1 sound like hymns. Revelation 5 explicitly describes a new song. Since Paul asks us to teach one another in song, we believe we may put biblical truth into our own words as we do when we teach, testing every word by Scripture. DE Philipper 2 und Kolosser 1 klingen wie Hymnen. Offenbarung 5 nennt ausdrücklich ein neues Lied. Paulus fordert uns auf, einander im Singen zu lehren. Darum dürfen wir nach unserer Überzeugung wie beim Lehren biblische Wahrheit in eigene Worte fassen und müssen sie an der Schrift prüfen.
+- Gewicht: wichtig
+
+### Teil 4, Wer singt vor dem Thron?
+- Im Englischen steht: In Revelation the redeemed sing a new song to the Lamb: “Worthy are you to take the scroll and to open its seals, for you were slain, and by your blood you ransomed people for God from every tribe and language and people and nation” (Revelation 5:9).
+- Problem: Die unmittelbaren Figuren aus Vers 8 sind die vier lebendigen Wesen und die vierundzwanzig Ältesten. Ob die Ältesten die erlöste Gemeinde repräsentieren, ist eine Auslegungsfrage. Die vorgegebene Elberfelder hat in Vers 10 die dritte Person. Die Sänger preisen den Kauf von Menschen, ohne sich ausdrücklich mit ihnen gleichzusetzen. Bei den Engeln spricht der Text von einer lauten Stimme. Am Ende stimmt jedes Geschöpf in das Lob dessen auf dem Thron und des Lammes ein.
+- Beleg: Offenbarung 5,8–14. Zum Vergleich Teil 2 über die Harfen.
+- Vorschlag: EN John sees the four living creatures and the twenty-four elders fall before the Lamb. He hears a new song celebrating the people the Lamb bought for God by his blood. Angels join in the praise, then every creature. DE Johannes sieht die vier lebendigen Wesen und die vierundzwanzig Ältesten vor dem Lamm niederfallen. Er hört ein neues Lied darüber, wie das Lamm durch sein Blut Menschen für Gott erkauft hat. Engel stimmen in das Lob ein, dann jedes Geschöpf.
+- Gewicht: wichtig
