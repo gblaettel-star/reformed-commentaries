@@ -183,3 +183,35 @@
 - Vorschlag EN: When obedience seems difficult, what has God actually promised his people in Christ, and how can you trust him this week?
 - Vorschlag DE: Wenn dir Gehorsam schwerfällt, was hat Gott seinem Volk in Christus wirklich verheissen, und wie kannst du ihm diese Woche vertrauen?
 - Gewicht: wichtig
+
+### Teil 7, Länge der Richterzeit
+- Im Englischen steht: Judges covers roughly three centuries between Joshua’s death and the rise of the monarchy.
+- Problem: Drei Jahrhunderte sind eine plausible grobe Schätzung, aber die einzelnen Perioden können regional überlappen. Richter 11,26 nennt bereits in Jephthas Zeit dreihundert Jahre seit der Landnahme im Ostjordanland. Die genaue Chronologie bleibt umstritten.
+- Beleg: Richter 3–16; 11,26; 1. Könige 6,1.
+- Vorschlag EN: Judges covers several centuries between Joshua’s generation and the rise of the monarchy; the precise chronology is debated.
+- Vorschlag DE: Das Buch Richter umfasst mehrere Jahrhunderte zwischen Josuas Generation und dem Beginn des Königtums. Die genaue zeitliche Abfolge ist umstritten.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Die Richter
+- Im Englischen steht: Each is flawed, and they grow more flawed as the book goes on.
+- Problem: Nicht jeder Richter wird mit einem persönlichen Fehler dargestellt (Othniel, Debora). Die Abwärtsspirale beschreibt vor allem die Entwicklung des Volkes und die zunehmenden Ambivalenzen seiner Leiter. Gideons Ephod wird zum Fallstrick, aber der Text nennt ihn nicht unmittelbar Götzenbild. Jephthas Gelübde wäre ein zentrales Beispiel; die genaue Ausführung wird unterschiedlich verstanden.
+- Beleg: Richter 3,7–11; 4–5; 8,27; 11,29–40; 13–16; Hebräer 11,32.
+- Vorschlag EN: The book portrays increasing moral and religious disorder, even among some of the deliverers. Gideon’s ephod becomes a snare, Jephthah makes a disastrous vow, and Samson misuses his gifts, yet Hebrews remembers acts of faith among these flawed men.
+- Vorschlag DE: Das Buch zeigt zunehmende sittliche und religiöse Unordnung, auch bei einigen Rettern. Gideons Ephod wird zum Fallstrick, Jephtha legt ein verhängnisvolles Gelübde ab, und Simson missbraucht seine Gaben. Dennoch erinnert der Hebräerbrief an Glaubenstaten dieser unvollkommenen Männer.
+- Gewicht: wichtig
+
+### Teil 7, Das Verbrechen in Gibea
+- Im Englischen steht: the horrific abuse of a Levite’s concubine, a crime Scripture records to expose and never to excuse, leading to civil war.
+- Problem: Die behutsame Verurteilung ist gut. Der Text stellt den Leviten selbst als Mitverantwortlichen dar, weil er die Frau hinausgibt. Eine knappe Ergänzung macht deutlich, dass das Verbrechen nicht nur von aussen kommt, und benennt auch die anschliessende Gewalt in Israel.
+- Beleg: Richter 19,25–30; 20–21.
+- Vorschlag EN: The horrific abuse of a Levite’s concubine, in which the Levite himself is complicit, exposes Israel’s moral collapse and leads to civil war and further injustice.
+- Vorschlag DE: Der entsetzliche Missbrauch der Nebenfrau eines Leviten, an dem der Levit selbst Mitschuld trägt, deckt Israels sittlichen Zusammenbruch auf und führt zu Bürgerkrieg und weiterem Unrecht.
+- Gewicht: wichtig
+
+### Teil 7, Der König
+- Im Englischen steht: The judges are imperfect saviours who point to a perfect one.
+- Problem: Die Richter als Retter bieten eine begründete heilsgeschichtliche Parallele, ohne dass das Neue Testament sie ausdrücklich als Christusvorbilder bezeichnet. Auch das Königtum an sich ist keine Lösung (Richter 8,23; 9; 1. Samuel 8).
+- Beleg: Richter 2,16–19; 8,22–23; 9; 21,25; Hebräer 11,32–34.
+- Vorschlag EN: The judges’ temporary rescues and the book’s longing for righteous rule prepare readers for the need for the perfect saving King, fulfilled in Christ.
+- Vorschlag DE: Die vorübergehenden Rettungen durch die Richter und die Sehnsucht nach gerechter Herrschaft bereiten die Leser auf die Notwendigkeit eines vollkommen rettenden Königs vor, der in Christus gekommen ist.
+- Gewicht: wichtig
