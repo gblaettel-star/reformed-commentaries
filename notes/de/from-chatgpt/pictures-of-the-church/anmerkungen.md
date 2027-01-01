@@ -287,3 +287,89 @@
 - Beleg: 1. Korinther 12,22–26. Die Anregung betrifft die erfundene Szene, nicht eine ausdrückliche Verfahrensregel des Verses.
 - Vorschlag: EN The elders tell him what they missed while he was away. They ask how he would like them to thank him. When the pastor reads 1 Corinthians 12:22, the congregation has reason to ask whose work they have taken for granted. DE Die Ältesten erzählen ihm, was ihnen während seiner Abwesenheit gefehlt hat. Sie fragen ihn, wie sie ihm eine Freude machen können. Als der Pastor 1. Korinther 12,22 liest, hat die Gemeinde Grund, sich zu fragen, wessen Dienst sie für selbstverständlich gehalten hat.
 - Gewicht: kleiner Hinweis
+
+## Teil 4
+
+### Teil 4, Einleitung – Garten und Stadt
+- Im Englischen steht: The Bible’s story begins with a wedding in a garden and ends with a wedding in a city, and the church is the bride.
+- Problem: Die Klammer ist schön. Johannes nennt die Stadt selbst die Braut. In Kapitel 19 wird die Hochzeit ausgerufen, in Kapitel 21 sieht Johannes die Stadt als Braut. Die Stadt ist nicht einfach der Schauplatz einer erzählten Feier. Das bereitet Teil 10 vor.
+- Beleg: 1. Mose 2,22–24, Offenbarung 19,6–9 und 21,2.9–10.
+- Vorschlag: EN The Bible begins with a man and a woman brought together in a garden. It ends with the wedding of the Lamb and the vision of a city that is itself his bride. DE Am Anfang der Bibel führt Gott in einem Garten Mann und Frau zusammen. Am Ende hören wir von der Hochzeit des Lammes und sehen eine Stadt, die selbst seine Braut ist.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Die Wurzeln im Alten Testament – wer erinnert sich?
+- Im Englischen steht: Jeremiah remembers Israel’s first love in the wilderness: “I remember the devotion of your youth, your love as a bride” (Jeremiah 2:2).
+- Problem: In der Rede erinnert sich der Herr an Jerusalem. Jeremia überbringt die Botschaft. In Jesaja 62 steht der Namenswechsel in Vers 4, die Freude in Vers 5.
+- Beleg: Jeremia 2,1–3, Jesaja 62,4–5.
+- Vorschlag: EN Through Jeremiah the Lord recalls Jerusalem’s early love in the wilderness. DE Durch Jeremia erinnert der Herr Jerusalem daran, wie es ihn einst in der Wüste liebte.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Die Wurzeln im Alten Testament – Gomer
+- Im Englischen steht: God told the prophet to marry a woman who would be unfaithful, and then, when she had left him, to go and bring her back: “Go again, love a woman who is loved by another man and is an adulteress, even as the LORD loves the children of Israel, though they turn to other gods” (Hosea 3:1).
+- Problem: Hosea 1 nennt Gomer. Kapitel 3 sagt nur eine Frau. Das erneute Lieben und der Vergleich mit Israel sprechen für Gomer. Weder der genaue Zeitpunkt ihrer Untreue noch ihr Weggang werden so erzählt. Vers 2 nennt einen Erwerb, ohne alle Umstände zu erklären. Auch die Wendung über ihren Freund ist unterschiedlich übersetzt. Das Gewicht liegt auf Gottes Liebe zum abtrünnigen Israel.
+- Beleg: Hosea 1,2–3 und 3,1–5. [Textfragen zu Hosea 3,1](https://classic.net.bible.org/verse.php?book=hos&chapter=3&verse=1).
+- Vorschlag: EN Hosea married Gomer. Later God told him to love a woman who was committing adultery. She was probably Gomer, though the passage does not name her. Hosea’s love was to show how the Lord loved Israel even then. DE Hosea heiratete Gomer. Später sollte er eine Frau lieben, die Ehebruch beging. Wahrscheinlich war es Gomer, auch wenn ihr Name hier nicht fällt. An Hoseas Liebe sollte sichtbar werden, wie der Herr Israel selbst jetzt noch liebte.
+- Gewicht: wichtig
+
+### Teil 4, Die Wurzeln im Alten Testament – die dritte Zusage
+- Im Englischen steht: “I will betroth you to me forever.
+- Problem: Vers 19 endet mitten in der dreifachen Zusage. Gerade für den Trost nach Untreue ist die Treue in Vers 20 der Höhepunkt. Gericht bezeichnet hier im Zusammenhang mit Gerechtigkeit die Durchsetzung des Rechts. Die Verszählung folgt der bereitgestellten Elberfelder, andere deutsche Ausgaben zählen 2,21–22.
+- Beleg: Hosea 2,19–20 im Anhang unter 2,14–23.
+- Vorschlag: EN Three times God promises to betroth Israel to himself. His final promise is faithfulness, and Israel will know the Lord. DE Dreimal verspricht Gott, sich mit Israel zu verloben. Zuletzt sagt er: «Und ich will dich mir verloben in Treue; und du wirst Jehova erkennen» (Hosea 2,20).
+- Gewicht: wichtig
+
+### Teil 4, Was es für die ersten Leser bedeutete – Verlobung
+- Im Englischen steht: In the ancient world a betrothal was a binding promise, much stronger than an engagement today.
+- Problem: Keine einheitliche antike Rechtslage voraussetzen. Bei Maria und Josef verlangt die Auflösung einen Scheidungsentschluss. In der klassischen athenischen engyē spielte der rechtliche Vertreter der Frau eine zentrale Rolle. Die römischen sponsalia konnten im klassischen Recht gelöst werden. Athen ist kein direkter Beleg für Korinth zur Zeit des Paulus. Die Abholung der Braut ist ebenfalls kein Bestandteil von 2. Korinther 11,2. Das gemeinsame Bild ist die zugesagte Treue vor der Hochzeit.
+- Beleg: Matthäus 1,18–20 und 25,1–10, 2. Korinther 11,2. [Athenische Begriffe](https://politeia.unimi.it/en/databases/lexicon-of-citizenship/), römische Digesten 23,1 und 24,2,2,2.
+- Vorschlag: EN Wedding customs varied. In Jewish life a betrothal could already carry serious legal obligations. Paul draws on a familiar interval between the promise of marriage and the wedding itself. DE Die Hochzeitsbräuche waren verschieden. Im jüdischen Leben konnte schon die Verlobung weitreichende rechtliche Folgen haben. Paulus greift die vertraute Zeit zwischen dem Eheversprechen und der Hochzeit auf.
+- Gewicht: wichtig
+
+### Teil 4, Was es für die ersten Leser bedeutete – die Sorge des Paulus
+- Im Englischen steht: The church now lives in the time of betrothal: promised, bound, loved, and waiting for her bridegroom to come.
+- Problem: Paulus spricht als derjenige, der die Gemeinde einem einzigen Mann verlobt hat. Seine unmittelbare Sorge ist die Verführung durch die Verkündigung eines anderen Jesus. Der Gedanke des Wartens ist gesamtbiblisch stimmig, sollte aber die Warnung vor einem anderen Evangelium nicht verdrängen. Diese Ergänzung macht Reinheit später konkreter.
+- Beleg: 2. Korinther 11,1–4.13–15.
+- Vorschlag: EN Paul fears that the Corinthians may welcome a different Jesus and a different gospel. Faithfulness to their bridegroom means holding fast to the Christ they first heard proclaimed. DE Paulus fürchtet, die Korinther könnten sich für einen anderen Jesus und ein anderes Evangelium gewinnen lassen. Ihrem Bräutigam treu zu bleiben heisst, an dem Christus festzuhalten, der ihnen zuerst verkündigt wurde.
+- Gewicht: wichtig
+
+### Teil 4, Was es für die ersten Leser bedeutete – Markus
+- Im Englischen steht: Jesus called himself the bridegroom.
+- Problem: Die Zuordnung ergibt sich aus dem Gleichnis, besonders aus der Wegnahme in Vers 20. Jesus formuliert hier keinen ausdrücklichen Titel. Zunächst erklärt er die Freude und das Fasten. Der Zusammenhang mit dem Herrn als Bräutigam ist eine gewichtige biblische Verbindung, aber eine bestimmte Reaktion der Zuhörer ist nicht berichtet.
+- Beleg: Markus 2,18–20, Johannes 3,28–30, Jesaja 62,5 und Hosea 2,19–20.
+- Vorschlag: EN Jesus compares his presence with his disciples to the joy of having the bridegroom at a wedding. Readers who know the prophets may recognise in this an echo of the Lord’s love for Israel. DE Jesus vergleicht die Freude seiner Jünger über seine Gegenwart mit der Freude der Hochzeitsgäste über den Bräutigam. Wer die Propheten kennt, kann darin die Liebe des Herrn zu Israel wiedererkennen.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Was das Bild über Christus sagt – Wasser und Wort
+- Im Englischen steht: Paul’s great passage on marriage turns out to be about something greater: “Husbands, love your wives, as Christ loved the church and gave himself up for her, that he might sanctify her, having cleansed her by the washing of water with the word, so that he might present the church to himself in splendor, without spot or wrinkle or any such thing” (Ephesians 5:25–27).
+- Problem: Die Waschung bleibt nach dem langen Zitat unerklärt. Wasser und Reinigung legen einen Bezug zur Taufe nahe. Auch das Bild des Brautbades liegt nahe. Was genau mit dem Wort gemeint ist, etwa die Evangeliumsbotschaft oder ein Wort bei der Taufe, ist umstritten. Das Wasser einfach mit dem Wort gleichzusetzen nimmt der Formulierung ihre Spannung. Christus ist der Handelnde. Der Absatz richtet sich zugleich an Ehemänner und zeigt, was ihre Liebe kosten darf.
+- Beleg: Epheser 5,25–30, Hesekiel 16,8–9, Titus 3,5, vgl. ‹Die Gemeinde›, Teil 4.
+- Vorschlag: EN Paul’s picture of washing probably recalls baptism. He joins the water to the word and directs our attention to Christ himself. The one who gave himself for his bride also cleanses her. This is the love husbands are called to imitate. DE Das Bild der Waschung erinnert wahrscheinlich an die Taufe. Paulus verbindet das Wasser mit dem Wort und lenkt unseren Blick auf Christus selbst. Wer sein Leben für die Braut gab, reinigt sie auch. So sollen Ehemänner ihre Frauen lieben.
+- Gewicht: wichtig
+
+### Teil 4, Was das Bild über Christus sagt – die Ehe von Anfang an
+- Im Englischen steht: Human marriage, Paul is saying, was designed from the beginning as a small copy of this great original.
+- Problem: Paulus bezieht 1. Mose 2,24 ausdrücklich auf Christus und die Gemeinde. Dass Gott die Ehe schon bei der Schöpfung als Vorausbild beabsichtigte, ist eine gut begründete theologische Folgerung. Vers 32 sagt nicht ausdrücklich, was Adam oder die ersten Leser schon erkannten. Die Ehe hat zudem ihren eigenen guten Schöpfungssinn.
+- Beleg: 1. Mose 2,18–24, Epheser 5,28–33, zum Geheimnis Epheser 3,4–6.
+- Vorschlag: EN Paul reads the union of husband and wife in Genesis in the light of Christ and the church. We believe God intended marriage from the beginning to point beyond itself to that greater union. DE Paulus liest das Wort vom Einswerden der Eheleute im Licht der Vereinigung Christi mit der Gemeinde. Wir sind überzeugt, dass Gott die Ehe von Anfang an als Hinweis auf diese grössere Wirklichkeit gedacht hat.
+- Gewicht: wichtig
+
+### Teil 4, Was es über uns sagt – Freude und Liebe
+- Im Englischen steht: The bride picture says something stronger: he delights in his people.
+- Problem: Jesaja spricht von Gottes Freude an Zion. Zephanja tut dies ebenfalls. Der Schritt zu Christus führt über das Bräutigambild und seine liebevolle Fürsorge in Epheser 5. Die Texte begründen die Freude am Volk als Ganzem. Für die persönliche Zuspitzung ist Galater 2,20 wichtig. Nicht jeder einzelne Christ ist für sich die Braut.
+- Beleg: Jesaja 62,4–5, Zephanja 3,14–17, Epheser 5,25.29, Galater 2,20.
+- Vorschlag: EN Isaiah pictures God rejoicing over Zion as a bridegroom rejoices over his bride. That promise helps us grasp how dearly Christ loves and cares for his church. DE Jesaja beschreibt, wie Gott sich an Zion freut wie ein Bräutigam an seiner Braut. Diese Verheissung lässt uns ahnen, wie lieb Christus seine Gemeinde hat und wie fürsorglich er mit ihr umgeht.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Was es über uns sagt – die Braut bereitet sich
+- Im Englischen steht: The wedding has not yet happened.
+- Problem: Der Klang vieler Wasser gehört zu Vers 6, die Freude zu Vers 7. Vers 8 verbindet Gottes Gabe mit den gerechten Taten der Heiligen. Damit wird klar, wie die Braut sich bereitet und doch alle Schönheit Christus verdankt. In Epheser 5 ist die eheliche Verbundenheit schon gegenwärtig, in Offenbarung 19 ihre Vollendung noch zukünftig.
+- Beleg: Offenbarung 19,6–9, Epheser 5,25–32.
+- Vorschlag: EN The bride makes herself ready, yet even her wedding garment is given to her. The fine linen stands for the righteous deeds of the saints (Revelation 19:7–8). DE Die Braut macht sich bereit, und doch wird ihr sogar das Hochzeitsgewand geschenkt. Das feine Leinen steht für die gerechten Taten der Heiligen (Offenbarung 19,7–8).
+- Gewicht: wichtig
+
+### Teil 4, Ein Wort an Verletzte und Ledige
+- Im Englischen steht: The bride picture is not a cruel reminder.
+- Problem: Das Bild kann schmerzliche Erinnerungen wecken. Der folgende Satz über jede menschliche Sehnsucht sagt mehr, als der Text verheisst. Ledige Menschen wünschen sich nicht alle eine Ehe. Betrogene und Verwitwete brauchen Raum zur Trauer. Der stärkste Trost steht schon in der Vorlage. Ihre Zugehörigkeit ist heute vollständig. Die Hochzeit ist keine Zusage einer späteren menschlichen Ehe.
+- Beleg: Offenbarung 19,7–9 und 21,2–4, 1. Korinther 7,7–8.32–35.
+- Vorschlag: EN This picture may hurt if you have been betrayed, lost your spouse or longed to marry. You do not have to hide that grief. Married or single, you already belong fully to the people Christ loves. His wedding joy will be yours too. DE Vielleicht tut dir dieses Bild weh, weil du betrogen wurdest, deinen Ehepartner verloren hast oder dich nach einer Ehe sehnst. Du musst deine Trauer nicht verbergen. Ob verheiratet oder ledig, du gehörst schon heute ganz zu dem Volk, das Christus liebt. Seine Hochzeitsfreude wird auch deine sein.
+- Gewicht: wichtig
