@@ -53,3 +53,43 @@
 - Vorschlag EN: Origen distinguished bodily, moral and spiritual readings of Scripture, and some of his spiritual readings went beyond what the text warrants. Later Christians developed the fourfold method. The Reformers opposed arbitrary allegorising and insisted on the unity of Scripture's true sense, while recognising that this sense can be figurative and can reach fulfilment in Christ.
 - Vorschlag DE: Origenes unterschied einen leiblichen, moralischen und geistlichen Sinn der Schrift. Manche seiner geistlichen Auslegungen gingen über das hinaus, was der Text begründet. Später entwickelte sich die vierfache Auslegungsmethode. Die Reformatoren widersprachen willkürlichen Allegorien und betonten die Einheit des wahren Schriftsinns. Dabei erkannten sie an, dass dieser bildhaft sein und seine Erfüllung in Christus finden kann.
 - Gewicht: wichtig
+
+### Teil 2, Einleitung
+- Im Englischen steht: The Ten Commandments get one chapter of Exodus. The tabernacle gets thirteen, told twice, first as instructions and then as the record of the building.
+- Problem: Dreizehn Kapitel erhält man mit 2. Mose 25–31 und 35–40. Darin stehen aber auch die Priesterweihe, Sabbat und weitere Anweisungen. Der Dekalog ist nur ein Teil von Kapitel 20; Titel und Zuschnitt wurden später eingeführt.
+- Beleg: 2. Mose 20; 25–31; 35–40.
+- Vorschlag EN: The Ten Commandments are recorded in one chapter of Exodus, while thirteen chapters are largely devoted to the tabernacle and its service, first as instructions and then as the record of its construction.
+- Vorschlag DE: Die Zehn Gebote stehen in einem Kapitel des 2. Buches Mose. Dreizehn Kapitel handeln überwiegend von der Stiftshütte und ihrem Dienst: zuerst von den Anweisungen, dann vom Bau.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Von Osten her eintreten
+- Im Englischen steht: The twelve tribes are camped in a great square, three on each side, all facing inwards (Numbers 2:2).
+- Problem: Der Text gibt vier Himmelsrichtungen mit je drei Stämmen an, aber keine exakte Geometrie oder Ausrichtung jedes Zeltes. Die Masse des Vorhofs (bei einer Elle von ca. 46 cm) stimmen. Der Würfel des Allerheiligsten ist eine plausible Rekonstruktion aus 2. Mose 26, nicht ausdrücklich vermessen; «probably» ist richtig.
+- Beleg: 4. Mose 2,2–34; 3,21–38; 2. Mose 26,15–33; 27,18.
+- Vorschlag EN: The tribes camp around the tent, three on each of the four sides.
+- Vorschlag DE: Die Stämme lagern rings um das Zelt, je drei auf jeder der vier Seiten.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Anklänge an Eden
+- Im Englischen steht: The way to God was still guarded, but now there was a way, through sacrifice. […] The tabernacle is a small, portable Eden on the way.
+- Problem: Die Verbindung von östlichem Eingang, Cherubim, Leuchter als Baum und Eden ist kumulativ stark und als Stufe 2 richtig eingestuft. Der Gegensatz «but now» darf aber nicht nahelegen, vor der Stiftshütte hätten keine Opfer Zugang zu Gott ermöglicht (Abel, Noah, Abraham). Genesis 3,24 nennt ausdrücklich den Weg zum Baum des Lebens.
+- Beleg: 1. Mose 3,24; 4,4; 8,20–21; 22; 2. Mose 26; Offenbarung 22,1–2.
+- Vorschlag EN: The guarded entrance recalls Eden. In the tabernacle God gave Israel an appointed way to approach him through sacrifice.
+- Vorschlag DE: Der bewachte Eingang erinnert an Eden. In der Stiftshütte gab Gott Israel einen geordneten Weg, sich ihm durch Opfer zu nahen.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Nach Gottes Muster gebaut / Beispiel am Schluss
+- Im Englischen steht: Bezalel is the first person in Scripture said to be filled with the Spirit of God, and the filling was for craftsmanship.
+- Problem: Die präzise Formulierung «filled with» ist richtig (2. Mose 31,3), aber schon bei Joseph ist vom Geist Gottes in einem Menschen die Rede. Der Pharao sagt dies, nicht der Erzähler direkt. Die sieben Wiederholungen in 2. Mose 40,19.21.23.25.27.29.32 stimmen; 40,16 ist die vorausgehende Gesamtformel.
+- Beleg: 1. Mose 41,38; 2. Mose 31,3; 40,16–32.
+- Vorschlag EN: Bezalel is the first person explicitly described as being filled with God's Spirit, though the Spirit of God was already associated with Joseph. Here the filling was for craftsmanship. (At the end: He had never noticed that Bezalel was explicitly filled with God's Spirit for craftsmanship.)
+- Vorschlag DE: Bezaleel ist der erste, von dem ausdrücklich gesagt wird, dass er mit Gottes Geist erfüllt wurde, obwohl schon bei Joseph vom Geist Gottes die Rede ist. Hier diente die Erfüllung einer handwerklichen Aufgabe. (Am Schluss: Ihm war noch nie aufgefallen, dass Bezaleel ausdrücklich für eine handwerkliche Aufgabe mit Gottes Geist erfüllt wurde.)
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Das Wort schlug sein Zelt auf
+- Im Englischen steht: Here is level one. […] The God who lived in a tent of goat hair and linen came to live in a tent of human flesh, and the glory that once filled the tabernacle was seen in a man.
+- Problem: Das Motiv des Wohnens ist in Johannes 1,14 und Offenbarung 21,3 ausdrücklich bezeugt; der Rückbezug auf die Stiftshütte ist gut begründet, aber nicht eigens ausgesprochen. Wichtiger: Das Bild des Fleisches als Zelt kann wie ein Leib verstanden werden, in dem Gott lediglich wohnt. Johannes sagt, dass das Wort Fleisch wurde, nicht dass es einen menschlichen Körper als Wohnung benutzte. Christus nahm eine vollständige menschliche Natur an, ohne aufzuhören, Gott zu sein.
+- Beleg: Johannes 1,1–18; Hebräer 2,14–17; 1689, 8.2.
+- Vorschlag EN: Here the New Testament explicitly tells us that God came to dwell among us; the link to the tabernacle is a strong biblical inference. The eternal Word truly became man, without ceasing to be God. The glory once manifested at the tabernacle was now revealed in the incarnate Son.
+- Vorschlag DE: Hier sagt das Neue Testament ausdrücklich, dass Gott kam, um bei uns zu wohnen. Die Verbindung zur Stiftshütte ist biblisch gut begründet. Das ewige Wort wurde wirklich Mensch, ohne aufzuhören, Gott zu sein. Die Herrlichkeit, die einst an der Stiftshütte sichtbar geworden war, offenbarte sich nun im menschgewordenen Sohn.
+- Gewicht: wichtig
