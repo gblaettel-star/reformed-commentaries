@@ -470,3 +470,67 @@
 **EN** In Jerusalem the complaint came from people whose widows had been overlooked. Ask who would find it hard to explain a need in the language your church uses. Who could listen to them in a language they know well?
 
 **DE** In Jerusalem meldeten sich die Menschen zu Wort, deren Witwen übergangen worden waren. Wem fällt es schwer, eine Not in der Sprache eurer Gemeinde zu erklären? Wer könnte diesen Menschen in einer Sprache zuhören, die ihnen vertraut ist?
+
+## Teil 7 – Wie die Gemeinde ihre Seelsorge organisiert
+
+### Teil 7, Die Verantwortung der Ältesten
+- Im Englischen steht: Assign every member to an elder, so each knows the people he is responsible for and checks on them at least a few times a year (1 Peter 5:2).
+- Problem: Petrus spricht die Ältesten gemeinsam an. Die Herde gehört Gott. Der Akzent liegt auf der Art der Leitung, freiwillig, bereitwillig und durch das eigene Vorbild. Zuständigkeiten und Häufigkeit sind hilfreiche örtliche Entscheidungen. Ein Gemeindeglied muss sich auch einem anderen Ältesten anvertrauen dürfen, besonders wenn der zugeteilte Leiter selbst Anlass zur Sorge gibt.
+- Beleg: 1. Petrus 5,1–4, Apostelgeschichte 20,28.
+- Vorschlag: EN The elders share responsibility for God’s flock. One practical way to remember everyone is to agree who will keep in touch with whom. Make it clear that anyone may approach another elder they trust. DE Die Ältesten tragen gemeinsam Verantwortung für Gottes Herde. Damit niemand vergessen geht, können sie absprechen, wer mit wem in Verbindung bleibt. Sagt ausdrücklich, dass sich jeder auch an einen anderen Ältesten seines Vertrauens wenden darf.
+- Gewicht: wichtig
+
+### Teil 7, Gebetslisten und Kalender
+- Im Englischen steht: A prayer list of the sick, bereaved and housebound, updated weekly and shared appropriately, with permission.
+- Problem: With permission ist gut, aber der Empfängerkreis muss vorab klar sein. Gesundheitsangaben und religiöse Zugehörigkeit sind besonders sensibel. Eine interne Liste, eine Nachricht an die ganze Gemeinde und eine Veröffentlichung im Internet sind verschiedene Verwendungen. Für die Schweiz sind Rechtsform und anwendbares Datenschutzrecht, für Deutschland und Österreich auch mögliche kirchliche Datenschutzregeln zu beachten. Einverständnis ist hier eine praktische Schutzregel, keine Behauptung über die einzig denkbare Rechtsgrundlage. Auch Jahrestage gehören nicht ungefragt in den öffentlichen Kalender.
+- Beleg: [EDÖB, Datenschutz in Vereinen](https://www.edoeb.admin.ch/de/datenschutz-in-vereinen), [DSGVO, Art. 5, 9 und 91](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679).
+- Vorschlag: EN Agree on the exact wording of a prayer request, who may see it and when to remove it. Often a first name and a brief request are enough. Keep sensitive dates in a private reminder rather than a public calendar. DE Vereinbart, wie die Gebetsbitte lauten soll, wer sie sehen darf und wann sie wieder gelöscht wird. Oft genügen der Vorname und eine kurze Bitte. Tragt persönliche Gedenktage nur als private Erinnerung ein.
+- Gewicht: wichtig
+
+### Teil 7, Vertraulichkeit und Schutz
+- Im Englischen steht: Share pastoral information only on a need-to-know basis, and with permission where possible.
+- Problem: Die Ausnahme muss hier stehen. Diese praktische Hilfe wird auch abschnittweise gelesen. Where possible ist für gewöhnliche Gespräche zu unbestimmt und für Gefahrensituationen zu schwach. Die vorgeschlagene Reihenfolge entspricht der Schutzregel der Bibelgruppenstudie. Es handelt sich um eine Empfehlung für die Gemeinde, nicht um die Behauptung einer in allen Ländern und für alle Berufsgruppen identischen gesetzlichen Anzeigepflicht. Örtliche Meldepflichten und besondere Schweigepflichten gehören zusätzlich in die Schulung. Beschuldigte dürfen nicht über interne Wege vorgewarnt werden.
+- Beleg: [Opferhilfe Schweiz, Schutz](https://www.opferhilfe-schweiz.ch/de/was-ist-opferhilfe/schutz/), [Kinderschutz Schweiz, Vorgehen bei vermuteter Misshandlung](https://www.kinderschutz.ch/themen/kindswohlgefaehrdung/melderechte-meldepflichten/vorgehen-bei-vermutung-kindesmisshandlung), Eine Bibelgruppe leiten, Teil 5.
+- Vorschlag: EN Keep confidences, but never promise absolute secrecy. If someone is being harmed or is at risk, or a crime may be involved, contact the police that same day, especially where a child is concerned. In immediate danger call at once. Then inform elders who are not implicated, sharing only what is needed for protection. DE Behandle Anvertrautes vertraulich, aber versprich nie unbedingte Verschwiegenheit. Wird jemandem Leid zugefügt, ist jemand in Gefahr oder könnte eine Straftat vorliegen, informiere noch am selben Tag die Polizei, besonders wenn es um ein Kind geht. Bei akuter Gefahr ruf sofort an. Informiere danach unbeteiligte Älteste und gib nur weiter, was zum Schutz nötig ist.
+- Gewicht: wichtig
+
+### Teil 7, Pflegende Angehörige
+- Im Englischen steht: Those caring for a sick spouse or parent burn out quietly.
+- Problem: Erschöpfung bleibt oft verborgen, ist aber keine zwangsläufige Folge der Pflege. Ein freier Nachmittag hilft nur, wenn der pflegebedürftige Mensch mit der Vertretung einverstanden ist und sie seinen Bedürfnissen gewachsen ist. Es kann leichter sein, eine Besorgung oder Mahlzeit zu übernehmen. Auch Freunde, Geschwister und erwachsene Kinder, die aus der Ferne vieles organisieren, brauchen Aufmerksamkeit.
+- Beleg: Galater 6,2, Römer 12,13, vgl. 1. Timotheus 5,4.16.
+- Vorschlag: EN Carers can grow exhausted without anyone noticing. Ask what they could hand over this week. If they would like time away, agree with both people who can provide the care that is needed. DE Pflegende können erschöpft sein, ohne dass es jemand merkt. Frag, was du ihnen diese Woche abnehmen könntest. Wünschen sie sich eine Pause, klärt mit beiden, wer in dieser Zeit die nötige Pflege übernehmen kann.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Fragen zum Gespräch
+- Im Englischen steht: Why does Jesus treat care for the sick and needy as care for himself?
+- Problem: Wie in der Einleitung sollte die Frage zunächst die Bezeichnung der Brüder Jesu in V. 40 beachten. Auch die Reihenfolge ist wichtig. Der König lädt die Gesegneten ein, ein vorbereitetes Reich zu erben. Die Menschen, die ihm erstaunt antworten, haben ihre Besuche nicht als Eintrittspreis verstanden. Die Anwendung auf alle Notleidenden lässt sich anschliessend mit Lukas 10 und Galater 6 begründen.
+- Beleg: Matthäus 25,34–40, 10,40–42 und 12,48–50, Lukas 10,36–37, Galater 6,10.
+- Vorschlag: EN Whom does the King call his brothers and sisters? What surprises those who helped them? How might this change the way we see an ordinary visit? DE Wen bezeichnet der König als seine Geschwister? Was überrascht die Menschen, die ihnen geholfen haben? Wie könnte das unseren Blick auf einen ganz gewöhnlichen Besuch verändern?
+- Gewicht: wichtig
+
+### Teil 7, Fragen zum Gespräch
+- Im Englischen steht: Who in our church might be lonely or forgotten right now?
+- Problem: Die Frage kann unmittelbar nach dem Hinweis zur Vertraulichkeit eine öffentliche Diskussion über abwesende Personen auslösen. Eine stille Frage und eine konkrete Verabredung erreichen das Ziel besser. Auch bei der zweiten Frage sollte niemand verpflichtet sein, eine eigene Leidensgeschichte offenzulegen.
+- Beleg: Sprüche 11,13, Römer 12,10 und der Abschnitt zur Vertraulichkeit in diesem Teil.
+- Vorschlag: EN Think quietly of someone you have missed lately. Without discussing their circumstances here, what could you do this week to let them know you remember them? DE Denk einen Moment still an jemanden, den du in letzter Zeit vermisst hast. Wie könntest du ihm diese Woche zeigen, dass du an ihn denkst, ohne hier seine persönliche Situation zu besprechen?
+- Gewicht: kleiner Hinweis
+
+### Was hier fehlt
+
+#### Wer fragt die Seelsorger, wie es ihnen geht?
+
+**EN** After a hard visit, an elder or visitor may go home carrying more than anyone realises. Ask, ‘How are you after yesterday? Would it help if I took your next visit?’ You can pray together without repeating what was told in confidence.
+
+**DE** Nach einem schweren Besuch nimmt ein Ältester oder jemand aus dem Besuchsdienst manchmal mehr mit nach Hause, als andere ahnen. Frag: ‹Wie geht es dir nach dem gestrigen Tag? Soll ich dir den nächsten Besuch abnehmen?› Ihr könnt miteinander beten, ohne weiterzuerzählen, was euch anvertraut wurde.
+
+#### Eine konkrete Entlastung
+
+**EN** ‘I’m going shopping on Wednesday. Could I take your list along and bring everything to your door?’ If that helps, ask whether doing it every Wednesday for the next month would make life a little easier.
+
+**DE** ‹Ich gehe am Mittwoch einkaufen. Soll ich deine Liste mitnehmen und dir alles vorbeibringen?› Wenn das hilft, frag nach: ‹Würde es dir den Alltag erleichtern, wenn ich das im nächsten Monat jeden Mittwoch übernehme?›
+
+#### Das letzte Wort für müde Helfer
+
+**EN** Peter calls Christ the chief Shepherd (1 Peter 5:4). The people you care for belong to him, and so do you. When you have done what you can today, you may entrust them to him and rest.
+
+**DE** Petrus erinnert die Ältesten daran, dass Christus ihr oberster Hirte ist (1. Petrus 5,4). Die Menschen, um die du dich kümmerst, gehören ihm. Auch du gehörst ihm. Wenn du heute getan hast, was du konntest, darfst du sie ihm anvertrauen und ausruhen.
