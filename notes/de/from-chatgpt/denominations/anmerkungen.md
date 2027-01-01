@@ -304,3 +304,91 @@ Die dreizehn Gruppen entsprechen den dreizehn Kapiteln der Vorlage. Die Zahl bes
 **EN** Jesus prays for people who will believe through the apostles’ message (John 17:20–21). Think of a Christian in another church with whom you disagree. What could your neighbours see you doing together that would help them understand who sent Jesus?
 
 **DE** Jesus betet für Menschen, die durch die Botschaft der Apostel zum Glauben kommen werden (Johannes 17,20–21). Denk an einen Christen in einer anderen Gemeinde, mit dem du nicht in allem einig bist. Was könnten eure Nachbarn euch gemeinsam tun sehen, das ihnen hilft zu verstehen, wer Jesus gesandt hat?
+
+## Teil 4 – Baptisten
+
+### Teil 4, Warum 1677 und 1689?
+- Im Englischen steht: The key confessions are the First London Confession (1644), the Second London Confession (1689), which closely follows Westminster, and the New Hampshire Confession (1833).
+- Problem: Die drei gebräuchlichen Datierungen stimmen. Die erste anonyme Veröffentlichung des Zweiten Londoner Bekenntnisses fällt aber bereits ins Jahr 1677. Neben Westminster ist die kongregationalistische Savoy-Erklärung für die Textgeschichte wesentlich. Die Auswahl gilt vor allem dem englischen und nordamerikanischen Baptismus.
+- Beleg: [Transkription nach dem Druck von 1677](https://www.ccel.org/ccel/a/anonymous/bcf/cache/bcf.pdf#page=195); [Textgeschichte beider Londoner Bekenntnisse](https://research.vu.nl/ws/portalfiles/portal/120529322/406570.pdf#page=100); [Vergleich mit Savoy und Westminster](https://founders.org/articles/of-gods-covenant/); [New Hampshire 1833](https://www.baptiststudiesonline.com/wp-content/uploads/2007/02/the-new-hampshire-confession-of-faith.pdf#page=1).
+- Vorschlag: EN The Second London Confession drew on Westminster and the Savoy Declaration. First published anonymously in 1677, it became widely known by the year of its public endorsement, 1689. DE Das Zweite Londoner Bekenntnis knüpft an das Westminster-Bekenntnis und die Savoy-Erklärung an. Es erschien 1677 anonym und ist heute vor allem nach dem Jahr seiner öffentlichen Bestätigung als Bekenntnis von 1689 bekannt.
+- Gewicht: wichtig
+
+### Teil 4, Wer gehört sichtbar zur Gemeinde?
+- Im Englischen steht: The 1689 Confession shows how thoroughly Reformed the Particular (Calvinistic) Baptists were: the doctrines of grace, covenant theology (with the crucial difference that the new covenant community is made up of believers only) and a high view of Scripture.
+- Problem: Die Formulierung wechselt unmerklich von der Zugehörigkeit zum neuen Bund zur erkennbaren Mitgliedschaft. Baptisten behaupten nicht, ausschliesslich Wiedergeborene als solche identifizieren zu können. Auch Presbyterianer unterscheiden die sichtbare Gemeinschaft vom Empfang des Heils. Der praktische Streit betrifft die Kinder gläubiger Eltern und den Empfang des Bundeszeichens. Kapitel 7 allein entscheidet ihn nicht.
+- Beleg: [1689, Kap. 7](https://www.the1689confession.com/1689/chapter-7), [26.2–3.6](https://www.the1689confession.com/chapter-26), [29.2](https://www.the1689confession.com/chapter-29); [Westminster 25.2 und 28.4](https://www.opc.org/documents/2025_Modern_English_Study_Version_of_The_Confession_of_Faith.pdf#page=1).
+- Vorschlag: EN Baptists understand the new covenant to embrace those who know the Lord. A local church can judge only a credible profession of faith. Presbyterians include believers’ children in the visible church without assuming that every baptised child is regenerate. DE Baptisten verstehen den neuen Bund als Gemeinschaft derer, die den Herrn kennen. Die Gemeinde am Ort kann nur prüfen, ob jemand seinen Glauben glaubwürdig bekennt. Presbyterianer zählen auch die Kinder von Gläubigen zur sichtbaren Kirche, ohne damit jedes getaufte Kind für wiedergeboren zu halten.
+- Gewicht: wichtig
+
+### Teil 4, Der Missionsauftrag
+- Im Englischen steht: In the Great Commission, “make disciples” is the main verb; baptising and teaching describe how disciples are made (Matthew 28:19).
+- Problem: Das Hauptverb ist ein Imperativ. ‹Lehren› steht erst in Vers 20. Die zugeordneten Partizipien bezeichnen die Ausführung des Auftrags. Ihre Form beweist keine zeitliche Reihenfolge zwischen Jüngerschaft und Taufe. Wer die Taufe als Aufnahme in die lernende Gemeinschaft versteht, kann die Syntax ebenso bejahen. Die Beispiele der Apostelgeschichte tragen die baptistische Folgerung besser. Römer 6,4 beschreibt den Zusammenhang mit Christus und dem neuen Leben, keine Taufanleitung.
+- Beleg: [Grammatische Anmerkung zum Hauptverb](https://classic.net.bible.org/passage.php/passage.php?mode=print&passage=Mat+28%3A18%2C19); Matthäus 28,19–20; Apostelgeschichte 2,41; 8,12; 18,8; Römer 6,3–5.
+- Vorschlag: EN Jesus commands us to make disciples by baptising and teaching (Matthew 28:19–20). Baptists read this alongside accounts in Acts where people receive the message and are baptised (Acts 2:41; 8:12). That is why we look for a profession of faith before baptism. DE Jesus trägt uns auf, Menschen zu Jüngern zu machen, indem wir sie taufen und lehren (Matthäus 28,19–20). Baptisten lesen dazu die Berichte von Menschen, die das Wort annahmen und sich taufen liessen (Apostelgeschichte 2,41; 8,12). Darum fragen wir vor der Taufe nach dem persönlichen Glauben.
+- Gewicht: wichtig
+
+### Teil 4, Zeichen und Siegel
+- Im Englischen steht: Baptism is more than a personal testimony: it is a sign and seal of union with Christ, and the believer’s first public act of obedience.
+- Problem: 1689, 29.1 nennt die Taufe ein Zeichen. Die Westminster-Formel ‹Zeichen und Siegel› wurde hier nicht übernommen. Der Unterschied verbietet keinem Baptisten jedes Reden vom Siegel, verlangt aber eine eigene Begründung. Römer 4,11 nennt Abrahams Beschneidung ein Siegel. Ein ausschliesslich baptistischer Konsens ergibt sich daraus nicht. Auch ‹erste› ist zu absolut. Jemand kann seinen Glauben vor der Taufe öffentlich bekennen. Untertauchen als ordnungsgemässe Taufweise und eine Bedingung des Heils sind verschiedene Aussagen.
+- Beleg: [Bekenntnis von 1689, 29.1–4](https://www.the1689confession.com/chapter-29); [Grosser Westminster-Katechismus 176–177](https://opc.org/documents/LC_handouts/larger_cat_Q176-177.pdf#page=1); Römer 4,11; 6,3–4.
+- Vorschlag: EN Baptism is more than my testimony. It is a sign of my union with Christ in his death and resurrection. In baptism I publicly obey the Lord in whom I have placed my trust. DE Die Taufe ist mehr als mein persönliches Zeugnis. Sie ist ein Zeichen meiner Vereinigung mit Christus in seinem Tod und seiner Auferstehung. In der Taufe gehorche ich öffentlich dem Herrn, dem ich mein Vertrauen geschenkt habe.
+- Gewicht: wichtig
+
+### Teil 4, Wo zwei oder drei versammelt sind
+- Im Englischen steht: Christ’s presence is not mediated through a line of bishops; it is given wherever his people gather in his name.
+- Problem: Das ‹Denn› in Vers 20 verbindet die Zusage mit dem gemeinsamen Bitten und dem vorangehenden Ringen um den Bruder. Jesus tröstet die kleine Schar unter Verantwortung. Er definiert hier weder die Mindestgrösse einer Gemeinde noch widerlegt er die apostolische Sukzession. Auch Christen mit Bischöfen erwarten Christus beim Gebet in kleinen Gruppen. Eine sachgerechte Kritik muss ihren Anspruch auf Kontinuität des Amtes treffen. Diese Einschränkung ist auch für Teile 6 und 11 wichtig.
+- Beleg: Matthäus 18,12–20; 28,20; [1689, 26.5–9](https://www.the1689confession.com/chapter-26); zum Gegenüber [Chicago-Lambeth Quadrilateral, Punkt 4](https://www.anglicancommunion.org/the-chicago-lambeth-quadrilateral).
+- Vorschlag: EN When a church seeks to win back a brother and prays together, Christ assures even two or three of his presence (Matthew 18:15–20). Small congregations can take courage from this promise. The question of how a church is governed needs further biblical argument. DE Wenn eine Gemeinde um einen Bruder ringt und gemeinsam betet, sagt Christus selbst zweien oder dreien seine Gegenwart zu (Matthäus 18,15–20). Das kann kleinen Gemeinden Mut machen. Wie eine Gemeinde geleitet werden soll, müssen wir anhand weiterer Bibelstellen prüfen.
+- Gewicht: wichtig
+
+### Teil 4, Roger Williams und Rhode Island
+- Im Englischen steht: Roger Williams founded Rhode Island on that principle, and Baptists became natural advocates of the separation of church and state at the American founding.
+- Problem: Williams gründete Providence. An der Entstehung der Kolonie waren mehrere Siedlungen und Personen beteiligt. Seine Verbindung zur Baptistengemeinde war kurz. Sein Einsatz für Gewissensfreiheit lässt sich nicht auf ein dauerhaftes baptistisches Amt reduzieren. Für die Gründungszeit der USA sind konkrete Petitionen stärker als die pauschale Rede von einer natürlichen Haltung.
+- Beleg: [National Park Service, Roger Williams](https://www.nps.gov/people/roger-williams.htm); [Rhode Island, Geschichte der Charter](https://www.sos.ri.gov/divisions/civics-and-education/for-educators/themed-collections/rhode-island-charter); [Library of Congress, Religion and the State Governments](https://loc.gov/exhibits/religion/rel05.html).
+- Vorschlag: EN Roger Williams founded Providence as a refuge for people persecuted for conscience’s sake and helped secure religious liberty in the colony that became Rhode Island. Later, Baptists in Virginia pressed for religious freedom during the founding era. DE Roger Williams gründete Providence als Zuflucht für Menschen, die um ihres Gewissens willen verfolgt wurden. Er trug dazu bei, die Religionsfreiheit in der späteren Kolonie Rhode Island zu sichern. Zur Gründungszeit der USA setzten sich Baptisten in Virginia für Religionsfreiheit ein.
+- Gewicht: wichtig
+
+### Teil 4, Spurgeons Hörer und die Superlative
+- Im Englischen steht: Charles Haddon Spurgeon, “the Prince of Preachers”, preached to some five or six thousand people every Sunday at the Metropolitan Tabernacle in London.
+- Problem: Die Grössenordnung ist plausibel. Eine Angabe zu einem wöchentlichen Besuch von 6000 Personen belegt weder jeden Sonntag noch die Zahl einer einzelnen Predigt. Die doppelte Rangfolge als entschiedenster Calvinist und eifrigster Evangelist seiner Zeit kann ich nicht belegen. Der eigentliche Gedanke gewinnt ohne Superlative.
+- Beleg: [Spurgeon Library, Besucherzahl](https://www.spurgeon.org/blog/three-lessons-from-spurgeon-on-the-christian-life); [Biografie und Beiname](https://www.spurgeon.org/blog/who-is-charles-haddon-spurgeon).
+- Vorschlag: EN Thousands regularly heard Charles Haddon Spurgeon at London’s Metropolitan Tabernacle. His confidence that the Spirit makes the word effective gave him courage to call his hearers urgently to Christ. DE Regelmässig hörten Tausende Charles Haddon Spurgeon im Metropolitan Tabernacle in London. Weil er darauf vertraute, dass der Geist das Wort wirksam macht, rief er seine Hörer mit grossem Freimut zu Christus.
+- Gewicht: wichtig
+
+### Teil 4, Bunyans Platz in der Familie
+- Im Englischen steht: Charles Spurgeon, John Bunyan, John Piper, Al Mohler and Mark Dever show the range of the tradition within a shared commitment to believer’s baptism and congregational government.
+- Problem: Die Liste zeigt vor allem den calvinistisch geprägten Flügel. Für Bunyan war die eigene Überzeugung von der Gläubigentaufe kein Grund, einem anders getauften Christen die Gemeinschaft zu verweigern. Gerade das macht ihn für diese Studie wertvoll. Der Leser sollte die Frage der Taufe und die Zulassung zum Abendmahl unterscheiden.
+- Beleg: Bunyan, Differences in Judgement about Water-Baptism, No Bar to Communion (1673); [historische Einordnung](https://christianhistoryinstitute.org/uploaded/50b780bfc3b468.16621217.pdf#page=23).
+- Vorschlag: EN Bunyan held to believer’s baptism but welcomed at the Lord’s Table Christians who disagreed with him about baptism. Other Baptists challenged him on that very point. DE Bunyan hielt an der Gläubigentaufe fest und liess zugleich Christen zum Abendmahl zu, die seine Taufüberzeugung nicht teilten. Gerade darin widersprachen ihm andere Baptisten.
+- Gewicht: wichtig
+
+### Quellenprüfung
+
+- Der englische Separatismus des frühen 17. Jahrhunderts ist als Herkunft wichtiger baptistischer Gemeinden belegt. Die niederländischen Kontakte und die unterschiedlichen Anfänge von General und Particular Baptists sollten nicht in einer einzigen Gründungsgeschichte aufgehen. [Thomas Helwys, Rückkehr nach England und Haft](https://christianhistoryinstitute.org/magazine/article/from-outlaws-to-patriots); [Baptistischer Weltbund zur Gewissensfreiheit](https://baptistworld.org/de/bwa-resolutions/religious-liberty-2012/).
+- [General Baptists, eigene Darstellung](https://www.generalbaptist.com/aboutus) bestätigt das für alle bestimmte Sühnopfer. ‹Arminianisch› ist eine theologische Einordnung, keine vollständige Beschreibung jeder Gemeinde. [Pew Research Center, Religious Landscape Study 2023–24, Bericht 2025, S. 28](https://www.pewresearch.org/wp-content/uploads/sites/20/2025/02/PR_2025.02.26_religious-landscape-study_report.pdf#page=29) bestätigt die Southern Baptist Convention als grösste einzelne protestantische Denomination in den USA nach Selbstzuordnung. Dies ist weder eine Zählung sämtlicher Gottesdienstbesucher noch der Vergleich mit allen konfessionslosen Protestanten zusammen. [Pew, Aufschlüsselung der baptistischen Gruppen](https://www.pewresearch.org/religion/wp-content/uploads/sites/7/2015/05/RLS-08-26-full-report.pdf#page=104). Eine einheitliche Organisation aller unabhängigen fundamentalistischen Baptisten ist damit nicht gemeint.
+- Zur Selbständigkeit und Taufe siehe [Baptist Faith and Message, VI–VII](https://bfm.sbc.net/bfm2000/) und [1689, Kap. 26](https://www.the1689confession.com/chapter-26). Die vier Merkmale sind die Auswahl des Autors. Nicht alle Gemeinden kennen mehrere Älteste. Für die Behauptung besonders leichter Gemeindegründungen, den Vorrang bei Hausbibelkreisen und die ursächliche Verbindung zwischen Tauflehre und Missionswachstum fand ich keinen vergleichenden Nachweis. ‹Tausend› ist ein rhetorisches Beispiel, keine Statistik.
+- Die Einordnung der weiteren Lehrer stützen die Profile von [John Piper](https://www.desiringgod.org/about/teachers/john-piper), [R. Albert Mohler Jr.](https://www.sbts.edu/faculty/r-albert-mohler-jr/) und [Mark Dever](https://de.9marks.org/by-author/mark-dever/). Die Profile belegen keine vollständige Übereinstimmung ihrer Gemeindeverfassungen.
+- [William Carey](https://www.imb.org/2018/07/31/missionaries-you-should-know-william-carey/), [Adoniram Judson](https://www.imb.org/2018/03/27/missionaries-you-should-know-adoniram-judson/) und [Lottie Moon](https://www.imb.org/about/lottie-moon/) sind belegt. Careys Ehrenname bezieht sich in der Quelle enger auf die neuere englischsprachige Missionsbewegung. Vorschlag EN William Carey, often called the father of the modern English-speaking missionary movement. DE William Carey, den viele als Vater der neueren Missionsbewegung im englischen Sprachraum bezeichnen.
+- [Bunyan Meeting](https://www.bunyanmeeting.co.uk/bunyan-400) und [Bedfordshire Archives](https://bedsarchives2.bedford.gov.uk/CommunityHistories/Elstow/JohnBunyan.aspx) stützen die Gefängnistradition. Welcher Haftzeit die ersten Zeilen zuzuordnen sind, konnte ich nicht sicher bestimmen. Die Bilder von Sumpf, Last, Kreuz und himmlischer Stadt sind in [The Pilgrim’s Progress, Teil I](https://www.gutenberg.org/files/131/old/131-h/131-h.htm) belegt. Deutscher Titel [Die Pilgerreise](https://www.ihremedien.de/Die-Pilgerreise). Die Bezeichnungen für den Sumpf wechseln je nach Übersetzung. Die Gleichsetzung mit Bunyans eigener Lebensgeschichte ist eine literarische Deutung.
+- Regionaler Bezug und Jahreszahl 1847 nach dem [Bund Schweizer Baptistengemeinden](https://baptisten.ch/ueber-uns/). Zur Vielfalt in Wien siehe [Bund der Baptistengemeinden in Österreich](https://baptisten.at/gemeinden-in-wien/).
+
+### Was hier fehlt
+
+#### Drei Orte im deutschen Sprachraum
+
+**EN** German-speaking Baptists have a story of their own. Johann Gerhard Oncken helped Baptist congregations take root in Germany and Switzerland, including one in Ebnat-Kappel in the Toggenburg in 1847. In Vienna today you can meet Baptist congregations worshipping in several languages.
+
+**DE** Auch die Baptisten im deutschen Sprachraum haben eine eigene Geschichte. Johann Gerhard Oncken trug dazu bei, dass in Deutschland und in der Schweiz Baptistengemeinden entstanden, so 1847 in Ebnat-Kappel im Toggenburg. In Wien kannst du heute Baptistengemeinden kennenlernen, die in verschiedenen Sprachen Gottesdienst feiern.
+
+#### Ein Gespräch über die eigene Taufe
+
+**EN** Perhaps your parents brought you for baptism as a baby because they trusted God’s promise. If you have come to believe you should be baptised upon profession of faith, tell them what you are grateful for before explaining what has changed. You can honour the people who taught you to trust Christ while differing about baptism.
+
+**DE** Vielleicht haben deine Eltern dich als Säugling zur Taufe gebracht, weil sie Gottes Verheissung vertrauten. Heute bist du überzeugt, dass du dich auf das Bekenntnis deines Glaubens hin taufen lassen solltest. Sag ihnen zuerst, wofür du ihnen dankbar bist. Du kannst die Menschen ehren, die dich gelehrt haben, Christus zu vertrauen, auch wenn du die Taufe heute anders verstehst.
+
+#### Ein Priestertum im Plural
+
+**EN** In 1 Peter 2:9 Peter speaks to the whole congregation. Who in your church has helped you tell someone what Christ has done for you? Whom could you help in the same way?
+
+**DE** In 1. Petrus 2,9 spricht Petrus die ganze Gemeinde an. Wer hat dir in deiner Gemeinde geholfen, einem anderen Menschen zu erzählen, was Christus für dich getan hat? Wem könntest du auf dieselbe Weise helfen?
