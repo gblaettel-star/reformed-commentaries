@@ -831,3 +831,102 @@ Die dreizehn Gruppen entsprechen den dreizehn Kapiteln der Vorlage. Die Zahl bes
 **EN** In Switzerland, Germany or Austria you may find a Serbian and a Greek Orthodox parish just a few streets apart. Before assuming that they teach different faiths, ask which languages they use and which bishop each parish belongs to. Ask a friend to explain what the congregation is singing about Christ on Easter night.
 
 **DE** In der Schweiz, in Deutschland oder in Österreich liegen eine serbisch-orthodoxe und eine griechisch-orthodoxe Gemeinde vielleicht nur wenige Strassen auseinander. Bevor du daraus auf verschiedene Glaubenslehren schliesst, frag nach den Sprachen im Gottesdienst und danach, zu welchem Bischof die jeweilige Gemeinde gehört. Lass dir von einem Freund erklären, was die Gemeinde in der Osternacht über Christus singt.
+
+## Teil 10 – Täufer und Mennoniten
+
+### Teil 10, Die ersten Taufen
+- Im Englischen steht: Conrad Grebel, Felix Manz and George Blaurock gathered for an unauthorised baptism of adults, starting a movement that Zwingli, Luther and Calvin alike condemned as dangerous radicalism.
+- Problem: Die Zürcher Taufen sind für die Schweizer Brüder grundlegend. Die ganze vielgestaltige Bewegung lässt sich nicht ohne Weiteres auf einen einzigen Ursprung zurückführen. Der überlieferte Ablauf ist konkreter als die englische Formulierung. Die Ablehnung durch die drei Reformatoren besagt keine Gleichheit der Motive oder Strafvorstellungen.
+- Beleg: [Konferenz der Mennoniten der Schweiz, Täuferführer, S. 33](https://www.menno.ch/wp-content/uploads/2021/01/Taeuferfuehrer_de_2018_compressed.pdf#page=33), [Geschichte](https://www.menno.ch/de/die-mennoniten/geschichte/), [Zürcher Landeskirche](https://www.zhref.ch/kirche/ueber-uns/unsere-geschichten/lange-verfolgt-endlich-versoehnt-500-jahre-taeufer), [zu Luther](https://gameo.org/index.php?title=Juridical_Procedures_Relating_to_the_Anabaptists), [zu Johannes Calvin](https://www.mennlex.de/doku.php?id=art%3Acalvin_johannes). Die deutschen Namensformen entsprechen Konrad Grebel, Felix Manz und Georg Blaurock.
+- Vorschlag: EN In January 1525 a group including Felix Manz met in Zurich. According to the surviving account, Conrad Grebel baptised George Blaurock at his request, and Blaurock then baptised others. These baptisms mark the beginning of the Swiss Brethren. DE Im Januar 1525 kam in Zürich eine Gruppe zusammen, zu der auch Felix Manz gehörte. Nach dem überlieferten Bericht taufte Konrad Grebel auf dessen Bitte hin Georg Blaurock. Blaurock taufte daraufhin weitere Anwesende. Mit diesen Taufen beginnt die Geschichte der Schweizer Brüder.
+- Gewicht: wichtig
+
+### Teil 10, Die überlebenden Zweige
+- Im Englischen steht: Later came the Amish (Jakob Ammann, 1693) and the communal Hutterites.
+- Problem: Die Reihenfolge ist irreführend. Die spätere hutterische Gemeinschaft praktizierte Gütergemeinschaft lange vor der amischen Trennung. Auch die Mennoniten sind kein einziger überlebender Rest. Mennos Geburtsjahr ist ungefähr bekannt. 1693 bezeichnet eine Spaltung, kein Geburtsjahr.
+- Beleg: [MennLex, Menno Simons](https://www.mennlex.de/doku.php?id=art%3Asimons_simonszoon_menno), [hutterische Darstellung](https://hutterites.org/history/community-of-goods/), [GAMEO, Jakob Ammann](https://gameo.org/index.php?title=Ammann%2C_Jakob_%2817th%2F18th_century%29).
+- Vorschlag: EN In 1528 the group later known as Hutterites began to share its goods in Moravia. Menno Simons (c. 1496–1561) gave the Mennonites their name. A division involving Jakob Ammann in 1693 gave rise to the Amish. DE In Mähren begann die Gruppe, die später Hutterer hiess, 1528 in Gütergemeinschaft zu leben. Menno Simons (um 1496–1561) gab den Mennoniten ihren Namen. Aus einer Spaltung um Jakob Ammann im Jahr 1693 gingen die Amischen hervor.
+- Gewicht: wichtig
+
+### Teil 10, Baptisten
+- Im Englischen steht: Through a complex and debated genealogy, the Baptists share their believer’s baptism while rejecting their pacifism and separatism.
+- Problem: Die Nähe in der Tauffrage ist klarer als eine lineare Abstammung. Die pauschale Absage an Separatismus ist gerade bei englischen Baptisten missverständlich, deren Geschichte mit der Trennung von der Staatskirche verbunden ist. Die Zulässigkeit des Wehrdienstes ist keine Pflicht jedes Baptisten zum Waffengebrauch.
+- Beleg: [Bericht des baptistisch-methodistischen Dialogs, I](https://www.baptistworld.org/wp-content/uploads/dialogues/Final-Report-of-the-International-Dialogue-between-BWA-and-WMC.pdf#page=7). Bekenntnis von 1689, 24.2 und 29.2.
+- Vorschlag: EN Baptists also baptise professing believers. Many, including the authors of the 1689 confession, permit Christians to hold civil office and, under certain conditions, to bear arms. DE Auch Baptisten taufen Menschen, die ihren Glauben bekennen. Viele halten es wie die Verfasser des Bekenntnisses von 1689 für zulässig, dass Christen ein staatliches Amt ausüben und unter bestimmten Bedingungen Waffen tragen.
+- Gewicht: kleiner Hinweis
+
+### Teil 10, Taufen und zu Jüngern machen
+- Im Englischen steht: Anabaptists read the Great Commission as the charter of believer’s baptism: make disciples, then baptise (Matthew 28:19).
+- Problem: Das Wort dann steht in Matthäus 28,19 nicht. Dem Imperativ μαθητεύσατε sind die Partizipien βαπτίζοντες und διδάσκοντες zugeordnet. Die Kindertaufe lässt sich nicht durch die Wortstellung allein ausschliessen. Die Gegenposition beruft sich gerade darauf, dass Kinder durch Taufe und Lehre in die Jüngerschaft hineingenommen werden. Bei Abraham selbst ging der Glaube voraus. Jeremia nennt Israel und Juda. Die Anwendung auf die Gemeinde braucht die Brücke über Christus. Eine Gemeinde kann ein Bekenntnis prüfen, aber keine Wiedergeburt unfehlbar feststellen.
+- Beleg: Matthäus 28,18–20. 1. Mose 17,7–14. Römer 4,9–12. Jeremia 31,31–34. Hebräer 8,6–13. Apostelgeschichte 2,38–41. Heidelberger Katechismus, Frage 74. Bekenntnis von 1689, 29.2.
+- Vorschlag: EN Jesus commands us to make disciples by baptising and teaching. We baptise those who credibly profess faith because Acts connects baptism with receiving the gospel and Hebrews applies Jeremiah’s promise to the new covenant mediated by Christ. DE Jesus trägt uns auf, Menschen zu Jüngern zu machen, indem wir sie taufen und lehren. Wir taufen Menschen, die ihren Glauben glaubwürdig bekennen. Denn die Apostelgeschichte verbindet die Taufe mit der Annahme des Evangeliums, und der Hebräerbrief bezieht Jeremias Verheissung auf den neuen Bund, dessen Mittler Christus ist.
+- Gewicht: wichtig
+
+### Teil 10, Das Schwert und das Kreuz
+- Im Englischen steht: Christians do not hold public office, swear oaths or bear arms.
+- Problem: Die Schleitheimer Artikel prägen eine wichtige Richtung, nicht alle Täufer. Artikel VI fragt nach dem Amt der Obrigkeit, nicht nach jedem öffentlichen Dienst. Matthäus 5,38–48 spricht von Vergeltung und Feindesliebe. Beide Seiten müssen das ernst nehmen. Die Unterscheidung von privater Rache und staatlichem Auftrag kommt aus der Zusammenschau mit Römer 12–13. Dass Christen selbst diesen Auftrag ausüben sollen, ist ein weiterer Auslegungsschritt.
+- Beleg: [Schleitheim VI–VII](https://www.anabaptistwiki.org/mediawiki/index.php/Schleitheim_Confession_%28source%29), Matthäus 5,33–48. Römer 12,14–21 und 13,1–4. Augsburgisches Bekenntnis XVI.
+- Vorschlag: EN The Swiss Brethren at Schleitheim asked how a disciple of the crucified Lord could wield the sword of a magistrate. The Reformers distinguished personal vengeance from protecting others in public office. The question is whether a Christian can exercise that authority while loving an enemy. DE Die Schweizer Brüder fragten in Schleitheim, wie ein Jünger des gekreuzigten Herrn als Obrigkeit das Schwert führen könne. Die Reformatoren unterschieden persönliche Rache vom Schutz anderer im öffentlichen Amt. Kann ein Christ diese Gewalt ausüben und zugleich seinen Feind lieben?
+- Gewicht: wichtig
+
+### Teil 10, Bann und Meidung
+- Im Englischen steht: Menno Simons applied it even to the spouses of the excommunicated, severely enough to split Anabaptism itself.
+- Problem: Ausschluss und Meidung sind verschiedene Handlungen. Strittig war die Pflicht zur Meidung innerhalb einer Ehe. Der Satz lässt an einen automatischen Ausschluss des unschuldigen Partners denken. Auch die Spaltungen lassen sich nicht auf Menno allein reduzieren. Aus 1. Korinther 5 folgt keine Aufhebung der ehelichen Verpflichtungen.
+- Beleg: [GAMEO, Marital Avoidance, besonders Strassburg 1557](https://gameo.org/index.php?title=Marital_Avoidance). 1. Korinther 5,9–13 und 7,3–5.12–16. Der zweite Abschnitt betrifft unmittelbar einen ungläubigen Partner, nicht speziell den Bann.
+- Vorschlag: EN Menno Simons held that even a husband or wife should practise avoidance when the other spouse was under the ban. Other Anabaptists objected that an obligation to shun could not override the duties of marriage. The dispute divided communities. DE Menno Simons lehrte, dass selbst Eheleute den unter Bann gestellten Partner meiden sollten. Andere Täufer wandten ein, die Pflicht zur Meidung könne die ehelichen Pflichten nicht ausser Kraft setzen. Der Streit spaltete Gemeinden.
+- Gewicht: wichtig
+
+### Teil 10, Sichtbare Gemeindezucht
+- Im Englischen steht: A church that never excludes anyone has effectively admitted that membership means nothing.
+- Problem: Eine Gemeinde kann treu zurechtweisen und immer wieder Umkehr erleben. Das Fehlen von Ausschlüssen beweist keine Gleichgültigkeit. Entscheidend ist, ob eine Gemeinde im gegebenen Fall handelt, wen sie schützt und ob sie den Umkehrenden wieder aufnimmt.
+- Beleg: Matthäus 18,15–17. 1. Korinther 5,1–5. Galater 6,1. 2. Korinther 2,6–8.
+- Vorschlag: EN A church empties membership of meaning when it refuses in principle to act against serious, persistent wrongdoing. When a brother or sister repents, the church should gladly reaffirm its love. DE Eine Gemeinde entwertet die Mitgliedschaft, wenn sie grundsätzlich nichts unternimmt, wo jemand hartnäckig an schwerer Sünde festhält. Kehrt ein Bruder oder eine Schwester um, soll die Gemeinde ihm oder ihr von Herzen wieder ihre Liebe zeigen.
+- Gewicht: wichtig
+
+### Teil 10, Felix Manz
+- Im Englischen steht: Felix Manz was drowned in Zurich’s river in 1527, with Zwingli’s backing.
+- Problem: Datum, Ort und Hinrichtung sind gesichert. Der Rat fällte das Urteil. Zwinglis publizistischer Kampf und seine Mitverantwortung dürfen nicht verschwiegen werden. Eine ausdrückliche persönliche Zustimmung zu genau diesem Todesurteil konnte ich nicht durch eine Äusserung Zwinglis nachweisen. Die angeführte Sekundärdarstellung lässt ausdrücklich stillschweigende Billigung zu. Die Hinrichtungsarten waren zudem regional verschieden.
+- Beleg: [Zürcher Landeskirche](https://www.zhref.ch/kirche/ueber-uns/unsere-geschichten/lange-verfolgt-endlich-versoehnt-500-jahre-taeufer), [kirchliche Schuldanerkennung](https://www.zhref.ch/media/1447/download?attachment=#page=5), [Sekundärdarstellung zu Zwingli](https://www.worldhistory.org/article/1932/zwinglis-persecution-of-the-anabaptists/), [MennLex, Verfolgung](https://www.mennlex.de/doku.php?id=top%3Averfolgung).
+- Vorschlag: EN On 5 January 1527 the Zurich authorities had Felix Manz drowned in the Limmat. Zwingli had turned against his former companions, and the Reformed church in Zurich has acknowledged its responsibility for the persecution. DE Am 5. Januar 1527 liess die Zürcher Obrigkeit Felix Manz in der Limmat ertränken. Zwingli hatte sich gegen seine früheren Weggefährten gewandt. Die reformierte Kirche in Zürich hat ihre Mitverantwortung für die Verfolgung bekannt.
+- Gewicht: wichtig
+
+### Teil 10, Schleitheim
+- Im Englischen steht: That same year the first Anabaptist confession, the Schleitheim Confession, set out seven articles: believer’s baptism, the ban, the Lord’s Supper as a memorial, separation from the world, pastors in the church, rejection of the sword, and rejection of oaths.
+- Problem: Die sieben Themen stimmen grundsätzlich. Artikel III betont neben dem Gedenken die Gemeinschaft der Getauften im einen Leib. Eine Vereinbarung strittiger Punkte ist kein vollständiges Lehrbekenntnis aller täuferischen Richtungen. Den absoluten Vorrang unter allen denkbaren Bekenntnisformen konnte ich nicht sichern.
+- Beleg: [Historischer Druck, Museum Schleitheim](https://www.museum-schleitheim.ch/taeuferbekenntnis_1.htm), [Gesamttext, Artikel I–VII](https://www.anabaptistwiki.org/mediawiki/index.php/Schleitheim_Confession_%28source%29). 1. Korinther 10,16–17.
+- Vorschlag: EN In 1527 the Swiss Brethren agreed on seven articles at Schleitheim. In breaking bread they remembered Christ’s death and confessed that those who shared the loaf belonged to one body. DE 1527 einigten sich die Schweizer Brüder in Schleitheim auf sieben Artikel. Beim Brotbrechen gedachten sie des Todes Christi und bekannten, dass alle, die das Brot teilten, zu einem Leib gehörten.
+- Gewicht: kleiner Hinweis
+
+### Teil 10, Mennonite Central Committee
+- Im Englischen steht: The Mennonite Central Committee is one of the most respected relief organisations in the world, working in more than fifty countries.
+- Problem: Die Zahl der Vorlage ist ohne Bezugsjahr nicht belastbar. Der Bericht für 2025 nennt 45 Länder. Das ist eine datierte Auskunft, keine laufende Zählung. Ein weltweites Ansehensranking ist nicht nachgewiesen.
+- Beleg: [MCC, Bericht 2025 für die Central District Conference, S. 1](https://mcusacdc.org/wp-content/uploads/2025/04/2025-MCC-Central-District-Conference-report-English.pdf#page=1).
+- Vorschlag: EN In its 2025 report to the Central District Conference, Mennonite Central Committee described its work in 45 countries. DE In seinem Bericht für die Central District Conference von 2025 nennt das mennonitische Hilfswerk Mennonite Central Committee 45 Einsatzländer.
+- Gewicht: wichtig
+
+### Quellenprüfung
+
+- [GAMEO zur Fremdbezeichnung](https://gameo.org/index.php?title=Anabaptism). Wer seine Säuglingstaufe nicht als Taufe anerkannte, verstand die Taufe auf das eigene Bekenntnis als erste Taufe. Die Angabe von fünf Jahrhunderten ist als gerundete Zeitspanne seit 1525 plausibel. Die ausdrückliche Bundeszeichen-Sprache ist eine theologische Einordnung des Autors und nicht als Wortlaut von Schleitheim I belegt.
+- [MennLex zum Martyrium](https://www.mennlex.de/doku.php?id=top%3Amartyrium), [Märtyrerspiegel, englische Ausgabe mit Stephanusbericht](https://ccel.org/ccel/v/vanbraght/mirror/cache/mirror.pdf#page=142), [Bibliotheksbeitrag zur Rezeption](https://blogs.library.columbia.edu/burke/files/2015/05/Storbakken_Russ-blog-post.pdf#page=1). Die niederländische Erstausgabe von 1660 ist bestätigt. Der deutsche Kurztitel ist gebräuchlich. Die Rangfolge nach der Bibel ist eine qualitative Würdigung, keine Haushaltsstatistik. Gesang ist in einzelnen Lebensgeschichten belegt, etwa bei [Anneken Jans](https://gameo.org/index.php?title=Anneken_Jans_%28d._1539%29), aber Gesang bei der Verhaftung ist kein Beleg für Psalmengesang auf dem Hinrichtungsweg. Für die gebündelte Szene mit Vergebung gegenüber den Henkern und den besonderen Stellenwert gerade von Offenbarung 14,12 habe ich keinen eindeutigen Einzelbeleg. EN Their testimonies help us hear the call to endurance in Revelation 14:12. DE Ihre Zeugnisse helfen uns zu verstehen, was Ausharren in Offenbarung 14,12 bedeutet.
+- Bibelzitate nach der Projektdatei. In Offenbarung 14 steht das Ausharren im Zusammenhang mit der Weigerung, das Tier anzubeten. Der Bezug zu den Täufern ist eine Anwendung. ‹Billige Gnade› wird hier nicht als wörtliches Bonhoeffer-Zitat eingeführt.
+- Quellen zu den Ergänzungen: [Zürich 2004](https://www.zhref.ch/kirche/ueber-uns/unsere-geschichten/lange-verfolgt-endlich-versoehnt-500-jahre-taeufer), [Lutherischer Weltbund 2010](https://lutheranworld.org/de/was-wir-tun/die-einheit-der-kirche/lutherisch-mennonitischer-dialog), [Kanton Bern, Bitte 2017 und spätere Antwort](https://www.kath.ch/newsd/mennoniten-versoehnen-sich-mit-dem-kanton-bern/), [Emmental, Täuferführer S. 48](https://www.menno.ch/wp-content/uploads/2021/01/Taeuferfuehrer_de_2018_compressed.pdf#page=48), [Langnau](https://www.atg-emmental.ch/), [Weierhof](https://www.mennonitengemeinde-weierhof.de/kontakt/anfahrt/), [Mennonitische Freikirche Österreich](https://freikirchen.at/buende/mennoniten/). Das Schuldbekenntnis in Zürich, die kirchliche Vergebungsbitte in Stuttgart und die staatliche Bitte in Bern sind unterschiedliche Vorgänge. Zum Schutz des Nächsten siehe Matthäus 5,38–48 und Lukas 10,30–37.
+
+### Was hier fehlt
+
+#### Was die Verfolger zu bekennen hatten
+
+**EN** In 2004 the Reformed Church in Zurich acknowledged that persecuting the Anabaptists had betrayed the gospel. In Stuttgart in 2010 the Lutheran World Federation asked Mennonites for forgiveness. In Bern it was a representative of the cantonal government who asked for forgiveness in 2017. Can we honour the Reformers and still name what they did to people who followed Christ against their orders?
+
+**DE** Die reformierte Kirche in Zürich bekannte 2004, dass die Verfolgung der Täufer ein Verrat am Evangelium war. In Stuttgart bat der Lutherische Weltbund 2010 die Mennoniten um Vergebung. In Bern war es 2017 ein Vertreter der Kantonsregierung, der um Vergebung bat. Können wir die Reformatoren achten und zugleich beim Namen nennen, was sie Menschen antaten, die gegen ihre Anordnungen Christus folgten?
+
+#### Gemeinden heute
+
+**EN** In the Emmental, Anabaptists once sought hiding places to escape persecution by the Bernese authorities. Today you can visit a congregation in Langnau, meet Mennonites at the Weierhof in Germany or get to know a congregation of the Mennonite Free Church in Austria. Ask how they teach children to make peace when someone hurts them.
+
+**DE** Im Emmental suchten Täufer einst Verstecke, um der Verfolgung durch die Berner Obrigkeit zu entgehen. Heute kannst du in Langnau eine Täufergemeinde besuchen, auf dem Weierhof in Deutschland Mennoniten kennenlernen oder in Österreich eine Gemeinde der Mennonitischen Freikirche besuchen. Frag einmal, wie sie Kindern helfen, Frieden zu stiften, wenn ihnen jemand wehgetan hat.
+
+#### Die andere Wange und der Schutz des Nächsten
+
+**EN** Jesus calls me to give up revenge. He does not give me the right to offer someone else’s cheek to an abuser. If someone confides in you about violence, listen, help them reach safety and never use this verse to silence them.
+
+**DE** Jesus ruft mich dazu auf, auf Rache zu verzichten. Er gibt mir kein Recht, einem Gewalttäter die Wange eines anderen hinzuhalten. Vertraut dir jemand an, dass er Gewalt erlebt, dann hör zu, hilf ihm, sich in Sicherheit zu bringen, und bring ihn nie mit diesem Vers zum Schweigen.
