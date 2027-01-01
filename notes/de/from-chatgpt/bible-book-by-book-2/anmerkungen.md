@@ -831,3 +831,43 @@
 - Vorschlag EN: Micah ends in wonder at the God who forgives the sins of his people and remains faithful to his promises to Jacob and Abraham. There is no one like him.
 - Vorschlag DE: Micha endet im Staunen über den Gott, der die Sünden seines Volkes vergibt und seinen Verheissungen an Jakob und Abraham treu bleibt. Niemand ist wie er.
 - Gewicht: wichtig
+
+### Teil 34, Einleitung
+- Im Englischen steht: About a century after Jonah, Nineveh had returned to its cruelty.
+- Problem: Die Verbindung beider Bücher ist sinnvoll. Allerdings gibt keines der Bücher an, wie viele Jahre die Umkehr Ninives anhielt oder wann sie endete. Zwischen den ungefähren Wirkungszeiten liegen mehrere Generationen; es handelt sich nicht um dieselben einzelnen Menschen, die ihre Umkehr rückgängig machten. Die wiederholte Gewalttätigkeit des assyrischen Reiches ist belegt, der genaue Übergang von Jonas Zeit zu Nahums Ankündigung jedoch nicht.
+- Beleg: Jona 3,5–10; 2. Könige 17,5–6; 18,13; Nahum 3,1–4; https://www.esv.org/resources/esv-global-study-bible/introduction-to-nahum/ (Datierungsrahmen).
+- Vorschlag EN: Generations after the repentance described in Jonah, Nineveh had again become notorious for cruelty. Nahum announces God’s judgment on the city.
+- Vorschlag DE: Mehrere Generationen nach der im Buch Jona beschriebenen Umkehr war Ninive erneut für seine Grausamkeit berüchtigt. Nahum kündigt Gottes Gericht über die Stadt an.
+- Gewicht: kleiner Hinweis
+
+### Teil 34, Der Hintergrund
+- Im Englischen steht: Nahum prophesied between the fall of Thebes in 663 BC and the fall of Nineveh in 612 BC.
+- Problem: Die Datierung ist gut begründet: Thebens Fall (No-Amon) wird rückblickend erwähnt, der Ninives vorausgesagt. Theben wird häufig auf 663 bzw. 664 v. Chr. datiert. 612 ist das gut gesicherte Datum von Ninives Fall, aber das assyrische Reich bestand in Resten noch einige Jahre fort. Der Text behauptet dessen sofortiges Ende nicht, sollte auch künftig nicht damit gleichgesetzt werden.
+- Beleg: Nahum 3,8–10; https://www.esv.org/resources/esv-global-study-bible/introduction-to-nahum/.
+- Vorschlag EN: Nahum prophesied after the Assyrian conquest of Thebes around 663 BC and before Nineveh fell in 612 BC.
+- Vorschlag DE: Nahum wirkte nach der assyrischen Eroberung Thebens um 663 v. Chr. und vor dem Fall Ninives im Jahr 612 v. Chr.
+- Gewicht: kleiner Hinweis
+
+### Teil 34, Der Aufbau: Der Herr, der Vergeltung übt
+- Im Englischen steht: “The LORD is slow to anger and great in power, and the LORD will by no means clear the guilty” (Nahum 1:3). He is a refuge for those who trust him.
+- Problem: Sehr treffende Zusammenstellung von 1,3 und 1,7. Hilfreich wäre, die Verbindung mit Israels grundlegender Gottesoffenbarung am Sinai ausdrücklich zu nennen. Nahum stellt Jonas barmherzigen Gott nicht durch einen anderen rachgierigen Gott in Frage; Geduld, Gnade und gerechtes Gericht gehören zur vollkommenen Heiligkeit desselben Herrn. Das bereitet auch die christologische Bedeutung des Kreuzes vor.
+- Beleg: 2. Mose 34,6–7; Jona 4,2; Nahum 1,2–8; Römer 3,25–26.
+- Vorschlag EN: Nahum echoes God’s revelation to Moses: the LORD is patient but does not excuse guilt (Exodus 34:6–7; Nahum 1:3). This same righteous God is a refuge for those who trust him (Nahum 1:7).
+- Vorschlag DE: Nahum greift Gottes Offenbarung an Mose auf: Der Herr ist geduldig, spricht aber den Schuldigen nicht einfach frei (2. Mose 34,6–7; Nahum 1,3). Derselbe gerechte Gott ist eine Zuflucht für alle, die ihm vertrauen (Nahum 1,7).
+- Gewicht: wichtig
+
+### Teil 34, Der Aufbau: Wehe der blutbefleckten Stadt
+- Im Englischen steht: All who hear of its fall will clap their hands.
+- Problem: Das entspricht dem Bild in 3,19. Der Vers gibt den Grund ausdrücklich an: Die umliegenden Menschen litten unter Ninives fortwährender Bosheit. Das Hände-Klatschen ist ein prophetisches Bild der Erleichterung über das Ende der Unterdrückung, kein allgemeiner Aufruf an Christen, sich am Leiden von Menschen oder heutigen Völkern zu freuen. Es ist sinnvoll, dies im Kontext von Hesekiel 18,23 und Römer 12,19–21 zu erklären.
+- Beleg: Nahum 3,19; Hesekiel 18,23; Sprüche 24,17; Römer 12,19–21.
+- Vorschlag EN: All who hear of Nineveh’s fall will clap their hands because they have suffered its relentless cruelty (Nahum 3:19). The end of oppression is a cause for relief, not a licence for personal revenge.
+- Vorschlag DE: Alle, die von Ninives Fall hören, werden in die Hände klatschen, denn sie haben unter seiner unablässigen Bosheit gelitten (Nahum 3,19). Das Ende der Unterdrückung gibt Anlass zur Erleichterung, nicht das Recht zur persönlichen Rache.
+- Gewicht: wichtig
+
+### Teil 34, Christus im Buch Nahum
+- Im Englischen steht: Nahum proclaims “good news” of peace for God’s people when their oppressor falls (Nahum 1:15). Christ brings the final good news, defeating the great oppressor, Satan, and bringing peace.
+- Problem: Die Friedensbotschaft gilt zunächst Juda und der Befreiung von Assyrien. Das ähnliche Botenbild in Jesaja 52,7 wird in Römer 10,15 aufgegriffen; Paulus zitiert nicht eindeutig Nahum selbst. Der Bezug auf Christus ist daher ein kanonisch begründeter Vergleich, keine ausdrückliche messianische Einzelprophetie. Christus hat nicht nur Satan besiegt, sondern durch seinen Tod Frieden mit Gott erworben; die sichtbare Beseitigung allen Übels steht noch aus.
+- Beleg: Nahum 1,15; Jesaja 52,7; Römer 5,1; 10,15; Kolosser 1,20; 2,15; Offenbarung 20,10.
+- Vorschlag EN: Nahum announces peace for Judah through the downfall of its oppressor (Nahum 1:15). This good news anticipates the greater good news of Christ, who reconciles us to God, defeats the powers of evil and will one day put an end to them.
+- Vorschlag DE: Nahum kündigt Juda Frieden durch den Sturz seines Unterdrückers an (Nahum 1,15). Diese frohe Botschaft weist auf die viel grössere Botschaft von Christus hin. Er versöhnt uns mit Gott, besiegt die Mächte des Bösen und wird ihnen eines Tages ein endgültiges Ende setzen.
+- Gewicht: wichtig
