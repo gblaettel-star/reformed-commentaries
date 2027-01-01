@@ -95,3 +95,51 @@
 - Vorschlag EN: The cross is not a defeat: Jesus came to give his life as a ransom for many (Mark 10:45). Only he can redeem us, and his costly service then shapes the way his disciples serve others.
 - Vorschlag DE: Das Kreuz ist keine Niederlage: Jesus kam, um sein Leben als Lösegeld für viele zu geben (Markus 10,45). Nur er kann uns erlösen. Seine kostbare Hingabe prägt dann auch den Dienst seiner Jünger an anderen.
 - Gewicht: wichtig
+
+### Teil 42, Einleitung
+- Im Englischen steht: Luke writes an orderly account of Jesus’ life, so that readers may have certainty.
+- Problem: Die Aussage trifft den Prolog. Lukas nennt zunächst Theophilus als Adressaten und erklärt, er habe die überlieferten Augenzeugenberichte sorgfältig verfolgt. Die Ordnung muss nicht in jeder einzelnen Episode strikt chronologisch sein. Gewissheit bezieht sich besonders auf die Wahrheit der bereits empfangenen Unterweisung; das ist die ausdrücklich genannte Grundlage seines Schreibens.
+- Beleg: Lukas 1,1–4; Apostelgeschichte 1,1–3.
+- Vorschlag EN: Luke carefully investigates the eyewitness testimony and writes an orderly account so that Theophilus, and readers after him, may know the certainty of what they have been taught.
+- Vorschlag DE: Lukas geht den Augenzeugenberichten sorgfältig nach und verfasst einen geordneten Bericht. So sollen Theophilus und spätere Leser Gewissheit über die empfangene Unterweisung gewinnen.
+- Gewicht: kleiner Hinweis
+
+### Teil 42, Der Hintergrund
+- Im Englischen steht: Luke, a doctor and companion of Paul, wrote both this Gospel and Acts for a man named Theophilus, probably in the early 60s AD.
+- Problem: Die überlieferte Verfasserschaft wird durch die Verbindung der beiden Prologe und alte Zeugnisse gestützt. Kolosser 4,14 nennt Lukas ausdrücklich als Arzt, Philemon 24 als Mitarbeiter; die Wir-Berichte in der Apostelgeschichte verbinden den Verfasser mit Paulus. Eine Abfassung um 60–62 ist plausibel, insbesondere wenn das Ende der Apostelgeschichte die damalige Situation widerspiegelt. Das Evangelium selbst nennt aber weder den Namen des Autors noch ein Datum. Andere Datierungen sind möglich; aus dem Schweigen über Paulus’ weiteres Leben folgt kein zwingendes Datum.
+- Beleg: Lukas 1,1–4; Apostelgeschichte 1,1; 16,10–17; 28,16.30–31; Kolosser 4,14; Philemon 24; Irenäus, Adversus haereses 3.1.1; https://www.esv.org/resources/esv-global-study-bible/introduction-to-acts/.
+- Vorschlag EN: We understand the author to be Luke, the physician and companion of Paul. He addressed both volumes to Theophilus; a date in the early AD 60s is plausible, though uncertain.
+- Vorschlag DE: Wir verstehen Lukas, den Arzt und Begleiter des Paulus, als Verfasser. Er richtete beide Bücher an Theophilus. Eine Entstehung zu Beginn der Sechzigerjahre des ersten Jahrhunderts ist plausibel, aber nicht gesichert.
+- Gewicht: kleiner Hinweis
+
+### Teil 42, Der Aufbau: Jesu Wirken in Galiläa
+- Im Englischen steht: Jesus announces good news for the poor (Luke 4:18), heals, forgives sinners and calls disciples.
+- Problem: Die Zusammenfassung ist zutreffend, doch Kapitel 3 steht vor Jesu Wirken in Galiläa und schildert Johannes’ Verkündigung, Jesu Taufe und den Stammbaum, Kapitel 4,1–13 die Versuchung. Die Salbung durch den Geist und die Erfüllung von Jesaja 61 in Nazareth prägen das folgende Wirken. Die Rede von Armen und Gefangenen darf nicht allein auf ein politisches Befreiungsprogramm oder auf rein geistliche Metaphorik verkürzt werden; Lukas verbindet leibliche Not, Befreiung, Vergebung und die Ankunft des göttlichen Heils.
+- Beleg: Lukas 3,1–4,13; 4,16–21; 5,17–26; 7,18–23.
+- Vorschlag EN: John prepares the way; Jesus is baptised and tested. In Galilee Jesus announces the fulfilment of God’s promised salvation, bringing good news to the poor, healing the sick and forgiving sinners (Luke 4:18–21).
+- Vorschlag DE: Johannes bereitet den Weg. Jesus wird getauft und versucht. In Galiläa verkündigt er, dass sich Gottes Heilsverheissung erfüllt. Er bringt den Armen frohe Botschaft, heilt Kranke und vergibt Sündern (Lukas 4,18–21).
+- Gewicht: kleiner Hinweis
+
+### Teil 42, Der Aufbau: Der Weg nach Jerusalem
+- Im Englischen steht: On the way he tells many parables found only in Luke: the Good Samaritan, the lost sheep, the lost coin, the prodigal son, the rich man and Lazarus.
+- Problem: Das verlorene Schaf steht auch in Matthäus 18,12–14, allerdings mit anderer erzählerischer Rahmung und Pointe. Die anderen genannten Gleichnisse sind bei Lukas in dieser Form einzigartig. Der verlorene Sohn bezeichnet verständlich den jüngeren, doch 15,25–32 zeigt, dass auch der äusserlich gehorsame ältere Sohn dem Vater innerlich fern ist. Die Vorwürfe der Pharisäer und Schriftgelehrten in 15,1–2 erklären, warum Jesus die Geschichte offen enden lässt. Der deutsche traditionelle Titel ist beibehalten, nicht wörtlich ‹verschwenderischer Sohn›.
+- Beleg: Lukas 10,25–37; 15,1–32; 16,19–31; Matthäus 18,12–14.
+- Vorschlag EN: On the way he tells the parable of the lost sheep and many stories unique to Luke, including the Good Samaritan, the lost coin, the father and his two sons, and the rich man and Lazarus.
+- Vorschlag DE: Auf dem Weg erzählt Jesus das Gleichnis vom verlorenen Schaf und viele nur bei Lukas überlieferte Geschichten: den barmherzigen Samariter, die verlorene Münze, den Vater und seine beiden Söhne sowie den reichen Mann und Lazarus.
+- Gewicht: wichtig
+
+### Teil 42, Der Aufbau: Tod und Auferstehung
+- Im Englischen steht: Jesus is crucified, forgiving his enemies and promising paradise to a thief.
+- Problem: Die Formulierung ‹forgiving his enemies› ist zu bestimmt: Lukas 23,34a berichtet eine Bitte Jesu an seinen Vater um Vergebung, nicht eine ausnahmslose Verkündigung bereits erfolgter Vergebung an alle Beteiligten. Zudem fehlt diese Bitte in mehreren frühen bedeutenden Textzeugen, darunter Papyrus 75 und Vaticanus, wird aber von anderen alten Handschriften bezeugt. Über die Ursache der unterschiedlichen Überlieferung wird diskutiert. Die Bitte entspricht Jesu Lehre von der Feindesliebe. Der zweite Mann am Kreuz wird als Übeltäter bezeichnet, nicht näher als Dieb; seine genaue Straftat bleibt unbekannt. Der deutsche Lesetext gibt den Begriff daher neutral wieder.
+- Beleg: Lukas 6,27–28; 23,32–43; Apostelgeschichte 7,60; textkritische Übersicht: https://ehrmanblog.org/did-jesus-pray-father-forgive-them-from-the-cross/.
+- Vorschlag EN: Jesus is crucified. In a widely transmitted but textually disputed saying he prays for those who crucify him (Luke 23:34), and he promises paradise to the repentant criminal.
+- Vorschlag DE: Jesus wird gekreuzigt. In einem weithin überlieferten, aber textkritisch umstrittenen Wort bittet er für die, die ihn kreuzigen (Lukas 23,34). Dem reumütigen Verbrecher verheisst er das Paradies.
+- Gewicht: wichtig
+
+### Teil 42, Christus im Lukasevangelium
+- Im Englischen steht: On the Emmaus road Jesus showed “in all the Scriptures the things concerning himself” (Luke 24:27).
+- Problem: Ein hervorragender Schlüsseltext. Der Zusammenhang bestimmt das Thema: Der Christus musste leiden und in seine Herrlichkeit eingehen. Lukas 24,44–49 verdeutlicht es weiter durch Auferstehung, Busse und Vergebung für alle Völker. Jesu Erklärung berechtigt nicht zu einer beliebigen allegorischen Deutung jeder Kleinigkeit des Alten Testaments. Die christologische Lektüre muss den ursprünglichen Kontext respektieren und der von Jesus beschriebenen heilsgeschichtlichen Bewegung folgen.
+- Beleg: Lukas 24,25–27.44–49.
+- Vorschlag EN: On the Emmaus road Jesus showed how Moses and the Prophets testify to the Messiah’s necessary suffering and entrance into glory. The risen Lord commissions his disciples to proclaim repentance and forgiveness to all nations (Luke 24:26–27, 44–49).
+- Vorschlag DE: Auf dem Weg nach Emmaus zeigte Jesus, wie Mose und die Propheten vom notwendigen Leiden des Messias und seinem Eingang in die Herrlichkeit zeugen. Der Auferstandene sendet seine Jünger, um allen Völkern Busse und Vergebung zu verkündigen (Lukas 24,26–27.44–49).
+- Gewicht: wichtig
