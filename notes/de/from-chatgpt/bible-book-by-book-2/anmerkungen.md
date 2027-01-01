@@ -199,3 +199,43 @@
 - Vorschlag EN: Creation was subjected to futility (Romans 8:20), but Christ’s resurrection assures us that it will one day be freed from its bondage to decay. Meanwhile, our labour in the Lord is not in vain.
 - Vorschlag DE: Die Schöpfung wurde der Nichtigkeit unterworfen (Römer 8,20). Doch Christi Auferstehung verbürgt uns, dass sie eines Tages von der Knechtschaft der Vergänglichkeit befreit wird. Bis dahin ist unsere Mühe im Herrn nicht vergeblich.
 - Gewicht: kleiner Hinweis
+
+### Teil 22, Der Hintergrund
+- Im Englischen steht: It is a collection of love poems, sung by the woman, the man and a chorus of friends.
+- Problem: Die Stimmen wechseln tatsächlich. Ob es sich um eine Sammlung einzelner Gedichte oder um ein kunstvoll komponiertes einheitliches Lied handelt, ist umstritten; auch einzelne Sprecherzuordnungen sind nicht ausdrücklich markiert. Der Satz legt eine bestimmte literarische Theorie nahe, ohne dass dies nötig wäre.
+- Beleg: Hohelied 1,1–8; 2,7; 3,5; 8,4. Vgl. https://www.thegospelcoalition.org/course/song-of-solomon/ und https://www.thegospelcoalition.org/themelios/article/the-earth-is-crammed-with-heaven-four-guideposts-to-reading-and-teaching-th/.
+- Vorschlag EN: The Song brings together lyrical exchanges between a woman and a man, with other voices joining them.
+- Vorschlag DE: Das Hohelied vereint dichterische Wechselreden einer Frau und eines Mannes, in die auch andere Stimmen einstimmen.
+- Gewicht: kleiner Hinweis
+
+### Teil 22, Der Aufbau: Sehnsucht und Freude
+- Im Englischen steht: Three times the woman warns her friends “that you not stir up or awaken love until it pleases” (Song of Songs 2:7): there is a right time.
+- Problem: Der Refrain kommt tatsächlich dreimal in fast gleicher Form vor, aber nur einmal in Kapitel 1–2. Er ist mehr als ein zeitliches Schema: Liebe darf nicht erzwungen werden. Die Mahnung passt zur Geduld und Freiwilligkeit der Liebe; der Zusammenhang bestimmt ihre Anwendung. 2,7 allein enthält nicht alle drei Wiederholungen.
+- Beleg: Hohelied 2,7; 3,5; 8,4; vgl. 8,6–7.
+- Vorschlag EN: The woman urges her friends not to awaken love prematurely (Song of Songs 2:7), a refrain repeated at 3:5 and 8:4. Love has its proper time and must not be forced.
+- Vorschlag DE: Die Frau mahnt ihre Freundinnen, die Liebe nicht vorzeitig zu wecken (Hohelied 2,7). Dieser Ruf kehrt in 3,5 und 8,4 wieder. Liebe hat ihre rechte Zeit und darf nicht erzwungen werden.
+- Gewicht: kleiner Hinweis
+
+### Teil 22, Der Aufbau: Hochzeit und Vereinigung
+- Im Englischen steht: A royal procession, the wedding, and the joy of married love, followed by a moment of separation and searching.
+- Problem: 3,11 nennt ausdrücklich Salomos Hochzeit; 4,16–5,1 sind gut als eheliche Vereinigung zu lesen. Doch die Zuordnung der Hochzeitsprozession zum Paar im ganzen Buch und die fortlaufende Chronologie sind umstritten. 3,1–5 schildert schon vor der Prozession eine nächtliche Suche; die erneute Suche in 5,2–8 beginnt mit einem möglichen Traum. Die Dreiteilung ist eine plausible Leselinie, keine gesicherte Abfolge.
+- Beleg: Hohelied 3,1–11; 4,16–5,1; 5,2–8; 6,1–3; https://www.thegospelcoalition.org/course/song-of-solomon/.
+- Vorschlag EN: The poems portray a royal wedding procession, intimate delight, and scenes of longing, absence and searching. Many readers see in these a movement from courtship to marriage and its joys and difficulties.
+- Vorschlag DE: Die Gedichte schildern einen königlichen Hochzeitszug, innige Freude und Szenen der Sehnsucht, Trennung und Suche. Viele Leser erkennen darin den Weg von der Brautwerbung zur Ehe mit ihren Freuden und Schwierigkeiten.
+- Gewicht: kleiner Hinweis
+
+### Teil 22, Der Aufbau: Gereifte Liebe
+- Im Englischen steht: The woman says, “love is strong as death… Many waters cannot quench love” (Song of Songs 8:6–7).
+- Problem: Der Schwerpunkt trifft. Das Bild des Siegels und die Flamme Jahs sind jedoch wichtige Teile des Höhepunkts: Liebe fordert ungeteilte Bindung, ist nicht käuflich und widersteht überwältigenden Kräften. Die deutsche Elberfelder hat gewaltsam im Sinn von gewaltig oder mächtig; das ist keine Rechtfertigung von Gewalt in der Beziehung. Die Wendung Flamme Jahs ist als ausdrücklicher Gottesname oder als steigernder Ausdruck umstritten.
+- Beleg: Hohelied 8,6–7 vollständig.
+- Vorschlag EN: The woman asks to be placed like a seal on her beloved’s heart. Love is as strong as death, cannot be quenched by many waters, and cannot be bought (Song of Songs 8:6–7).
+- Vorschlag DE: Die Frau bittet darum, wie ein Siegel am Herzen ihres Geliebten zu liegen. Liebe ist mächtig wie der Tod, lässt sich von grossen Wassern nicht auslöschen und ist nicht käuflich (Hohelied 8,6–7).
+- Gewicht: kleiner Hinweis
+
+### Teil 22, Zwei Arten, das Buch zu lesen
+- Im Englischen steht: The best approach does both in order: it is first about marriage, and because marriage itself is a picture of Christ and the church (Ephesians 5:32), it also points beyond itself.
+- Problem: Die Richtung ist gut. Allerdings sollte man historisch gebräuchliche Allegorese nicht einfach als zweite gleichberechtigte Methode übernehmen: Epheser 5 legt die Ehe als Bild auf Christus und die Gemeinde aus, zitiert dabei aber 1. Mose 2,24, nicht das Hohelied. Das NT deutet kein einzelnes Versdetail des Hohelieds ausdrücklich christologisch. Die kanonisch begründete Analogie ist stärker als eine freie Zuordnung der einzelnen Bilder.
+- Beleg: 1. Mose 2,24; Epheser 5,25–33; Offenbarung 19,7–9; 21,2.9.
+- Vorschlag EN: We should first hear the Song as poetry about human love, then read it within the whole Bible. Since marriage itself points to Christ and the church (Ephesians 5:31–32), the Song’s portrayal of faithful love can deepen our appreciation of Christ without requiring every detail to be an allegory.
+- Vorschlag DE: Zuerst hören wir das Hohelied als Dichtung über menschliche Liebe, dann lesen wir es im Zusammenhang der ganzen Bibel. Weil die Ehe selbst auf Christus und die Gemeinde weist (Epheser 5,31–32), lässt uns die besungene Treue Christi Liebe tiefer verstehen. Dazu müssen wir nicht jedes einzelne Bild als Allegorie deuten.
+- Gewicht: wichtig
