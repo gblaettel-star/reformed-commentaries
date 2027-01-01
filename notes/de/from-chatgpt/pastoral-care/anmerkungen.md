@@ -419,3 +419,54 @@
 **EN** After a death, a task the other person always took care of can feel overwhelming. Ask, ‘Would it help if I sat beside you while you went through the post?’ Let the person decide which letters to open and what to do next.
 
 **DE** Nach einem Todesfall kann eine Aufgabe, die der andere immer übernommen hat, plötzlich zu viel sein. Frag: ‹Wäre es dir eine Hilfe, wenn ich mich zu dir setze, während du die Post durchschaust?› Überlass dem Trauernden die Entscheidung, welche Briefe er öffnet und was er als Nächstes tun möchte.
+
+## Teil 6 – Diakonie und die Aufgabe der Diakone
+
+### Teil 6, Die Aufgabe der Diakone
+- Im Englischen steht: The first deacons were appointed because widows were being overlooked in the daily distribution (Acts 6:1).
+- Problem: Hier wird aus dem Vorbild der Einleitung eine sichere historische Gleichsetzung. V. 1 schildert nur den Anlass. Erst V. 2–6 berichten von der Auswahl und Beauftragung. Lukas nennt die Männer später die Sieben. Die Aufgabe passt gut zum Dienst von Diakonen, doch das Wort für Dienst steht in V. 4 auch für die Wortverkündigung der Apostel. Die griechischsprachigen Witwen ausdrücklich zu nennen macht sichtbar, wie eine ganze Gruppe übersehen werden kann.
+- Beleg: Apostelgeschichte 6,1–6 und 21,8, Philipper 1,1, 1. Timotheus 3,8–13. Vgl. Einleitung.
+- Vorschlag: EN When widows among the Greek-speaking believers were overlooked, the church chose seven men to see to the daily distribution (Acts 6:1–6). Many see in their work an early model for the ministry of deacons. DE Als die Witwen unter den griechischsprachigen Gläubigen übergangen wurden, wählte die Gemeinde sieben Männer aus, die die tägliche Versorgung übernehmen sollten (Apostelgeschichte 6,1–6). Viele sehen darin ein frühes Vorbild für den Dienst der Diakone.
+- Gewicht: wichtig
+
+### Teil 6, Zuerst in der Gemeinde
+- Im Englischen steht: No member should face hunger, homelessness or crushing debt alone (Acts 4:34).
+- Problem: Die Anwendung ist gut. Lukas beschreibt, wie Besitz nach Bedarf geteilt wurde. Die drei heutigen Notlagen werden weder aufgezählt noch wird die Tilgung aller persönlichen Schulden zugesagt. Apostelgeschichte 6 zeigt zudem, wie schnell eine Lücke in der Versorgung entstehen konnte. Der Folgesatz in 4,35 macht den entscheidenden Massstab sichtbar.
+- Beleg: Apostelgeschichte 4,32–35 und 6,1, 2. Korinther 8,12–15.
+- Vorschlag: EN In Jerusalem people shared what they had so that help reached each person according to need (Acts 4:32–35). Where someone faces hunger, the loss of a home or overwhelming debt, we can stand beside them and work out the next step together. DE In Jerusalem teilten die Gläubigen, was sie hatten. So bekam jeder Hilfe nach seinem Bedarf (Apostelgeschichte 4,32–35). Wenn jemand hungert, die Wohnung zu verlieren droht oder unter Schulden fast zusammenbricht, können wir mit ihm den nächsten Schritt suchen.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Auch über die Gemeinde hinaus
+- Im Englischen steht: Then beyond.
+- Problem: Die Abfolge first und then könnte so verstanden werden, als müssten erst alle Bedürfnisse der Gemeinde gedeckt sein. Galater 6,10 verbindet eine besondere Verantwortung für Glaubensgeschwister mit dem Auftrag zum Guten gegenüber allen. Jesus dreht die Frage des Gesetzeslehrers um. Entscheidend ist, wer dem Verletzten zum Nächsten wird. Der Samariter prüft vor seiner Hilfe keine Zugehörigkeit.
+- Beleg: Galater 6,9–10, Lukas 10,29.33–37.
+- Vorschlag: EN We have a special responsibility for fellow believers. When we meet someone in urgent need, Jesus asks us to become that person’s neighbour, as the Samaritan did. DE Für unsere Glaubensgeschwister tragen wir besondere Verantwortung. Begegnen wir einem Menschen in akuter Not, ruft Jesus uns dazu auf, ihm zum Nächsten zu werden, wie es der Samariter tat.
+- Gewicht: wichtig
+
+### Teil 6, Mit Bedacht geben
+- Im Englischen steht: Paul warns against supporting those who refuse to work (2 Thessalonians 3:10).
+- Problem: Refuse trifft den Willen, doch die Abgrenzung gehört ausdrücklich in den Lesetext. Paulus spricht von Menschen, die auf Kosten anderer untätig bleiben und sich in fremde Angelegenheiten einmischen. Krankheit, unbezahlte Pflegearbeit und erfolglose Stellensuche sind keine Arbeitsverweigerung. V. 13 und 15 bewahren davor, die Ermahnung als Erlaubnis zum lieblosen Abweisen zu lesen.
+- Beleg: 2. Thessalonicher 3,6–15, besonders V. 10–13.15, 1. Thessalonicher 5,14.
+- Vorschlag: EN Paul speaks of someone unwilling to work, not someone unable to work or unable to find a job. Ask what stands in the way before drawing conclusions. Caring for a relative is work too. DE Paulus spricht von jemandem, der nicht arbeiten will. Wer nicht arbeiten kann oder keine Stelle findet, ist damit nicht gemeint. Fragt zuerst, was im Weg steht. Auch die Pflege eines Angehörigen ist Arbeit.
+- Gewicht: wichtig
+
+### Teil 6, Die Würde des anderen achten
+- Im Englischen steht: Give quietly (Matthew 6:3).
+- Problem: Jesus richtet sich gegen das Geben für den Beifall anderer. Verschwiegenheit gegenüber der Gemeindeöffentlichkeit ist mit einer sorgfältigen Prüfung der Verwendung von Spendengeldern vereinbar. Der eigene Fonds ist ein kluger Vorschlag, keine neutestamentliche Organisationsvorschrift. Regelmässige Hilfe bei bleibender Einschränkung ist nicht schon ein Zeichen schädlicher Abhängigkeit.
+- Beleg: Matthäus 6,1–4, 2. Korinther 8,18–21, 1. Timotheus 5,5.16.
+- Vorschlag: EN Protect the privacy of those who receive help and make sure the people entrusted with the fund can account for its use. Some needs are long term. Faithful help may need to be long term too. DE Schützt die Privatsphäre der Menschen, die Hilfe erhalten. Wer den Fonds verwaltet, soll über die Verwendung der Gelder Rechenschaft geben können. Manche Not bleibt. Dann braucht es auch Menschen, die über lange Zeit treu helfen.
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+#### Erst zuhören, dann helfen
+
+**EN** ‘What is most urgent for you today? Would it help if we looked at that letter together, or is there something else you need first?’ Let the person decide where to start.
+
+**DE** ‹Was ist heute für dich am dringendsten? Würde es dir helfen, wenn wir den Brief zusammen anschauen, oder brauchst du zuerst etwas anderes?› Lass den anderen entscheiden, wo ihr anfangt.
+
+#### Eine übersehene Gruppe
+
+**EN** In Jerusalem the complaint came from people whose widows had been overlooked. Ask who would find it hard to explain a need in the language your church uses. Who could listen to them in a language they know well?
+
+**DE** In Jerusalem meldeten sich die Menschen zu Wort, deren Witwen übergangen worden waren. Wem fällt es schwer, eine Not in der Sprache eurer Gemeinde zu erklären? Wer könnte diesen Menschen in einer Sprache zuhören, die ihnen vertraut ist?
