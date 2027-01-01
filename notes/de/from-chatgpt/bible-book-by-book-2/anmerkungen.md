@@ -591,3 +591,51 @@
 - Vorschlag EN: Hosea reveals the holy seriousness of our sin and the astonishing compassion of the faithful God, who judges justly and calls his people back to himself.
 - Vorschlag DE: Hosea zeigt, wie ernst unsere Sünde vor dem heiligen Gott ist, und welch erstaunliches Erbarmen der treue Gott hat. Er richtet gerecht und ruft sein Volk zu sich zurück.
 - Gewicht: kleiner Hinweis
+
+### Teil 29, Einleitung und Aufbau
+- Im Englischen steht: A devastating plague of locusts becomes a warning of the coming day of the LORD.
+- Problem: Das Bild einer tatsächlichen Heuschreckenplage in Kapitel 1 ist gut begründet. Umstritten bleibt, ob Kapitel 2 dieselbe Plage mit militärischen Bildern beschreibt, eine weitere Heuschreckenplage erwartet oder ein feindliches Heer unter dem Bild eines Schwarms darstellt. 2,25 bezeichnet die Heuschrecken als Gottes Heer, spricht also für enge Verflechtung beider Bilder. Der Schwerpunkt ist in allen Lesarten Gottes Gericht und der Ruf zur Umkehr. Der Text sollte nicht so zusammengefasst werden, als ob die konkrete Chronologie zweier verschiedener Ereignisse sicher wäre.
+- Beleg: Joel 1,4–12; 2,1–11.25; NET Bible, Einleitung und Anmerkungen zu Joel 1,4 und 2,1: https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/joe.pdf.
+- Vorschlag EN: A devastating locust plague makes the approaching day of the LORD vivid. Joel’s imagery intertwines locusts and an advancing army, and calls God’s people to repentance.
+- Vorschlag DE: Eine verheerende Heuschreckenplage macht den nahenden Tag des Herrn anschaulich. Joel verbindet Bilder von Heuschrecken und einem heranrückenden Heer und ruft Gottes Volk zur Umkehr.
+- Gewicht: kleiner Hinweis
+
+### Teil 29, Der Hintergrund
+- Im Englischen steht: Joel prophesied to Judah. His date is uncertain; suggestions range from the ninth to the fifth century BC.
+- Problem: Die vorsichtige Formulierung ist gut. Nur die Bandbreite könnte etwas weiter reichen: Einzelne Ausleger vertreten auch eine Datierung ins vierte Jahrhundert. Da das Buch keinen regierenden König nennt, ist eine genaue Einordnung unsicher. Ein frühes Datum wird etwa mit fehlenden Hinweisen auf Babylon und Assyrien begründet, ein spätes unter anderem mit der Zerstreuung und der Rolle des Tempels; die Argumente sind nicht zwingend.
+- Beleg: Joel 1,1.9.13–14; 3,1–8; NET Bible, Einleitung zu Joel: https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/joe.pdf.
+- Vorschlag EN: Joel prophesied to Judah. His date is uncertain; suggestions range from the early monarchy to several centuries after the exile.
+- Vorschlag DE: Joel wirkte als Prophet in Juda. Seine Wirkungszeit ist ungewiss. Die vorgeschlagenen Datierungen reichen weit in die Königszeit zurück bis in die Jahrhunderte nach dem Exil.
+- Gewicht: kleiner Hinweis
+
+### Teil 29, Der Aufbau: Wiederherstellung und der Geist
+- Im Englischen steht: God promises to restore “the years that the swarming locust has eaten” (Joel 2:25), and to pour out his Spirit on all flesh, sons and daughters, old and young.
+- Problem: 2,25 verheisst konkret die Wiederherstellung des verwüsteten Landes und der Ernten für das Volk Juda. Nicht ungekennzeichnet zu einer individuellen Verheissung machen, Gott werde jedem Christen verlorene Lebensjahre oder Gesundheit und Besitz in diesem Leben wiedergeben. Die Gabe des Geistes geht darüber hinaus; alles Fleisch bezeichnet im Zusammenhang Menschen aller Altersgruppen, Geschlechter und sozialen Stellungen, nicht notwendig jeden Menschen ohne Ausnahme.
+- Beleg: Joel 2,18–32; Apostelgeschichte 2,16–21.38–39; 1. Korinther 12,13.
+- Vorschlag EN: God promises his repentant people relief from the devastation of their land (Joel 2:25), and goes further: he will pour out his Spirit on people of every age and social standing, both men and women.
+- Vorschlag DE: Gott verheisst seinem zur Umkehr gerufenen Volk Befreiung von der Not seines verwüsteten Landes (Joel 2,25). Und er geht noch weiter: Er wird seinen Geist über Menschen jeden Alters und jeder gesellschaftlichen Stellung ausgiessen, über Männer und Frauen.
+- Gewicht: wichtig
+
+### Teil 29, Der Aufbau: Gericht über die Völker
+- Im Englischen steht: God gathers the nations for judgment, and blesses his people with abundance.
+- Problem: Die Grundlage des Gerichts verdient einen kurzen Hinweis: Die Völker haben Gottes Volk zerstreut, sein Land verteilt und Menschen verkauft. Der Abschnitt darf nicht ungeprüft gegen gegenwärtige Nationen oder Bevölkerungsgruppen gewendet werden. Er endet mit der Verheissung, dass Gott bei seinem Volk wohnt; das ist mehr als materielle Fülle und bildet den Höhepunkt des Buches.
+- Beleg: Joel 3,1–8.16–21 (in vielen deutschen Bibeln Joel 4); Offenbarung 21,3; 22,1–2.
+- Vorschlag EN: God judges the nations for their oppression of his people and promises restoration and abundance, culminating in his own presence among them (Joel 3:16–21).
+- Vorschlag DE: Gott richtet die Völker, die sein Volk unterdrückt haben, und verheisst Wiederherstellung und Fülle. Der Höhepunkt ist, dass er selbst bei seinem Volk wohnen wird (Joel 3,16–21).
+- Gewicht: kleiner Hinweis
+
+### Teil 29, Christus im Buch Joel
+- Im Englischen steht: On the day of Pentecost, Peter declared that Joel’s prophecy was being fulfilled, as the risen Christ poured out the Spirit (Acts 2:16–21).
+- Problem: Der Satz ist präzise, weil von beginnender bzw. sich vollziehender Erfüllung gesprochen wird. Apostelgeschichte 2,33 benennt ausserdem ausdrücklich den erhöhten Jesus als den, der den Geist ausgegossen hat. Die kosmischen Zeichen und der Tag des Herrn in der gesamten zitierten Prophetie eröffnen den weiteren eschatologischen Horizont. Wie genau die Zeichen an Pfingsten, beim Kreuz oder bei der Wiederkunft einzuordnen sind, wird auch unter konservativen Auslegern unterschiedlich verstanden. Pfingsten ist weder eine rein analoge Vorwegnahme noch muss alles damit abschliessend erfüllt sein.
+- Beleg: Joel 2,28–32; Apostelgeschichte 2,16–21.33; 1. Korinther 1,7–8; 2. Petrus 3,10.
+- Vorschlag EN: At Pentecost Peter declared that Joel’s prophecy was being fulfilled: the risen and exalted Christ poured out the promised Spirit (Acts 2:16–21, 33). The gift of the Spirit opens the last-days horizon in which we await the final day of the Lord.
+- Vorschlag DE: An Pfingsten erklärte Petrus, dass sich Joels Weissagung erfüllte: Der auferstandene und erhöhte Christus goss den verheissenen Geist aus (Apostelgeschichte 2,16–21.33). Mit dieser Gabe beginnt die endzeitliche Erfüllung, in der wir den endgültigen Tag des Herrn erwarten.
+- Gewicht: wichtig
+
+### Teil 29, Christus im Buch Joel
+- Im Englischen steht: “Everyone who calls on the name of the LORD shall be saved” (Joel 2:32), and Paul applies this to calling on the Lord Jesus (Romans 10:13).
+- Problem: Das ist eine besonders starke christologische Stelle. Joel spricht von der Anrufung Jehovas; Paulus hat unmittelbar zuvor Jesus als Herrn und den einen Herrn über Juden und Griechen bezeichnet. Er greift damit die auf den Gott Israels bezogene Verheissung auf, wenn er zur vertrauensvollen Anrufung Jesu einlädt. Der Zusammenhang unterstreicht Jesu göttliche Herrschaft und den einen Heilsweg für alle. Für deutsche Leser beachten: Die Elberfelder 1905 in der bereitgestellten Datei zählt Joel in drei Kapiteln; viele andere deutsche Bibeln haben vier. Joel 2,28–32 entspricht dort 3,1–5, und Kapitel 3 entspricht Kapitel 4.
+- Beleg: Joel 2,32 (andere Zählung 3,5); Römer 10,8–17; Philipper 2,9–11.
+- Vorschlag EN: Paul applies Joel’s promise of salvation for those who call on the LORD to the Lord Jesus, the one Lord of Jew and Gentile alike (Romans 10:9–13).
+- Vorschlag DE: Paulus bezieht Joels Heilsverheissung für die, die den Namen des Herrn anrufen, auf Jesus, den einen Herrn über Juden und Menschen aus den anderen Völkern (Römer 10,9–13).
+- Gewicht: kleiner Hinweis
