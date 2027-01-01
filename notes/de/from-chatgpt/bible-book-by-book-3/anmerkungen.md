@@ -471,3 +471,51 @@
 - Vorschlag EN: Christ bore the curse of the law in our place, so that Abraham’s blessing might come to the Gentiles in him and we might receive the promised Spirit through faith (Galatians 3:13–14).
 - Vorschlag DE: Christus trug an unserer Stelle den Fluch des Gesetzes, damit Abrahams Segen in ihm zu den Völkern käme und wir den verheissenen Geist durch den Glauben empfingen (Galater 3,13–14).
 - Gewicht: kleiner Hinweis
+
+### Teil 49, Der Hintergrund
+- Im Englischen steht: Paul wrote from prison, probably in Rome around AD 60–62. It may have been a circular letter for several churches around Ephesus.
+- Problem: Die beiden vorsichtigen Formulierungen sind angemessen. Ein Grund für die Rundbrief-Hypothese sollte genannt werden: Die Ortsangabe fehlt in einigen frühen Handschriften (darunter P46 und die ursprünglichen Hände von Sinaiticus und Vaticanus). Das beweist die Hypothese nicht; die überlieferte Bezeichnung Epheser bleibt ein ernst zu nehmendes Zeugnis.
+- Beleg: Epheser 1,1; 3,1; 4,1; 6,20–22; New Oxford Annotated Bible, Einleitung zum Epheserbrief; für den Handschriftenbefund siehe die genannten frühen Zeugen.
+- Vorschlag EN: Paul wrote from prison, probably in Rome around AD 60–62. Since some early manuscripts lack the words ‘in Ephesus’ in 1:1, it may have been a letter intended for several churches.
+- Vorschlag DE: Paulus schrieb aus dem Gefängnis, wahrscheinlich um 60–62 n. Chr. in Rom. Da in einigen frühen Handschriften in 1,1 die Ortsangabe ‹in Ephesus› fehlt, war der Brief möglicherweise für mehrere Gemeinden bestimmt.
+- Gewicht: kleiner Hinweis
+
+### Teil 49, Der Aufbau, Kapitel 1–3
+- Im Englischen steht: Jews and Gentiles are now one body.
+- Problem: Die Aussage ist richtig, aber Epheser 2 erklärt, dass die Versöhnung beider mit Gott durch das Kreuz gerade die Grundlage ihrer Einheit ist. Diese horizontale und vertikale Versöhnung gehört zu den zentralen Gedanken des Briefes.
+- Beleg: Epheser 2,11–22; 3,6.
+- Vorschlag EN: Through the cross Christ reconciled Jewish and Gentile believers to God in one body, making peace between them.
+- Vorschlag DE: Durch das Kreuz hat Christus Gläubige aus den Juden und aus den Völkern in einem Leib mit Gott versöhnt und Frieden zwischen ihnen geschaffen.
+- Gewicht: wichtig
+
+### Teil 49, Der Aufbau, Kapitel 4–6
+- Im Englischen steht: Wives and husbands, children and parents, slaves and masters, live as those who belong to Christ.
+- Problem: Der Satz könnte wie eine neutrale Bestätigung der damaligen Sklaverei gelesen werden. Paulus spricht Versklavte als verantwortliche Menschen an und verpflichtet ihre Herren ausdrücklich, Drohungen zu unterlassen. Bei den Eheleuten ist die sich hingebende Liebe des Mannes ausdrücklich zentral; die Haushaltsanweisungen stehen im Zusammenhang von 5,21 und der Ehrfurcht vor Christus.
+- Beleg: Epheser 5,21–33; 6,1–9; insbesondere 6,9.
+- Vorschlag EN: Christ governs life in the household: husbands are to love their wives as Christ loved the church, parents must not provoke their children, and enslaved believers and their masters answer to the same Lord, who shows no partiality.
+- Vorschlag DE: Christus bestimmt das Leben im Haus: Männer sollen ihre Frauen lieben, wie Christus die Gemeinde geliebt hat. Eltern sollen ihre Kinder nicht zum Zorn reizen. Versklavte Gläubige und ihre Herren sind demselben Herrn verantwortlich, der niemanden bevorzugt.
+- Gewicht: wichtig
+
+### Teil 49, Die Waffenrüstung Gottes
+- Im Englischen steht: Paul’s armour (Ephesians 6:10–18) is not a set of techniques, but the gospel itself applied: the truth that holds everything together, the righteousness of Christ given to us and lived out, the readiness that comes from the gospel of peace, faith that trusts God’s promises when the enemy attacks, the assurance of salvation guarding the mind, and the word of God, the only offensive weapon, all taken up in prayer.
+- Problem: Die Abgrenzung von Techniken ist hilfreich, aber Paulus verbindet die Waffenrüstung mit Gottes eigener Rüstung im Alten Testament. Es geht darum, in der Kraft des Herrn gegen die geistlichen Mächte standzuhalten, nicht lediglich um die Anwendung des Evangeliums mit eigenen Kräften. Zudem nennt Paulus das Schwert nicht die einzige Angriffswaffe; auch ein Schwert dient der Abwehr, und der wiederholte Auftrag ist Standhalten.
+- Beleg: Epheser 6,10–18; Jesaja 11,5; 52,7; 59,17.
+- Vorschlag EN: The armour of God is not a set of techniques for spiritual warfare, but God’s provision for standing firm in his strength: truth, righteousness, readiness from the gospel of peace, faith, salvation and the word of God, the sword of the Spirit. All this is accompanied by prayer.
+- Vorschlag DE: Die Waffenrüstung Gottes ist keine Sammlung von Techniken für den geistlichen Kampf. Gott gibt sie uns, damit wir in seiner Kraft standhalten: Wahrheit, Gerechtigkeit, Bereitschaft durch das Evangelium des Friedens, Glaube, Heil und das Wort Gottes, das Schwert des Geistes. Zu all dem gehört das Gebet.
+- Gewicht: wichtig
+
+### Teil 49, Die Waffenrüstung Gottes
+- Im Englischen steht: Paul’s armour (Ephesians 6:10–18) is not a set of techniques, but the gospel itself applied: the truth that holds everything together, the righteousness of Christ given to us and lived out, the readiness that comes from the gospel of peace, faith that trusts God’s promises when the enemy attacks, the assurance of salvation guarding the mind, and the word of God, the only offensive weapon, all taken up in prayer.
+- Problem: Der Brustpanzer lässt sich auf die geschenkte Gerechtigkeit und gerechten Wandel beziehen; die genaue Zuordnung ist jedoch nicht ausdrücklich gemacht. Ebenso steht beim Helm Heil, nicht ausdrücklich Heilsgewissheit oder Schutz der Gedanken. Die Deutungen sind mögliche Anwendungen der Bilder, keine unmittelbaren Erklärungen durch Paulus.
+- Beleg: Epheser 6,14.17; 4,24–25; 5,9; Jesaja 59,17; 1. Thessalonicher 5,8.
+- Vorschlag EN: The breastplate of righteousness reminds us of God’s righteousness and the righteous life he calls us to live; the helmet of salvation reminds us of his saving protection.
+- Vorschlag DE: Der Brustpanzer der Gerechtigkeit erinnert uns an Gottes Gerechtigkeit und an das gerechte Leben, zu dem er uns ruft. Der Helm des Heils erinnert uns daran, dass Gott uns rettet und bewahrt.
+- Gewicht: kleiner Hinweis
+
+### Teil 49, Christus im Epheserbrief
+- Im Englischen steht: Everything God gives, he gives in Christ, and everything will be united in him (Ephesians 1:10).
+- Problem: Der erste Halbsatz sollte auf die Heilsgaben im Zusammenhang begrenzt werden. V. 10 spricht von der Zusammenfassung aller Dinge unter Christus. Das bedeutet nicht, dass jede Person oder jede geistliche Macht erlöst wird; Christus ist auch über seine Feinde erhöht.
+- Beleg: Epheser 1,3–14.20–23; 2,1–3; 5,5–6; 6,12.
+- Vorschlag EN: Every saving blessing God gives his people is found in Christ, and God’s purpose is to bring all things in heaven and on earth under him (Ephesians 1:10).
+- Vorschlag DE: Jede Segnung des Heils, die Gott seinem Volk schenkt, findet sich in Christus. Gott hat sich vorgenommen, alles im Himmel und auf der Erde unter Christus als Haupt zusammenzubringen (Epheser 1,10).
+- Gewicht: wichtig
