@@ -136,3 +136,110 @@
 - Beleg: Für diese konkrete Begebenheit liegt mir keine überprüfbare Quelle vor.
 - Vorschlag: EN Imagine a man in his fifties who has always struggled to read. As he watches a friend being baptised, he turns to his wife and says, ‘I understood that.’ DE Stell dir einen Mann vor, der schon über fünfzig ist und dem das Lesen immer schwergefallen ist. Als er die Taufe eines Freundes miterlebt, sagt er zu seiner Frau: ‹Das habe ich verstanden.›
 - Gewicht: kleiner Hinweis
+
+## Teil 2
+
+### Teil 2, Die Frage in Rom
+- Im Englischen steht: Some Christians in Rome were asking a dangerous question.
+- Problem: Paulus formuliert selbst einen möglichen Einwand gegen 5,20–21. Dass einzelne römische Christen ihn tatsächlich erhoben, erfahren wir nicht. Seine erste Antwort in 6,2 ist für den ganzen Abschnitt entscheidend. Erst danach erinnert er an die Taufe.
+- Beleg: Römer 3,8 und 6,1–3.15.
+- Vorschlag: EN Paul anticipates a dangerous question. His answer begins with what has happened to us: we died to sin. He reminds the Romans of their baptism. DE Paulus greift eine gefährliche Frage vorweg. Seine Antwort beginnt mit dem, was mit uns geschehen ist. Wir sind der Sünde gestorben. Daran erinnert er die Christen in Rom anhand ihrer Taufe.
+- Gewicht: wichtig
+
+### Teil 2, Wasser und Geist
+- Im Englischen steht: Baptism is a picture of union with Christ.
+- Problem: ‹Picture› allein bleibt hinter dem begründenden ‹durch die Taufe› zurück. Die gemeinsame Erfahrung der Adressaten spricht für die vollzogene Wassertaufe. Eine Deutung auf das Wirken des Geistes will der wirklichen Vereinigung gerecht werden. Die Alternative ist zu eng. Paulus kann vom sichtbaren Geschehen und der bezeichneten Wirklichkeit zusammen sprechen. Der Geist wird in 6,3–4 nicht ausdrücklich genannt, ebenso wenig die Bewegung unter Wasser.
+- Beleg: Römer 6,2–6 und 8,9–11. Galater 3,26–28. Kolosser 2,12.
+- Vorschlag: EN Paul reminds them of the baptism they received. He speaks of the sign together with the reality it declares. Those who belong to Christ have truly died with him. DE Paulus erinnert sie an die Taufe, die sie empfangen haben. Er spricht vom Zeichen und von dem, was es bezeugt, in einem Atemzug. Wer Christus gehört, ist wirklich mit ihm gestorben.
+- Gewicht: wichtig
+
+### Teil 2, Vereinigung und Siegel
+- Im Englischen steht: Baptism does not create that union; faith receives it.
+- Problem: Die baptistische Folgerung braucht einen eigenen Beleg. Römer 6 klärt weder den genauen Zeitpunkt noch das Verhältnis von Geist, Glaube und Wasser isoliert. Der Geist verbindet uns mit Christus. Der Glaube ist empfangend. ‹Seals it› geht über 1689, 29.1 hinaus und klingt wie eine Bestätigung der tatsächlichen Wiedergeburt jedes Täuflings. Den Unterschied zu Westminster aus Teil 1 hier durchhalten.
+- Beleg: 1689, 27.1, 28.1 und 29.1. Galater 3,26–27. Kolosser 2,12. Epheser 1,13–14.
+- Vorschlag: EN We understand the Spirit to unite us to Christ. We receive Christ by faith. Baptism makes this fellowship visible and calls us to live in it. DE Wir sind überzeugt, dass der Geist uns mit Christus vereint. Wir empfangen Christus im Glauben. Die Taufe macht diese Gemeinschaft sichtbar und ruft uns auf, aus ihr zu leben.
+- Gewicht: wichtig
+
+### Teil 2, Schon jetzt und noch ausstehend
+- Im Englischen steht: What happened to Christ counts as having happened to those who belong to him: his death is their death, his rising their rising.
+- Problem: Vers 4 zielt auf den neuen Wandel, Verse 5 und 8 blicken auch nach vorn. Wer die Auferstehung ausschliesslich in die Vergangenheit verlegt, verliert die leibliche Hoffnung. Für Angefochtene ist ebenso wichtig, dass die Herrschaft der Sünde gebrochen ist, obwohl Versuchung bleibt.
+- Beleg: Römer 6,4–14 und 8,11.23. Kolosser 3,1–5.
+- Vorschlag: EN Christ’s risen life shapes how we live now. One day God will raise our bodies too. Sin still tempts us, but we no longer owe it obedience. DE Das Leben des auferstandenen Christus prägt uns schon jetzt. Eines Tages wird Gott auch unseren Leib auferwecken. Die Sünde versucht uns noch, aber wir müssen ihr nicht mehr gehorchen.
+- Gewicht: wichtig
+
+### Teil 2, Warum Jesus zu Johannes kam
+- Im Englischen steht: But he stepped into the water among sinners, taking his place with them.
+- Problem: Die Solidarität mit Sündern ist eine verständliche Deutung. Ausgerechnet Jesu eigene Antwort an Johannes fehlt. Sie macht deutlich, dass er dem Willen des Vaters entspricht. Am Ufer steht der Sohn. Die Stimme kommt vom Himmel, der Geist kommt auf ihn herab. Diese Unterscheidung ist anschaulicher als eine gemeinsame Ortsangabe.
+- Beleg: Matthäus 3,13–17.
+- Vorschlag: EN Jesus tells John that together they must do all that God requires. As the Son comes out of the water, the Spirit descends upon him and the Father speaks from heaven. DE Jesus erklärt Johannes, dass sie gemeinsam alles tun sollen, was Gott von ihnen verlangt. Als der Sohn aus dem Wasser steigt, kommt der Geist auf ihn herab, und der Vater spricht vom Himmel.
+- Gewicht: wichtig
+
+### Teil 2, Die andere Taufe
+- Im Englischen steht: He was speaking of the cross.
+- Problem: Das Leiden Jesu ist gut begründet. ‹Dreaded› verengt die Bedrängnis aus Lukas 12,50 auf Furcht. Psalm 42 beschreibt die Not eines Beters, der nach Gott verlangt. Jona betet aus dem Fisch und blickt auf die Fluten zurück. Keiner der Texte erklärt Jesu Tod als stellvertretendes Strafleiden. Dafür braucht es einen eigenen Beleg. Bei Jona die abweichende Verszählung beachten.
+- Beleg: Lukas 12,49–53. Markus 10,38–39.45. Psalm 42,6–11. Jona 2,1–4. Jesaja 53,4–6. 1. Petrus 2,24.
+- Vorschlag: EN Jesus called the suffering ahead of him a baptism. The psalmist and Jonah describe distress in the language of waves. At the cross Jesus bore our sins in our place. DE Jesus nannte das Leiden, das vor ihm lag, eine Taufe. Der Psalmdichter und Jona beschreiben ihre Not im Bild der Wellen. Am Kreuz trug Jesus stellvertretend unsere Sünden.
+- Gewicht: wichtig
+
+### Teil 2, Die Sintflut
+- Im Englischen steht: In Noah’s day eight people “were brought safely through water” (1 Peter 3:20), and Peter says that baptism “corresponds to this” (1 Peter 3:21).
+- Problem: Das Gegenbild wird genannt, die für den Leser überraschende Hauptaussage von Vers 21 ausgespart. Petrus verbindet die Rettung ausdrücklich mit der Auferstehung Jesu. Wer das hier schon sagt, muss die schwierige Gewissensformulierung nicht zweimal ausführlich erklären.
+- Beleg: 1. Petrus 3,18–22. Vgl. Teil 3 zur Wiedergeburt.
+- Vorschlag: EN Peter goes so far as to say that baptism saves. He immediately directs us beyond outward washing to the resurrection of Jesus Christ. We return to his words in chapter 3. DE Petrus geht so weit zu sagen, dass die Taufe rettet. Dabei lenkt er unseren Blick über die äussere Waschung hinaus auf die Auferstehung Jesu Christi. In Teil 3 kommen wir darauf zurück.
+- Gewicht: wichtig
+
+### Teil 2, Das Rote Meer
+- Im Englischen steht: The waters that destroyed God’s enemies carried his people through.
+- Problem: Noahs Familie war in der Arche, Israel ging auf trockenem Boden. Bei Paulus gehören Wolke und Meer zusammen. Die Pointe ist eine Warnung an Getaufte. Alle empfingen dieselben Vorrechte, doch die meisten kamen in der Wüste um. Gerade diese Warnung schützt vor falscher Sicherheit.
+- Beleg: 1. Mose 7,17–23. 2. Mose 14,21–31. 1. Korinther 10,1–12.
+- Vorschlag: EN God brought Israel through the sea on dry ground. Paul warns us that all passed through, yet most later fell in the wilderness. Baptism gives us no licence to presume on God’s grace. DE Gott führte Israel trockenen Fusses durchs Meer. Paulus warnt uns. Alle kamen hindurch, doch die meisten kamen später in der Wüste um. Unsere Taufe gibt uns keinen Freibrief, mit Gottes Gnade zu spielen.
+- Gewicht: wichtig
+
+### Teil 2, Die sanfte Taufe
+- Im Englischen steht: When a believer goes down under the water, it is like a burial.
+- Problem: Hier kippt das Bild in eine körperliche Ursache. Dass niemand ertrinkt, ist keine Verheissung des Kreuzes. Der Schlusssatz ist als dichterische Verdichtung stark, wenn klar ist, dass der Gegensatz zwischen dem erlittenen Gericht und dem empfangenen Zeichen liegt.
+- Beleg: Markus 10,38–39.45. Römer 8,1–4.
+- Vorschlag: EN Christ bore the judgment. What we receive in baptism is a gentle sign of his mercy. DE Christus hat das Gericht getragen. In der Taufe empfangen wir ein sanftes Zeichen seiner Barmherzigkeit.
+- Gewicht: wichtig
+
+### Teil 2, Besprengen und Waschen
+- Im Englischen steht: God had promised through Ezekiel, “I will sprinkle clean water on you, and you shall be clean from all your uncleannesses” (Ezekiel 36:25).
+- Problem: Ja, das reformierte Argument für Besprengung sollte ausdrücklich vorkommen. Hesekiel verheisst dem zerstreuten Israel Reinigung von Götzendienst, ein neues Herz und den Geist. Die Verbindung mit der Taufe ist eine theologische Folgerung. Die Stelle schreibt weder die Taufform vor noch entscheidet sie über Säuglinge. Hebräer unterscheidet zudem das besprengte Herz vom gewaschenen Leib. Eine Taufanspielung ist plausibel, der Zugang zu Gott durch Jesu Blut ist der Hauptgedanke.
+- Beleg: Hesekiel 36,22–28. Hebräer 9,13–14 und 10,19–22. Westminster 28.3.
+- Vorschlag: EN Some Reformed Christians point to this promise to explain why sprinkling fittingly portrays cleansing. We agree that it does. Ezekiel describes what God will do for his people without prescribing how the church must baptise. DE Manche reformierte Christen erklären mit dieser Verheissung, warum das Besprengen die Reinigung treffend darstellt. Darin stimmen wir ihnen zu. Hesekiel beschreibt Gottes Handeln an seinem Volk, ohne der Gemeinde die Form der Taufe vorzuschreiben.
+- Gewicht: wichtig
+
+### Teil 2, Was vollendet ist
+- Im Englischen steht: But a believer who feels stained can remember the day he was washed in Christ’s name, and know that what it signified is complete.
+- Problem: Der Trost ist wertvoll. Offen bleibt, ob ‹complete› auch die Heiligung und die tägliche Umkehr meint. Johannes spricht vom Wandel im Licht und gleich danach vom Bekennen konkreter Sünde. Wer sich an keine Taufe erinnern kann, braucht denselben Zugang zu Christus.
+- Beleg: 1. Johannes 1,6–2,2. Hebräer 10,10–14.
+- Vorschlag: EN When guilt weighs on you, bring your sin to Christ. His sacrifice is complete. Your baptism points you to him even if your memory of that day is dim. DE Wenn Schuld dich bedrückt, bring deine Sünde zu Christus. Sein Opfer ist vollbracht. Auf ihn weist deine Taufe dich hin, auch wenn du dich kaum an diesen Tag erinnerst.
+- Gewicht: wichtig
+
+### Teil 2, Der eine Name
+- Im Englischen steht: Notice: one name, not three names.
+- Problem: Der Singular stimmt. Gewicht hat die gemeinsame Zuordnung von Vater, Sohn und Geist zu diesem Namen. Die ganze Trinitätslehre lässt sich nicht aus einer grammatischen Einzahl beweisen. Das Brautbild hängt von einer regionalen Namenspraxis ab und bleibt am besten ausdrücklich ein Beispiel.
+- Beleg: Matthäus 28,18–20 und 3,16–17.
+- Vorschlag: EN Jesus names the Father, the Son and the Holy Spirit together in the one name into which we are baptised. DE Jesus nennt den Vater, den Sohn und den Heiligen Geist zusammen, wenn er von dem einen Namen spricht, auf den wir getauft werden.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Christus angezogen
+- Im Englischen steht: Baptism is like being clothed in Christ, so that when God looks at us he sees his Son.
+- Problem: ‹He sees his Son› kann klingen, als sähe der Vater uns selbst oder unsere Sünde nicht mehr. Paulus spricht von der Gotteskindschaft durch den Glauben, gemeinsamer Zugehörigkeit zu Christus und Abrahams Erbe. Das ist persönlich tröstlicher und näher am Gedankengang.
+- Beleg: Galater 3,26–29 und 4,4–7.
+- Vorschlag: EN Clothed with Christ, we are welcomed by the Father as his children. Together we belong to Christ and share in the promised inheritance. DE Mit Christus bekleidet, sind wir dem Vater als seine Kinder willkommen. Gemeinsam gehören wir Christus und haben Anteil am verheissenen Erbe.
+- Gewicht: wichtig
+
+### Teil 2, Geist, Gemeinde und Tisch
+- Im Englischen steht: The Spirit’s work joins every believer to Christ’s body, and water baptism is the visible doorway into the local church that is the visible form of that body.
+- Problem: 1. Korinther 12,13 betont die Einheit über Herkunft und Stand hinweg. Ob Paulus unmittelbar von der Geistestaufe oder auch vom sichtbaren Taufgeschehen spricht, ist umstritten. Eine Aufnahmeordnung gibt er hier nicht. Apostelgeschichte 2 zeigt das gewöhnliche Miteinander, beim Äthiopier wird keine versammelte Ortsgemeinde erwähnt. Die absolute Frage am Schluss entsprechend öffnen. Aus dem Normalfall folgt keine Entscheidung über Gäste mit Säuglingstaufe.
+- Beleg: 1. Korinther 12,12–27. Apostelgeschichte 2,41–42 und 8,35–39. 1689, 26.6.
+- Vorschlag: EN By one Spirit believers of every background belong to one body. Baptism normally marks their welcome into a local congregation. Even on a lonely road, as with the Ethiopian, baptism points beyond the individual. Why does baptism concern the whole church? DE Durch den einen Geist gehören Gläubige jeder Herkunft zu einem Leib. Gewöhnlich nimmt die Gemeinde vor Ort sie bei der Taufe in ihre Gemeinschaft auf. Selbst auf einsamer Strasse wie beim Äthiopier weist die Taufe über den Einzelnen hinaus. Warum geht die Taufe die ganze Gemeinde an?
+- Gewicht: wichtig
+
+### Teil 2, Ein Begräbnis und ein Geburtstag
+- Im Englischen steht: A man in his thirties came to faith after years of drugs and broken relationships.
+- Problem: Die Geschichte ist eindrücklich, aber als Tatsachenbericht samt innerem Monolog und späterer Erinnerung ohne Herkunft für mich nicht prüfbar. Falls konstruiert, am Anfang kennzeichnen. ‹Geburtstag› bleibt dann klar ein Bild für erlebte Freude.
+- Beleg: Keine Quellenangabe in der Vorlage.
+- Vorschlag: EN Imagine a man in his thirties who has come to faith after years of drug use and broken relationships. DE Stell dir einen Mann vor, der nach Jahren voller Drogen und zerbrochener Beziehungen zum Glauben kommt. Er ist über dreissig.
+- Gewicht: kleiner Hinweis
