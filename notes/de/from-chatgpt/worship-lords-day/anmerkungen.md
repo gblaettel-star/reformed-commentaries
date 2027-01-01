@@ -168,7 +168,7 @@
 - Gewicht: wichtig
 
 ### Teil 2, Was Mose verbietet
-- Im Englischen steht: Moses forbade it: “Everything that I command you, you shall be careful to do.
+- Im Englischen steht: Moses forbade it: “Everything that I command you, you shall be careful to do. You shall not add to it or take from it” (Deuteronomy 12:32).
 - Problem: Der Zusammenhang ist entscheidend. Israel darf die Riten der Völker nicht für den Herrn übernehmen. Als Extrem wird das Verbrennen der Kinder genannt. Der abschliessende Satz fordert Gehorsam gegenüber dem ganzen Gebot. Damit ist noch nicht jede kulturelle Form wie Sprache und Melodie ausgeschlossen. Die Verszählung variiert im deutschen Sprachraum. Bei der vorgegebenen Referenz bleiben.
 - Beleg: 5. Mose 12,28–32, in manchen deutschen Ausgaben 12,28–31 und 13,1. 1689, 1.6 und 22.1.
 - Vorschlag: EN Moses forbade Israel to copy the nations’ worship of their gods and offer it to the Lord. Every culture gives us a language and tunes. Scripture judges what we do with them. DE Mose verbot Israel, die Art, wie die Völker ihren Göttern dienten, auf die Verehrung des Herrn zu übertragen. Jede Kultur gibt uns eine Sprache und Melodien. An der Schrift prüfen wir, wie wir sie gebrauchen.
@@ -196,7 +196,7 @@
 - Gewicht: wichtig
 
 ### Teil 2, Geld zurücklegen
-- Im Englischen steht: So what has God commanded for gathered worship? The New Testament shows the essential elements: the reading of Scripture (1 Timothy 4:13), preaching (2 Timothy 4:2), prayer (1 Timothy 2:1), singing psalms, hymns and spiritual songs (Colossians 3:16), baptism and the Lord’s Supper (Matthew 28:19; 1 Corinthians 11:23–26), giving (1 Corinthians 16:2) and the confession of faith.
+- Im Englischen steht: The New Testament shows the essential elements: the reading of Scripture (1 Timothy 4:13), preaching (2 Timothy 4:2), prayer (1 Timothy 2:1), singing psalms, hymns and spiritual songs (Colossians 3:16), baptism and the Lord’s Supper (Matthew 28:19; 1 Corinthians 11:23–26), giving (1 Corinthians 16:2) and the confession of faith.
 - Problem: 1. Korinther 16,2 regelt die planmässige Hilfe für Jerusalem. ‹Bei sich› lässt gerade an privates Zurücklegen denken. Andere verweisen auf die Absicht, dass bei der Ankunft keine Sammlungen mehr nötig sein sollen. Ein verbindlicher Zeitpunkt im Ablauf der Versammlung ist nicht belegt. In Teil 3 begründet 2. Korinther 9 den gottesdienstlichen Charakter der Gabe besser.
 - Beleg: 1. Korinther 16,1–4. 2. Korinther 9,7–13. Hebräer 13,16.
 - Vorschlag: EN Paul asks each believer to set money aside regularly for those in need. Such giving honours God. The passage does not prescribe when an offering must be collected during a service. DE Paulus bittet jeden Gläubigen, regelmässig Geld für Bedürftige zurückzulegen. Damit ehren wir Gott. Wann während des Gottesdienstes eine Kollekte eingesammelt werden soll, schreibt diese Stelle nicht vor.
@@ -228,4 +228,90 @@
 - Problem: Die Geschichte fragt am Ende zu Recht nach Treue und begründet die Entscheidung vorher mit dem Gefühl grösserer Nähe. Das kann die eigene Pointe unterlaufen. Ein konkretes Ergebnis des gemeinsamen Lesens oder Singens wäre aussagekräftiger. Auch ein kurzer Predigttext oder ein Filmformat lässt sich nicht allein anhand seiner Dauer bewerten.
 - Beleg: 1. Korinther 14,26. Kolosser 3,16. Illustratives Beispiel.
 - Vorschlag: EN Over time people who used to listen in silence begin to sing, and the congregation learns to pray for needs they had overlooked. DE Mit der Zeit singen Menschen mit, die früher nur zuhörten. Die Gemeinde lernt, für Nöte zu beten, die sie vorher übersehen hatte.
+- Gewicht: kleiner Hinweis
+
+## Teil 3
+
+### Teil 3, Gott spricht zuerst
+- Im Englischen steht: Worship begins with God’s invitation, often a call to worship from Scripture.
+- Problem: Als theologischer Grundgedanke überzeugt der Einstieg. 1. Johannes 1,9 ist eine Zusage an Menschen, die ihre Sünde bekennen. Johannes schreibt dort keine liturgische Reihenfolge vor. Landeskirchliche Leser kennen die öffentliche Vergebungszusage, andere hören sie vor allem in Gebet und Predigt. Beide Formen lassen sich ohne Abstriche beim Inhalt ansprechen.
+- Beleg: 1. Johannes 1,5–2,2. Hebräer 10,19–25.
+- Vorschlag: EN In some churches the congregation confesses its sins together and hears a promise of forgiveness read aloud. In others these words come in prayer or preaching. Our confidence rests on Christ in either case. DE In manchen Gemeinden bekennen alle miteinander ihre Sünden und hören, wie ihnen Vergebung zugesprochen wird. In anderen begegnet ihnen diese Zusage im Gebet oder in der Predigt. In beiden Fällen gründet unsere Zuversicht auf Christus.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Wer las und wie lange?
+- Im Englischen steht: They stood as it was opened, worshipped and listened from early morning until midday.
+- Problem: Esra liest vom frühen Morgen bis zum Mittag vor Männern, Frauen und allen, die verstehen können. Beim Öffnen des Buches stehen die Menschen auf. Beim Anbeten beugen sie sich zur Erde. Ob sie ununterbrochen standen, wird nicht gesagt. Vers 8 wechselt zur Mehrzahl und folgt auf die Nennung der Leviten. Die bisherige Zurückhaltung zur Arbeitsteilung ist richtig. Ob sie zusätzlich übersetzten, ist umstritten.
+- Beleg: Nehemia 8,1–8. [Übersetzungskommentar zu Nehemia 8,8](https://tips.translation.bible/story/translation-commentary-on-nehemiah-88/).
+- Vorschlag: EN Ezra read from early morning until noon to everyone able to understand. When he opened the book the people stood up. They bowed in worship, and the Levites helped them understand what was read. DE Esra las vom frühen Morgen bis zum Mittag allen vor, die das Gelesene verstehen konnten. Als er das Buch öffnete, erhob sich das Volk. Die Menschen beugten sich in Anbetung nieder, und die Leviten halfen ihnen, das Gelesene zu verstehen.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Warum aus Tränen ein Fest wurde
+- Im Englischen steht: The people wept, then celebrated, because they had understood.
+- Problem: Die knappe Folge lässt die seelsorgerliche Wende aus. Nehemia, Esra und die Leviten erklären den Tag für heilig und ermutigen zum Fest und zum Teilen mit Unvorbereiteten. Das ist ein besonders schönes Bindeglied zum Abschnitt über das Geben. ‹The root› klingt zudem wie die Behauptung einer nachweisbaren Entstehungsgeschichte der Auslegungspredigt. Ein biblisches Vorbild genügt.
+- Beleg: Nehemia 8,9–12.
+- Vorschlag: EN When the people wept, their leaders urged them to celebrate the holy day and share with those who had nothing ready. Here is an early example of reading God’s word and explaining it so that people can live by it. DE Als die Menschen weinten, ermutigten die Leiter sie, den heiligen Tag zu feiern und mit denen zu teilen, die nichts vorbereitet hatten. Hier sehen wir ein frühes Vorbild dafür, Gottes Wort so vorzulesen und zu erklären, dass Menschen danach leben können.
+- Gewicht: wichtig
+
+### Teil 3, Wie Timotheus rettet
+- Im Englischen steht: Then he urged, “Keep a close watch on yourself and on the teaching. Persist in this, for by so doing you will save both yourself and your hearers” (1 Timothy 4:16).
+- Problem: ‹It is a matter of life and death› unterstreicht die Dringlichkeit, erklärt aber nicht, wie Timotheus sich selbst und seine Hörer retten kann. Gott ist der Retter. Timotheus ist selbst auf das Evangelium angewiesen, das er weitergibt. Gott gebraucht sein Bleiben in Lehre und Leben, um ihn und seine Hörer im Glauben zu bewahren. Keine Erfolgsgarantie für jeden Zuhörer.
+- Beleg: 1. Timotheus 1,15–16 und 2,3–6 und 4,10.12–16. 2. Timotheus 3,14–15.
+- Vorschlag: EN Timothy needs the same gospel as his hearers. God is the Saviour, and he uses Timothy’s perseverance in living and teaching that gospel to keep both him and his hearers in the faith. DE Timotheus braucht dasselbe Evangelium wie seine Hörer. Gott ist der Retter. Er gebraucht die Treue, mit der Timotheus das Evangelium lebt und lehrt, um ihn und seine Hörer im Glauben zu bewahren.
+- Gewicht: wichtig
+
+### Teil 3, Gottes Wort und die Stimme des Predigers
+- Im Englischen steht: It is God speaking through a messenger, explaining his word and applying it to his people. “So faith comes from hearing, and hearing through the word of Christ” (Romans 10:17).
+- Problem: Ohne Einschränkung kann der Satz jede Deutung und jeden persönlichen Rat mit Gottes eigener Autorität ausstatten. Der Prediger bleibt auch in der Anwendung fehlbar. Die Gemeinde darf und soll prüfen. Damit schützen wir Gewissen und halten zugleich daran fest, dass Gott durch die treue Auslegung seines gegebenen Wortes heute spricht. Eine zusätzliche Offenbarung wird nicht beansprucht.
+- Beleg: 2. Timotheus 3,14–4,5. Apostelgeschichte 17,11. 1. Petrus 4,11. 1689, 1.1.6.10.
+- Vorschlag: EN God addresses us through his written word as the preacher faithfully explains and applies it. The preacher brings no new revelation. We test what he says by Scripture, including the applications he draws. DE Gott spricht uns durch sein geschriebenes Wort an, wenn der Prediger es treu erklärt und auf unser Leben bezieht. Der Prediger bringt keine neue Offenbarung. Wir prüfen an der Bibel, was er sagt, auch die Schlüsse, die er für unser Leben zieht.
+- Gewicht: wichtig
+
+### Teil 3, Römer 10,17
+- Im Englischen steht: “So faith comes from hearing, and hearing through the word of Christ” (Romans 10:17).
+- Problem: Die vorgegebene Elberfelder hat ‹Verkündigung› und ‹Gottes Wort›. Der englische Text liest mit vielen heutigen Ausgaben das Wort Christi. Hinter dem zweiten Unterschied steht eine echte Textvariante. Im Lesetext habe ich den vorgegebenen Wortlaut beibehalten. Inhaltlich hilft der Zusammenhang mehr als ein textkritischer Exkurs. Paulus spricht von der gesandten Verkündigung der guten Nachricht von Christus, nicht ausschliesslich von der Sonntagskanzel.
+- Beleg: Römer 10,8–17. [Textkritische Anmerkung zu Römer 10,17](https://classic.net.bible.org/verse.php/verse.php?book=Rom&chapter=10&verse=17).
+- Vorschlag: EN Paul is tracing how people come to trust Christ. Someone is sent, the good news of Christ is proclaimed, and people hear it. This is why the church gives such weight to preaching the gospel. DE Paulus zeigt, wie Menschen zum Glauben an Christus kommen. Jemand wird gesandt, die gute Nachricht von Christus wird verkündigt, und Menschen hören sie. Darum hat die Verkündigung des Evangeliums in der Gemeinde solches Gewicht.
+- Gewicht: wichtig
+
+### Teil 3, Das Gebet für alle Menschen
+- Im Englischen steht: The aim is a peaceful life and the salvation of the lost, because God “desires all people to be saved and to come to the knowledge of the truth” (1 Timothy 2:4).
+- Problem: Vers 2 nennt unmittelbar das ruhige Leben in Gottesfurcht und Würde. Verse 3–7 begründen die Weite des Gebets mit Gottes Heilswillen, dem einen Mittler und der Sendung zu den Völkern. Reformierte Ausleger betonen teils alle Gruppen einschliesslich der Herrschenden, teils unterscheiden sie Gottes Wohlgefallen an der Umkehr und seinen erwählenden Ratschluss. Die beiden Ansätze nicht verwechseln. Weder Allversöhnung noch eine Einschränkung unserer Fürbitte auf vermutete Erwählte folgt. ‹First› bezeichnet keine zwingende Position im Ablauf.
+- Beleg: 1. Timotheus 2,1–7. Epheser 1,4–5. 2. Timotheus 2,10. 1689, 3.5–6.
+- Vorschlag: EN Paul asks us to pray even for those who rule us, so that we may live peaceably and honour God. There is one God and one mediator for humanity, Jesus Christ. God’s election gives us no reason to leave anyone out of our prayers. DE Paulus bittet uns, selbst für die Regierenden zu beten, damit wir in Frieden leben und Gott ehren können. Es gibt einen Gott und einen Mittler für die Menschen, Jesus Christus. Gottes Erwählung gibt uns keinen Grund, irgendjemanden von unserer Fürbitte auszuschliessen.
+- Gewicht: wichtig
+
+### Teil 3, Wird das Gebet überall vernachlässigt?
+- Im Englischen steht: Congregational prayer has a missionary heart, and it is one of the most neglected parts of worship today.
+- Problem: Für eine Rangfolge der am meisten vernachlässigten Teile fehlt eine Grundlage. Die gute Absicht lässt sich als konkrete Frage formulieren, die eine Gemeinde mit festen Fürbitten ebenso anspricht wie eine mit freiem Gebet. In 2. Korinther 9 ist es übrigens gerade die Hilfe, die bei den Empfängern Dank an Gott weckt. Auch das lässt sich im Gebet aufnehmen.
+- Beleg: 1. Timotheus 2,1–2. 2. Korinther 9,11–14.
+- Vorschlag: EN Whose needs do we bring before God together? Do we pray for people beyond our own circle, including rulers and those who have never heard of Christ? DE Wessen Nöte bringen wir gemeinsam vor Gott? Beten wir auch für Menschen ausserhalb unseres Kreises, für Regierende und für Menschen, die noch nie von Christus gehört haben?
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Zeichen und Segen
+- Im Englischen steht: In baptism and the Lord’s Supper God confirms his promises to believers in visible signs.
+- Problem: ‹Confirms his promises to believers› ist sorgfältiger als die englische Überschrift ‹God seals›. Das Bekenntnis von 1689 nennt die Taufe ein Zeichen und spricht beim Mahl ausdrücklich von der Bestätigung des Glaubens. Darum im Deutschen ‹bestätigt›. 4. Mose 6 gilt zunächst Aaron und seinen Söhnen für Israel. Als christliche Parallele eignet sich der apostolische Segen. Ein Segen am Schluss ist keine überall gebotene Reihenfolge.
+- Beleg: 4. Mose 6,22–27. 2. Korinther 13,13 nach Elberfelder Zählung, in anderen Ausgaben Vers 14. 1689, 14.1, 29.1 und 30.1. ‹Taufe und Abendmahl›, Teil 1.
+- Vorschlag: EN God strengthens our faith through baptism and the Lord’s Supper. Many churches close with a blessing, using words God gave Israel’s priests or a blessing from an apostolic letter. DE Gott stärkt unseren Glauben durch Taufe und Abendmahl. Viele Gemeinden schliessen mit einem Segen. Sie gebrauchen Worte, die Gott Israels Priestern gab, oder einen Segen aus einem Apostelbrief.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Wer sagt Amen?
+- Im Englischen steht: Paul expects even an outsider to be able to say “Amen” to what is said (1 Corinthians 14:16).
+- Problem: Der Unkundige von Vers 16 muss kein Ungläubiger oder erstmaliger Besucher sein. Entscheidend ist, dass er die Danksagung in einer ihm unverständlichen Sprache nicht nachvollziehen kann. Paulus fragt, wie er zustimmen soll. Er verlangt nicht von jedem Gast ein Bekenntnis. Ein schweigender Mensch kann aufmerksam und glaubend beteiligt sein.
+- Beleg: 1. Korinther 14,13–19 und 23–24.
+- Vorschlag: EN Paul asks how someone who cannot understand a prayer in a tongue could possibly say Amen to it. When we pray aloud, we should use words others can understand and make their own. DE Paulus fragt, wie jemand zu einer Danksagung in einer ihm unverständlichen Sprache Amen sagen soll. Wenn wir laut beten, sollen andere unsere Worte verstehen und sich das Gebet zu eigen machen können.
+- Gewicht: wichtig
+
+### Teil 3, Vom damaligen Geschehen zur heutigen Anwendung
+- Im Englischen steht: Worship is for believers, but outsiders may come in, and Paul wanted them to understand and be convicted, “and so, falling on his face, he will worship God and declare that God is really among you” (1 Corinthians 14:25).
+- Problem: Verse 24–25 beschreiben ausdrücklich Prophetie im Gegensatz zu unverständlicher Zungenrede in Vers 23. Die Vorlage streicht den Anlass und könnte den Eindruck erwecken, verständliche Gottesdienstgestaltung bewirke für sich die Überführung. Unsere Überzeugung vom Aufhören dieser Gaben ist eine theologische Folgerung aus weiteren Texten. Paulus lehrt ihr Aufhören hier nicht. Heutige Predigt und damalige Prophetie nicht gleichsetzen.
+- Beleg: 1. Korinther 14,22–25.29–33. Epheser 2,20. 1689, 1.1.
+- Vorschlag: EN Paul contrasts uninterpreted tongues with prophecy in Corinth. We believe these gifts of revelation have ceased, but his concern still matters. Can visitors understand the truth about God and recognise what it reveals about their own hearts? DE Paulus stellt in Korinth der nicht ausgelegten Zungenrede die Prophetie gegenüber. Wir sind überzeugt, dass diese Offenbarungsgaben aufgehört haben. Doch sein Anliegen bleibt. Können Gäste die Wahrheit über Gott verstehen und erkennen, was sie über ihr eigenes Herz aufdeckt?
+- Gewicht: wichtig
+
+### Teil 3, Hören und verstehen
+- Im Englischen steht: During the sermon, are you listening for information, or for God’s word to you?
+- Problem: Der Gegensatz kann den Wert des Verstehens schmälern, den Nehemia 8 so schön zeigt. Eine Frage nach der Aussage des Textes und eine nach der Antwort des Hörers führen das Gesprächsmotiv zu Ende. Anders als das Publikumsbild in Teil 1 lässt es Empfangen und Antworten zusammengehören.
+- Beleg: Nehemia 8,8–12. Jakobus 1,21–25.
+- Vorschlag: EN As you listen, ask: What does this passage say? How is God calling me to respond? DE Frag dich beim Zuhören: Was sagt dieser Bibelabschnitt? Wie soll ich Gott darauf antworten?
 - Gewicht: kleiner Hinweis
