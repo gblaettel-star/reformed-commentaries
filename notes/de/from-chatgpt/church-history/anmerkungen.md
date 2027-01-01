@@ -418,3 +418,95 @@
 **EN** Long before Luther, Waldensian men and women took the words of Jesus into homes and spoke about following him in poverty. Their insistence on preaching without church approval brought them into conflict with church authorities. In western Switzerland, too, the Inquisition pursued Waldensians.
 
 **DE** Lange vor Luther trugen Männer und Frauen aus der Waldenserbewegung die Worte Jesu in die Häuser und sprachen darüber, was es heisst, ihm in Armut nachzufolgen. Weil sie auch ohne kirchliche Erlaubnis predigten, gerieten sie in Konflikt mit der kirchlichen Obrigkeit. Auch in der Westschweiz verfolgte die Inquisition Waldenser.
+
+## Teil 5 – Die Reformation (1517–1564)
+
+### Teil 5, Die Tür der Schlosskirche
+- Im Englischen steht: On 31 October 1517 an Augustinian monk posted ninety-five theses on the door of the Castle Church in Wittenberg, an academic invitation to debate the sale of indulgences.
+- Problem: Die Einladung zur Disputation ist erhalten. Dass Luther selbst die Thesen an diesem Tag an der Tür befestigte, ist umstritten. Für die Wochenfrist, Europas berühmtesten Mann und einen unwiderruflichen Bruch bis 1527 fehlt mir ein belastbarer Nachweis. Auch die Rangfolge seit Nizäa ist ein Urteil.
+- Beleg: [EKD, Einleitung und Wortlaut der Thesen](https://www.ekd.de/95-Thesen-10864.htm)
+- Vorschlag: EN On 31 October 1517 Martin Luther, an Augustinian friar in Wittenberg, issued ninety-five theses on indulgences. Printers soon carried the debate far beyond the university. DE Am 31. Oktober 1517 legte der Wittenberger Augustinermönch Martin Luther fünfundneunzig Thesen zum Ablass vor. Durch den Buchdruck erreichte die Debatte bald Menschen weit über die Universität hinaus.
+- Gewicht: wichtig
+
+### Teil 5, Augustinus und Paulus
+- Im Englischen steht: It was what Paul taught in Romans and Galatians, what Augustine argued against Pelagius, and what the medieval church had buried.
+- Problem: Augustinus verteidigte die Notwendigkeit der Gnade gegen Pelagius. Er schloss die innere Erneuerung in die Rechtfertigung ein und lehrte die Kindertaufe zur Sündenvergebung. Der ganze vorangehende Satz lässt sich ihm nicht zuschreiben. Auch die mittelalterliche Kirche war keine einheitliche Stimme.
+- Beleg: [Augustinus, De spiritu et littera, 26](https://www.newadvent.org/fathers/1502.htm), [zur Taufe](https://www.newadvent.org/fathers/15071.htm), Römer 3,21–28 und Galater 2,15–21. Vgl. Teil 3 und 4.
+- Vorschlag: EN The Reformers heard Paul’s message afresh. They owed much to Augustine’s defence of grace, but distinguished more sharply between God declaring us righteous and his work of renewing us. DE Die Reformatoren hörten neu, was Paulus verkündigt. Sie verdankten Augustinus viel, weil er für die Gnade eingetreten war. Doch sie unterschieden deutlicher zwischen dem Freispruch Gottes und der Erneuerung, die er in uns wirkt.
+- Gewicht: wichtig
+
+### Teil 5, Wie Luther später zurückblickte
+- Im Englischen steht: Luther’s breakthrough came through long, agonised wrestling with Romans 1:17.
+- Problem: Die Paradiesworte stammen aus einem lateinischen Rückblick von 1545. Die deutsche Fassung ist meine Übersetzung. Der Bericht datiert das Erlebnis nicht zweifelsfrei. Luthers Lesart von Römer 1,17 ist von der Begründung der Zurechnung im weiteren Brief zu unterscheiden.
+- Beleg: [Vorrede zum ersten Band der lateinischen Schriften, WA 54,185–186](https://www.inlibra.com/document/download/pdf/uuid/36b3a2e1-8d66-34d9-8a22-81373513b144#page=93), ‹Hic me prorsus renatum esse sensi, et apertis portis in ipsam paradisum intrasse.› Römer 1,16–17 und 4,1–8 sowie 5,12–19.
+- Vorschlag: EN Looking back in 1545, Luther recalled how he came to hear a promise in Romans 1:17. Paul goes on to explain what God credits to the ungodly who believe and why the obedience of one man matters for many. DE 1545 erzählte Luther, wie er in Römer 1,17 eine Verheissung zu hören begann. Später im Brief erklärt Paulus, was Gott dem Gottlosen anrechnet, der glaubt, und was der Gehorsam eines Einzigen für viele bedeutet.
+- Gewicht: wichtig
+
+### Teil 5, Worms und Jan Hus
+- Im Englischen steht: The early printed accounts end with the famous words, “Here I stand, I can do no other, so help me God.
+- Problem: Der Wittenberger Druck hat die umgekehrte Reihenfolge. Die deutsche Wiedergabe folgt ihm einschliesslich der ergänzten Abkürzung. Was Luther genau sagte, bleibt offen. Er hatte politischen Rückhalt. Hus starb 1415 trotz Geleit, 106 Jahre zuvor. Luther kannte seine Schriften, doch welchen Bericht vom Tod er vor Worms gelesen hatte, konnte ich nicht belegen.
+- Beleg: [Rhau-Grunenberg 1521, VD16 L 3650, deutsche Ausgabe Bl. 5v](https://www.lutherschriften1521.de/luther-schriften/exponate/Reichstag/1-die-gancz-handlung.php), [Antwort vom 18. April 1521](https://cristianismohistorico.org/de/source/b-lutero-worms-1521/), [Friedrich der Weise](https://www.ekd.de/lutherbibel/martin-luthers-bibeluebersetzung-71551.htm), [Konstanz](https://konstanzer-konzil.de/de/rueckblick/verlauf/42-rueckblick/verlauf/49-prozess-jan-hus), [Luther und Hus](https://www.cambridge.org/core/journals/studies-in-church-history/article/abs/luther-and-the-problem-of-martyrdom/777DCDA22039FDE9B9DF137E74CDACB5).
+- Vorschlag: EN In Worms Luther refused to recant against his conscience, bound as it was to God’s word. An early print adds, ‘I can do no other, here I stand, God help me, Amen.’ We cannot be sure he spoke those final words. DE In Worms verweigerte Luther den Widerruf, weil sein Gewissen an Gottes Wort gebunden war. Ein früher Druck schliesst mit den Worten ‹Ich kan nicht anderst, hie stehe ich, Got helff mir, Ame[n].› Ob Luther diese Schlussworte so sprach, wissen wir nicht.
+- Gewicht: wichtig
+
+### Teil 5, Calvins Alter und letzte Ausgabe
+- Im Englischen steht: His Institutes of the Christian Religion, first published in 1536 when he was twenty-six and expanded until his death, became the classic exposition of Reformed theology.
+- Problem: Das Alter stimmt. Vom 10. Juli 1509 bis März 1536 sind es gut 26 Jahre. Die letzte lateinische Fassung erschien fünf Jahre vor seinem Tod. Calvin bloss als Systematiker Luthers zu zeichnen, unterschätzt seine Eigenständigkeit und die Mitarbeiter in Genf.
+- Beleg: [Meeter Center](https://calvin.edu/sites/default/files/migrated/centers-institutes-meeter-center-files-History-of-the-Meeter-Center.pdf#page=9), [Basel, März 1536](https://www.ccel.org/ccel/s/schaff/hcc8/cache/hcc8.pdf#page=301), [Musée protestant](https://museeprotestant.org/wp-content/uploads/2022/03/ebook-histoire-de-la-france-protestante-version-tablette.pdf#page=18), [deutscher Titel](https://www.reformiert-info.de/daten/File/Upload/doc-7708-1.pdf#page=7), [Universität Genf](https://www.unige.ch/450/animations/cafes/reforme-uni.html).
+- Vorschlag: EN Calvin was twenty-six when his Institutes appeared in Basel in 1536. His last Latin edition appeared in 1559, followed by the French in 1560. In Geneva he and his colleagues trained pastors for churches abroad. DE Calvin war sechsundzwanzig, als sein Unterricht in der christlichen Religion 1536 in Basel erschien. Auf die letzte lateinische Ausgabe von 1559 folgte 1560 die französische. In Genf bildeten Calvin und seine Mitarbeiter Pastoren für Gemeinden im Ausland aus.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Die fünf Soli und die Mittlerschaft
+- Im Englischen steht: Christ alone is mediator, not Christ plus Mary, saints or priests.
+- Problem: Die Fünferreihe ist eine spätere Zusammenfassung. Rom bekennt ausdrücklich den einen Mittler und versteht Marias Fürbitte als abhängig von Christus. Das beantwortet noch nicht die Frage nach dem biblischen Auftrag zur Anrufung.
+- Beleg: [Geschichte der Formel](https://voice.dts.edu/magazine-article/3-redeeming-myths-reformation), [Lumen gentium 60–62](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html), 1. Timotheus 2,1–6 und Hebräer 7,23–28. Die Fürbitte lebender Christen wird in 1. Timotheus 2 ausdrücklich geboten.
+- Vorschlag: EN Catholics understand Mary’s intercession as entirely dependent on Christ. We find no warrant in Scripture for invoking departed saints. Through Christ himself we may draw near to God. DE Katholiken verstehen Marias Fürbitte als ganz von Christus abhängig. Wir finden in der Schrift keinen Auftrag, verstorbene Heilige anzurufen. Durch Christus selbst dürfen wir zu Gott kommen.
+- Gewicht: wichtig
+
+### Teil 5, Knox und Maria Stuart
+- Im Englischen steht: His prayers, it was said, frightened Mary Queen of Scots more than an army of ten thousand men.
+- Problem: Für diesen Vergleich fand ich keinen zeitgenössischen Beleg aus dem Mund Maria Stuarts. In einer anders gelagerten Überlieferung fürchtet Knox selbst eine Messe mehr als zehntausend bewaffnete Gegner. Die Zahl ist damit für den Satz der Vorlage nicht bestätigt. Den Vergleich streichen. Knox diente in Genf bereits als Pastor. Die Rangliste der Landeskirchen ist unbelegbar.
+- Beleg: [Scottish Diaries and Memoirs, S. 20](https://www.electricscotland.com/books/pdf/scottishdiaries.pdf#page=28), [Knox in Genf](https://christianhistoryinstitute.org/uploaded/50cf81f07aa4d0.28101875.pdf#page=30), [Church of Scotland](https://www.churchofscotland.org.uk/about-us/our-faith).
+- Vorschlag: EN In Geneva John Knox pastored English-speaking refugees. Back in Scotland he helped shape the Reformation that Parliament endorsed in 1560. DE In Genf betreute John Knox als Pastor englischsprachige Flüchtlinge. Zurück in Schottland prägte er mit anderen die Reformation, der das Parlament 1560 zustimmte.
+- Gewicht: wichtig
+
+### Teil 5, Was Trient verwarf
+- Im Englischen steht: It formally anathematised those who taught justification by faith alone, set tradition alongside Scripture as an equal authority, and affirmed transubstantiation and the sacrificial nature of the Mass.
+- Problem: Kanon 9 definiert, was er hier unter ‹allein› verwirft. Kapitel 8 bestreitet ausdrücklich, dass Glaube oder Werke die erste Gnade verdienen. Der bleibende Streit zeigt sich schärfer in Kapitel 7 und Kanon 11. Sitzung IV meint apostolische Überlieferungen, nicht jeden kirchlichen Brauch.
+- Beleg: [Trient VI, Kap. 7–8 und Kanones 9, 11](https://history.hanover.edu/texts/trent/ct06.html), [IV](https://history.hanover.edu/texts/trent/ct04.html), Bekenntnis von 1689, 11.1–2.
+- Vorschlag: EN Trent denied that we merit the grace of justification. Yet it included inward renewal in justification and rejected justification by the imputation of Christ’s righteousness alone. We believe that renewal necessarily follows God’s verdict but contributes nothing to its basis. DE Trient lehrte, dass wir die Gnade der Rechtfertigung nicht verdienen. Doch es schloss die innere Erneuerung in die Rechtfertigung ein und verwarf die Rechtfertigung allein durch die zugerechnete Gerechtigkeit Christi. Wir sind überzeugt, dass dem Freispruch Gottes die Erneuerung gewiss folgt. Zum Grund dieses Freispruchs trägt sie nichts bei.
+- Gewicht: wichtig
+
+### Teil 5, Was heute noch gilt
+- Im Englischen steht: But it deliberately excluded the recovery of the gospel, and its anathemas stand unreversed.
+- Problem: Bewusste Ablehnung des Evangeliums ist eine unterstellte Absicht. Das reformierte Urteil über die Lehre lässt sich klarer ausdrücken. Aufhebung und heutige Anwendbarkeit sind verschiedene Fragen.
+- Beleg: [Gemeinsame Erklärung zur Rechtfertigungslehre 1999, §§ 40–42](https://lutheranworld.org/sites/default/files/2022-02/joint_declaration_2019_en.pdf#page=20). § 41 betrifft die dort beschriebene lutherische Lehre. Er entscheidet nicht über das baptistische Bekenntnis.
+- Vorschlag: EN Trent’s decrees have not been revoked. In 1999 Catholics and Lutherans agreed that Trent’s condemnations do not apply to the Lutheran teaching presented in their declaration. Our question remains whether inward renewal belongs to justification itself. DE Die Beschlüsse von Trient wurden nicht aufgehoben. 1999 erklärten Katholiken und Lutheraner gemeinsam, dass die Verurteilungen von Trient die dort dargestellte lutherische Lehre nicht treffen. Für uns bleibt die Frage, ob die innere Erneuerung zur Rechtfertigung selbst gehört.
+- Gewicht: wichtig
+
+### Quellenprüfung
+
+- Luthers Bibelarbeit [EKD](https://www.ekd.de/lutherbibel/martin-luthers-bibeluebersetzung-71551.htm). ‹Alles› als Motivbehauptung lässt sich nicht belegen. Die Formel vom Stehen und Fallen ist hier zu Recht späteren Lutheranern zugeordnet [Überlieferung](https://www.thegospelcoalition.org/blogs/evangelical-history/7-famous-things-luther-never-actually-said/). Calvins Angelpunkt ist eine Paraphrase der Institutio III,11,1 [Fundstelle](https://www.via.bible/de/glaube-gnade-werke-rechtfertigung/5/).
+- [Heinrich VIII. und die Ehefrage](https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/overview/reformation/%5C), [Thomas Cranmer und die Gebetbücher von 1549 und 1552](https://www.episcopalchurch.org/who-we-are/our-history/timeline-of-the-episcopal-church/). Die Jahreszahlen stimmen. Die beiden Ausgaben sind theologisch nicht deckungsgleich.
+- [Trient 1545–1563](https://history.hanover.edu/texts/trent/trentall.html), [XIII, Kap. 4 zur Wesensverwandlung](https://history.hanover.edu/texts/trent/ct13ce.html), [XXII zum Messopfer](https://history.hanover.edu/texts/trent/ct22cmas.html), [XXIII zur Priesterausbildung](https://www.vatican.va/content/paul-vi/en/speeches/1963/documents/hf_p-vi_spe_19631104_seminari.html). Die Vorschriften sind belegt, eine flächendeckende Beseitigung der Missstände ist damit nicht erwiesen.
+- Zu den Ergänzungen [Zürich](https://www.zhref.ch/media/1432/download?attachment=#page=1), [Bullingers Briefwechsel](https://www.adfontes.uzh.ch/31530), [Oberösterreich](https://evang.at/kirche/ueberblick/oberoesterreich/), [Felix Manz](https://www.zhref.ch/kirche/ueber-uns/unsere-geschichten/lange-verfolgt-endlich-versoehnt-500-jahre-taeufer), [EKD zu Luthers Judenfeindschaft](https://sfg.ekd.de/english/download/2015_synod_declaration_luther_and_the_jews.pdf#page=2).
+
+### Was hier fehlt
+
+#### Zürich und Oberösterreich
+
+**EN** In Zurich Huldrych Zwingli preached his way through Matthew’s Gospel. His successor Heinrich Bullinger kept in touch with Christians far beyond Switzerland by letter. In Upper Austria merchants, artisans and students carried the news home. Christ built his church through people whose names we seldom hear.
+
+**DE** In Zürich predigte Huldrych Zwingli der Reihe nach über das Matthäusevangelium. Sein Nachfolger Heinrich Bullinger blieb durch Briefe mit Christen weit über die Schweiz hinaus verbunden. Nach Oberösterreich brachten Kaufleute, Handwerker und Studenten die Nachricht von der Reformation mit nach Hause. Christus baute seine Kirche auch durch Menschen, deren Namen wir kaum kennen.
+
+#### Wer durfte seinem Gewissen folgen?
+
+**EN** What happened when other Christians appealed to Scripture against the reformers themselves? In Zurich the Anabaptists believed that baptism should follow a personal confession of faith. On 5 January 1527 the city had Felix Manz drowned in the Limmat. The freedom of conscience we admire in Worms was denied him in Zurich.
+
+**DE** Was geschah, als andere Christen sich gegenüber den Reformatoren auf die Schrift beriefen? Die Zürcher Täufer waren überzeugt, dass der Taufe ein persönliches Glaubensbekenntnis vorausgehen sollte. Am 5. Januar 1527 liess die Stadt Felix Manz in der Limmat ertränken. Die Gewissensfreiheit, die wir in Worms bewundern, verweigerte man ihm in Zürich.
+
+#### Luthers Aufruf zur Gewalt gegen Juden
+
+**EN** In 1543 Luther urged the authorities to burn synagogues in his pamphlet On the Jews and Their Lies. Think of the Jewish families whose houses of prayer he wanted destroyed. Gratitude for what Luther taught us about grace must never silence us about the evil he urged others to do.
+
+**DE** 1543 forderte Luther in seiner Schrift ‹Von den Juden und ihren Lügen› die Obrigkeit auf, Synagogen niederzubrennen. Denk an die jüdischen Familien, deren Gebetshäuser er zerstört sehen wollte. Bei aller Dankbarkeit für das, was Luther uns über die Gnade gelehrt hat, dürfen wir das Unrecht nicht verschweigen, zu dem er aufrief.
