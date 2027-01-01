@@ -237,3 +237,43 @@
 - Vorschlag EN: The ark disappears from the biblical narrative. It may have been lost when Babylon destroyed the temple in 587/586 BC; its fate is unknown, and it was absent from the second temple. Jeremiah foresaw a day when it would no longer be missed, because the Lord himself would reign among his people.
 - Vorschlag DE: Die Lade verschwindet aus der biblischen Geschichte. Möglicherweise ging sie bei der Zerstörung des Tempels durch Babylon 587/586 v. Chr. verloren. Ihr Schicksal ist unbekannt, und im zweiten Tempel fehlte sie. Jeremia sah einen Tag voraus, an dem niemand sie vermissen würde, weil der Herr selbst inmitten seines Volkes regieren würde.
 - Gewicht: wichtig
+
+### Teil 6, Einleitung / Salomos Tempel
+- Im Englischen steht: For nearly five hundred years God’s house was a tent. […] It followed the tabernacle’s plan at twice the size (1 Kings 6:2).
+- Problem: Nach 1. Könige 6,1 sind es 480 Jahre bis zum Baubeginn (weitere sieben Jahre bis zur Fertigstellung); «nearly five hundred» ist innerhalb dieser Chronologie gut. Allerdings waren die Bundeslade und die Stiftshütte zeitweise an verschiedenen Orten (Zion und Gibeon), und Silo wird bereits als Tempel/Haus bezeichnet. Grundriss in doppelter Länge und Breite stimmt ungefähr, die Höhe des Gesamtbaus (30 Ellen gegenüber 10) nicht.
+- Beleg: 1. Samuel 1,9; 3,3; 2. Samuel 6,17; 1. Chronika 16,37–40; 1. Könige 6,1–2.20.38.
+- Vorschlag EN: For nearly five hundred years Israel worshipped at the sanctuary centred on the tabernacle and, for much of that time, the ark. Solomon's temple broadly followed its layout at twice the length and width.
+- Vorschlag DE: Fast fünfhundert Jahre lang feierte Israel Gottesdienst am Heiligtum, zu dem während eines grossen Teils dieser Zeit auch die Bundeslade gehörte. Salomos Tempel folgte im Wesentlichen dem Grundriss der Stiftshütte, mit doppelter Länge und Breite.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Der zweite Tempel
+- Im Englischen steht: After the exile, under Zerubbabel, the returned exiles rebuilt the temple, finishing it in 516 BC (Ezra 6:15).
+- Problem: Der dritte Adar im sechsten Regierungsjahr des Darius fällt nach üblicher persischer Chronologie in das Frühjahr 515 v. Chr.; 516/515 bezeichnet das ganze Regierungsjahr. 586 v. Chr. ist eine gebräuchliche Datierung der ersten Zerstörung (auch 587); Herodes etwa 20/19 v. Chr. und 70 n. Chr. sind plausibel.
+- Beleg: Esra 6,15; Josephus, Jüdische Altertümer 15.380; SBL Press, The History of Israel in the Persian Period, https://www.sbl-site.org/wp-content/uploads/2024/12/9781628375121.pdf (Abschnitt zur Tempeleinweihung).
+- Vorschlag EN: They finished it in 515 BC.
+- Vorschlag DE: Sie vollendeten ihn 515 v. Chr.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Grösser als der Tempel
+- Im Englischen steht: Haggai’s promise came true, not through Herod’s marble, but because the Lord himself walked into that temple.
+- Problem: Haggai 2,6–9 spricht von Erschütterung der Nationen, ihrem Kostbaren, Gottes Herrlichkeit und Frieden. Die christologische Erfüllung ist gut begründet (auch Maleachi 3,1), aber kein neutestamentliches Zitat erklärt Haggai 2,9 unmittelbar so. Hebräer 12,26 zitiert 2,6 im Zusammenhang des kommenden unerschütterlichen Reiches. «Herod's marble» ist nicht nötig: Josephus beschreibt weissen Stein. Matthäus 12,6 hat das neutrale meizon, «etwas Grösseres»; Christus und sein messianisches Wirken sind im Zusammenhang plausibel, nicht eine lexikalisch zwingende Identifikation mit seiner Person allein.
+- Beleg: Haggai 2,6–9; Maleachi 3,1; Matthäus 12,1–8; Hebräer 12,26–28; Josephus, Altertümer 15.391–395.
+- Vorschlag EN: In Christian perspective Haggai's promise reaches beyond the splendour of the second temple toward the coming of the Lord and ultimately his unshakeable kingdom. Jesus declared that something greater than the temple was present in his messianic ministry, and John explicitly identifies his body as the temple.
+- Vorschlag DE: Aus christlicher Sicht weist Haggais Verheissung über den Glanz des zweiten Tempels hinaus auf das Kommen des Herrn und schliesslich auf sein unerschütterliches Reich. Jesus erklärte, dass in seinem messianischen Wirken etwas Grösseres als der Tempel gegenwärtig war. Johannes bezeichnet seinen Leib ausdrücklich als Tempel.
+- Gewicht: wichtig
+
+### Teil 6, Die Stadt ohne Tempel
+- Im Englischen steht: The new Jerusalem is a cube […] like the Most Holy Place: the whole city has become the inner sanctuary.
+- Problem: Die drei gleichen Masse sind ausdrücklich genannt; die Verbindung zum Allerheiligsten ist ausgezeichnet, aber nicht eigens gedeutet. Stufe 2 kennzeichnen.
+- Beleg: 1. Könige 6,20; Offenbarung 21,16.22.
+- Vorschlag EN: Its dimensions strongly recall the Most Holy Place (level two): the whole city has become like the inner sanctuary.
+- Vorschlag DE: Ihre Masse erinnern stark an das Allerheiligste (Stufe 2). Die gesamte Stadt gleicht dem innersten Heiligtum.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Wo Christen unterschiedlich denken: Hesekiels Tempel
+- Im Englischen steht: They believe this takes God’s promises to Israel at face value. […] the New Testament never expects a rebuilt temple or renewed sacrifice.
+- Problem: Die beiden Varianten dispensationalistischer Opferdeutung sind fair genannt. Stärkere Darstellung: Hesekiel nennt Sündopfer und Sühnung ausdrücklich; Vertreter zeremonieller Sühnung unterscheiden rituelle Reinigung und ewige Erlösung und verweisen auf Hebräer 9,13. Manche Dispensationalisten berufen sich auch auf 2. Thessalonicher 2,4 und Offenbarung 11,1–2 (nicht zwingend ein Millennialtempel). Die reformierte Antwort sollte diese Einwände aufnehmen, statt «never expects» ohne Begründung zu sagen. Ferner hat der dispensationalistische Ansatz das Problem, dass das Neue Testament Tieropfer nicht als künftige Erinnerungszeichen einsetzt.
+- Beleg: Hesekiel 43,18–27; 45,15–22; Hebräer 9,13–14; 10,18; Johannes 2,19–21; 2. Thessalonicher 2,4; Offenbarung 11,1–2; 21,22.
+- Vorschlag EN: They point to Ezekiel's explicit language of sacrifice and atonement; on the ceremonial reading these rites would purify ritual uncleanness, not secure eternal redemption (compare Hebrews 9:13–14). Some also understand the temple passages in 2 Thessalonians 2 and Revelation 11 literally. We do not think those passages establish a future sacrificial sanctuary, and Hebrews locates the fulfilment of the old worship in Christ's definitive offering. The New Testament nowhere institutes future animal sacrifices as memorials. We therefore read Ezekiel's sacrifices within the prophetic imagery of restored fellowship with God.
+- Vorschlag DE: Sie verweisen darauf, dass Hesekiel ausdrücklich von Opfern und Sühnung spricht. Nach der zeremoniellen Deutung würden diese Handlungen kultische Unreinheit beseitigen, nicht ewige Erlösung erwerben (vgl. Hebräer 9,13–14). Manche verstehen auch die Tempelstellen in 2. Thessalonicher 2 und Offenbarung 11 wörtlich. Wir sind nicht überzeugt, dass diese Stellen ein künftiges Opferheiligtum begründen. Der Hebräerbrief sieht die Erfüllung des früheren Gottesdienstes im endgültigen Opfer Christi. Nirgends setzt das Neue Testament künftige Tieropfer als Gedächtniszeichen ein. Darum lesen wir Hesekiels Opfer in der prophetischen Bildsprache der wiederhergestellten Gemeinschaft mit Gott.
+- Gewicht: wichtig
