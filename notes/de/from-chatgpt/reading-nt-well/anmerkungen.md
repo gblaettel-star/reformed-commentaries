@@ -429,3 +429,59 @@
 - Vorschlag EN: Paul asks Philemon to receive Onesimus as a beloved brother (Philemon 16).
 - Vorschlag DE: Paulus bittet Philemon, Onesimus als geliebten Bruder aufzunehmen (Philemon 16).
 - Gewicht: kleiner Hinweis
+
+### Teil 9, Zahlensymbolik
+- Im Englischen steht: Numbers in Revelation usually speak of meaning rather than quantity.
+- Problem: Sieben, zwölf und tausend können symbolisches Gewicht tragen, aber Zahlen können zugleich wirkliche Mengen bezeichnen: Die sieben Gemeinden sind ausdrücklich wirkliche Gemeinden. Der Text bietet kein allgemeingültiges Zahlensystem für jedes Vorkommen.
+- Beleg: Offenbarung 1,4.11.20; 21,12–14; 7,4–9.
+- Vorschlag EN: Numbers often carry symbolic significance in Revelation, sometimes alongside their ordinary numerical meaning. Their significance must be established from the immediate context and Old Testament background.
+- Vorschlag DE: Zahlen tragen in der Offenbarung häufig eine symbolische Bedeutung, manchmal neben ihrer gewöhnlichen zahlenmässigen Bedeutung. Diese Bedeutung muss aus dem unmittelbaren Zusammenhang und dem alttestamentlichen Hintergrund erschlossen werden.
+- Gewicht: wichtig
+
+### Teil 9, 144 000 und grosse Volksmenge
+- Im Englischen steht: What he heard and what he saw are the same people from two sides.
+- Problem: Das ist eine gut begründbare amillenniale Lesart, insbesondere im Licht des Hörens und Sehens in Kapitel 5. Der Text identifiziert die Gruppen aber nicht ausdrücklich miteinander; die alternative Lesart unterscheidet eine aus Israel versiegelte Gruppe von der Schar aus allen Nationen. Die besondere Stammesliste unterstützt eine symbolische Lesart, entscheidet aber die Frage nicht allein.
+- Beleg: Offenbarung 5,5–6; 7,4–9; 14,1–5.
+- Vorschlag EN: In our reading, what John hears and what he sees portray the same redeemed people from two perspectives, as the unusual tribal list and the hearing-seeing pattern suggest. Others understand the groups as distinct.
+- Vorschlag DE: Nach unserem Verständnis zeigen das, was Johannes hört, und das, was er sieht, dasselbe erlöste Volk aus zwei Blickwinkeln. Darauf deuten die ungewöhnliche Stammesliste und das Muster von Hören und Sehen hin. Andere verstehen die beiden Gruppen als verschieden.
+- Gewicht: wichtig
+
+### Teil 9, Die vier Lesarten
+- Im Englischen steht: Futurists place most of chapters 4–22 still ahead, whether as historic premillennialists, who expect the church to pass through a final tribulation before Christ reigns on earth, or as dispensationalists, who add a rapture before a seven-year tribulation.
+- Problem: Diese Lesarten sind nicht deckungsgleich mit der Millenniumfrage. Nicht alle Futuristen sind Prämillennialisten; auch unter Dispensationalisten gibt es unterschiedliche Entrückungszeitpunkte. Präterismus sollte als überwiegend partieller Präterismus dargestellt werden, um ihn von der mit der künftigen leiblichen Wiederkunft unvereinbaren vollständigen Variante abzugrenzen.
+- Beleg: Offenbarung 1,1–3; 19–22; 1. Thessalonicher 4,13–18. Historischer Prämillennialismus und Dispensationalismus sind Millenniumsmodelle, die sich oft, aber nicht zwingend, mit Futurismus verbinden.
+- Vorschlag EN: Futurists locate much of the book’s fulfilment in the future; many are premillennial, but their accounts of the tribulation and rapture differ. Partial preterists emphasize first-century fulfilments while affirming Christ’s future bodily return.
+- Vorschlag DE: Futuristen sehen die Erfüllung grosser Teile des Buches in der Zukunft. Viele sind Prämillennialisten, unterscheiden sich jedoch in ihrer Sicht der Drangsal und Entrückung. Partielle Präteristen betonen Erfüllungen im ersten Jahrhundert und bekennen zugleich Christi künftige leibliche Wiederkunft.
+- Gewicht: wichtig
+
+### Teil 9, Reformatoren und Papsttum
+- Im Englischen steht: Historicists, including many Reformers, read it as a map of church history, and often saw the papacy in the beast.
+- Problem: Der protestantische Historismus ist historisch gut bezeugt, aber die Identifikation des Papstes mit dem Antichristen ist nicht automatisch eine direkte Gleichsetzung mit dem Tier der Offenbarung. Calvin verfasste keinen Offenbarungskommentar. Beispiele statt pauschaler Zuordnung sind belastbarer.
+- Beleg: Luther, Vorrede zur Offenbarung des Johannes (1530); Westminster Confession (1646), 25.6; London Baptist Confession (1689), 26.4 (historische Originalfassungen).
+- Vorschlag EN: Historicism was prominent in the Reformation and later Protestantism; interpreters such as Luther associated images in Revelation with the papacy, though not every Reformer expounded the book in this way.
+- Vorschlag DE: Der Historismus war in der Reformation und im späteren Protestantismus verbreitet. Ausleger wie Luther brachten Bilder der Offenbarung mit dem Papsttum in Verbindung, doch nicht jeder Reformator legte das Buch auf diese Weise aus.
+- Gewicht: kleiner Hinweis
+
+### Teil 9, Parallelität und Millennium
+- Im Englischen steht: The seals, trumpets and bowls are not a timetable but parallel series, each running from the cross to the end with rising intensity.
+- Problem: Wiederkehrende Gerichtsbilder und Endpunkte stützen Rekapitulation. Aber der siebte Siegel eröffnet die Posaunen; die Schalen werden als letzte Plagen bezeichnet. Nicht zwingend reicht jede Serie vom Kreuz bis zum Ende. Die Schwierigkeiten von Offenbarung 20 sollten ausdrücklich genannt werden: der Ablauf nach Kapitel 19, die erste Auferstehung und die starke Sprache der Bindung Satans.
+- Beleg: Offenbarung 6,12–17; 8,1–6; 11,15–19; 15,1; 16,17–21; 19,11–20,6.
+- Vorschlag EN: We read the visions as substantially recapitulating the conflict of the age, with repeated pictures of the end and an intensification of judgment. Some sequences also show progression. We read Revelation 20 as returning to the period of Christ’s present reign; the apparent sequence after chapter 19 and the meaning of the first resurrection are real challenges to this reading.
+- Vorschlag DE: Wir lesen die Gesichte weithin als wiederholte Darstellung des Konflikts dieses Zeitalters, mit wiederkehrenden Bildern des Endes und einer Steigerung des Gerichts. Einige Folgen zeigen auch eine fortlaufende Entwicklung. Nach unserem Verständnis kehrt Offenbarung 20 zur Zeit der gegenwärtigen Herrschaft Christi zurück. Die scheinbare Abfolge nach Kapitel 19 und die Bedeutung der ersten Auferstehung stellen echte Herausforderungen für diese Lesart dar.
+- Gewicht: wichtig
+
+### Teil 9, Bindung Satans
+- Im Englischen steht: Satan is bound so that he cannot stop the gospel reaching the nations.
+- Problem: Offenbarung 20,3 nennt ausdrücklich die Verführung der Nationen; das Ende der Bindung führt zur Sammlung zum Krieg (20,7–9). Die Verbindung zur Ausbreitung des Evangeliums ist plausibel, aber eine Auslegung, nicht die ausdrückliche Formulierung.
+- Beleg: Offenbarung 20,1–10; Matthäus 12,29; Johannes 12,31–32; Offenbarung 12,9–12.
+- Vorschlag EN: We understand Satan’s binding as limiting his deception of the nations during the present age, so that the gospel goes out to them; the text also connects his final release with gathering the nations for war.
+- Vorschlag DE: Wir verstehen die Bindung Satans als Begrenzung seiner Verführung der Nationen im gegenwärtigen Zeitalter, sodass das Evangelium zu ihnen gelangt. Der Text verbindet seine letzte Freilassung auch mit der Sammlung der Nationen zum Krieg.
+- Gewicht: wichtig
+
+### Teil 9, Trost und Warnung
+- Im Englischen steht: Revelation was given to strengthen frightened Christians, not to frighten strong ones.
+- Problem: Das Buch tröstet Bedrängte und warnt zugleich selbstzufriedene, kompromissbereite Gemeinden ernsthaft. Die schöne pastorale Zuspitzung sollte die Warnungen nicht abschwächen.
+- Beleg: Offenbarung 2,5.10.16.20–23; 3,1–3.15–19.
+- Vorschlag EN: Revelation strengthens frightened believers and awakens complacent ones; it teaches both to trust and obey the reigning Christ.
+- Vorschlag DE: Die Offenbarung stärkt verängstigte Gläubige und rüttelt selbstzufriedene auf. Sie lehrt beide, dem herrschenden Christus zu vertrauen und ihm zu gehorchen.
+- Gewicht: wichtig
