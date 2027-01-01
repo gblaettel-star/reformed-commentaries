@@ -266,3 +266,89 @@
 - Beleg: [Perkins, The Art of Prophesying, Schlusszusammenfassung](https://www.onthewing.org/user/Perkins%20-%20Art%20of%20Prophesying.pdf#page=39).
 - Vorschlag: EN William Perkins summed up his advice to preachers in these words: ‘Preach one Christ by Christ to the praise of Christ.’ DE William Perkins fasste seinen Rat an Prediger so zusammen: ‹Predige den einen Christus durch Christus zum Lob Christi.›
 - Gewicht: kleiner Hinweis
+
+## Teil 4
+
+### Teil 4, Wie Timotheus rettet
+- Im Englischen steht: Paul told Timothy, “Keep a close watch on yourself and on the teaching.
+- Problem: Der erste Vers kann einen ohnehin erschöpften Prediger unter unerträglichen Druck setzen. Vers 10 nennt Gott den Retter. Der Prediger lebt selbst von der Botschaft, durch die Gott auch andere bewahrt. Die Aussage ist stärker als blosse Vorbildwirkung, aber keine Garantie für die Bekehrung aller Hörer.
+- Beleg: 1. Timotheus 1,15–16 und 4,10–16. Vgl. ‹Der Gottesdienst und der Tag des Herrn›, Teil 3.
+- Vorschlag: EN Timothy himself needs the gospel he teaches. God is the Saviour. He uses Timothy’s perseverance in life and teaching to keep both him and his hearers in the faith. DE Timotheus braucht selbst das Evangelium, das er lehrt. Gott ist der Retter. Er gebraucht die Treue, mit der Timotheus lebt und lehrt, um ihn und seine Hörer im Glauben zu bewahren.
+- Gewicht: wichtig
+
+### Teil 4, Die einzige Gabe?
+- Im Englischen steht: Only one, “able to teach” (1 Timothy 3:2), concerns gifts.
+- Problem: Lehrfähigkeit fällt auf, doch die Sorge für die Gemeinde verlangt ebenfalls Fähigkeiten. Titus entfaltet zudem die Fähigkeit zu ermutigen und Einwände zu widerlegen. Eine starre Grenze zwischen Charakter und Begabung ziehen die Briefe nicht. Das schützt vor der Auswahl eines guten Redners ohne Hirtengabe.
+- Beleg: 1. Timotheus 3,2–5. Titus 1,9.
+- Vorschlag: EN The ability to teach stands out, but Paul also asks how a man cares for his household. That tells the church something about how he will care for people. DE Die Fähigkeit zu lehren fällt besonders auf. Paulus fragt aber auch, wie ein Mann für sein Haus sorgt. Daran kann die Gemeinde etwas darüber erkennen, wie er Menschen begleiten wird.
+- Gewicht: wichtig
+
+### Teil 4, Baxters Gedicht
+- Im Englischen steht: Richard Baxter, the Puritan pastor of Kidderminster, wrote that he preached as never sure to preach again, “as a dying man to dying men.”
+- Problem: Der Satz stammt aus dem Gedicht ‹Love Breathing Thanks and Praise› in Poetical Fragments. Der erste Teil beschreibt die Ungewissheit, noch einmal predigen zu können. Eine verbindliche deutsche Gedichtübersetzung konnte ich nicht nachweisen. ‹Als Sterbender zu Sterbenden› ist hier meine Übersetzung. Ernst sollte für den erschöpften Leser nicht bedeuten, jede Predigt müsse sich wie eine letzte Bewährungsprobe anfühlen.
+- Beleg: [Baxter, Fundstelle und Gedichtauszug](https://preacherthoughts.blogspot.com/2013/07/a-dying-man-to-dying-men-richard-baxter.html).
+- Vorschlag: EN In a poem Richard Baxter recalled preaching without knowing if he would preach again, ‘as a dying man to dying men.’ DE In einem Gedicht erinnerte sich Richard Baxter daran, wie er predigte, ohne zu wissen, ob er je wieder predigen würde, ‹als Sterbender zu Sterbenden›.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Die übersehenen Witwen
+- Im Englischen steht: When the early church faced a practical crisis, the apostles appointed others to serve, saying, “But we will devote ourselves to prayer and to the ministry of the word” (Acts 6:4).
+- Problem: Die praktische Krise betraf die übergangenen Witwen der griechischsprachigen Judenchristen. Die Gemeinde wählte die Sieben, die Apostel beteten und legten ihnen die Hände auf. Die Wortfolge in Vers 4 begründet keine Rangordnung. Beiden Aufgaben gilt dieselbe Ausdauer. Die Fürsorge wird anderen anvertraut, damit sie zuverlässig geschieht.
+- Beleg: Apostelgeschichte 6,1–6.
+- Vorschlag: EN When widows were being overlooked, the congregation chose seven men and the apostles prayed for them. The apostles committed themselves to both prayer and the ministry of the word. DE Als Witwen bei der Versorgung übergangen wurden, wählte die Gemeinde sieben Männer aus, und die Apostel beteten für sie. Die Apostel selbst wollten dem Gebet und dem Dienst am Wort treu bleiben.
+- Gewicht: wichtig
+
+### Teil 4, Wer Leben schenkt
+- Im Englischen steht: He prays before he stands up, knowing that only the Spirit can give life: “It is the Spirit who gives life; the flesh is no help at all” (John 6:63).
+- Problem: Johannes 6 handelt von der Reaktion auf Jesu Worte. Der zweite Versteil verbindet Geist und Leben mit diesen Worten. Das Fleisch, das nichts nützt, darf nicht gegen Jesu Hingabe seines Fleisches in Vers 51 oder gegen menschliche Vorbereitung ausgespielt werden. 1. Korinther 3 fügt die passende Entlastung hinzu.
+- Beleg: Johannes 6,51.60–65. 1. Korinther 3,5–9.
+- Vorschlag: EN Jesus says that the Spirit gives life and that his own words are spirit and life. A preacher can explain those words carefully and still depend entirely on the Spirit to give life. DE Jesus sagt, dass der Geist lebendig macht und seine eigenen Worte Geist und Leben sind. Ein Prediger kann diese Worte sorgfältig erklären und zugleich ganz darauf angewiesen sein, dass der Geist Leben schenkt.
+- Gewicht: wichtig
+
+### Teil 4, Eine offene Tür
+- Im Englischen steht: Paul, apostle and missionary, repeatedly asked ordinary Christians to pray for his preaching: “pray also for us, that God may open to us a door for the word, to declare the mystery of Christ … that I may make it clear, which is how I ought to speak” (Colossians 4:3–4).
+- Problem: Die Elberfelder spricht vom Offenbaren. Verständlichkeit ist eine gute Folgerung, aber der erste Gebetswunsch betrifft Gelegenheit zur Verkündigung trotz Gefangenschaft. Die Auslassung blendet das aus. Das Geheimnis ist die nun bekannt gemachte Botschaft von Christus, keine geheime Einsicht für Prediger.
+- Beleg: Kolosser 1,25–28 und 4,2–4. Epheser 6,18–20.
+- Vorschlag: EN Even in chains Paul asks for an open door for the message. Pray for opportunities to speak of Christ as well as for clarity and courage. DE Selbst in Gefangenschaft bittet Paulus um eine offene Tür für die Botschaft. Betet auch um Gelegenheiten, von Christus zu reden, und um Klarheit und Mut dazu.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Ein erschöpfter Prediger
+- Im Englischen steht: A pastor in a small church had grown weary.
+- Problem: Falls die Szene konstruiert ist, als Beispiel kennzeichnen. Dass der Pastor seine Arbeitsweise nicht änderte, darf keine Erwartung wecken, Gebet allein behebe strukturelle Überlastung. In Gemeinden mit mehreren berufstätigen Predigern kann ein anderer die nächste Predigt übernehmen. Der vollständige Krisenrat bleibt im Text.
+- Beleg: Apostelgeschichte 6,1–6. Galater 6,2. [BAG, Hilfe in suizidalen Krisen](https://www.bag.admin.ch/dam/de/sd-web/FoYjm1CvgiLi/bag-flyer-bei-suizidgedanken-reden-kann-retten.pdf).
+- Vorschlag: EN Imagine an elder who notices a preacher’s exhaustion. Along with praying for him, he might ask, ‘Could someone else preach next Sunday so you can rest?’ DE Stell dir einen Ältesten vor, der merkt, wie erschöpft ein Prediger ist. Neben dem Gebet für ihn könnte er fragen: ‹Kann nächsten Sonntag ein anderer predigen, damit du zur Ruhe kommst?›
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Lehrer, Prediger und Älteste
+- Im Englischen steht: Scripture calls those who preach in the gathered church to be gifted, tested and recognised.
+- Problem: Jakobus begründet seine Warnung mit dem Gewicht des Redens und zählt sich selbst zu den Verantwortlichen. Er beschreibt kein Anerkennungsverfahren. 1. Timotheus 3 behandelt Aufseher, 2. Timotheus 2 zuverlässige Lehrer. Das Bekenntnis erlaubt ausdrücklich auch anderen begabten, geprüften und berufenen Männern zu predigen. Das Verhältnis zur folgenden Aussage über Älteste sollte erklärt werden.
+- Beleg: Jakobus 3,1–5. 1. Timotheus 3,1–7. 2. Timotheus 2,2. Bekenntnis von 1689, 26.11.
+- Vorschlag: EN The elders are responsible for the church’s teaching. Other gifted men whom the church has tested and called may also preach. James reminds every teacher, himself included, of the weight of that responsibility. DE Die Ältesten tragen Verantwortung für die Lehre der Gemeinde. Auch andere begabte Männer, die die Gemeinde geprüft und berufen hat, dürfen predigen. Jakobus erinnert jeden Lehrer, sich selbst eingeschlossen, an das Gewicht dieser Verantwortung.
+- Gewicht: wichtig
+
+### Teil 4, Die stärkere egalitäre Lesart
+- Im Englischen steht: They read 1 Timothy 2:12 as a word for a particular situation in Ephesus. Complementarians agree that women and men are equal in dignity and gifts, and that women teach in many settings.
+- Problem: ‹Besondere Situation› allein erklärt nicht, warum Paulus auf Adam und Eva verweist. Manche Ausleger verbinden das Lerngebot in Vers 11 mit der Irrlehre in Ephesus und sehen in Eva ein warnendes Beispiel für Täuschung. Andere argumentieren vor allem mit dem Sinn von authentein. Dass alle Frauen in Ephesus ungebildet waren oder dass gerade die angesprochenen Frauen Irrlehrerinnen waren, steht dort nicht. Auch die Gegenposition muss Vers 14 erklären.
+- Beleg: 1. Timotheus 1,3–7 und 2,11–15 und 5,13–15. 2. Korinther 11,3. [Egalitäre Argumentation zur Wortbedeutung](https://www.cbeinternational.org/resource/papyri-women-and-word-meaning-new-testament/).
+- Vorschlag: EN Some egalitarians start with Paul’s instruction that women should learn. In a church troubled by false teaching, they understand Eve’s deception as a warning about being misled, not as a permanent restriction on women who are equipped to teach. DE Manche egalitäre Ausleger setzen bei der Aufforderung an, dass Frauen lernen sollen. Angesichts der Irrlehre in Ephesus verstehen sie Evas Täuschung als Warnung davor, sich irreführen zu lassen. Daraus folge keine bleibende Einschränkung für Frauen, die zum Lehren befähigt sind.
+- Gewicht: wichtig
+
+### Teil 4, Was bedeutet authentein?
+- Im Englischen steht: But they hold that Paul’s words, “I do not permit a woman to teach or to exercise authority over a man” (1 Timothy 2:12), are grounded in creation (1 Timothy 2:13), not local custom, and refer to the authoritative teaching of the gathered church that belongs to the elders.
+- Problem: Das Verb kommt im Neuen Testament nur hier vor. Die Diskussion betrifft die Ausübung von Autorität, das eigenmächtige Beanspruchen von Autorität und die Frage, wie eng die beiden Tätigkeiten verbunden sind. Das deutsche ‹herrschen› klingt leicht nach Missbrauch. ‹Massgebende Lehre der Ältesten› ist eine Folgerung aus dem Zusammenhang, keine Übersetzung des Verbs. Den positiven Grund der eigenen Sicht nennen, ohne Frauen pauschal leichtere Verführbarkeit zuzuschreiben.
+- Beleg: 1. Timotheus 2,11–14 und 3,1–5.14–15 und 5,17. Titus 1,9. Vgl. auch 1. Timotheus 1,20 zu männlichen Irrlehrern.
+- Vorschlag: EN Some understand the rare verb here to mean assuming authority improperly. We understand Paul to address teaching and exercising authority. His appeal to the order of creation and the responsibilities he then gives overseers lead us to apply this to the elders’ teaching role. DE Manche verstehen das seltene Verb hier als eigenmächtiges Beanspruchen von Autorität. Wir verstehen Paulus so, dass er vom Lehren und vom Ausüben von Autorität spricht. Wegen seines Hinweises auf die Schöpfungsordnung und der anschliessenden Aufgabenbeschreibung für Aufseher beziehen wir dies auf den Lehrdienst der Ältesten.
+- Gewicht: wichtig
+
+### Teil 4, Priscilla und die Frauen in Korinth
+- Im Englischen steht: Egalitarians, many of them deeply committed to Scripture, point to women who prophesied (Acts 2:17; 1 Corinthians 11:5), to Priscilla explaining the way of God to Apollos (Acts 18:26), to Phoebe and Junia (Romans 16), and to the unity of men and women in Christ (Galatians 3:28).
+- Problem: Aquila und Priscilla erklärten Apollos gemeinsam den Weg Gottes. Sie nahmen ihn zu sich. Der Text definiert weder einen förmlichen Hausunterricht noch eine Predigt vor der ganzen Gemeinde. Paulus setzt bei Frauen Gebet und Prophetie voraus. Eine strikte Trennung zwischen privatem und öffentlichem Reden wird diesen Belegen nicht gerecht. Prophetie und Lehre werden unterschieden. Auch die Fortdauer der Prophetie entscheidet dieser Text nicht.
+- Beleg: Apostelgeschichte 18,24–28. 1. Korinther 11,5 und 12,28–29 und 14,29. Galater 3,26–29.
+- Vorschlag: EN Priscilla and Aquila together helped Apollos understand God’s way more accurately. Paul speaks of women praying and prophesying. These passages rule out treating women as silent spectators. We distinguish those ministries from the teaching responsibility entrusted to elders. DE Priscilla und Aquila halfen Apollos gemeinsam, Gottes Weg genauer zu verstehen. Paulus spricht von Frauen, die beteten und weissagten. Diese Texte lassen keinen Raum dafür, Frauen zu stummen Zuschauerinnen zu machen. Wir unterscheiden diese Dienste von der Lehrverantwortung der Ältesten.
+- Gewicht: wichtig
+
+### Teil 4, Phöbe und Junia
+- Im Englischen steht: Christians differ on whether women may preach in the gathered church. Egalitarians, many of them deeply committed to Scripture, point to women who prophesied (Acts 2:17; 1 Corinthians 11:5), to Priscilla explaining the way of God to Apollos (Acts 18:26), to Phoebe and Junia (Romans 16), and to the unity of men and women in Christ (Galatians 3:28).
+- Problem: Die Namen allein erklären das Argument nicht. Phöbe wird als diakonos der Gemeinde und als Unterstützerin vieler einschliesslich des Paulus empfohlen. Bei Junia spricht viel für einen Frauennamen. Strittig ist, ob sie und Andronikus unter den Aposteln hervorragen oder bei ihnen angesehen sind. Auch die erste Lesart entscheidet nicht, wie weit Apostel hier gefasst ist oder ob sie das örtliche Ältestenamt innehatte. Die deutsche Elberfelder 1905 kann Leser durch die Namensform irritieren. Vor einem wörtlichen Zitat die Verse in die Datei aufnehmen.
+- Beleg: Römer 16,1–2.7. 2. Korinther 8,23. Philipper 2,25. [Burer und Wallace zur umstrittenen Syntax](https://www.cambridge.org/core/journals/new-testament-studies/article/abs/was-junia-really-an-apostle-a-reexamination-of-rom-167/BC9E5BDE2A3F9573004A47AF9122A388).
+- Vorschlag: EN Paul commends Phoebe for her ministry and her support of many, including himself. Many understand Junia and Andronicus to be outstanding among the apostles, others to be well known to them. Neither reading tells us whether Junia served as a local elder. DE Paulus würdigt Phöbes Dienst und ihre Hilfe für viele, auch für ihn selbst. Viele verstehen Junia und Andronikus als herausragende Mitglieder des Apostelkreises im weiteren Sinn. Andere meinen, sie seien bei den Aposteln hoch angesehen gewesen. Keine der beiden Lesarten sagt uns, ob Junia vor Ort als Älteste diente.
+- Gewicht: wichtig
