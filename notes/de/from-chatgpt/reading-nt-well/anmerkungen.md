@@ -485,3 +485,59 @@
 - Vorschlag EN: Revelation strengthens frightened believers and awakens complacent ones; it teaches both to trust and obey the reigning Christ.
 - Vorschlag DE: Die Offenbarung stärkt verängstigte Gläubige und rüttelt selbstzufriedene auf. Sie lehrt beide, dem herrschenden Christus zu vertrauen und ihm zu gehorchen.
 - Gewicht: wichtig
+
+### Teil 10, Hosea und Erfüllung
+- Im Englischen steht: But the New Testament word for “fulfil” means to fill something full, and many fulfilments are patterns being filled, not forecasts coming true.
+- Problem: Ein Wort lässt sich nicht allein aus seinen Bestandteilen oder seiner Etymologie definieren. Das griechische plēroō hat eine Bedeutungsbreite; Matthäus gebraucht es auch für die tatsächliche Erfüllung von Vorhersagen. Hosea 11,1 blickt tatsächlich auf den Auszug zurück; Matthäus erkennt ein geschichtlich begründetes Vorbild, ohne Hoseas ursprünglichen Bezug zu leugnen.
+- Beleg: Hosea 11,1–11; Matthäus 1,22–23; 2,15.17–18.23; 5,17.
+- Vorschlag EN: Matthew’s fulfilment language can describe not only predictions coming true but also the bringing to completion of patterns in God’s earlier dealings with his people. Its precise meaning depends on the passage.
+- Vorschlag DE: Wenn Matthäus von Erfüllung spricht, kann er damit nicht nur das Eintreffen von Vorhersagen meinen, sondern auch die Vollendung von Mustern in Gottes früherem Handeln mit seinem Volk. Die genaue Bedeutung ergibt sich aus der jeweiligen Stelle.
+- Gewicht: wichtig
+
+### Teil 10, Micha und Bethlehem
+- Im Englischen steht: Some Old Testament passages are straightforward predictions, like Micah’s promise that a ruler would come from Bethlehem (Micah 5:2).
+- Problem: Das Beispiel ist richtig; es lohnt sich aber, auf die von Matthäus vorgenommene Verbindung zu 2. Samuel 5,2 hinzuweisen, weil auch diese das Lesen des Alten Testaments vorführt. Matthäus zitiert Micha nicht wortwörtlich.
+- Beleg: Micha 5,2; Matthäus 2,5–6; 2. Samuel 5,2.
+- Vorschlag EN: Some passages make explicit predictions, such as Micah’s promise of a ruler from Bethlehem, which Matthew cites together with language recalling David’s commission to shepherd Israel.
+- Vorschlag DE: Manche Stellen enthalten ausdrückliche Vorhersagen, etwa Michas Verheissung eines Herrschers aus Bethlehem. Matthäus verbindet sie mit Worten, die an Davids Auftrag erinnern, Israel zu weiden.
+- Gewicht: kleiner Hinweis
+
+### Teil 10, Die Taufe Jesu
+- Im Englischen steht: In one sentence the Father names Jesus both the royal Son and the Servant who would suffer.
+- Problem: Die Anspielungen auf Psalm 2 und Jesaja 42 sind gut begründet; Jesaja 42,1 selbst beschreibt jedoch nicht ausdrücklich das stellvertretende Leiden (das folgt besonders in Jesaja 52–53). Die Verbindung ist kanonisch, nicht in diesem einzelnen Vers vollständig entfaltet.
+- Beleg: Matthäus 3,16–17; 12,18–21; Psalm 2,7; Jesaja 42,1–4; 52,13–53,12.
+- Vorschlag EN: In one sentence the Father’s words echo the royal Son and God’s Spirit-anointed Servant, whose suffering Isaiah unfolds later.
+- Vorschlag DE: In einem einzigen Satz lassen die Worte des Vaters den königlichen Sohn und den mit Gottes Geist gesalbten Knecht anklingen, dessen Leiden Jesaja später entfaltet.
+- Gewicht: kleiner Hinweis
+
+### Teil 10, Israel und Jesus
+- Im Englischen steht: He passes through the waters at his baptism, as Israel passed through the sea.
+- Problem: Die Verbindung ist plausibel, wird von Matthäus aber nicht ausdrücklich benannt. Die vierzig Tage und die Deuteronomium-Zitate machen die Wüstenparallele besonders stark. Man sollte die gerade eingeführten drei Stufen vorleben.
+- Beleg: Matthäus 2,15; 3,13–17; 4,1–11; 5,1–2; 5. Mose 6–8; 1. Korinther 10,1–4.
+- Vorschlag EN: Matthew explicitly connects Jesus’ return from Egypt with Israel’s story. The baptism may recall Israel’s passage through the sea, while the forty days and Jesus’ quotations from Deuteronomy strongly reinforce the wilderness parallel.
+- Vorschlag DE: Matthäus verbindet Jesu Rückkehr aus Ägypten ausdrücklich mit Israels Geschichte. Die Taufe könnte an Israels Durchzug durch das Meer erinnern, während die vierzig Tage und Jesu Zitate aus dem fünften Buch Mose die Wüstenparallele eindrücklich bekräftigen.
+- Gewicht: wichtig
+
+### Teil 10, Das wahre Israel
+- Im Englischen steht: He is showing us that Jesus is the true Israel, the obedient Son.
+- Problem: Christus erfüllt als gehorsamer Sohn die Berufung Israels. Die Wendung wahres Israel kann aber ohne Erklärung klingen, als ersetze Jesus Israel in jeder Hinsicht oder als hätten die Verheissungen an Israel keinerlei weiteren Bezug auf das jüdische Volk.
+- Beleg: Matthäus 2,15; Jesaja 49,3–6; Römer 9–11; Galater 3,16.29.
+- Vorschlag EN: He is showing that Jesus, Israel’s Messiah and representative, fulfils Israel’s calling as the faithful Son.
+- Vorschlag DE: Er zeigt, dass Jesus, Israels Messias und Stellvertreter, als der treue Sohn Israels Berufung erfüllt.
+- Gewicht: wichtig
+
+### Teil 10, Können wir lesen wie die Apostel?
+- Im Englischen steht: Yes, with discipline.
+- Problem: Die folgende Einschränkung ist gut und notwendig. Noch klarer: Wir dürfen der apostolischen, inspirierten Auslegung folgen, aber neue typologische Zusammenhänge nicht mit ihrer Autorität beanspruchen. Das Alte Testament besitzt in seinem eigenen Zusammenhang verbindliche Bedeutung.
+- Beleg: Lukas 24,27.44–47; 2. Timotheus 3,15–17; 2. Petrus 1,19–21.
+- Vorschlag EN: Yes, in the sense that we follow their inspired interpretation and trace patterns warranted by Scripture; no, in the sense of claiming apostolic authority for new connections. Distinguish what Scripture explicitly establishes from what we infer.
+- Vorschlag DE: Ja, insofern wir ihrer inspirierten Auslegung folgen und den in der Schrift begründeten Mustern nachgehen. Nein, insofern wir für neue Zusammenhänge apostolische Autorität beanspruchen würden. Unterscheide, was die Schrift ausdrücklich begründet, von dem, was wir daraus erschliessen.
+- Gewicht: wichtig
+
+### Teil 10, Alle Verheissungen in Christus
+- Im Englischen steht: And the Old Testament, read with the New, turns out to have been speaking of him all along: “For all the promises of God find their Yes in him” (2 Corinthians 1:20).
+- Problem: Der Vers bekräftigt Gottes Verlässlichkeit in Christus im Zusammenhang von Paulus’ Reiseplänen und seiner Verkündigung. Er sagt nicht, dass jede Verheissung unmittelbar oder ausschliesslich in Jesus als ihrem einzigen Adressaten erfüllt ist; vielmehr verbürgt Christus Gottes Verheissungen und führt sie zur Vollendung. Die bereits erklärte Unterscheidung der drei Stufen sollte auch hier gelten.
+- Beleg: 2. Korinther 1,15–22; Römer 15,8–12; Lukas 24,44–47.
+- Vorschlag EN: Read with the New Testament, the Old reveals the unfolding purposes that reach their fulfilment in Christ, in whom all God’s promises are confirmed and find their Yes.
+- Vorschlag DE: Zusammen mit dem Neuen Testament gelesen, offenbart das Alte die sich entfaltenden Ratschlüsse Gottes, die in Christus ihre Erfüllung finden. In ihm sind alle Verheissungen Gottes bestätigt und finden ihr Ja.
+- Gewicht: wichtig
