@@ -367,3 +367,51 @@
 - Vorschlag EN: Read 1 Corinthians 13. Where does the way you treat others, especially in your church, fall short of this love? Ask Christ to help you love them.
 - Vorschlag DE: Lies 1. Korinther 13. Wo bleibt dein Umgang mit anderen, besonders in deiner Gemeinde, hinter dieser Liebe zurück? Bitte Christus, dir zu helfen, sie zu lieben.
 - Gewicht: wichtig
+
+### Teil 47, Einleitung
+- Im Englischen steht: Attacked by false apostles who boasted of their strength, he defends his ministry by boasting in his weakness, because there Christ’s power is shown.
+- Problem: Die Rivalen rühmen sich ihrer Herkunft, ihres Dienstes und ihrer Empfehlungen; auch die Gemeinde selbst beanstandet Paulus' schwaches Auftreten. Der Brief behandelt nicht nur die Angriffe, sondern auch die Wiederherstellung der Beziehung zur Gemeinde und die Sammlung.
+- Beleg: 2. Korinther 2,1–11; 7,5–16; 8–9; 10,10; 11,13.21–23.
+- Vorschlag EN: Challenged by rival apostles and criticised for his apparent weakness, Paul defends his ministry by pointing to Christ’s power in weakness. He also seeks to restore his relationship with the church.
+- Vorschlag DE: Rivalisierende Apostel greifen Paulus an, und sein scheinbar schwaches Auftreten wird kritisiert. Er verteidigt seinen Dienst, indem er auf Christi Kraft in der Schwachheit hinweist. Auch sucht er die Beziehung zur Gemeinde wiederherzustellen.
+- Gewicht: kleiner Hinweis
+
+### Teil 47, Der Hintergrund
+- Im Englischen steht: Written from Macedonia around AD 55–56, after a painful visit and a severe letter.
+- Problem: Die Rekonstruktion ist gut begründet, doch Paulus nennt weder das genaue Datum noch alle Einzelheiten des früheren Besuchs. Der Brief aus vielen Tränen dürfte nicht der erhaltene erste Korintherbrief sein, aber die Identifizierung ist umstritten.
+- Beleg: 2. Korinther 2,1–4; 7,5–12; 13,1–2.
+- Vorschlag EN: Probably written from Macedonia around AD 55–56, after a painful visit and a letter written in deep distress.
+- Vorschlag DE: Der Brief entstand wahrscheinlich um 55–56 n. Chr. in Mazedonien, nach einem schmerzlichen Besuch und einem Brief, den Paulus in tiefer Bedrängnis geschrieben hatte.
+- Gewicht: kleiner Hinweis
+
+### Teil 47, Der Aufbau, Kapitel 1–7
+- Im Englischen steht: God reconciled us to himself in Christ: “For our sake he made him to be sin who knew no sin, so that in him we might become the righteousness of God” (2 Corinthians 5:21).
+- Problem: Das Zitat stimmt und ist zentral. Gerade für Leser ohne theologischen Hintergrund sollte erklärt werden, dass Christus nicht selbst ein Sünder wurde. Der Text verbindet seine stellvertretende Sündentragung mit unserer Gerechtigkeit in ihm; der Aufruf zur Versöhnung in V. 20 verhindert einen universalistischen Schluss.
+- Beleg: 2. Korinther 5,14–21; 1. Petrus 2,22–24; Bekenntnis 1689, 11.1.
+- Vorschlag EN: God reconciled us to himself in Christ (2 Corinthians 5:18–21). The sinless Christ bore our sin in our place, so that in him we might become the righteousness of God.
+- Vorschlag DE: Gott hat uns in Christus mit sich versöhnt (2. Korinther 5,18–21). Der sündlose Christus trug unsere Sünde an unserer Stelle, damit wir in ihm Gottes Gerechtigkeit würden.
+- Gewicht: wichtig
+
+### Teil 47, Der Aufbau, Kapitel 10–13
+- Im Englischen steht: Paul reluctantly “boasts” of his sufferings, his visions and his thorn in the flesh.
+- Problem: Paulus erwähnt die Visionen widerwillig, will sich aber gerade nicht um ihretwillen rühmen. Der Dorn wurde ihm gegeben, damit er sich nicht überhebt. Was genau der Dorn war, bleibt offen.
+- Beleg: 2. Korinther 11,16–33; 12,1–10.
+- Vorschlag EN: Paul reluctantly speaks of his sufferings and revelations, but boasts in his weaknesses. He was given a thorn in the flesh to keep him from conceit.
+- Vorschlag DE: Paulus spricht nur widerwillig von seinen Leiden und Offenbarungen, rühmt sich aber seiner Schwachheiten. Damit er sich nicht überhebt, wurde ihm ein Dorn im Fleisch gegeben.
+- Gewicht: wichtig
+
+### Teil 47, Christus im 2. Korintherbrief
+- Im Englischen steht: Christ is the one in whom God reconciles the world to himself, and whose grace is enough in every weakness.
+- Problem: Die Formulierung folgt V. 19, kann isoliert aber als bereits verwirklichte Versöhnung jedes einzelnen Menschen missverstanden werden. Der Zusammenhang enthält sowohl das allgemeine Angebot als auch den dringlichen Aufruf zur Versöhnung.
+- Beleg: 2. Korinther 5,18–21; 6,1–2.
+- Vorschlag EN: In Christ God reconciles sinners to himself and calls people to be reconciled to him. Christ’s grace is sufficient for his people in their weakness.
+- Vorschlag DE: In Christus versöhnt Gott Sünder mit sich und ruft Menschen auf, sich mit ihm versöhnen zu lassen. Christi Gnade genügt seinem Volk in seiner Schwachheit.
+- Gewicht: wichtig
+
+### Teil 47, Zur Anbetung
+- Im Englischen steht: God’s power shines most clearly through broken people.
+- Problem: Das Wort broken ist mehrdeutig und der Superlativ nicht nötig. Christi Verheissung bezieht sich auf Paulus’ Schwachheit in seinem Dienst und erlaubt keine pauschale Gleichsetzung von Verletzung, psychischem Leiden oder moralischem Versagen mit der Erfahrung seiner Kraft.
+- Beleg: 2. Korinther 4,7–12; 12,9–10.
+- Vorschlag EN: Christ’s power is shown even in the weakness of those who depend on him.
+- Vorschlag DE: Christi Kraft zeigt sich auch in der Schwachheit derer, die auf ihn vertrauen.
+- Gewicht: wichtig
