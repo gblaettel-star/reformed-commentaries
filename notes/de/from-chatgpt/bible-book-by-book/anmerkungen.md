@@ -367,3 +367,35 @@
 - Vorschlag EN: The book ends at Cyrus’s decree, usually dated to 538 BC, the same event with which Ezra opens.
 - Vorschlag DE: Das Buch endet mit dem gewöhnlich auf 538 v. Chr. datierten Erlass des Kores, demselben Ereignis, mit dem das Buch Esra beginnt.
 - Gewicht: kleiner Hinweis
+
+### Teil 15, Datierung und Verfasserschaft
+- Im Englischen steht: Ezra covers two periods: the first return under Zerubbabel from 538 BC, and Ezra’s own return around 458 BC.
+- Problem: Die Datierung auf 458/457 v. Chr. folgt der verbreiteten Identifikation des Königs in Esra 7,7 mit Artaxerxes I. Es existiert auch die Minderheitenmeinung, er sei Artaxerxes II., was die Reihenfolge Esra/Nehemia verändern würde. Teile des Buches stehen in der ersten Person Esras, andere in der dritten; der endgültige Verfasser ist anonym.
+- Beleg: Esra 7,7–9.27–28; 8,1; Nehemia 8,1–9; 12,26.
+- Vorschlag EN: On the usual chronology, the first return began after Cyrus’s decree in 538 BC, and Ezra arrived in 458 or 457 BC under Artaxerxes I; his memoirs form part of the book, whose final compiler is not named.
+- Vorschlag DE: Nach der üblichen Chronologie begann die erste Heimkehr nach dem Erlass des Kores 538 v. Chr., und Esra traf 458 oder 457 v. Chr. unter Artaxerxes I. ein. Seine eigenen Aufzeichnungen gehören zum Buch, dessen abschliessender Bearbeiter nicht genannt wird.
+- Gewicht: kleiner Hinweis
+
+### Teil 15, Vollendung des Tempels
+- Im Englischen steht: the temple is completed in 516 BC.
+- Problem: Esra 6,15 datiert den Abschluss auf den 3. Adar im sechsten Regierungsjahr des Darius I., gewöhnlich März 515 v. Chr. Die Angabe 516/515 bezeichnet das entsprechende Regierungsjahr. Zur Einheitlichkeit mit der vorangegangenen Studie 515 v. Chr. schreiben; die Übersetzung hält sich vorerst an 516 der Vorlage.
+- Beleg: Esra 6,15; Haggai 1,1.15; 2,10.
+- Vorschlag EN: The temple is completed in the sixth year of Darius I, in 515 BC.
+- Vorschlag DE: Der Tempel wird im sechsten Regierungsjahr des Darius I., 515 v. Chr., fertiggestellt.
+- Gewicht: wichtig
+
+### Teil 15, Mischehen
+- Im Englischen steht: He finds the people intermarrying with idolaters, and leads them in confession and repentance.
+- Problem: Die Vorlage trifft den religiösen Schwerpunkt, doch Esra 9–10 berichtet konkret von Ehen mit Frauen aus den Völkern und von der Trennung von ihnen samt Kindern. Der Text nennt die Greuel der Völker, nicht das persönliche Glaubensbekenntnis jeder einzelnen Frau. Ruth zeigt, dass Herkunft allein die Zugehörigkeit zum Gottesvolk nicht ausschliesst. Die Entscheidung darf nicht als Scheidungsgebot für heutige Christen übertragen werden.
+- Beleg: Esra 9,1–4.10–15; 10,2–11; 5. Mose 7,3–4; Ruth 1,16; 1. Korinther 7,12–16.
+- Vorschlag EN: Ezra confronts intermarriage that threatens Israel’s covenant faithfulness and leads the people in confession; the difficult separation of wives and children belongs to this specific old-covenant situation, not a command for Christians in mixed-faith marriages.
+- Vorschlag DE: Esra begegnet Ehen, die Israels Bundestreue gefährden, und leitet das Volk zum Sündenbekenntnis an. Die schwierige Trennung von Frauen und Kindern gehört in diese besondere Situation des alten Bundes und ist kein Gebot für Christen in glaubensverschiedenen Ehen.
+- Gewicht: wichtig
+
+### Teil 15, Haggai 2,9
+- Im Englischen steht: The rebuilt temple waits for the one who would fill it with greater glory (Haggai 2:9).
+- Problem: Christus als Erfüllung der Tempeltheologie ist kanonisch gut begründet. Haggai 2,6–9 spricht jedoch zunächst dem kleinen Volk die Herrlichkeit von Gottes Haus und seinen Frieden zu. Die spezielle Behauptung, der zweite Tempel warte auf Jesu physischen Eintritt, ist eine christologische Deutung, nicht im NT ausdrücklich an Haggai 2,9 gebunden.
+- Beleg: Haggai 2,3–9; Johannes 2,19–21; Hebräer 12,26–28.
+- Vorschlag EN: Haggai promises greater glory and peace for God’s house; in the light of the New Testament we see the fullest realization of God’s dwelling and peace in Christ.
+- Vorschlag DE: Haggai verheisst Gottes Haus grössere Herrlichkeit und Frieden. Im Licht des Neuen Testaments erkennen wir in Christus die volle Erfüllung von Gottes Gegenwart und Frieden.
+- Gewicht: wichtig
