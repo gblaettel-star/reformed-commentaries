@@ -71,6 +71,8 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | pastoral-care * | Seelsorge in der Gemeinde |
 | elders-in-practice * | Älteste im Dienst der Gemeinde |
 | church-discipline * | Gemeindezucht |
+| denominations * | Konfessionen |
+| church-history * | Kirchengeschichte |
 | biblical-sexuality | Sexualität, wie Gott sie gedacht hat |
 | the-tongue | Die Zunge |
 | reading-ot-well * | Das Alte Testament gut lesen |
