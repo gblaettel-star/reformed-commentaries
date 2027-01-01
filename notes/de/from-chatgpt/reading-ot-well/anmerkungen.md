@@ -189,3 +189,51 @@
 - Vorschlag EN: In Christ we already see a foretaste of that promised holiness. The whole church is God's temple, and every task done for him is holy. We still await the day when all will be holy to the Lord.
 - Vorschlag DE: In Christus erfahren wir schon einen Vorgeschmack dieser verheissenen Heiligkeit. Die ganze Gemeinde ist Gottes Tempel, und jede Aufgabe, die für ihn getan wird, ist heilig. Noch warten wir auf den Tag, an dem alles dem Herrn heilig sein wird.
 - Gewicht: wichtig
+
+### Teil 5, Die Bundeslade: Inhalt und Transport
+- Im Englischen steht: With them, Hebrews tells us, were “a golden urn holding the manna, and Aaron’s staff that budded” (Hebrews 9:4). […] By Solomon’s day only the tablets remained (1 Kings 8:9).
+- Problem: Das griechische «in welcher» in Hebräer 9,4 bezieht sich natürlich auf die Lade. 2. Mose 16,33–34 und 4. Mose 17,10 sagen, Krug und Stab seien vor dem Zeugnis niedergelegt worden. Es ist möglich, dass sie zeitweise in die Lade kamen oder später daraus entfernt wurden, aber nicht erzählt. Die Leviten, die sie trugen, waren die Kehathiter; «never touched» bezeichnet die Vorschrift, nicht eine durchgehend eingehaltene Praxis.
+- Beleg: 2. Mose 16,33–34; 25,16; 4. Mose 4,15; 7,9; 17,10; 1. Könige 8,9; Hebräer 9,4.
+- Vorschlag EN: Hebrews 9:4 associates the ark with the tablets, the golden jar of manna and Aaron's staff. Exodus and Numbers place the latter two before the testimony, while 1 Kings 8:9 says only the tablets were in the ark in Solomon's day. We are not told exactly when the other objects were placed inside or removed.
+- Vorschlag DE: Hebräer 9,4 verbindet die Lade mit den Tafeln, dem goldenen Mannakrug und Aarons Stab. Im 2. und 4. Buch Mose sollten die beiden letzteren vor dem Zeugnis niedergelegt werden. 1. Könige 8,9 sagt, dass zur Zeit Salomos nur die Tafeln in der Lade lagen. Wann die anderen Gegenstände hineingelegt oder herausgenommen wurden, erfahren wir nicht.
+- Gewicht: wichtig
+
+### Teil 5, Der Gnadenstuhl
+- Im Englischen steht: The Hebrew word for mercy seat, <em>kapporet</em>, comes from the word for atonement […] This was the throne room of Israel’s King, and his throne was a seat of mercy.
+- Problem: Die traditionelle Ableitung von kpr ist naheliegend, aber die genaue Etymologie (Deckel, Ort der Sühnung) ist umstritten. In Psalm 80,1 thront Gott zwischen den Cherubim, und 1. Chronika 28,2 verbindet die Lade mit seinem Fussschemel. Den Deckel selbst wörtlich als Thron zu bezeichnen, vermischt Bild und Gegenstand. Das Blut auf dem Deckel als Bedeckung des gebrochenen Gesetzes ist ein nachvollziehbares Bild auf Stufe 2; 3. Mose 16,16 nennt die Reinigung des Heiligtums von Israels Unreinheiten und Sünden, nicht unmittelbar die Bedeckung der Gebote.
+- Beleg: 2. Mose 25,17–22; 3. Mose 16,14–19; Psalm 80,1; 1. Chronika 28,2.
+- Vorschlag EN: The Hebrew name kapporet is associated with atonement; it was the cover of the ark where blood was sprinkled. God was said to be enthroned above the cherubim. The arrangement fittingly pictures his mercy towards lawbreakers, although Leviticus describes the rite as cleansing the sanctuary from Israel’s sins and uncleanness.
+- Vorschlag DE: Der hebräische Name kapporet ist mit Sühnung verbunden. So hiess der Deckel der Lade, auf den Blut gesprengt wurde. Gott wurde als der beschrieben, der über den Cherubim thront. Die Anordnung ist ein treffendes Bild seiner Gnade gegenüber Menschen, die das Gesetz übertreten. Das 3. Buch Mose beschreibt das Geschehen als Reinigung des Heiligtums von Israels Sünden und Unreinheiten.
+- Gewicht: wichtig
+
+### Teil 5, In Christus erfüllt: hilastērion
+- Im Englischen steht: Christ is the true mercy seat, where God’s holiness and our sin meet and blood makes peace.
+- Problem: Paulus verwendet hilastērion, das in der Septuaginta und Hebräer 9,5 den Versöhnungsdeckel bezeichnet. In Römer 3,25 werden sowohl der konkrete Bezug auf den Deckel als auch die Bedeutung Sühnemittel vertreten. Beides stimmt mit dem stellvertretenden Strafleiden überein, aber der konkrete Bezug sollte nicht auf Stufe 1 erzwungen werden. Lukas 18,13 verwendet tatsächlich das verwandte Verb hilaskomai; der Zöllner bittet um Gnade, ohne eine ausdrückliche Anspielung auf die Lade.
+- Beleg: Römer 3,21–26; Hebräer 2,17; 9,5; Lukas 18,13.
+- Vorschlag EN: Paul calls Christ the hilastērion: the word can mean the place or means of atonement, and may deliberately evoke the mercy seat. Through Christ's blood God deals justly with sin and justifies those who believe. The tax collector uses a related verb when asking for mercy.
+- Vorschlag DE: Paulus bezeichnet Christus als hilastērion. Das Wort kann den Ort oder das Mittel der Sühnung bezeichnen und möglicherweise bewusst an den Gnadenstuhl erinnern. Durch Christi Blut handelt Gott gerecht gegenüber der Sünde und rechtfertigt die Glaubenden. Der Zöllner verwendet ein verwandtes Verb, als er um Gnade bittet.
+- Gewicht: wichtig
+
+### Teil 5, In Christus erfüllt: Vorhang und Leib
+- Im Englischen steht: When his body was torn, the way into God’s presence was opened.
+- Problem: Der zerrissene Vorhang ist bezeugt, der Leib Jesu wird im Text nicht als zerrissen bezeichnet. Hebräer 10 verbindet den Vorhang und Christi Fleisch mit dem neuen Zugang. Das Bild sollte nicht unnötig anatomisch werden, zumal Johannes 19,36 die ungebrochenen Gebeine betont. Die göttliche Initiative beim Zerreissen ist plausibel, der Text nennt den Handelnden nicht ausdrücklich.
+- Beleg: Matthäus 27,50–51; Johannes 19,33–37; Hebräer 10,10.19–22.
+- Vorschlag EN: The curtain was torn from top to bottom, a fitting sign of God's action. Through Christ's bodily sacrifice the way into God's presence was opened.
+- Vorschlag DE: Der Vorhang zerriss von oben bis unten, ein treffendes Zeichen für Gottes Handeln. Durch das Opfer des Leibes Christi wurde der Weg in Gottes Gegenwart geöffnet.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Biblisch begründete Schlüsse
+- Im Englischen steht: Some have noticed that Mary saw two angels […] like two cherubim over an empty mercy seat. John does not draw the link, so hold it lightly, as a devotional reflection. It is a beautiful one.
+- Problem: Die Zurückhaltung ist grundsätzlich gut. Die Formulierung «empty mercy seat» bringt aber ein Detail ins Bild, das keinen klaren Anhaltspunkt hat: Der Gnadenstuhl war der Deckel, kein Liegeplatz eines Leibes. Der Vergleich gehört nach der eigenen Methode nicht unter «Fair inferences», sondern unter Stufe 3, ausdrücklich keine Auslegung.
+- Beleg: 2. Mose 25,17–22; Johannes 20,11–18.
+- Vorschlag EN: Some readers have been reminded of the two cherubim by the two angels at Jesus' tomb. John does not identify them with the mercy seat. This may be a personal devotional association, not a conclusion about the meaning of the passage.
+- Vorschlag DE: Manche Leser denken bei den beiden Engeln am Grab Jesu an die beiden Cherubim. Johannes setzt sie nicht mit dem Gnadenstuhl in Verbindung. Das kann ein persönlicher Andachtsgedanke sein, ist aber kein Schluss über die Bedeutung der Bibelstelle.
+- Gewicht: wichtig
+
+### Teil 5, Das Ende der Lade
+- Im Englischen steht: It vanished, probably when Babylon burned the temple in 586 BC, and was never made again.
+- Problem: Die historischen Berichte der Plünderung und Zerstörung erwähnen die Lade nicht. Ihr Schicksal ist unbekannt; eine Zerstörung 587/586 v. Chr. ist möglich, nicht nachweisbar. Dass die Lade im zweiten Tempel fehlte, ist gut bezeugt. Jeremia 3,17 begründet ihr Entbehrlichwerden mit Jerusalem als Thron des Herrn und den versammelten Nationen; die christologische Erfüllung ist aus der grösseren Geschichte begründet.
+- Beleg: 2. Könige 25,8–17; Jeremia 3,16–17; 52,17–23; Josephus, Jüdischer Krieg 5.219.
+- Vorschlag EN: The ark disappears from the biblical narrative. It may have been lost when Babylon destroyed the temple in 587/586 BC; its fate is unknown, and it was absent from the second temple. Jeremiah foresaw a day when it would no longer be missed, because the Lord himself would reign among his people.
+- Vorschlag DE: Die Lade verschwindet aus der biblischen Geschichte. Möglicherweise ging sie bei der Zerstörung des Tempels durch Babylon 587/586 v. Chr. verloren. Ihr Schicksal ist unbekannt, und im zweiten Tempel fehlte sie. Jeremia sah einen Tag voraus, an dem niemand sie vermissen würde, weil der Herr selbst inmitten seines Volkes regieren würde.
+- Gewicht: wichtig
