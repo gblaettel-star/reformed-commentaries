@@ -186,3 +186,54 @@
 **EN** Before outvoting a brother, ask him, ‘What do you fear we have missed?’ He may be the only one who has spoken to the family most affected by the decision. Hear them before deciding for them.
 
 **DE** Bevor ihr einen Bruder überstimmt, fragt ihn: ‹Was könnten wir deiner Meinung nach übersehen haben?› Vielleicht hat er als Einziger mit der Familie gesprochen, die der Beschluss am stärksten betrifft. Hört sie an, bevor ihr für sie entscheidet.
+
+## Teil 3 – Die Ältesten und die Gemeinde
+
+### Teil 3, Wem die Gemeinde folgt
+- Im Englischen steht: Hebrews 13:17 calls members to obey and submit to their leaders, while 1 Peter 5:3 forbids elders to domineer.
+- Problem: Beide Aussagen stimmen. Doch wer sie nur als Gegengewichte liest, könnte meinen, die Gemeinde müsse gehorchen, solange der Ton freundlich bleibt. Auch eine freundlich vorgetragene Forderung kann die Vollmacht eines Hirten überschreiten. Petrus beschreibt positiv, wie er leitet.
+- Beleg: Hebräer 13,7.17; 1. Petrus 5,2–4; Apostelgeschichte 5,29; Bekenntnis von 1689, 21.2.
+- Vorschlag: EN Follow those who watch over you as people who must give account to God (Hebrews 13:17). Elders lead by example (1 Peter 5:3). No elder can require you to disobey Christ or bind your conscience to his personal wishes. DE Folgt denen, die über euch wachen und dafür Gott Rechenschaft ablegen müssen (Hebräer 13,17). Älteste leiten durch ihr Vorbild (1. Petrus 5,3). Kein Ältester darf verlangen, dass du Christus ungehorsam wirst, oder dein Gewissen an seine persönlichen Wünsche binden.
+- Gewicht: wichtig
+
+### Teil 3, Presbyterianische Gemeinden
+- Im Englischen steht: Presbyterian: elders govern; higher courts (presbytery, synod) hear appeals.
+- Problem: Nur die zweite Position erhält Bibelstellen. Für die erste ist das überörtliche Miteinander von Gemeinden mehr als ein Beschwerdeweg. In Apostelgeschichte 15 wird eine örtlich aufgebrochene Lehrfrage gemeinsam beraten und die Entscheidung weiteren Gemeinden mitgeteilt. Strittig bleibt, inwiefern sich die apostolische Situation fortsetzen lässt.
+- Beleg: Apostelgeschichte 15,1–6.22–29; 16,4; Westminster-Bekenntnis 1646, 31.3. Zum baptistischen Unterschied siehe Bekenntnis von 1689, 26.15.
+- Vorschlag: EN Presbyterians see in Acts 15 a pattern of churches sharing responsibility for doctrine beyond the local congregation. They hold that wider councils of elders may also hear appeals and correct a local decision. DE Presbyterianer sehen in Apostelgeschichte 15 ein Vorbild dafür, wie Gemeinden über den eigenen Ort hinaus gemeinsam für die Lehre einstehen. Überörtliche Ältestenräte dürften auch Einsprüche anhören und örtliche Entscheidungen korrigieren.
+- Gewicht: wichtig
+
+### Teil 3, Unabhängige Gemeinden
+- Im Englischen steht: Independent elder rule: elders decide; the congregation is consulted.
+- Problem: Der knappe Satz lässt diese Sicht am schwächsten erscheinen. Ihr stärkstes Argument verbindet den Auftrag zur Aufsicht mit der Rechenschaft vor Gott. Die offene Frage ist, ob diese Verantwortung eine verbindliche Mitentscheidung der Gemeinde ausschliesst. Auch die zweite Form kann unabhängig sein.
+- Beleg: Apostelgeschichte 20,28; Hebräer 13,17; 1. Petrus 5,2–3.
+- Vorschlag: EN In some independent churches elders hear the congregation and take final responsibility for decisions. They reason that those whom God charges to watch over the flock must answer to him for how they lead (Acts 20:28; Hebrews 13:17). DE In manchen unabhängigen Gemeinden hören die Ältesten die Gemeinde an und entscheiden abschliessend. Sie begründen das damit, dass Gott ihnen die Aufsicht über die Herde anvertraut habe und sie ihm für ihre Leitung Rechenschaft schuldeten (Apostelgeschichte 20,28; Hebräer 13,17).
+- Gewicht: wichtig
+
+### Teil 3, Wie weit die Belege tragen
+- Im Englischen steht: This commentary holds the second: a plurality of qualified elders leads each local church, deacons serve, and the congregation shares in the weightiest matters (Matthew 18:17; 1 Corinthians 5:4–5; 2 Corinthians 2:6).
+- Problem: Die drei Stellen betreffen Gemeindezucht. Matthäus verlangt, die Gemeinde einzubeziehen. In Korinth hat Paulus als Apostel schon geurteilt, die versammelte Gemeinde soll handeln. 2. Korinther 2,6 belegt die Beteiligung vieler, ohne eine Abstimmungsordnung festzulegen. Ob es derselbe Fall war, kann offenbleiben. Für mehrere Älteste, Diakone und Budget braucht es eine gesonderte Begründung.
+- Beleg: Matthäus 18,15–20; 1. Korinther 5,3–5.12–13; 2. Korinther 2,6–8; Apostelgeschichte 14,23; Philipper 1,1; 1. Timotheus 3,8–13.
+- Vorschlag: EN We see elders leading together and deacons serving (Acts 14:23; Philippians 1:1). The congregation itself bears responsibility in discipline (Matthew 18:17; 1 Corinthians 5:4–5; 2 Corinthians 2:6). Asking the congregation to approve a budget is one way of sharing responsibility for its gifts. DE Wir sehen, wie Älteste gemeinsam leiten und Diakone dienen (Apostelgeschichte 14,23; Philipper 1,1). Bei der Gemeindezucht trägt die Gemeinde selbst Verantwortung (Matthäus 18,17; 1. Korinther 5,4–5; 2. Korinther 2,6). Lässt die Gemeinde über das Budget abstimmen, übernimmt sie damit gemeinsam Verantwortung für die Verwendung ihrer Gaben.
+- Gewicht: wichtig
+
+### Teil 3, Vertraulichkeit und Rechenschaft
+- Im Englischen steht: Report decisions and reasons to the members, except confidential pastoral matters.
+- Problem: Die Ausnahme gilt für den Bericht an die Mitglieder. Sie darf den Schutz persönlicher Angaben nicht auf die Frage ausdehnen, ob Verantwortliche selbst versagt haben. Gerade wenn ein Ältester betroffen ist, braucht es einen Weg ausserhalb seines Einflusses.
+- Beleg: 1. Timotheus 5,19–21; 1. Petrus 5,2–3; zum Umgang mit Vorwürfen auch Teil 6. Die Unterscheidung ist eine praktische Anwendung.
+- Vorschlag: EN Keep personal details out of the members’ meeting. Explain who is examining the concern and what steps have been taken to protect people. Confidentiality must never delay reporting suspected abuse or other crimes to the police immediately. DE Schützt persönliche Angaben in der Mitgliederversammlung. Erklärt, wer den Hinweisen nachgeht und was zum Schutz von Menschen unternommen wurde. Vertraulichkeit darf nie verhindern, dass ein Verdacht auf Missbrauch oder andere Straftaten sofort der Polizei gemeldet wird.
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+#### Darf ich um Bedenkzeit bitten?
+
+**EN** Suppose an elder urges you to turn down a job in another town. Listen carefully to his reasons. You can thank him for his care, take time to pray and still accept the job without having disobeyed Christ merely by differing with your elder.
+
+**DE** Ein Ältester rät dir dringend, eine Stelle an einem anderen Ort abzulehnen. Hör dir seine Gründe aufmerksam an. Du kannst ihm für seine Sorge danken, dir Zeit zum Beten nehmen und die Stelle dennoch annehmen. Allein dadurch, dass du anders entscheidest als dein Ältester, bist du Christus nicht ungehorsam geworden.
+
+#### Wenn ein Gemeindeglied recht hatte
+
+**EN** When a member points out a mistake, go back to that person and say what you have changed. If you gave the whole congregation wrong information, correct it before the same people. A shepherd can set an example by being the first to ask forgiveness.
+
+**DE** Wenn dich ein Gemeindeglied auf einen Fehler aufmerksam macht, geh nochmals zu ihm und sag ihm, was du geändert hast. Hast du der ganzen Gemeinde eine falsche Auskunft gegeben, stelle sie vor der ganzen Gemeinde richtig. Auch darin kann ein Hirte ein Vorbild sein, dass er als Erster um Vergebung bittet.
