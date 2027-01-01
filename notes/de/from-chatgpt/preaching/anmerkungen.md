@@ -445,3 +445,103 @@
 - Beleg: 1. Thessalonicher 1,4–10 und 2,3–8.13, [Lloyd-Jones, englischer Auszug](https://www.eqotw.org/eqotw/080200.htm), [deutsche Ausgabe bei 3L](https://www.3lverlag.de/kategorien/264-die-predigt-und-der-prediger-hardcover-2-auflage.html).
 - Vorschlag: EN A quiet preacher may speak with deep conviction. Look also at what happened among the hearers in Thessalonica. In spite of suffering they received the message with joy and turned from idols to serve God. DE Auch ein ruhiger Prediger kann aus tiefer Überzeugung sprechen. Schau auch auf die Hörer in Thessalonich. Trotz aller Bedrängnis nahmen sie die Botschaft mit Freude an und wandten sich von den Götzen ab, um Gott zu dienen.
 - Gewicht: wichtig
+
+## Teil 6
+
+### Teil 6, Schritt für Schritt zur Predigt
+- Im Englischen steht: Begin early in the week.
+- Problem: Als Rat für einen Pastor mit fester Vorbereitungszeit sinnvoll. Wer im Beruf steht und alle paar Wochen predigt, liest die Aufforderung womöglich als Zeitplan, der gar nicht zu ihm passt. Auch der Rat an die Hörer setzt voraus, dass sie den Text kennen. Hier können die Ältesten beiden helfen.
+- Beleg: Teil 6, Abschnitte 1 und 2. Praktische Folgerung, kein biblischer Zeitplan.
+- Vorschlag: EN If several brothers share the preaching, agree on the passages well in advance. Tell the congregation too, so they can read along and pray. DE Wenn mehrere Brüder abwechselnd predigen, legt die Bibelabschnitte frühzeitig fest. Teilt sie auch der Gemeinde mit, damit alle mitlesen und beten können.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Schritt für Schritt zur Predigt
+- Im Englischen steht: Use the original languages if you can, and good commentaries after your own work, not instead of it.
+- Problem: Hier fehlt eine wichtige Grenze. Einen Gedanken aus einem Kommentar aufzunehmen ist legitim. Eine fremde Predigt als eigene auszugeben täuscht die Hörer. Auch ein sprachlich überzeugender KI-Text kann Quellen oder Zitate erfinden. Der Prediger schuldet der Gemeinde Rechenschaft über seine Auslegung. Das ist eine Anwendung biblischer Grundsätze, kein angebliches biblisches Verbot technischer Hilfen.
+- Beleg: 2. Korinther 4,2 und 2. Timotheus 2,15. Vgl. Teil 2 zur Prüfung am Text.
+- Vorschlag: EN Acknowledge material you borrow. Never pass off another person’s sermon or an AI-generated sermon as your own. Check every quotation at its source and be ready to show from Scripture why you say what you say. DE Sag, von wem du etwas übernommen hast. Gib weder eine fremde noch eine von künstlicher Intelligenz verfasste Predigt als deine eigene aus. Prüfe jedes Zitat an der Quelle und zeige aus der Schrift, wie du zu deiner Auslegung kommst.
+- Gewicht: wichtig
+
+### Teil 6, Schritt für Schritt zur Predigt
+- Im Englischen steht: Most sermons that wander were never clear in the preacher’s own mind.
+- Problem: Most ist eine ungesicherte Häufigkeitsaussage. Auch wer den Text gut verstanden hat, kann aus Nervosität, Zeitdruck oder wegen zu vieler Einzelheiten den Faden verlieren. Hilfreicher wäre eine Prüffrage, die zugleich die beiden Sätze vor einer Trennung bewahrt.
+- Beleg: Teil 2 zur Hauptaussage und Teil 5 zum Aufbau.
+- Vorschlag: EN Can you show how your point for the hearers follows from the point of the passage? Cut what distracts from it. DE Kannst du zeigen, wie sich das, was du den Hörern sagen willst, aus der Hauptaussage des Abschnitts ergibt? Streiche, was davon ablenkt.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Schritt für Schritt zur Predigt
+- Im Englischen steht: What idols does it expose, and what grace does it offer?
+- Problem: Götzen und Gnade sind gute Fragen, aber nicht jeder Abschnitt entlarvt einen bestimmten Götzen. Nach einem Todesfall kann ein Prediger bei Leidenden vorschnell nach einer verborgenen Schuld suchen. Eine einzige konkrete Situation würde die Anleitung für Krisenzeiten wesentlich verbessern.
+- Beleg: Psalm 13, Johannes 9,1–3 und 11,32–36, Römer 12,15, 1. Thessalonicher 4,13–18.
+- Vorschlag: EN What does this passage give us reason to grieve, to hope for or to change? When a family is bereaved, give them room to mourn. Do not claim to know why God allowed this loss. DE Worüber lehrt uns der Abschnitt zu trauern, worauf zu hoffen, was zu ändern? Hat eine Familie einen Menschen verloren, gib ihr Raum zur Trauer. Behaupte nicht zu wissen, warum Gott diesen Verlust zugelassen hat.
+- Gewicht: wichtig
+
+### Teil 6, Schritt für Schritt zur Predigt
+- Im Englischen steht: Find a clear introduction that raises the question the passage answers, and a conclusion that brings people to Christ and to a response.
+- Problem: Die Überschrift verspricht Hilfe bei Beispielen, der Absatz spricht nur von Einstieg und Schluss. Vor allem bleibt für Menschen, die noch nicht glauben, ungesagt, worauf sie antworten sollen. Die Studie erklärt das Evangelium an anderen Stellen. Hier braucht der Prediger eine konkrete Frage für seine Vorbereitung.
+- Beleg: Teil 3 und Teil 5, 1. Korinther 15,1–5, Apostelgeschichte 17,30–31 und 20,21.
+- Vorschlag: EN Which example will help people see what the text means? Could someone hearing the gospel for the first time understand that Christ died for our sins and rose again, and that he calls them to repent and trust him? DE Welches Beispiel hilft den Hörern, den Text zu verstehen? Begreift auch jemand, der zum ersten Mal das Evangelium hört, dass Christus für unsere Sünden gestorben und auferstanden ist? Hört er den Ruf, umzukehren und Christus zu vertrauen?
+- Gewicht: wichtig
+
+### Teil 6, Wie du gut zuhörst
+- Im Englischen steht: Jesus said, “Take care then how you hear” (Luke 8:18).
+- Problem: Die Worte stimmen. Das nun weist aber zurück. Nach dem Gleichnis vom Sämann und dem Bild der Lampe geht es um das Schicksal des gehörten Wortes. Ein aufgeschlagener Bibeltext und eine erholsame Nacht können helfen. Jesus misst das Hören nicht daran. Gerade für Eltern kleiner Kinder oder Schichtarbeitende ist diese Unterscheidung wichtig.
+- Beleg: Lukas 8,4–18.21, besonders V. 15 und 18.
+- Vorschlag: EN Jesus has just described people who hold on to the word and bear fruit with patience. The suggestions below are helps, not a measure of your faith. DE Jesus hat gerade von Menschen gesprochen, die am Wort festhalten und mit Ausdauer Frucht bringen. Die folgenden Vorschläge können dir helfen. An ihnen lässt sich dein Glaube nicht messen.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Wie du gut zuhörst
+- Im Englischen steht: James puts it this way: “receive with meekness the implanted word, which is able to save your souls. But be doers of the word, and not hearers only, deceiving yourselves” (James 1:21–22).
+- Problem: Frage 160 stimmt mit dem englischen Text bis auf Grossschreibung und Zeichensetzung überein. Der Katechismus unterscheidet die Prüfung des Gehörten von der Annahme der Wahrheit. Diesen Unterschied verwischt die Kurzfassung mit receive the word, zumal unmittelbar davor vom Prediger die Rede ist. Jakobus verlangt mehr als eine abgehakte Wochenaufgabe. Er nennt den Umgang mit der eigenen Zunge und mit Menschen in Not.
+- Beleg: [Grosser Westminster-Katechismus 160](https://www.opc.org/documents/LCLayout.pdf#page=162), Jakobus 1,18–27.
+- Vorschlag: EN Test what the preacher says by Scripture and welcome the truth God has given. Where will that word change the way you speak or care for someone in need this week? DE Prüfe an der Schrift, was der Prediger sagt, und nimm die Wahrheit an, die Gott dir schenkt. Wie wird dieses Wort diese Woche dein Reden verändern oder die Art, wie du für einen Menschen in Not sorgst?
+- Gewicht: wichtig
+
+### Teil 6, Wie du gut zuhörst
+- Im Englischen steht: A father began asking his children at Sunday lunch, “What was the one main thing the sermon said?”
+- Problem: Eine schöne Einladung zum Gespräch. Die Zeitangabe und das Urteil über die besten Familienzeiten wirken wie ein dokumentiertes Erlebnis. Ich kann die Herkunft aus der Vorlage nicht feststellen. Falls es sich um ein erfundenes Beispiel handelt, würde ich direkt zum Versuch einladen, ohne einen bestimmten Erfolg zu versprechen.
+- Beleg: Teil 6, Absatz über das Mittagessen. Vgl. Teil 5 zum Umgang mit persönlichen Geschichten.
+- Vorschlag: EN Try asking your children over lunch what they think the sermon was mainly about. Tell them what you heard too, and let them ask what puzzled them. DE Frag deine Kinder beim Mittagessen, worum es ihrer Meinung nach in der Predigt vor allem ging. Erzähl auch, was du gehört hast, und lass sie fragen, was ihnen unklar geblieben ist.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Wie wir das Gehörte prüfen
+- Im Englischen steht: The Bereans “received the word with all eagerness, examining the Scriptures daily to see if these things were so” (Acts 17:11).
+- Problem: Lukas vergleicht die jüdischen Hörer der beiden Synagogen, nicht die gesamte Bevölkerung beider Städte. In Beröa treten Paulus und Silas auf. Geprüft wird ihre Verkündigung vom Messias anhand der damals vorliegenden Schriften Israels. Erst V. 12 berichtet, dass viele zum Glauben kamen. Eine bereits christliche Gemeinde setzt Lukas hier nicht voraus. Ihre Offenheit und ihr Prüfen gehören zusammen.
+- Beleg: Apostelgeschichte 17,1–5.10–13, besonders der Anschluss von V. 12 an V. 11.
+- Vorschlag: EN The Jewish hearers in Berea welcomed the message Paul and Silas brought and searched the Scriptures daily to see whether it was true. Luke goes on to say that many of them believed. DE Die jüdischen Hörer in Beröa nahmen die Botschaft von Paulus und Silas bereitwillig auf. Täglich prüften sie an den Schriften, ob sie stimmte. Anschliessend berichtet Lukas, dass viele von ihnen zum Glauben kamen.
+- Gewicht: wichtig
+
+### Teil 6, Wie wir das Gehörte prüfen
+- Im Englischen steht: Paul told the Thessalonians, “test everything; hold fast what is good” (1 Thessalonians 5:21).
+- Problem: Der unmittelbare Anlass sind prophetische Äusserungen. Ein allgemeiner Grundsatz lässt sich daraus gewinnen, ohne Prophetie und heutige Predigt gleichzusetzen. Das ist für den Übergang zur Studie über Geistesgaben besonders wichtig. Der anschliessende Aufruf, das Böse zu meiden, gehört ebenfalls zum Prüfen.
+- Beleg: 1. Thessalonicher 5,19–22, 1. Korinther 14,29, für die Prüfung von Evangeliumsverkündigung auch Galater 1,8–9.
+- Vorschlag: EN Paul is speaking here about prophecies. We can learn from this when listening to sermons too. Do not dismiss what you hear out of hand. Test it and keep what is good. DE Paulus spricht hier von Weissagungen. Daraus können wir auch für das Hören einer Predigt lernen. Weise das Gehörte nicht vorschnell ab. Prüfe es und behalte das Gute.
+- Gewicht: wichtig
+
+### Teil 6, Wie du den Prediger ermutigen kannst
+- Im Englischen steht: Paul asks churches “to esteem them very highly in love because of their work” (1 Thessalonians 5:13), and to support them practically: “Let the one who is taught the word share all good things with the one who teaches” (Galatians 6:6).
+- Problem: In Thessalonich geht es um Menschen, die in der Gemeinde arbeiten, ihr im Herrn vorstehen und sie zurechtweisen. Galater 6,6 spricht vom Verhältnis zwischen Lernendem und Lehrer. Materielle Unterstützung ist eine naheliegende Lesart, nicht bloss ein freundliches Wort. Weder ein bestimmtes Anstellungsmodell noch ein Anspruch jedes Gastredners auf ein Honorar folgt daraus.
+- Beleg: 1. Thessalonicher 5,12–13, Galater 6,6–10, 1. Korinther 9,11–15 und 1. Timotheus 5,17–18.
+- Vorschlag: EN Paul also calls those who are taught to share what they have with their teachers. Even where several brothers preach in turn, ask what practical or financial help they need. DE Paulus ruft die Lernenden auch dazu auf, mit ihren Lehrern zu teilen, was sie haben. Auch wo mehrere Brüder abwechselnd predigen, fragt, welche praktische oder finanzielle Hilfe sie brauchen.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Wie du den Prediger ermutigen kannst
+- Im Englischen steht: If you have a real concern, raise it privately, gently and specifically, and with an open Bible, not on the doorstep after the service.
+- Problem: Dringend trennen. Der Rat zum vertraulichen Gespräch und zum Vertrauensvorschuss passt für gewöhnliche Rückfragen. Betroffene dürfen daraus keine Pflicht zur Konfrontation oder zur Einhaltung eines internen Dienstwegs ableiten. Die anderen Ältesten könnten selbst beteiligt sein. Sicherheit und Anzeige gehören deshalb vor jeden Hinweis auf ein internes Gespräch. Die Anzeige ist hier die ausdrückliche Empfehlung der Studie, keine allgemeine Aussage über gesetzliche Anzeigepflichten.
+- Beleg: 1. Petrus 5,2–3, Römer 13,3–4, [Opferhilfe Schweiz](https://opferhilfe-schweiz.ch/de/).
+- Vorschlag: EN For an ordinary question about the sermon, talk to the preacher privately. In cases of abuse, put safety first and report it to the police. You do not have to confront the person or get the elders’ permission. Seek independent support. DE Bei einer gewöhnlichen Frage zur Predigt sprich mit dem Prediger unter vier Augen. Bei Missbrauch geht die Sicherheit vor. Erstatte Anzeige bei der Polizei. Du musst den Beschuldigten weder selbst zur Rede stellen noch die Erlaubnis der Ältesten einholen. Hol dir unabhängige Hilfe.
+- Gewicht: wichtig
+
+### Teil 6, Das Wort wirkt weiter
+- Im Englischen steht: “Obey your leaders and submit to them, for they are keeping watch over your souls, as those who will have to give an account. Let them do this with joy and not with groaning” (Hebrews 13:17).
+- Problem: Den Aufruf zum Gehorsam stehen lassen, aber unbedingt unmittelbar begrenzen. Ein herrischer Leiter kann gerade das Seufzen benutzen, um Widerspruch als Sünde oder persönliche Kränkung darzustellen. Der Text macht die Leiter für ihre Fürsorge rechenschaftspflichtig. V. 7 erinnert an das von ihnen verkündigte Wort und ihren vorbildlichen Glauben. V. 9 warnt vor fremden Lehren. Das Gebot verpflichtet niemanden, Böses zu decken. Das historische Führern der Elberfelder lässt sich im Begleitsatz durch Leiter erläutern.
+- Beleg: Hebräer 13,7–9.17, Apostelgeschichte 5,29 und 20,28–30, 1. Petrus 5,2–3, 2. Korinther 1,24.
+- Vorschlag: EN Your leaders must answer to God for their care of you, and no leader may use this verse to silence questions, demand disobedience to God or conceal abuse. DE Deine Leiter müssen Gott dafür Rechenschaft geben, wie sie für dich sorgen. Kein Leiter darf mit diesem Vers Fragen unterdrücken, Ungehorsam gegen Gott verlangen oder Missbrauch vertuschen.
+- Gewicht: wichtig
+
+### Teil 6, Das Wort wirkt weiter
+- Im Englischen steht: A praying, listening, encouraging congregation is one of the greatest gifts a preacher can have, and one of the clearest signs that the word of Christ is dwelling there richly.
+- Problem: Die Anspielung auf Kolosser 3,16 eignet sich gut als Schluss. Dort wird der Reichtum des Wortes daran sichtbar, dass die Geschwister einander lehren und ermahnen und Gott singen. Die Steigerung one of the clearest signs wird dort nicht auf die Ermutigung des Predigers bezogen. Ein Schluss mit dem gegenseitigen Dienst gäbe auch den Hörern, die nie predigen, eine aktive Rolle.
+- Beleg: Kolosser 3,12–17, vgl. die Zielgruppe in der Einleitung.
+- Vorschlag: EN A congregation that prays, listens and encourages is a great gift to a preacher. And the word of Christ goes on working as you teach and encourage one another and sing to God with gratitude. DE Eine Gemeinde, die betet, zuhört und Mut macht, ist ein grosses Geschenk für den Prediger. Und das Wort des Christus wirkt weiter, wenn ihr einander lehrt und ermutigt und Gott von Herzen dankbar singt.
+- Gewicht: kleiner Hinweis
