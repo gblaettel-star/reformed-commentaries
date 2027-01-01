@@ -687,3 +687,43 @@
 - Vorschlag EN: God cares how we treat the poor. Genuine worship bears fruit in justice and mercy throughout the week, not only in words on Sunday.
 - Vorschlag DE: Gott ist es nicht gleichgültig, wie wir die Armen behandeln. Echter Gottesdienst trägt die ganze Woche Frucht in Gerechtigkeit und Barmherzigkeit, nicht nur in den Worten, die wir am Sonntag sprechen.
 - Gewicht: kleiner Hinweis
+
+### Teil 31, Der Hintergrund
+- Im Englischen steht: Obadiah probably wrote soon after Jerusalem fell to Babylon in 586 BC.
+- Problem: Die späte Datierung um 587/586 v. Chr. ist plausibel und bereits angemessen vorsichtig formuliert. Manche konservative Ausleger beziehen die feindliche Handlung auf den Angriff von Philistern und Arabern zur Zeit Jorams im neunten Jahrhundert; 2. Chronika 21 schildert auch Edoms Aufstand, nennt aber keine edomitische Beteiligung an der Plünderung Jerusalems. Die exilischen Parallelen sprechen eher für die spätere Einordnung. Das Datum des Buches bleibt ohne ausdrücklich genannten König offen.
+- Beleg: Obadja 10–14; 2. Chronika 21,8–10.16–17; Psalm 137,7; Klagelieder 4,21–22; https://www.cambridge.org/core/books/abs/cambridge-dictionary-of-judaism-and-jewish-culture/o/D1EC36A2BA0EDC0FC488B9E86D284EBA.
+- Vorschlag EN: Obadiah probably belongs to the time of Jerusalem’s fall in 587/586 BC, though some date it to an earlier crisis in Judah’s history.
+- Vorschlag DE: Obadja gehört wahrscheinlich in die Zeit des Falls Jerusalems 587/586 v. Chr. Manche Ausleger datieren das Buch jedoch in eine frühere Notzeit Judas.
+- Gewicht: kleiner Hinweis
+
+### Teil 31, Der Hintergrund und Aufbau
+- Im Englischen steht: Edom gloated over Judah’s disaster, looted the city and handed over refugees.
+- Problem: Vers 11 wirft Edom vor, sich beim Eindringen der Fremden wie einer von ihnen verhalten zu haben. Verse 12–14 formulieren in hebräischer Form eine Reihe von Verboten. Sie lassen sich rückblickend als Tadel bereits begangener Taten lesen, aber auch als warnende Aufforderungen im Blick auf Unrecht während der Katastrophe. Die Auslieferung von Flüchtlingen ist also im Prophetenwort konkret benannt; die genaue historische Abfolge und der Umfang der tatsächlichen Beteiligung Edoms sind nicht unabhängig gesichert. Nicht behaupten, edomitische Truppen hätten die Stadt erobert.
+- Beleg: Obadja 10–14; Psalm 137,7; Ezechiel 25,12–14 (Hesekiel); https://www.cambridge.org/core/books/abs/cambridge-dictionary-of-judaism-and-jewish-culture/o/D1EC36A2BA0EDC0FC488B9E86D284EBA.
+- Vorschlag EN: God condemns Edom’s complicity in Judah’s disaster and forbids gloating, looting and handing over the vulnerable who flee (Obadiah 10–14).
+- Vorschlag DE: Gott verurteilt Edoms Mitschuld am Unglück Judas. Er tadelt Schadenfreude und verbietet Plünderungen sowie die Auslieferung schutzloser Flüchtlinge (Obadja 10–14).
+- Gewicht: wichtig
+
+### Teil 31, Der Aufbau: Der Tag des Herrn
+- Im Englischen steht: But Mount Zion will be saved, “and the kingdom shall be the LORD’s” (Obadiah 21).
+- Problem: Der Schluss ist richtig, doch der Tag des Herrn betrifft ausdrücklich alle Völker (15), nicht nur Edom. Zion ist der Ort der Rettung und Heiligkeit (17), und die Wiederherstellung des Landes gehört zum ursprünglichen Horizont (19–21). Das Gericht darf nicht auf moderne Ethnien oder Staaten übertragen werden, als wären Edoms Nachfahren sicher bestimmbar und ein heutiges Volk kollektiv verurteilt. Gott allein richtet; der Text legitimiert keine private oder nationale Rache.
+- Beleg: Obadja 15–21; Römer 12,19–21; Offenbarung 11,15.
+- Vorschlag EN: The day of the LORD concerns all nations. Zion will be a place of deliverance, the scattered people will be restored, and the kingdom will belong to the LORD (Obadiah 15–21).
+- Vorschlag DE: Der Tag des Herrn betrifft alle Völker. Auf Zion wird Rettung sein, das zerstreute Volk wird wiederhergestellt werden, und das Reich wird dem Herrn gehören (Obadja 15–21).
+- Gewicht: wichtig
+
+### Teil 31, Christus im Buch Obadja
+- Im Englischen steht: The kingdom that Obadiah foresaw is the kingdom of Christ.
+- Problem: Die christologische Schlussfolgerung aus dem ganzen Kanon ist gut begründet, aber das NT zitiert Obadja 21 nicht ausdrücklich als direkte Christusweissagung. Obadja selbst verheisst die endgültige Herrschaft des Herrn im Zusammenhang mit der Rettung Zions. Die christliche Lesart verbindet dies mit Jesu Königtum, ohne den ursprünglichen Bezug auf Juda und Israel zu übergehen.
+- Beleg: Obadja 17–21; Lukas 1,32–33; Offenbarung 11,15.
+- Vorschlag EN: Obadiah foresees the LORD’s reign and the deliverance of his people. In the light of the New Testament, we look for its ultimate fulfilment in Christ’s everlasting kingdom.
+- Vorschlag DE: Obadja sieht die Herrschaft des Herrn und die Rettung seines Volkes voraus. Im Licht des Neuen Testaments erwarten wir die endgültige Erfüllung in Christi ewigem Reich.
+- Gewicht: kleiner Hinweis
+
+### Teil 31, Christus im Buch Obadja
+- Im Englischen steht: And Edom’s gloating over a brother’s fall is the opposite of Christ, who wept over his enemies and died for them.
+- Problem: Die Gegenüberstellung trägt, wenn sie sorgfältig formuliert ist. Jesus weinte in Lukas 19,41–44 über Jerusalem angesichts des bevorstehenden Gerichts und der nicht erkannten Heimsuchung; der Text sagt nicht unbestimmt, er habe über sämtliche Feinde geweint. Römer 5,10 spricht ausdrücklich davon, dass die Gläubigen, als sie noch Feinde waren, durch Christi Tod mit Gott versöhnt wurden. Nicht nahelegen, der Tod Christi führe automatisch zur Versöhnung jedes Feindes ohne Glauben.
+- Beleg: Lukas 19,41–44; Matthäus 5,44; Römer 5,8–11; 12,19–21.
+- Vorschlag EN: Unlike Edom, Jesus wept over Jerusalem as judgment approached. He teaches us to love our enemies, and through his death reconciles to God those who once were his enemies.
+- Vorschlag DE: Anders als Edom weinte Jesus über Jerusalem, als das Gericht nahte. Er lehrt uns, unsere Feinde zu lieben. Durch seinen Tod versöhnt er Menschen mit Gott, die einst seine Feinde waren.
+- Gewicht: wichtig
