@@ -471,3 +471,59 @@
 - Vorschlag EN: Where has your hope grown weak? Ask God to renew your faith by his Spirit, trusting his power to give life even when you cannot see the outcome.
 - Vorschlag DE: Wo ist deine Hoffnung schwach geworden? Bitte Gott, deinen Glauben durch seinen Geist zu erneuern. Vertraue seiner lebenspendenden Macht, auch wenn du noch nicht siehst, wie er handeln wird.
 - Gewicht: wichtig
+
+### Teil 27, Der Hintergrund
+- Im Englischen steht: Daniel was taken to Babylon as a youth in 605 BC and served under Babylonian and Persian kings until about 536 BC.
+- Problem: 605 v. Chr. ist die verbreitete konservative Datierung von Daniel 1,1. Daniel nennt das dritte Jahr Jojakims, Jeremia 25,1 das vierte, was sich plausibel aus unterschiedlichen Zählweisen der Regierungsjahre erklären lässt; die ausserbiblische Überlieferung bestätigt den Feldzug von 605, nennt Daniel aber nicht. 536 v. Chr. ist eine mögliche Datierung von Kores' drittem Jahr, nicht der ausdrücklich genannte Zeitpunkt des Endes von Daniels Staatsdienst (er empfängt dort eine Vision); je nach Zählung wird auch 537 angesetzt.
+- Beleg: Daniel 1,1–6.21; 10,1; Jeremia 25,1; 46,2; https://www.thegospelcoalition.org/course/daniel/.
+- Vorschlag EN: Daniel was taken to Babylon as a young man, commonly dated to 605 BC. He served under Babylonian and Persian rule and received a vision in Cyrus’s third year, around 536 BC.
+- Vorschlag DE: Daniel wurde als junger Mann nach Babylon verschleppt, nach der üblichen Datierung 605 v. Chr. Er diente unter babylonischer und persischer Herrschaft und empfing im dritten Jahr des Kores, etwa 536 v. Chr., noch eine Vision.
+- Gewicht: kleiner Hinweis
+
+### Teil 27, Der Hintergrund
+- Im Englischen steht: Many scholars date the book to the second century BC, but this commentary, with conservative scholars, holds that it comes from Daniel himself, as Jesus implies (Matthew 24:15).
+- Problem: Die eigene Position ist klar und die Bezeichnung Daniels als Prophet bei Jesus ein gewichtiger Beleg. Die andere Sicht sollte kurz mit ihren tatsächlichen Argumenten vorgestellt werden: der ausserordentlich genaue Bezug auf die hellenistische Zeit bis zu Antiochus IV. in Kapitel 11 sowie behauptete historische und literarische Schwierigkeiten, etwa die Identität des Meders Darius. Matthäus 24,15 schreibt den Ausspruch Daniel zu, klärt aber nicht allein jede einzelne Frage der literarischen Entstehung. Daniels datierte Visionen und Selbstzeugnisse tragen die positive Begründung zusätzlich.
+- Beleg: Daniel 1,1; 7,1; 8,1; 9,2; 10,1–2; 12,4; Matthäus 24,15; https://www.thegospelcoalition.org/course/daniel/.
+- Vorschlag EN: Many scholars date the book to the second century BC because of its detailed visions of that period and perceived historical difficulties. We hold that it comes from the sixth-century prophet Daniel, as the book presents itself and as Jesus’ attribution supports (Matthew 24:15).
+- Vorschlag DE: Viele Gelehrte datieren das Buch wegen seiner detaillierten Visionen über jene Zeit und wegen geschichtlicher Fragen, die sie für schwierig halten, ins zweite Jahrhundert v. Chr. Wir sind überzeugt, dass es vom Propheten Daniel aus dem sechsten Jahrhundert stammt. Dafür sprechen sein eigenes Zeugnis und Jesu Zuschreibung (Matthäus 24,15).
+- Gewicht: wichtig
+
+### Teil 27, Der Aufbau: Treu in der Fremde
+- Im Englischen steht: He interprets Nebuchadnezzar’s dream of a statue representing four kingdoms, smashed by a stone.
+- Problem: Für einen Überblick wäre die gängige konservative Identifikation der vier Reiche hilfreich, jedoch als begründete Auslegung: Babylon, Medo-Persien, Griechenland, Rom. Nur Babylon wird beim Standbild unmittelbar benannt, Daniel 8,20–21 nennt Medien und Persien zusammen und Griechenland als nachfolgende Macht. Die im historisch-kritischen Modell verbreitete Sicht unterscheidet Medien und Persien und sieht Griechenland als viertes Reich. Der Text legt den Schwerpunkt auf das von Gott errichtete Reich, nicht auf ein spekulatives Schema heutiger Staaten.
+- Beleg: Daniel 2,37–45; 7,17–27; 8,20–21.
+- Vorschlag EN: Daniel interprets Nebuchadnezzar’s dream of four kingdoms, commonly understood in the traditional reading as Babylon, Medo-Persia, Greece and Rome. A stone shatters the statue, portraying God’s indestructible kingdom (Daniel 2:44–45).
+- Vorschlag DE: Daniel deutet Nebukadnezars Traum von vier Reichen, die in der traditionellen Auslegung meist als Babylon, Medo-Persien, Griechenland und Rom verstanden werden. Der Stein, der das Standbild zerschmettert, steht für Gottes unzerstörbares Reich (Daniel 2,44–45).
+- Gewicht: wichtig
+
+### Teil 27, Der Aufbau: Visionen der Zukunft
+- Im Englischen steht: Further visions show the conflict between empires, a ruler who persecutes God’s people, the seventy weeks, and the final resurrection (Daniel 12:2).
+- Problem: Das ist im Grundsatz richtig, aber für die siebzig Wochen fehlt die zentrale heilsgeschichtliche Stoßrichtung von 9,24–27: Sünde, Sühnung und ewige Gerechtigkeit. Nach der reformierten Position dieser Studie erfüllt sich der entscheidende heilsgeschichtliche Gehalt in Christi erstem Kommen und seinem Werk am Kreuz; dies sollte als die vertretene Auslegung erscheinen. Auch konservative Ausleger vertreten abweichende Chronologien und Zuordnungen der letzten Woche. Kapitel 11 verweist jedenfalls weithin auf Konflikte hellenistischer Reiche und die Verfolgung unter Antiochus IV.; wie die letzten Verse zuzuordnen sind, ist umstritten.
+- Beleg: Daniel 8,9–14.20–25; 9,24–27; 11,2–35; 12,1–3; Hebräer 9,26; 10,10–14.
+- Vorschlag EN: Further visions portray conflicts between empires and the persecution of God’s people. We understand the seventy weeks (Daniel 9:24–27) as reaching their redemptive fulfilment in Christ’s first coming and atoning death; the book ends with the hope of resurrection (Daniel 12:2).
+- Vorschlag DE: Weitere Visionen schildern Kämpfe zwischen den Weltreichen und die Verfolgung des Volkes Gottes. Wir verstehen die siebzig Wochen (Daniel 9,24–27) als eine Verheissung, die in Christi erstem Kommen und seinem Sühnopfer ihre heilsgeschichtliche Erfüllung findet. Das Buch endet mit der Hoffnung auf die Auferstehung (Daniel 12,2).
+- Gewicht: wichtig
+
+### Teil 27, Christus im Buch Daniel
+- Im Englischen steht: Jesus’ favourite title for himself, “the Son of Man”, comes from Daniel 7.
+- Problem: Jesu häufige Selbstbezeichnung trägt besonders in den Aussagen über seine kommende Herrlichkeit eindeutig die Prägung von Daniel 7,13–14. Nicht jede einzelne Verwendung ist jedoch zwangsläufig ein direktes Zitat Daniels; der Ausdruck kann auch auf das Menschsein, Jesu Niedrigkeit und Leiden hinweisen. In Daniel 7 erhält die Gestalt das Reich, und zugleich empfangen es die Heiligen des Höchsten; Christus repräsentiert sein Volk. Das ist ein wichtiger Aspekt der Erfüllung.
+- Beleg: Daniel 7,13–14.18.22.27; Matthäus 8,20; 26,64; Markus 8,31; 13,26; 14,62.
+- Vorschlag EN: Jesus frequently called himself the Son of Man and expressly drew on Daniel 7 when speaking of his coming glory. He receives the everlasting kingdom and shares it with his people.
+- Vorschlag DE: Jesus nannte sich häufig den Sohn des Menschen und griff ausdrücklich Daniel 7 auf, als er von seiner kommenden Herrlichkeit sprach. Er empfängt das ewige Reich und lässt sein Volk daran teilhaben.
+- Gewicht: wichtig
+
+### Teil 27, Christus im Buch Daniel
+- Im Englischen steht: He is the stone that becomes a mountain filling the earth, and the one who receives the everlasting kingdom.
+- Problem: Daniel 2,44 deutet den Stein zunächst als das von Gott errichtete Reich, nicht ausdrücklich als die Person des Messias. Die christologische Verbindung ist dennoch sinnvoll, denn Jesus ist König dieses Reiches und greift in seiner Lehre das alttestamentliche Steinmotiv auf. Das neutestamentlich gesicherte Königtum aus Daniel 7 sollte von der gut begründeten christologischen Anwendung des Steins unterschieden werden.
+- Beleg: Daniel 2,34–35.44–45; 7,13–14; Lukas 20,17–18 (Anklänge an weitere alttestamentliche Steintexte); Offenbarung 11,15.
+- Vorschlag EN: The stone portrays God’s everlasting kingdom (Daniel 2:44–45). Jesus is the King in whom that kingdom comes, the glorious Son of Man who receives its dominion.
+- Vorschlag DE: Der Stein steht für Gottes ewiges Reich (Daniel 2,44–45). Jesus ist der König, in dem dieses Reich kommt, der herrliche Sohn des Menschen, der die Herrschaft empfängt.
+- Gewicht: kleiner Hinweis
+
+### Teil 27, Christus im Buch Daniel
+- Im Englischen steht: He is with his people in the fire.
+- Problem: Als Aussage über Christi Gegenwart mitten im Leid ist das richtig. Im Zusammenhang kann der Satz jedoch als sichere Identifikation der vierten Gestalt im Feuerofen mit dem präexistenten Christus verstanden werden. Nebukadnezar beschreibt die Gestalt zunächst in seiner heidnischen Bildsprache und nennt den Gesandten danach einen Engel. Eine Christophanie ist eine mögliche christliche Deutung, nicht eine vom Text oder NT ausdrücklich festgelegte Identifikation. Die Bewahrung beweist auch nicht, dass jeder Gläubige vor dem Tod gerettet werde; die Freunde selbst rechnen mit dem anderen Ausgang.
+- Beleg: Daniel 3,16–18.25.28; Matthäus 28,20; Hebräer 11,34–38.
+- Vorschlag EN: God sent his messenger to rescue Daniel’s friends from the furnace. The fourth figure may be understood as a manifestation of Christ, but the text does not identify him explicitly. Christ’s presence with his people in suffering is certain, even when they are not delivered from death.
+- Vorschlag DE: Gott sandte seinen Boten, um Daniels Freunde aus dem Feuerofen zu retten. Man kann die vierte Gestalt als eine Erscheinung Christi verstehen, doch der Text sagt das nicht ausdrücklich. Christi Gegenwart bei seinem leidenden Volk ist gewiss, auch wenn es nicht vor dem Tod bewahrt wird.
+- Gewicht: wichtig
