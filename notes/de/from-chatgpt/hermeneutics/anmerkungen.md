@@ -407,3 +407,75 @@
 - Vorschlag EN: It was addressed to the exiled community, to whom God promised restoration after Babylon’s appointed seventy years, not immediate individual prosperity.
 - Vorschlag DE: Das Wort galt der Gemeinschaft der Verbannten, der Gott nach den für Babel bestimmten siebzig Jahren Wiederherstellung verhiess, nicht sofortigen persönlichen Wohlstand.
 - Gewicht: kleiner Hinweis
+
+### Teil 8, Wörtlich lesen
+- Im Englischen steht: Recognising them is part of taking the Bible literally, because the literal meaning of a figure of speech is the meaning its author intended.
+- Problem: ‹Wörtlich› kann eine Lesart ohne Redefiguren oder den natürlichen, vom Autor beabsichtigten Sinn bezeichnen. Ohne diese Unterscheidung könnte jemand jede unbequeme Aussage als Bild abtun. Bei 1. Mose 1 muss die Textart am Text begründet werden, nicht allein daran, ob eine Lesart dem Leser schwer vorstellbar erscheint.
+- Beleg: 1. Mose 1,1–2,3; 2. Mose 20,8–11; Johannes 10,9.
+- Vorschlag EN: Taking Scripture in its intended sense includes recognizing genuinely figurative language. We establish this from linguistic and contextual evidence, not merely because the plain claim seems extraordinary or difficult.
+- Vorschlag DE: Die Schrift in ihrem beabsichtigten Sinn zu lesen schliesst ein, wirkliche Bildsprache zu erkennen. Das begründen wir anhand sprachlicher und inhaltlicher Hinweise, nicht bloss damit, dass uns eine Aussage aussergewöhnlich oder schwer vorstellbar erscheint.
+- Gewicht: wichtig
+
+### Teil 8, Vergleich und Synekdoche
+- Im Englischen steht: Ask what single point of likeness the author has in mind, rather than pressing every detail.
+- Problem: Ein Hauptvergleichspunkt ist eine gute Anfangsfrage, aber Vergleiche können mehrere bewusst entwickelte Berührungspunkte besitzen. Das Beispiel Brot kann als Synekdoche (Teil des täglichen Bedarfs für das Ganze) oder weiter gefasst als Metonymie (Grundnahrung als Ausdruck für Versorgung) klassifiziert werden; die Kategorien überlappen.
+- Beleg: Psalm 1,3; Psalm 23; Matthäus 6,11.25–33.
+- Vorschlag EN: Ask which points of likeness the author develops, without assigning meanings to incidental details. Daily bread can stand for the provision of daily needs.
+- Vorschlag DE: Frage, welche Gemeinsamkeiten der Verfasser entfaltet, ohne nebensächlichen Einzelheiten eine Bedeutung zuzuschreiben. Das tägliche Brot kann für die Versorgung mit dem stehen, was wir täglich brauchen.
+- Gewicht: kleiner Hinweis
+
+### Teil 8, Gottes Reue
+- Im Englischen steht: When Scripture says God “regretted” or “relented,” it uses human language to show that he truly responds to people, without implying that he learns, changes his mind about his purposes, or is surprised.
+- Problem: Die theologische Absicht ist richtig. Noch deutlicher wäre, dass die Schrift selbst Gottes Reue und dessen Unwandelbarkeit nebeneinander bezeugt. Manchmal kündigt Gott Gericht an und nimmt es bei Busse zurück; dies ist kein Wechsel seines ewigen Ratschlusses. Solche Gefühlszuschreibungen werden genauer Anthropopathismen genannt.
+- Beleg: 1. Samuel 15,11.29.35; Jeremia 18,7–10; Jona 3,10; Maleachi 3,6; Bekenntnis 1689, 2.1.
+- Vorschlag EN: Scripture speaks of God’s grief and relenting in human terms while affirming that he does not repent as a man does. His dealings with people truly differ as their relationship to him changes, without any change in his eternal purpose or perfect character.
+- Vorschlag DE: Die Schrift spricht in menschlichen Worten von Gottes Kummer und davon, dass er von angekündigtem Gericht ablässt. Zugleich bezeugt sie, dass er nicht wie ein Mensch bereut. Sein Handeln an Menschen verändert sich wirklich, wenn sich ihr Verhältnis zu ihm verändert, ohne dass sich sein ewiger Ratschluss oder sein vollkommenes Wesen ändern.
+- Gewicht: wichtig
+
+### Teil 8, Deutsche Redewendung und Merismus
+- Im Englischen steht: An idiom is a phrase whose meaning is not the sum of its words, like “lift up your head.”
+- Problem: Das englische Beispiel kann in der Bibel je nach Kontext wörtlich oder bildlich sein. In der Übersetzung wurde es durch die gebräuchliche deutsche Redewendung ‹den Kopf hängen lassen› ersetzt. Auch ein Merismus meint manchmal zwei komplementäre Bereiche oder Zustände als Gesamtheit, nicht zwingend zwei äussere Extreme.
+- Beleg: Psalm 139,2; 1. Mose 1,1; deutscher Sprachgebrauch.
+- Vorschlag EN: A merism expresses a whole by naming complementary parts, as heaven and earth. An idiom is a conventional expression such as the German den Kopf hängen lassen, meaning to become discouraged.
+- Vorschlag DE: Ein Merismus bezeichnet eine Gesamtheit durch die Nennung einander ergänzender Teile, etwa Himmel und Erde. Eine Redewendung ist ein gebräuchlicher Ausdruck wie ‹den Kopf hängen lassen› für ‹den Mut verlieren›.
+- Gewicht: kleiner Hinweis
+
+### Teil 8, Entschlafen
+- Im Englischen steht: A euphemism softens something painful: believers who have died “are asleep” (1 Thessalonians 4:13).
+- Problem: Entschlafen ist nicht bloss eine beschönigende Umschreibung, sondern im Kontext der Auferstehung auch ein theologisches Wortbild der Hoffnung. Für die Ablehnung des Seelenschlafs sollten die angekündigten anderen Stellen tatsächlich genannt werden.
+- Beleg: 1. Thessalonicher 4,13–18; Philipper 1,21–23; 2. Korinther 5,6–8; Offenbarung 6,9–11.
+- Vorschlag EN: The image of sleep gently names death and, in this context, expresses resurrection hope. Other texts describe believers who have died as being with Christ (Philippians 1:23).
+- Vorschlag DE: Das Bild des Schlafes bezeichnet den Tod auf behutsame Weise und drückt hier zugleich die Hoffnung auf Auferstehung aus. Andere Stellen beschreiben verstorbene Gläubige als bei Christus (Philipper 1,23).
+- Gewicht: wichtig
+
+### Teil 8, Hebräische Dichtung
+- Im Englischen steht: Hebrew poetry rhymes ideas rather than sounds, in parallelism.
+- Problem: Das ist eine hilfreiche Vereinfachung. Hebräische Dichtung gebraucht neben Parallelismen auch Klangfiguren, Wortspiele und Rhythmus; die Zeilen können verschiedenes Gewicht besitzen. Ein Chiasmus hat nicht immer ein eigenständiges Zentrum mit dem Hauptgedanken, besonders bei der viergliedrigen Umkehrung in Matthäus 23,12.
+- Beleg: Psalm 19,2; Sprüche 10,1; Jesaja 5,7 (Wortspiel); Matthäus 23,12.
+- Vorschlag EN: Hebrew poetry often patterns ideas through parallelism, alongside sound and wordplay. Chiasm arranges elements in reverse order; in longer examples a central element may be emphasized, while a simple A-B-B-A may emphasize the contrast or reversal.
+- Vorschlag DE: Hebräische Dichtung ordnet Gedanken häufig durch Parallelismus, neben Klang und Wortspielen. Ein Chiasmus ordnet Elemente in umgekehrter Reihenfolge. Bei längeren Beispielen kann ein Mittelpunkt betont sein, während ein einfaches A–B–B–A den Gegensatz oder die Umkehrung hervorhebt.
+- Gewicht: kleiner Hinweis
+
+### Teil 8, Gleichnisse und Augustinus
+- Im Englischen steht: They are not allegories in which every detail stands for something.
+- Problem: Richtig als Warnung vor unkontrollierter Allegorisierung, aber Jesus selbst erklärt manche Gleichnisse mithilfe mehrerer Entsprechungen (Sämann, Unkraut). Augustinus' allegorische Deutung ist belegt; sie sollte nicht mit einem Verbot jedes geistlichen Vergleichs verwechselt werden.
+- Beleg: Matthäus 13,18–23.36–43; Lukas 10,25–37; Augustinus, Quaestiones evangeliorum II.19.
+- Vorschlag EN: Parables usually have a main thrust and may develop several significant correspondences; where Jesus interprets details, we follow him. We should not assign arbitrary hidden meanings to every feature.
+- Vorschlag DE: Gleichnisse haben gewöhnlich eine Hauptaussage und können mehrere bedeutsame Entsprechungen entfalten. Wo Jesus Einzelheiten auslegt, folgen wir ihm. Wir sollten nicht jeder Einzelheit willkürlich eine verborgene Bedeutung zuschreiben.
+- Gewicht: wichtig
+
+### Teil 8, Fehlende Bibelstelle
+- Im Englischen steht: The answer follows: “By no means!”
+- Problem: Römer 6,2 fehlt in der bereitgestellten Bibelstellendatei. Die Antwort wurde deshalb ohne wörtliches Zitat wiedergegeben.
+- Beleg: bibelstellen.md, Teil 8; Römer 6,2.
+- Vorschlag EN: The answer follows with an emphatic denial (Romans 6:2).
+- Vorschlag DE: Unmittelbar darauf folgt die entschiedene Verneinung (Römer 6,2). Bei der Redaktion kann der bereitgestellte Wortlaut ergänzt werden.
+- Gewicht: kleiner Hinweis
+
+### Teil 8, Abschluss der Studie
+- Im Englischen steht: Above all, figures of speech are gifts.
+- Problem: Der schöne Schluss könnte den praktischen Umgang mit schwierigen Stellen ergänzen: gemeinsam hören, beten, nicht vorschnell entscheiden, gegebenenfalls durch gute Ausleger Hilfe suchen. Gebet kommt in Teil 1 bereits vor, gemeinsames Lesen in diesem Zusammenhang aber kaum.
+- Beleg: Nehemia 8,7–8; Apostelgeschichte 17,11; Epheser 4,11–16; 2. Petrus 3,16.
+- Vorschlag EN: When a passage remains difficult, pray, read it again in context, seek help from faithful teachers and fellow believers, and be willing to leave a question open rather than force an answer.
+- Vorschlag DE: Wenn eine Stelle schwer verständlich bleibt, bete, lies sie noch einmal im Zusammenhang, suche Hilfe bei treuen Lehrern und Mitgläubigen und sei bereit, eine Frage offenzulassen, statt eine Antwort zu erzwingen.
+- Gewicht: wichtig
