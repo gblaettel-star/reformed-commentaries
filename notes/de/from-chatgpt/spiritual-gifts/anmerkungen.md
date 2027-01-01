@@ -43,3 +43,89 @@
 - Beleg: Überblick und Teil 2 dieser Studie, besonders die beiden Stimmen zu Beginn.
 - Vorschlag: EN We return to the picture of the body from Pictures of the Church with a particular question in mind. What happens when I envy another person’s gift or think I can do without it? DE Das Bild vom Leib aus der Studie Bilder der Gemeinde greifen wir mit einer besonderen Frage wieder auf. Was geschieht, wenn ich jemanden um seine Gabe beneide oder meine, ich käme ohne sie aus?
 - Gewicht: kleiner Hinweis
+
+## Teil 1
+
+### Teil 1, Geschenkte Gnade
+- Im Englischen steht: The word Paul uses for a spiritual gift is charisma, and at its heart is the word charis, grace.
+- Problem: Die Wortverwandtschaft stimmt. Der Weg führt über charizomai, unentgeltlich schenken. Aus der Wortbildung allein ergibt sich weder der Empfänger noch der Zweck des Dienstes. Am schönsten belegt Paulus selbst den Zusammenhang, wenn er charismata und charis in Römer 12,6 nebeneinanderstellt. Dass diese Gaben anderen zugutekommen sollen, zeigt der Satzbau in 1. Petrus 4,10.
+- Beleg: [Römer 12,6, griechischer Text und Übersetzungshinweise](https://tips.translation.bible/tip_verse/rom-126/), 1. Korinther 12,7 und 1. Petrus 4,10.
+- Vorschlag: EN Paul calls these gifts charismata. In Romans 12:6 he links them directly to charis, the grace God has given us. Peter tells us what to do with them. Serve one another. DE Paulus nennt diese Gaben charismata. In Römer 12,6 verbindet er sie unmittelbar mit charis, der Gnade, die Gott uns geschenkt hat. Petrus zeigt uns, was wir damit tun sollen. Wir sollen einander dienen.
+- Gewicht: wichtig
+
+### Teil 1, Dasselbe Wort wie für das Geschenk der Rettung
+- Im Englischen steht: So the ability to teach a class of eight-year-olds, or to sit quietly with the dying, belongs to the same family as eternal life itself.
+- Problem: In Römer 6,23 steht tatsächlich charisma. Dort geht es um den Gegensatz zwischen verdientem Lohn und unverdientem Leben in Christus. Dieselbe Vokabel macht aus ewigem Leben und einer Fähigkeit aber keine gleichartigen theologischen Grössen. Das Leben ist allen Glaubenden geschenkt, die Dienste sind verschieden. Aus der Begabung lässt sich die Rettung nicht ablesen.
+- Beleg: Römer 6,20–23 und 12,3–8, 1. Korinther 1,4–7 und 3,1–3. Der Grundsatz in 4,7 trifft das Rühmen, ohne sich nur auf Geistesgaben zu beziehen.
+- Vorschlag: EN Eternal life and the ability to teach a child are very different gifts. What they have in common is that neither is earned. DE Das ewige Leben und die Fähigkeit, ein Kind zu unterrichten, sind sehr verschiedene Geschenke. Eines haben sie gemeinsam. Keines von beiden haben wir verdient.
+- Gewicht: wichtig
+
+### Teil 1, Dasselbe Wort wie für das Geschenk der Rettung
+- Im Englischen steht: When Paul turns to the subject he writes, “Now concerning spiritual gifts” (1 Corinthians 12:1), and the word he uses there means simply “spiritual things”.
+- Problem: In V. 1 steht der Genitiv Plural tōn pneumatikōn. Er kann sächlich oder männlich sein. Die Rede von Menschen, die vom Geist geleitet werden, passt zu V. 2–3 und 14,37. Für die sächliche Lesart sprechen der weitere Gedankengang und besonders das eindeutige ta pneumatika in 14,1. Geistliche Gaben ist daher eine gut begründete Übersetzung. Simply verdeckt die offene grammatische Frage.
+- Beleg: 1. Korinther 12,1–4, 14,1.37 und 2,15. Vgl. Gordon D. Fee, The First Epistle to the Corinthians, zu 12,1.
+- Vorschlag: EN Paul’s expression can refer to spiritual things or to people thought to be spiritual. His discussion of gifts and the wording of 14:1 favour the first reading. DE Paulus kann hier von dem sprechen, was der Geist wirkt, oder von Menschen, die als geistlich gelten. Der weitere Gedankengang und die Formulierung in 14,1 sprechen eher für die erste Lesart.
+- Gewicht: wichtig
+
+### Teil 1, Dasselbe Wort wie für das Geschenk der Rettung
+- Im Englischen steht: Many commentators think it was the Corinthians’ own word, prized because it sounded elevated.
+- Problem: Die Einleitung mit peri de könnte eine Anfrage der Korinther aufgreifen. Ihr Brief liegt uns nicht vor. Dass sie das Wort wegen seines gehobenen Klangs liebten und Paulus es deshalb absichtlich ersetzte, ist eine weitere, schwächere Vermutung. In 14,1 verwendet er den Ausdruck selbst positiv. Er nennt die Gaben schon in 1,7 charismata. Die zugespitzte Gegenüberstellung unterstellt der gesamten Gemeinde ein Motiv.
+- Beleg: 1. Korinther 1,7, 7,1.25, 8,1, 12,1.4 und 14,1.12.37.
+- Vorschlag: EN Paul may be picking up a term used by the Corinthians. Whatever they meant by it, his language in verse 4 reminds them that they have received what they possess. DE Vielleicht greift Paulus einen Ausdruck der Korinther auf. Wie auch immer sie ihn verstanden, in Vers 4 erinnert er sie daran, dass ihnen geschenkt wurde, was sie haben.
+- Gewicht: wichtig
+
+### Teil 1, Vater, Sohn und Geist wirken in dir
+- Im Englischen steht: The three Persons of the one God are each named, and each gives the gifts a different colour.
+- Problem: Die trinitarische Lesart ist gut begründet. Wörtlich nennt Paulus Geist, Herr und Gott. V. 3 identifiziert Jesus als Herrn, 8,6 hilft beim Bezug auf den Vater. Es sind drei Perspektiven auf dasselbe Wirken, keine Arbeitsteilung. Gerade das Verb für wirken aus V. 6 wird in V. 11 vom Geist gebraucht. Der Satz über das Gebet am Krankenbett ist Anwendung, keine Diagnose eines besonderen Charismas.
+- Beleg: 1. Korinther 8,6 und 12,3–11. Tuch und Waschschüssel stammen aus Johannes 13,4–15. Markus 10,45 gipfelt in der Lebenshingabe Jesu.
+- Vorschlag: EN Paul speaks of the same Spirit, the same Lord Jesus and the same God, the Father. The Spirit himself is also said to work all these things. Father, Son and Spirit act together. DE Paulus spricht von demselben Geist, demselben Herrn Jesus und demselben Gott, dem Vater. In Vers 11 sagt er auch vom Geist, dass er das alles wirkt. Vater, Sohn und Geist handeln gemeinsam.
+- Gewicht: kleiner Hinweis
+
+### Teil 1, Was der König von seinem Thron aus verteilt
+- Im Englischen steht: Paul says he “gave” gifts, and an old Jewish rendering of the psalm read it the same way.
+- Problem: Die aramäische Auslegung ist eine echte Parallele beim Geben, aber keine identische Übersetzung. Im Targum steigt Mose auf, lernt die Worte der Tora und gibt sie den Menschen. Die erhaltene Fassung des Psalmentargums ist nachpaulinisch, wohl spätantik, und die Datierung einzelner Überlieferungen unsicher. Eine frühere Tradition ist möglich. Der Targum beweist weder ihren Wortlaut im ersten Jahrhundert noch eine Vorlage des Paulus. Die abweichende Verszählung erklärt die 19 in der Quelle.
+- Beleg: [Targum zu Psalm 68,19 im Vergleich mit Epheser 4,8](https://intertextual.bible/text/targum-psalm-68.19/ephesians-4.8), [Forschungsüberblick](https://doi.org/10.1177/1476993X12458639). Psalm 68,18 in der bereitgestellten Zählung.
+- Vorschlag: EN A later Aramaic rendering also speaks of giving, but there it is Moses who gives Israel the words of the law. We do not know whether Paul knew an earlier form of this interpretation. DE Auch eine spätere aramäische Wiedergabe spricht vom Geben. Dort ist es allerdings Mose, der Israel die Worte des Gesetzes gibt. Ob Paulus eine frühere Form dieser Auslegung kannte, wissen wir nicht.
+- Gewicht: wichtig
+
+### Teil 1, Was der König von seinem Thron aus verteilt
+- Im Englischen steht: A conqueror first receives the spoils, then shares them out among his people.
+- Problem: Im Hebräischen wie in der griechischen Psalmenübersetzung empfängt der Sieger Gaben. Dass genau diese Gaben als Beute weiterverteilt werden, erzählt der Vers nicht. Das Bild ist plausibel, zumal der Psalm vorher vom Verteilen der Beute spricht. Eine weitere Erklärung ist, dass Paulus den ganzen Psalm christologisch zusammenfasst. Am Ende gibt Gott seinem Volk Kraft. Apostelgeschichte 2,33 illustriert Empfangen und Geben, erklärt aber nicht die Textänderung. Der Geist ist die Gabe des Vaters, keine dem Feind abgenommene Beute.
+- Beleg: Psalm 68,12.18.35 nach der Zählung der Vorlage, Epheser 4,7–11, Apostelgeschichte 2,32–36, [Überblick über die Erklärungen](https://doi.org/10.1177/1476993X12458639).
+- Vorschlag: EN The psalm pictures the victor receiving gifts. Paul stresses what the victorious Christ gives. He may be picturing a king sharing his spoils, or drawing on the whole psalm, which ends with God giving strength to his people. DE Im Psalm empfängt der Sieger Gaben. Paulus hebt hervor, was der siegreiche Christus gibt. Vielleicht denkt er an einen König, der die Beute verteilt. Vielleicht hat er den ganzen Psalm im Blick, an dessen Ende Gott seinem Volk Kraft gibt.
+- Gewicht: wichtig
+
+### Teil 1, Was der König von seinem Thron aus verteilt
+- Im Englischen steht: And the first thing he did from that throne was to give.
+- Problem: Apostelgeschichte 2 bezeugt die Ausgiessung des Geistes durch den erhöhten Christus, liefert aber keine Rangfolge seiner ersten Handlungen. Epheser 4 spricht ebenfalls nicht von einer ersten Amtshandlung. Die weitere Erzählung, Christus habe die Fähigkeit zum Trösten als Beute mit in den Himmel getragen, macht aus einem möglichen Bild eine Einzelheit der Himmelfahrt. Die Stärke des Bildes bleibt mit einer kleinen Kennzeichnung erhalten.
+- Beleg: Apostelgeschichte 2,33–36, Epheser 1,20–23 und 4,7–12, Kolosser 2,13–15, Hebräer 2,14–15.
+- Vorschlag: EN From his throne the risen Christ gives gifts to his people. Think of the comfort you offer a grieving neighbour as a share in the fruits of his victory over sin and death. DE Von seinem Thron aus beschenkt der auferstandene Christus sein Volk. Wenn du einen trauernden Nachbarn tröstest, darfst du darin etwas von der Frucht seines Sieges über Sünde und Tod sehen.
+- Gewicht: wichtig
+
+### Teil 1, Für jeden Einzelnen
+- Im Englischen steht: Every believer was baptised in the Spirit into Christ’s body on first believing (1 Corinthians 12:13), and the Spirit who lives in every believer equips every believer.
+- Problem: Das alle ist ausdrücklich und für die Argumentation entscheidend. Der Zeitpunkt wird in V. 13 nicht mit einer eigenen Zeitangabe bestimmt. Die Verbindung mit dem Glaubensanfang ergibt sich aus der Eingliederung in den Leib und aus weiteren Texten. Manche Pfingstchristen unterscheiden dieses Eingliedern durch den Geist von einer späteren Bevollmächtigung durch Christus. Unser stärkstes Argument ist, dass selbst die zerstrittenen Korinther alle einbezogen sind und dass Paulus anschliessend gerade keine gemeinsame besondere Gabe verlangt.
+- Beleg: 1. Korinther 12,12–13.27–30, Römer 8,9, Galater 3,2.26–28, Epheser 1,13 und 5,18. Zur anderen Lesart Apostelgeschichte 1,5.8 und 8,14–17.
+- Vorschlag: EN Paul says that all of us were baptised in one Spirit into one body. Because everyone who belongs to Christ has his Spirit, we understand this baptism to take place when we first believe. We still need to be filled with the Spirit again and again. DE Paulus schliesst alle ein, die im einen Geist in den einen Leib getauft wurden. Weil jeder, der Christus gehört, seinen Geist hat, verstehen wir diese Taufe als Teil der Bekehrung. Auch danach müssen wir immer wieder mit dem Geist erfüllt werden.
+- Gewicht: wichtig
+
+### Teil 1, Auf dem Umschlag steht ein anderer Name
+- Im Englischen steht: For every shade of human need, God has given some member of the body a matching shade of help.
+- Problem: Poikilos steht tatsächlich an beiden Stellen, jeweils im Sinn von vielfältig. Das Farbenspiel ist ein schönes Wortbild. Der Schluss auf ein genau passendes Gemeindeglied für ausnahmslos jede Not geht darüber hinaus. Petrus verheisst keine lückenlose Versorgung und lässt Erprobungen bis zur Offenbarung Christi im Blick. Wer lange ohne Hilfe blieb, sollte aus diesem Satz keine unerfüllte göttliche Zusage heraushören.
+- Beleg: 1. Petrus 1,6–7 und 4,7–11. [Wortgebrauch von poikilos](https://www.blueletterbible.org/lexicon/g4164/csb/lxx/1-1/).
+- Vorschlag: EN Peter uses the same word for the many trials we face and the many forms of God’s grace. We cannot take every sorrow away, but God often lets others taste his grace through our care. DE Petrus gebraucht dasselbe Wort für die Vielfalt unserer Prüfungen und für die Vielfalt der Gnade Gottes. Wir können nicht jede Not beheben. Doch oft lässt Gott andere durch unsere Fürsorge etwas von seiner Gnade erfahren.
+- Gewicht: wichtig
+
+### Teil 1, Auf dem Umschlag steht ein anderer Name
+- Im Englischen steht: A spiritual gift is any ability, old or new, that the Spirit takes up and uses to build up Christ’s people.
+- Problem: Bezaleel ist ein starkes Beispiel dafür, dass der Geist handwerkliche Arbeit befähigt. Die Stelle entscheidet nicht, wann Bezaleel seine Fähigkeiten erworben hat. Sie bezeichnet auch nicht jede nützliche Tätigkeit als Geistesgabe. Umgekehrt ist Fähigkeit für die ganze Bandbreite der Texte zu eng. Paulus kann von Menschen als Gaben oder von einer persönlichen Lebenssituation sprechen. Wichtig ist, einen Dienst würdigen zu können, ohne die Begabung eines Menschen endgültig zu bestimmen.
+- Beleg: 2. Mose 31,1–6 und 35,30–35, 1. Korinther 7,7 und 12,4–11, Epheser 4,11–12, 1. Petrus 4,10–11.
+- Vorschlag: EN In speaking of gifts for service we mean the ways the Spirit equips us to build others up. He can use abilities we have practised for years or enable us to do something new. DE Wenn wir von Gaben zum Dienst sprechen, meinen wir die vielfältigen Wege, auf denen der Geist uns befähigt, andere aufzubauen. Er kann Fähigkeiten gebrauchen, die wir seit Jahren üben, oder uns zu etwas Neuem befähigen.
+- Gewicht: wichtig
+
+### Teil 1, Eine offene Tür
+- Im Englischen steht: Then a friend pointed out that the new families in the church all seemed to end up at her kitchen table, and that three of them had first come to faith over her cheap coffee and her honest answers.
+- Problem: Der Schluss mit Bühne und Tür ist stark. Die drei Familien und der Zeitpunkt ihrer Bekehrung lesen sich wie überprüfte biografische Angaben. Aus der Vorlage lässt sich das nicht entscheiden. Falls die Szene erfunden ist, bitte als Beispiel kenntlich machen. Bei einer erschöpften Mutter ist zudem wichtig, dass Gastfreundschaft nicht erst durch zählbare Bekehrungen ihren Wert erhält.
+- Beleg: 1. Petrus 4,9–10, 1. Korinther 3,5–7, 12,22–26.
+- Vorschlag: EN Imagine a young mother who thinks she has no gift. A friend asks her, ‘Have you noticed how many newcomers feel free to ask their questions at your kitchen table?’ DE Stell dir eine junge Mutter vor, die meint, sie habe keine Gabe. Eine Freundin fragt sie: ‹Ist dir schon aufgefallen, wie viele Neue sich an deinem Küchentisch trauen, ihre Fragen zu stellen?›
+- Gewicht: kleiner Hinweis
