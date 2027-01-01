@@ -367,3 +367,51 @@
 - Vorschlag EN: Jeremiah stayed faithful though so few heeded his words. How do you measure faithfulness in your own service: by results or by obedience?
 - Vorschlag DE: Jeremia blieb treu, obwohl so wenige auf seine Worte hörten. Woran misst du die Treue in deinem eigenen Dienst: am sichtbaren Erfolg oder am Gehorsam?
 - Gewicht: kleiner Hinweis
+
+### Teil 25, Einleitung
+- Im Englischen steht: Yet at its centre is a flash of hope: “The steadfast love of the LORD never ceases; his mercies never come to an end; they are new every morning” (Lamentations 3:22–23).
+- Problem: Die englische und die bereitgestellte deutsche Bibel unterscheiden sich in 3,22 wegen einer Textvariante. Die Elberfelder 1905 folgt dem masoretischen Text, der das Nichtaufgeriebenwerden der Beter betont; die englische Wiedergabe folgt einer Lesart, in der die Güte Gottes nicht aufhört. Beide Lesarten passen zum Zusammenhang. Die deutsche Übersetzung verwendet ausschliesslich den vorgegebenen Wortlaut, nicht eine Rückübersetzung des Englischen. Keine theologische Korrektur notwendig.
+- Beleg: Klagelieder 3,22–23; NET Bible, textkritische Anmerkung zu 3,22: https://classic.net.bible.org/verse.php?book=Lam&chapter=3&verse=22.
+- Vorschlag EN: Keep the existing English quotation; the German edition may retain its supplied Bible text without harmonising the two textual readings.
+- Vorschlag DE: Das deutsche Bibelzitat bleibt im gegebenen Wortlaut. Ein erklärender Satz wäre möglich: Inmitten ihres Leids erfahren die Beter, dass Gottes Güte sie vor dem völligen Untergang bewahrt.
+- Gewicht: kleiner Hinweis
+
+### Teil 25, Der Hintergrund
+- Im Englischen steht: Written soon after Jerusalem fell in 586 BC, traditionally by Jeremiah.
+- Problem: Die Zuschreibung an Jeremia ist alt und plausibel, wird im hebräischen Buch selbst aber nicht genannt. Auch 2. Chronika 35,25 verbindet Jeremia mit Klageliedern, dort jedoch über Josia, nicht über Jerusalem. Die zeitliche Nähe zur Zerstörung 587/586 ist wahrscheinlich, kann aber für alle fünf Gedichte nicht genau datiert werden.
+- Beleg: Klagelieder 1–5; 2. Chronika 35,25; Einleitung der alten griechischen Übersetzung; https://www.thegospelcoalition.org/commentary/lamentations/.
+- Vorschlag EN: The poems probably arose soon after Jerusalem fell in 587/586 BC. Their author is unnamed in the Hebrew text, but tradition attributes them to Jeremiah.
+- Vorschlag DE: Die Gedichte entstanden wahrscheinlich bald nach dem Fall Jerusalems im Jahr 587/586 v. Chr. Der hebräische Text nennt keinen Verfasser, doch seit alters werden die Klagelieder Jeremia zugeschrieben.
+- Gewicht: kleiner Hinweis
+
+### Teil 25, Der Aufbau: Die alphabetischen Gedichte
+- Im Englischen steht: The first four poems are acrostics, each verse or group of verses beginning with the next letter of the Hebrew alphabet: grief given order, from A to Z.
+- Problem: Richtig, aber die Form lässt sich aussagekräftiger erklären: Kapitel 1, 2 und 4 haben je 22 alphabetisch geordnete Verse; Kapitel 3 hat 66 Verse, deren Dreiergruppen mit demselben Buchstaben beginnen. Bei Kapiteln 2–4 stehen Pe und Ajin in umgekehrter Reihenfolge gegenüber dem heute üblichen Alphabet. Kapitel 5 hat ebenfalls 22 Verse, jedoch ohne alphabetische Anfangsbuchstaben. Das Bild von A bis Z ist eine gute deutsche Entsprechung, keine Behauptung über das hebräische Alphabet.
+- Beleg: Klagelieder 1–5; die Buchstabenfolgen und Verszahlen im hebräischen Text.
+- Vorschlag EN: The first four poems are alphabetic acrostics. Chapter 3 gives three lines to each Hebrew letter; chapter 5 still has twenty-two verses but no acrostic. The poets give grief a shape, as it were from A to Z.
+- Vorschlag DE: Die ersten vier Gedichte folgen dem hebräischen Alphabet. Kapitel 3 widmet jedem Buchstaben drei Verse. Kapitel 5 hat noch zweiundzwanzig Verse, verzichtet aber auf die alphabetische Reihenfolge. So erhält die Trauer eine Form, gleichsam von A bis Z.
+- Gewicht: kleiner Hinweis
+
+### Teil 25, Der Aufbau: Ein letztes Gebet
+- Im Englischen steht: “Restore us to yourself, O LORD” (Lamentations 5:21).
+- Problem: Der Ruf um Umkehr ist zentral, doch der letzte Vers 5,22 bleibt als schmerzvolle Frage oder Aussage stehen (die Syntax ist umstritten). Die Gedichte schliessen nicht mit einer bereits sichtbaren Wiederherstellung. Gerade dies ist seelsorgerlich bedeutsam: Klage kann vor Gott offenbleiben, während Hoffnung besteht.
+- Beleg: Klagelieder 5,19–22.
+- Vorschlag EN: The final prayer pleads for God to restore his people to himself (Lamentations 5:21), even though the book closes with the anguish of his severe judgment still unresolved.
+- Vorschlag DE: Das letzte Gebet bittet Gott, sein Volk zu sich zurückzubringen (Klagelieder 5,21). Doch am Ende des Buches ist der Schmerz über sein schweres Gericht noch nicht überwunden.
+- Gewicht: wichtig
+
+### Teil 25, Christus in den Klageliedern
+- Im Englischen steht: Christ wept over Jerusalem and bore the wrath of God that Lamentations describes.
+- Problem: Die christologische Verbindung ist kanonisch begründbar, doch die Formulierung vermischt das konkrete historische Bundesgericht über Juda durch Babylon mit dem stellvertretenden Strafleiden Christi. Christus erlitt nicht genau dieselbe geschichtliche Katastrophe. Als Sündloser trug er am Kreuz die Schuld und den gerechten Zorn Gottes anstelle der Seinen. Dass er über Jerusalem weinte, ist ausdrücklich bezeugt; das NT erklärt die Klagelieder als Ganzes jedoch nicht zu einer direkten Vorhersage der Passion.
+- Beleg: Klagelieder 1,5.12–18; 2,1–5; Lukas 19,41–44; Jesaja 53,5–6; Galater 3,13; 1. Petrus 2,24; Bekenntnis von 1689, 8.4.
+- Vorschlag EN: Like the lamenters, Christ wept over Jerusalem. Lamentations shows the gravity of God’s judgment on sin; on the cross the sinless Christ bore God’s righteous judgment in the place of his people.
+- Vorschlag DE: Wie die Klagenden weinte Christus über Jerusalem. Die Klagelieder zeigen den Ernst des göttlichen Gerichts über die Sünde. Am Kreuz trug der sündlose Christus Gottes gerechtes Gericht stellvertretend für sein Volk.
+- Gewicht: wichtig
+
+### Teil 25, Christus in den Klageliedern
+- Im Englischen steht: Because he did, God’s mercies are new every morning for his people.
+- Problem: Christi Erlösungswerk ist die Grundlage der bleibenden Gnade Gottes auch für alttestamentliche Gläubige. Die tägliche Barmherzigkeit ist jedoch in Klagelieder 3 gerade eine Erfahrung mitten im Leiden und nicht eine Zusage, dass jedes zeitliche Leid durch das Kreuz aufgehoben sei. Zudem erfährt die ganze Schöpfung Gottes allgemeine Güte; von ihr ist die rettende Gnade zu unterscheiden.
+- Beleg: Klagelieder 3,19–33; Römer 3,25–26; 8,31–39; Hebräer 9,15; Matthäus 5,45.
+- Vorschlag EN: Because of Christ’s finished work, his people can trust God’s unfailing mercy even while they grieve and wait for relief.
+- Vorschlag DE: Aufgrund des vollbrachten Werkes Christi darf sein Volk auf Gottes unerschöpfliches Erbarmen vertrauen, auch wenn es noch trauert und auf Befreiung wartet.
+- Gewicht: wichtig
