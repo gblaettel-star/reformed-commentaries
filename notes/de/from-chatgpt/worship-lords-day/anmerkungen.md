@@ -136,3 +136,96 @@
 - Beleg: Hebräer 4,14–16 und 10,19–25. Apostelgeschichte 20,32. 1. Korinther 14,3.26. Auch ‹Taufe und Abendmahl›, Teile 5 und 6.
 - Vorschlag: EN He realised he had judged each service by how well it suited him. Now he asks: What do I need to receive from God today? How can I thank him and encourage someone beside me? DE Ihm wurde klar, dass er jeden Gottesdienst danach beurteilt hatte, wie gut er ihm gefiel. Nun fragt er sich: Was brauche ich heute von Gott? Wie kann ich ihm danken und einem Menschen neben mir Mut machen?
 - Gewicht: wichtig
+
+## Teil 2
+
+### Teil 2, Das fremde Feuer
+- Im Englischen steht: At the very start of Israel’s priesthood, Nadab and Abihu, sons of Aaron, “offered unauthorized fire before the LORD, which he had not commanded them”.
+- Problem: Der Text nennt Räucherpfannen, Feuer und Räucherwerk und kennzeichnet die Handlung als ungeboten. Ob die Glut vom falschen Ort kam, ein unerlaubter Zeitpunkt oder ein unerlaubtes Nahen ausschlaggebend war, sagt er nicht. Auch die spätere Weinwarnung beweist keine Trunkenheit. Der Gegensatz zum Feuer am Ende von Kapitel 9 erklärt die Schwere besser als jede Rekonstruktion.
+- Beleg: 3. Mose 9,22–24 und 10,1–11 und 16,1–2.12–13.
+- Vorschlag: EN Fire from the Lord had just consumed the offering. Now fire from the Lord consumed the priests. Scripture calls their fire unauthorised without telling us exactly what made it so. DE Eben noch hatte Feuer vom Herrn das Opfer verzehrt. Nun verzehrte Feuer vom Herrn die Priester. Die Bibel nennt ihr Feuer fremd, ohne genauer zu erklären, worin der Verstoss bestand.
+- Gewicht: wichtig
+
+### Teil 2, Was die beiden auf dem Sinai sahen
+- Im Englischen steht: These men had seen God’s glory on Sinai (Exodus 24:9–11).
+- Problem: Die Beteiligung beider Männer ist ausdrücklich belegt. Verse 9–11 sprechen sogar davon, dass sie den Gott Israels sahen und in seiner Gegenwart assen. Gerade dieser bewahrte Zugang macht die spätere Szene erschütternd. ‹At the right place› ist dagegen nicht gesichert. 3. Mose 16,1–2 verknüpft ihren Tod mit einer Warnung vor unerlaubtem Zutritt.
+- Beleg: 2. Mose 24,9–11 und 15–17. 3. Mose 16,1–2.
+- Vorschlag: EN Nadab and Abihu had been among those who saw the God of Israel and ate and drank on Sinai. Even that privilege did not give them freedom to approach him as they pleased. DE Nadab und Abihu hatten zu denen gehört, die auf dem Sinai den Gott Israels sahen und dort assen und tranken. Selbst dieses Vorrecht gab ihnen nicht die Freiheit, Gott nach eigenem Gutdünken zu nahen.
+- Gewicht: wichtig
+
+### Teil 2, Aarons Schweigen
+- Im Englischen steht: Aaron did not argue, because God’s word was clear: he is holy and must be approached on his terms.
+- Problem: Der Erzähler berichtet das Schweigen. Das ‹because› macht eine mögliche Deutung zur Gewissheit über das Innere eines Vaters, der gerade zwei Söhne verloren hat. Später spricht Aaron durchaus und Mose hört auf ihn. Gottes Heiligkeit ist in Moses Worten begründet und braucht keine psychologische Erklärung.
+- Beleg: 3. Mose 10,3 und 16–20.
+- Vorschlag: EN Aaron was silent. We are not told what went through the grieving father’s mind. Moses’ words leave no doubt about the holiness of God. DE Aaron schwieg. Was in dem trauernden Vater vorging, erfahren wir nicht. Die Worte des Mose lassen keinen Zweifel daran, dass Gott heilig ist.
+- Gewicht: wichtig
+
+### Teil 2, Kalb und Bilderverbot
+- Im Englischen steht: The golden calf was presented as the LORD who brought Israel out of Egypt (Exodus 32:4–5), yet it was idolatry.
+- Problem: Die Elberfelder hat in Vers 4 eine Einzahl. Im Hebräischen steht beim Heraufführen eine Pluralform. Die Deutung als Darstellung des Herrn wird besonders durch Aarons Festankündigung in Vers 5 gestützt. Ob das Kalb die Gottheit darstellen oder als ihr Träger dienen sollte, muss nicht entschieden werden. Für landeskirchlich oder katholisch geprägte Leser ist ‹zweites Gebot› wegen unterschiedlicher Zählung erklärungsbedürftig.
+- Beleg: 2. Mose 20,4–6 und 32,4–8. 5. Mose 4,15–19. Heidelberger Katechismus 96–98. Luthers Kleiner Katechismus, erstes Gebot.
+- Vorschlag: EN In the Reformed numbering this is the second commandment. Aaron announced a feast to the Lord, yet God condemned the worship offered before the calf. DE Nach reformierter Zählung ist dies das zweite Gebot. Aaron kündigte ein Fest für den Herrn an. Dennoch verurteilte Gott die Verehrung des Kalbes.
+- Gewicht: wichtig
+
+### Teil 2, Was Mose verbietet
+- Im Englischen steht: Moses forbade it: “Everything that I command you, you shall be careful to do.
+- Problem: Der Zusammenhang ist entscheidend. Israel darf die Riten der Völker nicht für den Herrn übernehmen. Als Extrem wird das Verbrennen der Kinder genannt. Der abschliessende Satz fordert Gehorsam gegenüber dem ganzen Gebot. Damit ist noch nicht jede kulturelle Form wie Sprache und Melodie ausgeschlossen. Die Verszählung variiert im deutschen Sprachraum. Bei der vorgegebenen Referenz bleiben.
+- Beleg: 5. Mose 12,28–32, in manchen deutschen Ausgaben 12,28–31 und 13,1. 1689, 1.6 und 22.1.
+- Vorschlag: EN Moses forbade Israel to copy the nations’ worship of their gods and offer it to the Lord. Every culture gives us a language and tunes. Scripture judges what we do with them. DE Mose verbot Israel, die Art, wie die Völker ihren Göttern dienten, auf die Verehrung des Herrn zu übertragen. Jede Kultur gibt uns eine Sprache und Melodien. An der Schrift prüfen wir, wie wir sie gebrauchen.
+- Gewicht: wichtig
+
+### Teil 2, Menschengebote
+- Im Englischen steht: Jesus quoted Isaiah against religious leaders whose traditions had overridden God’s commands: “This people honors me with their lips, but their heart is far from me; in vain do they worship me, teaching as doctrines the commandments of men” (Matthew 15:8–9).
+- Problem: Der Streit betrifft Händewaschen und eine religiöse Erklärung, mit der man sich der Sorge für die Eltern entziehen konnte. Jesus entlarvt die Verdrängung eines ausdrücklichen Gebots. Der Text trägt eine ernste Warnung vor verbindlich gemachten Traditionen, liefert aber allein keinen Katalog für den Sonntagsgottesdienst. Beide Seiten der späteren Debatte können Jesus hier zustimmen.
+- Beleg: Matthäus 15,1–11. Jesaja 29,13.
+- Vorschlag: EN Jesus was answering a question about washing hands. He showed how a tradition could excuse neglect of parents. Churches too must beware of giving human customs the authority of God’s commands. DE Jesus antwortete auf eine Frage zum Händewaschen. Er zeigte, wie eine Überlieferung dazu dienen konnte, die eigenen Eltern zu vernachlässigen. Auch Gemeinden müssen sich davor hüten, menschlichen Bräuchen die Autorität göttlicher Gebote zu geben.
+- Gewicht: wichtig
+
+### Teil 2, Ussija und der neue Bund
+- Im Englischen steht: Even a king could not invent his own approach to God.
+- Problem: Ussija erfand keine neue Form. Er beanspruchte einen tatsächlich gebotenen Dienst, der anderen anvertraut war, und widerstand den Priestern. Hier liegt ein ausdrückliches Verbot vor. Der Schritt zum regulativen Prinzip braucht die Unterscheidung zwischen Gottes bleibender Heiligkeit und der in Christus erfüllten Priesterordnung. Der stärkste Übergang führt über den Zugang aller Glaubenden durch den Hohepriester.
+- Beleg: 2. Chronika 26,16–21. 4. Mose 18,7. Hebräer 7,11–19 und 10,19–22 und 12,22–29.
+- Vorschlag: EN Uzziah claimed a priestly task God had not given him. Under the new covenant we draw near through Christ. The priesthood has changed, but God is still holy. We therefore look to Christ and his apostles for the worship of his church. DE Ussija beanspruchte einen Priesterdienst, den Gott ihm nicht anvertraut hatte. Im neuen Bund nahen wir Gott durch Christus. Das Priestertum hat sich geändert, doch Gott ist heilig geblieben. Darum fragen wir Christus und seine Apostel, wie seine Gemeinde ihn anbeten soll.
+- Gewicht: wichtig
+
+### Teil 2, Elemente und Belege
+- Im Englischen steht: The New Testament shows the essential elements: the reading of Scripture (1 Timothy 4:13), preaching (2 Timothy 4:2), prayer (1 Timothy 2:1), singing psalms, hymns and spiritual songs (Colossians 3:16), baptism and the Lord’s Supper (Matthew 28:19; 1 Corinthians 11:23–26), giving (1 Corinthians 16:2) and the confession of faith.
+- Problem: Die Liste vermischt den regelmässigen Inhalt der Versammlung, Aufgaben der Gemeinde und die konkrete Form ihrer Umsetzung. Matthäus 28 gebietet die Taufe ohne Vorgabe einer sonntäglichen Feier. Für das Bekenntnis fehlt ein Beleg. Das gemeinsame Festhalten am Bekenntnis ist geboten, das gemeinsame Aufsagen eines bestimmten Textes wäre eine weitere Folgerung. Auch 1689, 22.5 nennt nicht genau diese Liste.
+- Beleg: Matthäus 28,18–20. Hebräer 10,23–25 und 13,15. [1689, 22.5](https://www.the1689confession.com/1689/chapter-22).
+- Vorschlag: EN These practices shape the life of the gathered church. Some, such as baptism, take place as the occasion arises. We confess our faith together in prayer, song and spoken words. DE Diese Handlungen prägen das Leben der versammelten Gemeinde. Manche, etwa die Taufe, haben ihren Platz, wenn sich der Anlass dazu ergibt. Wir bekennen unseren Glauben gemeinsam im Gebet, im Lied und im gesprochenen Wort.
+- Gewicht: wichtig
+
+### Teil 2, Geld zurücklegen
+- Im Englischen steht: So what has God commanded for gathered worship? The New Testament shows the essential elements: the reading of Scripture (1 Timothy 4:13), preaching (2 Timothy 4:2), prayer (1 Timothy 2:1), singing psalms, hymns and spiritual songs (Colossians 3:16), baptism and the Lord’s Supper (Matthew 28:19; 1 Corinthians 11:23–26), giving (1 Corinthians 16:2) and the confession of faith.
+- Problem: 1. Korinther 16,2 regelt die planmässige Hilfe für Jerusalem. ‹Bei sich› lässt gerade an privates Zurücklegen denken. Andere verweisen auf die Absicht, dass bei der Ankunft keine Sammlungen mehr nötig sein sollen. Ein verbindlicher Zeitpunkt im Ablauf der Versammlung ist nicht belegt. In Teil 3 begründet 2. Korinther 9 den gottesdienstlichen Charakter der Gabe besser.
+- Beleg: 1. Korinther 16,1–4. 2. Korinther 9,7–13. Hebräer 13,16.
+- Vorschlag: EN Paul asks each believer to set money aside regularly for those in need. Such giving honours God. The passage does not prescribe when an offering must be collected during a service. DE Paulus bittet jeden Gläubigen, regelmässig Geld für Bedürftige zurückzulegen. Damit ehren wir Gott. Wann während des Gottesdienstes eine Kollekte eingesammelt werden soll, schreibt diese Stelle nicht vor.
+- Gewicht: wichtig
+
+### Teil 2, Die stärkste Form des normativen Prinzips
+- Im Englischen steht: The normative principle, held by Lutherans, Anglicans and many evangelicals, says that anything not forbidden in Scripture may be included in worship.
+- Problem: Die Formel sagt nur, was nicht verboten ist. Lutheraner fragen nach Frieden, Ordnung und einem unbelasteten Gewissen. Anglikaner betonen die geordnete Vollmacht der Kirche, den Einklang mit der Schrift und die Erbauung. Es geht nicht um die Vorliebe des Einzelnen. Die Bezeichnungen sind hilfreiche Zusammenfassungen, keine durchgehend einheitlichen konfessionellen Selbstbezeichnungen. Die Streitfrage ist, ob ein eigenständiges Element eine positive biblische Begründung braucht.
+- Beleg: [Augsburger Bekenntnis XV](https://bookofconcord.org/augsburg-confession/of-ecclesiastical-usages/) und XXVIII. [Anglikanische Artikel XX und XXXIV](https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion).
+- Vorschlag: EN Many Lutherans and Anglicans believe the church may order rites that Scripture neither commands nor forbids, provided they accord with the gospel, serve peace and build up the church. No human rite can be made necessary for salvation. DE Viele Lutheraner und Anglikaner sind überzeugt, die Kirche dürfe Bräuche ordnen, die die Schrift weder gebietet noch verbietet. Sie müssten dem Evangelium entsprechen, dem Frieden dienen und die Gemeinde aufbauen. Kein menschlicher Brauch dürfe zur Bedingung des Heils werden.
+- Gewicht: wichtig
+
+### Teil 2, Theater, Tanz und Bilder
+- Im Englischen steht: Drama, liturgical dance and religious images are additions; a sound system and a printed order of service are circumstances.
+- Problem: Die Zuordnung folgt nicht schon aus der Definition. Entscheidend ist, ob eine Handlung selbst als Dienst vor Gott eingeführt wird oder einer gebotenen Handlung dient. Auch ein gedruckter Ablauf kann unbegründete Riten enthalten. Bei Tanz verdient Psalm 150,4 dieselbe Aufmerksamkeit wie bei Instrumenten. Bei Bildern Anbetung und Unterricht trennen, ohne eine Position zu Christusbildern im Unterricht festzulegen.
+- Beleg: Psalm 150,3–5. 2. Mose 20,4–6 und 25,18–22. 1689, 1.6 und 22.1.
+- Vorschlag: EN We would not introduce a play, a dance or the veneration of an image as a distinct act of congregational worship. A microphone helps people hear the reading already commanded. The use of pictures in teaching is a different question. DE Wir würden weder ein Theaterstück noch einen Tanz noch die Verehrung eines Bildes als eigenständige Handlung im Gottesdienst einführen. Ein Mikrofon hilft uns, die gebotene Schriftlesung zu hören. Bilder im Unterricht sind eine andere Frage.
+- Gewicht: wichtig
+
+### Teil 2, Instrumente und der Himmel
+- Im Englischen steht: But the Psalms, which the church is told to sing, repeatedly call for instruments (Psalm 150), and they are heard in heaven, where the elders each hold a harp (Revelation 5:8).
+- Problem: Der stärkste Einwand lautet, dass ein gesungener Psalm kultische Dinge nennen kann, die wir nicht wieder einführen. In Offenbarung 5,8 werden Harfen gehalten, nicht ausdrücklich gespielt. Daneben stehen Räucherschalen. Die Vision ist keine Gemeindeordnung. Dass Instrumente erklingen, lässt sich besser mit 14,2 und 15,2–3 illustrieren. Die eigene Folgerung trägt am besten über den Hilfsdienst für den gebotenen Gesang. Genau diese Einstufung bestreitet die Gegenseite.
+- Beleg: 2. Chronika 29,25–28. Psalm 66,13–15 und 150. Epheser 5,19. Offenbarung 5,8–9 und 14,2 und 15,2–3.
+- Vorschlag: EN Some Christians see instruments as part of the temple service, like incense. Singing a psalm does not require us to reproduce every action it describes. We allow accompaniment because it can help the congregation carry out the command to sing together. DE Manche Christen zählen Instrumente wie das Räucherwerk zum Tempeldienst. Wenn wir einen Psalm singen, müssen wir nicht jede Handlung ausführen, die er beschreibt. Wir halten Begleitung für erlaubt, weil sie der Gemeinde helfen kann, dem Auftrag zum gemeinsamen Singen nachzukommen.
+- Gewicht: wichtig
+
+### Teil 2, Ein schlichter Gottesdienst
+- Im Englischen steht: But over time members say they have never felt closer to God in worship.
+- Problem: Die Geschichte fragt am Ende zu Recht nach Treue und begründet die Entscheidung vorher mit dem Gefühl grösserer Nähe. Das kann die eigene Pointe unterlaufen. Ein konkretes Ergebnis des gemeinsamen Lesens oder Singens wäre aussagekräftiger. Auch ein kurzer Predigttext oder ein Filmformat lässt sich nicht allein anhand seiner Dauer bewerten.
+- Beleg: 1. Korinther 14,26. Kolosser 3,16. Illustratives Beispiel.
+- Vorschlag: EN Over time people who used to listen in silence begin to sing, and the congregation learns to pray for needs they had overlooked. DE Mit der Zeit singen Menschen mit, die früher nur zuhörten. Die Gemeinde lernt, für Nöte zu beten, die sie vorher übersehen hatte.
+- Gewicht: kleiner Hinweis
