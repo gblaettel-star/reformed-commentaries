@@ -399,3 +399,35 @@
 - Vorschlag EN: Haggai promises greater glory and peace for God’s house; in the light of the New Testament we see the fullest realization of God’s dwelling and peace in Christ.
 - Vorschlag DE: Haggai verheisst Gottes Haus grössere Herrlichkeit und Frieden. Im Licht des Neuen Testaments erkennen wir in Christus die volle Erfüllung von Gottes Gegenwart und Frieden.
 - Gewicht: wichtig
+
+### Teil 16, Nehemias Herkunft und Datierung
+- Im Englischen steht: Nehemiah returned to Jerusalem around 445 BC, about thirteen years after Ezra.
+- Problem: Nehemia reist aus Susa nach Jerusalem; der Text bezeugt nicht, dass er vorher in Jerusalem gelebt hätte. ‹Returned› kann die kollektive Heimkehr aus der Diaspora meinen, klingt aber biografisch zu bestimmt. Die übliche Chronologie 445/444 und 458/457 ergibt ungefähr dreizehn Jahre; siehe Teil 15.
+- Beleg: Nehemia 1,1; 2,1–11; Esra 7,7–9.
+- Vorschlag EN: Nehemiah came to Jerusalem from Susa around 445 BC, roughly thirteen years after Ezra on the usual chronology.
+- Vorschlag DE: Nehemia kam um 445 v. Chr. aus Susa nach Jerusalem, nach der üblichen Chronologie etwa dreizehn Jahre nach Esra.
+- Gewicht: kleiner Hinweis
+
+### Teil 16, Freude am Herrn
+- Im Englischen steht: Nehemiah tells them, “the joy of the LORD is your strength” (Nehemiah 8:10).
+- Problem: Die Aussage steht am heiligen Festtag: Das Volk soll nach dem Hören der Schrift nicht trauern, sondern sich freuen, essen und mit Bedürftigen teilen. Das hebräische Wort für Stärke hat auch den Sinn Schutz/Zuflucht. Gottes Freude kann auch als von Gott gegebene Freude verstanden werden. Der Zusammenhang verhindert die Reduktion auf ein Gefühl, das Leistung ermöglicht.
+- Beleg: Nehemia 8,8–12.
+- Vorschlag EN: On that holy day Nehemiah tells the weeping people to rejoice in the LORD, share their food with those in need and find their strength in him.
+- Vorschlag DE: An jenem heiligen Tag fordert Nehemia das weinende Volk auf, sich am Herrn zu freuen, seine Speisen mit Bedürftigen zu teilen und seine Stärke in ihm zu finden.
+- Gewicht: kleiner Hinweis
+
+### Teil 16, Glaubensverschiedene Ehen
+- Im Englischen steht: Nehemiah must deal again with Sabbath-breaking, mixed marriages and neglect of the temple.
+- Problem: Der Ausdruck Mischehen allein kann ein ethnisches Verbot suggerieren. Nehemia 13,23–27 begründet die Sorge mit Bundestreue, Salomos Abfall durch fremde Frauen und der fehlenden Sprachprägung der Kinder. Ruth zeigt, dass fremde Herkunft nicht an sich das Problem ist.
+- Beleg: Nehemia 13,23–28; 1. Könige 11,1–8; Ruth 1,16.
+- Vorschlag EN: Nehemiah confronts Sabbath-breaking, neglect of the temple and marriages that threaten the families’ covenant faithfulness.
+- Vorschlag DE: Nehemia geht gegen die Entheiligung des Sabbats, die Vernachlässigung des Tempels und Ehen vor, die die Bundestreue der Familien gefährden.
+- Gewicht: wichtig
+
+### Teil 16, Nehemia und Christus
+- Im Englischen steht: Christ gave up far more to build his church, a city whose walls cannot fall.
+- Problem: Nehemias Verzicht bietet eine anschauliche Analogie zu Christi Erniedrigung, aber kein ausdrücklich bezeugtes typologisches Verhältnis. Die Gemeinde ist im NT auch als Stadt oder Bau beschrieben, aber die Unzerstörbarkeit ihrer Mauern ist eine Bildübertragung. Der stärkste Christus-Bezug ist hier die im Buch sichtbare Notwendigkeit der inneren Erneuerung.
+- Beleg: Nehemia 13; Jeremia 31,31–34; Hesekiel 36,26–27; Matthäus 16,18; Philipper 2,5–11; Offenbarung 21.
+- Vorschlag EN: Nehemiah’s costly leadership illustrates, by analogy, Christ’s far greater self-giving for his people. The repeated failure of reforms points us to the need for the new heart God promises in the new covenant.
+- Vorschlag DE: Nehemias aufopfernder Dienst veranschaulicht im Vergleich Christi weit grössere Selbsthingabe für sein Volk. Das wiederholte Scheitern der Reformen weist auf die Notwendigkeit des neuen Herzens hin, das Gott im neuen Bund verheisst.
+- Gewicht: wichtig
