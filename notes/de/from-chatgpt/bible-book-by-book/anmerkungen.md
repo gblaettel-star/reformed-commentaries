@@ -255,3 +255,27 @@
 - Vorschlag EN: Hannah’s song makes the first explicit connection in the biblical storyline between God’s king and his anointed one. David’s victory for Israel illustrates the greater victory of David’s promised Son.
 - Vorschlag DE: Hannas Lied verbindet im Verlauf der biblischen Geschichte erstmals ausdrücklich Gottes König mit seinem Gesalbten. Davids Sieg für Israel veranschaulicht den grösseren Sieg seines verheissenen Sohnes.
 - Gewicht: wichtig
+
+### Teil 10, David und Bathseba
+- Im Englischen steht: David commits adultery with Bathsheba and has her husband Uriah killed.
+- Problem: Ehebruch ist richtig; die Formulierung sollte aber den Machtmissbrauch des Königs und die Verantwortung Davids nicht durch eine scheinbar symmetrische Beziehung verwischen. Der Text berichtet, dass David nach Bathseba sandte und sie zu sich holen liess, ohne ihre Zustimmung oder innere Haltung zu beschreiben.
+- Beleg: 2. Samuel 11,2–4.14–17.27; 12,7–9.
+- Vorschlag EN: David abuses his royal power by taking Bathsheba and arranging the death of her husband Uriah. Nathan confronts him with his guilt.
+- Vorschlag DE: David missbraucht seine königliche Macht, indem er Bathseba zu sich holen und ihren Mann Urija töten lässt. Nathan stellt ihn wegen seiner Schuld zur Rede.
+- Gewicht: wichtig
+
+### Teil 10, Tamar
+- Im Englischen steht: Amnon’s rape of his sister Tamar, which David left unpunished, then murder and Absalom’s rebellion.
+- Problem: Der masoretische Text berichtet, dass David sehr zornig wurde, erzählt aber keine Bestrafung. Einige alte Textzeugen ergänzen, er habe Amnon aus Liebe zu seinem Erstgeborenen nicht zurechtgewiesen. ‹liess ungestraft› ist daher eine plausible Schlussfolgerung, nicht in jeder Textfassung ausdrücklich berichtet.
+- Beleg: 2. Samuel 13,14–22; 13,28–29.
+- Vorschlag EN: Amnon rapes his half-sister Tamar; David is angry, but no action against Amnon is recorded, and Absalom later kills him.
+- Vorschlag DE: Amnon vergewaltigt seine Halbschwester Tamar. David wird zornig, doch der Text berichtet von keiner Massnahme gegen Amnon, und Absalom tötet ihn später.
+- Gewicht: wichtig
+
+### Teil 10, Die Schlussabschnitte
+- Im Englischen steht: 21–24 · Final words.
+- Problem: Kapitel 21–24 enthalten nicht bloss letzte Worte, sondern eine kunstvoll angeordnete Sammlung von Ereignissen, Liedern und Listen. Kapitel 21 behandelt auch die Hungersnot und Saul, 23 Davids Helden. Bei der Volkszählung wird Gottes Gericht in 2. Samuel 24,1 und Satans Wirken in 1. Chronika 21,1 unterschiedlich akzentuiert. 2. Samuel selbst nennt den Altarplatz nicht ausdrücklich als künftigen Tempelplatz; 1. Chronika 22,1 stellt die Verbindung her.
+- Beleg: 2. Samuel 21–24; 1. Chronika 21,1; 22,1.
+- Vorschlag EN: 21–24 · A concluding collection. Famine, warriors, songs and the census bring the reign into theological focus; the altar site is later identified with the temple.
+- Vorschlag DE: 21–24 · Eine abschliessende Sammlung. Hungersnot, Krieger, Lieder und die Volkszählung werfen ein theologisches Licht auf Davids Herrschaft. Der Altarplatz wird später als Ort des Tempels erkannt.
+- Gewicht: wichtig
