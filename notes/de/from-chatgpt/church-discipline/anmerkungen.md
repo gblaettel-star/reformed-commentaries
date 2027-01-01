@@ -361,3 +361,74 @@
 **EN** The day one person is welcomed back may be a hard day for someone else. Ask those affected privately and in good time what would help them attend safely. Do not surprise them with a public embrace or expect them to tell their story to explain why they need space.
 
 **DE** Der Tag, an dem die Gemeinde einen Menschen wieder willkommen heisst, kann für einen anderen schwer sein. Fragt die Betroffenen frühzeitig und im Vertrauen, was sie brauchen, um sicher am Gottesdienst teilnehmen zu können. Überrascht sie nicht mit einer öffentlichen Umarmung. Sie müssen ihre Geschichte nicht erzählen, um zu erklären, weshalb sie Abstand brauchen.
+
+## Teil 6 – Schwierige Situationen
+
+### Teil 6, Was nach dem Austritt bleibt
+- Im Englischen steht: A person cannot escape discipline by resigning, any more than a runaway child stops being a son.
+- Problem: Der Vergleich trägt nicht. Die Abstammung eines Kindes und die freiwillige Mitgliedschaft in einer bestimmten Ortsgemeinde sind verschiedene Beziehungen. Auch Lukas 15 begründet keine unverlierbare Zuständigkeit von Ältesten. Der Austritt kann Flucht vor Verantwortung sein, aber auch Schutz vor Machtmissbrauch. Dass Unrecht Unrecht bleibt, begründet keine unbegrenzte Befugnis zur Gemeindezucht über ehemalige Mitglieder.
+- Beleg: 1. Korinther 5,12–13; Lukas 15,11–24; Bekenntnis von 1689, 26.6–7.12–13. Der Aufruf, sich der Gemeindeordnung zu unterstellen, regelt nicht die zivilrechtliche Wirksamkeit eines Austritts.
+- Vorschlag: EN Leaving a church does not undo the harm done. Respect the person’s right to leave, establish when membership ends and distinguish any continuing duty to protect others from authority over a member. Offer pastoral help without compelling contact. DE Ein Austritt macht geschehenes Unrecht nicht rückgängig. Achtet das Recht auszutreten und klärt, wann die Mitgliedschaft endet. Die bleibende Pflicht, andere zu schützen, ist von der Verantwortung für ein Gemeindeglied zu unterscheiden. Bietet seelsorgerliche Hilfe an, ohne Kontakt zu erzwingen.
+- Gewicht: wichtig
+
+### Teil 6, Vereinsrecht und Religionsfreiheit
+- Im Englischen steht: Many churches accept the resignation but still tell the members why.
+- Problem: ‹Accept› kann ein Vetorecht der Ältesten suggerieren. Religionszugehörigkeit, geistliche Gemeinschaft und Vereinsmitgliedschaft sind auseinanderzuhalten. Schweiz: Art. 70 Abs. 2 ZGB gewährleistet den Vereinsaustritt unter Einhaltung der dort genannten Frist, Art. 15 Abs. 4 BV schützt vor erzwungener Religionszugehörigkeit. Deutschland: § 39 BGB gewährleistet den Vereinsaustritt und lässt begrenzte Satzungsregeln zum Zeitpunkt zu. Österreich: § 3 Abs. 2 Z 5 VerG verlangt Statuten über Erwerb und Ende der Mitgliedschaft. Diese Vereinsregeln sind keine allgemeine Austrittsordnung sämtlicher Religionsgemeinschaften. Massgeblich sind Land, Rechtsform und konkrete Satzung. Aus dem Austritt folgt keine Erlaubnis, intime Gründe zu verbreiten.
+- Beleg: CH [Art. 70 ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de) und [Art. 15 BV](https://www.fedlex.admin.ch/eli/cc/1999/404/de). DE [§ 39 BGB](https://www.gesetze-im-internet.de/bgb/__39.html) und [Art. 4 GG](https://www.gesetze-im-internet.de/gg/art_4.html). AT [§ 3 VerG](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001917&Paragraf=3) und [Art. 9 EMRK](https://ris.bka.gv.at/Dokumente/Bundesnormen/NOR12016940/NOR12016940.html). Zur Mitteilung siehe Teil 4.
+- Vorschlag: EN Do not make the right to leave depend on the elders’ approval. Check the rules that apply to your church. Consider separately whether members need to know anything beyond the fact that membership has ended and what you may lawfully tell them. DE Macht das Recht auf Austritt nicht von der Zustimmung der Ältesten abhängig. Prüft die für eure Gemeinde geltenden Regeln. Klärt gesondert, ob die Mitglieder mehr als das Ende der Mitgliedschaft erfahren müssen und was ihr ihnen rechtmässig mitteilen dürft.
+- Gewicht: wichtig
+
+### Teil 6, Weitergabe an eine andere Gemeinde
+- Im Englischen steht: With his knowledge, the elders may inform the new church’s elders honestly.
+- Problem: Kenntnis ist keine Einwilligung. Auch eine Schwestergemeinde kann datenschutzrechtlich eine externe Empfängerin sein. Die interne Ausnahme nach Art. 9 Abs. 2 lit. d DSGVO allein deckt eine externe Übermittlung ohne Einwilligung nicht. Bei Gefahr muss sofort gehandelt werden. Ob und welche Auskunft zusätzlich an eine andere Gemeinde gehen darf, ist gesondert zu prüfen. Auch die neue Gemeinde soll den Betroffenen selbst anhören.
+- Beleg: Rechtsquellen in Teil 4, besonders Art. 5, 6, 9 und 10 DSGVO sowie Art. 6, 30–31 Schweizer DSG. Sprüche 18,17.
+- Vorschlag: EN Before contacting another church, establish a lawful basis for sharing necessary information. Knowing about a disclosure is not the same as consenting to it. Distinguish established facts from unresolved allegations and give the person a fair hearing. DE Klärt vor dem Kontakt mit einer anderen Gemeinde, auf welcher rechtlichen Grundlage ihr notwendige Angaben weitergeben dürft. Wer von einer Mitteilung weiss, hat ihr damit noch nicht zugestimmt. Unterscheidet erwiesene Tatsachen von offenen Vorwürfen und hört den Betroffenen unvoreingenommen an.
+- Gewicht: wichtig
+
+### Teil 6, Was Römer 13 begründet
+- Im Englischen steht: Abuse is a crime as well as a sin.
+- Problem: Der Begriff umfasst auch geistliche Manipulation und andere Handlungen, deren strafrechtliche Einordnung von Tatbestand und Land abhängt. Die Gemeinde darf die Meldung nicht aufschieben, bis sie diese Einordnung selbst vorgenommen hat. Römer 13 begründet den staatlichen Auftrag zur Ahndung des Bösen. Die konkrete Anweisung zur sofortigen Polizeimeldung ist die Schutzregel der Studie, keine im Vers formulierte allgemeine gesetzliche Meldepflicht.
+- Beleg: Römer 13,1–4; zur praktischen Hilfe etwa [Kanton Zürich, Häusliche Gewalt](https://www.zh.ch/de/sicherheit-justiz/delikte-praevention/gewalt-extremismus/haeusliche-gewalt.html).
+- Vorschlag: EN Abuse is sin. Protect the person at risk and report suspected abuse or other crimes to the police immediately. Leave the criminal assessment to the authorities. The church’s work proceeds alongside theirs and must never replace or obstruct it (Romans 13:1–4). DE Missbrauch ist Sünde. Schützt die gefährdete Person und meldet den Verdacht auf Missbrauch oder andere Straftaten sofort der Polizei. Überlasst die strafrechtliche Beurteilung den Behörden. Die Gemeinde handelt parallel dazu und darf die Arbeit der Behörden weder ersetzen noch behindern (Römer 13,1–4).
+- Gewicht: wichtig
+
+### Teil 6, Sicherheit und die Frage des Verlassens
+- Im Englischen steht: Persistent, serious abuse in marriage can amount to desertion, and the elders help judge each case.
+- Problem: 1. Korinther 7,15 behandelt ausdrücklich den Weggang des ungläubigen Ehepartners. Dass jemand durch Gewalt das Zusammenleben unmöglich macht und in diesem Sinn selbst die Ehe verlässt, ist ein begründbarer, aber umstrittener Analogieschluss. Das Bekenntnis von 1689, Kapitel 25, entscheidet diese Frage nicht ausdrücklich. Der unmittelbare Schutz darf weder von Wiederholung noch von einem Urteil über Scheidung und Wiederheirat abhängig werden.
+- Beleg: 1. Korinther 7,10–16; Epheser 5,25–29; Kolosser 3,19. Vgl. Bekenntnis von 1689, Kap. 25, gegenüber Westminster 24.6.
+- Vorschlag: EN A spouse and children in danger may seek safety immediately without waiting for the elders’ permission. We believe severe, persistent abuse can make life together impossible and in that sense amount to desertion by the abuser. This is an application of 1 Corinthians 7:15, not the precise case Paul describes. DE Ein gefährdeter Ehepartner darf sich und die Kinder sofort in Sicherheit bringen, ohne auf die Erlaubnis der Ältesten zu warten. Wir sind überzeugt, dass schwerer, anhaltender Missbrauch das Zusammenleben unmöglich machen und in diesem Sinn dem Verlassen durch den Täter gleichkommen kann. So wenden wir 1. Korinther 7,15 an. Paulus beschreibt dort einen anderen konkreten Fall.
+- Gewicht: wichtig
+
+### Teil 6, Wiederholte Vergebung und bleibende Grenzen
+- Im Englischen steht: Repeated falls by someone genuinely fighting call for patient care, not removal (Matthew 18:21–22).
+- Problem: Petrus fragt nach der Grenze seiner persönlichen Bereitschaft zur Vergebung. Jesus legt weder die Bedingungen für einen Gemeindeausschluss noch die Eignung für einen Dienst fest. Der Unterschied zwischen ehrlichem Kampf und Ausreden ist wichtig. Bei wiederholtem Schaden reichen Beteuerungen nicht aus. Schutzmassnahmen sind auch bei echter Busse nötig.
+- Beleg: Matthäus 18,15–22; 3,8; Galater 6,1–2.
+- Vorschlag: EN Jesus tells Peter not to count how often he forgives (Matthew 18:21–22). Walk patiently with someone who is honestly fighting sin. Where others have been harmed, look for practical changes and keep the safeguards they need. DE Jesus sagt Petrus, er solle nicht zählen, wie oft er vergibt (Matthäus 18,21–22). Begleitet den Menschen geduldig, der ehrlich gegen die Sünde ankämpft. Wurden andere geschädigt, achtet auf konkrete Veränderungen und erhaltet den Schutz aufrecht, den sie brauchen.
+- Gewicht: wichtig
+
+### Teil 6, Unterschrift und Vertraulichkeit
+- Im Englischen steht: Keep a clear membership covenant that people sign, follow your own written process carefully, and keep matters within the membership.
+- Problem: Diese Formulierung widerspricht ohne Ausnahme dem früheren Aufruf zur Polizei. Eine Unterschrift ist weder ein allgemeiner Rechtsverzicht noch ein Schutzschild gegen Haftung. Auch innerhalb der Gemeinde dürfen nicht alle alles erfahren. Hilfe von aussen muss gerade dann erreichbar sein, wenn die Ältesten selbst betroffen sind.
+- Beleg: Römer 13,1–4; 1. Timotheus 5,19–21; Rechtsquellen zu Teil 4.
+- Vorschlag: EN Explain your agreed procedure and follow it fairly. Protect confidentiality without restricting access to independent help, legal advice or the police. A signature cannot replace a lawful and fair response. DE Erklärt euer vereinbartes Vorgehen und haltet euch unparteiisch daran. Wahrt die Vertraulichkeit und lasst den Weg zu unabhängiger Hilfe, Rechtsberatung und Polizei offen. Eine Unterschrift ersetzt kein gerechtes und rechtmässiges Handeln.
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+#### Was Angehörige hören sollten
+
+**EN** ‘You are not responsible for bringing your brother back. We will not ask you to report on him after every family visit. How are you doing, and who is looking after you?’
+
+**DE** ‹Du bist nicht dafür verantwortlich, deinen Bruder zur Umkehr zu bringen. Wir werden dich nicht nach jedem Familienbesuch fragen, was er gesagt und getan hat. Wie geht es dir selbst, und wer kümmert sich um dich?›
+
+#### Wenn der eigene Älteste beschuldigt wird
+
+**EN** If the elder you would normally ask for help is the person who harmed you, you may go straight to someone independent of him. You do not need to bring a second witness to be heard or protected. Report abuse or other crimes to the police immediately.
+
+**DE** Wenn gerade der Älteste, bei dem du sonst Hilfe suchen würdest, dir Unrecht getan hat, darfst du dich direkt an jemanden wenden, der von ihm unabhängig ist. Du brauchst keinen zweiten Zeugen mitzubringen, damit man dir zuhört und dich schützt. Melde Missbrauch oder andere Straftaten sofort der Polizei.
+
+#### Das letzte Wort für einen Menschen, der umkehren will
+
+**EN** Perhaps you are reading this because you have wandered far from Christ. The shepherd in Jesus’ story goes looking for the sheep, and the father runs to meet his returning son (Matthew 18:12–14; Luke 15:20). You can turn to Christ today and tell him the truth about what you have done. Ask a trustworthy Christian to help you take the next honest step.
+
+**DE** Vielleicht liest du diese Zeilen, weil du dich weit von Christus entfernt hast. In Jesu Gleichnissen sucht der Hirte das verirrte Schaf, und der Vater läuft seinem heimkehrenden Sohn entgegen (Matthäus 18,12–14; Lukas 15,20). Du darfst dich heute an Christus wenden und ihm offen sagen, was du getan hast. Bitte einen Christen deines Vertrauens, dir beim nächsten ehrlichen Schritt zu helfen.
