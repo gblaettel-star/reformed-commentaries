@@ -694,3 +694,117 @@
 **EN** Long before Carey sailed, Christians in Herrnhut sent missionaries to the Caribbean in 1732. In 1837 Protestant families in the Austrian Ziller valley also left their homes, but they had no choice. They had been refused permission to form a congregation and were forced to leave because of their faith. When we pray for revival, do we pray for people who cannot even gather freely?
 
 **DE** Lange vor Careys Abreise sandten Christen aus Herrnhut 1732 Missionare in die Karibik. Auch evangelische Familien im Tiroler Zillertal verliessen 1837 ihre Heimat. Sie hatten allerdings keine Wahl. Man hatte ihnen die Gründung einer Gemeinde verweigert und zwang sie wegen ihres Glaubens fortzugehen. Denken wir beim Gebet um Erweckung auch an Menschen, die sich nicht einmal frei versammeln dürfen?
+
+## Teil 8 – Die Kirche der Neuzeit (1850 bis heute)
+
+### Teil 8, Staaten, Völker und Zugang zum Evangelium
+- Im Englischen steht: The gospel has reached every nation on earth.
+- Problem: ‹Nation› kann einen Staat oder ein Volk meinen. Selbst eine christliche Präsenz in jedem Staat würde keine derart umfassende Aussage über die Völker erlauben. ‹Unerreicht› bedeutet in der Missionsstatistik auch nicht, dass dort noch kein Einzelner je vom Evangelium gehört hätte.
+- Beleg: [Joshua Project, Definition und Kriterien](https://media.joshuaproject.net/public/assets/media/articles/Engagement-Phases-Toolkit.pdf#page=26), Matthäus 28,18–20 und Römer 15,19–24. Paulus konnte in einem Gebiet seine Pionieraufgabe als erfüllt ansehen, ohne jeden Bewohner erreicht zu haben.
+- Vorschlag: EN Christians now bear witness to Christ around the world. Many peoples still have no local community of believers strong enough to share the gospel throughout their own people without outside help. DE Heute bezeugen Christen auf der ganzen Welt ihren Glauben an Christus. Unter vielen Völkern gibt es aber noch keine einheimische Gemeinde, die ohne Hilfe von aussen das Evangelium im ganzen Volk weitergeben könnte.
+- Gewicht: wichtig
+
+### Teil 8, Wo Christen leben
+- Im Englischen steht: In 1900 the great majority of the world’s Christians lived in Europe and North America; today only about a third do.
+- Problem: Die Grössenordnung stimmt. 1900 rund 459,9 von 558,4 Millionen, also gut 82 Prozent. Für 2020 nennt Pew 22 Prozent in Europa und 10 Prozent in Nordamerika. Die Datenreihen sind methodisch nicht identisch. Sie messen Zugehörigkeit. Aus der Verteilung folgen weder unwiderrufliche Trends noch Aussagen über Leiden und Eifer.
+- Beleg: [World Christian Database, Tabelle 4, S. 78](https://www.gordonconwell.edu/wp-content/uploads/2022/02/Zurlo-Johnson-Crossing-IBMR-2022-World-Christianity-and-Religions-2022-A-Complicated-Relationship.pdf#page=8), [Pew 2025 über 2020, S. 48](https://www.pewresearch.org/wp-content/uploads/sites/20/2025/06/PR_2025.06.09_global-religious-change_report.pdf#page=49).
+- Vorschlag: EN In 1900 roughly four out of five Christians lived in Europe and North America. By 2020 the figure was about one in three. That shift gives us good reason to listen to fellow Christians whose experience differs from ours. DE 1900 lebten etwa vier von fünf Christen in Europa und Nordamerika. 2020 war es noch etwa jeder Dritte. Umso mehr Grund haben wir, Glaubensgeschwistern zuzuhören, deren Erfahrungen sich von unseren unterscheiden.
+- Gewicht: kleiner Hinweis
+
+### Teil 8, Nigeria und Südkorea
+- Im Englischen steht: Nigeria has more practising Anglicans than the Church of England.
+- Problem: Die repräsentativen Erhebungen zu Nigeria erfassen Selbstzuordnung, die englische Kirche veröffentlicht auch Gottesdienstbesuche. Das ist keine belastbare Rangliste praktizierender Anglikaner. Der koreanische Bericht zählt 21 621 langfristig tätige Missionare koreanischer Staatsangehörigkeit. Die Erhebung liefert keine einheitliche Weltrangliste.
+- Beleg: [McKinnon, anglikanische Zugehörigkeit](https://www.cambridge.org/core/journals/journal-of-anglican-studies/article/abs/demography-of-anglicans-in-subsaharan-africa-estimating-the-population-of-anglicans-in-kenya-nigeria-south-africa-tanzania-and-uganda/833CD17ACFB3823B2F43DBA4FCBE1B1F), [Church of England, Erhebungsarten](https://www.churchofengland.org/resources/data-resources/church-attendance-statistics), [KRIM/KWMA 2024](https://www.kwma.or.kr/files/2024%ED%95%9C%EA%B5%AD%EC%84%A0%EA%B5%90%ED%98%84%ED%99%A9%20%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%B5%9C%EC%A2%85%ED%8C%90.pdf#page=1).
+- Vorschlag: EN Nigeria is home to a large Anglican community. A South Korean survey in 2024 counted more than 21,000 Korean citizens serving as long-term missionaries. DE In Nigeria lebt eine grosse anglikanische Gemeinschaft. Eine südkoreanische Erhebung erfasste 2024 über 21 000 koreanische Staatsangehörige im langfristigen Missionsdienst.
+- Gewicht: wichtig
+
+### Teil 8, China
+- Im Englischen steht: The church in China, grown under communist persecution to tens of millions, is among the fastest-growing in the world.
+- Problem: Zehnermillionen sind plausibel. Selbstbezeichnung, Gottesdienst, staatliche Registrierung und Schätzungen zu Hausgemeinden liefern deutlich verschiedene Ergebnisse. Auf starkes früheres Wachstum kann man keine aktuelle Spitzenposition gründen. Untererfassung ist möglich und beweist ihrerseits kein Wachstum.
+- Beleg: [Pew, Christianity in China, Methoden und Schätzungen](https://www.pewresearch.org/religion/2023/08/30/christianity/), [Entwicklung seit 2010](https://www.pewresearch.org/religion/wp-content/uploads/sites/7/2023/08/PF_2023.08.30_religion-china_REPORT.pdf#page=65).
+- Vorschlag: EN Tens of millions of Christians live in China. After decades of growth, surveys since 2010 have shown little clear evidence of a further rise in the share identifying as Christian. Many believers are difficult to count. DE In China leben mehrere zehn Millionen Christen. Nach Jahrzehnten des Wachstums zeigen Umfragen seit 2010 kaum eindeutige Hinweise darauf, dass sich ein weiter wachsender Anteil der Bevölkerung zum Christentum bekennt. Viele Gläubige sind statistisch schwer zu erfassen.
+- Gewicht: wichtig
+
+### Teil 8, Drei verschiedene theologische Entwürfe
+- Im Englischen steht: Schleiermacher, Ritschl and Harnack produced a Christianity centred on religious feeling and ethical ideals rather than the risen Christ and the atoning cross.
+- Problem: Aus einer berechtigten Kritik an der Umdeutung apostolischer Lehre wird eine gemeinsame Lehre aller drei. Schleiermachers Gefühl meint grundlegendes Gottesbewusstsein, keine Stimmung. Er spricht von Christus als Erlöser. Ritschl behandelt Rechtfertigung und Versöhnung ausdrücklich. Harnack unterscheidet Osterglauben und historische Osterberichte. Nicht jedem kann man pauschal die Deutung aller Wunder als Legenden zuschreiben. Historische Arbeit setzt keine Leugnung des Wunders voraus.
+- Beleg: [Schleiermacher, Glaubenslehre §§ 93–94](https://people.bu.edu/wwildman/schl/cfguide/cfguide_para2211.htm), [Ritschl](https://people.bu.edu/wwildman/bce/mwt_themes_675_ritschl.htm), [Harnack, Das Wesen des Christentums, S. 105](https://de.wikisource.org/wiki/Seite%3ADasWesenDesChristentums.djvu/105). Darwins [Origin of Species](https://www.darwinproject.ac.uk/people/about-darwin/origin-species) erschien erst 1859. 1. Korinther 15,3–8.12–20 und Römer 3,21–26.
+- Vorschlag: EN Schleiermacher stressed dependence on God and the unique place of Christ in the believer’s life. Ritschl wrote of reconciliation and the kingdom of God. Harnack distinguished Easter faith from the reports of the empty tomb and the appearances. Here we must ask what happens to Paul’s gospel if Christ was not bodily raised. DE Schleiermacher betonte die Abhängigkeit von Gott und die einzigartige Bedeutung Christi für den Glaubenden. Ritschl schrieb über Versöhnung und Gottes Reich. Harnack unterschied den Osterglauben von den Berichten über das leere Grab und die Erscheinungen Jesu. Hier müssen wir fragen, was von dem Evangelium des Paulus bleibt, wenn Christus nicht leiblich auferstanden ist.
+- Gewicht: wichtig
+
+### Teil 8, Machen und die Kirchenzucht
+- Im Englischen steht: He lost the denomination (he was deposed from its ministry in 1936) but preserved the gospel for those who came after him.
+- Problem: ‹Deposed› und ‹suspended› sind kirchenrechtlich verschieden. Das Presbyterium suspendierte Machen 1935. 1936 bestätigte die Generalversammlung den Entscheid. Anlass war die Weigerung, aus einem unabhängigen Missionsvorstand auszuscheiden. Inhaltlicher Streit und formeller Anklagepunkt sind auseinanderzuhalten.
+- Beleg: [OPC, Chronik des Verfahrens](https://www.opc.org/today.html?history_id=13), [J. Gresham Machen](https://opc.org/machen).
+- Vorschlag: EN In 1935 Machen was suspended from ministry for refusing to leave an independent mission board. The General Assembly upheld the decision in 1936. Behind the dispute lay a question about the gospel missionaries were being sent to preach. DE 1935 wurde Machen vom Pfarrdienst suspendiert, weil er sich weigerte, aus dem Vorstand eines unabhängigen Missionswerks auszutreten. Die Generalversammlung bestätigte den Entscheid 1936. Hinter dem Streit stand die Frage, welches Evangelium die ausgesandten Missionare predigen sollten.
+- Gewicht: wichtig
+
+### Teil 8, Mitgliederzahlen sind kein Treuetest
+- Im Englischen steht: The mainline churches that gave way to liberalism have since declined steeply; the churches that held the word have grown, or at least endured.
+- Problem: Die Alternative Wachstum oder wenigstens Fortbestand ist kaum überprüfbar. Auch der Anteil evangelikaler Protestanten an der erwachsenen US-Bevölkerung sank von 26 Prozent 2007 auf 23 Prozent 2023/24. Das sind Anteile, keine absoluten Mitgliederzahlen und erst recht kein Mass für Treue. Vgl. Teil 1 zu verschwundenen Gemeinden.
+- Beleg: [Pew Religious Landscape Study 2023–24](https://www.pewresearch.org/religion/2025/02/26/decline-of-christianity-in-the-us-has-slowed-may-have-leveled-off/), Offenbarung 2,1–7 und 3,7–13.
+- Vorschlag: EN Many historic American Protestant churches have lost members. We must test teaching by Scripture even when a church is growing, and we must not assume that a shrinking congregation has abandoned Christ. DE Viele traditionsreiche protestantische Kirchen Amerikas haben Mitglieder verloren. Auch wo eine Gemeinde wächst, müssen wir ihre Lehre an der Schrift prüfen. Und wenn eine Gemeinde kleiner wird, dürfen wir daraus nicht schliessen, sie habe Christus verlassen.
+- Gewicht: wichtig
+
+### Teil 8, Barmen und das Schweigen zur Judenverfolgung
+- Im Englischen steht: The Confessing Church (Karl Barth, Dietrich Bonhoeffer, Martin Niemöller) refused, and in the Barmen Declaration of 1934 confessed: “Jesus Christ, as he is attested for us in Holy Scripture, is the one Word of God which we have to hear and which we have to trust and obey in life and in death.
+- Problem: Der Gegensatz verzeichnet das Spektrum zwischen Deutschen Christen, Abwartenden und kirchlicher Opposition. Die Bekennende Kirche war kein einheitlicher politischer Widerstand. Barmen nennt die Verfolgung der Juden nicht. Auch nach den Novemberpogromen von 1938 blieb breiter öffentlicher Protest aus. Niemöller widersprach staatlichen Eingriffen und vertrat zugleich antisemitische Positionen. Bonhoeffers Weg war nicht repräsentativ. Das Büro Grüber half besonders Verfolgten jüdischer Herkunft, die Christen waren.
+- Beleg: [Deutscher Wortlaut, These I](https://www.ekd.de/barmer-theologische-erklarung-thesen-11296.htm), [EKD, Entstehung und Barth](https://uek.ekd.de/download/EKDBarmen.pdf#page=11), [USHMM, Kirchenkampf](https://encyclopedia.ushmm.org/content/en/article/the-german-churches-and-the-nazi-state?parent=en%2F54580), [Niemöller](https://encyclopedia.ushmm.org/content/en/article/martin-niemoeller-biography?parent=en%2F271), [Bonhoeffer](https://encyclopedia.ushmm.org/content/en/article/dietrich-bonhoeffer?parent=en%2F4181), [EKD zum November 1938](https://www.ekd.de/pogromnacht-november-1938-wie-kirchen-sich-verhielten-39770.htm), [Büro Grüber](https://uek.ekd.de/aktuell/78305.html).
+- Vorschlag: EN At Barmen the church confessed Christ’s unique authority. Yet the declaration did not name the persecution of Jews. Even within the Confessing Church few spoke out publicly for their Jewish neighbours. We must ask how we can confess Christ with our lips and leave our neighbours undefended. DE In Barmen bekannte die Kirche die einzigartige Autorität Christi. Doch die Erklärung nannte die Verfolgung der Juden nicht. Selbst in der Bekennenden Kirche traten nur wenige öffentlich für ihre jüdischen Nachbarn ein. Wie können wir uns mit dem Mund zu Christus bekennen und unsere Nächsten schutzlos lassen?
+- Gewicht: wichtig
+
+### Teil 8, Lloyd-Jones und die beiden Reihen
+- Im Englischen steht: His ministry at Westminster Chapel in London from 1938 to 1968 shaped a generation of ministers across the English-speaking world, and his expository series on Romans (fourteen years) and Ephesians (eight) are monuments of sustained exposition.
+- Problem: Die Kapelle datiert sein Pastorat auf 1939–1968. Die Chronologie nennt April 1939 für die Vollzeitberufung. Der Römerbrief lief Oktober 1955 bis März 1968, also rund zwölfeinhalb Jahre. Vierzehn als Dauer stimmt nicht. Epheser 1954–1962 passt. Die beiden Konferenznamen stehen in einer gemeinsamen Geschichte.
+- Beleg: [Westminster Chapel](https://www.westminster-events.com/heritage), [Chronologie](https://www.ibrpg.org/wp-content/uploads/library/archive/library_7.pdf#page=3), [Römer](https://www.mljtrust.org/topic/book-of-romans/), [Epheser](https://www.mljtrust.org/topic/book-of-ephesians/), [Packer und Lloyd-Jones](https://www.reformation-today.org/wp-content/uploads/2018/02/RT_121.pdf#page=19), [Namenswechsel](https://www.reformation-today.org/wp-content/uploads/2016/07/The-Finder-v2016.pdf#page=5).
+- Vorschlag: EN Lloyd-Jones served as a pastor at Westminster Chapel from 1939 to 1968. He preached through Ephesians from 1954 to 1962 and on Romans from 1955 to 1968. He helped launch the Puritan Conference, later known as the Westminster Conference. DE Lloyd-Jones war von 1939 bis 1968 Pastor an der Westminster Chapel. Von 1954 bis 1962 predigte er über den Epheserbrief, von 1955 bis 1968 über den Römerbrief. Er half, die Puritanerkonferenz ins Leben zu rufen, die später Westminster-Konferenz hiess.
+- Gewicht: wichtig
+
+### Teil 8, L’Abri und der Lebensschutz
+- Im Englischen steht: Francis Schaeffer (1912–1984) founded L’Abri in the Swiss Alps in 1955 and for three decades welcomed the broken, the searching and the intellectually troubled (hippies and philosophers, artists and scientists) who asked whether Christianity could be true in a world where truth itself was under attack.
+- Problem: Edith Schaeffer war Mitgründerin. 1955 bis 1984 sind knapp drei Jahrzehnte. Das spätere Engagement von Francis verstärkte besonders unter amerikanischen Evangelikalen den Einsatz gegen Abtreibung. Die ältere, katholisch geprägte Bewegung bestand bereits.
+- Beleg: [L’Abri, Geschichte](https://labri.org/history/), [Huémoz](https://labri.org/contact-us/), [Nachlass](https://library.sebts.edu/archives/schaeffer), [Cambridge University Press, historische Einordnung](https://assets.cambridge.org/97811084/17709/excerpt/9781108417709_excerpt.pdf#page=5).
+- Vorschlag: EN In 1955 Edith and Francis Schaeffer opened their home in Huémoz in the Swiss canton of Vaud. They called it L’Abri, a shelter. Francis later helped draw American evangelicals into an existing movement opposing abortion. DE 1955 öffneten Edith und Francis Schaeffer in Huémoz im Waadtland ihr Haus für Gäste. Sie nannten es L’Abri, einen Zufluchtsort. Später trug Francis dazu bei, dass sich amerikanische Evangelikale der bereits bestehenden Bewegung gegen Abtreibung anschlossen.
+- Gewicht: wichtig
+
+### Teil 8, Treue und der Verlust von Macht
+- Im Englischen steht: The Confessing Church was illegal.
+- Problem: Einzelne Ausbildungsstätten und Tätigkeiten wurden verboten. Eine durchgehend illegale Gesamtbewegung bildet die kirchliche Lage nicht ab. Luther war geächtet, andere Reformatoren arbeiteten mit Stadtregierungen zusammen. Die englischen Amtsverluste betrafen nicht alle Puritaner. Weder frühchristliche Machtlosigkeit noch gesellschaftliche Distanz garantieren geistliches Leben. Auch ‹faster than anyone imagined fifty years ago› ist nicht überprüfbar.
+- Beleg: [Kirchenkampf](https://encyclopedia.ushmm.org/content/en/article/the-german-churches-and-the-nazi-state?parent=en%2F54580), [Bonhoeffer](https://encyclopedia.ushmm.org/content/en/article/dietrich-bonhoeffer?parent=en%2F4181), Teile 5 und 6. Vgl. 1. Korinther 9,19–23 und 1. Petrus 2,11–17.
+- Vorschlag: EN Some reformers enjoyed the protection of magistrates. Some members of the Confessing Church taught in seminaries the authorities had closed. In either position the question is the same. Will we obey Christ and serve our neighbours? DE Manche Reformatoren standen unter dem Schutz der Obrigkeit. Manche Mitglieder der Bekennenden Kirche unterrichteten weiter, nachdem die Behörden ihre Seminare geschlossen hatten. In beiden Lagen stellt sich dieselbe Frage. Werden wir Christus gehorchen und unseren Nächsten dienen?
+- Gewicht: wichtig
+
+### Teil 8, Die Schlüssel des Todes und des Hades
+- Im Englischen steht: The gates of hell are still pushing.
+- Problem: Hier kehrt das missverständliche Bild aus Teil 0 wieder. Der auferstandene Christus spricht zum erschrockenen Johannes. Der Besitz der Schlüssel bezeichnet seine Vollmacht über den Tod. Die Gemeinde in Smyrna muss dennoch mit dem Tod rechnen. In Matthäus 16,18 ist kein Anrennen der Tore beschrieben. Den Schluss beider Teile gemeinsam ändern.
+- Beleg: Offenbarung 1,12–20 und 2,8–11, Matthäus 16,16–21. Wortlaut in der Projektdatei. Hades bezeichnet hier das Totenreich.
+- Vorschlag: EN The risen Jesus holds the keys of death and Hades. He did not promise the believers in Smyrna that none of them would die. He promised them life beyond death. Even death cannot overcome the church he builds. DE Der auferstandene Jesus hat die Schlüssel des Todes und des Totenreichs. Den Gläubigen in Smyrna versprach er nicht, dass keiner von ihnen sterben würde. Er versprach ihnen Leben über den Tod hinaus. Selbst der Tod kann die Kirche, die er baut, nicht überwältigen.
+- Gewicht: wichtig
+
+### Quellenprüfung
+
+- Die Rangurteile über die Neuzeit seit Arius, die Kirchen des Südens und den grössten Prediger sind nicht objektiv belegbar. Bevölkerungswachstum, Bekehrungen und Wanderungsbewegungen sind zu unterscheiden. Das Motiv kultureller Anpassung ist auch auf konservative Kirchen anzuwenden, wie gerade der Nationalismus zeigt.
+- [Gedenkstätte Flossenbürg, Bonhoeffer](https://www.gedenkstaette-flossenbuerg.de/en/history/prisoners/dietrich-bonhoeffer) bestätigt 4. Februar 1906 und 9. April 1945, also 39 Jahre. [Befreiung am 23. April 1945](https://75liberation.gedenkstaette-flossenbuerg.de/), genau 14 Tage später. [USHMM zum Widerstand](https://encyclopedia.ushmm.org/content/en/article/dietrich-bonhoeffer?parent=en%2F4181). Die deutsche These I wurde nach der EKD ungekürzt übernommen. Ihr Originalsatz überschreitet deshalb die übliche Satzlänge. Die Zustimmung zu Barmen setzt keine Zustimmung zur gesamten Theologie Barths voraus. EN We can confess the first thesis of Barmen while testing Barth’s own teaching by Scripture. DE Wir können die erste These von Barmen mitsprechen und zugleich Barths eigene Lehre an der Schrift prüfen.
+- [Lloyd-Jones, Arzt aus Wales, 1899–1981 und Beiname](https://www.mljtrust.org/meet-mlj/), [Iain Murray](https://banneroftruth.org/us/about/banner-authors/iain-h-murray/), [Puritaner](https://banneroftruth.org/uk/store/history-biography/puritans-their-origins-successors/). Das genaue Ausmass seiner persönlichen Förderung einzelner Nachdrucke konnte ich nicht belegen. Die Aussage über Gottes Gegenwart ist eine Zusammenfassung, kein wörtliches Zitat.
+- [Deutsche Schaeffer-Bibliografie](https://theoblog.de/wp-content/uploads/2008/02/schaeffer_bibliografie.pdf#page=1), [Gott ist keine Illusion](https://www.daniel-verlag.de/produkt/gott-ist-keine-illusion/), [… und er schweigt nicht](https://cbuch.de/Schaeffer-...und-er-schweigt-nicht/HDB6713), [Waadtländer Ortsbezug](https://www.rdppf.vd.ch/ws/utilities/GetDocuments.ashx?nom=5409_64013_R02.pdf&rep=AMENAGEMENT#page=1). Die genannten Besuchergruppen sind eine Veranschaulichung, keine nachprüfbare Statistik.
+- Ergänzungen [Elisabeth Schmitz](https://www.ekd.de/gedenkstaette-deutscher-widerstand-wuerdigt-elisabeth-schmitz-36801.htm), [Ökumenischer Rat der Kirchen in Österreich](https://evang.at/wp-content/uploads/2015/07/080312_OERKOE_1938_01.pdf#page=3), [Historisches Lexikon der Schweiz, Paul Vogt](https://hls-dhs-dss.ch/de/articles/010898/2014-12-27/). Das letzte Beispiel ist eine Einladung zum Gespräch.
+
+### Was hier fehlt
+
+#### Eine Lehrerin, die widersprach
+
+**EN** A Berlin teacher, Elisabeth Schmitz, urged the Confessing Church to speak publicly against the persecution of Jews. She described what was happening to people in their everyday lives. If someone in our congregation brought us such a warning, who would listen and who would act?
+
+**DE** Die Berliner Lehrerin Elisabeth Schmitz drängte die Bekennende Kirche, öffentlich gegen die Verfolgung der Juden einzutreten. Sie schilderte, was den Menschen im Alltag widerfuhr. Wenn heute jemand aus unserer Gemeinde mit einer solchen Warnung zu uns käme, wer würde zuhören und wer würde handeln?
+
+#### Auch diesseits der Grenze
+
+**EN** In Austria Christians have had to face the part that Protestant enthusiasm for German nationalism played in 1938. In Switzerland Pastor Paul Vogt helped refugees of different faiths. What would it mean for a church to open its doors to people whose faith it does not share?
+
+**DE** In Österreich mussten sich Christen fragen, welche Rolle die Begeisterung vieler Protestanten für den deutschen Nationalismus 1938 gespielt hatte. In der Schweiz half Pfarrer Paul Vogt Flüchtlingen unterschiedlicher Glaubensrichtungen. Was würde es für eine Gemeinde bedeuten, Menschen die Tür zu öffnen, die ihren Glauben nicht teilen?
+
+#### Wem hören wir zu?
+
+**EN** Perhaps a Christian who has come from another country already worships with you. Ask who first told her about Jesus and which passage of Scripture sustained her when faith was costly. Christ may use her to teach your congregation how to pray.
+
+**DE** Vielleicht feiert eine Christin aus einem anderen Land längst mit euch Gottesdienst. Frag sie, wer ihr zuerst von Jesus erzählt hat und welches Bibelwort ihr Halt gab, als der Glaube sie etwas kostete. Vielleicht lehrt Christus eure Gemeinde gerade durch sie beten.
