@@ -348,3 +348,74 @@
 **EN** You may have sung about the resurrection on Sunday and cried at the empty place at breakfast on Monday. Both can be true of the same faithful heart. Jesus, who wept with Mary, will not turn you away because you come to him in tears (John 11:32–36).
 
 **DE** Vielleicht hast du am Sonntag von der Auferstehung gesungen und am Montag beim Frühstück geweint, als du den leeren Platz gesehen hast. Beides hat im Herzen eines Menschen Platz, der Christus vertraut. Jesus hat mit Maria geweint. Er weist dich nicht ab, wenn du unter Tränen zu ihm kommst (Johannes 11,32–36).
+
+## Teil 5 – Witwen, ältere und einsame Menschen begleiten
+
+### Teil 5, Gott gibt Einsamen ein Zuhause
+- Im Englischen steht: The church is how he does it.
+- Problem: Der Psalm besingt Gottes Handeln für Menschen ohne Schutz und erinnert im Folgenden an seinen Weg mit Israel. Der Richter ist hier der, der den Witwen zu ihrem Recht verhilft. Der Bezug auf die Gemeinde ist eine schöne Anwendung, aber weder die einzige Weise, wie Gott hilft, noch eine Garantie, dass jeder Einsame bald ein Zuhause findet. Die Verszählung 68,5–6 folgt der Projektdatei. In Ausgaben mit mitgezählter Überschrift stehen dieselben Zeilen unter 68,6–7.
+- Beleg: Psalm 68,5–10, 5. Mose 10,18–19, Epheser 2,19.
+- Vorschlag: EN God stands up for widows and gives lonely people a home. One way he does this is through a church that makes room for them in everyday life. DE Gott tritt für Witwen ein und schenkt Einsamen ein Zuhause. Das tut er auch durch eine Gemeinde, die im Alltag Platz für sie macht.
+- Gewicht: wichtig
+
+### Teil 5, Witwen und Witwer
+- Im Englischen steht: Paul gives a whole passage to their care (1 Timothy 5:3–16).
+- Problem: Das englische their bezieht die Witwer in die unmittelbare Aussage ein. Paulus spricht hier ausdrücklich von Witwen. Kinder und Enkel sind zuerst in der Pflicht. Das Ziel ist, dass die Gemeinde diejenigen versorgen kann, die wirklich ohne Beistand sind. Der weitere Grundsatz der Fürsorge gilt auch Witwern. Angehörige zu haben bedeutet noch nicht, tatsächlich Hilfe zu erhalten.
+- Beleg: 1. Timotheus 5,3–5.8.16, Galater 6,2.10.
+- Vorschlag: EN Paul gives detailed instructions about widows. Children and grandchildren should care for their own family. Find out who is actually there to help, and remember widowers too. DE Paulus gibt ausführliche Hinweise zur Versorgung von Witwen. Kinder und Enkel sollen für ihre Angehörigen sorgen. Fragt nach, wer tatsächlich helfen kann, und denkt auch an die Witwer.
+- Gewicht: wichtig
+
+### Teil 5, Wen die Gemeinde unterstützt
+- Im Englischen steht: Family comes first (5:4, 8); the church cares for those who have no one.
+- Problem: Wer den ganzen Abschnitt liest, stösst auf die Altersgrenze von sechzig Jahren, die weiteren Kriterien und die Abweisung jüngerer Witwen. Einige Ausleger verstehen das Verzeichnis als Liste für dauerhafte Unterstützung, andere als Aufnahme in einen besonderen Dienst mit Verpflichtungen. Beides könnte verbunden gewesen sein. Ein förmliches Witwenamt ist nicht sicher nachweisbar. In V. 14 rät Paulus selbst zur Wiederheirat. Sein Einwand kann also nicht die Wiederheirat an sich sein. Eine jüngere Witwe in akuter Not abzuweisen folgt aus keiner der beiden Lesarten.
+- Beleg: 1. Timotheus 5,9–16, besonders V. 11–15, 1. Korinther 7,39–40, Jakobus 1,27. Vgl. [Auslegung zur Dienstfunktion der Liste](https://study.bible.org/article/26036).
+- Vorschlag: EN Paul sets conditions for enrolling older widows. Christians differ over whether this list involved regular support, a commitment to service, or both. A younger widow who needs help today should not be turned away. DE Paulus nennt Bedingungen für die Aufnahme älterer Witwen in ein Verzeichnis. Ob es dabei um regelmässige Unterstützung, um die Verpflichtung zu einem Dienst oder um beides ging, wird unterschiedlich verstanden. Eine junge Witwe, die heute Hilfe braucht, dürfen wir nicht abweisen.
+- Gewicht: wichtig
+
+### Teil 5, Menschen, die zu Hause bleiben müssen
+- Im Englischen steht: Visit regularly, bring sermon recordings, share news of the church, and ask them to pray for named people.
+- Problem: Menschen, die zu Hause bleiben müssen, können in der Gemeinde viel geben. Die Bitte um Fürbitte sollte eine Einladung bleiben. Ein Name kann im Zusammenhang mit einer Gebetsbitte bereits etwas Vertrauliches preisgeben. Eine einfache Rückfrage verbindet diesen Abschnitt mit Teil 7.
+- Beleg: Sprüche 11,13, 1. Korinther 12,22–26 und Teil 7 zur Vertraulichkeit.
+- Vorschlag: EN Ask whether they would like to pray for someone in the church. Before sharing a name or a personal need, ask the person concerned what you may pass on. DE Frag, ob der Besuchte gern für jemanden aus der Gemeinde beten möchte. Kläre vorher mit der betreffenden Person, ob du ihren Namen nennen und was du über ihr Anliegen erzählen darfst.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Menschen mit Demenz
+- Im Englischen steht: Familiar Scripture, the Lord’s Prayer and old hymns often remain when memory fails.
+- Problem: Eine vertraute Zeile kann eine Reaktion wecken, ist aber kein Test für Gedächtnis oder Glauben. Die Erfahrung bleibt unterschiedlich. Besonders schmerzlich ist es für Angehörige, wenn auch das vertraute Gebet nicht mehr mitgesprochen wird. Die Zusage für Glaubende gründet in der Treue Christi. Die Würde jedes Menschen gründet schon in seiner Erschaffung nach Gottes Bild. Beides sollte erkennbar bleiben.
+- Beleg: 1. Mose 1,26–27, Johannes 10,27–30, Römer 8,35–39. [Alzheimer’s Society, Begleitung im Pflegeheim](https://www.alzheimers.org.uk/sites/default/files/2024-04/691-Supporting-a-person-with-dementia-in-a-care-home.pdf#page=39).
+- Vorschlag: EN A familiar hymn may still bring comfort. If the person can no longer join in, do not take that silence as a measure of faith. Christ knows his own even when they can no longer say his name. DE Ein vertrautes Lied kann noch trösten. Wenn der andere nicht mehr mitsingen kann, miss seinen Glauben nicht an seinem Schweigen. Christus kennt die Seinen auch dann, wenn sie seinen Namen nicht mehr aussprechen können.
+- Gewicht: wichtig
+
+### Teil 5, Einsame in der Gemeinde
+- Im Englischen steht: Invite them for Sunday lunch and into ordinary family life (Romans 12:13).
+- Problem: Römer 12,13 trägt die Einladung gut. Das aktive Suchen nach Gelegenheiten zur Gastfreundschaft gilt der ganzen Gemeinde. Alleinleben und Einsamkeit sind nicht dasselbe. Auch in einer Ehe oder inmitten einer grossen Familie kann jemand einsam sein. Alleinstehende können ebenso Gastgeber sein. Diese Gegenseitigkeit schützt davor, ganze Gruppen als Empfänger von Hilfe einzuordnen.
+- Beleg: Römer 12,10–16, 1. Petrus 4,9–10.
+- Vorschlag: EN Living alone does not always mean feeling lonely. Ask whom you rarely spend time with outside church. Share a meal, go for a walk or accept an invitation to their home. DE Wer allein lebt, ist nicht unbedingt einsam. Überleg einmal, mit wem du ausserhalb des Gottesdienstes kaum Zeit verbringst. Esst zusammen, geht spazieren oder nimm eine Einladung zu ihm nach Hause an.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Achtet darauf, wer fehlt
+- Im Englischen steht: A phone call within two weeks of absence can make all the difference.
+- Problem: Die Frist kann einem Besuchsdienst als Erinnerung dienen. Sie ist keine biblische Vorgabe und darf weder nötige Hilfe verzögern noch wie eine Anwesenheitskontrolle wirken. Manchmal hat jemand in der Gemeinde eine Verletzung erlebt. Dann sollte die Person selbst wählen können, mit wem sie reden möchte.
+- Beleg: 1. Thessalonicher 5,14, 1. Petrus 5,2–3. Die zwei Wochen sind ein praktischer Vorschlag.
+- Vorschlag: EN If you miss someone, get in touch in a way they welcome. A reminder after a week or two may help, but if you are concerned, do not wait. Ask how they are before asking why they were away. DE Wenn dir jemand fehlt, melde dich so, wie es ihm angenehm ist. Eine Erinnerung nach ein oder zwei Wochen kann helfen. Wenn du dir Sorgen machst, warte nicht so lange. Frag zuerst, wie es ihm geht, statt gleich wissen zu wollen, warum er gefehlt hat.
+- Gewicht: kleiner Hinweis
+
+### Was hier fehlt
+
+#### Wenn deine Mutter dich nicht mehr erkennt
+
+**EN** You may leave the care home grieving because your mother no longer knows who you are. Next time, instead of asking whether she remembers you, try saying, ‘Hello, Mum, it’s David. I’m glad to be here with you.’ You do not need to hear your name for the visit to matter.
+
+**DE** Vielleicht gehst du traurig aus dem Pflegeheim, weil deine Mutter dich nicht mehr erkennt. Frag sie beim nächsten Besuch nicht gleich, ob sie noch weiss, wer du bist, sondern sag ihr einfach: ‹Hallo Mama, ich bin’s, David. Ich bin gern bei dir.› Dein Besuch ist auch dann kostbar, wenn du deinen Namen nicht mehr hörst.
+
+#### Ein Anruf ohne Rechtfertigungsdruck
+
+**EN** ‘I missed you on Sunday and wanted to hear how you are. I’m going for a walk tomorrow afternoon. Would you like to come along?’ Give them time to answer, and let a no be enough.
+
+**DE** ‹Du hast mir am Sonntag gefehlt, und ich wollte hören, wie es dir geht. Morgen Nachmittag mache ich einen Spaziergang. Magst du mitkommen?› Lass dem anderen Zeit für die Antwort und lass auch ein Nein gelten.
+
+#### Wenn eine Aufgabe plötzlich allein an dir hängt
+
+**EN** After a death, a task the other person always took care of can feel overwhelming. Ask, ‘Would it help if I sat beside you while you went through the post?’ Let the person decide which letters to open and what to do next.
+
+**DE** Nach einem Todesfall kann eine Aufgabe, die der andere immer übernommen hat, plötzlich zu viel sein. Frag: ‹Wäre es dir eine Hilfe, wenn ich mich zu dir setze, während du die Post durchschaust?› Überlass dem Trauernden die Entscheidung, welche Briefe er öffnet und was er als Nächstes tun möchte.
