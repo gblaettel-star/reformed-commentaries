@@ -655,3 +655,67 @@
 - Vorschlag EN: The day of the Lord will come like a thief, so stay awake as children of light, trusting that God has appointed us to obtain salvation through Christ, not to suffer his wrath.
 - Vorschlag DE: Der Tag des Herrn wird wie ein Dieb kommen. Bleibt deshalb als Kinder des Lichts wachsam, im Vertrauen darauf, dass Gott uns nicht zum Zorn bestimmt hat, sondern dazu, durch Christus das Heil zu erlangen.
 - Gewicht: kleiner Hinweis
+
+### Teil 53, Einleitung
+- Im Englischen steht: Some in Thessalonica were confused, thinking the day of the Lord had already come, and some had stopped working.
+- Problem: Die beiden Probleme sind belegt. Dass die Arbeitsunwilligen gerade wegen ihrer Endzeiterwartung nicht arbeiteten, wird oft vermutet, aber im Brief nicht ausdrücklich erklärt. Die Vorlage behauptet keine Verbindung; eine präzise Formulierung verhindert dennoch, dass alle Arbeitslosen gleichgesetzt oder kausal verbunden werden.
+- Beleg: 2. Thessalonicher 2,1–2; 3,6–12; bereits 1. Thessalonicher 4,11–12.
+- Vorschlag EN: Some in Thessalonica were troubled by claims that the day of the Lord had already come. Another problem was that some were refusing to work and meddling in others’ affairs.
+- Vorschlag DE: Manche in Thessalonich waren durch die Behauptung verunsichert, der Tag des Herrn sei bereits gekommen. Ein weiteres Problem bestand darin, dass einige nicht arbeiten wollten und sich in die Angelegenheiten anderer einmischten.
+- Gewicht: kleiner Hinweis
+
+### Teil 53, Der Hintergrund
+- Im Englischen steht: Written from Corinth soon after 1 Thessalonians, around AD 51.
+- Problem: Die traditionelle Datierung ist plausibel, aber der Brief selbst nennt weder den Ort noch einen ausdrücklich bestimmten zeitlichen Abstand. Die gemeinsame Absenderschaft und die verwandten Anliegen sind Indizien. Eine kleine Einschränkung bewahrt den Unterschied zwischen Textbefund und historischer Rekonstruktion.
+- Beleg: 1. Thessalonicher 1,1; 3,1–6; 2. Thessalonicher 1,1; Apostelgeschichte 18,5.
+- Vorschlag EN: Probably written from Corinth soon after 1 Thessalonians, around AD 51.
+- Vorschlag DE: Paulus schrieb den Brief wahrscheinlich um 51 n. Chr. in Korinth, kurz nach dem ersten Thessalonicherbrief.
+- Gewicht: kleiner Hinweis
+
+### Teil 53, Der Aufbau, Kapitel 2
+- Im Englischen steht: That day will not come until the rebellion and the man of lawlessness are revealed, whom the Lord Jesus will destroy.
+- Problem: Grammatisch und sachlich sollte unterschieden werden: Der Abfall kommt, der Mensch der Gesetzlosigkeit wird offenbart. Der Abschnitt erwähnt ausserdem das bereits wirksame Geheimnis der Gesetzlosigkeit und das Zurückhaltende, dessen Identität Paulus hier nicht erklärt. Seine entscheidende pastorale Zusage ist der Sieg Christi.
+- Beleg: 2. Thessalonicher 2,3–12.
+- Vorschlag EN: That day will not come until the rebellion occurs and the man of lawlessness is revealed. Lawlessness is already at work, but is being restrained. The Lord Jesus will destroy his opponent at his coming.
+- Vorschlag DE: Dieser Tag wird erst kommen, wenn der Abfall eintritt und der Mensch der Gesetzlosigkeit offenbart wird. Die Gesetzlosigkeit ist schon am Werk, wird aber noch zurückgehalten. Der Herr Jesus wird seinen Gegner bei seiner Wiederkunft vernichten.
+- Gewicht: wichtig
+
+### Teil 53, Der Aufbau, Kapitel 2
+- Im Englischen steht: Stand firm in the traditions you were taught.
+- Problem: Paulus meint die von ihm und seinen Mitarbeitern mündlich oder brieflich vermittelte apostolische Lehre, nicht unterschiedslos jede spätere kirchliche Überlieferung. V. 13–14 verbindet das Feststehen mit Gottes Erwählung, dem Wirken des Geistes und dem Ruf des Evangeliums.
+- Beleg: 2. Thessalonicher 2,13–15; 3,6.
+- Vorschlag EN: Stand firm and hold to the apostolic teaching you received, whether by word or letter.
+- Vorschlag DE: Steht fest und haltet an der Lehre der Apostel fest, die euch mündlich oder durch einen Brief vermittelt wurde.
+- Gewicht: kleiner Hinweis
+
+### Teil 53, Der Aufbau, Kapitel 3
+- Im Englischen steht: Keep away from idleness: “If anyone is not willing to work, let him not eat” (2 Thessalonians 3:10).
+- Problem: Das Zitat enthält die entscheidende Unterscheidung bereits ausdrücklich: nicht arbeiten wollen, nicht aber arbeitsunfähig sein oder keine Arbeit finden. Der Kontext verlangt zudem einen brüderlichen Umgang mit dem Ungehorsamen, nicht die Behandlung als Feind. Die Kurzform Keep away from idleness bleibt hinter der gemeindlichen Verantwortung in V. 6.14–15 zurück.
+- Beleg: 2. Thessalonicher 3,6–15; 1. Thessalonicher 5,14.
+- Vorschlag EN: Do not encourage those who refuse to work. Paul’s instruction concerns the unwilling, not those who cannot work (2 Thessalonians 3:10). Correct a disobedient believer as a brother, not as an enemy.
+- Vorschlag DE: Bestärkt diejenigen nicht in ihrer Haltung, die sich weigern zu arbeiten. Paulus meint die Arbeitsunwilligen, nicht diejenigen, die nicht arbeiten können (2. Thessalonicher 3,10). Weist einen ungehorsamen Gläubigen als Bruder zurecht, nicht als Feind.
+- Gewicht: wichtig
+
+### Teil 53, Verschiedene Sichten
+- Im Englischen steht: Christians have understood the man of lawlessness in different ways: a final individual antichrist, a recurring principle of opposition, or (as many Reformers held) the papacy.
+- Problem: Die drei Sichten sind erkennbar, doch die zweite ist in ihrer stärksten Form nicht einfach ein abstraktes Prinzip: Sie versteht den Menschen der Gesetzlosigkeit als Personifizierung einer wiederkehrenden oder sich zuspitzenden gottfeindlichen Macht. Die dritte identifiziert meist das päpstliche Amt bzw. die Institution, nicht jeden einzelnen Papst als den letzten persönlichen Antichristen. Für ein reformiert-baptistisches Werk ist wichtig, dass auch das ursprüngliche Bekenntnis von 1689, 26.4, das Papsttum ausdrücklich mit dem Menschen der Sünde identifiziert. Die heutige Sicht des Kommentars weicht in diesem Punkt bewusst von dessen historischer Anwendung ab.
+- Beleg: 2. Thessalonicher 2,3–8; 1. Johannes 2,18 (mehrere Antichristen, dort andere Bezeichnung); Bekenntnis 1689, 26.4, https://www.the1689confession.com/1689/chapter-26.
+- Vorschlag EN: Christians have understood the man of lawlessness as a final individual antichrist, a personification of recurring or culminating opposition to God, or the papal office (the view of many Reformers, also expressed in the original 1689 Confession, 26.4).
+- Vorschlag DE: Christen haben den Menschen der Gesetzlosigkeit als einen einzelnen Antichristen am Ende der Zeit verstanden, als Verkörperung einer immer wieder auftretenden oder sich zuspitzenden gottfeindlichen Macht oder als das Papstamt. Die letzte Sicht vertraten viele Reformatoren, und sie findet sich auch im ursprünglichen Bekenntnis von 1689 (26.4).
+- Gewicht: wichtig
+
+### Teil 53, Verschiedene Sichten
+- Im Englischen steht: This commentary’s view: a final individual opponent, destroyed when Christ comes (2:8).
+- Problem: Die feste Position ist gut vertretbar, aber V. 8 allein unterscheidet nicht zwingend zwischen einer konkreten Person und einer personifizierten Macht. Die stärkere Begründung berücksichtigt die persönliche Bezeichnung in V. 3, seine Selbstüberhebung in V. 4, seine Offenbarung und sein Auftreten in V. 8–9. Zugleich ist die Gesetzlosigkeit bereits wirksam (V. 7).
+- Beleg: 2. Thessalonicher 2,3–9.
+- Vorschlag EN: We understand this as a final individual opponent, because Paul describes him as a man who exalts himself, appears with deceptive power and is destroyed at Christ’s coming (2:3–9). The lawlessness that he embodies is already at work.
+- Vorschlag DE: Wir sind überzeugt, dass damit ein einzelner Gegner am Ende der Zeit gemeint ist. Paulus beschreibt ihn als einen Menschen, der sich selbst erhebt, mit verführerischer Macht auftritt und bei Christi Wiederkunft vernichtet wird (2,3–9). Die Gesetzlosigkeit, die er verkörpert, ist schon jetzt am Werk.
+- Gewicht: wichtig
+
+### Teil 53, Zur Anbetung
+- Im Englischen steht: 2 Thessalonians gives stability in confusing times: Christ will win, and his people are safe.
+- Problem: Die Sicherheit ist endgültig, nicht die Zusage eines leidensfreien Lebens vor der Wiederkunft. Kapitel 1 ist gerade ein Trost für eine leidende Gemeinde, deren Bedrängnis noch andauert. Der Satz kann durch eine kurze Ergänzung vor einem falschen Sicherheitsverständnis bewahrt werden.
+- Beleg: 2. Thessalonicher 1,4–10; 2,13–17; 3,3–5.
+- Vorschlag EN: 2 Thessalonians gives stability in confusing times: Christ will win, and even if his people suffer now, he will bring them safely into his final rest.
+- Vorschlag DE: Der zweite Thessalonicherbrief gibt uns Halt in Zeiten der Verunsicherung. Christus wird siegen. Auch wenn sein Volk jetzt leidet, wird er es sicher zur endgültigen Ruhe bringen.
+- Gewicht: kleiner Hinweis
