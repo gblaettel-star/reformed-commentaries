@@ -815,3 +815,51 @@
 - Vorschlag EN: Christ has broken the power of death and brought life and immortality to light through the gospel (2 Timothy 1:10). Even though believers still die, death cannot have the last word.
 - Vorschlag DE: Christus hat die Macht des Todes gebrochen und durch das Evangelium Leben und Unvergänglichkeit ans Licht gebracht (2. Timotheus 1,10). Auch wenn Gläubige noch sterben, hat der Tod nicht das letzte Wort.
 - Gewicht: kleiner Hinweis
+
+### Teil 56, Einleitung
+- Im Englischen steht: Crete was known for dishonesty, and Paul stresses that sound doctrine must produce godly lives.
+- Problem: Die Aussage kann das antike stereotype Urteil über die ganze Insel als objektive Tatsache weitergeben. Paulus zitiert die scharfe Aussage eines kretischen Sprechers im Rahmen seiner konkreten Auseinandersetzung mit falschen Lehrern. Der Text bestätigt die Relevanz der Kritik für den Anlass, berechtigt aber nicht zur pauschalen Beurteilung aller Kreter.
+- Beleg: Titus 1,10–16; 3,3–7.
+- Vorschlag EN: Paul confronts dishonesty and false teaching among the Cretan churches, stressing that sound doctrine must produce godly lives.
+- Vorschlag DE: Paulus tritt in den Gemeinden auf Kreta der Unehrlichkeit und falscher Lehre entgegen. Er betont, dass gesunde Lehre zu einem gottesfürchtigen Leben führen muss.
+- Gewicht: wichtig
+
+### Teil 56, Der Hintergrund
+- Im Englischen steht: Written around AD 62–64, between Paul’s imprisonments.
+- Problem: Die Datierung entspricht der traditionellen Rekonstruktion; der Titusbrief selbst nennt weder das Jahr noch die beiden römischen Gefangenschaften. Die Reisepläne und die Aufgabe auf Kreta passen plausibel in diese Zeit, die Apostelgeschichte schildert sie jedoch nicht.
+- Beleg: Titus 1,5; 3,12; Apostelgeschichte 28,30–31; https://www.esv.org/resources/esv-global-study-bible/chart-40-00-nt-timeline/.
+- Vorschlag EN: Probably written around AD 62–64, between Paul’s Roman imprisonments.
+- Vorschlag DE: Paulus schrieb wahrscheinlich um 62–64 n. Chr., zwischen seinen römischen Gefangenschaften.
+- Gewicht: kleiner Hinweis
+
+### Teil 56, Der Aufbau, Kapitel 1
+- Im Englischen steht: Appoint elders who are above reproach, able to teach sound doctrine and refute those who oppose it.
+- Problem: Die Zusammenfassung stimmt. Besonders wichtig für das Buch ist die enge Verbindung von Charakter und Lehrfähigkeit: Titus 1,5.7 gebraucht Ältester und Aufseher für denselben Dienst, und die Irrlehrer verleugnen Gott gerade durch ihre Werke. Die Gemeinde braucht Leiter, deren Haus und Lebenswandel der Lehre entsprechen.
+- Beleg: Titus 1,5–16.
+- Vorschlag EN: Appoint elders, also called overseers, whose family life and character are above reproach, and who hold firmly to the trustworthy word so they can teach sound doctrine and refute opponents.
+- Vorschlag DE: Setze Älteste ein, die auch Aufseher genannt werden. Ihr Familienleben und ihr Charakter sollen untadelig sein. Sie sollen am zuverlässigen Wort festhalten, damit sie gesunde Lehre weitergeben und Widersprechende widerlegen können.
+- Gewicht: kleiner Hinweis
+
+### Teil 56, Der Aufbau, Kapitel 2
+- Im Englischen steht: Instructions for older men and women, younger men and women, and slaves, so that they may “adorn the doctrine of God our Savior” (Titus 2:10).
+- Problem: Der Gedanke entspricht dem ganzen Kapitel, aber das angeführte Zitat richtet sich unmittelbar an versklavte Gläubige. V. 5 und 8 wenden einen verwandten Gedanken auf die anderen Gruppen an. Die historische Anrede an Sklaven ist keine allgemeine Rechtfertigung der Sklaverei.
+- Beleg: Titus 2,1–10; Philemon 15–16; 1. Timotheus 1,10.
+- Vorschlag EN: Paul teaches older and younger men and women, as well as enslaved believers, how their lives can commend God’s word. Even enslaved believers can adorn the doctrine of God our Savior (Titus 2:5, 8, 10).
+- Vorschlag DE: Paulus lehrt ältere und jüngere Männer und Frauen sowie versklavte Gläubige, wie ihr Leben Gottes Wort Ehre machen kann. Auch versklavte Gläubige können die Lehre Gottes, unseres Retters, zieren (Titus 2,5.8.10).
+- Gewicht: kleiner Hinweis
+
+### Teil 56, Der Aufbau, Kapitel 3
+- Im Englischen steht: God saved us “not because of works done by us in righteousness, but according to his own mercy, by the washing of regeneration and renewal of the Holy Spirit” (Titus 3:5).
+- Problem: Das Zitat stimmt. Bei der Waschung der Wiedergeburt ist eine Anspielung auf die Taufe gut möglich; der Schwerpunkt liegt auf Gottes Barmherzigkeit und dem erneuernden Wirken des Heiligen Geistes. Die äussere Handlung als solche bewirkt keine Wiedergeburt. Für den Gedankengang von Kapitel 3 ist auch V. 7 wichtig: Rechtfertigung aus Gnade und Erbschaft in der Hoffnung des ewigen Lebens begründen die guten Werke in V. 8.
+- Beleg: Titus 3,3–8; Johannes 3,5–8; Bekenntnis 1689, 11.1; 29.1.
+- Vorschlag EN: God saved us by his mercy, through the washing of regeneration and renewal by the Holy Spirit, not because of righteous works we had done. Justified by grace, we have become heirs in the hope of eternal life (Titus 3:5–7).
+- Vorschlag DE: Gott hat uns aus Barmherzigkeit gerettet, durch die Waschung der Wiedergeburt und die Erneuerung durch den Heiligen Geist, nicht aufgrund unserer gerechten Werke. Aus Gnade gerechtfertigt, sind wir Erben geworden in der Hoffnung des ewigen Lebens (Titus 3,5–7).
+- Gewicht: wichtig
+
+### Teil 56, Christus im Titusbrief
+- Im Englischen steht: Titus 2:13 calls Christ “our great God and Savior Jesus Christ”, a clear statement of his deity, “who gave himself for us to redeem us from all lawlessness” (Titus 2:14).
+- Problem: Die Lehraussage ist gut begründet: Die griechische Konstruktion verbindet Gott und Retter unter einem gemeinsamen Artikel und bezeichnet Jesus Christus als dieselbe Person; V. 14 bestätigt den Bezug. Der Zweck seiner Selbsthingabe umfasst aber nicht nur die Erlösung von Gesetzlosigkeit, sondern ausdrücklich die Reinigung eines eigenen Volkes, das eifrig gute Werke tut. Das wäre der stärkste Abschluss des christologischen Überblicks.
+- Beleg: Titus 2,11–14; vgl. 2. Petrus 1,1; 2. Mose 19,5–6.
+- Vorschlag EN: Titus 2:13 identifies Jesus Christ as our great God and Savior. He gave himself to redeem us from lawlessness and purify a people for himself who are zealous for good works (Titus 2:14).
+- Vorschlag DE: Titus 2,13 bezeichnet Jesus Christus als unseren grossen Gott und Retter. Er hat sich selbst hingegeben, um uns von der Gesetzlosigkeit loszukaufen und sich ein eigenes Volk zu reinigen, das eifrig gute Werke tut (Titus 2,14).
+- Gewicht: kleiner Hinweis
