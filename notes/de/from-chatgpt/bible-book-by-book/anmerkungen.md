@@ -55,3 +55,27 @@
 - Vorschlag EN: Scripture explicitly identifies Christ as Abraham’s offspring and the obedient counterpart to Adam. The ram provided in Isaac’s place illustrates substitution, and Joseph’s humiliation and exaltation form a suggestive parallel to Christ, though neither is explicitly named as a type of Christ.
 - Vorschlag DE: Die Schrift bezeichnet Christus ausdrücklich als Abrahams Nachkommen und den gehorsamen Gegenpart zu Adam. Der an Isaaks Stelle bereitgestellte Widder veranschaulicht die Stellvertretung. Josephs Erniedrigung und Erhöhung zeigen eine deutliche Parallele zu Christus, ohne dass das Neue Testament diese beiden ausdrücklich als Vorbilder Christi bezeichnet.
 - Gewicht: wichtig
+
+### Teil 2, Zeitlicher Übergang
+- Im Englischen steht: Written by Moses, Exodus picks up the story about four centuries after Genesis, when Jacob’s descendants have become a great people enslaved in Egypt.
+- Problem: 2. Mose setzt genealogisch direkt nach der Josephsgeschichte ein und berichtet Josephs Tod. Die genaue Dauer des Aufenthalts in Ägypten ist wegen der unterschiedlichen Textüberlieferung und Galater 3,17 umstritten. Die vier Jahrhunderte beziehen sich auf die Zeit des Aufenthalts beziehungsweise der Fremdlingschaft, nicht exakt auf den Abstand vom letzten Kapitel.
+- Beleg: 1. Mose 15,13; 2. Mose 1,6–8; 12,40–41; Galater 3,17.
+- Vorschlag EN: Exodus continues the story after Joseph’s death and describes how, over generations, Jacob’s descendants became a great people enslaved in Egypt.
+- Vorschlag DE: Das zweite Buch Mose setzt die Geschichte nach Josephs Tod fort und erzählt, wie Jakobs Nachkommen im Laufe von Generationen zu einem grossen Volk wurden, das in Ägypten versklavt war.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Gottes Name
+- Im Englischen steht: God appears to Moses in the burning bush and reveals his name: “I AM WHO I AM” (Exodus 3:14).
+- Problem: Die traditionelle Übersetzung ist berechtigt; der hebräische Ausdruck kann auch als künftig orientiertes ‹Ich werde sein, der ich sein werde› verstanden werden. Vers 12 verbindet ihn mit Gottes Zusage seiner Gegenwart, Vers 15 nennt ausdrücklich JHWH als seinen Namen.
+- Beleg: 2. Mose 3,12–15; 6,2–8.
+- Vorschlag EN: God reveals himself as the one who is and will be with his people, and gives Moses his covenant name, the LORD (Exodus 3:12–15).
+- Vorschlag DE: Gott offenbart sich als der, der ist und bei seinem Volk sein wird, und nennt Mose seinen Bundesnamen, den Herrn (2. Mose 3,12–15).
+- Gewicht: wichtig
+
+### Teil 2, Johannes 1,14
+- Im Englischen steht: a word that literally means “pitched his tent”, as God once dwelt in the tabernacle.
+- Problem: Das griechische skēnoō bedeutet wohnen, sein Zelt aufschlagen oder sich niederlassen. ‹Wörtlich› suggeriert, dass Johannes eine physische Zelthandlung beschreibt. Der Anklang an die Stiftshütte ist durch die vorausgehende Menschwerdung und nachfolgende Herrlichkeit besonders gut begründet.
+- Beleg: Johannes 1,14; 2. Mose 25,8; 40,34–38; Offenbarung 21,3.
+- Vorschlag EN: John uses a verb for dwelling that evokes a tent; together with the reference to glory, it recalls God’s presence in the tabernacle.
+- Vorschlag DE: Johannes gebraucht ein Wort für Wohnen, das an ein Zelt erinnert. Zusammen mit dem Hinweis auf die Herrlichkeit lässt es Gottes Gegenwart in der Stiftshütte anklingen.
+- Gewicht: wichtig
