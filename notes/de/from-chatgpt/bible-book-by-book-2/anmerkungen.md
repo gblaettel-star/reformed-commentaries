@@ -415,3 +415,59 @@
 - Vorschlag EN: Because of Christ’s finished work, his people can trust God’s unfailing mercy even while they grieve and wait for relief.
 - Vorschlag DE: Aufgrund des vollbrachten Werkes Christi darf sein Volk auf Gottes unerschöpfliches Erbarmen vertrauen, auch wenn es noch trauert und auf Befreiung wartet.
 - Gewicht: wichtig
+
+### Teil 26, Der Hintergrund
+- Im Englischen steht: Ezekiel was taken to Babylon in 597 BC and prophesied there from about 593 to 571 BC.
+- Problem: Die Jahreszahlen sind gut begründet. Präziser handelt es sich um die Datierung seiner ersten und letzten ausdrücklich datierten Offenbarungen, nicht unbedingt um Beginn und Ende jeder Tätigkeit. Die Verschleppung erfolgte zur Zeit Jojakins; die jüngste datierte Botschaft steht in Kapitel 29, nicht am Ende des Buches.
+- Beleg: 2. Könige 24,10–17; Hesekiel 1,1–3; 29,17; 40,1.
+- Vorschlag EN: Ezekiel was taken to Babylon in 597 BC. His dated prophecies span approximately 593 to 571 BC.
+- Vorschlag DE: Hesekiel wurde 597 v. Chr. nach Babylon verschleppt. Seine datierten Weissagungen reichen ungefähr von 593 bis 571 v. Chr.
+- Gewicht: kleiner Hinweis
+
+### Teil 26, Der Aufbau: Gericht über Jerusalem
+- Im Englischen steht: The glory of the LORD departs from the temple (Ezekiel 10). Each person is responsible for their own sin, and God takes no pleasure in the death of the wicked (Ezekiel 18:23).
+- Problem: Beides trifft zu. Der Weggang der Herrlichkeit erfolgt in mehreren Schritten und reicht bis 11,22–23. Kapitel 18 richtet sich gegen die Entschuldigung der eigenen Schuld durch Berufung auf die Väter. Es leugnet weder die gemeinschaftlichen Folgen von Sünde noch die biblische Lehre von Adams Sündenfall. Die positive Hälfte von 18,23, Umkehr und Leben, sollte ausdrücklich vorkommen.
+- Beleg: Hesekiel 9,3; 10,18–19; 11,22–23; 18,1–32; Römer 5,12–19.
+- Vorschlag EN: God’s glory departs from the temple and the city (Ezekiel 10–11). God holds each person accountable for their own sin and calls the wicked to turn and live (Ezekiel 18:23, 30–32).
+- Vorschlag DE: Gottes Herrlichkeit verlässt den Tempel und die Stadt (Hesekiel 10–11). Gott zieht jeden Menschen für seine eigene Sünde zur Verantwortung und ruft den Gottlosen zur Umkehr, damit er lebt (Hesekiel 18,23.30–32).
+- Gewicht: kleiner Hinweis
+
+### Teil 26, Der Aufbau: Wiederherstellung
+- Im Englischen steht: God will be his people’s shepherd.
+- Problem: Die Aussage stimmt; gerade Hesekiel 34 verbindet Gottes eigenes Hirtenhandeln mit dem einen verheissenen Hirten aus der Linie Davids. Diese doppelte Aussage ist eine besonders tragfähige Grundlage für den christologischen Bezug. In Kapitel 36 handelt Gott zudem um seines heiligen Namens willen, nicht aufgrund von Israels Verdienst.
+- Beleg: Hesekiel 34,11–16.23–24; 36,22–28; Johannes 10,11–18.
+- Vorschlag EN: God himself will seek his scattered sheep and will set over them one shepherd, his servant David (Ezekiel 34:11–16, 23–24). For the sake of his holy name he will give his people a new heart and his Spirit (Ezekiel 36:22–28).
+- Vorschlag DE: Gott selbst wird seine zerstreuten Schafe suchen und ihnen einen einzigen Hirten geben, seinen Knecht David (Hesekiel 34,11–16.23–24). Um seines heiligen Namens willen wird er seinem Volk ein neues Herz und seinen Geist schenken (Hesekiel 36,22–28).
+- Gewicht: wichtig
+
+### Teil 26, Der Aufbau: Wiederherstellung
+- Im Englischen steht: In the valley of dry bones, the Spirit gives life to the dead.
+- Problem: Die Vision wird in 37,11–14 ausdrücklich als Bild für das ganze Haus Israel gedeutet, das seine Hoffnung verloren hat. Sie verheisst seine Wiederherstellung und Rückkehr; die zwei Hölzer in 37,15–28 führen den Gedanken zur Vereinigung Israels und Judas unter dem einen davidischen König weiter. Geistliche Auferweckung ist eine biblisch begründete Anwendung, aber nicht anstelle des ersten Textsinns. Auch die abschliessende Hoffnung auf die Überwindung Gogs fehlt im kurzen Abriss.
+- Beleg: Hesekiel 37,11–28; 38–39; Epheser 2,1–6; Römer 11,25–29.
+- Vorschlag EN: The dry bones portray the whole house of Israel, seemingly without hope. God promises to restore his people by his Spirit, unite them under one Davidic king, and defeat their enemies (Ezekiel 37–39).
+- Vorschlag DE: Die verdorrten Gebeine stehen für das ganze Haus Israel, das alle Hoffnung verloren zu haben scheint. Gott verheisst, sein Volk durch seinen Geist wiederherzustellen, unter einem davidischen König zu vereinen und seine Feinde zu überwinden (Hesekiel 37–39).
+- Gewicht: wichtig
+
+### Teil 26, Der Aufbau: Der neue Tempel
+- Im Englischen steht: A vision of a new temple, from which a river flows to give life, and a city whose name is “The LORD Is There” (Ezekiel 48:35).
+- Problem: Die Zusammenfassung trifft das Herzstück, doch die Rückkehr von Gottes Herrlichkeit (43,1–7) ist der notwendige Gegenpol zu 10–11. Die Vision enthält ausserdem Opfer, Priesterdienst und Landverteilung. Weil die Studie aus reformiert-baptistischer Sicht liest, hilft ein kurzer hermeneutischer Satz: Die Erfüllung in Christus und der neuen Schöpfung bedeutet nicht, dass ein neuer Sühnopferdienst neben seinem vollgültigen Opfer erforderlich wäre. Die andere Lesart erwartet einen künftigen Tempel und versteht die Opfer teilweise als Erinnerungsopfer; sie sollte nicht mit einer bewussten Leugnung der Genugsamkeit des Kreuzes gleichgesetzt werden.
+- Beleg: Hesekiel 43,1–7.18–27; 44–48; Johannes 2,19–22; Hebräer 9,11–14; 10,10–18; Offenbarung 21,22; 22,1–2.
+- Vorschlag EN: God’s glory returns in a vision of a new temple, from which life-giving water flows. We understand its ultimate fulfilment in Christ and God’s dwelling with his people in the new creation, not in a renewed sacrificial system (Ezekiel 43:1–7; Revelation 21:22; 22:1–2).
+- Vorschlag DE: Gottes Herrlichkeit kehrt in der Vision eines neuen Tempels zurück, aus dem lebenspendendes Wasser fliesst. Wir verstehen die endgültige Erfüllung in Christus und in Gottes Wohnen bei seinem Volk in der neuen Schöpfung, nicht in einem erneuerten Opferdienst (Hesekiel 43,1–7; Offenbarung 21,22; 22,1–2).
+- Gewicht: wichtig
+
+### Teil 26, Christus im Buch Hesekiel
+- Im Englischen steht: And the river from the temple points to the living water he gives (John 7:37–39; Revelation 22:1).
+- Problem: Offenbarung 22,1–2 greift Hesekiel 47 besonders deutlich auf, mit Strom und lebenspendenden Bäumen. Johannes 7,38 nennt keine einzelne alttestamentliche Stelle; Hesekiel 47 gehört wahrscheinlich zu mehreren Schriftbildern (auch Jesaja 44,3 und Sacharja 14,8). Das ist ein gut begründeter Zusammenhang, kein ausdrückliches Zitat Hesekiels durch Jesus.
+- Beleg: Hesekiel 47,1–12; Jesaja 44,3; Sacharja 14,8; Johannes 7,37–39; Offenbarung 22,1–2.
+- Vorschlag EN: The river anticipates the life-giving water associated with Christ and his Spirit (John 7:37–39); Revelation 22:1–2 especially echoes Ezekiel’s vision.
+- Vorschlag DE: Der Strom weist auf das lebenspendende Wasser hin, das Christus und sein Geist schenken (Johannes 7,37–39). Besonders deutlich klingt Hesekiels Vision in Offenbarung 22,1–2 wieder an.
+- Gewicht: kleiner Hinweis
+
+### Teil 26, Zum Nachdenken
+- Im Englischen steht: Where do you need the Spirit to breathe life into what feels like dry bones?
+- Problem: Die Frage ist als Gebet um geistliche Erneuerung hilfreich, aber ohne nähere Bestimmung kann sie die Vision zur Zusage umdeuten, jeder gescheiterte Plan oder jede zerbrochene Lebenslage werde in diesem Leben wiederhergestellt. Hesekiel 37 gilt zunächst der Wiederherstellung von Gottes Volk und lässt uns auf Gottes Macht vertrauen, nicht den gewünschten Ausgang jeder Not beanspruchen.
+- Beleg: Hesekiel 37,11–14; Epheser 2,1–6; Römer 8,23–27.
+- Vorschlag EN: Where has your hope grown weak? Ask God to renew your faith by his Spirit, trusting his power to give life even when you cannot see the outcome.
+- Vorschlag DE: Wo ist deine Hoffnung schwach geworden? Bitte Gott, deinen Glauben durch seinen Geist zu erneuern. Vertraue seiner lebenspendenden Macht, auch wenn du noch nicht siehst, wie er handeln wird.
+- Gewicht: wichtig
