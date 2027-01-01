@@ -373,3 +373,59 @@
 - Vorschlag EN: Again and again, the letters ground their commands in what God has done in Christ. Notice what each “therefore” actually refers to.
 - Vorschlag DE: Immer wieder begründen die Briefe ihre Gebote mit dem, was Gott in Christus getan hat. Achte darauf, worauf sich jedes ‹Darum› tatsächlich bezieht.
 - Gewicht: kleiner Hinweis
+
+### Teil 8, Schöpfungsordnung und Form
+- Im Englischen steht: When a command is grounded in creation, which comes before every culture, in the gospel, what Christ has done, or in the character of God, it is lasting.
+- Problem: Das ist ein sinnvoller Ausgangspunkt, aber man muss unterscheiden, ob die Begründung den bleibenden Grundsatz alleine oder auch die konkrete Form trägt. Paulus begründet die Kopfbedeckung ebenfalls mit Schöpfung und den Gemeinden. Die gewählte hermeneutische Regel muss gerade an diesem Beispiel erklärt werden, damit sie nicht die gewünschte Schlussfolgerung voraussetzt.
+- Beleg: 1. Korinther 11,3–16; 1. Timotheus 2,11–14; Römer 16,16.
+- Vorschlag EN: A creation-grounded reason establishes an enduring claim, but we must then ask whether the text makes the specific action integral to that claim or whether the action expresses it through a recognizable cultural form. In 1 Corinthians 11 the visible distinction of men and women is central; in 1 Timothy 2 Paul’s stated restriction itself is tied to Adam and Eve. Christians dispute whether the veil is itself permanently required.
+- Vorschlag DE: Eine Begründung in der Schöpfung begründet einen bleibenden Anspruch. Dann müssen wir aber fragen, ob der Text die konkrete Handlung selbst als untrennbar mit diesem Anspruch verbunden darstellt oder ob sie ihn in einer verständlichen kulturellen Form ausdrückt. In 1. Korinther 11 steht die sichtbare Unterscheidung von Mann und Frau im Zentrum; in 1. Timotheus 2 verbindet Paulus die ausdrücklich genannte Einschränkung selbst mit Adam und Eva. Christen sind sich nicht einig, ob auch der Schleier bleibend vorgeschrieben ist.
+- Gewicht: wichtig
+
+### Teil 8, Götzenopferfleisch
+- Im Englischen steht: In Corinth most meat in the market had passed through a pagan temple.
+- Problem: Dass Opferfleisch auf den Markt gelangte, ist klar; der Text belegt keinen Anteil von mehr als der Hälfte. Die wirtschaftsgeschichtliche Behauptung braucht eine Quelle oder eine vorsichtigere Formulierung.
+- Beleg: 1. Korinther 8; 10,25–28.
+- Vorschlag EN: Meat that had been offered in pagan temples could end up in Corinth’s market.
+- Vorschlag DE: Fleisch, das in heidnischen Tempeln geopfert worden war, konnte auf dem Markt in Korinth zum Verkauf gelangen.
+- Gewicht: kleiner Hinweis
+
+### Teil 8, Sklaverei
+- Im Englischen steht: He regulated an institution he did not create [...] but he planted principles that undermined it.
+- Problem: Die abolitionistische Schlussfolgerung ist gut begründet, doch die Formulierung darf nicht den Eindruck erwecken, die Schrift enthalte überhaupt keine Anordnungen zur Sklaverei im alten Bund. Auch wird Onesimus nicht ausdrücklich als entlaufener Sklave identifiziert, und 1. Korinther 7,21 ist sprachlich umstritten.
+- Beleg: 2. Mose 21; 3. Mose 25,44–46; Philemon 10–18; 1. Korinther 7,21; 1. Timotheus 1,10.
+- Vorschlag EN: Paul addressed an existing institution without instituting it for the church. He urged masters to treat enslaved people as accountable to the same Lord, and asked Philemon to receive Onesimus as a beloved brother. In our reading, he also encouraged freedom when obtainable.
+- Vorschlag DE: Paulus sprach in eine bestehende Einrichtung hinein, ohne sie für die Gemeinde einzusetzen. Er forderte Herren auf, versklavte Menschen in dem Bewusstsein zu behandeln, dass sie demselben Herrn Rechenschaft schulden, und bat Philemon, Onesimus als geliebten Bruder aufzunehmen. Nach unserem Verständnis ermutigte er auch dazu, Freiheit zu ergreifen, wenn sie erreichbar war.
+- Gewicht: wichtig
+
+### Teil 8, Kopfbedeckung und Haar
+- Im Englischen steht: Most Christians hold that the creation principle remains while the covering was the form it took in Corinth, where a covered head marked a married woman as honourable; they note that Paul says a woman’s hair “is given to her for a covering” (1 Corinthians 11:15).
+- Problem: Die genaue Kleidungsnorm in Korinth ist nicht eindeutig, und der Text selbst beruft sich auf alle Gemeinden. 11,15 kann das Haar als natürliche Entsprechung einer zusätzlichen Bedeckung bezeichnen; 11,5–6 unterscheidet zwischen Unbedecktsein und Abschneiden der Haare. Zudem ist die Bedeutung von kephalē (Haupt; Autorität oder Ursprung oder eine Kombination) umstritten. Die sprachliche und historische Begründung muss die andere Sicht tragen können.
+- Beleg: 1. Korinther 11,3–16, besonders 5–6.10–12.15–16.
+- Vorschlag EN: The precise meaning of the covering in Corinth is debated. Verse 15 may refer to hair as the natural counterpart to a distinct covering rather than abolishing it. We understand the headship and honour expressed by the practice as enduring, though we recognize that the argument from creation and the practice of the churches gives the case for a continuing covering real force.
+- Vorschlag DE: Die genaue Bedeutung der Kopfbedeckung in Korinth ist umstritten. Vers 15 könnte das Haar als natürliche Entsprechung einer zusätzlichen Bedeckung bezeichnen, statt diese aufzuheben. Wir verstehen die Stellung als Haupt und die Ehre, die diese Praxis ausdrückt, als bleibend. Dabei erkennen wir an, dass die Begründung mit der Schöpfung und der Praxis der Gemeinden der Auffassung einer bleibenden Kopfbedeckung echtes Gewicht gibt.
+- Gewicht: wichtig
+
+### Teil 8, Junia und die Apostel
+- Im Englischen steht: and Junia, “well known to the apostles” (Romans 16:7).
+- Problem: Die ESV wählt eine umstrittene Lesart. Die Elberfelder 1905 hat die andere: Junias und «unter den Aposteln ausgezeichnet». Junia ist sehr wahrscheinlich ein Frauenname; ob Paulus sie und Andronikus zu den Aposteln im weiteren Sinn zählt oder als bei diesen bekannt bezeichnet, ist umstritten. Gerade die stärkste egalitäre Position führt die inklusive Lesart an. Die Übersetzung gibt die ESV daher als indirekte Rede wieder.
+- Beleg: Römer 16,7; Apostelgeschichte 14,14 (weiterer Apostelgebrauch); Römer 16,1–2.3–5.
+- Vorschlag EN: They point to Phoebe, commended as a servant or deacon of the church, Priscilla, who helped instruct Apollos, and Junia, whom Paul may describe as outstanding among the apostles in a broader sense (though the phrase is also read as well known to them).
+- Vorschlag DE: Sie weisen auf Phöbe hin, die als Dienerin oder Diakonin der Gemeinde empfohlen wird, auf Priska, die Apollos mitunterwies, und auf Junia, die Paulus möglicherweise zu den hervorragenden Aposteln im weiteren Sinn zählt (die Wendung wird auch als bei den Aposteln bekannt verstanden).
+- Gewicht: wichtig
+
+### Teil 8, Schweigen und Lehren
+- Im Englischen steht: They read 1 Corinthians 14:34–35 alongside 11:5, where women pray and prophesy aloud, and so take it to concern the public weighing of prophecies, which carried teaching authority, rather than total silence.
+- Problem: Die Einschränkung auf die Beurteilung der Weissagung ist eine verbreitete komplementarische Lesart, nicht die einzige. Vers 35 spricht ausdrücklich von Fragen. Die Verbindung zu Vers 29 ist plausibel, aber nicht ausdrücklich. Bei 1. Timotheus 2 ist zudem umstritten, ob authentein allgemein Autorität ausüben oder eine unzulässige Herrschaftsausübung meint. Ein Teil der egalitären Argumentation ist damit sprachlich, nicht nur kulturell.
+- Beleg: 1. Korinther 11,5; 14,26–40; 1. Timotheus 1,3–7; 2,11–15.
+- Vorschlag EN: Many complementarians understand the silence to concern the authoritative assessment of prophecy, while others connect it with disruptive questions. Egalitarians also argue that the unusual verb for exercising authority in 1 Timothy 2 may refer to wrongful domination. Both interpretations must account for Paul’s appeal to creation and his recognition of women praying and prophesying.
+- Vorschlag DE: Viele Komplementarier beziehen das Schweigen auf die verantwortliche Beurteilung von Weissagung, andere auf störende Fragen. Egalitarier führen auch an, dass das ungewöhnliche Verb für die Ausübung von Autorität in 1. Timotheus 2 eine unzulässige Herrschaftsausübung bezeichnen könnte. Beide Deutungen müssen der Berufung des Paulus auf die Schöpfung und seiner Anerkennung betender und weissagender Frauen gerecht werden.
+- Gewicht: wichtig
+
+### Teil 8, Fehlender bereitgestellter Bibelwortlaut
+- Im Englischen steht: a runaway slave to be welcomed back “no longer as a bondservant but more than a bondservant, as a beloved brother” (Philemon 16)
+- Problem: Philemon 16 fehlt in bibelstellen.md. Der Inhalt wurde deshalb ohne wörtliches Bibelzitat wiedergegeben; bitte bei der Redaktion den exakten Wortlaut ergänzen.
+- Beleg: bibelstellen.md, Teil 8; Philemon 16.
+- Vorschlag EN: Paul asks Philemon to receive Onesimus as a beloved brother (Philemon 16).
+- Vorschlag DE: Paulus bittet Philemon, Onesimus als geliebten Bruder aufzunehmen (Philemon 16).
+- Gewicht: kleiner Hinweis
