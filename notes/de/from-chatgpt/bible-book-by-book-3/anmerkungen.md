@@ -1199,3 +1199,35 @@
 - Vorschlag EN: The apostolic teaching that Jesus Christ, the Son of God, came in the flesh is essential to the faith; denying it is not a secondary disagreement.
 - Vorschlag DE: Die apostolische Lehre, dass Jesus Christus, der Sohn Gottes, im Fleisch gekommen ist, gehört zum Kern des Glaubens. Ihre Leugnung ist keine Meinungsverschiedenheit in einer zweitrangigen Frage.
 - Gewicht: wichtig
+
+### Teil 64, Einleitung
+- Im Englischen steht: A personal letter to Gaius, praising his hospitality to travelling missionaries, and warning about Diotrephes, a church leader who loves to be first.
+- Problem: Dass Diotrephes Macht in der Gemeinde ausübte, ist klar; ob er tatsächlich ein anerkanntes Ältestenamt oder ein anderes Leitungsamt innehatte, wird aber nicht ausdrücklich genannt. Gajus’ Gastfreundschaft galt Brüdern, die um des Namens Christi willen unterwegs waren; Missionare ist eine passende Bezeichnung.
+- Beleg: 3. Johannes 5–10.
+- Vorschlag EN: A personal letter to Gaius, praising his hospitality to travelling Christian workers and warning against Diotrephes, an influential man in the church who loves to be first.
+- Vorschlag DE: Ein persönlicher Brief an Gajus, in dem Johannes dessen Gastfreundschaft gegenüber reisenden christlichen Mitarbeitern lobt. Zugleich warnt er vor Diotrephes, einem einflussreichen Mann in der Gemeinde, der gerne der Erste sein möchte.
+- Gewicht: kleiner Hinweis
+
+### Teil 64, Der Aufbau, Verse 1–8
+- Im Englischen steht: He commends Gaius’s support of missionaries.
+- Problem: Die Unterstützung besteht nicht bloss in einem Bett und einer Mahlzeit, sondern auch in der Ausstattung der Boten für ihren weiteren Weg. V. 2 ist ein persönlicher Wunsch für Gesundheit und Wohlergehen, keine Verheissung materiellen Wohlstands für alle Gläubigen; das könnte der Überblick angesichts häufigen Missbrauchs ausdrücklich erwähnen.
+- Beleg: 3. Johannes 2.5–8; Philipper 4,11–13.
+- Vorschlag EN: John prays for Gaius’s well-being and commends him for receiving and equipping travelling Christian workers. His prayer is not a promise of prosperity to every believer.
+- Vorschlag DE: Johannes wünscht Gajus Wohlergehen und lobt ihn dafür, dass er reisende christliche Mitarbeiter aufnimmt und für ihren weiteren Weg ausrüstet. Sein Gebet ist keine Wohlstandsverheissung für jeden Gläubigen.
+- Gewicht: kleiner Hinweis
+
+### Teil 64, Der Aufbau, Verse 9–10
+- Im Englischen steht: He refuses John’s authority, gossips, and turns away fellow believers.
+- Problem: Die Aussage ist sachlich richtig, unterschätzt aber die Schwere des Missbrauchs: Diotrephes hindert andere an der Aufnahme der Brüder und stösst diejenigen aus der Gemeinde, die gastfreundlich sein wollen. Das ist mehr als ein persönliches Gastfreundschaftsproblem und zeigt den Gegensatz zwischen selbstbezogener Machtausübung und christlicher Leitung.
+- Beleg: 3. Johannes 9–10; vgl. 1. Petrus 5,2–3.
+- Vorschlag EN: Diotrephes rejects John’s authority, speaks maliciously against him, refuses hospitality to the brothers, and expels those who want to welcome them.
+- Vorschlag DE: Diotrephes erkennt die Autorität des Johannes nicht an, redet bösartig gegen ihn, verweigert den Brüdern die Gastfreundschaft und stösst diejenigen aus der Gemeinde, die sie aufnehmen wollen.
+- Gewicht: wichtig
+
+### Teil 64, Christus im 3. Johannesbrief
+- Im Englischen steht: The missionaries went out “for the sake of the name” (3 John 7), the name of Christ.
+- Problem: Die Deutung des Namens auf Christus ist im frühchristlichen Sprachgebrauch hervorragend begründet. Der Satz könnte das ausdrücklich genannte Motiv für die Unterstützung hinzufügen: Die Boten nehmen nichts von den Menschen aus den Völkern an, sodass die christliche Gemeinschaft gemeinsam Verantwortung für sie trägt. Dies ist keine allgemeine Regel, dass ein Christ nie Hilfe eines Ungläubigen annehmen darf.
+- Beleg: 3. Johannes 7–8; Apostelgeschichte 5,41; 9,15–16.
+- Vorschlag EN: The missionaries went out for Christ’s name and accepted nothing from the Gentiles to whom they went (3 John 7). By providing for them, believers share in the work of the truth.
+- Vorschlag DE: Die Missionare zogen um des Namens Christi willen aus und nahmen nichts von den Menschen aus den Völkern an, zu denen sie gingen (3. Johannes 7). Indem die Gläubigen für sie sorgen, haben sie Anteil am Dienst der Wahrheit.
+- Gewicht: kleiner Hinweis
