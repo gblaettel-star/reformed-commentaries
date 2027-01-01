@@ -136,3 +136,98 @@
 **EN** Perhaps a church in your Swiss village, German town or Austrian neighbourhood has had to give up its building. Before asking what went wrong, ask who still gathers, who needs a lift and who is teaching the children about Jesus. A shrinking congregation needs honest questions and practical help.
 
 **DE** Vielleicht musste eine Gemeinde in deinem Schweizer Dorf, deiner deutschen Stadt oder deinem Wohnviertel in Österreich ihr Gebäude aufgeben. Bevor du fragst, was schiefgelaufen ist, frag zuerst, wer noch zusammenkommt, wer eine Mitfahrgelegenheit braucht und wer den Kindern von Jesus erzählt. Eine kleiner werdende Gemeinde braucht ehrliche Fragen und tatkräftige Hilfe.
+
+## Teil 2 – Die frühen Kirchenväter und die Glaubensbekenntnisse (100–451)
+
+### Teil 2, Mailand 313
+- Im Englischen steht: Between Nero’s persecution in AD 64 and Constantine’s Edict of Milan in 313, the church lived under periodic threat of imperial violence.
+- Problem: Neros Vorgehen nach dem Brand von Rom war lokal. Eine einheitliche, ständig wechselnde Reichspolitik setzt für die frühe Zeit zu viel voraus. Galerius hatte bereits 311 eine Duldungsregelung erlassen. Die übliche Bezeichnung Edikt von Mailand verdeckt, dass Konstantin und Licinius 313 eine Vereinbarung trafen. Erhalten ist ihre Umsetzung in einem Schreiben, das auch die Rückgabe von Eigentum vorsah.
+- Beleg: [Tacitus, Annalen XV,44](https://beta.perseus.tufts.edu/urn%3Acts%3AlatinLit%3Aphi1351.phi005.perseus-eng2%3A15.44/), [zur Debatte über Nero](https://www.cambridge.org/core/journals/journal-of-roman-studies/article/abs/myth-of-the-neronian-persecution/73AC9F872D273C643F4E910B87B1A234), [Dokumente von 311 und 313](https://sourcebooks.web.fordham.edu/source/edict-milan.asp), [zur Rechtsform](https://assets.cambridge.org/97811071/10304/excerpt/9781107110304_excerpt.pdf#page=9).
+- Vorschlag: EN After the fire in Rome in AD 64, Nero had Christians punished there. Persecution varied by place and time. In 313 Constantine and Licinius agreed at Milan to protect freedom of worship and restore confiscated Christian property. DE Nach dem Brand Roms im Jahr 64 liess Nero dort Christen bestrafen. Verfolgungen trafen die Gemeinden je nach Ort und Zeit unterschiedlich. 313 vereinbarten Konstantin und Licinius in Mailand, die freie Religionsausübung zu schützen und beschlagnahmtes Eigentum der Christen zurückzugeben.
+- Gewicht: wichtig
+
+### Teil 2, Ignatius
+- Im Englischen steht: Ignatius of Antioch, on his way to martyrdom in Rome around 108, wrote seven letters to churches along his route.
+- Problem: Sechs Schreiben gelten Gemeinden, eines Polykarp. Ignatius schrieb auch nach Rom voraus. Um 108 ist eine traditionelle Annäherung, kein gesichertes Reisejahr. Im Weizenbild will er selbst als reines Brot Christi erfunden werden. Die Wendung damit andere leben steht dort nicht und könnte seinem Tod eine erlösende Wirkung geben.
+- Beleg: [Eusebius III,36](https://www.newadvent.org/fathers/250103.htm), [Ignatius an die Römer 4](https://www.newadvent.org/fathers/0107.htm), [zur Datierung](https://www.cambridge.org/core/books/abs/redrawing-the-boundaries/letters-of-ignatius/46E2AA57038D11D65DAB70D3EE3159A7).
+- Vorschlag: EN On his way to Rome in the early second century, Ignatius wrote to six churches and to Polycarp. Longing to be with Christ, he pictured himself as God’s wheat, ground by the teeth of beasts to become Christ’s pure bread. DE Auf dem Weg nach Rom schrieb Ignatius Anfang des zweiten Jahrhunderts an sechs Gemeinden und an Polykarp. Er sehnte sich danach, bei Christus zu sein. Er sah sich als Gottes Weizen, von den Zähnen der Tiere zermahlen, um reines Brot Christi zu werden.
+- Gewicht: wichtig
+
+### Teil 2, Polykarps Tod
+- Im Englischen steht: Polycarp of Smyrna, burned at the stake in old age, refused to curse Christ: “Eighty and six years have I served Him, and He never did me any injury: how then can I blaspheme my King and my Saviour?” Perpetua, a young noblewoman with a nursing baby, walked into the arena at Carthage in 203 rather than offer incense to the emperor.
+- Problem: Der Bericht lässt Polykarp am Pfahl dem Feuer ausgesetzt sein, aber durch einen Stich sterben. Die 86 Jahre bezeichnen seinen Dienst für Christus. Sie sind kein sicherer Beleg für sein genaues Lebensalter oder eine Säuglingstaufe. Der griechische Schluss lautet τὸν βασιλέα μου τὸν σώσαντά με. Das Partizip benennt, was der König für ihn getan hat.
+- Beleg: [Martyrium Polycarpi 9,3 und 15–16](https://www.newadvent.org/fathers/0102.htm), [griechischer Schluss bei T. Hainthaler](https://www.sankt-georgen.de/fileadmin/user_upload/personen/Hainthaler/hainthaler5.pdf#page=8), [Textvergleich](https://tohdee.github.io/Daaa-Fth/A911-MPy.pdf#page=12). Die deutsche Rede ist aus dem überlieferten Zeugnis übersetzt, keine Behauptung eines Prozessprotokolls.
+- Vorschlag: EN According to the account of his martyrdom, Polycarp was tied to the stake and finally killed with a blade. When pressed to revile Christ he replied, ‘For eighty-six years I have served him, and he has done me no wrong. How can I blaspheme my King who saved me?’ DE Nach dem Bericht über sein Martyrium wurde Polykarp an den Pfahl gebunden und schliesslich erstochen. Als er Christus schmähen sollte, antwortete er: ‹Sechsundachtzig Jahre diene ich ihm, und er hat mir kein Unrecht getan. Wie könnte ich meinen König lästern, der mich gerettet hat?›
+- Gewicht: wichtig
+
+### Teil 2, Perpetua und ihr Kind
+- Im Englischen steht: Perpetua, a young noblewoman with a nursing baby, walked into the arena at Carthage in 203 rather than offer incense to the emperor.
+- Problem: Im Verhör geht es um ein Opfer für das Wohlergehen der Kaiser. Weder Weihrauch noch der Kaiser als Empfänger des Opfers stehen im Wortlaut. Die stillende Mutter ist belegt, ebenso die spätere Trennung vom Kind. Das Jahr 203 ist die geläufige Datierung, einzelne Darstellungen datieren etwas früher. Die Bitte des Vaters lässt die Kosten ihrer Entscheidung deutlicher erkennen als das pauschale Urteil über gewöhnliche Christen.
+- Beleg: [Passio Perpetuae et Felicitatis, besonders 3, 6 und 20](https://www.newadvent.org/fathers/0324.htm), [traditionelle Datierung](https://christianhistoryinstitute.org/store/dvd/501301d/torchlighters-perpetua-story), [abweichende Datierung](https://www.cambridge.org/core/journals/life-of-the-spirit/article/abs/passion-of-the-holy-martyrs-perpetua-and-felicity-i/6FC0DCC597F3769B6BFF802269653BDD).
+- Vorschlag: EN Perpetua was nursing a baby when she was imprisoned. Her father pleaded with her to think of her child. She refused to sacrifice for the emperors’ welfare and died in the arena at Carthage around AD 203. DE Als Perpetua ins Gefängnis kam, stillte sie noch ihr Kind. Ihr Vater flehte sie an, an das Kind zu denken. Sie weigerte sich, für das Wohl der Kaiser zu opfern, und starb um 203 in der Arena von Karthago.
+- Gewicht: wichtig
+
+### Teil 2, Die Liebe der Christen
+- Im Englischen steht: The church grew as much by its life as by its arguments.
+- Problem: Tertullian gibt eine Reaktion mancher Aussenstehender wieder. In diesem Abschnitt geht es um Hilfe für Menschen in Not. Die Beobachtung ist kostbar, erlaubt aber keine Gleichgewichtung zweier Wachstumsfaktoren oder eine Aussage über alle Heiden.
+- Beleg: [Tertullian, Apologeticum 39,6–7](https://tertullian.org/latin/apologeticum_becker.htm). ‹Vide … ut invicem se diligant› ist hier mit ‹Sieh nur, wie sie einander lieben!› wiedergegeben.
+- Vorschlag: EN When Tertullian describes Christians caring for people in need, he tells us that some outsiders noticed how they loved one another. DE Als Tertullian beschreibt, wie Christen Menschen in Not halfen, erzählt er, dass manchen Aussenstehenden ihre Liebe zueinander auffiel.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Arius in eigenen Worten
+- Im Englischen steht: Arius taught that the Son was the highest of created beings: exalted, worthy of honour, called divine, but not truly God.
+- Problem: Arius konnte den Sohn selbst Gott nennen und bekannte seine Existenz vor den Zeiten. ‹Nicht wirklich Gott› ist die nizänische Bewertung seiner Unterscheidung zwischen dem anfangslosen Vater und dem Sohn mit Ursprung. Als Selbstaussage ist sie missverständlich. Die einleitende Dreierreihe ordnet die Irrtümer zudem zu schematisch zu. Arius leugnete nicht einfach die Kreuzigung.
+- Beleg: [Arius an Eusebius von Nikomedien](https://www.fourthcentury.com/urkunde-1/), [Bekenntnis von 325 und Verwerfungen](https://www.fourthcentury.com/nicaea-325-constantinople-381-creed-english/). Johannes 1,1–3.14 und Kolosser 1,15–17 sowie Hebräer 1,1–12.
+- Vorschlag: EN Arius called the Son God and placed him before the ages, yet held that the Son had a beginning. Nicaea rejected this distinction because the Son through whom all things were made does not belong among the things made. DE Arius nannte den Sohn Gott und lehrte, er sei vor allen Zeiten da gewesen. Dennoch schrieb er dem Sohn einen Anfang zu. Nizäa widersprach, denn der Sohn, durch den alles geschaffen wurde, gehört selbst nicht zu den Geschöpfen.
+- Gewicht: wichtig
+
+### Teil 2, Die fünf Verbannungen
+- Im Englischen steht: Exiled five times by emperors who favoured Arius, he returned five times: “Athanasius against the world”.
+- Problem: Fünf Verbannungen unter vier Kaisern sind gesichert, ebenso die Rückkehr nach der letzten. Die Gründe waren nicht einheitlich. Julian wollte unter anderem verhindern, dass Athanasius Heiden für Christus gewann. Er lässt sich nicht als Förderer des Arius einordnen. Die politische Wende von 381 erlebte Athanasius nicht mehr.
+- Beleg: [British Museum, Egypt and Sudan, 2019, S. 10](https://www.britishmuseum.org/sites/default/files/2020-06/British-Museum_Egypt_Sudan_Newsletter6_2019_0.pdf#page=10), [Quellen zu Julian](https://www.fourthcentury.com/wp-content/uploads/2017/01/3.3-Persecution-of-the-church-under-Julian-361-363.pdf#page=8), [OCA, Athanasius](https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/fourth-century/saint-athanasius-and-his-defence-of-nicea).
+- Vorschlag: EN Four emperors drove Athanasius into exile five times for different reasons. Each time he returned to Alexandria. His defence of the Son’s full deity outlived him. DE Vier Kaiser schickten Athanasius aus unterschiedlichen Gründen insgesamt fünfmal in die Verbannung. Jedes Mal kehrte er nach Alexandrien zurück. Sein Eintreten für die volle Gottheit des Sohnes wirkte über seinen Tod hinaus.
+- Gewicht: wichtig
+
+### Teil 2, Zwei Bekenntnistexte
+- Im Englischen steht: The creed that came from Nicaea, refined at Constantinople in 381, remains the ecumenical statement of Christian orthodoxy: “God of God, Light of Light, very God of very God, begotten, not made, being of one substance with the Father.
+- Problem: 325 und 381 sind zu unterscheiden. Das Verhältnis ist komplexer als eine redaktionelle Glättung. Die Formel Gott von Gott steht 325, fehlt als eigener Ausdruck im griechischen Text von 381 und gehört zur vertrauten westlichen Fassung. Die weitreichende Rezeption der Lehre ist von der wörtlichen liturgischen Verwendung zu unterscheiden.
+- Beleg: [Synopse 325 und 381](https://www.fourthcentury.com/nicaea-325-constantinople-381-creed-english/), [überlieferte deutsche Gottesdienstfassung, EKD, zweiter Artikel](https://advent.ekd.de/glauben/grundlagen/nizaea_konstantinopel.html). Im Lesetext genau deren Wortfolge, Zeilenumbrüche aufgelöst, Schlusszeichen dem Satz angepasst.
+- Vorschlag: EN The creed associated with Constantinople in 381 reaffirmed Nicaea’s confession of the Son and spoke more fully of the Holy Spirit. The familiar Western form includes the words ‘God from God’. DE Das mit Konstantinopel 381 verbundene Bekenntnis bekräftigte, was Nizäa über den Sohn bekannt hatte, und sprach ausführlicher vom Heiligen Geist. Die vertraute westliche Fassung enthält die Worte ‹Gott von Gott›.
+- Gewicht: wichtig
+
+### Teil 2, Worum es in Chalcedon ging
+- Im Englischen steht: If Nicaea settled Christ’s full deity, the Council of Chalcedon in 451 settled his full humanity.
+- Problem: Schon Nizäa bekennt die Menschwerdung. Chalcedon klärt, wie volle Gottheit und volle Menschheit dem einen Sohn zukommen. Gegen Eutyches ist die bleibende Unversehrtheit der menschlichen Natur festzuhalten. Die Sorge vor einer Aufteilung Christi erklärt die Kritik an Nestorius, dessen eigene Absicht mit zwei Personen zu grob beschrieben wäre. Die heutige orientalisch-orthodoxe Christologie darf nicht mit Eutyches gleichgesetzt werden.
+- Beleg: [Definition von 451](https://ccel.org/s/schaff/creeds2/cache/creeds2.html3), [St Andrews Encyclopaedia, Abschnitte zu Nestorius und Chalcedon](https://www.saet.ac.uk/Christianity/JesusPreexistenceandIncarnation), [Erklärung mit der koptischen Kirche 1973](https://www.vatican.va/content/paul-vi/en/speeches/1973/may/documents/hf_p-vi_spe_19730510_dichiarazione-comune.html). Hebräer 2,14–18.
+- Vorschlag: EN Chalcedon confessed that one and the same Son is fully God and fully human. His two natures remain without confusion or change, without division or separation. The one who shared our flesh and suffered for us is the eternal Son. DE Chalcedon bekannte, dass ein und derselbe Sohn ganz Gott und ganz Mensch ist. Seine beiden Naturen bleiben unvermischt und unverändert, ungeteilt und ungetrennt. Der unser Fleisch annahm und für uns litt, ist der ewige Sohn.
+- Gewicht: wichtig
+
+### Teil 2, Das Apostolikum
+- Im Englischen steht: The Apostles’ Creed, rooted in the second-century baptismal creed of Rome and in its present form by the early eighth century, is the baptismal confession of the Western church.
+- Problem: Frühe Taufpraxis, das altrömische Symbol und die heutige Textgestalt sind drei verschiedene Dinge. Für einen vollständigen Wortlaut im zweiten Jahrhundert und die präzise Eingrenzung auf das frühe achte Jahrhundert reicht der Befund nicht. Pirmin belegt eine entsprechende lateinische Form im achten Jahrhundert. Die gottesdienstliche Praxis im Westen ist vielfältig.
+- Beleg: [Claremont, Coptic Encyclopedia, Apostles’ Creed](https://ccdl.claremont.edu/digital/api/collection/cce/id/175/download#page=1), [Heidelberger Katechismus, Fragen 22–23](https://www.reformiert-info.de/Heidelberger_Katechismus___Der_gesamte_Text-8261-0-227-50.html).
+- Vorschlag: EN The Apostles’ Creed grew out of early Western baptismal confessions, especially that of Rome. A Latin form familiar to us today is attested in the eighth century. DE Das Apostolische Glaubensbekenntnis erwuchs aus frühen Taufbekenntnissen des Westens, besonders dem der Gemeinde in Rom. Eine uns heute vertraute lateinische Fassung ist im achten Jahrhundert bezeugt.
+- Gewicht: wichtig
+
+### Quellenprüfung
+
+- Die Eckdaten 100–451 sind ein redaktioneller Rahmen. Nero gehört zum Rückblick. ‹Märtyrer und Apologeten› ist als Schwerpunkt für das zweite und dritte Jahrhundert sinnvoll, die grössere Gefahr von innen eine theologische Wertung. Für ein ununterbrochenes Wachstum in beiden Situationen gibt es keine durchgehende Zählung.
+- [Ignatius, Smyrnäer 8,2](https://www.newadvent.org/fathers/0109.htm) belegt die katholische Kirche im Zusammenhang mit Christus, der versammelten Gemeinde und dem Bischof. Frühester erhaltener Beleg ist vorsichtiger als eine Aussage darüber, wer den Begriff zuerst verwendete. [Überblick zu Briefen und Reise](https://christianhistoryinstitute.org/magazine/article/gallery-martyrs-and-confessors). Die Lehre von einem einzelnen Bischof ist historischer Befund, kein Beweis für eine überall geltende apostolische Ordnung.
+- [Gnosis als umstrittener Sammelbegriff](https://www.cambridge.org/core/books/abs/cambridge-companion-to-christian-heresy/gnosticism/50F270B25A600F4AF57131C2673B3305), [Irenäus I,27 zu Marcion](https://www.newadvent.org/fathers/0103127.htm), [Ignatius, Smyrnäer 1–2 gegen das blosse Scheinleiden](https://www.newadvent.org/fathers/0109.htm). Die historischen Gegner sind nicht alle aus eigenen Texten bekannt. Der Satz über jede Generation ist eine rhetorische Warnung, kein Nachweis einer durchgehenden Reihe derselben Schulen.
+- [Konstantin und das Konzil von 325](https://www.ekd.de/kirchenkonferenz/das-jahrtausend-konzil-87703.htm). ‹Athanasius gegen die Welt› ist ein Schlagwort, kein verifiziertes Eigenzitat. Zur Gewalt nach Chalcedon siehe [Konflikt um den Bischofssitz von Alexandrien](https://www.cambridge.org/core/books/abs/cambridge-edition-of-early-christian-writings/timothy-aelurus-petition-to-emperor-leo/6FCD97D7CE75B378B33DB6AE8A635949) und [kirchliche Überlieferung zum Tod des Proterius](https://www.oca.org/saints/lives/1949/02/28/100617-hieromartyr-proterius-patriarch-of-alexandria). Dass Menschen im Streit ihr Leben verloren, ist belegt. Den jeweiligen Beweggrund nicht ohne Einzelfallprüfung auf das Bekenntnis reduzieren.
+- Judas 1,3 ist in der Projektdatei unter Teil 1 erfasst. Der Abschnitt zu Teil 2 ist leer. Der vollständige zusammenhängende Satzteil wurde deshalb aus dem vorhandenen Eintrag derselben Datei übernommen. Judas 1,20–23 ergänzt den Aufruf zum Kampf durch die Mahnung zur Barmherzigkeit.
+- Ergänzungen unten nach der Passio, besonders Kap. 2 und 20, sowie Johannes 5,23 und Offenbarung 5,11–14. Die Szene mit Felicitas zeigt, wie die im Text gerühmte Liebe unter Druck konkret aussah.
+
+### Was hier fehlt
+
+#### Wer half Perpetua auf?
+
+**EN** In the arena Perpetua saw Felicity on the ground and helped her up. One was a woman of standing, the other enslaved. Before we ask whether we could die for Christ, we might ask whose hand we would reach for today.
+
+**DE** In der Arena sah Perpetua, dass Felicitas am Boden lag, und half ihr auf. Die eine war eine Frau von Ansehen, die andere eine Sklavin. Bevor wir uns fragen, ob wir für Christus sterben könnten, dürfen wir uns fragen, wem wir heute die Hand reichen würden.
+
+#### Warum das im Gottesdienst zählt
+
+**EN** Whether your church in Switzerland, Germany or Austria recites a creed or sings a hymn to Jesus, ask whom you are worshipping. If the Son were a creature, how could we give him the honour that belongs to God alone? The confession of Nicaea reaches right into our prayers.
+
+**DE** Ob ihr in eurer Gemeinde in der Schweiz, in Deutschland oder in Österreich ein Glaubensbekenntnis sprecht oder ein Lied für Jesus singt, fragt euch, wen ihr da anbetet. Wäre der Sohn ein Geschöpf, wie könnten wir ihm die Ehre geben, die Gott allein gebührt? Das Bekenntnis von Nizäa reicht bis in unsere Gebete hinein.
