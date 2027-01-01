@@ -615,3 +615,43 @@
 - Vorschlag EN: Are you depending on anything alongside Christ for your standing before God, rather than growing in the fullness you already have in him?
 - Vorschlag DE: Verlässt du dich für dein Angenommensein bei Gott neben Christus noch auf etwas anderes, statt in der Fülle zu wachsen, die dir in ihm bereits geschenkt ist?
 - Gewicht: kleiner Hinweis
+
+### Teil 52, Einleitung
+- Im Englischen steht: A young church, persecuted soon after Paul was forced to leave, needed encouragement.
+- Problem: Die Gemeinde erfuhr Widerstand bereits während der Gründungszeit, nicht erst nach der Abreise des Paulus: Jason und andere Brüder wurden vor die Stadtobersten gezogen. Die Verfolgung setzte sich nach seiner Abreise fort.
+- Beleg: Apostelgeschichte 17,5–10; 1. Thessalonicher 1,6; 2,14; 3,1–5.
+- Vorschlag EN: A young church, facing persecution from the time of its founding and separated from Paul by his forced departure, needed encouragement.
+- Vorschlag DE: Eine junge Gemeinde brauchte Ermutigung. Sie wurde schon seit ihrer Gründung verfolgt, und Paulus hatte sie verlassen müssen.
+- Gewicht: kleiner Hinweis
+
+### Teil 52, Der Aufbau, Kapitel 1–3
+- Im Englischen steht: The Thessalonians “turned to God from idols to serve the living and true God, and to wait for his Son from heaven” (1 Thessalonians 1:9–10).
+- Problem: Das Zitat ist korrekt, aber die ausblickende Schlusswendung in V. 10 gibt der Hoffnung ein besonderes Gewicht: Der auferweckte Jesus errettet vor dem kommenden Zorn. Dieser Gedanke verbindet den Anfang mit 5,9–10.
+- Beleg: 1. Thessalonicher 1,9–10; 5,9–10.
+- Vorschlag EN: The Thessalonians turned from idols to serve the living God and to await his risen Son, Jesus, who rescues us from the coming wrath (1 Thessalonians 1:9–10).
+- Vorschlag DE: Die Thessalonicher kehrten sich von den Götzen ab, um dem lebendigen Gott zu dienen und seinen auferstandenen Sohn zu erwarten, Jesus, der uns vor dem kommenden Zorn errettet (1. Thessalonicher 1,9–10).
+- Gewicht: kleiner Hinweis
+
+### Teil 52, Der Aufbau, Kapitel 4–5
+- Im Englischen steht: Do not grieve as those without hope: the dead in Christ will rise first when the Lord descends from heaven (1 Thessalonians 4:13–18).
+- Problem: Die Aussage ist richtig, aber die Antwort auf die Sorge der Thessalonicher wird erst mit V. 17 vollständig: Verstorbene Gläubige gehen nicht leer aus, und die Lebenden haben ihnen gegenüber keinen Vorsprung. Beide werden gemeinsam beim Herrn sein, für immer. Das zuerst bezieht sich hier auf die Reihenfolge der Auferstehung der verstorbenen Gläubigen und der Entrückung der dann lebenden Gläubigen, nicht auf eine Aussage über den zeitlichen Abstand zur Auferstehung der Ungläubigen.
+- Beleg: 1. Thessalonicher 4,13–18; vgl. Johannes 5,28–29.
+- Vorschlag EN: Do not grieve as those without hope: when the Lord descends from heaven, the dead in Christ will rise first, and the believers still alive will be caught up together with them to meet the Lord. All will be with him for ever (1 Thessalonians 4:13–18).
+- Vorschlag DE: Trauert nicht wie Menschen ohne Hoffnung. Wenn der Herr vom Himmel herabkommt, werden die Toten in Christus zuerst auferstehen. Die dann noch lebenden Gläubigen werden gemeinsam mit ihnen dem Herrn entgegen entrückt werden. Alle werden für immer bei ihm sein (1. Thessalonicher 4,13–18).
+- Gewicht: wichtig
+
+### Teil 52, Christus im 1. Thessalonicherbrief
+- Im Englischen steht: Christ died for us, “so that whether we are awake or asleep we might live with him” (1 Thessalonians 5:10).
+- Problem: Das Zitat stimmt. Wach und schlafend erinnert unmittelbar an die Wachsamkeit in 5,6–8, während 4,13–18 den Tod der Gläubigen behandelt. Viele verstehen V. 10 daher als Verheissung für die bei der Wiederkunft lebenden und verstorbenen Gläubigen. Die Deutung ist nicht unumstritten; keinesfalls darf der Vers als Erlaubnis zur geistlichen Schläfrigkeit gelesen werden.
+- Beleg: 1. Thessalonicher 4,13–18; 5,6–11.
+- Vorschlag EN: Christ died for us so that we might live with him, whether we are alive or have died when he returns. This is no excuse for spiritual sleepiness; it is a reason for watchfulness and mutual encouragement (1 Thessalonians 5:6–11).
+- Vorschlag DE: Christus ist für uns gestorben, damit wir mit ihm leben, ob wir bei seiner Wiederkunft noch leben oder schon gestorben sind. Das ist keine Entschuldigung für geistliche Schläfrigkeit, sondern ein Grund zur Wachsamkeit und gegenseitigen Ermutigung (1. Thessalonicher 5,6–11).
+- Gewicht: wichtig
+
+### Teil 52, Der Aufbau, Kapitel 4–5
+- Im Englischen steht: The day of the Lord will come like a thief, so stay awake.
+- Problem: Der Aufruf stimmt, aber Paulus verbindet ihn ausdrücklich mit der Stellung der Gläubigen als Kinder des Lichts und der Verheissung, dass Gott sie nicht zum Zorn bestimmt hat. Eine Zusammenfassung, die nur die Aufforderung nennt, könnte die Grundlage der Wachsamkeit verdecken.
+- Beleg: 1. Thessalonicher 5,2–11.
+- Vorschlag EN: The day of the Lord will come like a thief, so stay awake as children of light, trusting that God has appointed us to obtain salvation through Christ, not to suffer his wrath.
+- Vorschlag DE: Der Tag des Herrn wird wie ein Dieb kommen. Bleibt deshalb als Kinder des Lichts wachsam, im Vertrauen darauf, dass Gott uns nicht zum Zorn bestimmt hat, sondern dazu, durch Christus das Heil zu erlangen.
+- Gewicht: kleiner Hinweis
