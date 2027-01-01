@@ -498,7 +498,7 @@
 
 ### Teil 27, Der Aufbau: Visionen der Zukunft
 - Im Englischen steht: Further visions show the conflict between empires, a ruler who persecutes God’s people, the seventy weeks, and the final resurrection (Daniel 12:2).
-- Problem: Das ist im Grundsatz richtig, aber für die siebzig Wochen fehlt die zentrale heilsgeschichtliche Stoßrichtung von 9,24–27: Sünde, Sühnung und ewige Gerechtigkeit. Nach der reformierten Position dieser Studie erfüllt sich der entscheidende heilsgeschichtliche Gehalt in Christi erstem Kommen und seinem Werk am Kreuz; dies sollte als die vertretene Auslegung erscheinen. Auch konservative Ausleger vertreten abweichende Chronologien und Zuordnungen der letzten Woche. Kapitel 11 verweist jedenfalls weithin auf Konflikte hellenistischer Reiche und die Verfolgung unter Antiochus IV.; wie die letzten Verse zuzuordnen sind, ist umstritten.
+- Problem: Das ist im Grundsatz richtig, aber für die siebzig Wochen fehlt die zentrale heilsgeschichtliche Stossrichtung von 9,24–27: Sünde, Sühnung und ewige Gerechtigkeit. Nach der reformierten Position dieser Studie erfüllt sich der entscheidende heilsgeschichtliche Gehalt in Christi erstem Kommen und seinem Werk am Kreuz; dies sollte als die vertretene Auslegung erscheinen. Auch konservative Ausleger vertreten abweichende Chronologien und Zuordnungen der letzten Woche. Kapitel 11 verweist jedenfalls weithin auf Konflikte hellenistischer Reiche und die Verfolgung unter Antiochus IV.; wie die letzten Verse zuzuordnen sind, ist umstritten.
 - Beleg: Daniel 8,9–14.20–25; 9,24–27; 11,2–35; 12,1–3; Hebräer 9,26; 10,10–14.
 - Vorschlag EN: Further visions portray conflicts between empires and the persecution of God’s people. We understand the seventy weeks (Daniel 9:24–27) as reaching their redemptive fulfilment in Christ’s first coming and atoning death; the book ends with the hope of resurrection (Daniel 12:2).
 - Vorschlag DE: Weitere Visionen schildern Kämpfe zwischen den Weltreichen und die Verfolgung des Volkes Gottes. Wir verstehen die siebzig Wochen (Daniel 9,24–27) als eine Verheissung, die in Christi erstem Kommen und seinem Sühnopfer ihre heilsgeschichtliche Erfüllung findet. Das Buch endet mit der Hoffnung auf die Auferstehung (Daniel 12,2).
@@ -527,3 +527,67 @@
 - Vorschlag EN: God sent his messenger to rescue Daniel’s friends from the furnace. The fourth figure may be understood as a manifestation of Christ, but the text does not identify him explicitly. Christ’s presence with his people in suffering is certain, even when they are not delivered from death.
 - Vorschlag DE: Gott sandte seinen Boten, um Daniels Freunde aus dem Feuerofen zu retten. Man kann die vierte Gestalt als eine Erscheinung Christi verstehen, doch der Text sagt das nicht ausdrücklich. Christi Gegenwart bei seinem leidenden Volk ist gewiss, auch wenn es nicht vor dem Tod bewahrt wird.
 - Gewicht: wichtig
+
+### Teil 28, Einleitung
+- Im Englischen steht: God commands Hosea to marry a woman who will be unfaithful to him.
+- Problem: Hosea 1,2 bezeichnet die Frau schon bei der Anweisung mit einem Ausdruck, der sexuelle Untreue kennzeichnet. Ob Gomer bereits vor der Hochzeit sexuell untreu lebte, ob die Formulierung zukünftige Untreue vorwegnimmt oder ob sie die von Götzendienst geprägte Umwelt Israels markiert, ist umstritten. Die Vorlage entscheidet sich ohne Kennzeichnung für eine dieser Möglichkeiten. Dass die Ehe als Zeichen für Israels Untreue dient, ist hingegen unstrittig.
+- Beleg: Hosea 1,2–3; 2,4–15; 3,1.
+- Vorschlag EN: God commands Hosea to enter a marriage marked by unfaithfulness, a living sign of Israel’s unfaithfulness to him.
+- Vorschlag DE: Gott gebietet Hosea, eine Ehe einzugehen, die von Untreue überschattet sein wird. Sie wird zu einem lebendigen Zeichen für Israels Untreue gegenüber Gott.
+- Gewicht: wichtig
+
+### Teil 28, Der Hintergrund
+- Im Englischen steht: Hosea prophesied to the northern kingdom of Israel from about 755 to 715 BC, in its final years before Assyria destroyed it.
+- Problem: Samaria fiel 722/721 v. Chr.; 715 liegt danach. Hoseas genaues Dienstende ist nicht bekannt. Die Königsnamen in 1,1 lassen je nach Chronologie eine gewisse Bandbreite zu. Die Datierung auf 755 bis 715 sollte nicht vollständig als Zeit vor der Eroberung bezeichnet werden. Zudem spricht Hosea auch Juda an.
+- Beleg: Hosea 1,1.7; 5,5.10–14; 2. Könige 17,1–6; https://www.thegospelcoalition.org/commentary/hosea/; https://www.thegospelcoalition.org/course/hosea/.
+- Vorschlag EN: Hosea prophesied in the latter half of the eighth century BC, chiefly to northern Israel, in the decades leading to the fall of Samaria in 722 BC. His exact closing date is uncertain.
+- Vorschlag DE: Hosea wirkte in der zweiten Hälfte des achten Jahrhunderts v. Chr. vor allem im Nordreich Israel, in den Jahrzehnten vor dem Fall Samarias im Jahr 722 v. Chr. Wann sein Dienst endete, ist ungewiss.
+- Gewicht: wichtig
+
+### Teil 28, Der Aufbau: Hoseas Ehe
+- Im Englischen steht: Hosea marries Gomer, who leaves him for other lovers. Their children’s names announce judgment. Then God tells Hosea to buy her back and love her again, as God loves Israel.
+- Problem: Das ist eine verbreitete und plausible Rekonstruktion. Kapitel 2 wechselt aber zwischen der Ehemetaphorik und Israels Geschichte; es ist kein lückenloser biografischer Bericht über Gomer. Die Frau in 3,1 wird nicht namentlich genannt, und der genaue Rechtsstatus der Zahlung (Rückkauf, Erwerb, Ablösung) bleibt offen. Die Namen der Kinder sind nicht nur Ankündigung des Gerichts: Ihre Umkehrung in 1,10–2,1 und 2,23 verheisst Wiederannahme. Dies ist für Römer 9 wichtig.
+- Beleg: Hosea 1,3–9; 1,10–2,1; 2,4–23; 3,1–5; Römer 9,25–26.
+- Vorschlag EN: Hosea marries Gomer, and their children’s names announce judgment and, when reversed, restoration. In chapter 3 he is told to love an adulterous woman, commonly understood to be Gomer, and pays a price for her, as a sign of God’s love for Israel.
+- Vorschlag DE: Hosea heiratet Gomer. Die Namen ihrer Kinder kündigen Gericht an, doch ihre spätere Umkehrung verheisst Wiederannahme. In Kapitel 3 soll Hosea eine ehebrecherische Frau lieben, die meist als Gomer verstanden wird. Er bezahlt einen Preis für sie als Zeichen von Gottes Liebe zu Israel.
+- Gewicht: wichtig
+
+### Teil 28, Der Aufbau: Hoseas Ehe
+- Im Englischen steht: Then God tells Hosea to buy her back and love her again, as God loves Israel.
+- Problem: Die einmalige prophetische Zeichenhandlung ist kein allgemeines Gebot, bei einem gewalttätigen oder fortgesetzt untreuen Ehepartner zu bleiben. Gerade 3,3 beschreibt eine Zeit der Einschränkung, nicht einfach die unbedingte sofortige Wiederaufnahme der ehelichen Gemeinschaft. Wer Gewalt erfährt, braucht Schutz; ehebrecherische Untreue eröffnet nach Matthäus 19,9 die Möglichkeit der Scheidung. Auch echte Vergebung ist nicht identisch mit sofortiger Wiederherstellung des Vertrauens.
+- Beleg: Hosea 3,1–3; Matthäus 19,9; 1. Korinther 7,15; Epheser 5,25–29.
+- Vorschlag EN: Hosea’s unique prophetic sign reveals God’s redeeming love. It does not require anyone to remain in danger or to restore a marriage without repentance and safety.
+- Vorschlag DE: Hoseas einmalige prophetische Zeichenhandlung offenbart Gottes erlösende Liebe. Sie verpflichtet niemanden, in Gefahr zu bleiben oder eine Ehe ohne Umkehr und Sicherheit wiederherzustellen.
+- Gewicht: wichtig
+
+### Teil 28, Der Aufbau: Israels Untreue
+- Im Englischen steht: They worship idols, trust in foreign alliances and offer empty sacrifices. “For I desire steadfast love and not sacrifice, the knowledge of God rather than burnt offerings” (Hosea 6:6).
+- Problem: Die Aussage trifft. Das hebräische Wort chesed bezeichnet hier im Zusammenhang von 6,4–7 besonders die fehlende beständige Güte bzw. Bundestreue. Die Elberfelder 1905 übersetzt mit Frömmigkeit, was heute leicht auf äusserliche Religiosität bezogen wird. Gerade das meint Hosea nicht. Gott lehnt nicht seine eigenen Opfergebote grundsätzlich ab: Er fordert die gelebte Beziehung und Treue, die den Gottesdienst wahr macht. Jesus greift den Vers zweimal auf, um vermeintlich frommen Menschen seine Barmherzigkeit gegenüber Sündern und Bedürftigen zu zeigen.
+- Beleg: Hosea 6,4–7; Matthäus 9,13; 12,7.
+- Vorschlag EN: They offer sacrifices without covenant faithfulness. God desires steadfast love and the true knowledge of him rather than empty worship (Hosea 6:6; Matthew 9:13; 12:7).
+- Vorschlag DE: Sie bringen Opfer dar, ohne ihrem Gott treu zu sein. Gott sucht beständige Liebe und wahre Gotteserkenntnis statt eines leeren Gottesdienstes (Hosea 6,6; Matthäus 9,13; 12,7).
+- Gewicht: wichtig
+
+### Teil 28, Christus im Buch Hosea
+- Im Englischen steht: Christ is the faithful bridegroom who buys back his unfaithful bride at the cost of his own life.
+- Problem: Das NT nennt Jesus den Bräutigam und bezeugt seine Hingabe für die Gemeinde. Es bezeichnet jedoch nicht ausdrücklich Hoseas Ehe als Typus Christi. Der Vergleich ist gut begründet, wenn er als solcher deutlich bleibt. Israels konkrete Geschichte wird nicht aufgehoben; die Bezüge auf die Gemeinde und die eigene Stellung in Christus dürfen nicht zum pauschalen Vorwurf gegen Juden werden.
+- Beleg: Hosea 2,19–23; 3,1–5; Markus 2,19–20; Epheser 5,25–27; Offenbarung 19,7–9.
+- Vorschlag EN: Hosea’s faithful love points us towards Christ, the bridegroom who gave himself for his bride, the church (Ephesians 5:25–27).
+- Vorschlag DE: Hoseas treue Liebe weist uns auf Christus hin, den Bräutigam, der sich für seine Braut, die Gemeinde, hingegeben hat (Epheser 5,25–27).
+- Gewicht: kleiner Hinweis
+
+### Teil 28, Christus im Buch Hosea
+- Im Englischen steht: Matthew sees in Hosea 11:1, “out of Egypt I called my son”, a pattern fulfilled in Jesus (Matthew 2:15). Paul uses Hosea to show that God calls Gentiles “my people” (Romans 9:25–26).
+- Problem: Der erste Satz ist bereits sehr gut formuliert: Hosea 11,1 blickt auf den Exodus Israels zurück, und Matthäus erkennt in Jesu Rückkehr aus Ägypten die typologische Erfüllung. Bei Paulus sollte ebenso der erste Sinn genannt werden: Hosea verheisst zunächst die Wiederannahme des untreuen Israel. Paulus zitiert ihn im Zusammenhang der Berufung aus Juden und Nichtjuden. Aus der Ausweitung auf die Völker folgt nicht, dass Gott Israel endgültig verworfen hätte.
+- Beleg: Hosea 1,10; 2,23; 11,1–4; Matthäus 2,15; Römer 9,24–26; 11,1.17–29.
+- Vorschlag EN: Hosea first recalls Israel’s exodus, a pattern Matthew sees fulfilled in Jesus (Hosea 11:1; Matthew 2:15). Hosea’s promise of Israel’s restoration is also taken up by Paul in speaking of God’s call to Jews and Gentiles (Romans 9:24–26).
+- Vorschlag DE: Hosea erinnert zunächst an Israels Auszug aus Ägypten, ein Geschehen, das sich nach Matthäus in Jesus erfüllt (Hosea 11,1; Matthäus 2,15). Auch Hoseas Verheissung, dass Gott Israel wieder annehmen wird, greift Paulus auf, wenn er von Gottes Berufung aus Juden und den anderen Völkern spricht (Römer 9,24–26).
+- Gewicht: wichtig
+
+### Teil 28, Zur Anbetung
+- Im Englischen steht: Hosea shows the depth of God’s hurt at our sin, and the greater depth of his love, which will not let his people go.
+- Problem: Hosea 11,8–9 spricht eindrücklich von Gottes Erbarmen. Die Sprache darf nicht im Sinn eines von menschlichen Handlungen abhängig verletzbaren oder in seinem Wesen veränderlichen Gottes missverstanden werden. Seine Liebe ist aus freier Gnade und steht nicht im Widerspruch zu seiner vollkommenen Gerechtigkeit; sie hebt auch das in Hosea angekündigte Gericht nicht auf. Die Umkehr ist nicht Verdienst, sondern die von Gott gewollte Antwort auf seine Gnade.
+- Beleg: Hosea 11,8–9; 13,9–16; 14,1–4; Bekenntnis von 1689, 2.1.
+- Vorschlag EN: Hosea reveals the holy seriousness of our sin and the astonishing compassion of the faithful God, who judges justly and calls his people back to himself.
+- Vorschlag DE: Hosea zeigt, wie ernst unsere Sünde vor dem heiligen Gott ist, und welch erstaunliches Erbarmen der treue Gott hat. Er richtet gerecht und ruft sein Volk zu sich zurück.
+- Gewicht: kleiner Hinweis
