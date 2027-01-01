@@ -461,3 +461,53 @@
 **EN** Christ laid down his life for the sheep (John 10:11). If you must lay down your office for good, you can still come to him as a sheep who needs his care. One fruit of repentance may be that you gladly accept limits which protect those you once harmed.
 
 **DE** Christus hat sein Leben für die Schafe gegeben (Johannes 10,11). Musst du dein Amt für immer abgeben, darfst du immer noch als eines seiner Schafe zu ihm kommen und dich von ihm hüten lassen. Eine Frucht deiner Busse kann darin bestehen, dass du bereitwillig Grenzen annimmst, die den Menschen Schutz bieten, denen du geschadet hast.
+
+## Teil 8 – Der Dienst der Diakone
+
+### Teil 8, Die Sieben und die übersehenen Witwen
+- Im Englischen steht: Deacons serve so that elders can give themselves to prayer and the Word (Acts 6:2–4).
+- Problem: Lukas nennt die Zwölf und die Sieben. Er bezeichnet sie hier weder als Älteste noch als Diakone. Der Vergleich ist einleuchtend, wenn die Not der griechischsprachigen Witwen im Vordergrund bleibt. Ihr Übergehen bei der Versorgung ist der Anlass. Der Wert der Hilfe erschöpft sich nicht darin, Zeit für die Leiter zu gewinnen.
+- Beleg: Apostelgeschichte 6,1–6; 21,8; für die beiden Dienste nebeneinander Philipper 1,1. Vgl. Teil 1.
+- Vorschlag: EN When widows were being overlooked, the Twelve asked the disciples to choose seven men to oversee the daily provision (Acts 6:1–6). Here we see a pattern for deacons today. People in need receive care, and elders can devote themselves to prayer and the ministry of the word. DE Als Witwen bei der täglichen Versorgung übergangen wurden, baten die Zwölf die Jünger, sieben Männer für diese Aufgabe auszuwählen (Apostelgeschichte 6,1–6). Darin sehen wir ein Vorbild für den heutigen Dienst der Diakone. Menschen in Not erhalten Hilfe, und die Ältesten können sich dem Gebet und dem Dienst am Wort widmen.
+- Gewicht: wichtig
+
+### Teil 8, Was die Gemeinde prüfen soll
+- Im Englischen steht: Their qualifications (1 Timothy 3:8–13) mirror the elders’ in character, without the requirement to teach.
+- Problem: Die Aussage stimmt. Bei einer so praktischen Aufgabenliste geht leicht unter, dass auch der Diakon den Glauben mit reinem Gewissen bewahren muss. Die geforderte Erprobung steht ausdrücklich im Text. Von Gebäuden, gemeinsamer Sitzungsfolge oder einer festen Aufgabenliste steht dort nichts.
+- Beleg: 1. Timotheus 3,8–10.12–13 im Vergleich mit 3,2.
+- Vorschlag: EN Paul does not require deacons to be able to teach. He does require them to hold the faith with a clear conscience (1 Timothy 3:9). Ask how a person’s faith shapes the way he speaks and handles money. DE Paulus verlangt von Diakonen nicht, dass sie lehren können. Er verlangt aber, dass sie am Glauben mit reinem Gewissen festhalten (1. Timotheus 3,9). Fragt, wie der Glaube eines Mannes seine Worte und seinen Umgang mit Geld prägt.
+- Gewicht: kleiner Hinweis
+
+### Teil 8, Ehefrauen oder Frauen im Dienst?
+- Im Englischen steht: Women and the diaconate: either reading of 1 Timothy 3:11 (“wives” or “women”) is within faithful bounds, and women may serve in a diaconal role, as Phoebe probably did (Romans 16:1).
+- Problem: Der Leser sollte beide Gründe kennenlernen. Für Ehefrauen spricht die Stellung mitten im Abschnitt über Diakone mit den Familienanforderungen unmittelbar danach. Für eine eigene Gruppe spricht der zu Vers 8 parallele Neueinsatz mit ‹desgleichen› ohne ausdrückliches ‹ihre›. Bei Phöbe steht der Dienst fest. Wahrscheinlich ist nach der hier vertretenen Sicht seine besondere Zuordnung zur Gemeinde. Ob Paulus mit der Bezeichnung ein förmliches Amt meint, bleibt umstritten.
+- Beleg: 1. Timotheus 3,8.11–12; Römer 16,1–2. Die Elberfelder nennt Phöbe «eine Dienerin der Versammlung in Kenchreä».
+- Vorschlag: EN Some understand Paul to mean the deacons’ wives because he goes on to speak of family life. Others see a distinct group of women introduced much as the deacons were in verse 8. Paul commends Phoebe as a servant of the church at Cenchreae (Romans 16:1). We think she probably had a recognised diaconal role, though the precise nature of that role is debated. DE Manche verstehen darunter die Ehefrauen der Diakone, weil Paulus gleich darauf vom Familienleben spricht. Andere sehen hier eine eigene Gruppe von Frauen, die Paulus ähnlich einführt wie die Diakone in Vers 8. Paulus empfiehlt Phöbe als «eine Dienerin der Versammlung in Kenchreä» (Römer 16,1). Wir halten es für wahrscheinlich, dass ihr die Gemeinde einen diakonischen Dienst anvertraut hatte. Wie dieser Dienst genau aussah, ist umstritten.
+- Gewicht: wichtig
+
+### Teil 8, Die vierte Gesprächsfrage
+- Im Englischen steht: When should a dissenting elder accept a decision, and when should he resign over it?
+- Problem: Gerade nach Teil 2 fehlt eine dritte Möglichkeit. Wer von einer Gefährdung weiss, kann mit einem stillen Rücktritt Menschen schutzlos zurücklassen. Dies wäre ein guter Ort, um die Grenze der Loyalität an einem konkreten Beispiel zu prüfen.
+- Beleg: Apostelgeschichte 20,28–31; 1. Timotheus 5,21; Teile 2 und 6.
+- Vorschlag: EN When can an elder support a decision he argued against? When must he speak up to protect someone, even if he also decides to resign? DE Wann kann ein Ältester einen Beschluss mittragen, gegen den er sich ausgesprochen hat? Wann muss er zum Schutz eines Menschen das Wort ergreifen, auch wenn er sich zugleich zum Rücktritt entschliesst?
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+#### Wer fehlt auf unserer Liste?
+
+**EN** A deacon notices that meals are reaching everyone who asks in person. But what about the housebound widow who cannot get to church to ask? Who knows her well enough to call and find out what she needs?
+
+**DE** Einem Diakon fällt auf, dass alle eine Mahlzeit erhalten, die in der Gemeinde persönlich darum bitten. Aber wie steht es um die Witwe, die das Haus nicht mehr verlassen kann? Wer kennt sie gut genug, um sie anzurufen und zu fragen, was sie braucht?
+
+#### Auch der Helfer darf Hilfe empfangen
+
+**EN** Paul asks the Christians in Rome to help Phoebe, who had herself helped many, including Paul (Romans 16:1–2). Think of someone who has quietly cared for others in your church for years. When did you last ask what you could do for that person?
+
+**DE** Paulus bittet die Christen in Rom, Phöbe beizustehen. Sie selbst hatte vielen geholfen, auch Paulus (Römer 16,1–2). Denk an jemanden, der sich in deiner Gemeinde seit Jahren im Stillen um andere kümmert. Wann hast du diesen Menschen zuletzt gefragt, was du für ihn tun könntest?
+
+#### Ein Schlusswort für müde Hirten
+
+**EN** Peter points the elders to the day when the chief Shepherd will appear. A few lines later he invites all of us to entrust our cares to God (1 Peter 5:4–7). That includes you, too. Tonight you can name before him the people whose troubles keep you awake, knowing that he cares for you as well.
+
+**DE** Petrus lenkt den Blick der Ältesten auf den Tag, an dem der Erzhirte erscheinen wird. Wenige Zeilen später lädt er uns alle ein, unsere Sorgen Gott anzuvertrauen (1. Petrus 5,4–7). Das gilt auch dir. Heute Abend darfst du ihm die Namen der Menschen nennen, deren Not dich wach hält, und dabei wissen, dass er auch für dich sorgt.
