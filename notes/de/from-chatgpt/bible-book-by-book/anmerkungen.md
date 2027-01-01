@@ -231,3 +231,27 @@
 - Vorschlag EN: Boaz’s costly family faithfulness illustrates, without being explicitly named as a type, the far greater redemption Christ provides. Ruth’s inclusion in the Messiah’s genealogy is explicitly attested.
 - Vorschlag DE: Boas' hingebungsvolle Treue gegenüber seiner Familie veranschaulicht, ohne ausdrücklich als Vorbild genannt zu werden, die weit grössere Erlösung durch Christus. Ruths Aufnahme in den Stammbaum des Messias ist ausdrücklich bezeugt.
 - Gewicht: wichtig
+
+### Teil 9, Datierung und Verfasserschaft
+- Im Englischen steht: The book covers the late eleventh century BC, from Samuel’s birth to Saul’s death.
+- Problem: Samuels Geburt könnte bereits zu Beginn oder in der ersten Hälfte des 11. Jahrhunderts liegen; die absoluten Datierungen bleiben unsicher. Das Buch nennt keinen Verfasser; Samuel stirbt in Kapitel 25. 1. Chronika 29,29 nennt prophetische Aufzeichnungen als Quellen der Geschichte Davids, ohne damit die endgültige Verfasserschaft zu klären.
+- Beleg: 1. Samuel 4,18; 7,2; 25,1; 31; 1. Chronika 29,29.
+- Vorschlag EN: The book spans the transition from judges to monarchy in the eleventh century BC and ends with Saul’s death. Its final author is not named.
+- Vorschlag DE: Das Buch umfasst den Übergang vom Richteramt zum Königtum im 11. Jahrhundert v. Chr. und endet mit Sauls Tod. Sein abschliessender Verfasser wird nicht genannt.
+- Gewicht: kleiner Hinweis
+
+### Teil 9, Ein Mann nach Gottes Herzen
+- Im Englischen steht: It contrasts Saul, the king the people wanted, with David, the man after God’s own heart.
+- Problem: Der Kontrast ist angemessen. In 1. Samuel 13,14 bezeichnet der Ausdruck zunächst den von Gott gewählten Nachfolger im Gegensatz zu Saul, dessen Königtum wegen Ungehorsams nicht bestehen wird. David ist nicht durchgehend moralisch vorbildlich. Auch beim Reflexionsimpuls sollte Gottes Wahl nicht mit einer einfachen moralischen Gegenüberstellung verwechselt werden.
+- Beleg: 1. Samuel 13,13–14; 16,7.12–13; Apostelgeschichte 13,22; 2. Samuel 11–12.
+- Vorschlag EN: David is God’s chosen king, called to do his will, yet himself dependent on mercy when he fails.
+- Vorschlag DE: David ist Gottes erwählter König, dazu berufen, Gottes Willen zu tun, und doch selbst auf Barmherzigkeit angewiesen, wenn er versagt.
+- Gewicht: wichtig
+
+### Teil 9, Der Gesalbte und David
+- Im Englischen steht: the first time that word looks to a king.
+- Problem: Im bisherigen kanonischen Ablauf erscheint maschiach bereits für gesalbte Priester. Hannas Lied ist die erste ausdrückliche Verbindung des Begriffs mit Gottes König. Die Aussage hängt also an dieser präzisen Unterscheidung. David und Goliath bilden eine gut begründete Parallele für den stellvertretenden Sieg, aber kein ausdrücklich neutestamentlich bezeichnetes Christusvorbild.
+- Beleg: 3. Mose 4,3.5.16; 1. Samuel 2,10; 17; Matthäus 1,1; Johannes 10,11.
+- Vorschlag EN: Hannah’s song makes the first explicit connection in the biblical storyline between God’s king and his anointed one. David’s victory for Israel illustrates the greater victory of David’s promised Son.
+- Vorschlag DE: Hannas Lied verbindet im Verlauf der biblischen Geschichte erstmals ausdrücklich Gottes König mit seinem Gesalbten. Davids Sieg für Israel veranschaulicht den grösseren Sieg seines verheissenen Sohnes.
+- Gewicht: wichtig
