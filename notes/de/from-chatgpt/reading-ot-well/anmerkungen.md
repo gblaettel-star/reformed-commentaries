@@ -333,3 +333,51 @@
 - Vorschlag EN: Ministers are elders, not a separate sacrificing priesthood: they offer no atoning sacrifices, but teach and shepherd a people who are all priests in Christ.
 - Vorschlag DE: Die Pastoren sind Älteste, kein besonderes Opferpriestertum. Sie bringen keine Sühnopfer dar, sondern lehren und hüten ein Volk, das in Christus ganz aus Priestern besteht.
 - Gewicht: kleiner Hinweis
+
+### Teil 8, Die fünf Opfer: Varianten und Verszählung
+- Im Englischen steht: He killed it, the priests threw its blood against the altar, and the whole animal was burned. […] Eaten: nothing; only the skin went to the priest.
+- Problem: Bei Vögeln tötete der Priester das Tier selbst, und Kropf und Federn wurden entfernt. Das Hautrecht aus 7,8 gilt für geeignete Tiere. Auch beim Speisopfer des Priesters wurde alles verbrannt. Die fünf Hauptkategorien sind korrekt; die Unterschiede innerhalb der Kategorien verdienen einen Satz. Zudem unterscheiden sich deutsche und englische Verszählungen in 3. Mose 5–6, während die bereitgestellte Bibeldatei den englischen Verweisen folgt.
+- Beleg: 3. Mose 1,14–17; 6,19–23 (englische Zählung); 7,8.
+- Vorschlag EN: In the case of the larger animals the worshipper slaughtered it; for birds the priest did so. No meat was eaten; the priest received the hide where applicable. Ordinarily the priests ate the remainder of the grain offering, but a priest's own grain offering was entirely burned.
+- Vorschlag DE: Grössere Tiere schlachtete der Opfernde, die Vögel der Priester. Das Fleisch wurde nicht gegessen; die Haut der entsprechenden Tiere gehörte dem Priester. Gewöhnlich assen die Priester den Rest des Speisopfers, doch das Speisopfer eines Priesters wurde vollständig verbrannt.
+- Gewicht: kleiner Hinweis
+
+### Teil 8, Das Speisopfer und das Friedensopfer
+- Im Englischen steht: Flour is the fruit of ploughing, sowing, reaping and grinding, so this offering thanked God for his provision and gave him the work of one’s hands: first the self, in the burnt offering it usually accompanied, then the work. […] A thanksgiving offering had to be eaten the same day […] joy is for sharing, not hoarding.
+- Problem: Minchah kann Gabe/Tribut bezeichnen, das Speisopfer steht auch selbständig in 3. Mose 2. Die Deutung des Mehls als Arbeit und die Abfolge Selbst/Arbeit sind nicht im Text erklärt. Auch die Freude als Grund für die Frist ist eine Anwendung. Das Friedensopfer konnte Dank, Gelübde oder freiwilliges Opfer sein; nicht jedes setzt gerade wiederhergestellten Frieden nach Schuld voraus.
+- Beleg: 1. Mose 32,13–21; 3. Mose 2; 7,11–18; 4. Mose 15,1–10.
+- Vorschlag EN: The grain offering was a gift to God from the produce of the land. It can remind us of gratitude for his provision and of dedicating our work to him (level two). The peace offering expressed thanksgiving, fulfilled a vow, or was given freely; its shared meal expressed fellowship before God. The same-day rule for thanksgiving can remind us to share our joy.
+- Vorschlag DE: Das Speisopfer war eine Gabe an Gott aus dem Ertrag des Landes. Es kann uns an die Dankbarkeit für seine Versorgung erinnern und daran, ihm unsere Arbeit zu weihen (Stufe 2). Das Friedensopfer konnte ein Dankopfer, die Erfüllung eines Gelübdes oder eine freiwillige Gabe sein. Die gemeinsame Mahlzeit drückte Gemeinschaft vor Gott aus. Die Frist für das Dankopfer kann uns daran erinnern, unsere Freude zu teilen.
+- Gewicht: wichtig
+
+### Teil 8, Das Sündopfer
+- Im Englischen steht: It dealt especially with unintentional sins, noticed only later. The higher the office, the costlier the offering, because a leader’s sin harms many.
+- Problem: 3. Mose 5,1–13 nennt auch das Unterlassen eines Zeugnisses, unreinen Kontakt und unbedachte Eide. Nicht jede Fallgruppe ist gleichermassen unabsichtlich. Auch die Abstufung nach Verantwortung und Vermögen ist bezeugt, ihre genaue Begründung nicht. 4. Mose 15,30–31 unterscheidet die Sünde mit erhobener Hand, nicht pauschal jede vorsätzliche Sünde. 3. Mose 6,1–7 (englische Zählung) erlaubt bei Betrug und falschem Eid nach Wiedergutmachung ein Schuldopfer. Der Unterschied zwischen vorsätzlicher Tat, die bereut wird, und trotzigem Verwerfen Gottes ist wichtig.
+- Beleg: 3. Mose 4; 5,1–13; 6,1–7; 4. Mose 15,22–31; Psalm 51.
+- Vorschlag EN: The sin offering dealt especially with sins committed inadvertently and with certain other offences and impurities. The offerings varied with the person's responsibility and means. The law also provided for some deliberate wrongs when the offender confessed and made restitution; it distinguished these from defiant, high-handed sin.
+- Vorschlag DE: Das Sündopfer galt vor allem aus Versehen begangenen Sünden sowie bestimmten anderen Vergehen und Unreinheiten. Die Opfer richteten sich nach der Verantwortung und den Mitteln der Betroffenen. Auch für manche absichtlichen Vergehen gab es bei Bekenntnis und Wiedergutmachung eine Regelung. Davon unterschied das Gesetz die trotzige Sünde mit erhobener Hand.
+- Gewicht: wichtig
+
+### Teil 8, Maria im Tempel
+- Im Englischen steht: The poor family’s offering was brought for the child who would himself become the offering.
+- Problem: Die Tauben wurden ausdrücklich zur Reinigung der Mutter nach der Geburt geopfert. Die Darbringung des Erstgeborenen ist ein damit verbundenes, aber eigenständiges Geschehen. Das Opfer wurde also nicht als Sündopfer für Jesus gebracht.
+- Beleg: 3. Mose 12,6–8; Lukas 2,22–24; 2. Mose 13,12–15.
+- Vorschlag EN: The poor family brought the offering prescribed for the mother's purification, as they presented the child who would himself become the offering for sin.
+- Vorschlag DE: Die arme Familie brachte das für die Reinigung der Mutter vorgeschriebene Opfer, als sie das Kind darbrachte, das selbst zum Opfer für die Sünde werden sollte.
+- Gewicht: wichtig
+
+### Teil 8, Christus, die Erfüllung aller fünf Opfer
+- Im Englischen steht: He is our burnt offering […] He is our peace offering […] He is our sin offering […] He is our guilt offering […] He paid a debt we could never repay, and gave back to God far more than we took.
+- Problem: Hebräer 10 stellt Christus ausdrücklich als endgültige Erfüllung der Opferordnung dar. Jesaja 53,10 nennt ausdrücklich das Schuldopfer, Hebräer 13,12 greift die Sündopfer auf, die ausserhalb des Lagers verbrannt wurden. Dagegen ist Epheser 5,2 mit dem Wohlgeruch nicht exklusiv auf Brandopfer bezogen, und Kolosser 1,20 nennt das Friedensopfer nicht ausdrücklich. 1. Korinther 10,16–18 bietet eine starke Analogie der Gemeinschaft, aber nicht die Behauptung einer erneuten Darbringung am Abendmahl. Das «far more than we took» klingt nach einer nicht begründeten Überzahlung analog zum Fünftel.
+- Beleg: 3. Mose 1–7; Jesaja 53,10; 2. Korinther 5,21; Epheser 5,2; Kolosser 1,20; 1. Korinther 10,16–18; Hebräer 10,10–18; 13,11–12.
+- Vorschlag EN: The burnt, grain and peace offerings help us picture different aspects of Christ's one sacrifice (level two). Scripture explicitly connects the suffering servant with a guilt offering and Jesus' death with the sin offerings burned outside the camp (level one). At his Table believers share in the benefits of his once-for-all sacrifice. He paid the debt we could never repay.
+- Vorschlag DE: Das Brand-, Speis- und Friedensopfer helfen uns, verschiedene Seiten des einen Opfers Christi zu verstehen (Stufe 2). Die Schrift verbindet den leidenden Knecht ausdrücklich mit dem Schuldopfer und Jesu Tod mit den ausserhalb des Lagers verbrannten Sündopfern (Stufe 1). An seinem Tisch haben die Gläubigen Anteil an den Segnungen seines ein für alle Mal dargebrachten Opfers. Er bezahlte die Schuld, die wir niemals begleichen könnten.
+- Gewicht: wichtig
+
+### Teil 8, Unsere Opfer heute
+- Im Englischen steht: that is the burnt offering […] the thanksgiving of the peace offering […] the grain offering’s work and gifts.
+- Problem: Römer 12 und Hebräer 13 nennen geistliche Opfer, ordnen sie aber nicht den einzelnen fünf Kategorien zu. Die Anwendungen sind verständlich und sollten ausdrücklich Stufe 2 heissen. Die Wiedergutmachung im Beispiel ist richtig; die zusätzlichen 20 Prozent sind keine neutestamentliche Verpflichtung nach 3. Mose 6.
+- Beleg: Römer 12,1; Hebräer 13,15–16; Lukas 19,8; Matthäus 5,23–24.
+- Vorschlag EN: These spiritual sacrifices recall aspects of Israel's offerings (level two), without reproducing them. The businessman freely chose to add a fifth, although Christians are not bound to that particular rate of restitution.
+- Vorschlag DE: Diese geistlichen Opfer erinnern an Seiten der Opfer Israels (Stufe 2), ohne sie zu wiederholen. Der Geschäftsmann entschied sich freiwillig, ein Fünftel hinzuzufügen, obwohl Christen nicht an diesen bestimmten Wiedergutmachungssatz gebunden sind.
+- Gewicht: kleiner Hinweis
