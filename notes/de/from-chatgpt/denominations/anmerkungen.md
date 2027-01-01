@@ -479,3 +479,88 @@ Die dreizehn Gruppen entsprechen den dreizehn Kapiteln der Vorlage. Die Zahl bes
 **EN** You may be more aware of your impatience today than you were a year ago. That alone does not tell you whether you have grown. When you hurt someone now, are you quicker to admit it, ask forgiveness and turn to Christ for help?
 
 **DE** Vielleicht merkst du heute viel deutlicher als vor einem Jahr, wie ungeduldig du bist. Daran allein kannst du noch nicht ablesen, ob du gewachsen bist. Wenn du jemanden verletzt hast, bist du heute eher bereit, es einzugestehen, um Vergebung zu bitten und bei Christus Hilfe zu suchen?
+
+## Teil 6 – Die Brüderbewegung
+
+### Teil 6, Zwei Orte, zwei Zeitpunkte
+- Im Englischen steht: The Brethren movement emerged in Dublin and Plymouth in the late 1820s among devout Anglicans convinced that the institutional church had wandered from New Testament simplicity and that no denomination could contain the whole people of God.
+- Problem: Die Datierung passt für die Dubliner Anfänge. Die Zusammenkünfte in Plymouth gehören in die frühen 1830er-Jahre. Eine Bewegung mit mehreren Anfängen lässt sich nicht auf einen einzigen Gründungsakt zurückführen. Der anglikanische Hintergrund vieler Beteiligter stimmt, doch die frühe Bewegung war für Menschen verschiedener kirchlicher Herkunft offen.
+- Beleg: [Universität Manchester, Darby-Archiv, Plymouth 1831](https://library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876606601631); [Peter Embley, The Early Development of the Plymouth Brethren](https://bruederbewegung.de/pdf/embleyessay.pdf#page=7), besonders die Belege zur Providence Chapel.
+- Vorschlag: EN In the late 1820s Christians in Dublin began meeting to break bread across denominational boundaries. A gathering in Plymouth followed in the early 1830s. Many of the pioneers had Anglican roots. DE Ende der 1820er-Jahre kamen in Dublin Christen über Konfessionsgrenzen hinweg zum Brotbrechen zusammen. Anfang der 1830er-Jahre entstand auch in Plymouth eine Versammlung. Viele der Wegbereiter kamen aus der anglikanischen Kirche.
+- Gewicht: wichtig
+
+### Teil 6, Wöchentliches Brotbrechen
+- Im Englischen steht: The Brethren built their weekly communion on texts like Acts 20:7: “On the first day of the week, when we were gathered together to break bread”.
+- Problem: Als Begründung ihrer Praxis treffend. Lukas berichtet von einer bestimmten Zusammenkunft in Troas. Der Infinitiv nennt ihren Zweck, aber keine allgemeine Häufigkeit. Paulus verbindet das Mahl mit der Wiederkunft, ohne in 1. Korinther 11,26 einen Kalender vorzugeben. Das deutsche Zitat enthält den anschliessenden Hauptsatz, damit es nicht als Satzbruch stehenbleibt.
+- Beleg: Apostelgeschichte 20,6–12; 1. Korinther 11,23–26. Zu Maranatha vgl. [Anmerkung zu 1. Korinther 16,22](https://classic.net.bible.org/passage.php?passage=1Co+16%3A22). Die aramäische Worttrennung erlaubt auch eine andere Lesart. Der Ruf steht hier als erklärte Wendung der Vorlage, nicht als weiteres Bibelzitat.
+- Vorschlag: EN For the Brethren the meeting in Troas was a pattern worth following. They break bread each Lord’s Day to remember Christ’s death and look forward to his return. Neither passage prescribes how frequently every church must celebrate. DE Im Zusammenkommen der Gläubigen in Troas sahen die Brüder ein Vorbild. Sie brechen an jedem Tag des Herrn das Brot, um an Christi Tod zu denken und seine Wiederkunft zu erwarten. Wie oft jede Gemeinde feiern muss, schreiben die beiden Stellen nicht vor.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Wer in welcher Zusammenkunft dient
+- Im Englischen steht: In the meeting any brother might be moved to pray, read Scripture, give thanks or preach.
+- Problem: Der Satz verbindet das häufig frei gestaltete Brotbrechen mit der Verkündigung. Manche Gemeinden planen die Predigt im Voraus, andere nicht. Ein allgemeines Verbot finanzieller Unterstützung folgt aus der Ablehnung eines besonderen geistlichen Standes ebenfalls nicht. Die Briefe kennen sowohl Beteiligung durch unterschiedliche Gaben als auch verantwortliche Älteste und materielle Versorgung. Die Zahl zwölf im Wohnzimmer ist ein Beispiel, keine Erhebung.
+- Beleg: 1. Korinther 9,14; 12,4–11; 14,26–33; 1. Timotheus 5,17–18. Zur Bandbreite [Relinfo](https://www.relinfo.ch/lexikon/christentum/aeltere-und-evangelikale-freikirche/bruederbewegung-darbysten/) und [Gerhard Jordy](https://www.bruederbewegung.de/pdf/jordyendzeiterwartung.pdf#page=6).
+- Vorschlag: EN At the breaking of bread in many Brethren assemblies, different brothers pray, read Scripture or give thanks without a fixed order. In some assemblies the preacher is arranged in advance. Others leave the ministry of the word open as well. DE In vielen Brüdergemeinden beten beim Brotbrechen verschiedene Brüder, lesen aus der Schrift oder danken, ohne dass der Ablauf vorher feststeht. In manchen Gemeinden wird im Voraus vereinbart, wer predigt. Andere lassen auch offen, wer mit dem Wort dient.
+- Gewicht: wichtig
+
+### Teil 6, Die zwei oder drei
+- Im Englischen steht: The grandeur is not in the setting but in the one who is present.
+- Problem: Der Trost ist berechtigt. Doch Matthäus 18,20 begründet hier weder die freie Gestaltung des Gottesdienstes noch eine vollständige Gemeindeordnung. Das ‹Denn› verbindet die Zusage mit der Bitte in Vers 19 und dem schwierigen Weg, einen irrenden Bruder zu gewinnen. Gerade einer Bewegung, die um Aufnahme und Ausschluss gerungen hat, könnte diese Verbindung viel sagen.
+- Beleg: Matthäus 18,12–20; vgl. Teil 4. Die Aussage über die Fülle der Gaben stützt 1. Korinther 12, nicht die Zahl der Anwesenden.
+- Vorschlag: EN Jesus promises his presence even to two or three gathered in his name. He gives that assurance as he teaches his disciples how to seek a brother who has gone astray (Matthew 18:15–20). His presence should shape how we treat one another when we disagree. DE Jesus sagt selbst zweien oder dreien seine Gegenwart zu, wenn sie in seinem Namen versammelt sind. Das sagt er, als er seinen Jüngern zeigt, wie sie einem Bruder nachgehen sollen, der sich verirrt hat (Matthäus 18,15–20). Seine Gegenwart soll auch unseren Umgang miteinander im Streit prägen.
+- Gewicht: wichtig
+
+### Teil 6, Darby aus seinen eigenen Schriften lesen
+- Im Englischen steht: John Nelson Darby (1800–1882), the movement’s most prolific theologian, developed from his study of prophecy what became known as dispensationalism: God has worked in distinct dispensations; Israel and the church are two distinct peoples with distinct destinies; the church is a “parenthesis” in God’s programme for Israel, which will resume in the tribulation and millennium; and the church will be raptured before Daniel’s seventieth week.
+- Problem: Die Unterscheidung zwischen der himmlischen Berufung der Gemeinde und den irdischen Verheissungen für Israel ist zentral. Ein Einschub in Israels prophetischer Zeitrechnung bedeutet bei Darby nicht, die Gemeinde sei ein nachträglicher Einfall Gottes. Ebenso wenig folgt daraus ein zweiter Heilsweg. Den genauen Wortlaut ‹parenthesis› für diesen ganzen Satz konnte ich nicht als Darby-Zitat nachweisen. Er unterscheidet Entrückung und öffentliches Erscheinen. Der eigentliche Gegensatz ist nicht, dass er zwei sichtbare Wiederkünfte lehre. Daniel 9 erwähnt die Entrückung nicht ausdrücklich.
+- Beleg: [Darby über die letzte Jahrwoche](https://stempublishing.com/authors/darby/PROPHET/05008_13F.html); [The Rapture of the Saints and the Character of the Jewish Remnant](https://www.stempublishing.com/authors/darby/PROPHET/11007E.html); [Geldbachs Untersuchung](https://www.bruederbewegung.de/pdf/geldbach.pdf#page=36). Daniel 9,24–27; Epheser 2,11–22; 3,4–11; 1. Thessalonicher 4,13–18.
+- Vorschlag: EN Darby distinguished Israel’s earthly promises from the heavenly calling of the church. He placed the catching up of the church before Daniel’s final week and distinguished it from Christ’s public appearing. We understand the gathering of believers and Christ’s visible return as one event. DE Darby unterschied die irdischen Verheissungen für Israel von der himmlischen Berufung der Gemeinde. Die Entrückung der Gemeinde gehe der letzten Jahrwoche Daniels voraus und sei vom öffentlichen Erscheinen Christi zu unterscheiden. Wir sind überzeugt, dass Christus bei seiner einen sichtbaren Wiederkunft die Gläubigen zu sich versammelt.
+- Gewicht: wichtig
+
+### Teil 6, Welche Verbreitung ist belegt?
+- Im Englischen steht: Through the Scofield Reference Bible and later Dallas Theological Seminary, it became the dominant view of the end times in American evangelicalism for much of the twentieth century.
+- Problem: Der Einfluss beider ist gut nachvollziehbar. Eine Mehrheit oder durchgängige Vorrangstellung unter allen evangelikalen Amerikanern während eines so langen Zeitraums konnte ich nicht belegen. Auch für Darby als produktivsten Autor fehlt mir ein belastbarer Werkvergleich. Die Schule hat sich weiterentwickelt. Nicht jeder heutige Dispensationalist formuliert wie Darby.
+- Beleg: [Dallas Theological Seminary, Archiv zu Scofield](https://library.dts.edu/Pages/TL/Special/ScofieldMemChurch_CN014.pdf#page=3); [Christian History zur institutionellen Verbreitung](https://christianhistoryinstitute.org/magazine/article/fundamentalist-internet); [deutscher Titel Scofield-Bibel](https://www.daniel-verlag.de/produkt/scofield-bibel-rev-elberfelder/).
+- Vorschlag: EN The Scofield Reference Bible and Dallas Theological Seminary helped make dispensationalism highly influential in American evangelicalism during the twentieth century. DE Die Scofield-Bibel und das Dallas Theological Seminary trugen dazu bei, dass der Dispensationalismus im 20. Jahrhundert unter Evangelikalen in den USA grossen Einfluss gewann.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Müllers Zahlen und ihr Bezugsrahmen
+- Im Englischen steht: He cared for over ten thousand orphans in Bristol and received nearly a million and a half pounds for the work without ever making a public appeal.
+- Problem: Der Abschlussbericht nennt 10 024 betreute Waisen von April 1836 bis zum 26. Mai 1898, also einen kumulierten Wert für die Häuser bis kurz nach Müllers Tod. Die 1 453 513 Pfund, 13 Schilling und 3 Pence sind die Gesamteinnahmen des Werkes. Sie umfassen unter anderem Schulen, Bibeln, Schriften und Mission sowie Verkaufseinnahmen. Sie sind weder die Summe allein für Waisen noch ausschliesslich unaufgefordert gespendete Gelder. Müller unterschied direkte Bitten um Geld von öffentlich verbreiteten Berichten. ‹Nie› kann ich nicht für jede Äusserung sichern.
+- Beleg: [Abschlussübersicht in Müllers Autobiografie, Kap. XXI, Abschnitte I–V](https://www.uecf.net/books/autobiography-of-george-muller/chapter21-5.html); [Müllers eigener Bericht zu nicht persönlich erbetenen Gaben](https://www.uecf.net/books/the-george-muller-collection/chapter7.html); [Basil Miller zur Zahl der Kinder](https://www.georgemuller.org/uploads/4/8/6/5/48652749/george-muller-man-of-faith.pdf#page=45).
+- Vorschlag: EN By May 1898 the Bristol homes had cared for more than 10,000 orphans. Total income for the wider work, including schools and missions, came to nearly £1.5 million. Müller published accounts of the work while making it his practice to bring his requests for money to God. DE Bis Mai 1898 hatten die Häuser in Bristol mehr als 10 000 Waisen betreut. Die Einnahmen des gesamten Werkes einschliesslich der Schulen und der Mission beliefen sich auf fast anderthalb Millionen Pfund. Müller veröffentlichte Berichte über das Werk. Mit seinen Bitten um Geld wandte er sich an Gott.
+- Gewicht: wichtig
+
+### Teil 6, Eine Verheissung und ihre ersten Hörer
+- Im Englischen steht: His journals are a running commentary on Philippians 4:19: “And my God will supply every need of yours according to his riches in glory in Christ Jesus.”
+- Problem: Psalm 81 erinnert Israel an den Auszug aus Ägypten und ruft zum Hören auf Gott. Müller durfte daraus Mut zum Beten schöpfen. Der Vers verspricht seiner Einrichtung nicht jede erbetene Summe. Paulus schreibt einer Gemeinde, die ihn selbst beschenkt hatte, und kennt Hunger ebenso wie Überfluss. Gerade dieser Zusammenhang schützt vor dem Fehlschluss, ausbleibende Hilfe beweise zu wenig Glauben.
+- Beleg: Psalm 81,8–16 nach der Zählung der Vorlage; [Müllers Rückblick auf Psalm 81](https://www.georgemuller.org/uploads/4/8/6/5/48652749/georgemuller_book.pdf#page=86); Philipper 4,10–20.
+- Vorschlag: EN Müller took courage from a promise first spoken to Israel. Paul himself knew hunger as well as plenty (Philippians 4:12). Trusting God for our needs can also mean receiving help from a fellow believer. DE Müller schöpfte Mut aus einem Wort, das Gott zuerst an Israel gerichtet hatte. Paulus selbst kannte Hunger und Überfluss (Philipper 4,12). Gott für das Nötige zu vertrauen kann auch heissen, die Hilfe eines Mitchristen anzunehmen.
+- Gewicht: wichtig
+
+### Quellenprüfung
+
+- John Nelson Darby (1800–1882), anglikanischer Hintergrund und Trennung von 1848: [Manchester, Darby-Archiv](https://library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876606601631). Georg Müller (1805–1898): [Wisbech Museum, biografisches Verzeichnis](https://www.wisbechmuseum.org.uk/perch/resources/wisbechandfenlandmuseumtownshend-manuscriptcollectionedited-min.pdf#page=260), [Geldbach zum Konflikt in Bristol](https://www.bruederbewegung.de/pdf/geldbach.pdf#page=36). Die beiden Richtungen sind keine heute weltweit einheitlichen Verbände. Auch bei den offenen Brüdern bedeutet ‹offen› keine unterschiedslose Zulassung.
+- Zum deutschen Sprachraum: [Schweiz, Relinfo](https://www.relinfo.ch/lexikon/christentum/aeltere-und-evangelikale-freikirche/bruederbewegung-darbysten/), [Deutschland, Gerhard Jordy](https://www.bruederbewegung.de/pdf/jordyendzeiterwartung.pdf#page=6), [Österreich, religionsgeschichtliche Untersuchung über Steyr und die Wiener Vorgeschichte](https://uir.unisa.ac.za/bitstream/10500/1502/1/dissertation.pdf#page=77). Die historische Bezeichnung erlaubt keine Gleichsetzung heutiger österreichischer Freikirchen mit einer einzigen Richtung der Brüderbewegung.
+- F. F. Bruce: [biografisches Material zur Brüderbewegung](https://www.ffbruce.com/about-ff-bruce/), Kommentare zur [Apostelgeschichte](https://www.ffbruce.com/acts/), zum [Römerbrief](https://ivpress.com/romans-bruce) und zum [Hebräerbrief](https://www.ffbruce.com/hebrews/). Die Einstufung als einer der angesehensten Forscher ist ein Werturteil. Die Ablehnung eines akademischen Zugangsmonopols zum Dienst bedeutet keine Ablehnung theologischer Bildung.
+- Müllers eigene Aufzeichnungen liegen in verschiedenen gekürzten und bearbeiteten Fassungen vor, etwa [The Life of Trust](https://dev.gutenberg.org/files/27288/27288-h/27288-h.htm). Der Ausdruck ‹Leitwort› ist angesichts seiner mehrfachen Anwendung von Psalm 81 nachvollziehbar, kein von mir nachgewiesener offizieller Wahlspruch. Die konkrete Reichweite des Einflusses auf die gesamte evangelikale Welt bleibt eine Einschätzung.
+
+### Was hier fehlt
+
+#### Was 1848 auf dem Spiel stand
+
+**EN** In 1848 the dispute reached the question of whom the assembly at Bethesda in Bristol could welcome to break bread. How far did someone share responsibility for teaching held in a gathering they had attended elsewhere? Open Brethren generally stressed the responsibility of the local assembly to examine each person. Exclusive Brethren stressed that fellowship in one place could not be separated from the responsibility of assemblies elsewhere.
+
+**DE** 1848 entzündete sich der Streit auch an der Frage, wen die Bethesda-Gemeinde in Bristol zum Brotbrechen aufnehmen durfte. Wie weit trug ein Christ Verantwortung für eine Lehre, die in einer anderen von ihm besuchten Versammlung vertreten wurde? Offene Brüder betonten die Verantwortung der Ortsgemeinde, jeden Einzelnen zu prüfen. Geschlossene Brüder betonten, die Gemeinschaft an einem Ort lasse sich nicht von der Verantwortung der Versammlungen an anderen Orten trennen.
+
+#### Offen, geschlossen oder bundesfrei?
+
+**EN** In Switzerland and Germany you may encounter both Open and Exclusive Brethren. In Germany some assemblies also describe themselves as independent of any federation. Vienna too has a history of Brethren assemblies. When you visit, ask who may break bread and how the assembly decides whom to receive. The name on the door rarely tells the whole story.
+
+**DE** In der Schweiz und in Deutschland kannst du offenen und geschlossenen Brüdern begegnen. In Deutschland bezeichnen sich manche Brüdergemeinden auch als bundesfrei. Auch in Wien haben Brüderversammlungen eine lange Geschichte. Frag bei einem Besuch, wer am Brotbrechen teilnehmen kann und wie die Gemeinde über die Aufnahme entscheidet. Der Name am Eingang verrät dir darüber oft wenig.
+
+#### Wer bringt das Brot?
+
+**EN** When you pray for a family that cannot pay for groceries this week, remember the Philippians. They sent Paul what he needed (Philippians 4:14–18). Could the answer to your prayer begin with a visit and a bag of groceries?
+
+**DE** Wenn du für eine Familie betest, der diese Woche das Geld für Lebensmittel fehlt, denk an die Philipper. Sie schickten Paulus, was er brauchte (Philipper 4,14–18). Könnte die Antwort auf dein Gebet mit einem Besuch und einer gefüllten Einkaufstasche beginnen?
