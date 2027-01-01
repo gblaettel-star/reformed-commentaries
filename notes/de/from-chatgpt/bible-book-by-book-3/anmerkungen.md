@@ -519,3 +519,43 @@
 - Vorschlag EN: Every saving blessing God gives his people is found in Christ, and God’s purpose is to bring all things in heaven and on earth under him (Ephesians 1:10).
 - Vorschlag DE: Jede Segnung des Heils, die Gott seinem Volk schenkt, findet sich in Christus. Gott hat sich vorgenommen, alles im Himmel und auf der Erde unter Christus als Haupt zusammenzubringen (Epheser 1,10).
 - Gewicht: wichtig
+
+### Teil 50, Der Hintergrund
+- Im Englischen steht: Paul wrote from prison, probably in Rome, around AD 61–62, to the first church he planted in Europe.
+- Problem: Die römische Gefangenschaft und Datierung sind gut begründet. Der Ausdruck erste von ihm in Europa gegründete Gemeinde entspricht dem Bericht der Apostelgeschichte; er sollte jedoch nicht als erste christliche Gemeinde überhaupt in Europa verstanden werden. Die Apostelgeschichte erzählt nur die erste in Europa dokumentierte Gemeindegründung des Paulus.
+- Beleg: Apostelgeschichte 16,9–40; 28,14–16; Philipper 1,12–14; 4,22. ESV Global Study Bible, Introduction to Philippians (https://www.blueletterbible.org/esv-study-bible/new-testament/introductions/introduction-to-philippians.cfm).
+- Vorschlag EN: Paul wrote from prison, probably in Rome around AD 61–62, to the church at Philippi, the first recorded church he planted in Europe.
+- Vorschlag DE: Paulus schrieb um 61–62 n. Chr. aus dem Gefängnis, wahrscheinlich in Rom, an die Gemeinde in Philippi. Sie ist die erste Gemeindegründung des Paulus in Europa, von der die Apostelgeschichte berichtet.
+- Gewicht: kleiner Hinweis
+
+### Teil 50, Der Aufbau, Kapitel 2
+- Im Englischen steht: Paul calls them to humility, quoting what may be an early hymn: Christ, though in the form of God, emptied himself, took the form of a servant and became obedient to death on a cross, and God highly exalted him (Philippians 2:5–11).
+- Problem: Die vorsichtige Einordnung als mögliches frühchristliches Lied ist gut. Das Wort emptied kann aber gerade bei Lesern ohne theologisches Vorwissen den Eindruck erwecken, Christus habe seine Gottheit oder göttliche Eigenschaften abgelegt. Paulus beschreibt die Entäusserung durch das Annehmen der Knechtsgestalt und die Erniedrigung bis zum Kreuz, nicht durch einen Verlust der Gottheit.
+- Beleg: Philipper 2,6–8; Kolosser 2,9; Johannes 1,1.14; Bekenntnis 1689, 8.2.
+- Vorschlag EN: Paul calls them to humility, in what may be an early hymn: Christ, existing in the form of God, emptied himself by taking the form of a servant, without ceasing to be God. He humbled himself in obedience to death on a cross, and God highly exalted him (Philippians 2:5–11).
+- Vorschlag DE: Paulus ruft die Philipper zur Demut auf, in Worten, die aus einem frühchristlichen Lied stammen könnten. Christus war in Gottes Gestalt und entäusserte sich selbst, indem er Knechtsgestalt annahm, ohne aufzuhören, Gott zu sein. Er erniedrigte sich im Gehorsam bis zum Tod am Kreuz, und Gott hat ihn hoch erhoben (Philipper 2,5–11).
+- Gewicht: wichtig
+
+### Teil 50, Der Aufbau, Kapitel 3
+- Im Englischen steht: Paul counts all his former privileges as loss “because of the surpassing worth of knowing Christ Jesus my Lord” (Philippians 3:8).
+- Problem: Der Satz trifft den Wert der Erkenntnis Christi, lässt aber den entscheidenden Gegensatz in V. 9 unerwähnt: eigene Gerechtigkeit aus dem Gesetz gegenüber der Gerechtigkeit aus Gott durch den Glauben. Zudem strebt Paulus nach dem Ziel der Auferstehung, ohne sich schon für vollkommen zu halten.
+- Beleg: Philipper 3,4–14.
+- Vorschlag EN: Paul counts his former privileges as loss to gain Christ, not with his own righteousness from the law, but with righteousness from God through faith. Knowing Christ, he presses on towards the goal (Philippians 3:7–14).
+- Vorschlag DE: Paulus betrachtet seine früheren Vorrechte als Verlust, um Christus zu gewinnen. Er will nicht seine eigene Gerechtigkeit aus dem Gesetz haben, sondern die Gerechtigkeit aus Gott durch den Glauben. Weil er Christus kennt, strebt er dem Ziel entgegen (Philipper 3,7–14).
+- Gewicht: wichtig
+
+### Teil 50, Was das nicht bedeutet
+- Im Englischen steht: In context, Paul means that through Christ he can be content in hunger or plenty, in prison or freedom.
+- Problem: Die Abgrenzung von beliebigen persönlichen Erfolgszielen ist vorbildlich. Hunger und Überfluss nennt Paulus ausdrücklich, Gefangenschaft und Freiheit ergeben sich aus dem weiteren Briefkontext. Das Wort content sollte nicht auf ein blosses Gefühl der Zufriedenheit reduziert werden: Christus stärkt ihn, in allen diesen Situationen zu leben und seinen Dienst zu tun.
+- Beleg: Philipper 1,12–26; 4,10–14.18.
+- Vorschlag EN: In context, Paul means that Christ gives him strength to live faithfully and be content in every circumstance, whether hungry or well fed, whether in need or in plenty.
+- Vorschlag DE: Im Zusammenhang sagt Paulus, dass Christus ihm die Kraft gibt, in jeder Lage treu und zufrieden zu leben, ob er hungrig oder satt ist, ob er Mangel oder Überfluss hat.
+- Gewicht: kleiner Hinweis
+
+### Teil 50, Christus im Philipperbrief
+- Im Englischen steht: Philippians 2 is one of the greatest passages on the humiliation and exaltation of Christ, before whom every knee will bow.
+- Problem: Die Aussage stimmt. Der universale Kniefall mündet jedoch im Bekenntnis zu Jesus als Herrn zur Ehre Gottes des Vaters. Das greift Jesaja 45,23 auf und ist ein gewichtiger Hinweis auf Christi Gottheit. Es bedeutet nicht, dass alle Menschen gerettet werden.
+- Beleg: Philipper 2,9–11; Jesaja 45,21–25; Philipper 3,18–21.
+- Vorschlag EN: Philippians 2 shows the humiliation and exaltation of Christ: every knee will bow and every tongue confess that Jesus Christ is Lord, to the glory of God the Father.
+- Vorschlag DE: Philipper 2 zeigt die Erniedrigung und Erhöhung Christi. Jedes Knie wird sich beugen und jede Zunge bekennen, dass Jesus Christus Herr ist, zur Ehre Gottes des Vaters.
+- Gewicht: kleiner Hinweis
