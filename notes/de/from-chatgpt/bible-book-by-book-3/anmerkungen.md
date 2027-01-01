@@ -143,3 +143,51 @@
 - Vorschlag EN: On the Emmaus road Jesus showed how Moses and the Prophets testify to the Messiah’s necessary suffering and entrance into glory. The risen Lord commissions his disciples to proclaim repentance and forgiveness to all nations (Luke 24:26–27, 44–49).
 - Vorschlag DE: Auf dem Weg nach Emmaus zeigte Jesus, wie Mose und die Propheten vom notwendigen Leiden des Messias und seinem Eingang in die Herrlichkeit zeugen. Der Auferstandene sendet seine Jünger, um allen Völkern Busse und Vergebung zu verkündigen (Lukas 24,26–27.44–49).
 - Gewicht: wichtig
+
+### Teil 43, Einleitung
+- Im Englischen steht: John’s Gospel tells us why it was written: “that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in his name” (John 20:31).
+- Problem: Die Zusammenfassung ist ausgezeichnet. Das griechische Verb in 20,31 ist unterschiedlich überliefert (Präsenskonjunktiv bzw. Aoristkonjunktiv). Daraus wird bisweilen gefolgert, das Evangelium sei entweder zur Stärkung bereits Gläubiger oder zur Gewinnung neuer Gläubiger geschrieben. Diese scharfe Unterscheidung trägt die Verbform allein nicht. Der Text eignet sich für beide Zwecke; der Glaube richtet sich auf Person und Werk Jesu, und in seinem Namen haben Glaubende das Leben.
+- Beleg: Johannes 20,24–31; NET Bible, textkritische Anmerkung zu 20,31: https://www.biblegateway.com/passage/?search=John+20-21&version=NET.
+- Vorschlag EN: John states his purpose: to lead readers to faith in Jesus as the Christ and Son of God, and to strengthen that faith, so that through believing they may have life in his name (John 20:31).
+- Vorschlag DE: Johannes nennt sein Ziel: Er will seine Leser zum Glauben an Jesus als den Christus und Sohn Gottes führen und diesen Glauben stärken, damit sie durch den Glauben Leben in seinem Namen haben (Johannes 20,31).
+- Gewicht: kleiner Hinweis
+
+### Teil 43, Der Hintergrund
+- Im Englischen steht: Written by the apostle John, “the disciple whom Jesus loved”, probably in Ephesus around AD 85–95.
+- Problem: Die überlieferte Verfasserschaft und die späte Datierung sind plausible, klassische Positionen. Das Buch bezeichnet den geliebten Jünger als Zeugen und Verfasser, nennt ihn aber nicht namentlich als Johannes. Die Zuordnung ergibt sich aus den inneren Hinweisen und der frühen kirchlichen Überlieferung, besonders Irenäus, der auch Ephesus nennt. Die genaue Entstehungszeit und mögliche redaktionelle Beteiligung sind nicht ausdrücklich bezeugt. Der wörtliche Ausdruck für den geliebten Jünger lag in den bereitgestellten 1905-Stellen nicht in einer eindeutig passenden Form vor und ist daher ohne Zitatzeichen wiedergegeben.
+- Beleg: Johannes 13,23; 19,26–27; 20,2; 21,20–24; Irenäus, Adversus haereses 3.1.1.
+- Vorschlag EN: We understand the author to be the apostle John, the beloved disciple who bears witness in the Gospel (John 21:24). Early Christian tradition associates it with Ephesus; AD 85–95 is a common approximate dating.
+- Vorschlag DE: Wir verstehen den Apostel Johannes als Verfasser, den geliebten Jünger, der im Evangelium Zeugnis ablegt (Johannes 21,24). Die frühe Überlieferung verbindet das Buch mit Ephesus. Die Zeit um 85–95 n. Chr. ist eine verbreitete ungefähre Datierung.
+- Gewicht: kleiner Hinweis
+
+### Teil 43, Der Aufbau: Das Buch der Zeichen
+- Im Englischen steht: Seven signs, from turning water into wine to raising Lazarus, reveal Jesus’ glory.
+- Problem: Die klassische Zählung von sieben Zeichen ist nützlich, aber Johannes selbst nummeriert nur die ersten beiden ausdrücklich. Die übliche Auswahl umfasst Kana, die Heilung des Sohnes des königlichen Beamten, die Heilung am Teich Bethesda, die Speisung der Fünftausend, Jesu Gehen auf dem See, die Heilung des Blindgeborenen und die Auferweckung des Lazarus. Das Gehen auf dem See wird im Text nicht ausdrücklich Zeichen genannt; manche Ausleger rechnen stattdessen andere Zeichen ein. 20,30 erwähnt weitere, nicht niedergeschriebene Zeichen. Jesu Tod und Auferstehung bilden den eigentlichen Höhepunkt der Offenbarung seiner Herrlichkeit.
+- Beleg: Johannes 2,1–11; 4,46–54; 5,1–9; 6,1–21; 9,1–7; 11,1–44; 20,30–31.
+- Vorschlag EN: Seven mighty works in chapters 2–11 are commonly counted as signs, from the wedding at Cana to the raising of Lazarus. They reveal Jesus’ glory and point towards his death and resurrection, though the Gospel does not explicitly number all seven.
+- Vorschlag DE: In Kapitel 2–11 werden meist sieben Machttaten als Zeichen gezählt, von der Hochzeit in Kana bis zur Auferweckung des Lazarus. Sie offenbaren Jesu Herrlichkeit und weisen auf seinen Tod und seine Auferstehung hin. Das Evangelium nummeriert aber nicht ausdrücklich alle sieben.
+- Gewicht: kleiner Hinweis
+
+### Teil 43, Der Aufbau: Das Buch der Zeichen
+- Im Englischen steht: He speaks with Nicodemus and the Samaritan woman, and makes the first of seven “I am” claims, which continue into the Upper Room: the bread of life, the light of the world, the door, the good shepherd, the resurrection and the life, the way, the truth and the life, and the true vine.
+- Problem: Die Liste der sieben bildhaften Selbstbezeichnungen ist korrekt. Es handelt sich genauer um sieben verschiedene Ich-bin-Worte mit Prädikat bzw. Bild, nicht um die vollständige Anzahl aller Ich-bin-Aussagen. Johannes 8,58 enthält eine absolute Ich-bin-Aussage, die für die Offenbarung der ewigen Identität Jesu besonders wichtig ist; vgl. auch 8,24 und 13,19. Die Rede vom Weinstock gehört zu den Abschiedsreden, die genaue räumliche Zuordnung nach 14,31 ist offen.
+- Beleg: Johannes 6,35; 8,12.24.58; 10,7.11; 11,25; 13,19; 14,6.31; 15,1.
+- Vorschlag EN: Jesus uses seven memorable images in his ‘I am’ sayings: the bread of life, light, door, shepherd, resurrection and life, way and truth and life, and true vine. These do not exhaust his claims; his absolute ‘I am’ in John 8:58 also reveals his eternal identity.
+- Vorschlag DE: Jesus gebraucht in seinen Ich-bin-Worten sieben einprägsame Bilder: Brot des Lebens, Licht der Welt, Tür, guter Hirte, Auferstehung und Leben, Weg, Wahrheit und Leben sowie wahrer Weinstock. Damit sind seine Selbstbezeichnungen nicht erschöpft; besonders sein absolutes Ich bin in Johannes 8,58 offenbart seine ewige Identität.
+- Gewicht: wichtig
+
+### Teil 43, Der Aufbau: Das Buch der Herrlichkeit
+- Im Englischen steht: <strong>18–21 · The Book of Glory.</strong> His arrest, trial, crucifixion and resurrection.
+- Problem: Die Gliederung als vier Teile ist verständlich. Die verbreitete Bezeichnung Buch der Herrlichkeit umfasst jedoch meist bereits Kapitel 13–21, denn 13,1 kündigt Jesu Stunde an, 13,31–32 spricht von der Verherrlichung des Menschensohnes und 17,1 von der Stunde der gegenseitigen Verherrlichung des Vaters und des Sohnes. Die Gliederung sollte dementsprechend die Abschiedsreden in diesen zweiten Hauptteil einordnen oder Kapitel 18–21 schlicht Leiden und Auferstehung nennen.
+- Beleg: Johannes 12,23–33; 13,1.31–32; 17,1–5; 18–21.
+- Vorschlag EN: 13–21 · The Book of Glory. Jesus prepares his disciples for his departure (13–17), then is arrested, crucified and raised (18–21). His hour of suffering is also the hour of his glorification.
+- Vorschlag DE: 13–21 · Das Buch der Herrlichkeit. Jesus bereitet seine Jünger auf seinen Abschied vor (13–17). Dann wird er gefangen genommen, gekreuzigt und auferweckt (18–21). Die Stunde seines Leidens ist zugleich die Stunde seiner Verherrlichung.
+- Gewicht: kleiner Hinweis
+
+### Teil 43, Zum Wortlaut
+- Im Englischen steht: The story of the woman caught in adultery (John 7:53–8:11) is missing from the earliest manuscripts and appears in different places in later ones. Most scholars believe it was not part of John’s original Gospel, though it may well record a true event.
+- Problem: Die Darstellung ist ausgewogen und entspricht der vertretenen Auffassung. Wichtig ist die Präzision: Papyrus 66, Papyrus 75, Sinaiticus und Vaticanus enthalten die Erzählung nicht; in späteren Zeugen findet sie sich beispielsweise auch nach Lukas 21,38. Es gibt eine frühe Überlieferung solcher Begebenheiten, doch lässt sich daraus weder ihre Historizität noch ihr genauer ursprünglicher Wortlaut sicher feststellen. Die Textvariante darf nicht zum alleinigen Beleg für eine Lehre werden. Jesu Erbarmen und der Ruf zur Umkehr sind auch anderweitig sicher bezeugt.
+- Beleg: Johannes 7,52–8,12; Lukas 5,32; NET Bible, Anmerkung zu Lukas 21,38: https://bible.org/sites/bible.org/resources/netbible/luk21_notes.htm; Handschriftenübersicht: https://www.hcu.edu/wp-content/uploads/2024/07/2024-Berean-Series-Guide.pdf.
+- Vorschlag EN: The account is absent from the earliest witnesses and appears at different locations in later manuscripts. We therefore do not regard it as part of John’s original Gospel, although it may preserve an authentic episode. Our teaching rests on the securely attested text.
+- Vorschlag DE: Die Erzählung fehlt in den ältesten Textzeugen und erscheint in späteren Handschriften an verschiedenen Stellen. Wir zählen sie deshalb nicht zum ursprünglichen Johannesevangelium, obwohl sie eine wirkliche Begebenheit bewahren könnte. Unsere Lehre stützen wir auf den sicher bezeugten Schrifttext.
+- Gewicht: kleiner Hinweis
