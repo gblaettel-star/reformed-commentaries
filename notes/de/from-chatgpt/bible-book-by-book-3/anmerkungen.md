@@ -767,3 +767,51 @@
 - Vorschlag EN: There is one God and one mediator, the man Christ Jesus, who gave himself as a ransom for all (1 Timothy 2:5–6). No people or class has another way to God; salvation is found in Christ alone.
 - Vorschlag DE: Es gibt einen Gott und einen Mittler, den Menschen Christus Jesus, der sich selbst als Lösegeld für alle gegeben hat (1. Timotheus 2,5–6). Kein Volk und keine gesellschaftliche Gruppe hat einen anderen Weg zu Gott. Heil gibt es allein in Christus.
 - Gewicht: wichtig
+
+### Teil 55, Einleitung
+- Im Englischen steht: 2 Timothy is Paul’s last letter, written from a Roman prison shortly before his execution.
+- Problem: Das ist die gut begründete traditionelle Einordnung. Der Brief lässt Paulus mit seinem Tod rechnen und belegt Rom als Ort seiner Gefangenschaft. Dass dies sein letzter überhaupt geschriebener Brief war und wie kurz darauf die Hinrichtung erfolgte, ist jedoch nicht belegt. Es ist der letzte uns erhaltene Brief nach der üblichen Chronologie.
+- Beleg: 2. Timotheus 1,16–17; 4,6–9.16–21; https://www.esv.org/resources/esv-global-study-bible/introduction-to-2-timothy/.
+- Vorschlag EN: 2 Timothy is probably Paul’s last surviving letter, written from a Roman prison as he faced the prospect of death.
+- Vorschlag DE: Der zweite Timotheusbrief ist wahrscheinlich der letzte uns erhaltene Brief des Paulus. Er schrieb ihn aus einem römischen Gefängnis, als er mit seinem Tod rechnete.
+- Gewicht: kleiner Hinweis
+
+### Teil 55, Der Aufbau, Kapitel 2
+- Im Englischen steht: Entrust the teaching to faithful men who will teach others.
+- Problem: Die Stelle beschreibt die zuverlässige Weitergabe apostolischer Lehre über mehrere Generationen. Das griechische anthrōpois kann Menschen beider Geschlechter bezeichnen; das Wort allein beweist keine Beschränkung auf Männer. Die feste Position zu männlichen Ältesten sollte mit 1. Timotheus 2–3 begründet werden, nicht mit einer überengen Wiedergabe dieses Wortes.
+- Beleg: 2. Timotheus 2,2; 1. Timotheus 2,11–3,7; Titus 2,3–5.
+- Vorschlag EN: Entrust the teaching to faithful people who are able to teach others also.
+- Vorschlag DE: Vertraue die Lehre zuverlässigen Menschen an, die auch andere lehren können.
+- Gewicht: wichtig
+
+### Teil 55, Der Aufbau, Kapitel 2
+- Im Englischen steht: Rightly handle the word of truth.
+- Problem: Die Wiedergabe trifft den Sinn. Im Kontext ist das keine allgemeine Aufforderung zum Studium allein, sondern ein Gegenbild zu nutzlosen Wortstreitigkeiten und zur falschen Behauptung, die Auferstehung sei bereits geschehen. Das gibt der Auslegung besondere Verantwortung für die Gemeinde.
+- Beleg: 2. Timotheus 2,14–18.23–26.
+- Vorschlag EN: Handle the word of truth accurately, avoiding fruitless arguments and teaching that overturns the faith of others.
+- Vorschlag DE: Gehe sorgfältig und richtig mit dem Wort der Wahrheit um. Meide fruchtlose Streitereien und Lehren, die den Glauben anderer erschüttern.
+- Gewicht: kleiner Hinweis
+
+### Teil 55, Der Aufbau, Kapitel 3
+- Im Englischen steht: “All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness” (2 Timothy 3:16).
+- Problem: Das Zitat ist richtig und grundlegend. Im unmittelbaren Zusammenhang geht es um die heiligen Schriften, die Timotheus von Kindheit an kannte, vor allem das Alte Testament, das zur Rettung durch den Glauben an Christus weise machen kann. Der Grundsatz gilt für alle von Gott inspirierte Schrift; V. 16 allein benennt aber nicht die genaue Zusammensetzung des späteren neutestamentlichen Kanons. V. 17 nennt den Zweck der Unterweisung.
+- Beleg: 2. Timotheus 3,14–17; 2. Petrus 3,15–16; 1. Timotheus 5,18.
+- Vorschlag EN: Continue in the sacred writings, which make us wise for salvation through faith in Christ. All Scripture is God-breathed and equips God’s servant for every good work (2 Timothy 3:15–17).
+- Vorschlag DE: Bleibe bei den heiligen Schriften, die uns zur Rettung durch den Glauben an Christus weise machen. Alle Schrift ist von Gott eingegeben und rüstet Gottes Diener zu jedem guten Werk aus (2. Timotheus 3,15–17).
+- Gewicht: wichtig
+
+### Teil 55, Christus im 2. Timotheusbrief
+- Im Englischen steht: “If we are faithless, he remains faithful” (2 Timothy 2:13).
+- Problem: Isoliert kann das Zitat den Eindruck erwecken, Christus verspreche Rettung auch bei endgültiger Verleugnung. V. 12 warnt ausdrücklich vor Verleugnung. Christi Treue bedeutet, dass er sich selbst nicht verleugnen kann und sowohl seinen Verheissungen als auch seinen Warnungen treu bleibt. Die Bewahrung der wahrhaft Gläubigen ist damit vereinbar, nicht aber eine Zusage an unbussfertige Abtrünnige.
+- Beleg: 2. Timotheus 2,11–13.19; Matthäus 10,32–33; Bekenntnis 1689, 17.1–3.
+- Vorschlag EN: Even when we are faithless, Christ remains faithful to himself (2 Timothy 2:13). This assures us of his reliability, not of salvation apart from persevering faith; the preceding verse warns against denying him.
+- Vorschlag DE: Auch wenn wir untreu sind, bleibt Christus sich selbst treu (2. Timotheus 2,13). Das gibt uns Gewissheit über seine Verlässlichkeit, ist aber keine Zusage des Heils ohne bleibenden Glauben. Der vorhergehende Vers warnt davor, ihn zu verleugnen.
+- Gewicht: wichtig
+
+### Teil 55, Christus im 2. Timotheusbrief
+- Im Englischen steht: Christ “abolished death and brought life and immortality to light through the gospel” (2 Timothy 1:10).
+- Problem: Die Formulierung entspricht der Schrift. Gerade im Brief eines Mannes, der dem Tod entgegensieht, ist die Unterscheidung wichtig: Christus hat die Macht des Todes gebrochen, doch der leibliche Tod besteht bis zur endgültigen Auferstehung noch fort.
+- Beleg: 2. Timotheus 1,10; 4,6–8.18; 1. Korinther 15,25–26.54–57.
+- Vorschlag EN: Christ has broken the power of death and brought life and immortality to light through the gospel (2 Timothy 1:10). Even though believers still die, death cannot have the last word.
+- Vorschlag DE: Christus hat die Macht des Todes gebrochen und durch das Evangelium Leben und Unvergänglichkeit ans Licht gebracht (2. Timotheus 1,10). Auch wenn Gläubige noch sterben, hat der Tod nicht das letzte Wort.
+- Gewicht: kleiner Hinweis
