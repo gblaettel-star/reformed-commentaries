@@ -127,3 +127,51 @@
 - Vorschlag EN: Acts explicitly locates the Spirit’s extraordinary work in the disciples’ speaking and reports that the hearers understood their own languages. It does not require us to posit a separate miracle of hearing.
 - Vorschlag DE: Die Apostelgeschichte nennt ausdrücklich das aussergewöhnliche Wirken des Geistes beim Reden der Jünger und berichtet, dass die Zuhörer ihre eigenen Sprachen verstanden. Ein gesondertes Hörwunder müssen wir daraus nicht ableiten.
 - Gewicht: wichtig
+
+### Teil 3, Die ganze Geschichte
+- Im Englischen steht: So no text can be fully understood on its own.
+- Problem: Ein Text kann in seinem ursprünglichen Zusammenhang wirklich verstanden werden, auch wenn seine volle kanonische Tragweite erst im Licht späterer Offenbarung erkennbar wird. Die Formulierung darf den ersten Hörern kein echtes Verständnis absprechen und die grammatisch-historische Auslegung nicht relativieren.
+- Beleg: 5. Mose 29,29; Psalm 119,105; Lukas 24,25–27; 1. Petrus 1,10–12.
+- Vorschlag EN: A passage can be genuinely understood in its original setting, while its place and full significance in God’s unfolding plan become clearer as we read the whole Bible.
+- Vorschlag DE: Eine Stelle lässt sich in ihrem ursprünglichen Zusammenhang wirklich verstehen. Ihr Platz und ihre ganze Tragweite in Gottes sich entfaltendem Plan werden deutlicher, wenn wir die ganze Bibel lesen.
+- Gewicht: wichtig
+
+### Teil 3, Goldsworthy und Clowney
+- Im Englischen steht: Graeme Goldsworthy summed up the storyline as “God’s people in God’s place under God’s rule.”
+- Problem: Das bekannte Reich-Gottes-Schema stimmt inhaltlich mit Goldsworthys Ansatz überein. Die genaue Wortfassung (häufig auch mit Gottes Segen erweitert) sollte bei wörtlicher Kennzeichnung anhand einer konkreten Ausgabe gesichert werden. Auch bei Clowneys Übersicht sind die Bezüge gut biblisch begründet, aber die konkrete Liste ist eher eine Zusammenfassung als ein belegtes Einzelzitat.
+- Beleg: Graeme Goldsworthy, Gospel and Kingdom (1981); Edmund P. Clowney, The Unfolding Mystery: Discovering Christ in the Old Testament (1988).
+- Vorschlag EN: Graeme Goldsworthy’s kingdom framework can be summarized as God’s people in God’s place under God’s rule. Clowney likewise traces the growing portrait of Christ through the Old Testament.
+- Vorschlag DE: Graeme Goldsworthys Verständnis des Reiches lässt sich so zusammenfassen: Gottes Volk, an Gottes Ort, unter Gottes Herrschaft. Auch Clowney zeichnet nach, wie das Bild Christi im Alten Testament immer deutlichere Züge annimmt.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Alle Schriften
+- Im Englischen steht: Every part of the Old Testament says something about him, whether by promise, pattern, contrast or longing.
+- Problem: Lukas 24,27 sagt, dass Jesus in den Schriften das erklärte, was ihn betraf. Damit bezeugt er den christologischen Zusammenhang des ganzen Kanons, aber nicht, dass jede einzelne Stelle zwingend eine direkte christologische Aussage enthält.
+- Beleg: Lukas 24,27.44–47; Johannes 5,39.
+- Vorschlag EN: The Old Testament as a whole bears witness to Christ, by promises, patterns, contrasts and longings; not every detail is a direct reference to him.
+- Vorschlag DE: Das Alte Testament als Ganzes zeugt von Christus, durch Verheissungen, Vorbilder, Gegensätze und Sehnsucht. Nicht jede Einzelheit ist ein unmittelbarer Hinweis auf ihn.
+- Gewicht: wichtig
+
+### Teil 3, Der Zuchtmeister
+- Im Englischen steht: The word describes a household slave who supervised a child until he came of age.
+- Problem: Der paidagōgos war meist ein Sklave, der den Jungen beaufsichtigte und begleitete; nicht primär ein Lehrer. Paulus' Gedankengang ist heilsgeschichtlich: das Gesetz als Aufsicht bis Christus, nicht zwingend ein individueller Bekehrungsweg. Die Vorlage ist weitgehend gut; eine Präzisierung schützt vor einer verbreiteten Fehlanwendung.
+- Beleg: Galater 3,19–25; 4,1–7.
+- Vorschlag EN: The guardian was usually a household attendant or slave who supervised a boy. Paul uses the image chiefly to contrast the era of the law with the arrival of Christ and the maturity of sonship.
+- Vorschlag DE: Der Zuchtmeister war gewöhnlich ein Diener oder Sklave im Haushalt, der einen Jungen beaufsichtigte. Paulus gebraucht das Bild vor allem, um die Zeit des Gesetzes dem Kommen Christi und der mündigen Sohnschaft gegenüberzustellen.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Stiftshütte und Tempel
+- Im Englischen steht: the tabernacle points to Christ’s body and the heavenly sanctuary (John 2:21; Hebrews 9:24).
+- Problem: Johannes 2,21 spricht unmittelbar vom Tempel, nicht der Stiftshütte; die Verbindung ist aus der gemeinsamen Funktion begründbar. Hebräer 8–9 ist der direktere Beleg für den Schatten des himmlischen Heiligtums.
+- Beleg: Johannes 2,19–21; Hebräer 8,5; 9,11.23–24.
+- Vorschlag EN: The tabernacle foreshadows the heavenly sanctuary (Hebrews 8:5; 9:24), and the temple’s significance as God’s dwelling finds fulfilment in Christ’s body (John 2:21).
+- Vorschlag DE: Die Stiftshütte weist auf das himmlische Heiligtum voraus (Hebräer 8,5; 9,24). Die Bedeutung des Tempels als Gottes Wohnstätte findet ihre Erfüllung in Christi Leib (Johannes 2,21).
+- Gewicht: wichtig
+
+### Teil 3, Bundestheologie nach 1689
+- Im Englischen steht: Reformed biblical theology traces the story through the covenants: the covenant of works with Adam, and the one covenant of grace, revealed through the covenants with Noah, Abraham, Moses and David and fulfilled in the new covenant sealed with Christ’s blood.
+- Problem: Die Formulierung sagt nicht ausdrücklich, die alttestamentlichen Bündnisse seien Verwaltungen eines bereits geschlossenen Gnadenbundes; insofern ist sie nicht zwingend presbyterianisch. Sie kann aber so verstanden werden. Die klassische Particular-Baptist-Lesart unterscheidet den im Alten Testament fortschreitend verheissenen Gnadenbund von seinem geschichtlichen Inkrafttreten im neuen Bund. 1689 Kap. 7.3 spricht ausdrücklich von fortschreitender Offenbarung und ewiger Grundlage. Nicht alle heutigen reformierten Baptisten ziehen dieselben Folgerungen daraus.
+- Beleg: Bekenntnis von 1689, 7.2–3; Westminster 7.5–6; Jeremia 31,31–34; Galater 3,15–29; Hebräer 8,6–13; 9,15. https://en.wikisource.org/wiki/1689_Baptist_Confession_of_Faith
+- Vorschlag EN: In the Reformed Baptist understanding adopted here, the covenant of works with Adam was broken. The covenant of grace was promised and progressively revealed throughout the Old Testament, including through God’s covenants with Noah, Abraham, Moses and David, and established in history as the new covenant sealed with Christ’s blood. All believers in every age are saved by the grace of that one covenant.
+- Vorschlag DE: Nach der hier vertretenen reformiert-baptistischen Bundestheologie wurde der Bund der Werke mit Adam gebrochen. Der Bund der Gnade wurde im Alten Testament verheissen und fortschreitend offenbart, auch durch Gottes Bündnisse mit Noah, Abraham, Mose und David. In der Geschichte wurde er als neuer Bund geschlossen und mit Christi Blut besiegelt. Alle Gläubigen aller Zeiten werden durch die Gnade dieses einen Bundes gerettet.
+- Gewicht: wichtig
