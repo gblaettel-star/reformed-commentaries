@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<script src="display.js?v=5922"></script>
+<script src="display.js?v=5923"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#1d2937">
 <link rel="manifest" href="manifest.json">
@@ -287,7 +287,7 @@ html body #ts-sheet .ds-a.ds-a-classic{font-family:'EB Garamond',Georgia,serif!i
 .about-chevron{color:#c9a84c;font-size:1rem;transition:transform .2s;flex-shrink:0}
 .about-chevron.open{transform:rotate(90deg)}
 .about-body{overflow:hidden;max-height:0;transition:max-height .25s ease;background:#0e2236;padding:0 1rem}
-.about-body.open{max-height:1000px;padding:.9rem 1rem 1.2rem}
+.about-body.open{max-height:3000px;padding:.9rem 1rem 1.2rem}
 .about-body p{color:#7090b0;font-size:.82rem;line-height:1.75;margin-bottom:.8rem}
 .about-body p:last-child{margin-bottom:0}
 
@@ -605,6 +605,8 @@ html,body{overflow-x:clip;overscroll-behavior-x:none}
 /* The search panel's rows stop growing at 160%, so it still fits a phone's width at the largest sizes. */
 #sx-chips,#sx-chips2,#sx-body{zoom:min(var(--ts,1),1.6)}
 #sx-mode{zoom:min(var(--ts,1),1.5)}
+.row-en{font-size:.72em;font-style:italic;color:var(--muted);white-space:nowrap;margin-left:.25em}
+.home-note{color:var(--muted);font-style:italic;font-size:.95rem;padding:.7rem 1rem .5rem}
 .app-ver{white-space:normal!important}   /* may wrap at large text sizes */
 /* Verse-text tab, under the verse tab: shows the Bible words for the passage being read */
 #vtext-backdrop{position:fixed;inset:0;background:rgba(4,9,16,.55);z-index:110;opacity:0;pointer-events:none;transition:opacity .2s}
@@ -796,7 +798,7 @@ body.reading header{display:none}
 <div id="back-chip"><button id="bc-go" onclick="backChipGo()"></button><button class="bc-x" onclick="backChipHide()" aria-label="Dismiss">&#10005;</button></div>
 <div id="ts-backdrop" onclick="refBack();tsClose()"></div>
 <div id="ts-sheet" role="dialog" aria-label="Text and display">
-  <div class="pk-head"><span style="width:2.4rem"></span><span class="pk-title">Text &amp; Display</span>
+  <div class="pk-head"><span style="width:2.4rem"></span><span class="pk-title" data-de="Text und Darstellung">Text &amp; Display</span>
     <button class="vjump-close" onclick="refBack();tsClose()" aria-label="Close">&#10005;</button></div>
   <div class="ts-row">
     <button class="ts-step minus" onclick="tsStep(-1)" aria-label="Smaller">A&minus;</button>
@@ -804,23 +806,23 @@ body.reading header{display:none}
     <button class="ts-step plus" onclick="tsStep(1)" aria-label="Larger">A+</button>
   </div>
   <div class="ts-val" id="ts-val"></div>
-  <div class="ts-sample">&ldquo;Your word is a lamp to my feet and a light to my path.&rdquo; &mdash; Psalm 119:105</div>
-  <div class="ds-lbl">Typeface</div>
+  <div class="ts-sample" data-de="«Dein Wort ist Leuchte meinem Fusse und Licht für meinen Pfad» (Psalm 119,105)">&ldquo;Your word is a lamp to my feet and a light to my path.&rdquo; &mdash; Psalm 119:105</div>
+  <div class="ds-lbl" data-de="Schriftart">Typeface</div>
   <div class="ds-opts ds-three" id="ds-font">
     <button class="ds-opt" data-v="georgia" onclick="dsSet({font:'georgia'})"><span class="ds-a" style="font-family:Georgia,serif">Aa</span>Georgia</button>
-    <button class="ds-opt" data-v="classic" onclick="dsSet({font:'classic'})"><span class="ds-a ds-a-classic">Aa</span>Classic</button>
-    <button class="ds-opt" data-v="clear" onclick="dsSet({font:'clear'})"><span class="ds-a ds-a-clear">Aa</span>Clear</button>
+    <button class="ds-opt" data-v="classic" onclick="dsSet({font:'classic'})"><span class="ds-a ds-a-classic">Aa</span><span data-de="Klassisch">Classic</span></button>
+    <button class="ds-opt" data-v="clear" onclick="dsSet({font:'clear'})"><span class="ds-a ds-a-clear">Aa</span><span data-de="Klar">Clear</span></button>
   </div>
-  <button class="ds-toggle" id="ds-bold" onclick="dsSet({bold:!Display.get().bold})" aria-pressed="false"><span class="ds-box"></span>Heavier, bolder text</button>
-  <div class="ds-lbl">Colours</div>
+  <button class="ds-toggle" id="ds-bold" onclick="dsSet({bold:!Display.get().bold})" aria-pressed="false"><span class="ds-box"></span><span data-de="Kräftigere, fettere Schrift">Heavier, bolder text</span></button>
+  <div class="ds-lbl" data-de="Farben">Colours</div>
   <div class="ds-opts ds-three" id="ds-theme">
-    <button class="ds-opt" data-v="slate" onclick="dsSet({theme:'slate'})"><span class="ds-sw ds-sw-slate">Aa</span>Slate</button>
-    <button class="ds-opt" data-v="night" onclick="dsSet({theme:'night'})"><span class="ds-sw ds-sw-night">Aa</span>Night</button>
-    <button class="ds-opt" data-v="light" onclick="dsSet({theme:'light'})"><span class="ds-sw ds-sw-light">Aa</span>Light</button>
+    <button class="ds-opt" data-v="slate" onclick="dsSet({theme:'slate'})"><span class="ds-sw ds-sw-slate">Aa</span><span data-de="Schiefer">Slate</span></button>
+    <button class="ds-opt" data-v="night" onclick="dsSet({theme:'night'})"><span class="ds-sw ds-sw-night">Aa</span><span data-de="Nacht">Night</span></button>
+    <button class="ds-opt" data-v="light" onclick="dsSet({theme:'light'})"><span class="ds-sw ds-sw-light">Aa</span><span data-de="Hell">Light</span></button>
     <button class="ds-opt" data-v="sepia" onclick="dsSet({theme:'sepia'})"><span class="ds-sw ds-sw-sepia">Aa</span>Sepia</button>
-    <button class="ds-opt" data-v="contrast" onclick="dsSet({theme:'contrast'})"><span class="ds-sw ds-sw-contrast">Aa</span>High contrast</button>
+    <button class="ds-opt" data-v="contrast" onclick="dsSet({theme:'contrast'})"><span class="ds-sw ds-sw-contrast">Aa</span><span data-de="Hoher Kontrast">High contrast</span></button>
   </div>
-  <button class="ts-reset" onclick="tsSet(1.2);dsSet({theme:'slate',font:'georgia',bold:false})">Back to the normal look</button>
+  <button class="ts-reset" onclick="tsSet(1.2);dsSet({theme:'slate',font:'georgia',bold:false})" data-de="Zurück zur normalen Darstellung">Back to the normal look</button>
 </div>
 <div id="pk-backdrop" onclick="refBack();pkClose()"></div>
 <div id="pk-sheet" role="dialog" aria-label="Go to a passage">
@@ -845,8 +847,8 @@ body.reading header{display:none}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=5922"></script>
-<script src="semantic.js?v=5922"></script>
+<script src="scripture-links.js?v=5923"></script>
+<script src="semantic.js?v=5923"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1075,20 +1077,20 @@ const BOOKS = [
 ];
 
 var TOPIC_GROUPS = [
-  { id:'bible', title:'The Bible', sub:'Where Scripture came from and how to read it' },
-  { id:'god', title:'Knowing God', sub:'Father, Son and Holy Spirit, and what God is like' },
-  { id:'creation', title:'Creation, Humanity &amp; Sin', sub:'The world God made, who we are, and what went wrong' },
-  { id:'christ', title:'Jesus Christ', sub:'Who he is, how he lived, and why he died and rose' },
-  { id:'salvation', title:'Salvation', sub:'How God saves sinners, from first to last' },
-  { id:'church', title:'The Church', sub:'Its life, its worship and its history' },
-  { id:'story', title:'God&#39;s Plan &amp; the Last Things', sub:'Covenants, the kingdom and the end times' },
-  { id:'growth', title:'Growing in Christ', sub:'First steps, prayer, wisdom, obedience and faith under strain' },
-  { id:'heart', title:'The Heart &amp; Its Struggles', sub:'Temptation, anger, pride, worry, envy and the peace of Christ' },
-  { id:'family', title:'Relationships, Marriage &amp; Family', sub:'Friendship, forgiveness, sexuality, marriage and children' },
-  { id:'seasons', title:'Seasons of Life', sub:'Faith for every age, from childhood to old age' },
-  { id:'care', title:'Suffering &amp; Soul Care', sub:'Pain, grief, counsel and hope' },
-  { id:'world', title:'Work, Society &amp; Culture', sub:'Work, money, government, ethics and the arts' },
-  { id:'witness', title:'Sharing &amp; Defending the Faith', sub:'Evangelism, missions, hard questions and false teaching' },
+  { id:'bible', title:'The Bible', sub:'Where Scripture came from and how to read it', de:['Die Bibel', 'Woher die Schrift kommt und wie wir sie lesen'] },
+  { id:'god', title:'Knowing God', sub:'Father, Son and Holy Spirit, and what God is like', de:['Gott kennen', 'Vater, Sohn und Heiliger Geist und wie Gott ist'] },
+  { id:'creation', title:'Creation, Humanity &amp; Sin', sub:'The world God made, who we are, and what went wrong', de:['Schöpfung, Mensch und Sünde', 'Die Welt, die Gott schuf, wer wir sind und was zerbrochen ist'] },
+  { id:'christ', title:'Jesus Christ', sub:'Who he is, how he lived, and why he died and rose', de:['Jesus Christus', 'Wer er ist, wie er lebte und warum er starb und auferstand'] },
+  { id:'salvation', title:'Salvation', sub:'How God saves sinners, from first to last', de:['Die Rettung', 'Wie Gott Sünder rettet, vom Anfang bis zum Ende'] },
+  { id:'church', title:'The Church', sub:'Its life, its worship and its history', de:['Die Gemeinde', 'Ihr Leben, ihr Gottesdienst und ihre Geschichte'] },
+  { id:'story', title:'God&#39;s Plan &amp; the Last Things', sub:'Covenants, the kingdom and the end times', de:['Gottes Plan und die letzten Dinge', 'Die Bundesschlüsse, das Reich Gottes und die Endzeit'] },
+  { id:'growth', title:'Growing in Christ', sub:'First steps, prayer, wisdom, obedience and faith under strain', de:['In Christus wachsen', 'Erste Schritte, Gebet, Weisheit, Gehorsam und Glaube in schweren Zeiten'] },
+  { id:'heart', title:'The Heart &amp; Its Struggles', sub:'Temptation, anger, pride, worry, envy and the peace of Christ', de:['Das Herz und seine Kämpfe', 'Versuchung, Zorn, Stolz, Sorge, Neid und der Friede Christi'] },
+  { id:'family', title:'Relationships, Marriage &amp; Family', sub:'Friendship, forgiveness, sexuality, marriage and children', de:['Beziehungen, Ehe und Familie', 'Freundschaft, Vergebung, Sexualität, Ehe und Kinder'] },
+  { id:'seasons', title:'Seasons of Life', sub:'Faith for every age, from childhood to old age', de:['Lebensabschnitte', 'Glaube in jedem Alter, von der Kindheit bis ins hohe Alter'] },
+  { id:'care', title:'Suffering &amp; Soul Care', sub:'Pain, grief, counsel and hope', de:['Leid und Seelsorge', 'Schmerz, Trauer, Rat und Hoffnung'] },
+  { id:'world', title:'Work, Society &amp; Culture', sub:'Work, money, government, ethics and the arts', de:['Arbeit, Gesellschaft und Kultur', 'Beruf, Geld, Staat, Ethik und Kunst'] },
+  { id:'witness', title:'Sharing &amp; Defending the Faith', sub:'Evangelism, missions, hard questions and false teaching', de:['Den Glauben weitergeben und verteidigen', 'Evangelisation, Mission, schwierige Fragen und falsche Lehren'] },
 ];
 
 var currentBook = null;
@@ -1133,6 +1135,89 @@ var DE_STUDIES = { 'grace-and-effort': ['Aus Gnade mit ganzer Kraft', 'Heilig le
   'providence-of-god': ['Gottes Vorsehung', 'Die verborgene Hand, die alles hält'], 'pictures-of-god': ['Bilder für Gott', 'Wie Gott uns zeigt, wer er ist'], 'fear-of-the-lord': ['Die Furcht des Herrn', 'Liebende Ehrfurcht vor dem heiligen Gott'], 'creation-fall': ['Schöpfung und Sündenfall', 'Wie alles begann und warum unsere Welt zerbrochen ist'], 'what-is-man': ['Was ist der Mensch?', 'Was die Bibel über das Menschsein lehrt'], 'sin': ['Die Wahrheit über die Sünde', 'Was Sünde ist, was sie anrichtet und was Gott dagegen tut'], 'common-grace': ['Gottes Güte zu allen Menschen', 'Allgemeine Gnade in einer gefallenen Welt'], 'wonders-of-creation': ['Die Wunder der Schöpfung', 'Gottes Herrlichkeit in seiner Welt entdecken'], 'angels': ['Engel', 'Diener Gottes und Helfer seines Volkes'], 'big-story': ['Die grosse Geschichte der Bibel', 'Von Eden bis zum neuen Jerusalem'], 'word-of-god': ['Das Wort Gottes', 'Was die Heilige Schrift ist und weshalb sie genügt'], 'how-we-got-our-bible': ['Wie wir zu unserer Bibel kamen', 'Wie Gott sein Wort gab und bewahrte'], 'christ-old-testament': ['Christus im Alten Testament', 'Die messianischen Verheissungen aus jüdischer und christlicher Sicht'], 'reading-ot-well': ['Das Alte Testament gut lesen', 'Stiftshütte, Priester, Opfer, Feste und Gesetze im Licht Christi'], 'reading-nt-well': ['Das Neue Testament gut lesen', 'Seine Welt, Evangelien, Briefe und Visionen im Licht Christi'],
   'hermeneutics': ['Die Bibel richtig auslegen', 'Gottes Wort verstehen und anwenden'], 'bible-book-by-book': ['Die Bibel Buch für Buch', 'Ein kurzer Überblick über jedes Buch, mit Christus im Mittelpunkt'], 'the-church': ['Die Gemeinde', 'Gottes Familie'], 'pictures-of-the-church': ['Bilder der Gemeinde', 'Leib, Braut, Tempel, Herde und Familie'], 'baptism-and-supper': ['Taufe und Abendmahl', 'Die beiden Zeichen, die Christus seiner Gemeinde gab'], 'worship-lords-day': ['Der Gottesdienst und der Tag des Herrn', 'Gemeinsam Gott die Ehre geben'], 'preaching': ['Predigen', 'Gottes Wort treu verkündigen und aufmerksam hören'], 'spiritual-gifts': ['Die Gaben des Geistes', 'Gnade, die der ganzen Gemeinde zugutekommt'], 'leading-bible-study': ['Eine Bibelgruppe leiten', 'Gemeinsam Gottes Wort entdecken'], 'pastoral-care': ['Seelsorge in der Gemeinde', 'Kranke, Sterbende, Trauernde und Einsame begleiten'], 'elders-in-practice': ['Älteste im Dienst der Gemeinde', 'Älteste wählen, gemeinsam leiten, füreinander sorgen'], 'church-discipline': ['Gemeindezucht', 'Liebe, die zurechtweist und wieder aufhilft'] };
 Object.keys(DE_STUDIES).forEach(function(id) { DE_BOOK_NAMES[id] = DE_STUDIES[id][0]; });
+// German titles for the home screen of studies not translated yet. A study that moves to DE_STUDIES no longer needs its line here.
+var DE_TITLES = {
+  'denominations': ['Konfessionen', 'Die grossen christlichen Traditionen und was sie auszeichnet'],
+  'church-history': ['Kirchengeschichte', 'Zweitausend Jahre Gnade'],
+  'church-history-detail': ['Kirchengeschichte, ausführlich erzählt', 'Die Geschichte hinter der Geschichte, von Pfingsten bis heute'],
+  'covenant-theology': ['Bundestheologie', 'Das Rückgrat der reformierten biblischen Theologie'],
+  'kingdom-of-god': ['Das Reich Gottes', 'Gottes Herrschaft und die Hoffnung der Welt'],
+  'god-with-us': ['Gott bei seinem Volk', 'Vom Garten bis zur Stadt Gottes'],
+  'already-not-yet': ['Schon jetzt und noch nicht', 'Leben zwischen den Zeiten, in der Welt und im eigenen Herzen'],
+  'end-times': ['Modelle der Endzeit', 'Amillennialismus, Prämillennialismus und Postmillennialismus'],
+  'dispensational-distinctives': ['Was den Dispensationalismus ausmacht', 'Die dispensationalistische Sicht im Licht der Bibel'],
+  'judgment-and-hell': ['Gericht und Hölle', 'Gottes Gerechtigkeit und die Barmherzigkeit, die rettet'],
+  'fighting-sin': ['Der Kampf gegen Sünde und Versuchung', 'Der Sünde gestorben, für Gott lebendig'],
+  'idols-of-the-heart': ['Götzen des Herzens', 'Von falscher Anbetung zum lebendigen Gott'],
+  'attraction-conscience': ['Anziehung und ein reines Gewissen', 'Schönheit sehen, der Begierde widerstehen und frei von falscher Schuld leben'],
+  'anger': ['Zorn', 'Unser schneller Zorn und Gottes Langmut'],
+  'humility-pride': ['Demut und Stolz', 'Er muss wachsen, ich aber abnehmen'],
+  'the-tongue': ['Die Zunge', 'Worte, die verletzen, und Worte, die heilen'],
+  'envy-comparison': ['Neid und Vergleichen', 'Sich freuen, wenn andere gesegnet sind'],
+  'contentment-anxiety': ['Sorgen und Zufriedenheit', 'Das Geheimnis des Friedens in jeder Lage'],
+  'control-and-trust': ['Kontrolle und Vertrauen', 'Das Deine tun und das Übrige Gott überlassen'],
+  'responsibility-and-concern': ['Was ich tragen soll', 'Wofür ich verantwortlich bin und was mir nur am Herzen liegt'],
+  'fear-of-man': ['Menschenfurcht', 'Frei werden vom Urteil anderer'],
+  'courage': ['Mut', 'Das Richtige tun, auch wenn du Angst hast'],
+  'perfectionism': ['Perfektionismus und Selbstverurteilung', 'Fehler, der innere Kritiker und der Fürsprecher, der für uns eintritt'],
+  'busy-tired': ['Gehetzt, müde und rastlos', 'Eile, Erschöpfung und die Ruhe, die Christus gibt'],
+  'relationships': ['Gut miteinander umgehen', 'Biblische Grundsätze für jede Beziehung'],
+  'friendship-hospitality': ['Freundschaft und Gastfreundschaft', 'Unser Leben und unser Zuhause öffnen'],
+  'forgiveness-reconciliation': ['Vergebung und Versöhnung', 'Von Gott vergeben, einander vergeben'],
+  'grace-and-truth': ['Voller Gnade und Wahrheit', 'Menschen mit Gnade begegnen und an Gottes Massstab festhalten'],
+  'handling-conflict': ['Konflikte lösen', 'Frieden stiften zu Hause, bei der Arbeit und in der Gemeinde'],
+  'difficult-people': ['Mit schwierigen Menschen umgehen', 'Weisheit, Liebe und Grenzen, wenn das Miteinander schwerfällt'],
+  'biblical-sexuality': ['Sexualität, wie Gott sie gedacht hat', 'Gottes guter Plan für unseren Körper und unser Verlangen'],
+  'singleness': ['Als Single leben', 'Ganz in Christus, zu Hause in seiner Familie'],
+  'christian-marriage': ['Die christliche Ehe', 'Treue Liebe im Licht des Evangeliums'],
+  'divorce-remarriage': ['Scheidung und Wiederheirat', 'Wahrheit und Gnade, wenn eine Ehe zerbrochen ist'],
+  'biblical-manhood': ['Mann sein nach Gottes Plan', 'Stark sein für andere'],
+  'lies-men': ['Lügen, die Männer sich selbst erzählen', 'Und die Wahrheit, die sie frei macht'],
+  'biblical-womanhood': ['Frau sein nach Gottes Plan', 'Kraft und Würde in Christus'],
+  'lies-women': ['Lügen, die Frauen sich selbst erzählen', 'Und die Wahrheit, die sie frei macht'],
+  'christian-parenting': ['Christliche Erziehung', 'Kinder in der Furcht des Herrn grossziehen'],
+  'teaching-children': ['Kindern die Bibel nahebringen', 'Ihre Geschichte, ihre Wahrheiten und ihre Ethik, zu Hause und in der Gemeinde'],
+  'faith-preteens': ['Mit Jesus gross werden', 'Für Kinder von neun bis zwölf Jahren'],
+  'faith-teenagers': ['Als Teenager Jesus nachfolgen', 'Glaube, Identität und Druck in der Jugendzeit'],
+  'faith-young-adults': ['Glaube für junge Erwachsene', 'Wohin dein Leben führen soll'],
+  'faith-midlife': ['Treu in der Mitte des Lebens', 'Wenn das Leben randvoll ist'],
+  'ageing-parents': ['Für alte Eltern sorgen', 'Vater und Mutter ehren bis zuletzt'],
+  'growing-old': ['Gut alt werden', 'Frucht bringen bis zuletzt'],
+  'christian-suffering': ['Wenn Christen leiden', 'Mitten im Feuer von Gott gehalten'],
+  'disappointment-waiting': ['Enttäuschung und Warten', 'Hoffnung, wenn das Leben anders kam als erhofft'],
+  'depression': ['Depression und Glaube', 'Licht und Hilfe im dunklen Tal'],
+  'shame': ['Scham', 'Das Gefühl, dass mit dir selbst etwas nicht stimmt'],
+  'regret-past': ['Wenn die Vergangenheit dich nicht loslässt', 'Reue über das, was nicht mehr zu ändern ist'],
+  'eating-disorders': ['Essstörungen', 'Hoffnung und Hilfe für Betroffene und alle, die sie lieben'],
+  'labels-and-the-soul': ['Etiketten und die Seele', 'Psychologische Diagnosen im Licht der Schrift'],
+  'biblical-counseling': ['Biblische Seelsorge', 'Mit Gottes Wort für Menschen sorgen'],
+  'losing-a-baby': ['Wenn ein Baby stirbt', 'Fehlgeburt, Totgeburt und der Verlust eines kleinen Kindes'],
+  'death-dying-heaven': ['Sterben, Tod und Himmel', 'Hoffnung angesichts des letzten Feindes'],
+  'hope': ['Hoffnung', 'Unsere Hoffnungen für dieses Leben und die lebendige Hoffnung'],
+  'christian-work': ['Als Christ im Beruf', 'Arbeit, Berufung und die Ehre Gottes'],
+  'leadership': ['Leiten nach Gottes Herzen', 'Gottes gute Ordnung, von der Familie bis zum Staat'],
+  'christian-business': ['Ein Unternehmen für Christus führen', 'Mitarbeiter, Kunden, Lieferanten, Geldgeber und Gewinn vor Gott'],
+  'project-management': ['Projekte leiten vor Gott', 'Ein biblischer Wegweiser für Projektleiter'],
+  'money-stewardship': ['Geld und Besitz', 'Reichtum, Grosszügigkeit und das Reich Gottes'],
+  'christian-and-world': ['Als Christ in dieser Welt leben', 'Bürger des Himmels, Nächste auf der Erde'],
+  'bible-and-government': ['Die Bibel und der Verfassungsstaat', 'Welche Gedanken aus der Schrift stammen und welche aus der Philosophie'],
+  'biblical-ethics': ['Biblische Ethik und das moderne Denken', 'Was Gott sagt, was unsere Zeit glaubt und wie es dazu kam'],
+  'life-ethics': ['Ethik am Anfang und am Ende des Lebens', 'Jedes Leben ist ein Geschenk Gottes'],
+  'technology-mind': ['Technik und christliches Denken', 'Werkzeuge gebrauchen, ohne von ihnen beherrscht zu werden'],
+  'arts': ['Musik und Kunst', 'Gottes Geschenk der Schönheit und unser Auftrag, selbst zu gestalten'],
+  'evangelism': ['Evangelisation', 'Menschen verstehen und das Evangelium weitergeben'],
+  'missions-nations': ['Mission und die Völker', 'Es werden dich preisen die Völker, o Gott'],
+  'persecuted-church': ['Die verfolgte Kirche', 'Leiden um des Namens Christi willen'],
+  'apologetics': ['Gute Gründe für den Glauben', 'Den christlichen Glauben verteidigen und einladend erklären'],
+  'philosophy-worldview': ['Philosophie und das biblische Weltbild', 'Die grossen Fragen und die Antworten der Schrift'],
+  'faith-science': ['Glaube und Naturwissenschaft', 'Zwei Bücher, ein Autor'],
+  'contemporary-false-teaching': ['Falsche Lehren heute', 'Die Geister prüfen im 21. Jahrhundert'],
+  'positions': ['Unsere Standpunkte auf einen Blick', 'Was dieser Kommentar zu jeder Frage vertritt'] };
+// A book's or study's title and subtitle in the language chosen; studies still in English say so.
+function bTitle(b) { return LANG !== 'de' ? b.title : (DE_STUDIES[b.id] || DE_TITLES[b.id] || [])[0] || (b.id === 'psalms' ? 'Psalmen' : DE_BOOK_NAMES[b.id]) || b.title; }
+function bSub(b) { return LANG !== 'de' ? b.subtitle : (DE_STUDIES[b.id] || DE_TITLES[b.id] || [])[1] || b.subtitle; }
+function enTag(b) { return LANG === 'de' && !DE_BOOKS[b.id] ? ' <small class="row-en">Englisch</small>' : ''; }
+function gTitle(g) { return LANG === 'de' ? g.de[0] : g.title; }
 var DE_PART = null;   // { id, data } for a partly translated book read in German
 var curLang = 'en';   // the language of the chapter now shown
 var ELB_CITATION = 'Bibeltext: Elberfelder Bibel 1905 (gemeinfrei), in Schweizer Rechtschreibung.';
@@ -1223,7 +1308,12 @@ function langBtnUpdate() {
   b.textContent = de ? 'EN' : 'DE';
   b.setAttribute('aria-label', de ? 'Read in English' : 'Auf Deutsch lesen');
   b.setAttribute('lang', de ? 'en' : 'de');
-  document.querySelectorAll('#bar-nav [data-de]').forEach(function(s){ s.textContent = s.getAttribute(LANG === 'de' ? 'data-de' : 'data-en'); });
+  document.querySelectorAll('#bar-nav [data-de],#ts-sheet [data-de]').forEach(function(s){
+    if (!s.hasAttribute('data-en')) s.setAttribute('data-en', s.textContent);
+    s.textContent = s.getAttribute(LANG === 'de' ? 'data-de' : 'data-en');
+  });
+  document.getElementById('ts-sheet').lang = document.getElementById('bar').lang = L('en-GB', 'de');
+  if (!document.body.classList.contains('reading') && homeLang !== LANG) homeTurn();
   if (!document.body.classList.contains('reading')) barHomeLabel();
 }
 // Is the chapter on the screen one that can be read in German?
@@ -1238,8 +1328,9 @@ function langTap() {
   LANG = LANG === 'de' ? 'en' : 'de';
   try { localStorage.setItem('lang', LANG); } catch (e) {}
   langBtnUpdate();
+  if (!document.body.classList.contains('reading')) return;   // the home screen itself has turned over
   bmToast(LANG === 'en' ? 'Chapters will open in English.'
-    : (document.body.classList.contains('reading') ? 'Dies gibt es noch nicht auf Deutsch. ' : '') + 'Kapitel \u00f6ffnen sich auf Deutsch, wo es sie gibt.');
+    : 'Dies gibt es noch nicht auf Deutsch. Kapitel \u00f6ffnen sich auf Deutsch, wo es sie gibt.');
 }
 
 function curChap(k) { return (curLang === 'de' && DE_PART && currentBook && DE_PART.id === currentBook.id && DE_PART.data[k]) || currentData[k]; }
@@ -1939,10 +2030,10 @@ function moOpen() {
   document.getElementById('mo-x').textContent = L('Close', 'Schliessen');
   document.getElementById('mo-list').innerHTML =
     it('tsOpen()', L('Text &amp; display', 'Text und Darstellung'), L('Size, lettering and colours', 'Gr\u00f6sse, Schrift und Farben'))
-    + it("barGo('bm')", L('Bookmarks', 'Lesezeichen'), LANG === 'de' ? '' : bmCountLabel())
+    + it("barGo('bm')", L('Bookmarks', 'Lesezeichen'), bmCountLabel())
     + it("barGo('ref')", L('Reference', 'Nachschlagen (Englisch)'), L('Dictionary, people, timeline, creeds and more', 'W\u00f6rterbuch, Personen, Zeittafel, Bekenntnisse'))
-    + it("trailPlain=true;openBook('positions')", L('Where We Stand', 'Unsere Positionen (Englisch)'), L('Our positions at a glance', ''))
-    + it("barGo('prayer')", L('Monthly Prayer', 'Monatsgebet (Englisch)'), '')
+    + it("trailPlain=true;openBook('positions')", L('Where We Stand', 'Unsere Standpunkte (Englisch)'), L('Our positions at a glance', ''))
+    + it("barGo('prayer')", L('Monthly Prayer', 'Gebet f\u00fcr jeden Monat (Englisch)'), '')
     + it("showHome();dlToggle();window.scrollTo(0,document.body.scrollHeight)", L('Offline reading', 'Offline lesen'), L('Keep everything on this device', 'Alles auf diesem Ger\u00e4t speichern'));
   document.getElementById('mo-backdrop').classList.add('open');
   document.getElementById('mo-sheet').classList.add('open');
@@ -2034,13 +2125,14 @@ function tsStep(d) { tsSet(tsGet() + d * 0.05); }
   ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(function (t) { r.addEventListener(t, function () { drag = false; }); });
 })();
 /* Typeface, heavier text and colour scheme (display.js applies them on every page). */
-var DS_NAMES = { slate: 'Slate', night: 'Night', light: 'Light', sepia: 'Sepia', contrast: 'High contrast' };
+var DS_NAMES = { slate: 'Slate', night: 'Night', light: 'Light', sepia: 'Sepia', contrast: 'High contrast' },
+    DS_NAMES_DE = { slate: 'Schiefer', night: 'Nacht', light: 'Hell', sepia: 'Sepia', contrast: 'Hoher Kontrast' };
 function tsHomeLabel(v) {
   var d = window.Display ? Display.get() : { theme: 'slate', font: 'georgia', bold: false };
   var bits = [Math.round((v || tsGet()) * 100) + '%'];
-  if (d.theme !== 'slate') bits.push(DS_NAMES[d.theme]);
-  if (d.font !== 'georgia') bits.push(d.font === 'clear' ? 'Clear' : 'Classic');
-  if (d.bold) bits.push('Bold');
+  if (d.theme !== 'slate') bits.push(L(DS_NAMES, DS_NAMES_DE)[d.theme]);
+  if (d.font !== 'georgia') bits.push(d.font === 'clear' ? L('Clear', 'Klar') : L('Classic', 'Klassisch'));
+  if (d.bold) bits.push(L('Bold', 'Fett'));
   return bits.join(' · ');
 }
 function dsSync() {
@@ -2078,7 +2170,7 @@ function tsClose() {
    persistent data cache (sw.js DATA_CACHE), which survives app updates. ── */
 var DL_CACHE = 'commentaries-data';
 var dlBusy = false, dlNote = '';
-function dlFiles() { return BOOKS.map(function(b){ return 'data/' + b.id + '.json'; }).concat(['data/glossary.json', 'data/study-links.json', 'data/hard-sayings.json', 'data/miracles.json']); }
+function dlFiles() { return BOOKS.map(function(b){ return 'data/' + b.id + '.json'; }).concat(['data/glossary.json', 'data/study-links.json', 'data/hard-sayings.json', 'data/miracles.json'], LANG === 'de' ? Object.keys(DE_BOOKS).concat('stale').map(function(id){ return 'data/de/' + id + '.json'; }) : []); }
 function dlToggle() {
   var b = document.getElementById('dl-body'), c = document.getElementById('dl-chevron');
   var open = !b.classList.contains('open');
@@ -2091,22 +2183,24 @@ function dlStatus(txt, ok) {
 function dlRefresh() {
   var t = document.getElementById('dl-text'), btn = document.getElementById('dl-btn');
   if (!t || dlBusy) return;
-  if (!window.caches) { t.textContent = 'Offline saving is not available in this browser.'; return; }
+  if (!window.caches) { t.textContent = L('Offline saving is not available in this browser.', 'Dieser Browser kann nichts f\u00fcr das Lesen ohne Internet speichern.'); return; }
   caches.open(DL_CACHE).then(function(c){ return c.keys(); }).then(function(keys){
     var have = {}; keys.forEach(function(r){ have[new URL(r.url).pathname.replace(/^.*\/data\//, 'data/')] = 1; });
     var files = dlFiles(), n = files.filter(function(f){ return have[f]; }).length;
     var note = dlNote; dlNote = '';
     var rm = document.getElementById('dl-remove'); if (rm) rm.style.display = keys.length ? 'block' : 'none';
     if (n >= files.length) {
-      t.innerHTML = 'Everything is saved on this device: all ' + BOOKS.length + ' books and studies can be read without a connection. Updates still arrive automatically when you are online.';
-      btn.textContent = 'Download again'; btn.disabled = false;
-      dlStatus('saved');
+      t.innerHTML = L('Everything is saved on this device: all ' + BOOKS.length + ' books and studies can be read without a connection. Updates still arrive automatically when you are online.',
+        'Alles ist auf diesem Ger\u00e4t gespeichert. Du kannst alle ' + BOOKS.length + ' B\u00fccher und Studien ohne Internet lesen, auf Englisch und, wo es sie gibt, auf Deutsch. Neuerungen kommen von selbst, sobald du wieder online bist.');
+      btn.textContent = L('Download again', 'Noch einmal herunterladen'); btn.disabled = false;
+      dlStatus(L('saved', 'gespeichert'));
     } else {
-      t.textContent = note + (n ? n + ' of ' + files.length + ' are saved so far. ' : '') + 'Save every book and study on this device (about 24 MB) so the whole app works without a connection, on a flight or wherever there is no signal.';
-      btn.textContent = n ? 'Download the rest' : 'Download everything'; btn.disabled = false;
-      dlStatus(n ? n + ' / ' + files.length + ' saved' : 'not saved');
+      t.textContent = note + (n ? L(n + ' of ' + files.length + ' are saved so far. ', n + ' von ' + files.length + ' sind schon gespeichert. ') : '') + L('Save every book and study on this device (about 24 MB) so the whole app works without a connection, on a flight or wherever there is no signal.',
+        'Speichere alle B\u00fccher und Studien auf diesem Ger\u00e4t, auf Englisch und auf Deutsch (rund 35 MB). Dann kannst du \u00fcberall lesen, auch im Flugzeug oder ohne Empfang.');
+      btn.textContent = n ? L('Download the rest', 'Den Rest herunterladen') : L('Download everything', 'Alles herunterladen'); btn.disabled = false;
+      dlStatus(n ? n + ' / ' + files.length + L(' saved', ' gespeichert') : L('not saved', 'nicht gespeichert'));
     }
-  }).catch(function(){ t.textContent = 'Offline saving is not available here.'; });
+  }).catch(function(){ t.textContent = L('Offline saving is not available here.', 'Hier l\u00e4sst sich nichts f\u00fcr das Lesen ohne Internet speichern.'); });
 }
 function dlStart() {
   if (dlBusy || !window.caches) return;
@@ -2125,7 +2219,7 @@ function dlStart() {
       var f = files[next++];
       return c.add(f).catch(function(){ failed++; }).then(function(){
         done++;
-        t.textContent = 'Downloading… ' + done + ' of ' + files.length;
+        t.textContent = L('Downloading… ' + done + ' of ' + files.length, 'Wird geladen … ' + done + ' von ' + files.length);
         dlStatus(done + ' / ' + files.length);
         bar.firstChild.style.width = Math.round(100 * done / files.length) + '%';
         return step();
@@ -2134,7 +2228,7 @@ function dlStart() {
     return Promise.all([step(), step(), step(), step()]);
   }).then(function(){
     dlBusy = false; bar.style.display = 'none';
-    if (failed) { dlStatus('incomplete'); t.textContent = failed + ' could not be downloaded (check the connection). Tap to try again.'; btn.textContent = 'Try again'; btn.disabled = false; }
+    if (failed) { dlStatus(L('incomplete', 'unvollst\u00e4ndig')); t.textContent = L(failed + ' could not be downloaded (check the connection). Tap to try again.', failed + (failed === 1 ? ' Datei konnte' : ' Dateien konnten') + ' nicht geladen werden. Pr\u00fcfe die Verbindung und versuche es noch einmal.'); btn.textContent = L('Try again', 'Noch einmal versuchen'); btn.disabled = false; }
     else dlRefresh();
     if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
   });
@@ -2144,12 +2238,13 @@ function dlStart() {
    the app itself, bookmarks and settings stay; anything can be downloaded again). */
 function dlRemove() {
   if (dlBusy || !window.caches) return;
-  if (!confirm('Remove the saved books and studies from this device?\n\nThe app, your bookmarks and settings stay. You will need a connection to read until you download them again.')) return;
+  if (!confirm(L('Remove the saved books and studies from this device?\n\nThe app, your bookmarks and settings stay. You will need a connection to read until you download them again.',
+    'Die gespeicherten B\u00fccher und Studien von diesem Ger\u00e4t entfernen?\n\nDie App, deine Lesezeichen und Einstellungen bleiben. Zum Lesen brauchst du dann Internet, bis du sie wieder herunterl\u00e4dst.'))) return;
   var est = function(){ return (navigator.storage && navigator.storage.estimate) ? navigator.storage.estimate().then(function(e){ return e.usage || 0; }).catch(function(){ return 0; }) : Promise.resolve(0); };
   var before = 0;
   est().then(function(u){ before = u; return caches.delete(DL_CACHE); }).then(est).then(function(after){
     var mb = Math.round((before - after) / 1048576);
-    dlNote = 'Removed from this device' + (mb > 0 ? ' (about ' + mb + ' MB freed)' : '') + '. ';
+    dlNote = L('Removed from this device', 'Von diesem Ger\u00e4t entfernt') + (mb > 0 ? L(' (about ' + mb + ' MB freed)', ' (rund ' + mb + ' MB frei geworden)') : '') + '. ';
     dlRefresh();
   }).catch(function(){ dlRefresh(); });
 }
@@ -2169,10 +2264,10 @@ function showVersion() {
       return r.text().then(function(txt){
         var live = (txt.match(/commentaries-v(\d+)/) || [])[1];
         var d = mod ? new Date(mod) : null;
-        var when = d ? d.toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) + ', ' + d.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' }) : '';
+        var when = d ? d.toLocaleDateString(L(undefined, 'de-CH'), { day: 'numeric', month: 'short', year: 'numeric' }) + ', ' + d.toLocaleTimeString(L(undefined, 'de-CH'), { hour: '2-digit', minute: '2-digit' }) : '';
         if (!mine) mine = live;
         var line = 'Version ' + mine + (live === mine && when ? ' · ' + when : '');
-        if (live && mine && live !== mine) line += ' · version ' + live + ' is ready — close and reopen the app';
+        if (live && mine && live !== mine) line += L(' · version ' + live + ' is ready — close and reopen the app', ' · Version ' + live + ' ist bereit. Schliesse die App und \u00f6ffne sie neu.');
         el.textContent = line;
       });
     });
@@ -3077,13 +3172,13 @@ function homeContinue() {
   var card = document.getElementById('home-cont-card');
   if (!b) { el.innerHTML = ''; if (card) card.style.display = 'none'; return; }
   if (card) card.style.display = '';
-  var k = localStorage.getItem(id + '-pos'), where = b.title;
+  var k = localStorage.getItem(id + '-pos'), where = bTitle(b);
   var v = k !== null ? +(localStorage.getItem(id + '-' + k + '-verse') || 0) : 0;
-  if (k !== null && +k > 0) where = (id === 'psalms' ? 'Psalm ' : b.title + ' ') + k + (v ? ':' + v : '');
-  else if (k === '0') where = b.title + ' · Introduction';
+  if (k !== null && +k > 0) where = (id === 'psalms' ? 'Psalm ' : bTitle(b) + ' ') + k + (v ? L(':', ',') + v : '');
+  else if (k === '0') where = bTitle(b) + L(' · Introduction', ' · Einleitung');
   // One plain row, like the others below it
   el.innerHTML = '<div class="section-toggle home-cont-row" role="button" tabindex="0" onclick="continueReading(\'' + id + '\')">'
-    + '<span class="section-title">Continue reading</span>'
+    + '<span class="section-title">' + L('Continue reading', 'Weiterlesen') + '</span>'
     + '<span class="section-count">' + where + '</span><span class="section-chevron">&#8250;</span></div>';
 }
 // Back to the exact place last read: same book, chapter and scroll position.
@@ -3161,15 +3256,15 @@ function stMark() {
   });
   if (n.dataset.cur === cur) return;
   n.dataset.cur = cur;
-  document.getElementById('st-cur').innerHTML = TOPIC_GROUPS.find(function(g) { return g.id === cur; }).title;
+  document.getElementById('st-cur').innerHTML = gTitle(TOPIC_GROUPS.find(function(g) { return g.id === cur; }));
 }
 // All the sections, in the same panel as the Bible books. Choosing one scrolls the full list there.
 function stOpen() {
-  pk.step = 'studies'; pkTitle('Studies');
+  pk.step = 'studies'; pkTitle(L('Studies', 'Studien'));
   var cur = document.getElementById('st-nav').dataset.cur, l = document.getElementById('pk-body');
-  l.lang = 'en-GB';
+  l.lang = L('en-GB', 'de');
   l.innerHTML = TOPIC_GROUPS.map(function(g) {
-    return '<button class="pk-b' + (g.id === cur ? ' here' : '') + '" onclick="pkClose();stJump(\'' + g.id + '\')">' + g.title + '</button>';
+    return '<button class="pk-b' + (g.id === cur ? ' here' : '') + '" onclick="pkClose();stJump(\'' + g.id + '\')">' + gTitle(g) + '</button>';
   }).join('');
   document.getElementById('pk-foot').innerHTML = '';
   pkShow(); l.scrollTop = 0;
@@ -3192,160 +3287,181 @@ function stBack(y) {
   window.scrollTo(0, scrollY + stY(b) + y);
 }
 
+// The home screen in the other language: the same sections stay open, at the same place; a download goes on.
+var homeLang = null;
+function homeTurn() {
+  var open = ['ot','nt','st','ref','prayer','bm'].filter(function(id) { return document.querySelector('#sec-' + id + ' .section-chevron.open'); });
+  var ab = document.querySelector('#about-body.open'), dl = document.querySelector('#dl-body.open'), y = scrollY;
+  var busy = dlBusy && [document.getElementById('dl-body'), document.getElementById('dl-status')];
+  buildHome();
+  if (busy) { document.getElementById('dl-body').replaceWith(busy[0]); document.getElementById('dl-status').replaceWith(busy[1]); if (dl) document.getElementById('dl-chevron').classList.add('open'); }
+  else if (dl) dlToggle();
+  if (ab) toggleAbout();
+  open.forEach(function(id) { document.getElementById('body-' + id).style.maxHeight = 'none'; document.querySelector('#sec-' + id + ' .section-chevron').classList.add('open'); });
+  window.scrollTo(0, y); stMark();
+}
 function buildHome() {
+  homeLang = LANG; document.getElementById('home-screen').lang = L('en-GB', 'de');
   var ot = BOOKS.filter(b => b.testament === 'OT');
   var nt = BOOKS.filter(b => b.testament === 'NT');
   var st = BOOKS.filter(b => b.group);
   var stHtml = TOPIC_GROUPS.map(function(g) {
     var list = st.filter(b => b.group === g.id);
     if (!list.length) return '';
-    return '<div class="group-hd" id="st-' + g.id + '"><div class="group-title">' + g.title + '</div>'
-      + '<div class="group-sub">' + g.sub + '</div></div>' + list.map(row).join('');
+    return '<div class="group-hd" id="st-' + g.id + '"><div class="group-title">' + gTitle(g) + '</div>'
+      + '<div class="group-sub">' + (LANG === 'de' ? g.de[1] : g.sub) + '</div></div>' + list.map(row).join('');
   }).join('');
   // A line that stays at the top and names the section on screen; a tap lists all the sections
-  stHtml = '<button type="button" class="st-nav" id="st-nav" onclick="stOpen()" aria-label="Choose a section"><span id="st-cur"></span>'
+  stHtml = '<button type="button" class="st-nav" id="st-nav" onclick="stOpen()" aria-label="' + L('Choose a section', 'Abschnitt w\u00e4hlen') + '"><span id="st-cur"></span>'
     + '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>' + stHtml;
 
-  var refHtml = ''
+  var refHtml = (LANG === 'de' ? '<div class="home-note">Diese Seiten gibt es bisher nur auf Englisch.</div>' : '')
     + '<div class="book-row" onclick="window.location.href=\'timeline.html\'">'
-    + '<div class="row-name">Bible Timeline &amp; Maps</div>'
-    + '<div class="row-sub">From the patriarchs to the apostles, with maps of the lands and journeys</div>'
+    + '<div class="row-name">' + L('Bible Timeline &amp; Maps', 'Zeittafel und Karten zur Bibel') + '</div>'
+    + '<div class="row-sub">' + L('From the patriarchs to the apostles, with maps of the lands and journeys', 'Von den Erzvätern bis zu den Aposteln, mit Karten der Länder und Reisen') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'dictionary.html\'">'
-    + '<div class="row-name">Theological Dictionary</div>'
-    + '<div class="row-sub">Key words of the faith — explained and felt</div>'
+    + '<div class="row-name">' + L('Theological Dictionary', 'Theologisches Wörterbuch') + '</div>'
+    + '<div class="row-sub">' + L('Key words of the faith — explained and felt', 'Schlüsselwörter des Glaubens, verständlich erklärt') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'bible-people.html\'">'
-    + '<div class="row-name">People of the Bible</div>'
-    + '<div class="row-sub">Who they were, their story, and what to remember</div>'
+    + '<div class="row-name">' + L('People of the Bible', 'Menschen der Bibel') + '</div>'
+    + '<div class="row-sub">' + L('Who they were, their story, and what to remember', 'Wer sie waren, was sie erlebten und was wir von ihnen behalten sollten') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'bible-world.html\'">'
-    + '<div class="row-name">The Bible&rsquo;s World</div>'
-    + '<div class="row-sub">Money, time, feasts, groups, rulers and daily life in Bible times</div>'
+    + '<div class="row-name">' + L('The Bible&rsquo;s World', 'Die Welt der Bibel') + '</div>'
+    + '<div class="row-sub">' + L('Money, time, feasts, groups, rulers and daily life in Bible times', 'Geld, Zeit, Feste, Gruppen, Herrscher und Alltag in biblischer Zeit') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'hard-sayings.html\'">'
-    + '<div class="row-name">Hard Sayings of the Bible</div>'
-    + '<div class="row-sub">Puzzling words of Scripture, explained in their place</div>'
+    + '<div class="row-name">' + L('Hard Sayings of the Bible', 'Schwierige Aussagen der Bibel') + '</div>'
+    + '<div class="row-sub">' + L('Puzzling words of Scripture, explained in their place', 'Rätselhafte Worte der Schrift, aus dem Zusammenhang erklärt') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'miracles.html\'">'
-    + '<div class="row-name">Miracles of the Bible</div>'
-    + '<div class="row-sub">God&rsquo;s mighty works in Bible order, and the counterfeits to test</div>'
+    + '<div class="row-name">' + L('Miracles of the Bible', 'Die Wunder der Bibel') + '</div>'
+    + '<div class="row-sub">' + L('God&rsquo;s mighty works in Bible order, and the counterfeits to test', 'Gottes mächtige Taten in biblischer Reihenfolge und falsche Zeichen, die wir prüfen sollen') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'grammar.html\'">'
-    + '<div class="row-name">Grammar for Bible Readers</div>'
-    + '<div class="row-sub">Grammar words explained in plain language, with Bible examples</div>'
+    + '<div class="row-name">' + L('Grammar for Bible Readers', 'Grammatik für Bibelleser') + '</div>'
+    + '<div class="row-sub">' + L('Grammar words explained in plain language, with Bible examples', 'Fachwörter der Grammatik, einfach erklärt, mit Beispielen aus der Bibel') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'figures.html\'">'
-    + '<div class="row-name">Theological Figures</div>'
-    + '<div class="row-sub">Faithful voices across the centuries</div>'
+    + '<div class="row-name">' + L('Theological Figures', 'Grosse Theologen') + '</div>'
+    + '<div class="row-sub">' + L('Faithful voices across the centuries', 'Treue Stimmen aus vielen Jahrhunderten') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'philosophers.html\'">'
-    + '<div class="row-name">Philosophers &amp; Christian Thought</div>'
-    + '<div class="row-sub">Ideas that shaped — and challenged — the faith</div>'
+    + '<div class="row-name">' + L('Philosophers &amp; Christian Thought', 'Philosophen und christliches Denken') + '</div>'
+    + '<div class="row-sub">' + L('Ideas that shaped — and challenged — the faith', 'Gedanken, die den Glauben geprägt und herausgefordert haben') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'heresies.html\'">'
-    + '<div class="row-name">Heresies &amp; the Church\'s Response</div>'
-    + '<div class="row-sub">The faith contended for — and defended — across the centuries</div>'
+    + '<div class="row-name">' + L('Heresies &amp; the Church\'s Response', 'Irrlehren und die Antwort der Kirche') + '</div>'
+    + '<div class="row-sub">' + L('The faith contended for — and defended — across the centuries', 'Wie der Glaube durch die Jahrhunderte verteidigt wurde') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'councils.html\'">'
-    + '<div class="row-name">Church Councils</div>'
-    + '<div class="row-sub">Where the Church drew its lines — from Nicaea to Vatican II</div>'
+    + '<div class="row-name">' + L('Church Councils', 'Konzilien der Kirche') + '</div>'
+    + '<div class="row-sub">' + L('Where the Church drew its lines — from Nicaea to Vatican II', 'Wo die Kirche Grenzen zog, von Nizäa bis zum Zweiten Vatikanum') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'creeds.html\'">'
-    + '<div class="row-name">Creeds &amp; Confessions</div>'
-    + '<div class="row-sub">The faith once delivered — precisely stated</div>'
+    + '<div class="row-name">' + L('Creeds &amp; Confessions', 'Glaubensbekenntnisse') + '</div>'
+    + '<div class="row-sub">' + L('The faith once delivered — precisely stated', 'Der überlieferte Glaube in klaren Worten') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'westminster.html\'">'
-    + '<div class="row-name">The Westminster Confession</div>'
-    + '<div class="row-sub">All 33 chapters in plain English, with what each section means</div>'
+    + '<div class="row-name">' + L('The Westminster Confession', 'Das Westminster-Bekenntnis') + '</div>'
+    + '<div class="row-sub">' + L('All 33 chapters in plain English, with what each section means', 'Alle 33 Kapitel in einfacher Sprache, mit Erklärung zu jedem Abschnitt') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'confession1689.html\'">'
-    + '<div class="row-name">The 1689 Baptist Confession</div>'
-    + '<div class="row-sub">The confession this commentary follows: all 32 chapters in plain English, and where it differs from Westminster</div>'
+    + '<div class="row-name">' + L('The 1689 Baptist Confession', 'Das Baptistische Bekenntnis von 1689') + '</div>'
+    + '<div class="row-sub">' + L('The confession this commentary follows: all 32 chapters in plain English, and where it differs from Westminster', 'Das Bekenntnis, dem dieser Kommentar folgt: alle 32 Kapitel in einfacher Sprache und die Unterschiede zu Westminster') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'helvetic.html\'">'
-    + '<div class="row-name">The Second Helvetic Confession</div>'
-    + '<div class="row-sub">Bullinger’s confession of 1566: all 30 chapters in plain English, with what each section means</div>'
+    + '<div class="row-name">' + L('The Second Helvetic Confession', 'Das Zweite Helvetische Bekenntnis') + '</div>'
+    + '<div class="row-sub">' + L('Bullinger’s confession of 1566: all 30 chapters in plain English, with what each section means', 'Bullingers Bekenntnis von 1566: alle 30 Kapitel in einfacher Sprache, mit Erklärung zu jedem Abschnitt') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'calvin.html\'">'
-    + '<div class="row-name">Calvin’s Institutes in Brief</div>'
-    + '<div class="row-sub">All 80 chapters of the 1559 Institutes: what Calvin teaches, in his own words, and why it matters</div>'
+    + '<div class="row-name">' + L('Calvin’s Institutes in Brief', 'Calvins Institutio in Kürze') + '</div>'
+    + '<div class="row-sub">' + L('All 80 chapters of the 1559 Institutes: what Calvin teaches, in his own words, and why it matters', 'Alle 80 Kapitel der Ausgabe von 1559: was Calvin lehrt, in seinen eigenen Worten, und warum es wichtig ist') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'mishnah.html\'">'
-    + '<div class="row-name">The Mishnah and the New Testament</div>'
-    + '<div class="row-sub">Key passages of Jewish tradition behind the Gospels, with the Talmud: what each shows and how sure we can be</div>'
+    + '<div class="row-name">' + L('The Mishnah and the New Testament', 'Die Mischna und das Neue Testament') + '</div>'
+    + '<div class="row-sub">' + L('Key passages of Jewish tradition behind the Gospels, with the Talmud: what each shows and how sure we can be', 'Jüdische Überlieferung im Hintergrund der Evangelien, mit dem Talmud: was sie zeigt und wie sicher wir sein können') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'josephus.html\'">'
-    + '<div class="row-name">Josephus and the New Testament</div>'
-    + '<div class="row-sub">The Jewish historian on the Herods, Pilate, the high priests, John the Baptist, James and the fall of Jerusalem</div>'
+    + '<div class="row-name">' + L('Josephus and the New Testament', 'Josephus und das Neue Testament') + '</div>'
+    + '<div class="row-sub">' + L('The Jewish historian on the Herods, Pilate, the high priests, John the Baptist, James and the fall of Jerusalem', 'Der jüdische Geschichtsschreiber über die Herodes-Familie, Pilatus, die Hohenpriester, Johannes den Täufer, Jakobus und den Fall Jerusalems') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'early-church.html\'">'
-    + '<div class="row-name">The Early Church after the Apostles</div>'
-    + '<div class="row-sub">The first Christian writers on worship, baptism, the Supper, Christ and martyrdom, and where they drift</div>'
+    + '<div class="row-name">' + L('The Early Church after the Apostles', 'Die frühe Kirche nach den Aposteln') + '</div>'
+    + '<div class="row-sub">' + L('The first Christian writers on worship, baptism, the Supper, Christ and martyrdom, and where they drift', 'Die ersten christlichen Schriftsteller über Gottesdienst, Taufe, Abendmahl, Christus und Martyrium und wo sie abweichen') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'heidelberg.html\'">'
-    + '<div class="row-name">The Heidelberg Catechism</div>'
-    + '<div class="row-sub">Our only comfort in life and in death: all 129 questions in plain English</div>'
+    + '<div class="row-name">' + L('The Heidelberg Catechism', 'Der Heidelberger Katechismus') + '</div>'
+    + '<div class="row-sub">' + L('Our only comfort in life and in death: all 129 questions in plain English', 'Unser einziger Trost im Leben und im Sterben: alle 129 Fragen in einfacher Sprache') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'baptist-catechism.html\'">'
-    + '<div class="row-name">The Baptist Catechism</div>'
-    + '<div class="row-sub">The 1689 Confession taught to households: all 114 questions in plain English</div>'
+    + '<div class="row-name">' + L('The Baptist Catechism', 'Der Baptistische Katechismus') + '</div>'
+    + '<div class="row-sub">' + L('The 1689 Confession taught to households: all 114 questions in plain English', 'Das Bekenntnis von 1689 für die Familie: alle 114 Fragen in einfacher Sprache') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'solas.html\'">'
-    + '<div class="row-name">The Five Solas</div>'
-    + '<div class="row-sub">The battle cries of the Reformation — Scripture, Grace, Faith, Christ, Glory</div>'
+    + '<div class="row-name">' + L('The Five Solas', 'Die fünf Soli') + '</div>'
+    + '<div class="row-sub">' + L('The battle cries of the Reformation — Scripture, Grace, Faith, Christ, Glory', 'Die Leitworte der Reformation: Schrift, Gnade, Glaube, Christus, Gottes Ehre') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>';
 
   refHtml += '<div class="book-row" onclick="window.location.href=\'counselling.html\'">'
-    + '<div class="row-name">Biblical Counselling Worldwide</div>'
-    + '<div class="row-sub">Where to find a biblical counsellor, and where to train as one</div>'
+    + '<div class="row-name">' + L('Biblical Counselling Worldwide', 'Biblische Seelsorge weltweit') + '</div>'
+    + '<div class="row-sub">' + L('Where to find a biblical counsellor, and where to train as one', 'Wo du einen biblischen Seelsorger findest und wo du dich ausbilden lassen kannst') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>'
     + '<div class="book-row" onclick="window.location.href=\'seminaries.html\'">'
-    + '<div class="row-name">Where to Study Theology</div>'
-    + '<div class="row-sub">Trusted Reformed seminaries, colleges and online courses</div>'
+    + '<div class="row-name">' + L('Where to Study Theology', 'Wo man Theologie studieren kann') + '</div>'
+    + '<div class="row-sub">' + L('Trusted Reformed seminaries, colleges and online courses', 'Bewährte reformierte Seminare, Hochschulen und Onlinekurse') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>';
 
-  var prayerHtml = '<div class="book-row" onclick="window.location.href=\'prayer.html\'">'
-    + '<div class="row-name">Monthly Prayer</div>'
-    + '<div class="row-sub">A prayer for every month — shaped by the Lord\'s Prayer, offered for your family and congregation</div>'
+  var prayerHtml = (LANG === 'de' ? '<div class="home-note">Die Gebete gibt es bisher nur auf Englisch.</div>' : '') + '<div class="book-row" onclick="window.location.href=\'prayer.html\'">'
+    + '<div class="row-name">' + L('Monthly Prayer', 'Gebet für jeden Monat') + '</div>'
+    + '<div class="row-sub">' + L('A prayer for every month — shaped by the Lord\'s Prayer, offered for your family and congregation', 'Ein Gebet für jeden Monat, nach dem Vorbild des Unservaters, für deine Familie und deine Gemeinde') + '</div>'
     + '<div class="row-arrow">&#8250;</div></div>';
   var html = '<div class="home-wrap">';
   // Continue where you left off (filled by homeContinue; hidden when empty)
   // Continue reading (a row, hidden when empty), then the whole library in one list
   html += '<div class="home-card">'
     + '<div id="home-cont-card"><div id="home-cont"></div></div>'
-    + section('bm', 'Bookmarks', bmListHtml(), false, bmCountLabel())
+    + section('bm', L('Bookmarks', 'Lesezeichen'), bmListHtml(), false, bmCountLabel())
     + '<div class="section-toggle" onclick="sxOpen()">'
-    + '<span class="section-title">Search</span>'
-    + '<span class="section-count">everything</span><span class="section-chevron">&#8250;</span></div>'
+    + '<span class="section-title">' + L('Search', 'Suche') + '</span>'
+    + '<span class="section-count">' + L('everything', 'im englischen Text') + '</span><span class="section-chevron">&#8250;</span></div>'
     + '<div class="section-toggle" onclick="pkOpen()">'
-    + '<span class="section-title">Go to a Passage</span>'
-    + '<span class="section-count">66 books</span><span class="section-chevron">&#8250;</span></div>'
-    + section('st', 'Studies by Topic', stHtml, false, st.filter(b => b.group !== 'about').length + ' studies')
+    + '<span class="section-title">' + L('Go to a Passage', 'Bibelstelle w\u00e4hlen') + '</span>'
+    + '<span class="section-count">' + L('66 books', '66 B\u00fccher') + '</span><span class="section-chevron">&#8250;</span></div>'
+    + section('st', L('Studies by Topic', 'Studien nach Themen'), stHtml, false, st.filter(b => b.group !== 'about').length + L(' studies', ' Studien'))
     + '<div class="section-toggle" onclick="openBook(\'positions\')">'
-    + '<span class="section-title">Where We Stand</span>'
-    + '<span class="section-count">at a glance</span><span class="section-chevron">&#8250;</span></div>'
-    + section('ref', 'Reference', refHtml, false, (refHtml.match(/class="book-row"/g) || []).length + ' pages')
-    + section('prayer', 'Monthly Prayer', prayerHtml, false, '12 prayers')
+    + '<span class="section-title">' + L('Where We Stand', 'Unsere Standpunkte') + '</span>'
+    + '<span class="section-count">' + L('at a glance', 'Englisch') + '</span><span class="section-chevron">&#8250;</span></div>'
+    + section('ref', L('Reference', 'Nachschlagen'), refHtml, false, (refHtml.match(/class="book-row"/g) || []).length + L(' pages', ' Seiten'))
+    + section('prayer', L('Monthly Prayer', 'Gebet f\u00fcr jeden Monat'), prayerHtml, false, L('12 prayers', '12 Gebete'))
     + '</div>';
   // Settings
-  html += '<div class="home-lbl">Settings</div><div class="home-card">'
-    + '<div class="section-toggle" onclick="tsOpen()"><span class="section-title">Text &amp; display</span>'
+  html += '<div class="home-lbl">' + L('Settings', 'Einstellungen') + '</div><div class="home-card">'
+    + '<div class="section-toggle" onclick="tsOpen()"><span class="section-title">' + L('Text &amp; display', 'Text und Darstellung') + '</span>'
     + '<span class="section-count" id="ts-home-val">' + tsHomeLabel() + '</span><span class="section-chevron">&#8250;</span></div>'
-    + '<div class="section-toggle" onclick="dlToggle()"><span class="section-title">Offline reading</span>'
+    + '<div class="section-toggle" onclick="dlToggle()"><span class="section-title">' + L('Offline reading', 'Offline lesen') + '</span>'
     + '<span class="section-count dl-status" id="dl-status"></span><span class="section-chevron" id="dl-chevron">&#8250;</span></div>'
     + '<div class="dl-body" id="dl-body">'
-    + '<div class="dl-text" id="dl-text">Checking what is saved on this device&hellip;</div>'
+    + '<div class="dl-text" id="dl-text">' + L('Checking what is saved on this device&hellip;', 'Wir pr\u00fcfen, was auf diesem Ger\u00e4t gespeichert ist \u2026') + '</div>'
     + '<div class="dl-bar" id="dl-bar"><div></div></div>'
-    + '<button class="dl-btn" id="dl-btn" onclick="dlStart()" disabled>Download everything</button>'
-    + '<button class="dl-remove" id="dl-remove" onclick="dlRemove()" style="display:none">Remove from this device</button></div>'
-    + '<div class="section-toggle" onclick="toggleAbout()"><span class="section-title">About Soli Deo Gloria</span>'
+    + '<button class="dl-btn" id="dl-btn" onclick="dlStart()" disabled>' + L('Download everything', 'Alles herunterladen') + '</button>'
+    + '<button class="dl-remove" id="dl-remove" onclick="dlRemove()" style="display:none">' + L('Remove from this device', 'Von diesem Ger\u00e4t entfernen') + '</button></div>'
+    + '<div class="section-toggle" onclick="toggleAbout()"><span class="section-title">' + L('About Soli Deo Gloria', '\u00dcber Soli Deo Gloria') + '</span>'
     + '<span class="section-chevron" id="about-chevron">&#8250;</span></div>'
     + '<div class="about-body" id="about-body">'
-    + '<p>Soli Deo Gloria is a Reformed Bible commentary app designed to open the Scriptures with depth, warmth, and reverence. Each commentary draws on the work of faithful expositors including Timothy Keller, Alistair Begg, R.C. Sproul, Sinclair Ferguson, John MacArthur, John Stott, John Calvin, Derek Kidner, Bruce Waltke, Gordon Wenham, and D.A. Carson.</p>'
+    + (LANG === 'de' ?
+      '<p>Soli Deo Gloria ist ein reformierter Bibelkommentar als App. Er will die Schrift gründlich, warmherzig und ehrfürchtig erschliessen. Die Auslegungen schöpfen aus der Arbeit treuer Ausleger, unter ihnen Timothy Keller, Alistair Begg, R. C. Sproul, Sinclair Ferguson, John MacArthur, John Stott, Johannes Calvin, Derek Kidner, Bruce Waltke, Gordon Wenham und D. A. Carson.</p>'
+    + '<p>Wir möchten nicht nur Wissen vermitteln, sondern das Herz bewegen. Wir wünschen uns, dass du auf jeder Seite Christus siehst und Gott und sein Wort lieber gewinnst.</p>'
+    + '<p>Das Neue Testament und viele Studien gibt es schon auf Deutsch. Was noch fehlt, liest du vorerst auf Englisch. Mit dem Knopf «EN» unten rechts wechselst du die Sprache.</p>'
+    + '<p>Was lehrt dieser Kommentar über das Tausendjährige Reich, die Taufe, die Gaben des Geistes oder die Heilsgewissheit? <a href="#" onclick="openBook(\'positions\');return false" style="color:var(--gold)">Unsere Standpunkte auf einen Blick</a> (auf Englisch) nennen zu jeder Frage unsere Überzeugung in einem Satz und die wichtigsten anderen Sichtweisen.</p>'
+    + '<p>Die Bibelzitate in den deutschen Texten stammen aus der Elberfelder Bibel von 1905 (gemeinfrei), in Schweizer Rechtschreibung. Für die englischen Texte gilt: <span lang="en">Scripture quotations are from the ESV&reg; Bible (The Holy Bible, English Standard Version&reg;), copyright &copy; 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved.</span></p>'
+    : '<p>Soli Deo Gloria is a Reformed Bible commentary app designed to open the Scriptures with depth, warmth, and reverence. Each commentary draws on the work of faithful expositors including Timothy Keller, Alistair Begg, R.C. Sproul, Sinclair Ferguson, John MacArthur, John Stott, John Calvin, Derek Kidner, Bruce Waltke, Gordon Wenham, and D.A. Carson.</p>'
     + '<p>The aim is not merely to inform the mind but to stir the heart &mdash; to see Christ on every page, and to leave the reader with a deeper love for God and his Word.</p>'
     + '<p>Where does this commentary stand on the millennium, baptism, the gifts of the Spirit or assurance? <a href="#" onclick="openBook(\'positions\');return false" style="color:var(--gold)">Positions at a glance</a> lists each position in a sentence, with the main alternatives.</p>'
     + '<p>Scripture quotations are from the ESV&reg; Bible (The Holy Bible, English Standard Version&reg;), copyright &copy; 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved.</p>'
+    )
     + '</div>'
     + '</div>';
   html += '<div class="app-ver" id="app-ver"></div></div>';
@@ -3357,8 +3473,8 @@ function buildHome() {
 
 function row(b) {
   return '<div class="book-row" onclick="openBook(\'' + b.id + '\')">'
-    + '<div class="row-name">' + b.title + '</div>'
-    + '<div class="row-sub">' + b.subtitle + '</div>'
+    + '<div class="row-name">' + bTitle(b) + enTag(b) + '</div>'
+    + '<div class="row-sub">' + bSub(b) + '</div>'
     + '<div class="row-arrow">&#8250;</div>'
     + '</div>';
 }
@@ -3898,8 +4014,8 @@ function bmDecorate() {
 function bmToggle(btn) {
   var it = bmItemFor(btn); if (!it) return;
   var i = bmFind(it.k), a = bmItems();
-  if (i >= 0) { a.splice(i, 1); bmToast('Bookmark removed'); }
-  else { a.unshift(it); bmToast('Added to Bookmarks on the home screen'); }
+  if (i >= 0) { a.splice(i, 1); bmToast(L('Bookmark removed', 'Lesezeichen entfernt')); }
+  else { a.unshift(it); bmToast(L('Added to Bookmarks on the home screen', 'Zu den Lesezeichen auf der Startseite hinzugef\u00fcgt')); }
   bmSave();
   bmSetBtn(btn, i < 0, it.l);
   bmHome();
@@ -3918,27 +4034,27 @@ function bmToast(msg) {
 }
 // Home screen list, newest first
 function bmDate(d) {
-  try { return new Date(d).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }); } catch (e) { return ''; }
+  try { return new Date(d).toLocaleDateString(L(undefined, 'de-CH'), { day: 'numeric', month: 'short', year: 'numeric' }); } catch (e) { return ''; }
 }
 function bmListHtml() {
   var a = bmItems(), h = '<div class="bm-list" id="bm-list">';
-  if (!a.length && !bmUndoItem) return h + '<div class="bm-empty">Tap the ribbon beside any verse note, under a study unit&rsquo;s title, or on any reference entry, to keep it here.</div></div>';
+  if (!a.length && !bmUndoItem) return h + '<div class="bm-empty">' + L('Tap the ribbon beside any verse note, under a study unit&rsquo;s title, or on any reference entry, to keep it here.', 'Tippe auf das B\u00e4ndchen neben einer Versauslegung, unter dem Titel eines Studienteils oder bei einem Eintrag im Nachschlagewerk, um ihn hier zu speichern.') + '</div></div>';
   var rows = a.map(function (it, i) {
     return '<div class="bm-item"><button class="bm-open" onclick="bmGo(' + i + ')"><span class="bm-ref">' + sxEsc(it.l) + '</span>'
       + '<span class="bm-date">' + bmDate(it.d) + '</span></button>'
-      + '<button class="bm-x" onclick="bmRemove(' + i + ')" aria-label="Remove ' + sxEsc(it.l).replace(/"/g, '&quot;') + '">&#10005;</button></div>';
+      + '<button class="bm-x" onclick="bmRemove(' + i + ')" aria-label="' + L('Remove ', 'Entfernen: ') + sxEsc(it.l).replace(/"/g, '&quot;') + '">&#10005;</button></div>';
   });
   if (bmUndoItem) {
     var at = Math.min(bmUndoAt, rows.length);
-    rows.splice(at, 0, '<div class="bm-item"><div class="bm-undo">Removed ' + sxEsc(bmUndoItem.l) + '. <button onclick="bmUndo()">Undo</button></div></div>');
+    rows.splice(at, 0, '<div class="bm-item"><div class="bm-undo">' + L('Removed ', 'Entfernt: ') + sxEsc(bmUndoItem.l) + '. <button onclick="bmUndo()">' + L('Undo', 'R\u00fcckg\u00e4ngig') + '</button></div></div>');
   }
   h += rows.join('');
-  if (a.length) h += '<button class="dl-btn bm-export" id="bm-export" onclick="bmExport()">Export bookmarks</button>';
+  if (a.length) h += '<button class="dl-btn bm-export" id="bm-export" onclick="bmExport()">' + L('Export bookmarks', 'Lesezeichen exportieren') + '</button>';
   return h + '</div>';
 }
 // Back from a reference page (bookmarks added there): read the list afresh.
 window.addEventListener('pageshow', function () { BM = null; bmHome(); });
-function bmCountLabel() { var n = bmItems().length; return n ? n + ' saved' : 'none yet'; }
+function bmCountLabel() { var n = bmItems().length; return n ? n + L(' saved', ' gespeichert') : L('none yet', 'noch keine'); }
 function bmHome() {
   var body = document.getElementById('body-bm'); if (!body) return;
   body.innerHTML = bmListHtml();
@@ -3956,10 +4072,10 @@ function bmUndo() {
   bmUndoItem = null; bmSave(); bmHome();
 }
 function bmExport() {
-  var text = 'Bookmarks from Soli Deo Gloria\n\n' + bmItems().map(function (it) { return it.l; }).join('\n');
+  var text = L('Bookmarks from Soli Deo Gloria', 'Lesezeichen aus Soli Deo Gloria') + '\n\n' + bmItems().map(function (it) { return it.l; }).join('\n');
   var btn = document.getElementById('bm-export');
   function done(ok) {
-    if (ok) { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Export bookmarks'; }, 1600); return; }
+    if (ok) { btn.textContent = L('Copied', 'Kopiert'); setTimeout(function () { btn.textContent = L('Export bookmarks', 'Lesezeichen exportieren'); }, 1600); return; }
     // No clipboard at all: show the text, selected, to copy by hand.
     if (document.getElementById('bm-copy-box')) return;
     btn.insertAdjacentHTML('afterend', '<textarea class="bm-copy-box" id="bm-copy-box" readonly aria-label="Bookmarks as text"></textarea>');

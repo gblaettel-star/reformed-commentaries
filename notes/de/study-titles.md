@@ -1,6 +1,6 @@
 # German titles of the studies
 
-One title per study, used wherever a German text names it: `<em data-study="id">Titel</em>`. Titles marked * are translated.
+One title per study, used wherever a German text names it: `<em data-study="id">Titel</em>`. Titles marked * are translated. The home screen shows German titles for the studies still in English too: `DE_TITLES` in index.html (all of them, with subtitles). When such a study is translated, its title goes into `DE_STUDIES` and its line in `DE_TITLES` can go.
 
 | id | German title |
 |---|---|
