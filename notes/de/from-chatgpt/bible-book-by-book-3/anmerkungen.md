@@ -1167,3 +1167,35 @@
 - Vorschlag EN: The ‘Johannine Comma’ occurs in only a handful of late Greek manuscripts, in some cases as a marginal addition, and is not original.
 - Vorschlag DE: Das ‹Comma Johanneum› findet sich nur in sehr wenigen späten griechischen Handschriften, teilweise als nachträgliche Randnotiz. Es gehört nicht zum ursprünglichen Wortlaut.
 - Gewicht: wichtig
+
+### Teil 63, Einleitung
+- Im Englischen steht: A short letter to “the elect lady and her children”, probably a church, urging them to walk in love and truth, and not to welcome teachers who deny that Christ came in the flesh.
+- Problem: Die Deutung als Gemeinde ist plausibel, insbesondere durch den Wechsel zur Mehrzahl in V. 6–12 und die Grüsse der Kinder ihrer auserwählten Schwester in V. 13. Auch eine tatsächliche gläubige Frau mit ihrer Familie ist möglich. Der Unterschied muss nicht aufgelöst werden, um den Brief zu verstehen.
+- Beleg: 2. Johannes 1.4–5.6–13; https://biblia.com/books/esv/article/ESV.2JN.
+- Vorschlag EN: A short letter to the elect lady and her children, probably a local church and its members, though an actual woman and her family may be meant. John urges them to walk in truth and love and not support teachers who deny Christ’s coming in the flesh.
+- Vorschlag DE: Ein kurzer Brief an die auserwählte Frau und ihre Kinder, wahrscheinlich eine örtliche Gemeinde und ihre Glieder. Gemeint sein könnte aber auch eine gläubige Frau mit ihrer Familie. Johannes ruft sie dazu auf, in Wahrheit und Liebe zu leben und keine Lehrer zu unterstützen, die Christi Kommen im Fleisch leugnen.
+- Gewicht: kleiner Hinweis
+
+### Teil 63, Der Aufbau, Verse 1–6
+- Im Englischen steht: John rejoices that some are walking in the truth, and urges them to love one another, which means walking according to God’s commandments.
+- Problem: Die Formulierung manche ist zutreffend; der griechische Ausdruck sagt aber nicht zwingend, dass die übrigen Kinder vom Glauben abgefallen seien. Er kann die Begegnung mit einem Teil der Empfänger ausdrücken. Aus dem Vers lässt sich keine Statistik über die Gemeinde ableiten.
+- Beleg: 2. Johannes 4–6.
+- Vorschlag EN: John rejoices to have found some of the lady’s children walking in the truth, and urges them all to love one another by walking according to God’s commandments.
+- Vorschlag DE: Johannes freut sich, einigen ihrer Kinder begegnet zu sein, die in der Wahrheit wandeln. Er ruft alle dazu auf, einander zu lieben, indem sie nach Gottes Geboten leben.
+- Gewicht: kleiner Hinweis
+
+### Teil 63, Der Aufbau, Verse 7–11
+- Im Englischen steht: Do not receive them or support their work.
+- Problem: Der Satz trifft den Kontext. In der frühen Kirche war Gastfreundschaft gegenüber reisenden Lehrern eine materielle und öffentliche Unterstützung ihrer Mission; Häuser dienten auch als Versammlungsorte. Johannes untersagt die Aufnahme und den Gruss, durch die man an der Verbreitung ihrer Lehre Anteil erhält. Das ist kein pauschales Verbot menschlicher Höflichkeit, Hilfe in Not oder eines Gesprächs, um jemanden zur Wahrheit zu führen.
+- Beleg: 2. Johannes 7–11; 3. Johannes 5–8; vgl. Apostelgeschichte 18,24–26.
+- Vorschlag EN: Do not receive such teachers as Christian messengers or offer hospitality and endorsement that help spread their false teaching; this would make you participants in their work.
+- Vorschlag DE: Nehmt solche Lehrer nicht als christliche Boten auf. Gewährt ihnen keine Gastfreundschaft oder Anerkennung, die ihre falsche Lehre verbreiten hilft. Sonst würdet ihr an ihrem Werk Anteil haben.
+- Gewicht: wichtig
+
+### Teil 63, Christus im 2. Johannesbrief
+- Im Englischen steht: The true doctrine of Christ, God come in the flesh, is the dividing line between truth and error.
+- Problem: Die Gottheit und Menschwerdung Christi gehören untrennbar zusammen. V. 7 nennt konkret Jesus Christus, der im Fleisch kommt, V. 9 spricht vom Bleiben in seiner Lehre. Diese Lehre ist der Massstab gegenüber den genannten Verführern; nicht jeder Streit über eine zweitrangige Lehraussage rechtfertigt den gleichen Ausschluss.
+- Beleg: 2. Johannes 7–11; 1. Johannes 2,22–23; 4,2–3; Römer 14,1–4.
+- Vorschlag EN: The apostolic teaching that Jesus Christ, the Son of God, came in the flesh is essential to the faith; denying it is not a secondary disagreement.
+- Vorschlag DE: Die apostolische Lehre, dass Jesus Christus, der Sohn Gottes, im Fleisch gekommen ist, gehört zum Kern des Glaubens. Ihre Leugnung ist keine Meinungsverschiedenheit in einer zweitrangigen Frage.
+- Gewicht: wichtig
