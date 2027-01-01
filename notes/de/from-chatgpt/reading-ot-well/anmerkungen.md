@@ -701,3 +701,67 @@
 - Vorschlag EN: The story's main emphasis is that the Lord saves his people, not by human strength but through the faith of his anointed servant. David fights on Israel's behalf; his deliverance can fittingly remind Christians of Christ's greater victory (level two). The New Testament also commends David's faith (Hebrews 11:32–34). We should therefore trust the Lord as David did, rather than imagining that our own bravery guarantees victory.
 - Vorschlag DE: Der Hauptgedanke der Geschichte ist, dass der Herr sein Volk rettet, nicht durch menschliche Stärke, sondern durch den Glauben seines gesalbten Dieners. David kämpft für Israel. Die Rettung kann Christen treffend an Christi grösseren Sieg erinnern (Stufe 2). Das Neue Testament lobt zugleich Davids Glauben (Hebräer 11,32–34). Darum sollen wir wie David auf den Herrn vertrauen, statt zu meinen, unser eigener Mut garantiere uns den Sieg.
 - Gewicht: wichtig
+
+### Teil 16, Hebräische Dichtung
+- Im Englischen steht: “The heavens declare the glory of God, and the sky above proclaims his handiwork” (Psalm 19:1) says the same thing twice in different words […] you stop reading the second line as a new fact and start hearing the thought deepen.
+- Problem: Der Parallelismus besteht nicht einfach in Wiederholung. Die zweite Zeile kann den ersten Gedanken erweitern, zuspitzen, kontrastieren oder einen neuen Aspekt hinzufügen. Psalm 19,1 verschiebt den Akzent von Gottes Herrlichkeit auf das Werk seiner Hände; Sprüche 10,1 kontrastiert und ergänzt Vater durch Mutter. Der Leser sollte sowohl die Entsprechungen als auch die Unterschiede beachten. Das englische Beispiel über Reime wurde für deutsche Leser entsprechend angepasst.
+- Beleg: Psalm 19,1–4; Sprüche 10,1; 26,4–5.
+- Vorschlag EN: The second line often echoes the first but also develops its thought. Notice both what is repeated and what changes; that is part of the way Hebrew poetry communicates.
+- Vorschlag DE: Die zweite Zeile greift die erste oft auf und entwickelt ihren Gedanken zugleich weiter. Achte sowohl darauf, was wiederholt wird, als auch darauf, was sich verändert. Beides gehört zur Aussageweise hebräischer Dichtung.
+- Gewicht: wichtig
+
+### Teil 16, Die Psalmen
+- Im Englischen steht: Dietrich Bonhoeffer called the Psalms the prayer book of the Bible, prayed first by Christ and then by his church with him. So when we pray the Psalms, we are not only praying for ourselves; we are joining the prayers of our Lord.
+- Problem: Bonhoeffers Schrift Das Gebetbuch der Bibel (1940) lehrt ausdrücklich das Beten der Psalmen in Christus und in der Gemeinschaft seines Leibes. Der Satz ist eine Zusammenfassung, kein wörtliches Zitat; «first» ist theologisch, nicht chronologisch zu verstehen, weil Israel lange zuvor die Psalmen betete. Nicht jeder Psalm ist unmittelbar eine persönliche Rede Jesu (z.B. Sündenbekenntnisse). Hebräer 2,12 bezieht Psalm 22,23 ausdrücklich auf ihn. Die Christusbezogenheit aller Psalmen schliesst verschiedene ursprüngliche Sprecher und Gegenstände nicht aus.
+- Beleg: Lukas 24,44; Hebräer 2,12; Psalm 51; Dietrich Bonhoeffer, Das Gebetbuch der Bibel, besonders Abschnitte Wer betet die Psalmen? und Die Psalmen als Gebete.
+- Vorschlag EN: In his book on the Psalms, Dietrich Bonhoeffer stressed that Christians learn to pray them in fellowship with Christ. Some psalms the New Testament explicitly puts on Jesus' lips; others give voice to the experiences and prayers of his people, including their confession of sin.
+- Vorschlag DE: Dietrich Bonhoeffer betonte in seinem Buch über die Psalmen, dass Christen lernen, sie in Gemeinschaft mit Christus zu beten. Manche Psalmen legt das Neue Testament Jesus ausdrücklich in den Mund. Andere geben den Erfahrungen und Gebeten seines Volkes eine Stimme, auch seinem Sündenbekenntnis.
+- Gewicht: wichtig
+
+### Teil 16, Die Psalmen: fehlende Fluchpsalmen
+- Im Englischen steht: They cover the whole range of the human heart: praise, thanks, confession, trust, and lament.
+- Problem: Gerade die Fluch- bzw. Gerichtspsalmen sind für Leser schwierig und fehlen. Nicht einfach ein weiterer Gefühlsausdruck, sondern Rufe nach Gottes Gericht, auch mit erschütternden Bildern. Das Neue Testament greift sie auf (Apostelgeschichte 1,20) und untersagt persönliche Rache. Die Gebete können Christen helfen, Unrecht ehrlich vor Gott zu bringen, ohne eigenmächtig Strafe auszuüben oder konkrete Gewalt gegen eigene Feinde zu wünschen.
+- Beleg: Psalm 69; 109; 137; Matthäus 5,44; Römer 12,19–21; Offenbarung 6,9–11.
+- Vorschlag EN (added paragraph): Some psalms cry out for judgment in language that can shock us, especially Psalm 137. They teach us to bring the cry for justice to God rather than take revenge ourselves. Jesus commands us to love our enemies, and the New Testament still teaches us to pray for God's righteous judgment. We pray for repentance and deliverance from evil, leaving the ultimate judgment to him.
+- Vorschlag DE (zusätzlicher Absatz): Manche Psalmen rufen mit Worten nach Gericht, die uns erschüttern können, besonders Psalm 137. Sie lehren uns, den Ruf nach Gerechtigkeit vor Gott zu bringen, statt selbst Rache zu nehmen. Jesus gebietet uns, unsere Feinde zu lieben, und das Neue Testament lehrt uns dennoch, um Gottes gerechtes Gericht zu beten. Wir bitten um Busse und Befreiung vom Bösen und überlassen das endgültige Gericht Gott.
+- Gewicht: wichtig
+
+### Teil 16, Propheten: Gerichtsrede
+- Im Englischen steht: The prophets came like lawyers bringing God’s case to court […] They exposed idolatry and injustice, warned of judgment, and then, astonishingly, promised mercy beyond judgment.
+- Problem: Hosea 4,1 und Micha 6,2 belegen den Rechtsstreit (rîb) ausdrücklich. Die Gerichtsrede ist eine wichtige prophetische Form, nicht aber die einzige. Jesaja 1,18 verheisst Reinigung, verbunden mit dem Ruf zur Umkehr (1,16–20); hier ist «beyond judgment» weniger präzise als «in the midst of warnings, promised mercy».
+- Beleg: Hosea 4,1–3; Micha 6,1–8; Jesaja 1,16–20.
+- Vorschlag EN: The prophets often brought God's covenant lawsuit against Israel. Alongside warnings of judgment they called for repentance and held out amazing promises of mercy.
+- Vorschlag DE: Die Propheten traten oft mit Gottes Anklage wegen des gebrochenen Bundes vor Israel. Neben den Warnungen vor dem Gericht riefen sie zur Umkehr und stellten Gottes erstaunliche Barmherzigkeit in Aussicht.
+- Gewicht: kleiner Hinweis
+
+### Teil 16, Propheten: nahe und ferne Erfüllung
+- Im Englischen steht: Isaiah gave King Ahaz a sign about a child in his own day, and Matthew saw it filled to the full in Jesus, Immanuel […]
+- Problem: Der unmittelbare Horizont von Jesaja 7,14–17 (Kind als Zeitzeichen für die Bedrohung Judas) wird vielfach anerkannt, aber Identität des Kindes und genaue Art der unmittelbaren Erfüllung sind umstritten. Manche evangelikale Ausleger verstehen 7,14 als direkte messianische Verheissung, andere als zeitgenössisches Zeichen mit endgültiger Erfüllung in Christus. Matthäus 1,23 bezeugt die jungfräuliche Geburt und Erfüllung eindeutig. Joel 2 und Apostelgeschichte 2 enthalten auch endzeitliche Bilder; Pfingsten eröffnet die Erfüllung, ohne alle Dimensionen als schon abgeschlossen zu behandeln.
+- Beleg: Jesaja 7,10–17; 8,1–10; Matthäus 1,18–25; Joel 2,28–32; Apostelgeschichte 2,16–21.
+- Vorschlag EN: Isaiah spoke of Immanuel as a sign in the setting of Ahaz's crisis. Christians differ over the nature of any immediate fulfilment, but Matthew explicitly identifies Jesus' virgin birth as the fulfilment of this promise. At Pentecost the promised outpouring in Joel began to be fulfilled, with its final horizon still ahead.
+- Vorschlag DE: Jesaja sprach in der Bedrängnis zur Zeit des Ahas von Immanuel als Zeichen. Christen verstehen unterschiedlich, wie eine mögliche unmittelbare Erfüllung aussah. Matthäus bezeichnet aber Jesu Geburt von der Jungfrau ausdrücklich als Erfüllung dieser Verheissung. An Pfingsten begann sich die bei Joel verheissene Ausgiessung des Geistes zu erfüllen, während ihr letzter Horizont noch vor uns liegt.
+- Gewicht: wichtig
+
+### Teil 16, Weisheit: Sprüche 22,6 und Hiobs Freunde
+- Im Englischen steht: Proverbs 22:6 describes how things usually go; it is not a guarantee that every child of godly parents will believe. […] Job’s friends insisted that suffering always means sin; God said they were wrong.
+- Problem: Die Abwehr eines Bekehrungsversprechens ist wichtig. Sprüche 22,6 sagt aber weder ausdrücklich «gläubige Eltern» noch «Glaube». Der hebräische Ausdruck al pi darko wird als angemessener Weg des Kindes oder auch als Warnung vor dem Gewährenlassen seines eigenen Weges verstanden. Die Freunde Hiobs vertreten differenzierter eine vergeltungstheologische Ordnung und schliessen aus seinem Leiden auf verborgene Schuld; in Hiob 42,7 tadelt Gott ihre Reden über ihn, nicht pauschal jede Aussage. Hiob ist das Gegenbeispiel für ihre mechanische Anwendung.
+- Beleg: Sprüche 22,6; Hiob 1,1.8–12; 4,7–8; 8,3–7; 22,5–9; 42,7.
+- Vorschlag EN: Proverbs 22:6 speaks to the enduring influence of a child's upbringing, though interpreters differ about the exact sense of “his way”. It gives no guaranteed promise of conversion. Job's friends inferred hidden guilt from his suffering and wrongly applied a mechanical view of retribution. God rebuked their speech about him.
+- Vorschlag DE: Sprüche 22,6 spricht vom bleibenden Einfluss der Erziehung, obwohl Ausleger die genaue Bedeutung von ‹seinem Weg› unterschiedlich verstehen. Der Spruch gibt keine Garantie für die Bekehrung. Hiobs Freunde schlossen aus seinem Leiden auf verborgene Schuld und wandten ihre Vorstellung von Vergeltung mechanisch an. Gott tadelte ihre Reden über ihn.
+- Gewicht: wichtig
+
+### Teil 16, Weisheit: fehlendes Hohelied
+- Im Englischen steht: the wisdom books of Job, Proverbs and Ecclesiastes.
+- Problem: Das Hohelied wird in der Einleitung mit «A love song» indirekt angekündigt, dann aber nicht behandelt. Gerade dieses Buch ist ein hervorragender Test der Regel aus Teil 1. Es kann als Liebesdichtung zunächst in seinem menschlichen Sinn gelesen werden, ohne die Beziehung Christi zur Gemeinde auszublenden, die Epheser 5 ausdrücklich mit der Ehe verbindet. Keine Einzelheiten der Braut oder des Bräutigams müssen allegorisch gedeutet werden.
+- Beleg: Hohelied 2,7; 8,6–7; 1. Mose 2,24; Epheser 5,25–33.
+- Vorschlag EN (added paragraph): The Song of Songs celebrates the goodness and power of human love. Read it first as poetry about love between bride and bridegroom, not as a secret code about Christ. Since the New Testament connects marriage with Christ and his church, the Song's love can remind us of that greater love (level two), without assigning a spiritual meaning to every detail.
+- Vorschlag DE (zusätzlicher Absatz): Das Hohelied besingt die Güte und Kraft menschlicher Liebe. Lies es zunächst als Dichtung über die Liebe zwischen Braut und Bräutigam, nicht als verschlüsselte Botschaft über Christus. Weil das Neue Testament die Ehe mit Christus und seiner Gemeinde verbindet, kann uns die im Hohelied besungene Liebe an diese grössere Liebe erinnern (Stufe 2). Nicht jede Einzelheit braucht eine geistliche Bedeutung.
+- Gewicht: wichtig
+
+### Teil 16, Abschluss
+- Im Englischen steht: Every part of it is incomplete. Every part is leaning forward. […] the whole house was his careful sketch of his Son.
+- Problem: Der heilsgeschichtliche Gedanke ist treffend. Die Offenbarung des Alten Testaments war für ihre damalige Aufgabe jedoch vollkommen und nicht mangelhaft; «incomplete» meint die noch nicht vollendete Heilsgeschichte. Die Schlussmetapher sollte nochmals die drei Stufen schützen: Das Heiligtum als Ganzes weist auf Christus, doch nicht jeder Gegenstand ist ein eigenes Christusbild.
+- Beleg: Psalm 19,7; Hebräer 1,1–2; 8,5; 9,8–10; 10,1–14; 2. Timotheus 3,15–17.
+- Vorschlag EN: Everything God revealed was true and fitting for its purpose, yet the story was not complete. The whole sanctuary pointed forward to God dwelling among his people through Christ, even though Scripture does not assign a separate Christ-symbol to every vessel.
+- Vorschlag DE: Alles, was Gott offenbart hatte, war wahr und seiner Aufgabe vollkommen angemessen. Doch die Geschichte war noch nicht vollendet. Das ganze Heiligtum wies auf Gottes Wohnen bei seinem Volk durch Christus hin, auch wenn die Schrift nicht jedem einzelnen Gefäss eine eigene christologische Bedeutung gibt.
+- Gewicht: wichtig
