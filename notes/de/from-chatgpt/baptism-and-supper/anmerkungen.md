@@ -385,3 +385,75 @@
 - Beleg: Keine Quellenangabe in der Vorlage.
 - Vorschlag: EN Imagine a woman who fears hurting her mother. Your own parents may need time, even when you explain your decision lovingly. DE Stell dir eine Frau vor, die fürchtet, ihrer Mutter wehzutun. Auch wenn du deine Entscheidung liebevoll erklärst, brauchen deine eigenen Eltern vielleicht Zeit.
 - Gewicht: kleiner Hinweis
+
+## Teil 4
+
+### Teil 4, Jesu Sehnsucht
+- Im Englischen steht: He was not dreading this meal.
+- Problem: Lukas bezeugt die Sehnsucht nach der Gemeinschaft. Über die Abwesenheit jeder Furcht sagt er nichts. Der Kontrast trägt wenig und könnte mit der Bedrängnis aus Teil 2 verwechselt werden. Wichtig ist die Aussicht auf Erfüllung im Reich Gottes, die Jesus selbst unmittelbar anschliesst.
+- Beleg: Lukas 22,14–18.39–46.
+- Vorschlag: EN Jesus longed to share this Passover with his friends before he suffered. Already he was looking ahead to its fulfilment in God’s kingdom. DE Jesus sehnte sich danach, vor seinem Leiden dieses Passah mit seinen Freunden zu feiern. Schon jetzt blickte er voraus auf die Erfüllung im Reich Gottes.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, War es ein Passahmahl?
+- Im Englischen steht: The Lord’s Supper was born inside the Passover.
+- Problem: Für die synoptische Darstellung ist der Satz gut begründet. Johannes 18,28 klingt dagegen, als stehe das Passahmahl noch bevor. Manche verstehen das Essen dort weiter als Festmahl während der Passahwoche, andere sehen eine andere Chronologie. Die erste Lösung ist möglich, aber nicht erwiesen. Die Verknüpfung mit dem Passah hängt nicht allein an der Kalenderfrage.
+- Beleg: Markus 14,12–17. Lukas 22,7–16. Johannes 13,1 und 18,28 und 19,14. 1. Korinther 5,7. [Zur Datierungsfrage](https://www.cambridge.org/core/journals/new-testament-studies/article/dating-the-death-of-jesus-memory-and-the-religious-imagination/0458FC0CA55BEF810BCC411AC2765860).
+- Vorschlag: EN Matthew, Mark and Luke describe the meal as the Passover. John 18:28 raises a question about the exact timing. Whatever the solution, Jesus’ death and the Passover belong together. DE Matthäus, Markus und Lukas beschreiben das Mahl als Passah. Johannes 18,28 wirft eine Frage zum genauen Zeitpunkt auf. Wie man sie auch beantwortet, Jesu Tod und das Passah gehören zusammen.
+- Gewicht: wichtig
+
+### Teil 4, Die Frage der Kinder
+- Im Englischen steht: He even built a question into the meal: “when your children say to you, ‘What do you mean by this service?’ you shall say, ‘It is the sacrifice of the LORD’s Passover’” (Exodus 12:26–27).
+- Problem: Das Gesetz rechnet mit einer Frage und gibt die Antwort vor. Es schreibt dem jüngsten Kind keinen festen Fragenkatalog vor. Die später aufgezeichnete Mischna kennt Fragen, das Liegen zu Tisch und die persönliche Aneignung der Rettung. Damit ist der genaue Ablauf zur Zeit Jesu nicht gesichert. Die Auszugsnacht selbst ist von Aufbruchsbereitschaft geprägt. Wie in Teil 1 beim jährlichen Fest Gebot und tatsächlich belegte Praxis unterscheiden.
+- Beleg: 2. Mose 12,8–14.24–27 und 13,8. Lukas 22,14. [Mischna Pesachim 10,1.4–5](https://www.sefaria.org/Sheet.9401).
+- Vorschlag: EN Israel was to keep the feast each year. God told parents how to answer when their children asked what it meant. Later Jewish tradition gives these questions a familiar place at the table. DE Israel sollte das Fest jedes Jahr feiern. Gott sagte den Eltern, was sie antworten sollten, wenn ihre Kinder nach dem Sinn fragten. In der späteren jüdischen Überlieferung bekamen solche Fragen ihren festen Platz am Tisch.
+- Gewicht: wichtig
+
+### Teil 4, Das wahre Passahlamm
+- Im Englischen steht: The true Passover lamb was at the table.
+- Problem: Die Deutung ist stark, wenn sie als Rückblick mit Paulus erkennbar bleibt. Die Elberfelder nennt Christus unser Passah, das Lamm ist die sachgemässe Erklärung. Paulus spricht im Kontext von Gemeindezucht und einem Leben in Aufrichtigkeit. Das frühere Heil war ebenfalls wirklich. Einen Hügel nennen die Evangelien nicht, die Lage ausserhalb ist belegt.
+- Beleg: 1. Korinther 5,6–8. Johannes 19,17.20. Hebräer 13,12.
+- Vorschlag: EN In Paul’s words we recognise who was at the table: Christ himself, our Passover lamb. God’s rescue of Israel foreshadowed the greater deliverance Jesus would accomplish outside Jerusalem. DE Mit Paulus erkennen wir, wer da am Tisch war: Christus selbst, unser Passahlamm. Gottes Rettung Israels wies voraus auf die grössere Befreiung, die Jesus vor den Toren Jerusalems vollbringen würde.
+- Gewicht: wichtig
+
+### Teil 4, Das Bundesmahl
+- Im Englischen steht: When God made his covenant with Israel at Sinai, Moses sprinkled the people with blood, and then the elders went up the mountain: “they beheld God, and ate and drank” (Exodus 24:11).
+- Problem: Der Ablauf stimmt. Die Verbindung wird noch deutlicher, wenn Mose, Aaron, Nadab, Abihu und die siebzig Ältesten als Vertreter Israels erkennbar werden. Der Bund wird mit dem Volk geschlossen, nicht alle steigen hinauf. Die Worte über das Bundesblut erinnern an den Sinai, die Vergebung an Jeremia. Die Adressaten Israel und Juda beim Übergang zum neuen Bund nicht übergehen.
+- Beleg: 2. Mose 24,3–11. Jeremia 31,31–34. Matthäus 26,28. Lukas 22,20. Hebräer 8,6–13.
+- Vorschlag: EN At Sinai Israel’s representatives ate in God’s presence after Moses sprinkled the people with blood. Jesus’ words recall Sinai and the new covenant God promised to Israel and Judah through Jeremiah. DE Am Sinai assen Israels Vertreter in Gottes Gegenwart, nachdem Mose das Volk mit Blut besprengt hatte. Jesu Worte erinnern an den Sinai und an den neuen Bund, den Gott Israel und Juda durch Jeremia verheissen hatte.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Brotbrechen und Kommunion
+- Im Englischen steht: Luke calls it “the breaking of bread” (Acts 2:42), a reminder that it is a real, shared meal. “Communion” comes from Paul’s word for “participation” (1 Corinthians 10:16).
+- Problem: Die Deutung als Herrenmahl in Apostelgeschichte 2,42 ist naheliegend, aber das Brechen des Brotes bezeichnet auch den Beginn gewöhnlicher Mahlzeiten. In der ersten Gemeinde konnte beides zusammengehören. ‹Kommunion› kommt sprachlich über das lateinische communio. Die inhaltliche Verbindung mit der griechischen koinōnia bei Paulus ist treffend. Gerade wer an die Erstkommunion denkt, profitiert von dieser Erklärung.
+- Beleg: Apostelgeschichte 2,42.46 und 20,7.11 und 27,35. 1. Korinther 10,16–17.
+- Vorschlag: EN Luke speaks of breaking bread, probably including the Lord’s Supper at shared meals. The familiar word communion expresses what Paul describes as sharing in Christ. DE Lukas spricht vom Brotbrechen. Wahrscheinlich feierten die Gläubigen bei ihren gemeinsamen Mahlzeiten auch das Mahl des Herrn. Das vertraute Wort ‹Kommunion› drückt aus, was Paulus mit der Gemeinschaft an Christus meint.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Mehr als Erinnerung
+- Im Englischen steht: In the Bible, remembering is much more than calling a fact to mind.
+- Problem: Die Anwendung überzeugt, die Wortregel ist zu weit. Wenn Gott an seinen Bund denkt und handelt, ist Gott das Subjekt. Daraus folgt keine feste Zusatzbedeutung für jedes menschliche Erinnern. Den Mehrwert tragen hier Jesu Auftrag und der Vollzug in der Gemeinde. Das bewahrt auch davor, ungewollt die spätere Frage nach der Vergegenwärtigung des Opfers vorwegzunehmen.
+- Beleg: 2. Mose 2,24–25 und 13,8. Lukas 22,19. 1. Korinther 11,23–26.
+- Vorschlag: EN Jesus gives us something to do together in remembrance of him. We eat and drink, proclaim his death and live today from the love he showed us then. DE Jesus gibt uns etwas, das wir gemeinsam zu seinem Gedächtnis tun. Wir essen und trinken, verkündigen seinen Tod und leben heute von der Liebe, die er uns damals erwiesen hat.
+- Gewicht: wichtig
+
+### Teil 4, Eine Predigt zum Schmecken
+- Im Englischen steht: Even if no word were spoken, the broken bread and poured cup would announce that the Son of God gave his body and shed his blood for sinners.
+- Problem: Der einprägsame erste Satz darf bleiben. Der nächste unterläuft Teil 1, wo erst das Wort dem Zeichen seinen Sinn gibt. Ein Gast kann aus Brot und Wein allein weder den Namen Jesu noch das stellvertretende Sterben erschliessen. Paulus überliefert zuerst die Einsetzungsworte. Die Gemeinde verkündigt durch ihr gemeinsames Essen und Trinken.
+- Beleg: 1. Korinther 11,23–29. 1689, 30.3.
+- Vorschlag: EN Christ’s words tell us what the bread and cup mean. As we eat and drink together, even the children and visitors among us can see the gospel we have heard. DE Christi Worte erklären uns, was Brot und Kelch bedeuten. Wenn wir miteinander essen und trinken, können auch die Kinder und Gäste unter uns das Evangelium sehen, das wir gehört haben.
+- Gewicht: wichtig
+
+### Teil 4, Das kommende Fest
+- Im Englischen steht: The Supper is a meal for travellers who are not home yet.
+- Problem: Der Ausblick ist gut begründet. In Matthäus liegt der persönliche Trost auf dem erneuten Trinken mit den Jüngern. Jesaja öffnet den Blick für alle Völker und die Überwindung des Todes. Das ist eine biblisch begründete Zusammenschau, kein ausdrückliches Jesajazitat Jesu. Ich würde den Bogen mit den Worten an die Freunde schliessen.
+- Beleg: Matthäus 26,29. Jesaja 25,6–9. Offenbarung 19,9.
+- Vorschlag: EN Jesus looks forward to drinking with his friends again. Isaiah pictures a feast for all peoples where God puts an end to death. DE Jesus freut sich darauf, wieder mit seinen Freunden zu trinken. Jesaja sieht ein Fest für alle Völker vor sich, bei dem Gott dem Tod ein Ende macht.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Das Erlebnis beim Passah
+- Im Englischen steht: A man who grew up in a Jewish family kept the Passover every spring as a boy.
+- Problem: Die Fragen passen zu jüdischer Familienpraxis. Für den konkreten Lebensbericht und das wörtliche Zeugnis kenne ich keine Quelle. Falls das Beispiel gestaltet ist, bitte kenntlich machen. Die Kinderfrage hat bereits im Judentum eine Antwort, die Rettung aus Ägypten. Die christologische Erfüllung vertieft sie für diesen Mann.
+- Beleg: 2. Mose 12,26–27. Keine Herkunftsangabe für den Bericht.
+- Vorschlag: EN Imagine a man who grew up asking the Passover questions. He knew the story of Israel’s rescue. At his first Lord’s Supper he recognised in Jesus the fulfilment of that story. DE Stell dir einen Mann vor, der schon als Kind die Passahfragen stellte. Die Geschichte von Israels Rettung kannte er gut. Bei seinem ersten Abendmahl erkannte er, wie sie sich in Jesus erfüllte.
+- Gewicht: kleiner Hinweis
