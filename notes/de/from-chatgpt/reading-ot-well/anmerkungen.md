@@ -421,3 +421,51 @@
 - Vorschlag EN: Jews still observe Yom Kippur as a solemn day of fasting, repentance and prayer. Christians need no annual rite of atonement, because Christ's sacrifice is complete.
 - Vorschlag DE: Juden begehen Jom Kippur noch heute als feierlichen Tag des Fastens, der Busse und des Gebets. Christen brauchen kein jährliches Sühnungsritual, denn das Opfer Christi ist vollbracht.
 - Gewicht: kleiner Hinweis
+
+### Teil 10, Heilig, gewöhnlich, rein, unrein
+- Im Englischen steht: Picture four zones. […] Common things could be clean, the normal state, or unclean, unfit for a time to come near God’s sanctuary.
+- Problem: Die Kategorien bilden eher zwei Unterscheidungen als vier unabhängige Zonen. Das Heilige muss rein gehalten werden. Nicht jede Unreinheit war zeitlich begrenzt, und rituelle Unreinheit war nicht per se moralische Schuld; die Verletzung der Reinheitsvorschriften konnte allerdings Schuld begründen.
+- Beleg: 3. Mose 10,10; 13,46; 15,31; 22,3–7.
+- Vorschlag EN: Think of two distinctions: holy and common, and clean and unclean. The holy things belonged to God and had to be kept pure. Ordinary uncleanness was not in itself sinful, but it prevented access to the sanctuary until cleansing.
+- Vorschlag DE: Denk an zwei Unterscheidungen: heilig und gewöhnlich sowie rein und unrein. Das Heilige gehörte Gott und musste rein gehalten werden. Gewöhnliche kultische Unreinheit war an sich keine Sünde, versperrte jedoch bis zur Reinigung den Zugang zum Heiligtum.
+- Gewicht: kleiner Hinweis
+
+### Teil 10, Speisevorschriften
+- Im Englischen steht: Some point to pagan practices, which fits a few laws, such as not boiling a young goat in its mother’s milk (Exodus 23:19), but not most.
+- Problem: Die oft wiederholte Erklärung des Zickleingebots als Abgrenzung eines heidnischen Rituals ist nicht gesichert. Der häufig herangezogene ugaritische Text KTU 1.23,14 ist in seiner Lesung umstritten. Auch die favorisierte Tod/Leben-Erklärung muss erklären, warum manche vorwiegend pflanzenfressenden Tiere unrein sind. Der ausdrücklich genannte Sinn der Absonderung und Heiligkeit sollte das Hauptgewicht behalten.
+- Beleg: 2. Mose 23,19; 34,26; 5. Mose 14,21; 3. Mose 11,44–47; 20,24–26.
+- Vorschlag EN: Some propose that certain laws distinguish Israel from pagan practices, though the background of the prohibition on boiling a kid in its mother's milk is uncertain. The life-and-death theme is suggestive but does not account for every animal on the lists.
+- Vorschlag DE: Manche vermuten, dass bestimmte Gesetze Israel von heidnischen Bräuchen unterschieden. Der Hintergrund des Verbots, ein Zicklein in der Milch seiner Mutter zu kochen, bleibt jedoch unsicher. Das Thema Tod und Leben ist einleuchtend, erklärt aber nicht jedes Tier in den Listen.
+- Gewicht: kleiner Hinweis
+
+### Teil 10, Der Herr, der die Unreinen berührte
+- Im Englischen steht: By the law, touching a leper made you unclean.
+- Problem: 3. Mose 13,45–46 bezeichnet den Aussätzigen ausdrücklich als unrein und verlangt Absonderung. Es gibt jedoch dort kein ausdrückliches Einzelgebot, dass Berühren eines Aussätzigen einen Menschen unrein macht. 3. Mose 5,3 spricht allgemein von menschlicher Unreinheit, 22,4–6 vom Kontakt mit bestimmten Unreinheiten. Die späteren jüdischen Reinheitsregeln konkretisieren solche Berührungen. Markus erzählt Jesu berührende Heilung, aber keine Prüfung seines kultischen Reinheitszustands.
+- Beleg: 3. Mose 5,3; 13,45–46; 22,4–6; Markus 1,40–45.
+- Vorschlag EN: The law required sufferers from this condition to live apart, and touching human uncleanness normally brought ritual impurity. Yet Jesus reached out and healed him: instead of disease spreading, the man became clean.
+- Vorschlag DE: Das Gesetz verlangte, dass Menschen mit dieser Krankheit abgesondert lebten. Der Kontakt mit menschlicher Unreinheit führte gewöhnlich zu kultischer Unreinheit. Doch Jesus streckte die Hand aus und heilte diesen Menschen. Statt dass sich die Krankheit ausbreitete, wurde der Mann rein.
+- Gewicht: wichtig
+
+### Teil 10, Markus 7 und Apostelgeschichte 10
+- Im Englischen steht: Mark adds, “Thus he declared all foods clean” (Mark 7:19). […] The food laws had kept Jew and Gentile at separate tables.
+- Problem: Elberfelder 1905 übersetzt das griechische Partizip in Markus 7,19 anders als die ESV. Die heute häufige Deutung als erklärender Kommentar des Markus ist grammatisch und kontextuell gut begründet, jedoch nicht in jeder Übersetzung sichtbar. Hier ist eine kurze deutsche Erklärung vorzuziehen. Apostelgeschichte 10 deutet das Gesicht ausdrücklich auf Menschen (10,28), nicht nur auf Speisen. Speisegesetze begünstigten getrennte Tische, doch das Gesetz untersagt nicht pauschal jede Mahlzeit mit Nichtjuden; weitere Reinheits- und Abgrenzungssitten spielten mit.
+- Beleg: Markus 7,1–23; Apostelgeschichte 10,9–28; 11,2–3; Galater 2,11–14; Lutherbibel 2017 bzw. Schlachter 2000 zu Markus 7,19.
+- Vorschlag EN: Mark's closing phrase in 7:19 is commonly understood as explaining that Jesus thereby made all foods clean. The vision Peter received also explicitly concerns people, as Peter explains in Acts 10:28. Dietary distinctions and associated customs had hindered table fellowship.
+- Vorschlag DE: Die abschliessenden Worte in Markus 7,19 werden gewöhnlich als Erklärung verstanden, dass Jesus damit alle Speisen für rein erklärte. Das Gesicht des Petrus betrifft ausdrücklich auch Menschen, wie Petrus in Apostelgeschichte 10,28 erklärt. Die unterschiedlichen Speisevorschriften und die damit verbundenen Bräuche hatten die Tischgemeinschaft erschwert.
+- Gewicht: wichtig
+
+### Teil 10, Wo Christen unterschiedlich denken
+- Im Englischen steht: Seventh-day Adventists keep the Leviticus 11 distinctions as God’s guidance for health, never withdrawn. […] The rules of Acts 15 served table fellowship between Jewish and Gentile believers at that time.
+- Problem: Die adventistische Sicht ist gut begonnen, aber die Unterscheidung zwischen nicht mehr verbindlichem Zeremonialgesetz und einer als schöpfungsbezogen/gesundheitlich bleibend verstandenen Regel könnte deutlicher werden. Apostelgeschichte 15,28–29 bezeichnet seine Regeln als notwendig; neben Tischgemeinschaft kommen Abgrenzung von Götzendienst, Unzucht und Blutgebot (1. Mose 9,4) als Begründung in Frage. Unzucht ist selbstverständlich nicht bloss zeitweilige Tischordnung. Die reformierte Sicht sollte das bleibende Moralgebot ausdrücklich unterscheiden.
+- Beleg: 1. Mose 7,2; 9,3–4; Apostelgeschichte 15,19–29; 1. Korinther 8–10; 1. Timotheus 4,3–5; offizielle Adventist Fundamental Belief 22, Christian Behavior.
+- Vorschlag EN: Adventists understand the clean-animal distinction as lasting health guidance, rather than as a requirement for salvation. The Jerusalem council's food-related restrictions facilitated Jewish-Gentile fellowship and marked separation from idolatry; Christians differ on whether its prohibition of blood also has continuing force. The prohibition of sexual immorality is enduring moral instruction. We understand the Levitical food distinctions themselves as fulfilled in Christ.
+- Vorschlag DE: Adventisten verstehen die Unterscheidung der reinen Tiere als bleibende Gesundheitsanweisung, nicht als Voraussetzung der Rettung. Die Speisevorschriften des Jerusalemer Konzils förderten die Gemeinschaft von Juden und Menschen aus den übrigen Völkern und grenzten sie vom Götzendienst ab. Christen beurteilen unterschiedlich, ob auch das Blutverbot bleibend gilt. Das Verbot der Unzucht ist ein bleibendes Moralgebot. Wir verstehen die Speiseunterscheidungen des 3. Buches Mose selbst als in Christus erfüllt.
+- Gewicht: wichtig
+
+### Teil 10, Was bleibt: Seelsorge bei Missbrauch
+- Im Englischen steht: […] she began to believe that his touch makes clean what others made unclean.
+- Problem: Die Geschichte unterscheidet bereits gut die Täterschuld von der Betroffenen. Die letzte Formulierung kann jedoch unbeabsichtigt bestätigen, dass der Missbrauch sie vor Gott tatsächlich unrein gemacht habe. Besser ausdrücklich die empfundene Scham und Verletzung von Schuld unterscheiden. Der Sicherheitshinweis bleibt unverändert einmal erhalten.
+- Beleg: Markus 1,40–45; Psalm 34,19; Römer 8,1.
+- Vorschlag EN: She began to believe that the shame she felt was not her guilt, that Christ received her without disgust, and that his loving care could heal wounds others had inflicted.
+- Vorschlag DE: Sie begann zu glauben, dass die empfundene Scham nicht ihre Schuld war, dass Christus sie ohne Abscheu annahm und dass seine liebevolle Fürsorge die Wunden heilen konnte, die andere ihr zugefügt hatten.
+- Gewicht: wichtig
