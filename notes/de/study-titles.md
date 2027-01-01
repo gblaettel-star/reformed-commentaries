@@ -63,7 +63,8 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | word-of-god * | Das Wort Gottes |
 | the-church * | Die Gemeinde |
 | covenant-theology | Bundestheologie |
-| worship-lords-day | Der Gottesdienst und der Tag des Herrn |
+| baptism-and-supper * | Taufe und Abendmahl |
+| worship-lords-day * | Der Gottesdienst und der Tag des Herrn |
 | biblical-sexuality | Sexualität, wie Gott sie gedacht hat |
 | the-tongue | Die Zunge |
 | reading-ot-well * | Das Alte Testament gut lesen |
