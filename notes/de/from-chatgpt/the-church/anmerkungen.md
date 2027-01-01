@@ -384,8 +384,8 @@
 ### Teil 4, Wer soll getauft werden? – reformierte Säuglingstaufe
 - Im Englischen steht: Reformed <strong>paedobaptists</strong> argue from the unity of the covenant of grace: the children of believers received the covenant sign of circumcision in the Old Testament, and baptism has replaced circumcision (Colossians 2:11–12).
 - Problem: Das stärkste Argument ist die fortdauernde Einbeziehung der Kinder in die sichtbare Bundesgemeinschaft, nicht die blosse Ersetzung eines Ritus. Abrahams Beschneidung besiegelte Glaubensgerechtigkeit und wurde dennoch männlichen Kindern gegeben. Römer 4,11 redet zunächst von Abraham selbst. 1. Korinther 7,14 spricht von einer besonderen Heiligkeit der Kinder schon eines gläubigen Elternteils. Markus 10,14 zeigt Jesu Zuwendung, berichtet aber keine Taufe. Reformierte Christen folgern daraus weder die Wiedergeburt jedes Kindes noch dessen persönliche Glaubensentscheidung. Die baptistische Antwort muss die Frage nach den Empfängern im neuen Bund behandeln.
-- Beleg: 1. Mose 17,7–14, Römer 4,9–12, 1. Korinther 7,14, Markus 10,13–16, Apostelgeschichte 2,39. [Heidelberger Katechismus, Frage 74](https://www.crcna.org/sites/default/files/HeidelbergCatechism.pdf#page=26), Westminster 25.2 und 28.4–6.
-- Vorschlag: EN Reformed Christians who baptise infants believe that believers’ children still belong to the visible covenant community. Abraham received circumcision as a seal of righteousness by faith, yet his sons received the sign in infancy. They see support in the holiness of believers’ children and in Jesus’ welcome of children. DE Reformierte Christen, die Säuglinge taufen, sind überzeugt, die Kinder der Gläubigen gehörten weiterhin zur sichtbaren Bundesgemeinschaft. Abraham habe die Beschneidung als Siegel der Glaubensgerechtigkeit empfangen. Dennoch hätten schon die kleinen Söhne der Bundesangehörigen das Zeichen erhalten. Auch die besondere Heiligkeit der Kinder und die Art, wie Jesus sie willkommen hiess, sprächen dafür.
+- Beleg: 1. Mose 17,7–14 und 21,4, Römer 4,9–12, 1. Korinther 7,14, Markus 10,13–16, Apostelgeschichte 2,39. [Heidelberger Katechismus, Frage 74](https://www.crcna.org/sites/default/files/HeidelbergCatechism.pdf#page=26), Westminster 25.2 und 28.4–6.
+- Vorschlag: EN Reformed Christians who baptise infants believe that believers’ children still belong to the visible covenant community. Abraham received circumcision as a seal of righteousness by faith, yet Isaac received the sign as an infant. They see support in the holiness of believers’ children and in Jesus’ welcome of children. DE Reformierte Christen, die Säuglinge taufen, sind überzeugt, die Kinder der Gläubigen gehörten weiterhin zur sichtbaren Bundesgemeinschaft. Abraham habe die Beschneidung als Siegel der Glaubensgerechtigkeit empfangen. Dennoch habe Isaak das Zeichen schon als Säugling erhalten. Auch die besondere Heiligkeit der Kinder und die Art, wie Jesus sie willkommen hiess, sprächen dafür.
 - Gewicht: wichtig
 
 ### Teil 4, Wer soll getauft werden? – römisch-katholische Begründung
@@ -443,3 +443,124 @@
 - Beleg: Epheser 4,5, Apostelgeschichte 2,41, Bekenntnis von 1689, 29.2, Westminster 28.7, Grosser Katechismus IV, 52–57.
 - Vorschlag: EN Were you baptised as an infant and have you since come to trust Christ? You may feel that asking for baptism would deny what your parents meant for your good. Talk it through with your elders. We believe Christ calls you to be baptised on your own confession of faith. In our understanding this is the one baptism he commanded. DE Bist du als Säugling getauft worden und vertraust heute auf Christus? Vielleicht fragst du dich, ob du damit zurückweisen würdest, was deine Eltern dir Gutes tun wollten. Sprich mit deinen Ältesten darüber. Wir sind überzeugt, dass Christus dich ruft, dich auf dein eigenes Glaubensbekenntnis hin taufen zu lassen. Darin sehen wir die eine Taufe, die er geboten hat.
 - Gewicht: wichtig
+
+## Teil 5
+
+### Teil 5, Ein noch grösserer Auszug – Passah
+- Im Englischen steht: Jesus was eating the Passover with his disciples, the meal that remembered Israel’s rescue from Egypt by the blood of a lamb.
+- Problem: Für eine Auslegung von Lukas ist die Aussage gut begründet. Die synoptischen Evangelien nennen das Passah ausdrücklich. Bei Johannes scheinen manche Angaben das Passahmahl erst nach der Verhaftung vorauszusetzen. Andere verstehen die betreffenden Ausdrücke als Bezeichnung weiterer Festmahlzeiten und des Freitags der Festwoche. Diese chronologische Frage lässt sich nicht in einem Nebensatz entscheiden. Eine Zuschreibung an Lukas genügt. Auch nicht die spätere Ordnung eines Seders in den Bericht eintragen.
+- Beleg: Lukas 22,7–15, Markus 14,12–17, Matthäus 26,17–20, Johannes 13,1 und 18,28 und 19,14. [Passover and Last Supper Revisited, New Testament Studies](https://www.cambridge.org/core/journals/new-testament-studies/article/passover-and-last-supper-revisited/B7955FEA669F7DD71A36F008A2FE5144).
+- Vorschlag: EN Luke tells us that Jesus sat down with his disciples to eat the Passover (Luke 22:7–15). At that meal Israel remembered how God had rescued his people from Egypt. DE Lukas berichtet, wie Jesus sich mit seinen Jüngern zum Passahmahl setzte (Lukas 22,7–15). Bei diesem Mahl erinnerte sich Israel daran, wie Gott sein Volk aus Ägypten gerettet hatte.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Ein noch grösserer Auszug – der neue Bund
+- Im Englischen steht: The new covenant promised through Jeremiah is established by his death.
+- Problem: Richtig, doch was der neue Bund verheisst, bleibt gerade beim Kelch ungesagt. Jeremia spricht zu Israel und Juda und verheisst eine Weisung im Herzen, Gotteserkenntnis und Vergebung. Das Blutmotiv erinnert zugleich an den Bundesschluss am Sinai. Der Ausdruck ‹grösserer Auszug› gewinnt Inhalt, wenn der Leser erfährt, woraus Christus befreit. Lukas verwendet für Jesu bevorstehenden Weg in Jerusalem das Wort exodos. Das ist eine hilfreiche Verbindung, keine vollständige Erklärung des Wortes aus nur einem Motiv.
+- Beleg: 2. Mose 12,12–14 und 24,8, Jeremia 31,31–34, Lukas 9,31 und 22,20, Matthäus 26,28, Hebräer 9,15.
+- Vorschlag: EN Through Jeremiah God promised Israel and Judah a new covenant. He would write his law on their hearts and forgive their sins. Jesus gives his life to bring that promise to fulfilment. Here is the greater deliverance we remember. DE Durch Jeremia verhiess Gott Israel und Juda einen neuen Bund. Er würde ihnen sein Gesetz ins Herz schreiben und ihre Sünden vergeben. Jesus gibt sein Leben hin, um diese Verheissung zu erfüllen. An diese noch grössere Befreiung erinnern wir uns.
+- Gewicht: wichtig
+
+### Teil 5, Wir schauen zurück – Überlieferung
+- Im Englischen steht: Paul hands on what he “received from the Lord” (among the oldest written words about the Supper) and adds, “For as often as you eat this bread and drink the cup, you proclaim the Lord’s death until he comes” (1 Corinthians 11:26).
+- Problem: Die frühe schriftliche Bezeugung ist sachgerecht. Der Empfang vom Herrn steht in Vers 23, der angeführte Vers 26 enthält die Folgerung des Paulus. Die Wendung allein entscheidet nicht, ob Paulus den Bericht unmittelbar durch Offenbarung oder durch Überlieferung empfangen hat. Der Wortlaut von Vers 23 fehlt in bibelstellen.md. Deshalb im Deutschen indirekt wiedergegeben. Bei der nächsten Zusammenstellung bitte Verse 23–26 aufnehmen.
+- Beleg: 1. Korinther 11,23–26 und 15,1–3.
+- Vorschlag: EN Paul passes on to the Corinthians what he received from the Lord (1 Corinthians 11:23–25). He then explains what the whole church proclaims when it eats and drinks (verse 26). DE Paulus gibt den Korinthern weiter, was er vom Herrn empfangen hat (1. Korinther 11,23–25). Dann erklärt er, was die ganze Gemeinde verkündigt, wenn sie isst und trinkt (Vers 26).
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Wir schauen auf zu Christus – Gemeinschaft
+- Im Englischen steht: His argument assumes that the Supper is a real participation in Christ, not a mere symbol.
+- Problem: Koinōnia bezeichnet hier gemeinsames Teilhaben. Paulus vergleicht das Mahl mit der Teilhabe Israels am Altar und warnt vor Gemeinschaft mit Dämonen. Das ist stärker als eine rein private Erinnerung. Es geht um eine Bindung, die miteinander unvereinbare Tischgemeinschaften ausschliesst. Es geht nicht um jedes Essen zuvor geopferten Fleisches. Vers 16 allein entscheidet nicht, wie Christus gegenwärtig ist. Auch wer die Zeichen vor allem als Gedächtnis versteht, kann die bindende Gemeinschaft bejahen.
+- Beleg: 1. Korinther 10,14–22.25–29, insbesondere die Parallelen in den Versen 16.18.20.
+- Vorschlag: EN For Paul, sharing the bread and cup means sharing in Christ’s body and blood. That is why taking part in an idol’s sacrificial feast is incompatible with belonging at the Lord’s table. We understand this sharing as a gift of the Spirit received by faith. DE Wer Brot und Kelch mit den anderen teilt, hat nach Paulus Anteil am Leib und Blut Christi. Darum verträgt sich die Teilnahme an einem Götzenopfermahl nicht mit der Gemeinschaft am Tisch des Herrn. Wir verstehen diese Gemeinschaft als Gabe des Geistes, die wir im Glauben empfangen.
+- Gewicht: wichtig
+
+### Teil 5, Wir schauen auf zu Christus – Vereinigung
+- Im Englischen steht: It is a means of grace, through which the Spirit strengthens our faith and deepens our union with him.
+- Problem: Die Wendung hat einen guten reformierten Anhalt. Der Heidelberger Katechismus spricht in Frage 76 ausdrücklich von wachsender Vereinigung mit Christi Leib. Sie ist daher kein Lehrfehler. Für viele Leser klingt es aber, als wäre die Einpflanzung in Christus zunächst unvollständig. Das Bekenntnis von 1689 betont hier Stärkung des Glaubens, geistliche Nahrung, Wachstum und Gemeinschaft. Das lässt sich ohne Verlust verständlicher ausdrücken.
+- Beleg: [Heidelberger Katechismus, Fragen 75–76](https://www.crcna.org/sites/default/files/HeidelbergCatechism.pdf), [Bekenntnis von 1689, 30.1.7](https://www.the1689confession.com/1689/chapter-30), 1. Korinther 10,16–17.
+- Vorschlag: EN At his table Christ nourishes us by his Spirit. He strengthens our faith and deepens our fellowship with him and with one another. DE An seinem Tisch nährt Christus uns durch seinen Geist. Er stärkt unseren Glauben und vertieft die Gemeinschaft, die wir mit ihm und miteinander haben.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Wie nehmen wir würdig teil? – den Leib unterscheiden
+- Im Englischen steht: It means coming without discerning the body: with careless contempt for Christ and his people, or with unrepented sin.
+- Problem: Drei Lesarten verdienen Beachtung. Vers 27 spricht für Christi hingegebenen Leib und sein Blut. Das Verhalten gegenüber Armen, das eine Brot in 10,17 und der Aufruf zum Warten in 11,33 sprechen für die Gemeinde als Leib. Beides kann zusammengehören, auch wenn das Wort in Vers 29 nur einen unmittelbaren Bezug haben sollte. ‹Unbereute Sünde› ist eine weitere Anwendung. Sie darf die konkrete Sünde der Korinther nicht verdrängen oder bei angefochtenen Christen die Suche nach jeder vergessenen Sünde auslösen. Der entscheidende Vers 29 fehlt im Stellenverzeichnis.
+- Beleg: 1. Korinther 10,16–17 und 11,17–22.27–29.33–34, 12,12–27.
+- Vorschlag: EN Some understand the body here as Christ’s body given for us, others as the church. The two belong together. How can we honour the body Christ gave for us while humiliating those who share the same bread? DE Manche verstehen unter dem Leib hier den Leib Christi, den er für uns hingegeben hat. Andere denken an die Gemeinde. Beides gehört zusammen. Wie können wir den Leib Christi ehren und zugleich Menschen beschämen, die mit uns von demselben Brot essen?
+- Gewicht: wichtig
+
+### Teil 5, Wie nehmen wir würdig teil? – Krankheit und Tod
+- Im Englischen steht: The Corinthians had been doing exactly that, and God had disciplined some with sickness and even death.
+- Problem: Paulus stellt in Korinth ausdrücklich einen Zusammenhang her. Die Deutung des Entschlafens als Tod ist richtig. Der Brief gibt uns aber keine Vollmacht, aus einer bestimmten Krankheit oder einem Todesfall auf unwürdige Teilnahme zu schliessen. Vers 32 erklärt den rettenden Zweck dieser Zurechtweisung. Die vorsichtige Begrenzung auf Korinth sollte neben der ernsten Aussage stehen, nicht erst weit entfernt in einer Anmerkung. Bitte Vers 30 in das Stellenverzeichnis aufnehmen.
+- Beleg: 1. Korinther 11,29–32. Zum unzulässigen Rückschluss von Leid auf persönliche Schuld vgl. Johannes 9,1–3.
+- Vorschlag: EN Paul tells the Corinthians that this was why many among them were weak or ill and some had died (1 Corinthians 11:30–32). We have no warrant to infer from someone’s illness or death that they took the Supper unworthily. DE Paulus erklärt den Korinthern, dass deshalb viele unter ihnen schwach oder krank und einige gestorben waren (1. Korinther 11,30–32). Daraus dürfen wir nicht schliessen, jemand habe unwürdig am Abendmahl teilgenommen, weil er krank wird oder stirbt.
+- Gewicht: wichtig
+
+### Teil 5, Wie nehmen wir würdig teil? – die Antwort der Gemeinde
+- Im Englischen steht: The remedy is self-examination: “Let a person examine himself, then, and so eat of the bread and drink of the cup” (1 Corinthians 11:28).
+- Problem: Die Selbstprüfung ist richtig. Paulus fordert aber auch eine sichtbare Veränderung am gemeinsamen Tisch. Wer andere warten liess oder überging, sollte nun selbst warten. Das verknüpft die seelsorgerlich gelungene Geschichte der unsicheren Frau mit dem Problem der wohlhabenderen Korinther. Der Imperativ zielt auf geprüftes Essen, nicht auf dauernden Rückzug.
+- Beleg: 1. Korinther 11,21–22.28.33–34.
+- Vorschlag: EN Paul asks each person to examine themselves and then to eat. He also tells the church to wait for one another. At this table no one is to be left out or put to shame. DE Paulus fordert jeden auf, sich zu prüfen und dann zu essen. Der ganzen Gemeinde sagt er, sie solle aufeinander warten. An diesem Tisch soll niemand übergangen oder beschämt werden.
+- Gewicht: wichtig
+
+### Teil 5, Wie ist Christus gegenwärtig? – Wandlung und Opfer
+- Im Englischen steht: Roman Catholic teaching holds that the bread and wine become the actual body and blood of Christ (transubstantiation), and that the Mass is a sacrifice.
+- Problem: Die Kurzfassung ist im Kern richtig, aber im Zusammenhang mit dem Folgesatz über Wiederholung irreführend. Transsubstantiation bezeichnet die Wandlung der ganzen Substanz von Brot und Wein bei bleibenden sinnlich wahrnehmbaren Gestalten. Die Kirche unterscheidet nicht zwei Opfer. Sie lehrt die sakramentale Vergegenwärtigung des einen Kreuzesopfers, dieselbe Opfergabe und denselben Opfernden, bei unterschiedlicher Weise der Darbringung. Die Messe gilt ihr dabei wirklich als sühnendes Opfer, nicht nur als Erinnerung. Diesen letzten Punkt aus Fairness ebenfalls nennen.
+- Beleg: [KKK 1362–1367 und 1374–1377](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_3/v_the_sacramental_sacrifice_thanksgiving_memorial_presence.index.html), Konzil von Trient, 13. Sitzung Kap. 4 und 22. Sitzung Kap. 2.
+- Vorschlag: EN Roman Catholics teach that the whole substance of bread and wine becomes Christ’s body and blood, while the appearances of bread and wine remain. They understand the Mass as making the one sacrifice of the cross sacramentally present. They call it a true sacrifice for sins, offered in an unbloody manner. DE Nach römisch-katholischer Lehre verwandelt sich die ganze Substanz von Brot und Wein in Christi Leib und Blut. Die äusseren Gestalten von Brot und Wein bleiben. In der Messe werde das eine Kreuzesopfer sakramental gegenwärtig und auf unblutige Weise als wirkliches Sühnopfer dargebracht.
+- Gewicht: wichtig
+
+### Teil 5, Wie ist Christus gegenwärtig? – die reformierte Kritik
+- Im Englischen steht: Christ’s body is now in heaven, “whom heaven must receive until the time for restoring all the things” (Acts 3:21), and his sacrifice was “once for all” (Hebrews 10:10), so it cannot be repeated in a Mass.
+- Problem: Höchste Priorität. Eine Wiederholung der Kreuzigung bestreitet auch Rom. Das eigentliche reformierte Nein gilt der Darbringung Christi als Sühnopfer für Lebende und Verstorbene in der Messe, auch unter der Voraussetzung, dass diese Darbringung dasselbe Opfer vergegenwärtigen soll. Hebräer 10,10 gewinnt durch die Verse 11–18 an Schärfe. Der Gegensatz zwischen wiederholtem Priesterdienst und dem Sitzen Christi sowie Vers 18 tragen die Argumentation. Die Feier und Verkündigung dürfen und sollen wiederholt werden. Die Kontroverse betrifft keinen erneuten Tod Jesu.
+- Beleg: Hebräer 7,24–27, 9,24–28 und 10,10–18, 1. Korinther 11,23–26. KKK 1366–1367, Bekenntnis von 1689, 30.2.
+- Vorschlag: EN Roman Catholics do not believe that Christ dies again. Our disagreement concerns the offering of Christ for sins in the Mass. We understand Hebrews 10:10–18 to rule out any such offering at the Lord’s table. There we receive the benefits of Christ’s finished sacrifice and proclaim his death. DE Auch nach römisch-katholischer Lehre stirbt Christus nicht noch einmal. Die Frage ist, ob Christus in der Messe als Sühnopfer dargebracht wird. Wir sind überzeugt, dass Hebräer 10,10–18 eine solche Darbringung am Tisch des Herrn ausschliesst. Dort empfangen wir die Gaben seines vollbrachten Opfers und verkündigen seinen Tod.
+- Gewicht: wichtig
+
+### Teil 5, Wie ist Christus gegenwärtig? – lutherische Lehre
+- Im Englischen steht: Lutherans hold that Christ’s body and blood are present “in, with and under” the bread and wine.
+- Problem: Die verbreitete Kurzformel ist brauchbar, solange sie keine räumliche Einschliessung suggeriert. Die lutherische Lehre beruft sich auf den Wortlaut des Vermächtnisses Jesu und die Schuld am Leib und Blut in 1. Korinther 11,27. Brot und Wein bleiben. In sakramentaler Einheit empfangen auch Ungläubige Christi wahren Leib und sein Blut mit dem Mund, jedoch nicht zum Heil. Hier wird der Unterschied zum reformierten Empfang durch den Glauben präzise. Die leibliche Gegenwart wird nicht als gewöhnliches Zerkauen von Fleisch verstanden. Das Etikett Konsubstantiation vermeiden.
+- Beleg: Augsburgisches Bekenntnis X, [Konkordienformel, Epitome VII](https://bookofconcord.org/epitome/the-lords-supper/) und [Solida Declaratio VII](https://bookofconcord.org/solid-declaration/the-holy-supper/), 1. Korinther 10,16 und 11,27.
+- Vorschlag: EN Lutherans take Christ’s words of institution as a promise that he gives his true body and blood with the bread and wine. All who eat and drink receive them, even unbelievers, though only faith receives the blessing. DE Lutheraner verstehen Jesu Einsetzungsworte als Zusage, dass er mit Brot und Wein seinen wahren Leib und sein wahres Blut gibt. Alle, die essen und trinken, empfingen beides, auch Ungläubige. Den Segen empfange jedoch nur, wer glaubt.
+- Gewicht: wichtig
+
+### Teil 5, Wie ist Christus gegenwärtig? – Zeichen und Wirklichkeit
+- Im Englischen steht: “This is my body” is like “I am the door”: a sign that represents a reality.
+- Problem: Die Tür zeigt, dass Jesus bildlich sprechen kann. Sie beweist nicht, dass seine Worte am Tisch ebenso funktionieren. Lutheraner wenden ein, Jesus gebe hier eine konkrete Gabe mit einer Zusage. Ein stärkeres reformiertes Argument liegt im zweiten Einsetzungswort. Der Kelch steht für den Bund, den Christi Blut bekräftigt. Auch Paulus nennt das Empfangene weiterhin Brot. Das widerlegt für sich allein weder die lutherische Lehre, die Brot ausdrücklich bejaht, noch die katholische Unterscheidung von Gestalt und Substanz. Johannes 10,7.9 fehlt in bibelstellen.md, daher im Lesetext nur indirekt.
+- Beleg: Lukas 22,19–20, 1. Korinther 11,25–28, Johannes 10,7.9. Bekenntnis von 1689, 30.5–7.
+- Vorschlag: EN Notice how Jesus speaks of the cup as the new covenant in his blood. We understand the words about the bread in the same way. Christ names the sign after what it signifies and truly gives himself to believers by his Spirit. DE Achte darauf, wie Jesus vom Kelch als dem neuen Bund in seinem Blut spricht. So verstehen wir auch seine Worte über das Brot. Christus nennt das Zeichen nach dem, was es bezeichnet, und schenkt sich den Glaubenden durch seinen Geist wirklich selbst.
+- Gewicht: wichtig
+
+### Teil 5, Wie ist Christus gegenwärtig? – Himmelfahrt
+- Im Englischen steht: Christ’s body is now in heaven, “whom heaven must receive until the time for restoring all the things” (Acts 3:21), and his sacrifice was “once for all” (Hebrews 10:10), so it cannot be repeated in a Mass.
+- Problem: Apostelgeschichte 3,21 spricht von der Aufnahme Christi in den Himmel bis zur Wiederherstellung. Der Vers allein entscheidet nicht über die Weise sakramentaler Gegenwart. Lutheraner bekennen ebenfalls die Himmelfahrt. Sie bestreiten, dass Gottes rechte Hand einen räumlich begrenzten Ort bezeichnet, und verweisen auf die persönliche Einheit der beiden Naturen. Auch Rom unterscheidet die sakramentale von der gewöhnlichen örtlichen Gegenwart. Die reformierte Folgerung daher als Schluss aus mehreren Überzeugungen ausweisen.
+- Beleg: Apostelgeschichte 3,20–21, Heidelberger Katechismus 47–48 und 76, Konkordienformel, Solida Declaratio VII–VIII, KKK 1374 und 1376.
+- Vorschlag: EN We believe that Christ remains bodily in heaven until his return. Though we are on earth, the Holy Spirit truly gives us communion with the risen Christ. This is how we understand his presence at the table. DE Wir sind überzeugt, dass Christus bis zu seiner Wiederkunft dem Leib nach im Himmel bleibt. Obwohl wir auf der Erde sind, schenkt uns der Heilige Geist wirkliche Gemeinschaft mit dem Auferstandenen. So verstehen wir seine Gegenwart am Tisch des Herrn.
+- Gewicht: wichtig
+
+### Teil 5, Wie ist Christus gegenwärtig? – Gedächtnismahl und Zwingli
+- Im Englischen steht: Many evangelicals hold that the Supper is a memorial only, a reminder of Christ’s death.
+- Problem: ‹Many› ist nicht belegt, ‹only› gibt die stärkste Gedächtnisposition nicht wieder. Sie kann im Mahl eine von Christus gebotene gemeinsame Verkündigung, Danksagung und Bekräftigung der Zugehörigkeit sehen, ohne eine dem Mahl eigene Weise des Empfangs zu bejahen. Zwingli wird im Original nicht genannt. Ihn nicht nachträglich mit einem blossen Erinnern gleichsetzen. In seiner Glaubensdarlegung von 1530 spricht er ausdrücklich von Gegenwart in der Betrachtung des Glaubens. Das macht ihn auch nicht einfach mit Calvin identisch.
+- Beleg: 1. Korinther 11,24–26. Zwingli, [Fidei ratio, 1530, Artikel VIII](https://pages.uoregon.edu/sshoemak/323/texts/zwingli.htm).
+- Vorschlag: EN Some evangelicals emphasise the Supper as a shared act of remembrance, thanksgiving and proclamation. They do not understand the meal itself to be a distinctive means by which believers receive Christ. DE Manche evangelikale Christen betonen, dass die Gemeinde beim Abendmahl gemeinsam an Christus denkt, ihm dankt und seinen Tod verkündigt. Das Mahl selbst sei kein besonderes Mittel, durch das die Gläubigen Christus empfingen.
+- Gewicht: wichtig
+
+### Teil 5, Wie ist Christus gegenwärtig? – Emmaus
+- Im Englischen steht: Christ makes himself known in the breaking of bread.
+- Problem: Die Erzählung lässt das Abendmahl anklingen. Die Abfolge der Handlungen erinnert aber ebenso an die Speisung der Menge. Lukas nennt weder Kelch noch Einsetzungsworte. Er beschreibt das Erkennen des Auferstandenen, der den beiden zuvor die Schrift erschlossen hatte. Er bezeichnet dieses Essen nicht ausdrücklich als Abendmahl. Die Verallgemeinerung darf nicht allein auf dieser Szene ruhen.
+- Beleg: Lukas 9,16, 22,19–20 und 24,25–35, besonders Verse 31–32 und 35.
+- Vorschlag: EN The two disciples recognised the risen Jesus when he broke the bread. The scene recalls the Lord’s Supper, though Luke does not tell us that this was a celebration of it. DE Die beiden Jünger erkannten den auferstandenen Jesus, als er das Brot brach. Die Szene erinnert an das Abendmahl. Ob es sich um eine Abendmahlsfeier handelte, sagt Lukas nicht ausdrücklich.
+- Gewicht: wichtig
+
+### Teil 5, Wer darf kommen? – Taufe und Zulassung
+- Im Englischen steht: The Supper is for baptised believers who are walking in repentance.
+- Problem: Die Formulierung nennt eine baptistische Praxis, ohne ihren Begründungsgang zu zeigen. Apostelgeschichte 2,41–42 gibt die gewöhnliche Reihenfolge. 1. Korinther 11 verlangt Selbstprüfung, spricht die Tauffrage aber nicht an. Kapitel 30.8 des Bekenntnisses nennt Hinderungsgründe, entscheidet jedoch nicht ausdrücklich den Streit um als Säuglinge getaufte Glaubende. Eine Gemeinde kann für die Gläubigentaufe eintreten und bei Gästen anders entscheiden als bei der Aufnahme eigener Mitglieder. Aus der Vorlage lässt sich eure konkrete Gästepraxis nicht ableiten. Sie sollte redaktionell festgelegt werden, bevor die Studie eine Einladung oder einen Ausschluss ausspricht.
+- Beleg: Apostelgeschichte 2,41–42, 1. Korinther 10,16–17 und 11,27–29, Bekenntnis von 1689, 29.2 und 30.7–8.
+- Vorschlag: EN We understand baptism to be the ordinary first step before sharing in the Supper, following the pattern in Acts 2:41–42. If you were baptised as an infant and are unsure whether to take part, speak with the elders before the meal. DE Nach dem Vorbild von Apostelgeschichte 2,41–42 verstehen wir die Taufe als den Schritt, der dem ersten Abendmahl vorausgeht. Wenn du als Säugling getauft wurdest und unsicher bist, ob du teilnehmen kannst, sprich vor der Feier mit den Ältesten.
+- Gewicht: wichtig
+
+### Teil 5, Wer darf kommen? – Kinder und angefochtene Christen
+- Im Englischen steht: Children who have not yet professed faith, and unbelievers, should not take it, though they may be present and should be lovingly taught what it means.
+- Problem: Die Grenze der Vorlage ist das noch fehlende Bekenntnis, kein festes Alter. Selbstprüfung beinhaltet hier die Fähigkeit, zu verstehen, was wir miteinander feiern. Ein stiller oder angefochtener Christ kann umkehren und Christus vertrauen, ohne sich seiner geistlichen Reife sicher zu fühlen. ‹In der Busse leben› ist für wenig kirchlich geprägte deutsche Leser erklärungsbedürftig. Die Schlussfrage sollte ausserdem die Feier einer von Christus eingesetzten Handlung und das Empfangen seiner Gabe nicht gegeneinander ausspielen.
+- Beleg: 1. Korinther 11,23–29, Heidelberger Katechismus 81, Bekenntnis von 1689, 30.7–8.
+- Vorschlag: EN Repentance does not mean you have overcome every struggle. It means you turn from sin to Christ for forgiveness. Help children understand the meal and encourage them to bring their questions. As you eat and drink, are you looking to Christ to nourish you? DE Busse bedeutet nicht, dass du jeden Kampf schon gewonnen hast. Du wendest dich von der Sünde ab und suchst Vergebung bei Christus. Erkläre den Kindern das Mahl und ermutige sie, ihre Fragen zu stellen. Vertraust du beim Essen und Trinken darauf, dass Christus selbst dich stärkt?
+- Gewicht: kleiner Hinweis
