@@ -229,3 +229,59 @@
 - Vorschlag EN: Jesus is the King who announces God's kingdom, and the parables illuminate its character and demands. In the tenants he identifies his own role explicitly as the beloved son. Elsewhere we should let each parable make its own point within his ministry, rather than finding Christ in every character.
 - Vorschlag DE: Jesus ist der König, der Gottes Reich verkündigt, und die Gleichnisse zeigen dessen Wesen und Anspruch. Im Gleichnis von den Pächtern bezeichnet er seine eigene Rolle ausdrücklich als die des geliebten Sohnes. An anderen Stellen sollten wir jedes Gleichnis in seinem Zusammenhang zur Sprache kommen lassen, statt Christus in jeder Figur zu suchen.
 - Gewicht: wichtig
+
+### Teil 5, Die sieben Zeichen
+- Im Englischen steht: John chose seven signs and built his Gospel around them.
+- Problem: Die übliche Zählung ist plausibel, aber Johannes nennt keine Gesamtzahl; nur die ersten beiden Zeichen sind gezählt. Die Auferstehung Jesu (2,18–22) und der Fischfang in Kapitel 21 machen die Abgrenzung erklärungsbedürftig. Nicht jedes Zeichen hat eine zugeordnete erklärende Rede.
+- Beleg: Johannes 2,11; 4,54; 20,30–31; 21,1–14. Johannes 6,16–21 und 4,46–54 verdeutlichen die Verschiedenheit der Verbindungen.
+- Vorschlag EN: Readers often identify seven major signs in John 2–11; John himself numbers the first two and says that he selected signs to lead readers to faith. Several are accompanied by teaching that explains their significance.
+- Vorschlag DE: Leser erkennen häufig sieben grosse Zeichen in Johannes 2–11. Johannes selbst zählt die ersten beiden und erklärt, dass er Zeichen auswählte, um seine Leser zum Glauben zu führen. Mehrere werden von Worten begleitet, die ihre Bedeutung erklären.
+- Gewicht: wichtig
+
+### Teil 5, Wiederherstellung und Gericht
+- Im Englischen steht: No showy marvels, no punishing of enemies.
+- Problem: Die Wunder zeigen vorwiegend Wiederherstellung; aber der verdorrte Feigenbaum ist ein Gericht zeigendes Wunder, und die Befreiung des Besessenen geht mit dem Untergang der Schweine einher. Der Hauptgedanke bleibt richtig, die absolute Formulierung nicht.
+- Beleg: Markus 11,12–25 (Feigenbaum und Tempel); Markus 5,1–20.
+- Vorschlag EN: Jesus did not use miracles to entertain or to take personal revenge. Most restored broken lives, though the withered fig tree also dramatized judgment.
+- Vorschlag DE: Jesus tat keine Wunder zur Unterhaltung oder aus persönlicher Rache. Die meisten stellten zerbrochenes Leben wieder her, doch der verdorrte Feigenbaum veranschaulichte auch Gottes Gericht.
+- Gewicht: wichtig
+
+### Teil 5, Humes Einwand
+- Im Englischen steht: The philosopher David Hume argued in the eighteenth century that our uniform experience of nature will always outweigh anyone’s report of a miracle.
+- Problem: Hume nennt ein Kriterium, unter dem Zeugnis genügen könnte: Seine Falschheit müsste noch unwahrscheinlicher sein als das berichtete Ereignis. Er meint, religiöse Wunderberichte hätten dieses Kriterium nicht erfüllt. Seine Position ist daher differenzierter als ein kategorischer Ausschluss.
+- Beleg: David Hume, An Enquiry Concerning Human Understanding, Section X, Parts I–II, https://www.gutenberg.org/files/9662/old/8echu10h.htm .
+- Vorschlag EN: Hume argued that testimony for a miracle must overcome the weight of ordinary experience: its falsehood would have to be even less credible than the miracle itself. He judged religious miracle reports insufficient. The Christian can ask whether the evidence for Christ’s resurrection has been weighed fairly, rather than excluded at the outset.
+- Vorschlag DE: Hume vertrat die Auffassung, das Zeugnis für ein Wunder müsse das Gewicht unserer gewöhnlichen Erfahrung überwinden: Dass das Zeugnis falsch sei, müsste noch weniger glaubhaft sein als das Wunder selbst. Religiöse Wunderberichte hielt er für unzureichend. Der Christ kann fragen, ob die Belege für Christi Auferstehung fair gewogen oder von vornherein ausgeschlossen wurden.
+- Gewicht: wichtig
+
+### Teil 5, Kontinuationismus
+- Im Englischen steht: Continuationists, among them respected scholars such as Wayne Grudem and D.A. Carson, hold that all the gifts of the New Testament, healing and miracles included, continue today.
+- Problem: Beide Beispiele passen grundsätzlich zum nichtzessationistischen Lager, Carson aber argumentiert differenziert und kritisch gegenüber heutigen Ansprüchen; die Sicht unterscheidet das einzigartige apostolische Amt von fortbestehenden Gaben. Weiter ist die apostolische Grundlegung auch nach kontinuationistischem Verständnis einmalig.
+- Beleg: D. A. Carson, Showing the Spirit (1987), besonders Kap. 5; Wayne Grudem, Systematic Theology, Abschnitt Gifts of the Holy Spirit (2); Apostelgeschichte 21,9; 1. Korinther 12,7–11.29–30; Epheser 2,20.
+- Vorschlag EN: Continuationists such as Wayne Grudem, and scholars open to continuing gifts such as D. A. Carson, distinguish the unique authority of the apostles from gifts given to ordinary believers. They argue that the once-laid foundation does not by itself imply the cessation of every revelatory or miraculous gift.
+- Vorschlag DE: Kontinuationisten wie Wayne Grudem und Gelehrte, die wie D. A. Carson für das Fortbestehen der Gaben offen sind, unterscheiden die einzigartige Autorität der Apostel von den Gaben gewöhnlicher Gläubiger. Sie argumentieren, dass die ein für alle Mal gelegte Grundlage für sich genommen noch nicht das Aufhören jeder Offenbarungs- oder Wundergabe bedeutet.
+- Gewicht: wichtig
+
+### Teil 5, Zessationistisches Argument
+- Im Englischen steht: it rests on the once-for-all foundation of apostles and prophets (Ephesians 2:20).
+- Problem: Epheser 2,20 begründet die Einmaligkeit der Grundlage, sagt aber nicht explizit, dass mit dieser jede Zeichengabe endet. Stephanus und Philippus sind wichtige Beispiele ausserhalb des Zwölferkreises, und 1. Korinther 12 setzt Wundergaben in der Gemeinde voraus. Die Position sollte als Schluss aus mehreren Texten ausgewiesen sein.
+- Beleg: Epheser 2,20; Apostelgeschichte 6,8; 8,6–7; 1. Korinther 12,9–10; 2. Korinther 12,12; Hebräer 2,3–4.
+- Vorschlag EN: We infer cessation from the unique apostolic foundation together with the particular role of signs in accrediting the foundational witnesses. Ephesians 2:20 alone does not specify when particular gifts cease, and signs were not confined to the apostles.
+- Vorschlag DE: Wir schliessen das Aufhören der Zeichengaben aus der einzigartigen apostolischen Grundlage zusammen mit der besonderen Rolle der Zeichen bei der Bestätigung der grundlegenden Zeugen. Epheser 2,20 allein gibt nicht an, wann einzelne Gaben aufhören, und Zeichen waren nicht auf die Apostel beschränkt.
+- Gewicht: wichtig
+
+### Teil 5, Thomas
+- Im Englischen steht: that is why Thomas would not believe without touching the wounds.
+- Problem: Thomas verlangt dies, doch der Text sagt nicht, ob er die Wunden nach Jesu Einladung tatsächlich berührte.
+- Beleg: Johannes 20,24–29.
+- Vorschlag EN: Thomas insisted that he would not believe unless he could see and touch the wounds.
+- Vorschlag DE: Thomas bestand darauf, dass er nicht glauben würde, wenn er die Wunden nicht sehen und berühren könnte.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Die Auferstehung des Freundes
+- Im Englischen steht: The final cure is resurrection, and his friend’s is still to come.
+- Problem: Die Auferstehung zum Leben ist eine Hoffnung derer, die Christus gehören. Die Geschichte nennt den Glauben des Freundes nicht ausdrücklich. Die Auferstehung an sich ist auch eine Auferstehung zum Gericht.
+- Beleg: Johannes 5,28–29; 11,25–26; 1. Korinther 15,22–23.
+- Vorschlag EN: For all who belong to Christ, the final cure is resurrection to life. That is the hope a Christian can hold even at the grave.
+- Vorschlag DE: Für alle, die Christus gehören, ist die endgültige Heilung die Auferstehung zum Leben. An dieser Hoffnung kann ein Christ selbst am Grab festhalten.
+- Gewicht: wichtig
