@@ -101,3 +101,89 @@
 - Beleg: Epheser 4,25, Römer 12,5 und 1. Korinther 12,25–26.
 - Vorschlag: EN One thought from Ephesians 4:25 stays with him. As members of one body they belong to one another. DE Ein Gedanke aus Epheser 4,25 lässt ihn nicht mehr los. Als Glieder eines Leibes gehören sie zueinander.
 - Gewicht: kleiner Hinweis
+
+## Teil 2
+
+### Teil 2, Einleitung – aus dem Nichts
+- Im Englischen steht: Before the church is a body, a bride or a temple, it is a people: a nation that God made for himself, out of nothing, to show the world what he is like.
+- Problem: Das Bild kann Gottes freie Initiative ausdrücken. Geschichtlich begann Gott mit Abraham und seiner Familie. Auch Hoseas Nichtvolk bezeichnet ein wirkliches Volk unter Gericht. ‹Ältestes› ist als Vergleich sämtlicher Bilder kaum belegbar.
+- Beleg: 1. Mose 12,1–3, 5. Mose 26,5–9, Hosea 1,9–10.
+- Vorschlag: EN One of the Bible’s oldest pictures is a people. From one family God formed a nation to show the world what he is like. DE Eines der ältesten Bilder der Bibel ist das eines Volkes. Aus einer Familie machte Gott ein Volk, um der Welt zu zeigen, wie er ist.
+- Gewicht: wichtig
+
+### Teil 2, Die Wurzeln im Alten Testament – Sinai
+- Im Englischen steht: God has just brought Israel out of slavery, and before he gives a single commandment he tells them who they are: “you shall be my treasured possession among all peoples, for all the earth is mine; and you shall be to me a kingdom of priests and a holy nation” (Exodus 19:5–6).
+- Problem: Vor dem Dekalog stimmt, vor jedem Gebot nicht. Es gab schon Weisungen zum Passah und zum Manna. Auch 19,5–6 enthält eine Bedingung, die das englische Teilzitat ausblendet. Im Deutschen steht der ganze Satz. Der vollzogene Auszug in Vers 4 und die Bundesverpflichtung in Vers 5 gehören zusammen. Die Frage am Schluss ebenfalls auf die Zehn Gebote beziehen.
+- Beleg: 2. Mose 12,1–28, 16,4–5.23–30, 19,3–8 und 20,1–3.
+- Vorschlag: EN Before giving the Ten Commandments, God reminds Israel that he has already brought them to himself. He calls them to listen to him and keep his covenant as his treasured people. DE Bevor Gott die Zehn Gebote gibt, erinnert er Israel daran, dass er es bereits zu sich gebracht hat. Als sein kostbares Eigentum soll es auf ihn hören und seinen Bund halten.
+- Gewicht: wichtig
+
+### Teil 2, Die Wurzeln im Alten Testament – Liebe und Eid
+- Im Englischen steht: The only explanation for the people of God is the love of God.
+- Problem: Mose entzieht Israel jeden Grund zum Rühmen. Vers 8 nennt aber ausdrücklich auch den Eid an die Väter. Gerade die Bundestreue verbindet diesen Abschnitt mit der späteren Frage nach Israel. Kein Verdienst Israels steht neben der Liebe Gottes.
+- Beleg: 5. Mose 7,6–9 und 9,4–6.
+- Vorschlag: EN Israel owed its rescue to the Lord’s love and his faithfulness to the oath he had sworn to their fathers. DE Israel verdankte seine Rettung der Liebe des Herrn und seiner Treue zu dem Eid, den er den Vätern geschworen hatte.
+- Gewicht: wichtig
+
+### Teil 2, Die Wurzeln im Alten Testament – Priester
+- Im Englischen steht: Israel was meant to be a priestly nation, standing between God and the nations, showing them the Lord.
+- Problem: Die Hinwendung zu den Völkern ist eine gute gesamtbiblische Folgerung. 2. Mose 19 allein beschreibt keine vermittelnde Opferfunktion Israels für andere Völker. Ebenso führen Christen andere durch Zeugnis und Fürbitte zu Christus. Der Zugang zu Gott bleibt sein Werk.
+- Beleg: 2. Mose 19,5–6, 5. Mose 4,5–8, 1. Petrus 2,5.9–12, 1. Timotheus 2,5.
+- Vorschlag: EN As a people set apart to serve the Lord, Israel was to show the nations what it meant to live near him. DE Als Volk, das zum Dienst für den Herrn ausgesondert war, sollte Israel den anderen Völkern zeigen, was es heisst, in seiner Nähe zu leben.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Was es für die ersten Leser bedeutete – Hosea
+- Im Englischen steht: Now you belong to the oldest story in the world, and Hosea’s promise has come true in you (Romans 9:25–26).
+- Problem: Hosea spricht zuerst dem unter Gericht stehenden Nordreich Israel Wiederherstellung zu. Das folgende Wort über Juda und Israel verhindert eine Ablösung von der ursprünglichen Adresse. Paulus rahmt seine Zitate mit der Berufung aus Juden und Nichtjuden. Ob er in Vers 25–26 besonders die Nichtjuden oder beide Gruppen vor Augen hat, ist umstritten. Petrus greift zusätzlich das Erbarmen aus der Geschichte Lo-Ruchamas auf. So wird die Aufnahme der Völker zum Zeugnis derselben Barmherzigkeit, ohne Israel die Verheissung abzusprechen. Die Verszählung kann in deutschen Ausgaben abweichen.
+- Beleg: Hosea 1,6–11 und 2,23 nach der Zählung der Vorlage, Römer 9,23–29, 1. Petrus 2,9–10.
+- Vorschlag: EN Hosea first promised restoration to Israel under judgement. Paul and Peter take up his words to show how God’s mercy also reaches people from the nations and makes them his own. DE Zuerst verhiess Hosea dem Israel, das unter Gottes Gericht stand, die Wiederherstellung. Paulus und Petrus greifen seine Worte auf. Gottes Erbarmen erreicht auch Menschen aus den anderen Völkern und macht sie zu den Seinen.
+- Gewicht: wichtig
+
+### Teil 2, Was es für die ersten Leser bedeutete – Herkunft
+- Im Englischen steht: Peter wrote to scattered churches in what is now Turkey, many of them Gentiles who had once worshipped idols.
+- Problem: Viele, wahrscheinlich sogar die meisten, dürften aus einem heidnischen Umfeld gekommen sein. Besonders 4,3–4 spricht dafür. Die Anrede als Zerstreute erlaubt keine sichere ethnische Statistik. ‹Du hattest kein Volk› meint nicht ethnische Heimatlosigkeit. Auch die Frau im Beispiel verliert durch Flucht nicht notwendig ihre Sprache oder Volkszugehörigkeit. Die älteste Nation ist als historische Behauptung unnötig.
+- Beleg: 1. Petrus 1,1.14.18, 2,10 und 4,3–4.
+- Vorschlag: EN Many of Peter’s readers seem to have left idol worship behind. Imagine one of them saying, ‘I never knew I could belong to God’s people. Now I do.’ DE Viele Leser des Petrus hatten offenbar früher Götzen verehrt. Stell dir vor, einer von ihnen sagt: ‹Ich wusste gar nicht, dass ich zu Gottes Volk gehören kann. Jetzt gehöre ich dazu.›
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Was das Bild über Christus sagt – wahres Israel
+- Im Englischen steht: Because of Christ, the true Israel, the one faithful Son.
+- Problem: ‹Wahres Israel› ist eine christologische Zusammenfassung, kein Titel aus Galater 3,29. Der Übergang wird nachvollziehbar, wenn Israel als Sohn und Jesu Weg aus Ägypten bis zur Bewährung in der Wüste nebeneinanderstehen. Galater 3,16 nennt den Nachkommen, Vers 29 erklärt die Teilhabe derer, die Christus gehören. Daraus folgt kein Urteil, das jüdische Volk sei unecht.
+- Beleg: 2. Mose 4,22, Hosea 11,1, Matthäus 2,15 und 4,1–11, Galater 3,16.26–29.
+- Vorschlag: EN Jesus, Israel’s Messiah, faithfully fulfils the calling of Israel, God’s son. He is the offspring promised to Abraham. All who belong to him share in the inheritance. DE Jesus, Israels Messias, erfüllt treu die Berufung Israels, das Gott seinen Sohn nannte. Er ist der verheissene Nachkomme Abrahams. Alle, die ihm gehören, haben Anteil am Erbe.
+- Gewicht: wichtig
+
+### Teil 2, Israel und die Gemeinde – Gnadenbund von 1689
+- Im Englischen steht: <em>Covenant theology</em> sees one people of God through all of history, under one covenant of grace.
+- Problem: Als allgemeine Kurzform vertretbar, für eure baptistische Bundeslehre zu undeutlich. Die Einheit des Heils ist nicht gleichbedeutend mit identischer Bundesmitgliedschaft. 7.2 spricht vom Gnadenbund, 7.3 von der ersten Offenbarung an Adam, weiteren Schritten und voller Offenbarung im Neuen Testament. 8.6 erklärt die Wirksamkeit des erst später vollbrachten Erlösungswerks für frühere Gläubige. Den geschichtlichen Bundesschluss im Blut Christi begründet ihr zusätzlich exegetisch. Er ist nicht der wörtliche Schlusssatz von 7.3. Auch die ewige Übereinkunft zwischen Vater und Sohn in 7.3 ist davon zu unterscheiden. Anders als Westminster 7.5–6 beschreibt 1689 die älteren Bünde hier nicht ausdrücklich als mehrere Verwaltungen desselben Bundes. Aus dieser Auslassung allein folgt noch kein vollständiges Bundessystem.
+- Beleg: [Bekenntnis von 1689, 7.2–3](https://www.the1689confession.com/1689/chapter-7) und [8.6](https://www.the1689confession.com/1689/chapter-8), Jeremia 31,31–34, Lukas 22,20, Hebräer 8,6–13 und 9,15–17, Römer 3,25–26.
+- Vorschlag: EN Covenant theologians agree that God has always saved sinners by grace through faith in Christ. In our Baptist understanding, God promised the covenant of grace after the fall and revealed it step by step. He established it as the new covenant through Christ’s blood. Even before the cross, believers received the benefits of the redemption Christ would accomplish. DE Bundestheologen sind sich darin einig, dass Gott Sünder zu allen Zeiten aus Gnade durch den Glauben an Christus gerettet hat. Nach unserem baptistischen Verständnis verhiess Gott den Gnadenbund nach dem Sündenfall und offenbarte ihn Schritt für Schritt. Im Blut Christi schloss er ihn als den neuen Bund. Schon vor dem Kreuz kam den Gläubigen zugute, was Christus durch seinen Tod für sie vollbringen würde.
+- Gewicht: wichtig
+
+### Teil 2, Israel und die Gemeinde – Kindheit und Pfingsten
+- Im Englischen steht: Believing Israel was the church in its childhood; at Pentecost it came of age and opened its doors to the nations.
+- Problem: Galater 3–4 setzt den Wendepunkt bei Christi Kommen und Erlösungswerk. Paulus sagt nicht, Israel sei an Pfingsten als Kirche volljährig geworden. Menschen aus anderen Völkern fanden schon zuvor Aufnahme. Apostelgeschichte 2 nennt Juden und Proselyten, die Aufnahme unbeschnittener Nichtjuden wird in Kapitel 10–11 eigens geklärt. Ein Volk der Erlösten und die erst mit Christus eingetretene neue Bundesordnung lassen sich zusammen bekennen.
+- Beleg: Galater 3,23–4,7, Rut 1,16, Apostelgeschichte 2,5–11.33 und 10,44–11,18, Epheser 2,11–22.
+- Vorschlag: EN Christ fulfilled the promise to Abraham. At Pentecost he poured out the Spirit. As the gospel spread, Jewish believers came to see that Gentiles could belong fully to God’s people without becoming Jews. DE Christus erfüllte die Verheissung an Abraham. An Pfingsten goss er den Geist aus. Als sich das Evangelium ausbreitete, erkannten die jüdischen Gläubigen, dass Menschen aus den anderen Völkern ganz zu Gottes Volk gehören konnten, ohne Juden zu werden.
+- Gewicht: wichtig
+
+### Teil 2, Israel und die Gemeinde – Galater 6,16
+- Im Englischen steht: Paul’s phrase “the Israel of God” (Galatians 6:16) means the whole believing people.
+- Problem: Die Deutung ist keine notwendige Folge der Bundestheologie. Für die Gesamtheit spricht der Zusammenhang von neuer Schöpfung, Abrahams Nachkommen und aufgehobener Beschneidungsgrenze. Für jüdische Christusgläubige sprechen der gewöhnliche Sprachgebrauch und das mögliche zusätzliche ‹und›. Auch diese Lesart ist mit einem einzigen Volk vereinbar. Die Behauptung über jede andere Stelle ist angesichts von Römer 9,6 zu pauschal. Dort unterscheidet Paulus innerhalb Israels, ohne damit schon Nichtjuden Israel zu nennen. Im Deutschen steht der übliche Ausdruck als Begriff in einfachen Anführungszeichen, weil die Elberfelder eine andere grammatische Form verwendet.
+- Beleg: Galater 3,26–29 und 6,12–16, Römer 9,6–8 und 11,1–5.
+- Vorschlag: EN Some understand the Israel of God as all who belong to Christ, others as Jewish believers in particular. On either reading, neither circumcision nor uncircumcision gives anyone a higher standing in Christ. DE Manche verstehen unter dem Israel Gottes alle, die Christus gehören. Andere denken besonders an die jüdischen Gläubigen. Bei beiden Lesarten gilt, dass weder Beschneidung noch Unbeschnittensein jemandem einen höheren Rang in Christus verleiht.
+- Gewicht: wichtig
+
+### Teil 2, Israel und die Gemeinde – Dispensationalismus
+- Im Englischen steht: <em>Dispensationalism</em>, which grew from the teaching of John Nelson Darby in the nineteenth century and was spread widely by the Scofield Reference Bible, holds that Israel and the church are two distinct peoples with distinct programmes.
+- Problem: Zwei Völker mit getrennten Programmen beschreibt nicht alle Spielarten angemessen. Die stärkste Begründung fragt, ob die Teilhabe der Völker die konkrete Zusage an die ursprünglichen Empfänger ausschöpft. Progressive Vertreter können ein erlöstes Volk und eine schon begonnene davidische Königsherrschaft Christi bejahen und zugleich eine künftige irdische Erfüllung für Israel erwarten. Der Unterschied zur eigenen Sicht ist nicht einfach die Erwartung einer jüdischen Hinwendung und schon gar nicht ein zweiter Heilsweg.
+- Beleg: 1. Mose 15,18, 2. Samuel 7,12–16, Apostelgeschichte 2,29–36, Römer 11,25–29. Craig Blaising und Darrell Bock, Progressive Dispensationalism. [Darrell Bock, JBTS 9, S. 161–169](https://bpb-us-e2.wpmucdn.com/sites.gcu.edu/dist/2/88/files/2026/06/25COT0039-JBTS-Issue-9_FINAL.pdf#page=167).
+- Vorschlag: EN Dispensationalists distinguish Israel and the church and expect God to fulfil his promises of land and kingdom to Israel itself. Progressive dispensationalists can affirm one redeemed people and Christ’s present reign on David’s throne while awaiting that future fulfilment. DE Dispensationalisten unterscheiden Israel und die Gemeinde. Sie erwarten, dass Gott seine Zusagen über Land und Königsherrschaft an Israel selbst erfüllen werde. Progressive Dispensationalisten können zugleich ein einziges erlöstes Volk bejahen und lehren, Christus regiere schon jetzt auf Davids Thron.
+- Gewicht: wichtig
+
+### Teil 2, Israel und die Gemeinde – der Ölbaum
+- Im Englischen steht: This is fulfilment, not replacement.
+- Problem: Das Bild trägt die Einheit, doch es ist zuerst eine Warnung an nichtjüdische Christen. Die Wurzel trägt sie. Nur einige natürliche Zweige wurden ausgebrochen. Der jüdische Überrest gehört schon jetzt dazu. Verse 23–24 belegen die Möglichkeit der Wiedereingliederung. Die positive Zukunftserwartung stützt sich zusätzlich auf Verse 25–32. Das griechische houtōs bezeichnet die Weise, nicht schon für sich einen Zeitplan. ‹Viele› ist eine behutsame Auslegung der kollektiven Aussage, keine Übersetzung oder Garantie für jeden Einzelnen. Nicht die Gemeinde als solche ist Israels Hoffnung, sondern der Messias.
+- Beleg: Römer 11,1–5.17–32, besonders Verse 18.20.23.25–29, Epheser 2,12–19.
+- Vorschlag: EN Israel’s hope is fulfilled in its Messiah. Jewish believers already belong to the olive tree. Gentiles grafted in by faith have no grounds for boasting. We understand Romans 11:25–29 to hold out hope that many more Jewish people will turn to Christ and share in that same life. DE Israels Hoffnung erfüllt sich in seinem Messias. Gläubige Juden gehören schon jetzt zum Ölbaum. Wer aus den anderen Völkern durch den Glauben eingepfropft wurde, hat keinen Grund zur Überheblichkeit. Wir lesen Römer 11,25–29 mit der Hoffnung, dass sich noch viele Juden Christus zuwenden und an demselben Leben teilhaben werden.
+- Gewicht: wichtig
