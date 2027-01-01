@@ -285,3 +285,51 @@
 - Vorschlag EN: For all who belong to Christ, the final cure is resurrection to life. That is the hope a Christian can hold even at the grave.
 - Vorschlag DE: Für alle, die Christus gehören, ist die endgültige Heilung die Auferstehung zum Leben. An dieser Hoffnung kann ein Christ selbst am Grab festhalten.
 - Gewicht: wichtig
+
+### Teil 6, Vier Fragen
+- Im Englischen steht: Is it repeated in Acts as a steady pattern?
+- Problem: Die vier Fragen sind hilfreich, aber Wiederholung und Billigung machen eine Handlung nicht automatisch zu einer Verpflichtung; auch eine einmalige Anweisung kann ausserhalb der Briefe verbindlich sein. Entscheidend sind Absicht, Adressaten und Reichweite des Textes.
+- Beleg: Apostelgeschichte 2,46; 16,3; Matthäus 28,19–20.
+- Vorschlag EN: These questions are guides, not a mechanical test. Ask especially whether the author presents the action as an enduring obligation, and whether the reason for it applies to the church today.
+- Vorschlag DE: Diese Fragen sind Wegweiser, kein mechanisches Verfahren. Frage besonders, ob der Verfasser die Handlung als bleibende Verpflichtung darstellt und ob ihre Begründung auch für die Gemeinde heute gilt.
+- Gewicht: wichtig
+
+### Teil 6, Heilsgeschichtlicher Übergang
+- Im Englischen steht: Acts covers about thirty years in which God moved his people from the old covenant to the new.
+- Problem: Der neue Bund wurde durch Christi Blut begründet; die Apostelgeschichte schildert seine Ausbreitung und das Erlernen seiner Folgen, nicht erst seine Einsetzung.
+- Beleg: Lukas 22,20; Hebräer 9,15–17; Apostelgeschichte 2.
+- Vorschlag EN: Acts covers about thirty years in which the blessings of the new covenant, established through Christ’s death, spread across historic boundaries.
+- Vorschlag DE: Die Apostelgeschichte umfasst etwa dreissig Jahre, in denen die Segnungen des durch Christi Tod begründeten neuen Bundes über geschichtliche Grenzen hinweg zu den Menschen kamen.
+- Gewicht: wichtig
+
+### Teil 6, Die vier Geistempfänge
+- Im Englischen steht: Each time God showed publicly that these people were in, on equal terms.
+- Problem: In Samaria nennt Lukas kein konkretes Zeichen, obwohl Simon etwas wahrnimmt. In Ephesus ist fraglich, ob die Männer vor der Begegnung mit Paulus schon im christlichen Sinn gläubig waren; es handelt sich nicht zwingend um einen nach der christlichen Bekehrung verzögerten Geistempfang. Die Deutung der Verzögerung in Samaria als Schutz vor zwei Gemeinden ist plausibel, aber nicht ausdrücklich bezeugt.
+- Beleg: Apostelgeschichte 8,14–19; 19,1–7.
+- Vorschlag EN: These events display the gospel crossing important boundaries. In Samaria the apostles witnessed the reception of the Spirit, and the delay may have helped prevent a division between Jewish and Samaritan believers. In Ephesus the disciples may not yet have believed in Jesus as the risen Lord before meeting Paul.
+- Vorschlag DE: Diese Ereignisse zeigen, wie das Evangelium wichtige Grenzen überschritt. In Samaria wurden die Apostel Zeugen des Geistempfangs, und die Verzögerung mag einer Spaltung zwischen jüdischen und samaritanischen Gläubigen vorgebeugt haben. In Ephesus hatten die Jünger möglicherweise noch nicht an Jesus als den auferstandenen Herrn geglaubt, bevor sie Paulus begegneten.
+- Gewicht: wichtig
+
+### Teil 6, Pfingstliche Sicht
+- Im Englischen steht: Pentecostal and charismatic teaching often reads Acts 8 and 19 as a pattern: conversion first, then a later baptism in the Spirit, usually shown by tongues, giving power for service.
+- Problem: Klassische Pfingstler unterscheiden Bekehrung und Geistestaufe; viele charismatische Christen tun dies nicht in genau derselben Weise. Die starke pfingstliche Antwort auf 1. Korinther 12,13 unterscheidet Eingliederung in den Leib und Bevollmächtigung durch Christus. Diese Unterscheidung ist umstritten, sollte aber sichtbar werden.
+- Beleg: Apostelgeschichte 1,5.8; 2,4; 8,14–17; 10,44–48; 19,1–7; 1. Korinther 12,13; Assemblies of God, Statement of Fundamental Truths, Abschnitte 7–8.
+- Vorschlag EN: Classical Pentecostals distinguish the Spirit’s work of incorporating believers into Christ’s body from a distinct empowering baptism, normally evidenced initially by tongues; charismatic Christians hold a range of views. We understand the Spirit baptism of 1 Corinthians 12:13 as common to all believers and distinguish it from repeated fillings for service.
+- Vorschlag DE: Klassische Pfingstler unterscheiden zwischen dem Wirken des Geistes, durch das Gläubige in Christi Leib eingefügt werden, und einer besonderen bevollmächtigenden Geistestaufe, deren erstes Zeichen gewöhnlich das Sprachenreden ist. Unter charismatischen Christen gibt es unterschiedliche Auffassungen. Wir verstehen die Geistestaufe in 1. Korinther 12,13 als allen Gläubigen gemeinsam und unterscheiden sie von wiederholten Erfüllungen zum Dienst.
+- Gewicht: wichtig
+
+### Teil 6, Los
+- Im Englischen steht: Once the Spirit had come, the church chose leaders by prayer, Scripture and spiritual wisdom (Acts 6:3; 14:23).
+- Problem: Lukas berichtet bereits vor Pfingsten von Gebet und Schrift bei der Wahl des Matthias. Er berichtet nach Pfingsten nicht vom Los bei Leiterwahlen; einen ausdrücklichen Grund dafür nennt er nicht.
+- Beleg: Apostelgeschichte 1,15–26; 6,3–6; 14,23.
+- Vorschlag EN: Acts records no further selection of leaders by lot. Later appointments involved prayer and recognized qualifications, though Luke does not explicitly connect this change with Pentecost.
+- Vorschlag DE: Die Apostelgeschichte berichtet von keiner weiteren Wahl von Leitern durch das Los. Bei späteren Einsetzungen spielten Gebet und erkennbare Eignung eine Rolle, doch Lukas verbindet diesen Unterschied nicht ausdrücklich mit Pfingsten.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Erster Wochentag
+- Im Englischen steht: The church gathers on the first day of the week (Acts 20:7).
+- Problem: Der Vers bezeugt eine Versammlung in Troas, nicht für sich allein die allgemeine Verpflichtung. Gerade unter der Überschrift Verbindlichkeit sollte die breitere neutestamentliche Begründung folgen.
+- Beleg: Apostelgeschichte 20,7; 1. Korinther 16,2; Offenbarung 1,10; Hebräer 10,25.
+- Vorschlag EN: The church gathered on the first day of the week at Troas; together with other New Testament indications this supports the established Christian practice of gathering on the Lord’s Day, while the explicit command is not to neglect meeting together.
+- Vorschlag DE: In Troas versammelte sich die Gemeinde am ersten Tag der Woche. Zusammen mit weiteren Hinweisen des Neuen Testaments stützt dies die bewährte christliche Praxis, am Tag des Herrn zusammenzukommen. Ausdrücklich geboten wird, das gemeinsame Zusammenkommen nicht zu versäumen.
+- Gewicht: wichtig
