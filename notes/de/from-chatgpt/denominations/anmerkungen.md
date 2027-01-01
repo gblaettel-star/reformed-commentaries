@@ -737,3 +737,97 @@ Die dreizehn Gruppen entsprechen den dreizehn Kapiteln der Vorlage. Die Zahl bes
 **EN** When your conscience accuses you, where do you look for peace? I cannot measure my growth in holiness and discover at what point God will accept me. I look to Christ, who died for sinners and rose again, and that gives me courage to confess my sin today.
 
 **DE** Wohin wendest du dich, wenn dein Gewissen dich anklagt? An meinen Fortschritten in der Heiligung kann ich nicht ablesen, ab wann Gott mich annimmt. Ich schaue auf Christus, der für Sünder starb und auferstanden ist. Das gibt mir den Mut, meine Sünde heute zu bekennen.
+
+## Teil 9 – Die orthodoxen Kirchen des Ostens
+
+### Teil 9, 1054
+- Im Englischen steht: The Great Schism of 1054 divided the church into West and East, a division never formally healed.
+- Problem: Eine zu glatte Zweiteilung. Die Bannakte betrafen konkrete Personen. Entfremdung ging voraus, und örtliche Beziehungen bestanden fort. Die Plünderung Konstantinopels 1204 vertiefte den Bruch. Die Erklärung von 1965 räumte die Bannakte aus dem Weg, ohne die volle Kirchengemeinschaft wiederherzustellen. Die orientalisch-orthodoxen Kirchen aus Teil 12 waren schon lange zuvor eigene Wege gegangen.
+- Beleg: [Orthodox Church in America, The Great Schism](https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/eleventh-century/the-great-schism), [gemeinsame Erklärung vom 7. Dezember 1965, §§ 3–5](https://www.vatican.va/content/paul-vi/en/speeches/1965/documents/hf_p-vi_spe_19651207_common-declaration.html).
+- Vorschlag: EN The year 1054 marks one stage in the long estrangement between Rome and Constantinople. In 1965 both sides removed the sentences of excommunication from the Church’s memory, but full communion has yet to be restored. DE Das Jahr 1054 steht für eine Etappe in der langen Entfremdung zwischen Rom und Konstantinopel. 1965 tilgten beide Seiten die damaligen Bannurteile aus dem Gedächtnis der Kirche. Die volle Kirchengemeinschaft steht noch aus.
+- Gewicht: wichtig
+
+### Teil 9, Ortskirchen
+- Im Englischen steht: Eastern Orthodoxy is a family of self-governing national churches (Greek, Russian, Serbian, Romanian, Bulgarian, Antiochian and others) united by a common theology, liturgy and spirituality rooted in the Greek-speaking church of the East.
+- Problem: Die sechs Beispiele sind belegt. Nationalkirchen passt schon auf das Patriarchat von Antiochien schlecht. Auch sind nicht alle orthodoxen Christen griechischsprachig oder griechischer Herkunft. Autokephalie bezeichnet die eigenständige kirchliche Leitung.
+- Beleg: [OCA, Orthodox World Churches](https://www.oca.org/directories/world-churches) und [Übersicht der Diözesen in Deutschland](https://www.ekd.de/handreichung-trauerbegleitung-orthodoxer-christen-73339.htm).
+- Vorschlag: EN Eastern Orthodoxy is a family of self-governing churches. Some bear the name of a country, others that of an ancient see such as Antioch. DE Die orthodoxen Kirchen des Ostens bilden eine Familie eigenständiger Kirchen. Manche tragen den Namen eines Landes, andere den eines alten Bischofssitzes wie Antiochien.
+- Gewicht: kleiner Hinweis
+
+### Teil 9, Liturgie und Konzilien
+- Im Englischen steht: The Divine Liturgy of John Chrysostom has been sung in substantially the same form for well over a thousand years.
+- Problem: Alte Gebete, die heute übliche Ordnung und die gesungenen Formen haben je ihre eigene Geschichte. Für die behauptete weitgehende Gleichheit über deutlich mehr als tausend Jahre habe ich keinen tragfähigen Massstab gefunden. Auch der Anteil des Chrysostomus am Hochgebet ist umstritten. Die sieben Konzilien und beide Eckdaten stimmen. Die pauschale Liste der Gegner kann den Eindruck erzeugen, die heutigen orientalisch-orthodoxen Kirchen leugneten Christi volle Menschheit.
+- Beleg: [St Andrews Encyclopaedia, Liturgy of the Byzantine Rite](https://www.saet.ac.uk/Christianity/LiturgyoftheByzantineRite), [OCA, Konzilsübersicht](https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/sources-of-christian-doctrine/the-councils), [zur Begriffsgeschichte](https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/fifth-century/the-monophysites).
+- Vorschlag: EN The liturgy bearing John Chrysostom’s name preserves ancient prayers and developed over centuries. The seven councils from Nicaea in 325 to Nicaea in 787 addressed, among other questions, the Trinity, the person of Christ and the veneration of icons. DE Die Liturgie, die den Namen des Johannes Chrysostomus trägt, bewahrt alte Gebete und ist über Jahrhunderte gewachsen. Die sieben Konzilien von Nizäa 325 bis Nizäa 787 behandelten unter anderem die Dreieinigkeit, die Person Christi und die Verehrung der Ikonen.
+- Gewicht: wichtig
+
+### Teil 9, Filioque
+- Im Englischen steht: The filioque controversy (whether the Spirit proceeds from the Father alone, as the East holds, or from the Father and the Son, as the West confesses) was a major cause of the schism and remains unresolved.
+- Problem: Der Lehrstreit und die Frage, wer den Wortlaut eines gemeinsamen Bekenntnisses ändern darf, gehören zusammen. Der Osten bestreitet nicht die Sendung des Geistes durch den Sohn. Die westliche Lehre meint auch keine zwei voneinander unabhängigen Ursprünge. Die Gewichtung als Hauptursache lässt sich für 1054 allein schwer erweisen.
+- Beleg: [Orthodox-katholische Konsultation 2003, besonders II–IV](https://www.assemblyofbishops.org/news/scoba/2003-10-27-orthodox-catholic-filioque-statement). Johannes 15,26 und 16,7. Bekenntnis von 1689, 2.3.
+- Vorschlag: EN We confess that the Spirit proceeds eternally from the Father and the Son. Orthodox Christians confess the Father as the sole source and also question the West’s authority to add words to the common creed. DE Wir bekennen, dass der Geist ewig vom Vater und vom Sohn ausgeht. Orthodoxe Christen bekennen den Vater als alleinigen Ursprung und fragen auch, mit welchem Recht der Westen das gemeinsame Bekenntnis ergänzt hat.
+- Gewicht: wichtig
+
+### Teil 9, Theosis
+- Im Englischen steht: Reformed theology affirms the substance: the Spirit lives in believers and conforms them to the image of Christ, filling them with a love and holiness that are truly God’s own, shared and not manufactured.
+- Problem: Die Gemeinsamkeit ist erheblich, aber der nächste Absatz erklärt selbst einen bleibenden Unterschied. Petrus verknüpft Teilhabe mit Verheissungen, Befreiung vom Verderben und wachsender Liebe. Der Text erschöpft sich weder in moralischer Nachahmung noch entfaltet er schon die spätere Unterscheidung von Wesen und Energien. Das reformierte Bekenntnis setzt der Gemeinschaft mit Christus ausdrücklich eine Grenze.
+- Beleg: 2. Petrus 1,3–11. Römer 8,9–11.29. 2. Korinther 3,18. Bekenntnis von 1689, 27.1–2. [OCA zu Palamas](https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/fourteenth-century/saint-gregory-palamas).
+- Vorschlag: EN Orthodox and Reformed Christians agree that God truly shares his life with us by grace and that we remain creatures. Reformed theology speaks here of union with Christ and renewal by his Spirit. That agreement does not settle how each tradition understands participation in God. DE Orthodoxe und Reformierte sind sich einig, dass Gott uns aus Gnade wirklich an seinem Leben teilhaben lässt und wir Geschöpfe bleiben. Reformierte sprechen hier von der Vereinigung mit Christus und der Erneuerung durch seinen Geist. Wie beide Traditionen die Teilhabe an Gott verstehen, ist damit noch nicht geklärt.
+- Gewicht: wichtig
+
+### Teil 9, Die Einheit der Jünger
+- Im Englischen steht: No tradition has meditated more deeply on that mutual indwelling, and the church is poorer if it does not listen.
+- Problem: Der Superlativ ist nicht prüfbar. Jesus bittet ausdrücklich für die Einheit derer, die durch das Zeugnis der Apostel zum Glauben kommen. Der letzte Satzteil nennt das Ziel für die Welt. Die Einheit von Vater und Sohn ist Vorbild, ihre Wesenseinheit wird nicht auf die Jünger übertragen.
+- Beleg: Johannes 17,20–23, ergänzend 14,20–23.
+- Vorschlag: EN Jesus asks that all who believe through the apostles’ message may be one in the Father and the Son, so that the world may believe the Father sent him. That prayer also challenges our divisions. DE Jesus bittet darum, dass alle, die durch die Botschaft der Apostel glauben, im Vater und im Sohn eins seien. So soll die Welt glauben, dass der Vater ihn gesandt hat. Diese Bitte stellt auch unsere Trennungen infrage.
+- Gewicht: wichtig
+
+### Teil 9, Wesen und Energien
+- Im Englischen steht: We know him not in his essence but in his energies: his actions and self-giving in creation and redemption.
+- Problem: Energien können wie geschaffene Wirkungen oder unpersönliche Kräfte klingen. Für Palamas sind sie ungeschaffen und ganz göttlich. Die Überschrift könnte den falschen Eindruck erwecken, Gott selbst bleibe unbekannt. Das 14. Jahrhundert stimmt. Einen Ausschluss sämtlicher westlicher Parallelen kann ich nicht belegen.
+- Beleg: [OCA, Saint Gregory Palamas](https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/fourteenth-century/saint-gregory-palamas).
+- Vorschlag: EN How can we know the incomprehensible God? Gregory Palamas taught that God’s essence remains beyond our grasp, yet in his uncreated energies God truly gives himself to us. DE Wie können wir den unbegreiflichen Gott erkennen? Gregor Palamas lehrte, dass Gottes Wesen unserem Begreifen entzogen bleibt und Gott sich uns doch in seinen ungeschaffenen Energien wirklich selbst schenkt.
+- Gewicht: wichtig
+
+### Teil 9, Die dürstende Seele
+- Im Englischen steht: Every encounter leaves the soul hungrier.
+- Problem: Der Psalm beschreibt schmerzliche Gottesferne, Tränen, Spott und die Erinnerung an frühere Gottesdienste. Die Sehnsucht ist echt. Eine allgemeine Regel über jede Begegnung oder über die Reife eines Menschen folgt daraus nicht.
+- Beleg: Psalm 42–43, besonders die wiederkehrende Selbstansprache des Beters.
+- Vorschlag: EN The psalmist longs for the living God even through tears. If you miss the joy you once knew in worship, this psalm gives you words for that loss. DE Der Beter sehnt sich unter Tränen nach dem lebendigen Gott. Wenn dir die Freude fehlt, die du früher im Gottesdienst kanntest, gibt dir dieser Psalm Worte für deinen Verlust.
+- Gewicht: kleiner Hinweis
+
+### Teil 9, Was eine Ikone bezeugt
+- Im Englischen steht: The seventh council defended them against the iconoclasts, arguing that to deny Christ can be depicted is to deny the reality of his incarnation.
+- Problem: Die orthodoxe Begründung ist stärker, wenn die Ehre ausdrücklich dem Dargestellten gilt. Umgekehrt folgt aus der Sichtbarkeit Jesu nicht automatisch die Erlaubnis zur liturgischen Verehrung eines Bildes. Das zweite Gebot richtet sich gegen kultische Bilder und deren Verehrung. Die gebotenen Cherubim verbieten eine Auslegung als allgemeines Kunstverbot. Die Zählung des Gebots ist konfessionell verschieden.
+- Beleg: [OCA, Iconoclasm](https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/eighth-century/iconoclasm), [Icons](https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-building/icons). 2. Mose 20,4–6 und 25,18–22. Johannes 1,14. Heidelberger Katechismus, Fragen 96–98.
+- Vorschlag: EN Orthodox Christians say the honour shown to an icon passes to the person depicted. We agree that the Son truly became visible as man. We differ over whether God authorises us to honour him through an image in worship. DE Orthodoxe Christen sagen, die Ehre, die man einer Ikone erweist, gelte dem Dargestellten. Auch wir bekennen, dass der Sohn als Mensch wirklich sichtbar wurde. Strittig ist, ob Gott uns erlaubt, ihn im Gottesdienst durch ein Bild zu verehren.
+- Gewicht: wichtig
+
+### Teil 9, Athanasius in Nizäa
+- Im Englischen steht: At Nicaea and for decades afterwards, Athanasius of Alexandria stood almost alone for the full deity of Christ against the Arians.
+- Problem: In Nizäa war Athanasius Diakon im Gefolge seines Bischofs Alexander. Das Konzil selbst bekannte die Wesensgleichheit. Der spätere Widerstand und seine zeitweilige Isolation dürfen nicht ins Jahr 325 zurückgetragen werden. Die späteren Gegner bildeten auch keine einheitliche Partei. Fünf Verbannungen unter vier Kaisern sind dagegen bestätigt.
+- Beleg: [OCA, Nizäa](https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/fourth-century/the-first-ecumenical-council), [Athanasius](https://www.oca.org/saints/lives/2002/05/02/101269-saint-athanasius-the-great-patriarch-of-alexandria), [spätere Konflikte](https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/fourth-century/saint-athanasius-and-his-defence-of-nicea), [British Museum, Egypt and Sudan, 2019, S. 10](https://www.britishmuseum.org/sites/default/files/2020-06/British-Museum_Egypt_Sudan_Newsletter6_2019_0.pdf#page=10).
+- Vorschlag: EN Athanasius attended Nicaea as a deacon accompanying Bishop Alexander. Later, as bishop of Alexandria, he defended the council’s confession of the Son’s full deity through five exiles under four emperors. DE Athanasius begleitete Bischof Alexander als Diakon nach Nizäa. Später verteidigte er als Bischof von Alexandrien das Bekenntnis des Konzils zur vollen Gottheit des Sohnes durch fünf Verbannungen unter vier Kaisern hindurch.
+- Gewicht: wichtig
+
+### Quellenprüfung
+
+- Athanasius, [Über die Menschwerdung des Wortes 54,3](https://www.newadvent.org/fathers/2802.htm). Der Satz ist belegt. ‹Vergöttlicht› gibt den Gedanken wieder, ohne eine Wesensverwandlung zu behaupten. ‹Athanasius gegen die Welt› ist als späteres Schlagwort gemeint. Einen gesicherten Erstbeleg oder eine Selbstaussage des Athanasius konnte ich dafür nicht nachweisen.
+- Alexander Schmemann, [For the Life of the World, Verlagsnachweis](https://svspress.com/for-the-life-of-the-world-new-edition/). Die [Akademie der Diözese Rottenburg-Stuttgart, Beitrag von Basioudis, S. 3](https://www.akademie-rs.de/fileadmin/user_upload/download_archive/religion-oeffentlichkeit/121121_Basioudis_Liturgie.pdf#page=3) ordnet dem englischen Titel von 1963 ausdrücklich ‹Aus der Freude leben› zu, siehe auch [LMU München](https://www.orththeol.uni-muenchen.de/archiv/alte_lehrveranst/lehrveranst_ss2007.pdf#page=10). Das 20. Jahrhundert ist gesichert. Die Begegnung von Himmel und Erde ist eine Zusammenfassung ohne bestätigten wörtlichen Beleg.
+- [Orthodoxe Darstellung der Göttlichen Liturgie](https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-divine-liturgy/the-divine-liturgy). Offenbarung 4–5 liefert ein biblisches Bild der himmlischen Anbetung. Eine direkte historische Ableitung der ganzen Gottesdienstordnung aus diesen Kapiteln ist damit nicht belegt. Für die Teilhabe am himmlischen Gottesdienst ist Hebräer 12,22–24 besonders hilfreich. Alle vier Bibelzitate wurden mit der Projektdatei abgeglichen.
+- Erbschuld sollte ausdrücklich vorkommen. [OCA, Original Sin](https://www.oca.org/questions/teaching/original-sin) belegt die unten beschriebene orthodoxe Position. Ich übernehme daraus nur die Selbstauskunft. Die dortige Darstellung Roms ist an KKK 405 zu messen. Für die reformiert-baptistische Sicht siehe das Bekenntnis von 1689, 6.3. Römer 5,18–19 ist für die repräsentative Lesart stärker als ein isolierter Verweis auf Vers 12.
+- Regionale Beispiele und Gemeinden: [Schweiz](https://www.crkva.at/de/pfarren/schweiz/), [Deutschland](https://www.ekd.de/handreichung-trauerbegleitung-orthodoxer-christen-73339.htm), [Österreich](https://www.orthodoxe-kirche.at/site/orthodoxebischofskonfrenz/allgemeines). Der Abstand zwischen zwei Gemeinden im Beispiel ist hypothetisch.
+
+### Was hier fehlt
+
+#### Was erben wir von Adam?
+
+**EN** Many Orthodox Christians say that we inherit mortality and corruption from Adam, while the guilt of his act is his own. Reformed Baptists understand Adam to have represented us, so that his guilt too is counted as ours. Read Romans 5:12–21 with both questions in mind. How does death come to reign, and how does the obedience of one man, Jesus Christ, bring others righteousness and life?
+
+**DE** Viele orthodoxe Christen sagen, wir hätten von Adam die Sterblichkeit und das Verderben geerbt. Die Schuld an seiner Tat trage er selbst. Als reformierte Baptisten verstehen wir Adam als unseren Vertreter, dessen Schuld auch uns zugerechnet wird. Lies Römer 5,12–21 mit zwei Fragen im Blick. Wie kommt der Tod zur Herrschaft, und wie bringt der Gehorsam eines einzigen Menschen, Jesus Christus, anderen Gerechtigkeit und Leben?
+
+#### Zu Gast in einer orthodoxen Gemeinde
+
+**EN** In Switzerland, Germany or Austria you may find a Serbian and a Greek Orthodox parish just a few streets apart. Before assuming that they teach different faiths, ask which languages they use and which bishop each parish belongs to. Ask a friend to explain what the congregation is singing about Christ on Easter night.
+
+**DE** In der Schweiz, in Deutschland oder in Österreich liegen eine serbisch-orthodoxe und eine griechisch-orthodoxe Gemeinde vielleicht nur wenige Strassen auseinander. Bevor du daraus auf verschiedene Glaubenslehren schliesst, frag nach den Sprachen im Gottesdienst und danach, zu welchem Bischof die jeweilige Gemeinde gehört. Lass dir von einem Freund erklären, was die Gemeinde in der Osternacht über Christus singt.
