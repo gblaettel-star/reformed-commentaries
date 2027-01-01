@@ -871,3 +871,59 @@
 - Vorschlag EN: Nahum announces peace for Judah through the downfall of its oppressor (Nahum 1:15). This good news anticipates the greater good news of Christ, who reconciles us to God, defeats the powers of evil and will one day put an end to them.
 - Vorschlag DE: Nahum kündigt Juda Frieden durch den Sturz seines Unterdrückers an (Nahum 1,15). Diese frohe Botschaft weist auf die viel grössere Botschaft von Christus hin. Er versöhnt uns mit Gott, besiegt die Mächte des Bösen und wird ihnen eines Tages ein endgültiges Ende setzen.
 - Gewicht: wichtig
+
+### Teil 35, Einleitung
+- Im Englischen steht: Habakkuk argues with God.
+- Problem: Das englische argues with kann sowohl argumentatives Ringen als auch Streit meinen. Der Prophet klagt ehrlich vor Gott und fragt nach seiner Gerechtigkeit, hält aber daran fest, dass Gott heilig ist. Der Ausdruck darf nicht vermitteln, Habakuk habe Gottes Recht grundsätzlich bestritten.
+- Beleg: Habakuk 1,2–4.12–13; 2,1; 3,16–19.
+- Vorschlag EN: Habakkuk brings his anguished questions to God.
+- Vorschlag DE: Habakuk bringt seine schmerzlichen Fragen vor Gott.
+- Gewicht: kleiner Hinweis
+
+### Teil 35, Der Hintergrund
+- Im Englischen steht: Habakkuk prophesied shortly before the Babylonian invasion, around 605 BC.
+- Problem: Die ungefähre Einordnung in die Zeit des Aufstiegs Babylons ist gut begründet. Das Buch nennt aber weder das Jahr noch den König, und es gab mehrere babylonische Vorstösse und Verschleppungen. 605 ist ein plausibler Richtwert im Umfeld der Schlacht bei Karchemis, keine ausdrücklich im Buch datierte Invasion.
+- Beleg: Habakuk 1,5–11; Jeremia 25,1; 46,2; 2. Könige 24,1–16.
+- Vorschlag EN: Habakkuk probably prophesied near the end of the seventh century BC, as Babylon emerged as the dominant power and Judah faced its judgment.
+- Vorschlag DE: Habakuk wirkte wahrscheinlich gegen Ende des siebten Jahrhunderts v. Chr., als Babylon zur bestimmenden Macht aufstieg und Juda vor dem angekündigten Gericht stand.
+- Gewicht: kleiner Hinweis
+
+### Teil 35, Der Aufbau: Gottes Antwort
+- Im Englischen steht: “But the righteous shall live by his faith” (Habakkuk 2:4).
+- Problem: Im ersten Zusammenhang steht dem hochmütigen, gewalttätigen Menschen der Gerechte gegenüber, der in treuem Vertrauen auf Gottes Verheissung wartet. Das hebräische emunah hat das Bedeutungsfeld von Festigkeit, Treue und Verlässlichkeit; hier trägt es die Vorstellung beständigen Glaubens. Der Vers verlangt keine Rechtfertigung durch menschliche Glaubenstreue als Verdienst. Der NT-Gebrauch vertieft die Linie des Vertrauens auf Gottes rettendes Handeln. Das sollte vor der christologischen Anwendung kurz erklärt werden.
+- Beleg: Habakuk 2,2–5; 3,16–19; Römer 1,17; Galater 3,11; Hebräer 10,35–39.
+- Vorschlag EN: In contrast to the proud oppressor, the righteous person lives by steadfast faith, trusting God and waiting for his promise even in the face of danger (Habakkuk 2:3–4).
+- Vorschlag DE: Im Gegensatz zum hochmütigen Unterdrücker lebt der Gerechte durch standhaften Glauben: Er vertraut Gott und wartet auf seine Verheissung, auch angesichts der Gefahr (Habakuk 2,3–4).
+- Gewicht: wichtig
+
+### Teil 35, Der Aufbau: Gottes Antwort
+- Im Englischen steht: Five woes announce that Babylon too will fall.
+- Problem: Die Zahl stimmt (2,6.9.12.15.19). Der Abschnitt kulminiert neben dem Gericht in zwei grossen Aussagen über Gottes Herrschaft: der weltweiten Erkenntnis seiner Herrlichkeit (2,14) und seinem heiligen Tempel, vor dem die ganze Erde verstummt (2,20). Die zweite Aussage rundet den Übergang zur Anbetung in Kapitel 3 besonders gut ab.
+- Beleg: Habakuk 2,6–20.
+- Vorschlag EN: Five woes announce judgment on the oppressor. Yet the earth will know the LORD’s glory, and all the earth must be silent before him (Habakkuk 2:14, 20).
+- Vorschlag DE: Fünf Weherufe kündigen das Gericht über den Unterdrücker an. Doch die Erde wird die Herrlichkeit des Herrn erkennen, und die ganze Erde soll vor ihm verstummen (Habakuk 2,14.20).
+- Gewicht: kleiner Hinweis
+
+### Teil 35, Christus im Buch Habakuk
+- Im Englischen steht: Paul quotes Habakkuk 2:4 to show that we are justified by faith in Christ (Romans 1:17; Galatians 3:11).
+- Problem: Das ist richtig. Galater 3,11 stellt die Rechtfertigung aus Glauben ausdrücklich der Rechtfertigung durch das Gesetz gegenüber; Römer 1,17 gibt das Programm des Evangeliums von Gottes Gerechtigkeit vor. Der Hebräerbrief zitiert Habakuk ebenfalls (10,37–38) und hebt das Ausharren im Glauben hervor. Die unterschiedlichen Zitatformen im hebräischen Text, in der griechischen Übersetzung und im NT ändern nicht den gemeinsamen Gedanken des Vertrauens. Rechtfertigung geschieht allein durch Glauben, und wahrer Glaube harrt aus; das sind keine konkurrierenden Aussagen.
+- Beleg: Habakuk 2,3–4; Römer 1,16–17; 3,21–28; Galater 3,10–14; Hebräer 10,35–39; 11,1–2.
+- Vorschlag EN: Paul uses Habakkuk 2:4 to teach righteousness through faith rather than works of the law (Romans 1:17; Galatians 3:11). Hebrews 10:37–39 also draws on it to encourage believers to persevere in faith.
+- Vorschlag DE: Paulus greift Habakuk 2,4 auf, um Gerechtigkeit durch Glauben statt durch Werke des Gesetzes zu lehren (Römer 1,17; Galater 3,11). Auch der Hebräerbrief verwendet diese Stelle und ermutigt die Gläubigen, im Glauben auszuharren (Hebräer 10,37–39).
+- Gewicht: wichtig
+
+### Teil 35, Christus im Buch Habakuk
+- Im Englischen steht: It was this verse, through Romans, that opened the gospel to Luther.
+- Problem: Luthers eigenes Rückblickzeugnis in seiner Vorrede von 1545 bestätigt die besondere Bedeutung von Römer 1,17. Die genaue Datierung und der Verlauf dieses reformatorischen Erkenntnisprozesses sind in der Forschung umstritten. Der Satz sollte daher deutlich angeben, dass Luther dies später selbst so schilderte; nicht behaupten, seine ganze theologische Entwicklung sei auf einen isolierten Augenblick zurückzuführen.
+- Beleg: Martin Luther, Vorrede zum ersten Band seiner lateinischen Schriften (1545), WA 54, 185–186; https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/martin-luthers-tower-experience-1545.
+- Vorschlag EN: Luther later described how his meditation on Romans 1:17 opened his eyes to the righteousness God gives through faith.
+- Vorschlag DE: Luther schilderte später, wie ihm beim Nachdenken über Römer 1,17 die Augen für die Gerechtigkeit aufgingen, die Gott durch den Glauben schenkt.
+- Gewicht: kleiner Hinweis
+
+### Teil 35, Zum Nachdenken
+- Im Englischen steht: Could you say, with Habakkuk, “though the fig tree should not blossom… yet I will rejoice in the LORD”?
+- Problem: Die Frage ist sehr gut. Die bereitgestellte Bibeldatei enthält jedoch Habakuk 3,18, nicht 3,17. Deshalb ist der Feigenbaum im deutschen Lesetext frei wiedergegeben, ohne ihn als wörtliches Bibelzitat zu kennzeichnen. Für eine vollständige wörtliche Wiedergabe nach der Elberfelder 1905 wäre der genaue Text von 3,17 nachzuliefern. Seelsorgerlich ist zudem bedeutsam, dass der Prophet vorher zittert und nicht sein Leiden verleugnet.
+- Beleg: Habakuk 3,16–19; bereitgestellte bibelstellen.md, Teil 35.
+- Vorschlag EN: Could you, even if the fig tree does not blossom, rejoice with Habakkuk in the God of your salvation (Habakkuk 3:17–18)?
+- Vorschlag DE: Könntest du selbst dann, wenn der Feigenbaum nicht blüht, mit Habakuk über den Gott deines Heils jubeln (Habakuk 3,17–18)?
+- Gewicht: kleiner Hinweis
