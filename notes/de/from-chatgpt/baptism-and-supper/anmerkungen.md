@@ -650,3 +650,82 @@
 - Beleg: Keine Herkunftsangabe in der Vorlage.
 - Vorschlag: EN Imagine a believer who has stayed away for three years. One Sunday he takes the bread while his hands are still trembling. DE Stell dir einen Gläubigen vor, der drei Jahre lang dem Abendmahl ferngeblieben ist. An einem Sonntag nimmt er das Brot, obwohl seine Hände noch zittern.
 - Gewicht: kleiner Hinweis
+
+## Teil 7
+
+### Teil 7, Luthers Trost
+- Im Englischen steht: He taught that when sin and the devil press on our conscience, the Christian should answer, in effect: But I am baptised.
+- Problem: Der Zuspruch ist belegt, sogar näher am Wortlaut als die zurückhaltende Einleitung vermuten lässt. Im Grossen Katechismus geht es gerade um die Bedrängnis durch Sünden und Gewissen. Luther unterscheidet die Gültigkeit der Taufe von ihrem gläubigen Empfang. Den Zusatz über den Teufel würde ich hier als Anwendung kenntlich machen. Auf populäre Geschichten über eine Tischinschrift sind wir nicht angewiesen.
+- Beleg: [Luther, Grosser Katechismus IV, besonders 33–45 und 52–53](https://bookofconcord.org/large-catechism/holy-baptism/).
+- Vorschlag: EN In his Large Catechism Luther tells Christians troubled by their sins and conscience to take comfort in being baptised. For him faith receives what God promises in baptism. DE Im Grossen Katechismus ermutigt Luther Christen, die ihre Sünden und ihr Gewissen bedrücken, sich mit ihrer Taufe zu trösten. Der Glaube empfange, was Gott in der Taufe verheisse.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Keine Sicherheit ohne Christus
+- Im Englischen steht: This commentary does not share Luther’s view that baptism gives new birth, but it shares his comfort.
+- Problem: Das Wort ‹believer› ist wichtig, genügt aber im deutschen Umfeld kaum. Wer als Kind getauft und später konfirmiert wurde, kann ‹Ich bin getauft› als Garantie unabhängig vom heutigen Vertrauen hören. Auch Luther lehrt das nicht. Aus baptistischer Sicht empfängt der Glaube Christus, und die Taufe weist auf ihn. Trost für schwachen Glauben und Warnung vor falscher Sicherheit brauchen je einen eigenen Satz, ohne den Ängstlichen zur Messung seiner Glaubensstärke zu drängen.
+- Beleg: Römer 6,1–14. Galater 3,26–27. 1. Korinther 10,1–12. 1689, 14.2–3, 18.1–2 und 29.1.
+- Vorschlag: EN Perhaps you were baptised years ago but do not trust Christ. Your baptism calls you to him. It cannot take his place. If you do trust him, however weakly, remember whose name you bear. Your hope rests on his faithfulness. DE Vielleicht wurdest du vor Jahren getauft, vertraust Christus aber nicht. Deine Taufe ruft dich zu ihm. Sie kann seinen Platz nicht einnehmen. Wenn du ihm vertraust, und sei dein Glaube noch so schwach, denk daran, wessen Namen du trägst. Deine Hoffnung ruht auf seiner Treue.
+- Gewicht: wichtig
+
+### Teil 7, Anklage und Umkehr
+- Im Englischen steht: When temptation or accusation says, “This is who you really are”, the baptised believer can answer, “No.
+- Problem: Römer 6 führt von der neuen Zugehörigkeit zur konkreten Hingabe des Leibes. Die Antwort ‹Nein› gilt dem Urteil, die Sünde bestimme endgültig, wer ich bin. Sie darf nicht dazu verleiten, berechtigte Schuldhinweise abzuwehren. Gerade nach der Geschichte von der Grausamkeit gegenüber einem anderen Menschen fehlt ein Satz über Verantwortung. Dabei keine endlose Suche nach bereits bekannter Schuld fördern.
+- Beleg: Römer 6,11–14. Römer 8,1. 1. Johannes 1,8–2,2.
+- Vorschlag: EN If you have done wrong, name it before God and make amends where you can. When an accusation tells you that your sin owns you, remember that you belong to Christ. DE Wenn du Unrecht getan hast, bekenne es Gott und bring in Ordnung, was du in Ordnung bringen kannst. Wenn die Anklage dir einredet, die Sünde habe das letzte Wort über dich, erinnere dich daran, dass du Christus gehörst.
+- Gewicht: wichtig
+
+### Teil 7, Wenn die Scham wiederkommt
+- Im Englischen steht: A woman who had been a Christian for twenty years still lay awake some nights replaying a cruel thing she had done as a teenager.
+- Problem: Die Szene ist seelsorgerlich stark. Mir fehlt ein Herkunftsnachweis für die genaue Zeitangabe, das geflüsterte Wort und das Einschlafen. Bei einem gestalteten Beispiel als solches markieren. Das Ende könnte Leser belasten, deren Schlaf nicht zurückkehrt. Die Zusage gilt auch dann. Den Pastorenhinweis beibehalten.
+- Beleg: Keine Herkunftsangabe in der Vorlage. Römer 8,31–39.
+- Vorschlag: EN Imagine a woman still haunted by an old wrong after twenty years of following Christ. Whether sleep comes quickly or not, Christ’s promise still holds. DE Stell dir eine Frau vor, die Christus seit zwanzig Jahren nachfolgt und noch immer an einem alten Unrecht leidet. Ob sie bald wieder einschläft oder lange wach liegt, Christi Zusage bleibt bestehen.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Ein Brot und ein Leib
+- Im Englischen steht: Rich and poor were eating separately.
+- Problem: Paulus belegt Demütigung und das Vorwegnehmen eigener Mahlzeiten, aber keine feste Sitzordnung und keine zwingend räumliche Trennung. Dasselbe Brot ist ein wirkungsvolles Bild. Der Zusammenhang fordert die gemeinsame Teilhabe, ohne dass der Text hier eine Anweisung zur Anzahl der verwendeten Brote erteilt.
+- Beleg: 1. Korinther 10,16–17 und 11,18–22.33–34.
+- Vorschlag: EN People gathered in one place, yet some went ahead with their own food while others went hungry. They shared a room but shamed members of the same body. DE Sie kamen am selben Ort zusammen. Doch manche fingen schon mit ihrem eigenen Essen an, während andere hungerten. Sie teilten einen Raum und beschämten dabei Glieder desselben Leibes.
+- Gewicht: wichtig
+
+### Teil 7, Wie weit reicht das Urteil?
+- Im Englischen steht: A Supper that keeps the walls of class, race or friendship groups standing is not really the Lord’s Supper at all.
+- Problem: Die prophetische Schärfe von Vers 20 darf bleiben. Aber das Fortbestehen sozialer Unterschiede oder bestimmter Freundschaften allein ist nicht der von Paulus benannte Missbrauch. Sonst könnte jede unvollkommene Gemeinde an der Gültigkeit ihres Mahls verzweifeln. Es geht um Ausgrenzung und Beschämung gerade beim gemeinsamen Essen. Galater 3 betrifft im Zusammenhang die gemeinsame Gotteskindschaft und das Erbe.
+- Beleg: 1. Korinther 11,20–22 und 27–34. Galater 3,26–29.
+- Vorschlag: EN When we humiliate or exclude fellow believers at the table because of wealth, ethnicity or social ties, Paul’s rebuke falls on us too. How can we call this the Lord’s Supper? DE Wenn wir Mitchristen am Tisch wegen ihres Einkommens, ihrer Herkunft oder ihres Freundeskreises beschämen oder ausschliessen, trifft uns der Tadel des Paulus. Wie können wir das noch das Mahl des Herrn nennen?
+- Gewicht: wichtig
+
+### Teil 7, Die Blickrichtung beider Zeichen
+- Im Englischen steht: Baptism looks back to a day; the Supper looks forward to one.
+- Problem: Die schöne Gegenüberstellung ist zu glatt. Das Mahl blickt ausdrücklich auf den Tod zurück, die Taufe weist auch auf die künftige Auferstehung. Zudem bleibt unklar, ob der erste Tag den Tauftag oder den Todestag Christi meint. Die gemeinsame Zeitperspektive verbindet die Teile 2 und 4 besser.
+- Beleg: Römer 6,3–8. 1. Korinther 11,23–26. Matthäus 26,29.
+- Vorschlag: EN Both signs look back to Christ’s death and ahead to our future with him. Baptism points to our resurrection. At his table we proclaim his death as we await his return. DE Beide Zeichen lenken unseren Blick zurück auf Christi Tod und voraus auf unsere Zukunft mit ihm. Die Taufe weist auf unsere Auferstehung hin. An seinem Tisch verkündigen wir seinen Tod und erwarten seine Wiederkunft.
+- Gewicht: wichtig
+
+### Teil 7, Wasser und Kelch
+- Im Englischen steht: He drank the cup of God’s wrath to the bottom so that we could drink the cup of blessing.
+- Problem: Das stellvertretende Strafleiden ist gut begründbar. Markus 14,36 allein nennt den Kelch nicht ausdrücklich Zorn. Im Alten Testament kann der Kelch Segen oder Gericht bedeuten. Gerade der Kontrast gewinnt, wenn der Leser den Hintergrund kennt. In Markus 10 trinken auch die Jünger einen Kelch des Leidens, ohne dadurch Sünde zu sühnen. Ähnlich ist das Wasser des Gerichts eine Zusammenschau aus Teil 2. Die Wassertaufe Jesu im Jordan und sein Kreuz nicht gleichsetzen.
+- Beleg: Psalm 75,9. Jesaja 51,17.22. Jeremia 25,15. Markus 10,38–45 und 14,36. Johannes 18,11. Galater 3,13. 1. Korinther 10,16.
+- Vorschlag: EN The prophets describe God’s judgment as a cup. In the light of those words and Jesus’ promise to give his life for us, we understand what he took upon himself. He bore our judgment so that we might share the cup of blessing. DE Die Propheten beschreiben Gottes Gericht als einen Kelch. Im Licht ihrer Worte und der Zusage Jesu, sein Leben für uns zu geben, verstehen wir, was er auf sich nahm. Er trug unser Gericht, damit wir am Kelch des Segens teilhaben.
+- Gewicht: wichtig
+
+### Teil 7, Christus als Mahl
+- Im Englischen steht: He is the meal.
+- Problem: Als Bild schön und durch den nächsten Vers verständlich. Nach der langen Unterscheidung in Teil 5 sollten Leser nicht meinen, Christus werde mit den sichtbaren Elementen gleichgesetzt. Die Formulierung aus dem folgenden Satz sagt es bereits warm und präzise. Den Gedanken an das Kommen und Glauben aus Johannes 6,35 direkt anschliessen.
+- Beleg: Johannes 6,35. 1. Korinther 10,16. 1689, 30.5 und 30.7.
+- Vorschlag: EN The host gives us more than bread and wine. By his Spirit he nourishes us with himself as we come to him in faith. DE Der Gastgeber schenkt uns mehr als Brot und Wein. Wenn wir im Glauben zu ihm kommen, nährt er uns durch seinen Geist mit sich selbst.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Der Herr, der seine Knechte bedient
+- Im Englischen steht: At the last feast, the King of glory will not only sit at the head of the table.
+- Problem: Lukas 12,37 verspricht den wachenden Knechten tatsächlich die überraschende Umkehr der Rollen. Der Gastgeber, der erst am Kopfende sitzt und dann aufsteht, ist hinzuerzählt. Die Verbindung mit dem Hochzeitsmahl ist eine schöne Zusammenschau, keine Beschreibung des Ablaufs in Offenbarung 19. In Lukas 12,36 kommt der Herr sogar von einer Hochzeit zurück. Die Aufforderung zur Wachsamkeit gehört zum Trost.
+- Beleg: Lukas 12,35–40 und 22,24–30. Offenbarung 19,6–9.
+- Vorschlag: EN Jesus calls us to be ready for his return. Then he gives us this astonishing picture. The master finds his servants awake, seats them at the table and serves them himself. Think of that as you look forward to the marriage supper of the Lamb. DE Jesus ruft uns auf, für seine Wiederkunft bereit zu sein. Dann schenkt er uns dieses erstaunliche Bild. Der Herr findet seine Knechte wachend vor, bittet sie zu Tisch und bedient sie selbst. Denk daran, wenn du dich auf das Hochzeitsmahl des Lammes freust.
+- Gewicht: wichtig
+
+### Teil 7, Rückblick auf beide Studien
+- Im Englischen steht: Christ gave them to shape a whole life.
+- Problem: Verglichen mit der englischen Arbeitsvorlage von ‹Die Gemeinde›, Teile 4–5, überschneiden sich die vier Abendmahlssichten und besonders die Angst, unwürdig zu essen. Die Wiederaufnahme ist sinnvoll, weil die Studien einzeln gelesen werden. Kürzen würde ich bei der zweiten Erklärung der vier Positionen innerhalb von Teil 5, nicht beim Trost. Die frühere Studie benennt Krankheit und Tod in Korinth ausdrücklich. Teil 6 dieser Vertiefung sollte das ebenfalls tun. Teil 7 gewinnt durch die konkrete Gastfreundschaft. Hier könnte der letzte Satz wieder beim Montagmorgen ankommen.
+- Beleg: Arbeitsvorlage the-church/englisch.txt, Teile 4–5, und diese Studie, Teile 5–7. Keine Aussage über spätere Änderungen an der veröffentlichten Fassung.
+- Vorschlag: EN On Monday, remember whose name you bear. When you set your own table, remember who made room for you at his. DE Denk am Montag daran, wessen Namen du trägst. Und wenn du deinen Tisch deckst, denk daran, wer dir an seinem Tisch Platz gemacht hat.
+- Gewicht: Geschmackssache
