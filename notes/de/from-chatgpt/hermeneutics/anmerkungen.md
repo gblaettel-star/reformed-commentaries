@@ -231,3 +231,67 @@
 - Vorschlag EN: We follow the patterns Scripture establishes, distinguishing what is explicitly attested from what is biblically warranted and from speculation to avoid. Our new conclusions do not carry apostolic authority.
 - Vorschlag DE: Wir folgen den Vorbildern, die die Schrift begründet, und unterscheiden, was ausdrücklich bezeugt, was biblisch begründet und was Spekulation ist, die wir meiden. Unsere neuen Schlussfolgerungen haben keine apostolische Autorität.
 - Gewicht: wichtig
+
+### Teil 5, Bundestheologie
+- Im Englischen steht: Reformed interpreters read Scripture through the one covenant of grace, revealed through the covenants with Noah, Abraham, Moses and David and fulfilled in the new covenant.
+- Problem: Wie in Teil 3 ist die Formulierung mehrdeutig. Die reformierte Tradition umfasst eine presbyterianische und verschiedene baptistische Auffassungen. Die hier vertretene Lesart sollte den fortschreitend verheissenen und im neuen Bund geschichtlich geschlossenen Gnadenbund klar benennen.
+- Beleg: Westminster 7.5–6; Bekenntnis von 1689, 7.2–3; Jeremia 31,31–34; Hebräer 8–9.
+- Vorschlag EN: In the Reformed Baptist approach adopted here, the one covenant of grace was promised and progressively revealed through the Old Testament and established in history in the new covenant. All the redeemed, in every age, are saved through Christ.
+- Vorschlag DE: Nach dem hier vertretenen reformiert-baptistischen Verständnis wurde der eine Bund der Gnade im Alten Testament verheissen und fortschreitend offenbart und in der Geschichte im neuen Bund geschlossen. Alle Erlösten aller Zeiten werden durch Christus gerettet.
+- Gewicht: wichtig
+
+### Teil 5, Israel und Gemeinde
+- Im Englischen steht: The church, made up of Jews and Gentiles on equal terms, is the continuation and fulfilment of Old Testament Israel.
+- Problem: Die Wendung kann den Eindruck einer Verwerfung oder Ersetzung der Juden erwecken. Paulus spricht vom einen neuen Menschen aus beiden und von der Einpfropfung der Nationen in einen bestehenden Ölbaum; er warnt die Nationen ausdrücklich vor Überheblichkeit. Kontinuität und heilsgeschichtliche Neuheit gehören zusammen.
+- Beleg: Epheser 2,11–22; Römer 11,1–2.17–24.28–29.
+- Vorschlag EN: In Israel’s Messiah, God forms one new-covenant people from believing Jews and Gentiles on equal terms. Gentiles share in Israel’s promised blessings, without replacing the Jewish people or giving Gentile believers grounds for boasting.
+- Vorschlag DE: In Israels Messias bildet Gott aus gläubigen Juden und Menschen aus den Nationen gleichberechtigt ein Volk des neuen Bundes. Die Nationen haben Anteil an den Israel verheissenen Segnungen, ohne das jüdische Volk zu ersetzen oder Anlass zur Überheblichkeit zu haben.
+- Gewicht: wichtig
+
+### Teil 5, Landverheissung
+- Im Englischen steht: the land promised to Abraham widens into the inheritance of the whole renewed world (Romans 4:13; Hebrews 11:10, 16).
+- Problem: Römer 4,13 spricht vom Erbe der Welt und Hebräer 11 von der himmlischen Heimat. Das stützt die reformierte Auslegung der Ausweitung. Es entscheidet aber allein nicht, ob daneben ein bestimmter zukünftiger Bezug des Landes Israel bestehen kann. Dispensationalisten bestreiten die Ausweitung oft nicht, sondern ihren Ausschliesslichkeitsanspruch.
+- Beleg: 1. Mose 15,18–21; Römer 4,13; Hebräer 11,8–16; Galater 3,29.
+- Vorschlag EN: We understand the promised inheritance as enlarged in Christ to the whole renewed creation. Dispensationalists may agree that this wider inheritance is promised but argue that it does not cancel a specific territorial fulfilment for Israel.
+- Vorschlag DE: Wir verstehen das verheissene Erbe so, dass es in Christus auf die ganze erneuerte Schöpfung ausgeweitet wird. Dispensationalisten können diesem umfassenderen Erbe zustimmen, argumentieren aber, dass damit eine besondere Erfüllung der Landverheissung an Israel nicht aufgehoben sei.
+- Gewicht: wichtig
+
+### Teil 5, Dispensationalismus
+- Im Englischen steht: Israel and the church are two distinct peoples with two programmes in God’s plan.
+- Problem: Diese Beschreibung trifft eine starke traditionelle Unterscheidung, jedoch nicht alle Dispensationalisten. Sie kann zudem zwei Heilswege suggerieren, obwohl klassische Vertreter die Rettung aller Gläubigen auf Gottes Gnade und Christi Werk gründen. Darby, Scofield, Chafer, Ryrie und Walvoord sind zutreffend als einflussreiche Vertreter genannt; ihre jeweiligen Modelle unterscheiden sich.
+- Beleg: Charles C. Ryrie, Dispensationalism (revised edition, Kapitel zur Unterscheidung von Israel und Gemeinde sowie zur Rettung); Craig A. Blaising und Darrell L. Bock, Progressive Dispensationalism (1993); Robert L. Saucy, The Case for Progressive Dispensationalism (1993).
+- Vorschlag EN: Classical and revised dispensationalists distinguish Israel and the church in God’s historical purposes while affirming salvation through God’s grace. Progressive dispensationalists stress their greater continuity without erasing Israel’s distinctive future role.
+- Vorschlag DE: Klassische und revidierte Dispensationalisten unterscheiden Israel und die Gemeinde in Gottes geschichtlichen Absichten und bekennen zugleich die Rettung aus Gottes Gnade. Vertreter des fortschreitenden Dispensationalismus betonen die grössere Kontinuität, ohne Israels besondere künftige Rolle aufzugeben.
+- Gewicht: wichtig
+
+### Teil 5, Das Geheimnis
+- Im Englischen steht: The church was a “mystery” not revealed in the Old Testament (Ephesians 3:3–6).
+- Problem: Paulus sagt relativierend, dass das Geheimnis früher nicht ‹wie jetzt› bekannt gemacht wurde. Die vorherige Ankündigung von Segen für die Nationen und die Neuheit ihrer gleichberechtigten Eingliederung müssen beide berücksichtigt werden. Dispensationalisten können genau diese Unterscheidung vertreten.
+- Beleg: Epheser 3,3–6; 1. Mose 12,3; Jesaja 49,6.
+- Vorschlag EN: Traditional dispensationalists see the church as a previously unrevealed entity; others stress that the mystery is the newly revealed form of the equal inclusion of Jews and Gentiles. Ephesians 3:5 qualifies its former hiddenness by comparison with the present revelation.
+- Vorschlag DE: Traditionelle Dispensationalisten verstehen die Gemeinde als zuvor nicht offenbarte Gemeinschaft. Andere betonen, dass das Geheimnis die neu offenbarte Form der gleichberechtigten Eingliederung von Juden und Menschen aus den Nationen ist. Epheser 3,5 setzt die frühere Verborgenheit ausdrücklich ins Verhältnis zur gegenwärtigen Offenbarung.
+- Gewicht: wichtig
+
+### Teil 5, Thron Davids
+- Im Englischen steht: Dispensationalists see a partial fulfilment, with an earthly throne in Jerusalem still to come.
+- Problem: Gerade progressive Dispensationalisten sehen Christi gegenwärtige Thronbesteigung als begonnene Erfüllung. Manche traditionelle Dispensationalisten unterscheiden den gegenwärtigen Sitz zur Rechten des Vaters stärker vom künftigen davidischen Thron. Das gemeinsame Anliegen ist eine künftige irdische Erfüllung, nicht eine einheitliche Lesart von Apostelgeschichte 2.
+- Beleg: Apostelgeschichte 2,30–36; Psalm 110,1; Blaising/Bock, Progressive Dispensationalism (1993).
+- Vorschlag EN: Progressive dispensationalists recognize an inaugurated Davidic reign in heaven, while some traditional dispensationalists distinguish it from the present session at the Father’s right hand; both expect a future earthly fulfilment.
+- Vorschlag DE: Fortschreitende Dispensationalisten erkennen eine bereits begonnene davidische Herrschaft im Himmel. Manche traditionelle Dispensationalisten unterscheiden sie stärker von Christi gegenwärtigem Sitzen zur Rechten des Vaters. Beide erwarten eine künftige irdische Erfüllung.
+- Gewicht: wichtig
+
+### Teil 5, Amos beim Apostelkonzil
+- Im Englischen steht: Dispensationalists see James finding a precedent in the passage rather than its primary fulfilment.
+- Problem: Für traditionelle Dispensationalisten passt die Aussage, aber nicht für sämtliche progressiven Vertreter. Jakobus sagt, die Prophetenworte stimmten mit der Aufnahme der Nationen überein (Apg 15,15). Das ist stärker als ein beliebiges historisches Beispiel, entscheidet aber nicht in jedem Detail über die Art und Reichweite der Erfüllung. Auch der Unterschied des hebräischen Amos-Textes zur Septuaginta-Fassung ist für die Auslegung wichtig.
+- Beleg: Amos 9,11–12; Apostelgeschichte 15,13–19.
+- Vorschlag EN: James explicitly says that the prophets’ words agree with God’s inclusion of Gentiles. Reformed and progressive dispensational readers see an inaugurated fulfilment, while traditional dispensationalists often see the Gentile inclusion as consistent with the prophecy without exhausting it.
+- Vorschlag DE: Jakobus sagt ausdrücklich, dass die Worte der Propheten mit Gottes Aufnahme der Nationen übereinstimmen. Reformierte und fortschreitende dispensationalistische Leser sehen eine bereits begonnene Erfüllung. Traditionelle Dispensationalisten sehen die Aufnahme der Nationen häufig im Einklang mit der Weissagung, ohne dass diese darin ausgeschöpft sei.
+- Gewicht: wichtig
+
+### Teil 5, Galater 3 und Römer 11
+- Im Englischen steht: The New Testament itself reads the promises to Abraham and David as fulfilled in Christ and in his one people of Jews and Gentiles (Galatians 3:29; Acts 2:30–36; Ephesians 2:11–22), while Romans 11, on its most natural reading, still holds out a future turning of many Jewish people to Christ.
+- Problem: Die gemeinsame Erbberechtigung und Einheit in Christus werden ausdrücklich gelehrt; damit ist nicht allein jede umstrittene Frage der Erfüllung einzelner Verheissungen entschieden. Die erwartete grosse Hinwendung der Juden ist gut begründbar, die Zeitfolge und Bedeutung von ‹ganz Israel› bleiben umstritten. Wichtig ist die ausdrückliche Zurückweisung eines vom Glauben an Christus getrennten Heilswegs.
+- Beleg: Galater 3,16.26–29; Römer 11,17–32; Epheser 2,11–22.
+- Vorschlag EN: These passages establish equal inheritance in Christ and one reconciled people. We infer the covenantal reading of the promises from this wider pattern and understand Romans 11 as holding out a future widespread turning of ethnic Jews to Christ, through the same gospel of grace.
+- Vorschlag DE: Diese Stellen begründen das gemeinsame Erbe in Christus und das eine versöhnte Volk. Aus diesem umfassenderen Muster folgern wir die bundesbezogene Auslegung der Verheissungen und verstehen Römer 11 als Aussicht auf eine künftige Hinwendung vieler Juden zu Christus durch dasselbe Evangelium der Gnade.
+- Gewicht: wichtig
