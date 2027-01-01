@@ -415,3 +415,59 @@
 - Vorschlag EN: Christ’s power is shown even in the weakness of those who depend on him.
 - Vorschlag DE: Christi Kraft zeigt sich auch in der Schwachheit derer, die auf ihn vertrauen.
 - Gewicht: wichtig
+
+### Teil 48, Einleitung
+- Im Englischen steht: False teachers were telling Gentile Christians they must be circumcised and keep the law to be truly saved.
+- Problem: Inhaltlich richtig, doch sollte deutlicher werden, dass Paulus einen konkreten Lehranspruch bekämpft und nicht Juden oder jüdische Lebensweise als solche. Seine Auseinandersetzung gilt der Beschneidung und der Gesetzesobservanz als Voraussetzung der Zugehörigkeit zum Gottesvolk und der Rechtfertigung.
+- Beleg: Galater 2,3–5.11–16; 5,2–6; 6,12–15; Apostelgeschichte 15,1.5.11.
+- Vorschlag EN: Certain teachers insisted that Gentile believers must be circumcised and keep the law of Moses to be fully accepted by God. Paul opposed this requirement, not Jewish ethnicity or customs as such.
+- Vorschlag DE: Bestimmte Lehrer bestanden darauf, dass sich Gläubige aus den Völkern beschneiden lassen und das Gesetz Moses halten müssten, um von Gott ganz angenommen zu werden. Paulus bekämpfte diese Forderung, nicht die jüdische Herkunft oder jüdische Bräuche an sich.
+- Gewicht: wichtig
+
+### Teil 48, Einleitung
+- Im Englischen steht: Paul insists that we are justified by faith in Christ alone, and that adding anything to Christ destroys the gospel.
+- Problem: Richtig, sofern adding auf die Grundlage der Rechtfertigung bzw. den rechtfertigenden Glauben als Empfangsmittel bezogen wird. Ohne diese Einschränkung könnte der Satz so verstanden werden, als ob Gehorsam als Frucht des Glaubens das Evangelium gefährde.
+- Beleg: Galater 2,16; 5,4–6.13–14; 6,2; Bekenntnis 1689, 11.2.
+- Vorschlag EN: Paul insists that we are justified through faith in Christ alone, and that adding human works as a condition of justification destroys the gospel.
+- Vorschlag DE: Paulus besteht darauf, dass wir allein durch den Glauben an Christus gerechtfertigt werden. Wer menschliche Werke als Voraussetzung der Rechtfertigung hinzufügt, zerstört das Evangelium.
+- Gewicht: wichtig
+
+### Teil 48, Der Hintergrund
+- Im Englischen steht: Written to churches in Galatia, probably around AD 48–49, before the Council of Jerusalem, or a few years later.
+- Problem: Die Vorsicht ist gut; die Datierung hängt mit der Frage zusammen, welche Gemeinden mit Galatien gemeint sind und wie Galater 2 den Besuchen in Apostelgeschichte 11 und 15 zugeordnet wird. Die frühe Datierung setzt gewöhnlich die südgalatische Sicht voraus, die spätere ist auch mit ihr vereinbar.
+- Beleg: Apostelgeschichte 13–16; Galater 1,18–2,10.
+- Vorschlag EN: Written to churches in Galatia, probably around AD 48–49 if they were the southern Galatian churches and the letter preceded the Jerusalem council, though a later date is also possible.
+- Vorschlag DE: Paulus schrieb an die Gemeinden in Galatien. Wenn die südgalatischen Gemeinden gemeint sind und der Brief vor der Zusammenkunft in Jerusalem entstand, war dies wahrscheinlich um 48–49 n. Chr. Auch eine spätere Datierung ist möglich.
+- Gewicht: kleiner Hinweis
+
+### Teil 48, Der Aufbau, Kapitel 1–2
+- Im Englischen steht: “A person is not justified by works of the law but through faith in Jesus Christ” (Galatians 2:16).
+- Problem: Das Zitat trägt die feste Position. Der Zusammenhang beginnt mit der Tischgemeinschaft und den jüdischen Unterscheidungsmerkmalen, aber die Argumentation reicht weiter: Kein menschliches Halten des Gesetzes rechtfertigt. Eine kurze Erklärung bewahrt die Pointe, sowohl gegenüber einer Reduktion auf ethnische Kennzeichen als auch gegenüber der Ausblendung der Tischgemeinschaft.
+- Beleg: Galater 2,11–21; 3,10–14; 5,3.
+- Vorschlag EN: No one is justified by works of the law (Galatians 2:16), whether circumcision and food observances or any other obedience to the law. Jew and Gentile alike are justified through faith in Christ.
+- Vorschlag DE: Niemand wird aus Gesetzeswerken gerechtfertigt (Galater 2,16), weder durch Beschneidung und Speisevorschriften noch durch sonstige Gesetzeserfüllung. Juden und Menschen aus den Völkern werden gleichermassen durch den Glauben an Christus gerechtfertigt.
+- Gewicht: kleiner Hinweis
+
+### Teil 48, Der Aufbau, Kapitel 3–4
+- Im Englischen steht: The law cannot give life; it was a guardian until Christ came.
+- Problem: Der historische Gedankengang ist richtig. Guardian bezeichnet hier einen Aufseher über Unmündige, nicht primär einen Lehrer, der jeden einzelnen Menschen zu Christus führt. Die Funktion des Gesetzes in der Heilsgeschichte sollte ausdrücklich werden und nicht mit der bleibenden Bedeutung des moralischen Gesetzes verwechselt werden.
+- Beleg: Galater 3,19–25; 4,1–7; 5,13–14.
+- Vorschlag EN: The law could not give life; it kept God’s people under guardianship until Christ came.
+- Vorschlag DE: Das Gesetz konnte kein Leben geben. Es hielt Gottes Volk unter Aufsicht, bis Christus kam.
+- Gewicht: wichtig
+
+### Teil 48, Der Aufbau, Kapitel 3–4
+- Im Englischen steht: Believers are sons and heirs.
+- Problem: Die Sohnschaft ist richtig und schliesst ausdrücklich Frauen und Männer ein. Ein zentrales Argument fehlt: Menschen aus den Völkern sind in Christus Abrahams Nachkommen und erben die Verheissung, ohne zuerst Juden werden zu müssen.
+- Beleg: Galater 3,26–29; 4,4–7.
+- Vorschlag EN: All who belong to Christ, Jew and Gentile, male and female, are Abraham’s offspring and heirs of the promise, adopted as God’s sons.
+- Vorschlag DE: Alle, die Christus gehören, ob Juden oder Menschen aus den Völkern, Männer oder Frauen, sind Abrahams Nachkommen und Erben der Verheissung. Gott hat sie in die Sohnschaft aufgenommen.
+- Gewicht: wichtig
+
+### Teil 48, Der Aufbau, Kapitel 3–4
+- Im Englischen steht: “Christ redeemed us from the curse of the law by becoming a curse for us” (Galatians 3:13).
+- Problem: Das Zitat ist richtig. Der Zweck in Vers 14 gehört zum besonderen Argument des Briefes: Abrahams Segen gelangt in Christus zu den Völkern, und der verheissene Geist wird im Glauben empfangen. Die Befreiung vom Fluch ist stellvertretend, nicht eine Aussage, Christus sei in sich verflucht oder sündig gewesen.
+- Beleg: Galater 3,10–14; 4,4–7.
+- Vorschlag EN: Christ bore the curse of the law in our place, so that Abraham’s blessing might come to the Gentiles in him and we might receive the promised Spirit through faith (Galatians 3:13–14).
+- Vorschlag DE: Christus trug an unserer Stelle den Fluch des Gesetzes, damit Abrahams Segen in ihm zu den Völkern käme und wir den verheissenen Geist durch den Glauben empfingen (Galater 3,13–14).
+- Gewicht: kleiner Hinweis
