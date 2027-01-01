@@ -135,3 +135,27 @@
 - Vorschlag EN: Korah’s rebellion brings judgment, and later Israel falls into idolatry at Baal-peor.
 - Vorschlag DE: Korahs Auflehnung zieht Gericht nach sich, und später fällt Israel bei Baal-Peor in Götzendienst.
 - Gewicht: kleiner Hinweis
+
+### Teil 5, Name Deuteronomium
+- Im Englischen steht: Deuteronomy means “second law”. It is not a new law, but the law of Sinai preached again, shortly before Moses’ death.
+- Problem: Der griechische Titel Deuteronomion geht auf die Septuaginta-Wiedergabe von 5. Mose 17,18 (Abschrift dieses Gesetzes) zurück. Der neue historische Zusammenhang führt auch zu Anpassungen in der Anwendung, nicht nur einer wörtlichen Wiederholung. Die Herkunft der Bezeichnung lässt sich knapp erklären.
+- Beleg: 5. Mose 17,18 (hebräischer Text und Septuaginta); 5,1–21; 12.
+- Vorschlag EN: The traditional title Deuteronomy, “second law,” derives from the Greek wording of 17:18. The book renews and expounds the Sinai covenant for a new generation on the threshold of the land.
+- Vorschlag DE: Der überlieferte Titel Deuteronomium, ‹zweites Gesetz›, stammt aus dem griechischen Wortlaut von 17,18. Das Buch erneuert und entfaltet den Bund vom Sinai für eine neue Generation an der Schwelle zum Land.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Mose als Verfasser
+- Im Englischen steht: Deuteronomy means “second law”. It is not a new law, but the law of Sinai preached again, shortly before Moses’ death.
+- Problem: Der Hintergrund nennt Moses Reden, aber nicht explizit seine Verfasserschaft, wie bei den anderen Büchern. Der Schluss über seinen Tod dürfte eine spätere redaktionelle Ergänzung sein; das steht nicht im Widerspruch zur mosaischen Verfasserschaft des Buchkerns.
+- Beleg: 5. Mose 1,1–5; 31,9.24–26; 34,5–12.
+- Vorschlag EN: Moses delivered and wrote the law before his death; the closing account records his death and Israel’s mourning.
+- Vorschlag DE: Mose verkündigte und schrieb das Gesetz vor seinem Tod auf. Der Schlussabschnitt berichtet von seinem Tod und Israels Trauer.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Die Versuchungen
+- Im Englischen steht: Jesus quoted Deuteronomy each time he resisted Satan in the wilderness (Matthew 4:1–11), succeeding where Israel failed.
+- Problem: Die drei Zitate in Matthäus 4,4.7.10 entstammen tatsächlich 5. Mose 8,3; 6,16; 6,13 (mit leichter sprachlicher Anpassung). Die Behauptung ist korrekt; es wäre hilfreich, diese Querverweise anzuführen, da sie die Israel-Parallele besonders klar belegen.
+- Beleg: Matthäus 4,4.7.10; 5. Mose 8,3; 6,16; 6,13.
+- Vorschlag EN: Jesus answered each temptation from Deuteronomy (8:3; 6:16; 6:13), obeying where Israel failed.
+- Vorschlag DE: Jesus beantwortete jede Versuchung mit Worten aus dem fünften Buch Mose (8,3; 6,16; 6,13) und blieb dort gehorsam, wo Israel versagte.
+- Gewicht: kleiner Hinweis
