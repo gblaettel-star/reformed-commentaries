@@ -238,3 +238,61 @@
 **EN** If you are fighting a sin and have fallen again, you may be afraid to tell anyone. You can begin with a trusted brother or sister and say, ‘I need help. Will you pray with me today and ask me again next week how I am doing?’
 
 **DE** Wenn du gegen eine Sünde kämpfst und wieder gefallen bist, hast du vielleicht Angst, es jemandem zu sagen. Du kannst dich einem Bruder oder einer Schwester anvertrauen und sagen: ‹Ich brauche Hilfe. Betest du heute mit mir und fragst mich nächste Woche wieder, wie es mir geht?›
+
+## Teil 4 – Wie wir die Gemeinde informieren
+
+### Teil 4, Die Aufforderung zur Namensnennung – Schweiz
+- Im Englischen steht: Name the person, the kind of sin in general terms (“unrepentant adultery”, “abandoning his wife”), the steps already taken, and what the church is asked to do.
+- Problem: Vor Veröffentlichung unbedingt ändern. Matthäus 18,17 nennt den Adressaten, aber kein Pflichtformular für intime Angaben. Bei einer privatrechtlich organisierten Schweizer Gemeinde können schon Mitgliedschaft und Vorwurf religiöse Ansichten oder die Intimsphäre offenbaren. Die Bekanntgabe besonders schützenswerter Daten an Dritte ist eine Persönlichkeitsverletzung, die einer Rechtfertigung bedarf. Auch vereinsintern sind Zweck, Empfänger und Verhältnismässigkeit zu prüfen. Eine Mitgliedschaft ist keine pauschale Einwilligung. Stützt man sich bei besonders schützenswerten Daten auf Einwilligung, muss diese ausdrücklich, freiwillig und informiert erfolgen. Ehepartner und Kinder haben eigene Rechte.
+- Beleg: [Schweizer DSG, Art. 5 lit. c, 6, 30–31](https://www.fedlex.admin.ch/eli/cc/2022/491/de); [ZGB, Art. 28 und 28a](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de); [EDÖB, Datenschutz in Vereinen](https://www.edoeb.admin.ch/de/datenschutz-in-vereinen). Die rechtliche Einordnung hängt vom Einzelfall ab.
+- Vorschlag: EN First ask what decision the members must make. Before naming anyone or disclosing a private matter, establish whether each disclosure is necessary and lawful. If in doubt, seek local legal advice before the meeting. Never delay urgent protection or a police report. DE Klärt zuerst, was die Mitglieder entscheiden müssen. Prüft vor jeder Namensnennung und vor jeder Mitteilung aus dem Privatleben, ob sie dafür nötig und rechtlich zulässig ist. Holt im Zweifel vor der Versammlung vor Ort rechtlichen Rat ein. Wartet damit nie zu, wenn Menschen sofort Schutz brauchen oder die Polizei eingeschaltet werden muss.
+- Gewicht: wichtig
+
+### Teil 4, Deutschland und Österreich – eine geschlossene Sitzung allein genügt nicht
+- Im Englischen steht: Announce it in a members’ meeting, not a public service with visitors.
+- Problem: Soweit die DSGVO gilt, braucht die Verarbeitung eine Grundlage nach Art. 6 und bei Daten über religiöse Überzeugungen oder Sexualleben zusätzlich eine Ausnahme nach Art. 9 Abs. 2. Lit. d kann für religiöse Organisationen ohne Gewinnerzielungsabsicht einschlägig sein, aber nur im Rahmen rechtmässiger Tätigkeiten, mit geeigneten Garantien, begrenztem Personenkreis und ohne externe Offenlegung auf dieser Grundlage ohne Einwilligung. Daraus folgt keine allgemeine Erlaubnis, sämtliche Mitglieder zu informieren. Für Angaben zu Straftaten ist Art. 10 gesondert zu prüfen. Auch eine mündliche Mitteilung kann erfasst sein, wenn die Daten aus einem Dateisystem stammen oder darin gespeichert werden sollen. Einschlägiges kirchliches Datenschutzrecht nach Art. 91 prüfen.
+- Beleg: [DSGVO, Art. 2, 5, 6, 9, 10 und 91](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679); [EuGH, 7.3.2024, C-740/22, Tenor 1](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62022CJ0740). Das Urteil betrifft mündliche Auskünfte aus Gerichtsdateien, keine Gemeindeversammlung.
+- Vorschlag: EN A closed meeting limits the audience. It does not by itself give us permission to share sensitive information. Consider separately what may be said, what must be recorded and who may see the record. DE Eine geschlossene Versammlung begrenzt den Zuhörerkreis. Sie gibt uns für sich allein noch keine Erlaubnis, sensible Angaben weiterzugeben. Prüft getrennt, was ihr sagen dürft, was ihr protokollieren müsst und wer das Protokoll einsehen darf.
+- Gewicht: wichtig
+
+### Teil 4, Persönlichkeitsrechte und indirekte Erkennbarkeit
+- Im Englischen steht: Never expose victims, spouses or children beyond what is unavoidable.
+- Problem: In Deutschland schützt das allgemeine Persönlichkeitsrecht die Privatsphäre auch zivilrechtlich. In Österreich sind das Recht auf Geheimhaltung und der Schutz vor schuldhafter rechtswidriger Offenbarung privater Umstände zu beachten. Auch wahre Angaben können die Privatsphäre verletzen. In kleinen Gemeinden kann bereits die Beschreibung einer Beziehung Angehörige identifizieren. Vor einer Mitteilung prüfen, ob diese Personen erkennbar werden und ob die Mitteilung enger gefasst werden kann. Der Schutz gilt auch für Beschuldigte. Ein Verlassen der gemeinsamen Wohnung kann dem Schutz vor Gewalt dienen.
+- Beleg: Deutschland: [BGH zum Schutz der Privatsphäre, §§ 823 Abs. 1, 1004 BGB analog](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Gericht=bgh&Art=en&nr=112152&Blank=1.pdf). Österreich: [§ 1 DSG](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597&Paragraf=1), [§ 1328a ABGB](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=1328a). Allgemeine Grundsätze, keine Entscheidung zu diesem Gemeindefall.
+- Vorschlag: EN Ask who could be identified even if you omit names. Give only verified information that members need and may lawfully receive. Do not describe a spouse who has fled danger as having abandoned the marriage. DE Fragt euch, wer auch ohne Namensnennung erkennbar wäre. Teilt nur Geprüftes mit, das die Mitglieder brauchen und rechtmässig erfahren dürfen. Wer vor Gefahr geflohen ist, darf deshalb nicht als jemand hingestellt werden, der die Ehe im Stich gelassen hat.
+- Gewicht: wichtig
+
+### Teil 4, Bruder oder Aussenstehender?
+- Im Englischen steht: After removal, members do not treat the person as an enemy (2 Thessalonians 3:15).
+- Problem: Die Mahnung ist als Anwendung gut. Allerdings nennt derselbe Vers den Betreffenden ausdrücklich Bruder. Die Gleichsetzung mit einem Ausschluss nach 1. Korinther 5 ist daher erklärungsbedürftig. Auf die Liebe zum Feind kann man sich unabhängig von dieser Streitfrage stützen.
+- Beleg: 2. Thessalonicher 3,14–15; 1. Korinther 5,11–13; Matthäus 5,44.
+- Vorschlag: EN Paul tells the Thessalonians to warn the man as a brother (2 Thessalonians 3:15). Even where a church can no longer affirm someone’s profession of faith, Jesus leaves no room for hatred (Matthew 5:44). DE Paulus fordert die Thessalonicher auf, den Mann als Bruder zurechtzuweisen (2. Thessalonicher 3,15). Auch wenn eine Gemeinde das Glaubensbekenntnis eines Menschen nicht mehr bestätigen kann, lässt Jesus keinen Raum für Hass (Matthäus 5,44).
+- Gewicht: wichtig
+
+### Teil 4, Was bedeutet das für den Familientisch?
+- Im Englischen steht: A wife still loves her husband, children still honour their parents, and ordinary courtesy remains;
+- Problem: Die Elberfelder schreibt «mit einem solchen selbst nicht zu essen». Der Satz ist schärfer als die Warnung vor geselliger Unbeschwertheit. Eine Beschränkung auf das Abendmahl ist nicht ausdrücklich gegeben. Paulus bespricht hier aber keine Mahlzeiten von Eltern mit ihren Kindern. Fortbestehende Verantwortung folgt aus weiteren Texten. Schutz vor Gewalt hat Vorrang vor der Erwartung eines gemeinsamen Essens. Kein Kind ist für die Umkehr seines Vaters verantwortlich.
+- Beleg: 1. Korinther 5,9–13; 7,12–16; Epheser 6,1–4; 1. Timotheus 5,8.
+- Vorschlag: EN We understand Paul’s warning to include ordinary meals that express unchanged fellowship (1 Corinthians 5:11). It does not cancel the duty to feed and care for one’s household. No one must remain in danger to share a family meal. DE Wir verstehen die Warnung des Paulus so, dass sie auch gewöhnliche Mahlzeiten einschliesst, die ungebrochene Gemeinschaft ausdrücken (1. Korinther 5,11). Die Pflicht, die eigene Familie zu versorgen, bleibt bestehen. Niemand muss sich für eine gemeinsame Mahlzeit in Gefahr begeben.
+- Gewicht: wichtig
+
+### Teil 4, Bei jeder Begegnung?
+- Im Englischen steht: keep calling him to repentance whenever they meet;
+- Problem: Der Text macht aus einer offenen Einladung eine Pflicht bei jeder Begegnung. Das kann zu kollektivem Bedrängen führen. Auch der Schutz vor unerwünschtem Kontakt und die Freiheit Betroffener, Abstand zu halten, gehören hierher.
+- Beleg: Kolosser 4,5–6; 2. Timotheus 2,24–26; Römer 12,18.
+- Vorschlag: EN Where contact is welcome and safe, look for a fitting opportunity to invite him back. Respect requests for distance. Never ask someone he has harmed to carry that message. DE Wo Kontakt erwünscht und sicher ist, achtet auf eine gute Gelegenheit, ihn zur Umkehr einzuladen. Respektiert den Wunsch nach Abstand. Verlangt nie von einem Menschen, dem er geschadet hat, diese Bitte zu überbringen.
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+#### Darf er noch zum Gottesdienst kommen?
+
+**EN** Paul distinguishes the church from outsiders and elsewhere envisages unbelievers attending a gathering (1 Corinthians 5:12–13; 14:23–25). We would ordinarily welcome the person to hear the word without inviting him to the Lord’s Table. If his presence threatens others, arrange a safe way for him to hear the gospel elsewhere. Those he harmed should not have to stay away.
+
+**DE** Paulus unterscheidet die Gemeinde von Aussenstehenden und rechnet andernorts damit, dass Ungläubige zur Versammlung kommen (1. Korinther 5,12–13; 14,23–25). In der Regel würden wir den Ausgeschlossenen einladen, das Wort zu hören, ohne ihn zum Abendmahl einzuladen. Gefährdet seine Anwesenheit andere, sucht für ihn einen sicheren Weg, das Evangelium anderswo zu hören. Die Menschen, denen er geschadet hat, sollen nicht fernbleiben müssen.
+
+#### Eine Bitte an die Mitglieder
+
+**EN** ‘Please do not try to fill in the details we have left out. If you know something that affects another person’s safety, tell someone who can act. Our request for discretion must never stop you from seeking help or going to the police.’
+
+**DE** ‹Bitte versucht nicht, die Einzelheiten herauszufinden, die wir weggelassen haben. Wenn ihr etwas wisst, das die Sicherheit eines Menschen betrifft, sagt es jemandem, der handeln kann. Unsere Bitte um Verschwiegenheit darf euch nie daran hindern, Hilfe zu holen oder zur Polizei zu gehen.›
