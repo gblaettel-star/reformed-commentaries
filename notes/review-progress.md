@@ -102,6 +102,13 @@ Single notes in other chapters were corrected in the trial (v5683–5684). That 
 - The whole New Testament has had a second review by ChatGPT, Revelation four rounds. What it taught us is in the writing guide, `notes/content-check.md` (the short version, the ladder of certainty and rules 61–74).
 - Decided by Garry: the restrainer of 2 Thessalonians 2:6–7 is “one good possibility”, no longer “most likely”; the paragraph on discipline in Ephesians 6:4 stays; “Three ways God helps” added to the Prayer study. The trial translation of Malachi 1 waits for his word.
 
+## Working order (agreed with Garry, 1 Jan 2027)
+1. Finish the German of all the studies, shelf by shelf (next: the rest of `bible-book-by-book`, Job to Revelation, now with ChatGPT).
+2. Then the reference guides in German.
+3. Then the early German studies, made before ChatGPT translated whole studies, go to it for the same full review of language and theology: the shelves Growing in Christ (15) and Salvation (9), and `incarnation` and `names-of-christ`.
+4. Then a full review of the New Testament commentary by ChatGPT, German and theology, one book at a time.
+5. Then the Old Testament. Its German translation stays on hold until Garry says so.
+
 ## German: the studies and reference guides (from 30 Dec 2026)
 - Garry chose these before the Old Testament. The German Old Testament and Malachi stay on hold.
 - One study at a time, no groups of helpers. The first is a trial: he reads it before a second is started.
