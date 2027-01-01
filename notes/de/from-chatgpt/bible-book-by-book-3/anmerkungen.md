@@ -1119,3 +1119,51 @@
 - Vorschlag EN: Peter calls Jesus Christ our God and Savior (2 Peter 1:1), an explicit testimony to his deity.
 - Vorschlag DE: Petrus bezeichnet Jesus Christus als unseren Gott und Retter (2. Petrus 1,1). Das ist ein ausdrückliches Zeugnis seiner Gottheit.
 - Gewicht: kleiner Hinweis
+
+### Teil 62, Einleitung
+- Im Englischen steht: John writes to churches shaken by false teachers who had left them.
+- Problem: Die Trennung der Gegner von der Gemeinschaft ist in 2,19 ausdrücklich bezeugt. Wie viele Gemeinden den Brief erhielten und wie genau ihre Beziehungen zueinander aussahen, ist nicht bekannt. Der Plural Gemeinden ist eine plausible Rekonstruktion, keine ausdrückliche Empfängerangabe.
+- Beleg: 1. Johannes 2,18–27; 4,1–6; 5,13.
+- Vorschlag EN: John writes to believers shaken by false teachers who had left their fellowship.
+- Vorschlag DE: Johannes schreibt an Gläubige, die durch falsche Lehrer erschüttert worden waren, nachdem diese ihre Gemeinschaft verlassen hatten.
+- Gewicht: kleiner Hinweis
+
+### Teil 62, Einleitung
+- Im Englischen steht: He gives tests of true faith, so that believers may have assurance: “I write these things to you who believe in the name of the Son of God, that you may know that you have eternal life” (1 John 5:13).
+- Problem: Die drei Prüfsteine sind ein hilfreiches Lesegerüst. Die Gewissheit beruht jedoch zuerst auf Gottes Zeugnis über seinen Sohn und der Verheissung des Lebens in ihm, nicht auf der Stärke der beobachteten eigenen Fortschritte. Johannes schreibt auch an angefochtene Kinder Gottes, deren Herz sie verurteilt.
+- Beleg: 1. Johannes 2,1–2.12–14; 3,19–21; 5,9–13.
+- Vorschlag EN: John gives marks of genuine faith to reassure believers, grounding their assurance first in God’s testimony concerning his Son and the eternal life found in him (1 John 5:9–13).
+- Vorschlag DE: Johannes nennt Merkmale wahren Glaubens, um die Gläubigen zu ermutigen. Ihre Gewissheit gründet zuerst auf Gottes Zeugnis über seinen Sohn und auf dem ewigen Leben, das sie in ihm haben (1. Johannes 5,9–13).
+- Gewicht: wichtig
+
+### Teil 62, Der Aufbau, Prüfstein der Wahrheit
+- Im Englischen steht: True believers confess that Jesus Christ has come in the flesh. Those who deny the Son do not have the Father.
+- Problem: Richtig. Die Leugnung der Menschwerdung darf jedoch nicht isoliert werden: Johannes betont ebenso, dass Jesus der Christus und Sohn Gottes ist, dessen Blut reinigt und der durch Wasser und Blut kam. Die genaue Gestalt der gegnerischen Christologie ist nicht vollständig rekonstruierbar.
+- Beleg: 1. Johannes 1,1–7; 2,22–23; 4,2.15; 5,1.5–12.
+- Vorschlag EN: True believers confess Jesus as the Christ and Son of God who came in the flesh. Those who deny the Son do not have the Father; eternal life is found in the Son.
+- Vorschlag DE: Wahrhaft Gläubige bekennen Jesus als den Christus und Sohn Gottes, der im Fleisch gekommen ist. Wer den Sohn leugnet, hat auch den Vater nicht. Ewiges Leben gibt es im Sohn.
+- Gewicht: kleiner Hinweis
+
+### Teil 62, Der Aufbau, Prüfstein des Gehorsams
+- Im Englischen steht: Those who know God keep his commandments and do not make a practice of sin.
+- Problem: Die Wiedergabe ist als Zusammenfassung von 3,4–10 hilfreich. Die Unterscheidung zwischen einzelnen Sünden und einem beharrlichen sündigen Leben darf nicht ausschliesslich mit der griechischen Präsensform begründet werden. Entscheidend ist der ganze Brief: Johannes verneint Sündlosigkeit (1,8–10), nennt Christus als Fürsprecher (2,1–2) und erklärt Sünde als Widerspruch zum neuen Leben (3,4–10). Ein kämpfender, bekennender Gläubiger soll durch den Prüfstein nicht zur Verzweiflung getrieben werden.
+- Beleg: 1. Johannes 1,8–2,2; 2,3–6; 3,4–10.19–20.
+- Vorschlag EN: Those who know God seek to keep his commandments and cannot make peace with sin. This does not mean sinless perfection: when believers sin, Jesus Christ is their advocate (1 John 2:1–2).
+- Vorschlag DE: Wer Gott kennt, will seine Gebote halten und kann sich nicht mit der Sünde abfinden. Das bedeutet keine Sündlosigkeit. Wenn Gläubige sündigen, haben sie Jesus Christus als Fürsprecher (1. Johannes 2,1–2).
+- Gewicht: wichtig
+
+### Teil 62, Zum Wortlaut
+- Im Englischen steht: Some older English Bibles include at 1 John 5:7–8 a statement about the Father, the Word and the Holy Spirit as three witnesses in heaven.
+- Problem: Gemäss Auftrag ist das Beispiel an deutsche Leser angepasst. Luther selbst liess den Zusatz auch in seiner Ausgabe letzter Hand von 1545 weg; er gelangte erst nach seinem Tod in spätere Lutherbibeln. Die Schlachter 2000 enthält ihn weiterhin. Die Literatur nennt teilweise unterschiedliche Daten für frühe Drucke; im Lesetext wird deshalb kein genaues Einführungsjahr angegeben.
+- Beleg: Historisch-Theologische Auslegung, Ausführungen zum Comma Johanneum, https://api.pageplace.de/preview/DT0400.9783417270617_A43411832/preview-9783417270617_A43411832.pdf; Franz Posset, John Bugenhagen and the Comma Johanneum, https://ctsfw.net/media/pdfs/possetbugenhagen.pdf; Vergleich Luther 1545 und Schlachter 2000, https://www.biblegateway.com/passage/?search=1+Johannes+5%3A7-8&version=SCH2000%3BLUTH1545.
+- Vorschlag EN: Some Bible editions include a later addition at 1 John 5:7–8, concerning three heavenly witnesses. In German this appears in some later editions of Luther’s Bible (not in Luther’s own translation) and in the Schlachter 2000.
+- Vorschlag DE: Einige Bibelausgaben enthalten in 1. Johannes 5,7–8 einen späteren Zusatz über drei himmlische Zeugen. Er steht in einigen späteren Ausgaben der Lutherbibel (nicht in Luthers eigener Übersetzung) und in der Schlachter 2000.
+- Gewicht: wichtig
+
+### Teil 62, Zum Wortlaut
+- Im Englischen steht: This “Johannine Comma” is absent from almost all Greek manuscripts before the sixteenth century and is not original.
+- Problem: Die Schlussfolgerung ist textkritisch sehr gut begründet. Die Formulierung könnte allerdings den Eindruck erwecken, ab dem 16. Jahrhundert sei der Zusatz in vielen griechischen Handschriften vertreten. Tatsächlich findet er sich überhaupt nur in einer sehr kleinen Zahl später griechischer Zeugen, zum Teil als nachträgliche Randnotiz. Ein älterer Zeuge mit dem Zusatz im Text stammt aus dem 14. Jahrhundert und hat eine abweichende Form; eine frühe lateinische Überlieferung ist vorhanden.
+- Beleg: NET-Textanmerkung zu 1. Johannes 5,7–8, https://classic.net.bible.org/passage.php?passage=1Jo+5%3A7-11; The Johannine Comma: The Status of Its Textual History and Theological Usage in English, Greek, and Latin, https://andrews.elsevierpure.com/ws/portalfiles/portal/39958356/The%20Johannine%20Comma%20%281%20John%205_7_8%29_%20The%20Status%20of%20Its%20Textual%20His.pdf.
+- Vorschlag EN: The ‘Johannine Comma’ occurs in only a handful of late Greek manuscripts, in some cases as a marginal addition, and is not original.
+- Vorschlag DE: Das ‹Comma Johanneum› findet sich nur in sehr wenigen späten griechischen Handschriften, teilweise als nachträgliche Randnotiz. Es gehört nicht zum ursprünglichen Wortlaut.
+- Gewicht: wichtig
