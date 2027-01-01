@@ -638,3 +638,102 @@ Die dreizehn Gruppen entsprechen den dreizehn Kapiteln der Vorlage. Die Zahl bes
 **EN** You may have neighbours in the Swiss Pentecostal Mission, Germany’s Bund Freikirchlicher Pfingstgemeinden or Austria’s Freie Christengemeinde – Pfingstgemeinde. Ask them what they would say to a believer who has never spoken in tongues. Their answer will tell you how they distinguish belonging to Christ from being equipped for service.
 
 **DE** Vielleicht gehören deine Nachbarn zur Schweizerischen Pfingstmission, zum Bund Freikirchlicher Pfingstgemeinden in Deutschland oder zur Freien Christengemeinde – Pfingstgemeinde in Österreich. Frag sie, was sie einem Gläubigen sagen würden, der noch nie in Zungen geredet hat. An ihrer Antwort hörst du, wie sie zwischen der Zugehörigkeit zu Christus und der Ausrüstung zum Dienst unterscheiden.
+
+## Teil 8 – Die römisch-katholische Kirche
+
+### Teil 8, Mitglieder und Geschichte
+- Im Englischen steht: Roman Catholicism is the largest Christian body in the world, with over 1.
+- Problem: Grössenordnung bestätigt, aber kirchliche Taufstatistik und religionssoziologische Zuordnung sind nicht identisch. Der nächste Satz setzt zudem Rom mit der gesamten Westkirche gleich. Ihr gemeinsames Erbe können auch Kirchen der Reformation beanspruchen.
+- Beleg: [Fides, Statistik 2026](https://fides.org/de/stats) meldet 1 422 144 000 Katholiken. [Pew, Global Christianity, S. 21](https://www.pewresearch.org/religion/wp-content/uploads/sites/7/2011/12/Christianity-fullreport-web.pdf#page=21) ermittelte für 2010 rund 50 Prozent. Ein aktueller Anteil folgt daraus nicht.
+- Vorschlag: EN The Catholic Church reports over 1.4 billion Catholics worldwide. Much of its early history is shared with other churches, including those of the Reformation. DE Die katholische Kirche zählt nach eigenen Angaben weltweit über 1,4 Milliarden Katholiken. Einen grossen Teil ihrer frühen Geschichte teilt sie mit anderen Kirchen, auch mit denen der Reformation.
+- Gewicht: kleiner Hinweis
+
+### Teil 8, Luthers Frage
+- Im Englischen steht: Luther’s question was not, “How do I find a moral church?” but, “How do I find a gracious God?” The Catholic and Protestant answers differ at the deepest level: on justification, on the authority of Scripture, and on how grace reaches us.
+- Problem: Beide Fragen sind eine didaktische Gegenüberstellung. Für dieses Wortpaar konnte ich keinen deutschen Originalbeleg finden. Deshalb indirekte Rede. Die Reformbewegungen hatten zudem unterschiedliche Ausgangspunkte.
+- Beleg: Luther, Vorrede zu den lateinischen Schriften, WA 54, 185–186, über Römer 1,17. Zur Rezeption der Kurzformel [EKD](https://www.ekd.de/20111202_kge_adventsempfang_kirche_oldenburg.htm).
+- Vorschlag: EN For Luther one question became decisive. How could a sinner stand before a righteous God and find grace? DE Für Luther wurde eine Frage entscheidend. Wie kann ein Sünder vor dem gerechten Gott bestehen und Gnade finden?
+- Gewicht: kleiner Hinweis
+
+### Teil 8, Erste Gnade und Verdienst
+- Im Englischen steht: The justified person cooperates with grace and can merit further grace and eternal life.
+- Problem: Der Satz beginnt zwar beim bereits Gerechtfertigten. Ohne den ausdrücklich unverdienten Anfang klingt er trotzdem, als könne der Mensch bei Gott ein eigenes Guthaben erwerben. Trient unterscheidet die erste Rechtfertigung von ihrem Wachstum. Auch die Vorbereitung geht auf Gnade zurück. Mitwirkung ist für Rom schon beim erwachsenen Empfänger möglich, aber kein Verdienst der ersten Gnade. Das spätere Verdienst ist nach Rom wirkliches Verdienst aus der Verbindung mit Christus. Das Erreichen des ewigen Lebens setzt das Sterben in der Gnade voraus.
+- Beleg: Trient, Sitzung VI, Kap. 5–8, 10 und 16, [Kap. 8](https://germanhistorydocs.ghi-dc.org/pdf/eng/Doc.63-ENG-Trent.pdf#page=5), [Kanones 9, 11, 24 und 32](https://en.wikisource.org/wiki/Canons_and_Decrees_of_the_Council_of_Trent/Session_VI/Justification). [KKK zur Rechtfertigung](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_2/grace_and_justification.html), [KKK 2007–2011](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_2/iii_merit.html).
+- Vorschlag: EN Catholics teach that no one can merit the first grace of justification. God forgives and inwardly renews the sinner. United to Christ and moved by his grace, the justified can, in Catholic teaching, truly merit growth in grace and eternal life, provided they die in grace. DE Nach katholischer Lehre kann niemand die erste Gnade der Rechtfertigung verdienen. Gott vergibt dem Sünder und erneuert ihn innerlich. Wer mit Christus verbunden ist und aus seiner Gnade handelt, kann nach dieser Lehre wirklich einen Zuwachs an Gnade und das ewige Leben verdienen, sofern er in der Gnade stirbt.
+- Gewicht: wichtig
+
+### Teil 8, Wer die Sakramente spendet
+- Im Englischen steht: That righteousness is nourished through seven sacraments (baptism, confirmation, the Eucharist, penance, anointing of the sick, holy orders and marriage), administered by the ordained priesthood.
+- Problem: Die sieben Namen stimmen. Die pauschale Zuweisung an geweihte Priester ist falsch. Im lateinischen Ritus spenden sich die Brautleute die Ehe gegenseitig. Auch Diakone taufen, im Notfall unter bestimmten Voraussetzungen sogar Ungetaufte. Die Weihe spendet der Bischof.
+- Beleg: [KKK 1210](https://www.vatican.va/content/catechism/en/part_two/section_two.html), [1256](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_1/v_who_can_baptize.html), [1623](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_7/ii_the_celebration_of_marriage.html), 1576.
+- Vorschlag: EN The Catholic Church teaches that Christ gives grace through seven sacraments. In the Latin Church the bride and groom confer the sacrament of marriage on each other. DE Die katholische Kirche lehrt, dass Christus durch sieben Sakramente Gnade schenkt. In der lateinischen Kirche spenden sich Braut und Bräutigam das Sakrament der Ehe gegenseitig.
+- Gewicht: wichtig
+
+### Teil 8, Worauf Paulus antwortet
+- Im Englischen steht: Paul’s argument runs the other way: “Now to the one who works, his wages are not counted as a gift but as his due.
+- Problem: Auch Rom bestreitet einen Anspruch auf die erste Rechtfertigung. Römer 4 allein widerlegt daher noch nicht den ganzen tridentinischen Gedankengang. Paulus spricht vom angerechneten Glauben und erklärt mit David das Nichtanrechnen der Sünde. Die Zurechnung des Gehorsams Christi ist eine begründete Zusammenschau. Busse ist kein zu erreichendes Mass, bleibt aber unverzichtbar.
+- Beleg: Römer 4,1–8 und 5,18–19. Philipper 3,9. Epheser 2,8–10. Bekenntnis von 1689, 11.1–2 und 15.3.
+- Vorschlag: EN Paul’s contrast between wages and gift rules out any claim on God. Reading Romans 4 with Romans 5, we understand Christ’s obedience alone to be the righteousness counted as ours. Repentance and renewal necessarily accompany faith but contribute nothing to that verdict. DE Der Gegensatz von Lohn und Geschenk schliesst jeden Anspruch vor Gott aus. Lesen wir Römer 4 und 5 zusammen, verstehen wir den Gehorsam Christi allein als die Gerechtigkeit, die Gott uns zurechnet. Busse und Erneuerung gehören zum Glauben, tragen aber zu diesem Urteil nichts bei.
+- Gewicht: wichtig
+
+### Teil 8, Augsburg 1999
+- Im Englischen steht: But the role of merit and the sufficiency of Christ’s righteousness remain unresolved.
+- Problem: Die Formulierung legt nahe, Rom halte Christus für unzureichend. Die Erklärung bekennt einen Konsens in Grundwahrheiten, behandelt Verdienst ausdrücklich und beurteilt die verbleibenden Unterschiede als damit vereinbar. Unsere reformiert-baptistische Anfrage ist vom Urteil der Unterzeichner zu unterscheiden. Vertragspartner war der Lutherische Weltbund, nicht jede lutherische Kirche.
+- Beleg: [Gemeinsame Erklärung, besonders 15, 22–24, 37–41](https://lutheranworld.org/sites/default/files/2022-02/joint_declaration_2019_en.pdf#page=20), [Johannes Paul II., 31. Oktober 1999](https://www.vatican.va/content/john-paul-ii/en/angelus/1999/documents/hf_jp-ii_ang_31101999.html).
+- Vorschlag: EN The signatories confess together that acceptance by God rests on Christ’s saving work apart from any merit of ours. As Reformed Baptists we still ask whether inward renewal belongs to justification itself and whether Scripture permits us to speak of meriting eternal life. DE Die Unterzeichner bekennen gemeinsam, dass Gott uns aufgrund des Heilswerks Christi ohne unser Verdienst annimmt. Als reformierte Baptisten fragen wir weiterhin, ob die innere Erneuerung zur Rechtfertigung selbst gehört und ob die Schrift erlaubt, vom Verdienen des ewigen Lebens zu sprechen.
+- Gewicht: wichtig
+
+### Teil 8, Schrift und Überlieferung
+- Im Englischen steht: Catholicism holds that revelation comes through Sacred Scripture and Sacred Tradition together, both interpreted by the Magisterium: the teaching office of the Pope and the bishops in union with him.
+- Problem: Die katholische Selbstaussage verbindet beides in einem Glaubensgut. Das Lehramt soll dem Wort dienen. Die Streitfrage betrifft seine verbindliche Auslegung und die Reichweite der Überlieferung. Die Festlegung einer Liste ist von der Entstehung und Anerkennung biblischer Bücher zu unterscheiden.
+- Beleg: [Dei Verbum 9–10](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_ge.html), [KKK 120](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.html). Bekenntnis von 1689, 1.4–6 und 1.10.
+- Vorschlag: EN Catholics see Scripture and Tradition as transmitting one deposit of faith and the teaching office as its servant and authoritative interpreter. We believe Scripture itself must have the final say even when the church teaches officially. DE Katholiken verstehen Schrift und Überlieferung als Weitergabe des einen Glaubensguts. Das Lehramt soll ihm dienen und es verbindlich auslegen. Wir sind überzeugt, dass die Schrift auch über eine amtliche Lehraussage der Kirche das letzte Wort hat.
+- Gewicht: wichtig
+
+### Teil 8, Ein Mittler und die Fürbitte
+- Im Englischen steht: The word “one” does the work.
+- Problem: Der unmittelbare Kontext fordert Fürbitte und begründet Christi einzigartige Mittlerschaft in seiner Selbsthingabe. Das Zahlwort allein widerlegt also keine Fürbitte. Katholiken verstehen die Anrufung als Bitte um abhängige Fürsprache. Unser Einwand betrifft den Adressaten des Gebets. Unbefleckte Empfängnis und Aufnahme sind eigene dogmatische Fragen. Der Vers entscheidet sie nicht.
+- Beleg: 1. Timotheus 2,1–6. Epheser 2,18. Hebräer 4,14–16 und 7,25. [Lumen gentium 60–62 und 66](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html), [KKK 956](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_9/paragraph_5_the_communion_of_saints.html), [966–971](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_9/paragraph_6_mary_-_mother_of_christ%2C_mother_of_the_church.index.html), [Mater Populi Fidelis](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/11/04/251104a.html) zur Vorsicht bei marianischen Titeln.
+- Vorschlag: EN Christ alone gave himself as our ransom. Catholics ask the saints to pray for them and understand this as dependent on Christ. We find no apostolic instruction or example directing believers to address departed saints. Through Christ we may approach the Father with confidence. DE Christus allein hat sich als Lösegeld für uns hingegeben. Katholiken bitten die Heiligen um Fürbitte und verstehen sie als ganz von Christus abhängig. Bei den Aposteln finden wir weder eine Weisung noch ein Beispiel dafür, verstorbene Heilige anzurufen. Durch Christus dürfen wir voller Vertrauen zum Vater kommen.
+- Gewicht: wichtig
+
+### Teil 8, Messe und Opfer
+- Im Englischen steht: The Catholic doctrine of the Mass (that the Eucharist re-presents Christ’s sacrifice in an unbloody manner) sits uneasily with that finality.
+- Problem: Das englische re-presents ist sorgfältig gewählt. Es fehlt der nachdrückliche katholische Anspruch, es sei dasselbe Opfer. Hebräer stellt dem Stehen der Priester das Sitzen Christi gegenüber. Vers 18 ist für das Ende weiterer Sündopfer entscheidend. Das pauschale Verneinen jedes Opfers im Abendmahl verdeckt das biblische Lobopfer.
+- Beleg: [KKK 1362–1367](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_3/v_the_sacramental_sacrifice_thanksgiving_memorial_presence.index.html). Trient, Sitzung XXII, Kap. 2. Hebräer 10,10–18 und 13,15. 1. Korinther 10,16 und 11,26. Bekenntnis von 1689, 30.2.
+- Vorschlag: EN Catholics teach that the Mass makes present the very sacrifice of Calvary without another death of Christ. We understand Hebrews 10 to exclude offering Christ for sins even in this sacramental sense. At his table we receive him by faith and offer our thanks. DE Katholiken lehren, dass in der Messe das eine Opfer von Golgatha gegenwärtig wird, ohne dass Christus erneut stirbt. Wir verstehen Hebräer 10 so, dass auch eine solche sakramentale Darbringung Christi für Sünden ausgeschlossen ist. An seinem Tisch empfangen wir ihn im Glauben und bringen ihm unseren Dank.
+- Gewicht: wichtig
+
+### Teil 8, Augustinus
+- Im Englischen steht: Luther and Calvin drew heavily on his writings against Pelagius, with their sovereignty of grace; Trent also claimed him, read through Aquinas.
+- Problem: Die reformatorische Rezeption ist belegt. Thomas von Aquin ist für die katholische Gnadenlehre wichtig. Eine einheitliche Lektüre des Augustinus durch die Brille des Thomas für das ganze Konzil konnte ich nicht bestätigen.
+- Beleg: [Luther, Disputation gegen die scholastische Theologie, Thesen 1–3](https://ms.augsburgfortress.org/downloads/9780800698836kChapter1.pdf?redirected=true#page=4), [Calvin, Institutio II](https://www.ccel.org/ccel/calvin/institutes/formats/institutes.pdf#page=318), [St Andrews Encyclopaedia of Theology, Grace in Roman Catholic Theology](https://www.saet.ac.uk/Christianity/GraceinRomanCatholicTheology), Trient VI, Kap. 16 zum Verhältnis von Gabe und Verdienst.
+- Vorschlag: EN Luther and Calvin drew on Augustine’s defence of grace against Pelagius. Catholic theology also drew on Augustine, particularly in teaching that God’s own gifts make good works possible. DE Luther und Calvin griffen auf Augustinus zurück, der die Gnade gegen Pelagius verteidigt hatte. Auch die katholische Theologie schöpfte aus Augustinus, besonders aus seiner Lehre, dass Gottes eigene Gaben gute Werke ermöglichen.
+- Gewicht: kleiner Hinweis
+
+### Quellenprüfung
+
+- [Trient und der Streit um die Gnade](https://www.saet.ac.uk/Christianity/GraceinRomanCatholicTheology) sowie [Erstes und Zweites Vatikanisches Konzil](https://www.vatican.va/archive/hist_councils/index.htm) sind belegt. Die Gegenreformation und die innerkatholische Erneuerung überschnitten sich zeitlich mit Trient. Die frühe Kirche mit einer heutigen Konfession gleichzusetzen ist ein konfessionelles Urteil.
+- Zur Unterscheidung der Mariendogmen unten siehe [Kompendium, Fragen 96 und 98 sowie 197](https://www.vatican.va/content/dam/wss/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html). ‹Mittlerin› ist als Titel in Lumen gentium 62 belegt. Er hat einen anderen Status als die beiden genannten Dogmen. Die Glaubensbehörde mahnt besonders beim erweiterten Titel ‹Mittlerin aller Gnaden› zur Vorsicht.
+- Bibelzitate nach der Projektdatei. Bei Römer 4 erklärt der Folgesatz den älteren Ausdruck ‹Schuldigkeit›. In Hebräer 10,12 bezieht die vorgegebene Übersetzung ‹auf immerdar› aufs Sitzen. Das einmalige Opfer ist im Kontext unabhängig davon gesichert.
+- Die Aussage über die Angehörigen ist eine seelsorgerliche Beobachtung ohne Zahlenbeleg. Den genauen Kapiteltitel und die Verfügbarkeit des Verweises in der deutschen Studie Evangelisation konnte ich anhand dieser Vorlagen nicht bestätigen.
+
+### Was hier fehlt
+
+#### Ein Gespräch nach der Erstkommunion
+
+**EN** Perhaps you are invited to a first Communion in Switzerland, Germany or Austria. Ask the family what they hope the child will learn about Jesus. Listen before explaining why the promise of forgiveness rests for you on what Christ has already done.
+
+**DE** Vielleicht bist du in der Schweiz, in Deutschland oder in Österreich zu einer Erstkommunion eingeladen. Frag die Familie, was sie dem Kind über Jesus mitgeben möchte. Hör erst zu und erzähle dann, wie dir das vollbrachte Werk Christi Gewissheit der Vergebung schenkt.
+
+#### Wessen Empfängnis?
+
+**EN** The Immaculate Conception concerns Mary’s own beginning. Catholics believe that from the first moment of her existence God preserved her from original sin in view of Christ’s merits. The virgin birth concerns the conception and birth of Jesus, which we too confess.
+
+**DE** Bei der unbefleckten Empfängnis geht es um den Anfang von Marias eigenem Leben. Katholiken glauben, Gott habe Maria um der Verdienste Christi willen vom ersten Augenblick ihres Lebens an vor der Erbsünde bewahrt. Bei der Jungfrauengeburt geht es um die Empfängnis und Geburt Jesu. Auch wir bekennen uns dazu.
+
+#### Wenn das Gewissen anklagt
+
+**EN** When your conscience accuses you, where do you look for peace? I cannot measure my growth in holiness and discover at what point God will accept me. I look to Christ, who died for sinners and rose again, and that gives me courage to confess my sin today.
+
+**DE** Wohin wendest du dich, wenn dein Gewissen dich anklagt? An meinen Fortschritten in der Heiligung kann ich nicht ablesen, ab wann Gott mich annimmt. Ich schaue auf Christus, der für Sünder starb und auferstanden ist. Das gibt mir den Mut, meine Sünde heute zu bekennen.
