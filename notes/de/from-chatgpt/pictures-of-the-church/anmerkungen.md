@@ -552,3 +552,96 @@
 - Beleg: Matthäus 23,8–12, 1. Timotheus 4,12 und 5,1–2, 1. Petrus 5,1–4.
 - Vorschlag: EN Elders lead as brothers who themselves answer to Christ. They are to set an example rather than lord it over the flock. DE Älteste leiten als Brüder, die selbst Christus verantwortlich sind. Sie sollen der Herde ein Vorbild sein und nicht über sie herrschen.
 - Gewicht: kleiner Hinweis
+
+## Teil 7
+
+### Teil 7, Einleitung – was Schafe können
+- Im Englischen steht: They wander, they panic, they cannot find water on their own, and they are helpless before wolves.
+- Problem: Die absoluten Aussagen zu Wasser und Weide sind nicht nötig. Schafe können sich Futterplätze merken und selbständig grasen. Wie leicht sie Wasser finden, hängt auch vom Gelände ab. Der biblische Trost beruht auf der Fürsorge des Hirten. ‹Nie die Schafe› geht ebenfalls zu weit, denn Johannes 10 betont ihr Hören und Folgen. Die spätere Wiederholung unter ‹Was es über uns sagt› mitändern.
+- Beleg: Psalm 23,1–4, Johannes 10,3–5.27. [Untersuchung zum räumlichen Gedächtnis weidender Schafe](https://www.sciencedirect.com/science/article/pii/0168159196010775).
+- Vorschlag: EN Sheep can stray, and a scattered flock is vulnerable. A good shepherd knows where to lead them for water and pasture and stays with them in danger. DE Schafe können sich verirren. Wird die Herde zerstreut, sind sie besonders gefährdet. Ein guter Hirte weiss, wo es Wasser und Weide gibt, und bleibt bei ihnen, wenn Gefahr droht.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Die Wurzeln im Alten Testament – Abraham
+- Im Englischen steht: Abraham, Jacob, Moses and David all kept sheep, and the <a href="bible-world.html#term-shepherds-and-sheepfolds">work of a shepherd</a> was rough, lonely and dangerous.
+- Problem: Bei Abraham sind Herdenbesitz und eigene Hirten belegt. Dass er wie David persönlich Schafe hütete, ist möglich, wird an diesen Stellen aber nicht erzählt. Jakob, Mose und David werden ausdrücklich beim Hüten beschrieben. Israel war zudem nicht ausschliesslich ein Hirtenvolk. Jakobs Nächte in Hitze und Kälte machen das Bild anschaulicher als ein allgemeines Urteil über Einsamkeit.
+- Beleg: 1. Mose 12,16 und 13,2.5–8, 30,31 und 31,38–40, 2. Mose 3,1, 1. Samuel 16,11 und 17,34–35.
+- Vorschlag: EN Many in Israel knew the work of a shepherd. Abraham owned flocks. Jacob, Moses and David tended sheep. Jacob remembered the heat by day, the cold at night and the sleep he lost. DE Viele in Israel kannten die Arbeit eines Hirten. Abraham besass Herden. Jakob, Mose und David hüteten Schafe. Jakob erinnerte sich an die Hitze am Tag, die Kälte in der Nacht und den Schlaf, den es ihn kostete.
+- Gewicht: wichtig
+
+### Teil 7, Die Wurzeln im Alten Testament – die Herde Israels
+- Im Englischen steht: So God made a promise: “Behold, I, I myself will search for my sheep and will seek them out” (Ezekiel 34:11).
+- Problem: Die Verse 11 und 23 sind ausgezeichnet gewählt. Dazwischen nennt Gott die Sammlung des zerstreuten Israel, das Land und sein Gericht zwischen den Schafen. Gerade Vers 21 zeigt, dass auch starke Tiere schwache verdrängen. Die Anwendung auf Leiter darf diesen ursprünglichen Horizont nicht verschlucken. Das verbindet Teil 7 mit der Warnung vor Verachtung in Teil 2.
+- Beleg: Hesekiel 34,10–24, besonders Verse 13 und 17–22.
+- Vorschlag: EN God promises to gather scattered Israel and bring his sheep home. He will also judge between sheep, protecting the weak from those that shove them aside. DE Gott verspricht, das zerstreute Israel zu sammeln und seine Schafe heimzubringen. Er wird auch zwischen den Schafen richten und die Schwachen vor denen schützen, die sie beiseitedrängen.
+- Gewicht: wichtig
+
+### Teil 7, Der gute Hirte – die doppelte Verheissung
+- Im Englischen steht: Anyone who knew Ezekiel 34 would hear the claim.
+- Problem: Der Bezug ist stark. Hesekiel unterscheidet den Herrn und seinen Knecht David. Johannes nennt in Kapitel 10 weder Hesekiel noch den Titel Sohn Davids ausdrücklich. Die Verbindung ist ein christologischer Schluss aus beiden Texten. Johannes 9 macht ihn erzählerisch greifbar. Die religiösen Leiter stossen den Geheilten hinaus, Jesus sucht und findet ihn. Nicht behaupten, jeder Hörer habe den Anspruch erkannt. Johannes berichtet ausdrücklich von Unverständnis.
+- Beleg: Hesekiel 34,11.16.23–24 und 37,24, Johannes 9,34–41 und 10,6.11.16.30, Lukas 1,32.
+- Vorschlag: EN Ezekiel heard two promises. The Lord himself would seek his sheep, and a shepherd from David’s line would care for them. We see both promises fulfilled in Jesus. The man the leaders had driven out was the very man Jesus went to find. DE Hesekiel hörte zwei Verheissungen. Der Herr selbst würde seine Schafe suchen, und ein Hirte aus Davids Haus würde für sie sorgen. Wir sehen beide Verheissungen in Jesus erfüllt. Gerade den Mann, den die Leiter hinausgestossen hatten, suchte Jesus auf.
+- Gewicht: wichtig
+
+### Teil 7, Der gute Hirte – der Lohnarbeiter
+- Im Englischen steht: And the Good Shepherd does what no hired hand would do.
+- Problem: Jesus zeichnet einen Lohnarbeiter, dem die Schafe gleichgültig sind. Daraus folgt kein Urteil über jeden bezahlten Hirten, erst recht nicht über jeden besoldeten Pastor. Die Rede vom Rachen des Wolfes ist eine freie Zuspitzung. Jesus selbst erklärt sein freiwilliges Handeln und seine Vollmacht, das Leben wiederzunehmen. Diesen letzten Gedanken vermisse ich.
+- Beleg: Johannes 10,11–18, 1. Timotheus 5,17–18.
+- Vorschlag: EN The hired man in Jesus’ story runs because the sheep mean nothing to him. Jesus freely lays down his life for his sheep and has authority to take it up again. DE Der Lohnarbeiter in Jesu Erzählung läuft davon, weil ihm die Schafe nichts bedeuten. Jesus gibt sein Leben freiwillig für seine Schafe hin. Und er hat die Vollmacht, es wieder zu nehmen.
+- Gewicht: wichtig
+
+### Teil 7, Der gute Hirte – Hirte und Lamm
+- Im Englischen steht: The shepherd became the lamb.
+- Problem: Die Verdichtung ist eindrücklich, klingt aber nach einem Rollenwechsel. Schon vor der Hirtenrede wird Jesus als Lamm bezeichnet. In der Offenbarung ist gerade das Lamm der Hirte. Johannes 10 spricht selbst vom Sterben für die Schafe, nicht ausdrücklich vom Lamm. Die Verbindung über die Bücher hinweg sollte erkennbar sein.
+- Beleg: Johannes 1,29 und 10,11, 1. Petrus 1,18–19 und 2,24–25, Offenbarung 7,17.
+- Vorschlag: EN The shepherd who gives his life for the sheep is also the Lamb of God. In John’s vision the Lamb himself shepherds his people (Revelation 7:17). DE Der Hirte, der sein Leben für die Schafe gibt, ist zugleich das Lamm Gottes. In der Vision des Johannes ist es das Lamm selbst, das sein Volk weidet (Offenbarung 7,17).
+- Gewicht: wichtig
+
+### Teil 7, Der gute Hirte – eine Herde
+- Im Englischen steht: He knows his sheep by name, he gathers sheep from beyond Israel’s fold so that “there will be one flock, one shepherd” (John 10:16), and he keeps them: “I give them eternal life, and they will never perish, and no one will snatch them out of my hand” (John 10:28).
+- Problem: Die Deutung auf die Völker ist im Licht der Sammlung in Johannes 11 gut begründet. Johannes 10,16 benennt die anderen Schafe jedoch nicht ausdrücklich als Nichtjuden. Jesus spricht von einer Herde und einem Hirten, nicht von einem einzigen Pferch. Der Akzent liegt auf dem Hören derselben Stimme. Das ist eine wertvolle Entsprechung zum Ölbaum in Teil 2.
+- Beleg: Johannes 10,3.16, 11,51–52 und 12,20–32.
+- Vorschlag: EN We understand the other sheep to include people from the nations. They too hear Jesus’ voice. What makes them one flock is that they all follow the same shepherd. DE Wir verstehen die anderen Schafe so, dass auch Menschen aus den anderen Völkern gemeint sind. Auch sie hören Jesu Stimme. Was sie zu einer Herde macht, ist der eine Hirte, dem sie folgen.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Der gute Hirte – zwei Hände
+- Im Englischen steht: And his grip is held by the Father’s hand as well (John 10:29).
+- Problem: Vers 29 sagt nicht, der Vater halte Jesu Griff fest. Die Schafe sind in Jesu Hand und in der Hand seines Vaters geborgen. Das erklärt den Übergang zu Vers 30. Im Deutschen ist der Bezug auf die Schafe bereits verdeutlicht. Verse 27–28 beschreiben dieselben Menschen als Hörende und Nachfolgende. Ihre Nachfolge verdient den Schutz nicht, gehört aber zum Bild.
+- Beleg: Johannes 10,27–30, vgl. 6,37–40.
+- Vorschlag: EN Jesus says no one can snatch his sheep from his hand. Then he says no one can snatch them from his Father’s hand either. DE Jesus sagt, dass niemand seine Schafe aus seiner Hand reissen kann. Dann sagt er dasselbe von der Hand seines Vaters.
+- Gewicht: wichtig
+
+### Teil 7, Was es für die ersten Gemeinden bedeutete – ein Amt
+- Im Englischen steht: Notice that the same men are called elders (Acts 20:17), overseers and shepherds.
+- Problem: Die Schlussfolgerung eines gemeinsamen Dienstes ist stark. Grammatisch stehen zwei Bezeichnungen und ein Tätigkeitswort. Lukas nennt die Männer Älteste, Paulus spricht von Aufsehern und trägt ihnen auf, die Gemeinde zu hüten. Das Substantiv Hirten steht hier nicht. Auch Petrus verbindet Älteste und Hirtenauftrag. So lässt sich das Ergebnis genauer und zugleich überzeugender begründen.
+- Beleg: Apostelgeschichte 20,17.28, Titus 1,5–7, 1. Petrus 5,1–4 und Epheser 4,11. Bekenntnis von 1689, 26.8.
+- Vorschlag: EN Paul calls these elders overseers and tells them to shepherd the church. We understand these words as describing one office and the work entrusted to it. DE Paulus nennt diese Ältesten Aufseher und trägt ihnen auf, die Gemeinde zu hüten. Wir verstehen das als Beschreibung eines einzigen Amtes und des Hirtendienstes, der damit verbunden ist.
+- Gewicht: wichtig
+
+### Teil 7, Hirten unter dem Erzhirten – Eigentum und Preis
+- Im Englischen steht: The flock is not theirs; it is “the flock of God”, bought with his blood.
+- Problem: Die deutsche Elberfelder deutet die Wendung in Apostelgeschichte 20,28 als Blut seines Eigenen. Der Folgesatz wechselt wie bereits in ‹Die Gemeinde› zur anderen grammatisch möglichen Deutung. Um eine missverständliche Aussage über den Vater zu vermeiden, dieselbe Erklärung in beiden Studien verwenden. Der Preis ist der Grund, weshalb kein Ältester Eigentümer der Herde ist.
+- Beleg: Apostelgeschichte 20,28, 1. Petrus 1,18–19 und 5,2–3. Siehe Einleitung zu dieser Studie.
+- Vorschlag: EN The flock belongs to God. He made it his own at the cost of his Son’s blood. DE Die Herde gehört Gott. Er hat sie durch das Blut seines eigenen Sohnes erworben.
+- Gewicht: wichtig
+
+### Teil 7, Hirten unter dem Erzhirten – Hebräer 13
+- Im Englischen steht: The flock is to follow good shepherds gladly, so that their work is “with joy and not with groaning” (Hebrews 13:17).
+- Problem: ‹Gerne folgen› bringt die Freude zum Ausdruck, erfasst aber die Verbindlichkeit der Aufforderung nur teilweise. Der Vers verbindet Gehorsam und die Rechenschaft der Leiter. Vers 7 nennt ihr Reden von Gottes Wort und das Vorbild ihres Glaubens. Der gute Hirte bleibt Herr über das Gewissen. Die bereits vorhandenen Sätze über Schutz, Polizei und Vertuschung vollständig stehen lassen.
+- Beleg: Hebräer 13,7.17, 1. Petrus 5,2–4, Apostelgeschichte 5,29 und 20,30. Bekenntnis von 1689, 21.2.
+- Vorschlag: EN Follow your leaders gladly and obey them as they lead you according to God’s word. They must answer to Christ for the care they give you. Their authority never extends to requiring disobedience to him. DE Folgt euren Leitern gerne und gehorcht ihnen, wenn sie euch nach Gottes Wort leiten. Sie müssen Christus Rechenschaft darüber geben, wie sie für euch sorgen. Sie dürfen von euch nie verlangen, Christus ungehorsam zu sein.
+- Gewicht: wichtig
+
+### Teil 7, Was es über uns sagt – das verirrte Schaf
+- Im Englischen steht: If you have wandered, the Shepherd has not stopped looking.
+- Problem: 1. Petrus 2,25 beschreibt eine bereits geschehene Umkehr im Anschluss an das stellvertretende Leiden Christi. Der Satz über die andauernde Suche braucht eine andere Grundlage. Matthäus 18 ist für genau diese Studie besonders wertvoll. Zwischen der Warnung vor Verachtung der Kleinen und dem Gewinnen des Bruders steht der suchende Hirte. Das verbindet Fürsorge und Gemeindezucht. Das Gleichnis trägt die Ermutigung, ohne den Ausgang jedes einzelnen seelsorgerlichen Falls vorwegzunehmen.
+- Beleg: Matthäus 18,10.12–15, Hesekiel 34,16, 1. Petrus 2,21–25, Jesaja 53,5–6.
+- Vorschlag: EN Jesus tells of a shepherd who goes looking for the one sheep that has strayed (Matthew 18:12–14). If you have wandered, hear in that story an invitation to come back. And if someone is missing, who will go and look for them? DE Jesus erzählt von einem Hirten, der sich auf die Suche nach dem einen verirrten Schaf macht (Matthäus 18,12–14). Wenn du dich verirrt hast, hör darin die Einladung zur Rückkehr. Und wenn jemand fehlt, wer geht los und sucht ihn?
+- Gewicht: wichtig
+
+### Teil 7, Ein Beispiel – der Mann in der Küche
+- Im Englischen steht: A man stopped coming to church after his business failed.
+- Problem: Der Besuch ist eine besonders gute Anwendung. Die Geschichte nennt Scham als Grund. Aus dem blossen Fernbleiben lässt sich kein geistliches Abirren ableiten. Das leise Ende darf bleiben. Ein kleiner Akzent auf dem Zuhören macht deutlich, warum der Besuch auch dann wertvoll wäre, wenn der Mann länger bräuchte.
+- Beleg: 1. Thessalonicher 5,14, Römer 12,15. Vgl. ‹Die Gemeinde›, Teil 2.
+- Vorschlag: EN The elder does not assume he knows why the man has stayed away. In the kitchen he takes time to listen. DE Der Älteste meint nicht, schon zu wissen, warum der Mann fortgeblieben ist. In der Küche nimmt er sich Zeit, ihm zuzuhören.
+- Gewicht: kleiner Hinweis
