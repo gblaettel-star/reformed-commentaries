@@ -333,3 +333,43 @@
 - Vorschlag EN: The church gathered on the first day of the week at Troas; together with other New Testament indications this supports the established Christian practice of gathering on the Lord’s Day, while the explicit command is not to neglect meeting together.
 - Vorschlag DE: In Troas versammelte sich die Gemeinde am ersten Tag der Woche. Zusammen mit weiteren Hinweisen des Neuen Testaments stützt dies die bewährte christliche Praxis, am Tag des Herrn zusammenzukommen. Ausdrücklich geboten wird, das gemeinsame Zusammenkommen nicht zu versäumen.
 - Gewicht: wichtig
+
+### Teil 7, Zahl und Gattung
+- Im Englischen steht: Twenty-one of the twenty-seven books of the New Testament are letters.
+- Problem: Das ist die übliche kanonische Einteilung, aber Hebräer bezeichnet sich als ein Wort der Ermahnung und endet briefartig, während 1. Johannes keine typische Briefanrede enthält.
+- Beleg: Hebräer 13,22–25; 1. Johannes 1,1–4; 5,21.
+- Vorschlag EN: Twenty-one of the twenty-seven New Testament books are conventionally grouped as letters, including Hebrews, which reads like a sermon with a letter’s ending, and 1 John, which lacks a conventional letter opening.
+- Vorschlag DE: Einundzwanzig der siebenundzwanzig Bücher des Neuen Testaments werden gewöhnlich zu den Briefen gezählt, darunter der Hebräerbrief, der sich wie eine Predigt mit einem Briefschluss liest, und der erste Johannesbrief, dem die übliche Briefeinleitung fehlt.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Absender
+- Im Englischen steht: Paul and Timothy, “To all the saints in Christ Jesus who are at Philippi, with the overseers and deacons” (Philippians 1:1).
+- Problem: Paulus und Timotheus stehen als gemeinsame Absender in der Einleitung, aber Paulus spricht fast durchgehend in der ersten Person Singular und von Timotheus in der dritten Person. Die Unterscheidung zwischen Absender und Verfasser lohnt sich.
+- Beleg: Philipper 1,1.3.7; 2,19–24.
+- Vorschlag EN: Paul writes, naming Timothy with himself in the greeting.
+- Vorschlag DE: Paulus schreibt den Brief und nennt im Gruss neben sich auch Timotheus.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Christus in Gottesgestalt
+- Im Englischen steht: It is a Person: “Have this mind among yourselves, which is yours in Christ Jesus, who, though he was in the form of God, did not count equality with God a thing to be grasped, but emptied himself, by taking the form of a servant” (Philippians 2:5–7).
+- Problem: Die Elberfelder 1905 kann mit «sich selbst zu nichts machte» missverstanden werden, ebenso das Englische mit emptied himself. Paulus beschreibt das Annehmen der Knechtsgestalt, nicht das Aufgeben der Gottheit. Die Bedeutung von harpagmos ist umstritten; die wohl stärkere Lesart versteht es als etwas, das Christus nicht zum eigenen Vorteil ausnutzte. Morphē bezeichnet hier nicht bloss ein äusseres Erscheinungsbild.
+- Beleg: Philipper 2,6–8; Johannes 1,1.14; Kolosser 2,9.
+- Vorschlag EN: He did not cease to be truly God or surrender his divine nature. Rather than exploit his equality with God for his own advantage, he humbled himself by taking the form of a servant and becoming truly human.
+- Vorschlag DE: Er hörte nicht auf, wahrer Gott zu sein, und gab seine göttliche Natur nicht auf. Statt seine Gleichheit mit Gott zum eigenen Vorteil auszunutzen, erniedrigte er sich, indem er Knechtsgestalt annahm und wahrer Mensch wurde.
+- Gewicht: wichtig
+
+### Teil 7, Evodia und Syntyche
+- Im Englischen steht: One of the most glorious passages ever written about Christ, his eternal glory, his descent to a slave’s death, his exaltation over the whole universe, was written in part to help two women in a small church in Macedonia to make peace.
+- Problem: Die Verbindung ist exegetisch naheliegend, aber Paulus nennt die Frauen erst 4,2 und erklärt nicht, dass ihr Konflikt der konkrete Anlass für 2,5–11 war. Auch die Grösse der Gemeinde ist unbekannt.
+- Beleg: Philipper 1,27; 2,2–11; 4,2–3. Die Einheitsthematik betrifft die ganze Gemeinde.
+- Vorschlag EN: One of the most glorious passages ever written about Christ addresses the unity and humility of a real church; it speaks directly to the kind of conflict Paul later names between Euodia and Syntyche.
+- Vorschlag DE: Eine der herrlichsten Stellen, die je über Christus geschrieben wurden, spricht die Einheit und Demut einer wirklichen Gemeinde an; sie trifft unmittelbar die Art von Konflikt, die Paulus später bei Evodia und Syntyche benennt.
+- Gewicht: wichtig
+
+### Teil 7, Jedes Darum
+- Im Englischen steht: Every “therefore” in the letters points back to what Christ has done.
+- Problem: Nicht jedes Folgerungswort verweist unmittelbar auf Christi Heilstat; es kann etwa auf die vorausgehende Warnung, eine konkrete Lage oder ein anderes Argument zurückverweisen. Der Grundgedanke der Gnade bleibt richtig.
+- Beleg: 1. Korinther 7,26; 2. Korinther 2,7–8; Epheser 4,25.
+- Vorschlag EN: Again and again, the letters ground their commands in what God has done in Christ. Notice what each “therefore” actually refers to.
+- Vorschlag DE: Immer wieder begründen die Briefe ihre Gebote mit dem, was Gott in Christus getan hat. Achte darauf, worauf sich jedes ‹Darum› tatsächlich bezieht.
+- Gewicht: kleiner Hinweis
