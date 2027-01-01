@@ -101,3 +101,96 @@
 - Beleg: 1. Korinther 12,22–26. Es geht um die gegenseitige Sorge gerade für die Schwächeren.
 - Vorschlag: EN If you stopped coming, who would notice and ask how you were? Whose absence would you notice? Who would you miss? DE Wenn du nicht mehr kämst, wer würde es merken und sich nach dir erkundigen? Und wenn jemand anders ausbliebe, bei wem würdest du nachfragen? Wer würde dir fehlen?
 - Gewicht: kleiner Hinweis
+
+## Teil 2
+
+### Teil 2, Die erste Gemeinde – Pfingsten
+- Im Englischen steht: After Pentecost, those who believed were baptised and added to the church, “And they devoted themselves to the apostles’ teaching and the fellowship, to the breaking of bread and the prayers” (Acts 2:42).
+- Problem: Lukas berichtet die Taufe und das Hinzufügen schon für den Pfingsttag. Der Übergang zu Vers 42 beschreibt dann das bleibende Leben dieser Gemeinschaft. Auch der erste Satz sollte den Besuch der Versammlung nicht verneinen.
+- Beleg: Apostelgeschichte 2,1.41–42.
+- Vorschlag: EN The first Christians did more than attend gatherings. On the day of Pentecost those who received Peter’s message were baptised and added to the community. DE Die ersten Christen kamen nicht nur zu den Versammlungen. Schon am Pfingsttag liessen sich die Menschen, die das Wort des Petrus annahmen, taufen und wurden in die Gemeinschaft aufgenommen.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Die erste Gemeinde – Brotbrechen
+- Im Englischen steht: Believers gave themselves to four things: teaching, fellowship, the Lord’s Supper and prayer.
+- Problem: Das Abendmahl ist eine gut begründete Deutung. Der Ausdruck allein bezeichnet auch eine gemeinsame Mahlzeit. Vers 46 verbindet beides so eng, dass wir keinen Ablauf wie in einem heutigen Gottesdienst voraussetzen sollten.
+- Beleg: Apostelgeschichte 2,42.46 und 27,35, 1. Korinther 10,16–17 und 11,20–26.
+- Vorschlag: EN They devoted themselves to the apostles’ teaching, fellowship, the breaking of bread and prayer. We understand the breaking of bread here to include the Lord’s Supper. DE Sie hielten an der Lehre der Apostel, der Gemeinschaft, dem Brotbrechen und dem Gebet fest. Wir verstehen das Brotbrechen hier so, dass es das Abendmahl einschloss.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Die erste Gemeinde – täglich
+- Im Englischen steht: They shared generously, met daily and praised God.
+- Problem: ‹Täglich› stimmt. Vers 46 nennt ausdrücklich den Tempel und daneben die Häuser. Vers 47 beschreibt das tägliche Hinzutun durch den Herrn. Das ist ein Bericht über Jerusalem, keine Mindestzahl wöchentlicher Treffen und keine Wachstumsformel.
+- Beleg: Apostelgeschichte 2,44–47.
+- Vorschlag: EN Day by day they met in the temple courts, shared meals in their homes and praised God (Acts 2:46–47). DE Tag für Tag kamen sie im Tempel zusammen. In ihren Häusern assen sie miteinander und lobten Gott (Apostelgeschichte 2,46–47).
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Die erste Gemeinde – Bedürftigkeit
+- Im Englischen steht: It showed in their wallets, homes and time: “There was not a needy person among them” (Acts 4:34).
+- Problem: Das Zitat ist zutreffend. ‹Dürftig› meint hier bedürftig. Lukas erklärt den Befund durch eine Verteilung nach Bedarf. Er behauptet weder dauerhaften Wohlstand noch das Ende jeder Versorgungslücke. Die Nähe zu 5. Mose 15,4 ist bemerkenswert.
+- Beleg: Apostelgeschichte 4,32–35, 5,4 und 6,1. Vgl. 5. Mose 15,4.7–11.
+- Vorschlag: EN When needs arose, believers sold property and the proceeds were distributed according to need. That is how no one among them was left in want (Acts 4:34–35). DE Wenn jemand in Not geriet, verkauften Gläubige Besitz. Vom Erlös erhielt jeder, was er brauchte. So blieb unter ihnen niemand unversorgt (Apostelgeschichte 4,34–35).
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Warum Mitglied werden? – Reichweite der Belege
+- Im Englischen steht: The New Testament assumes that believers are known and counted in local churches.
+- Problem: Gezählt werden in Jerusalem teils ungefähre Zahlen, teils Männer. Das beweist kein allgemeines Mitgliederverzeichnis. Am stärksten ist die Unterscheidung von drinnen und draussen in Korinth. Die Hirten brauchen eine erkennbare Herde. Die gegenseitigen Gebote gelten auch über Gemeindegrenzen hinweg. Ein Brief an eine Gemeinde belegt für sich noch kein Aufnahmeverfahren. Im deutschen Sprachraum sollte weder Kirchensteuer noch ein Registereintrag mit gegenseitiger Verantwortung gleichgesetzt werden.
+- Beleg: Apostelgeschichte 2,41 und 4,4, 1. Petrus 5,2, 1. Korinther 5,12–13, Römer 16,1–2, Bekenntnis von 1689, 26.6.12.
+- Vorschlag: EN The New Testament assumes that a church can recognise who belongs to it. It does not prescribe a particular register. Membership gives visible form to the care believers undertake to give and receive. DE Das Neue Testament setzt voraus, dass eine Gemeinde weiss, wer zu ihr gehört. Wie sie das festhält, schreibt es nicht vor. Mitgliedschaft macht sichtbar, dass wir füreinander Verantwortung übernehmen und selbst Fürsorge annehmen.
+- Gewicht: wichtig
+
+### Teil 2, Was dir die Gemeinde schenkt – Taufe
+- Im Englischen steht: It gives us the sacraments, which belong to the gathered church.
+- Problem: Beim Abendmahl ist das Zusammenkommen zentral. Für die Taufe kennt Lukas auch Situationen ohne eine versammelte Ortsgemeinde. Kirchliche Verantwortung und notwendige Anwesenheit der ganzen Gemeinde sind verschiedene Fragen.
+- Beleg: 1. Korinther 11,17–20.33, Apostelgeschichte 8,36–39 und 16,32–34.
+- Vorschlag: EN Baptism marks the beginning of our life as disciples, and at the Lord’s Table we share a meal as a gathered church. DE Die Taufe steht am Anfang unseres Lebens als Jünger Jesu. Zum Mahl des Herrn kommen wir als Gemeinde zusammen.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Was dir die Gemeinde schenkt – Gehorsam
+- Im Englischen steht: That is a sobering responsibility, and members are called to follow their leaders so that the work is a joy and not a burden.
+- Problem: Der Vers fordert tatsächlich Gehorsam. ‹Follow› kann das abschwächen. Zugleich wachen die Leiter als Rechenschaftspflichtige. Ihr Wort wird am Wort Gottes geprüft. Vers 7 nennt ihren Glauben als Vorbild, nicht jede persönliche Entscheidung. Gehorsam gegenüber Gott hat Vorrang.
+- Beleg: Hebräer 13,7–9.17, 1. Petrus 5,2–4, Apostelgeschichte 5,29, Bekenntnis von 1689, 21.2.
+- Vorschlag: EN Take the guidance of your leaders seriously and obey them as they lead you according to God’s word. They answer to Christ and cannot require you to disobey him. DE Nimm die Weisung deiner Leiter ernst und gehorche ihnen, wenn sie dich nach Gottes Wort leiten. Sie stehen vor Christus in der Verantwortung und dürfen von dir keinen Ungehorsam gegen ihn verlangen.
+- Gewicht: wichtig
+
+### Teil 2, Was es von dir verlangt – Fernbleiben
+- Im Englischen steht: Christians who drift from the gathered church usually drift from hope and good works as well.
+- Problem: ‹Usually› macht aus einer seelsorgerlichen Warnung eine unbewiesene Aussage über die meisten Betroffenen. Der Absatz geht vom Zugang zu Gott durch Christus aus und zielt auf gegenseitige Ermutigung angesichts des kommenden Tages. Er unterscheidet sich deutlich von einem Urteil über Menschen, die krank sind, nach Verletzungen Zeit brauchen oder keine treue Gemeinde erreichen können. Der Hinweis auf Aufnahmen kommt für diese Leser spät.
+- Beleg: Hebräer 10,19–25, besonders Verse 23–25. [Bekenntnis von 1689, 26.12](https://www.the1689confession.com/1689/chapter-26).
+- Vorschlag: EN We need one another to hold fast to hope. If illness, deep hurt or the lack of a faithful church nearby keeps you away, that is different from turning your back on fellowship. How might the church come alongside you? DE Wir brauchen einander, um an der Hoffnung festzuhalten. Vielleicht bist du krank, wurdest tief verletzt oder findest in deiner Nähe keine bibeltreue Gemeinde. Das ist etwas anderes, als Gemeinschaft bewusst abzulehnen. Wie könnte die Gemeinde dir zur Seite stehen?
+- Gewicht: wichtig
+
+### Teil 2, Was es von dir verlangt – das Ehepaar
+- Im Englischen steht: A couple have moved churches four times in eight years, each time because something disappointed them.
+- Problem: Vier Wechsel beweisen keine Konsumhaltung. Das Beispiel funktioniert, wenn die beiden einen konkreten eigenen Beweggrund erkennen. Sonst erscheinen Bleiben und spätere Beliebtheit als Massstab geistlicher Reife. Hebräer 10 fragt, wie wir anderen zur Liebe helfen.
+- Beleg: Hebräer 10,24–25, Römer 15,1–7.
+- Vorschlag: EN They realise that each time they asked what suited them, yet seldom asked whom they could encourage. This time they decide to listen, speak honestly and serve. DE Ihnen fällt auf, dass sie jedes Mal gefragt haben, was ihnen zusagt. Wen sie ermutigen könnten, haben sie sich kaum je gefragt. Diesmal wollen sie zuhören, offen reden und mithelfen.
+- Gewicht: wichtig
+
+### Teil 2, Wie findest du eine Gemeinde? – der Spruch
+- Im Englischen steht: No church is perfect, and if you find one, joining it will spoil it.
+- Problem: Eine sinngleiche Fassung ist bei Spurgeon belegt. Er richtet die Pointe gegen sich selbst. Das klingt gerade nach den Absätzen über Enttäuschungen freundlicher. Der heutige Wortlaut ist kein gesichertes wörtliches Zitat. Eine Ersturheberschaft lässt sich daraus nicht ableiten.
+- Beleg: C. H. Spurgeon, [The Best Donation](https://www.spurgeon.org/sermons/the-best-donation), Abschnitt zum Anschluss an eine Gemeinde.
+- Vorschlag: EN Spurgeon once remarked that if he had found a perfect church, he would have spoiled it by joining. DE Spurgeon bemerkte einmal, hätte er eine vollkommene Gemeinde gefunden, wäre sie mit seinem Eintritt nicht mehr vollkommen gewesen.
+- Gewicht: Geschmackssache
+
+### Teil 2, Schwierige Fragen – ausserhalb der Kirche
+- Im Englischen steht: The old saying “outside the church there is no salvation” has been misused to mean that a particular institution controls salvation.
+- Problem: Cyprian argumentierte im Streit um die Taufe ausserhalb der kirchlichen Einheit. Seine eigene Aussage ist stärker als die heutige Anwendung. Calvin spricht von der sichtbaren Kirche als Mutter, durch deren Dienst Gott das Evangelium verkündigen lässt. Das Westminster-Bekenntnis spricht vom gewöhnlichen Weg des Heils. Die baptistische Fassung von 1689 übernimmt diese Formel in Kapitel 26 nicht. Sie betont Christi Ruf durch Wort und Geist und gebietet den Anschluss, wo er möglich ist. Den alten Satz als historische Formel und die eigene Anwendung als solche kennzeichnen.
+- Beleg: Cyprian, [Brief an Jubaianus, Abschnitt 21](https://www.newadvent.org/fathers/050672.htm) (je nach Zählung 73 oder 72). Calvin, [Institutio IV,1,4](https://www.ccel.org/ccel/c/calvin/institutes/cache/institutes.pdf#page=857). Westminster 25.2, Bekenntnis von 1689, 26.1.5–6.12.
+- Vorschlag: EN Cyprian used this saying in a dispute about baptism and the unity of the church. We would put the point this way. Christ alone saves us, and in saving us he gathers us into his people. Wherever possible we should join a local church. DE Cyprian gebrauchte diesen Satz im Streit um die Taufe und die Einheit der Kirche. Wir würden es so sagen. Christus allein rettet uns. Indem er uns rettet, nimmt er uns in sein Volk auf. Wo es uns möglich ist, sollen wir uns einer Gemeinde am Ort anschliessen.
+- Gewicht: wichtig
+
+### Teil 2, Schwierige Fragen – Liebe aus der Ferne
+- Im Englischen steht: John says that no one can love the God he has not seen while refusing love to the brother he has seen (1 John 4:20), and love for brothers cannot be lived at a distance.
+- Problem: Die erste Hälfte gibt Johannes gut wieder. Die zweite verwechselt räumliche Distanz mit verweigerter Liebe. Paulus selbst ist abwesend und sorgt für die Gemeinde. Die Philipper lieben ihn aus der Ferne mit sehr konkreter Hilfe. Das ist gerade für Hausgebundene wichtig.
+- Beleg: 1. Johannes 4,20–21 und 3,16–18, 1. Thessalonicher 2,17–3,5, Philipper 4,14–18.
+- Vorschlag: EN John rules out claiming to love God while withholding love from a brother or sister. Even when we are far apart, that love finds practical ways to help. DE Wer seinen Geschwistern die Liebe verweigert, kann nach Johannes nicht behaupten, Gott zu lieben. Auch über grosse Entfernungen hinweg findet die Liebe Wege, ganz praktisch zu helfen.
+- Gewicht: wichtig
+
+### Teil 2, Schwierige Fragen – Weggehen
+- Im Englischen steht: Serious reasons include the abandonment of the gospel, persistent false teaching, abuse by leaders that the church will not address, or a move to another place.
+- Problem: Die Einschränkung beim Missbrauch könnte beim ersten Lesen nahelegen, man müsse erst die Reaktion der Gemeinde abwarten. Der folgende klare Satz schliesst das aus. Die vorhandene Ausnahme unmittelbar vor den allgemeinen Rat stellen und diesen ausdrücklich auf gewöhnliche Abschiede beschränken. Die Warnung samt Polizei bleibt vollständig erhalten.
+- Beleg: Innerer Zusammenhang des Absatzes. Römer 13,4 zur eigenständigen Aufgabe staatlicher Gewalt.
+- Vorschlag: EN If you have been abused there, you owe no one a meeting or an explanation. Leave and report the abuse to the police. In ordinary circumstances, speak honestly and peaceably with the leaders when you leave. DE Hast du dort Missbrauch erlebt, schuldest du niemandem ein Gespräch oder eine Erklärung. Geh und melde den Missbrauch der Polizei. Unter gewöhnlichen Umständen sprich beim Abschied ehrlich und in Frieden mit den Leitern.
+- Gewicht: wichtig
