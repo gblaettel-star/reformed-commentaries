@@ -103,3 +103,43 @@
 - Vorschlag EN: Even the psalms that end in darkness or cry out for judgment teach us to bring our pain before God and leave vengeance to him, rather than taking it into our own hands.
 - Vorschlag DE: Selbst die Psalmen, die in der Dunkelheit enden oder nach Gottes Gericht rufen, lehren uns, unseren Schmerz vor Gott zu bringen und die Vergeltung ihm zu überlassen.
 - Gewicht: wichtig
+
+### Teil 20, Der Hintergrund
+- Im Englischen steht: Others come from wise men, Agur and King Lemuel.
+- Problem: Die Worte in 31,1 sind ausdrücklich Lehre, die Lemuels Mutter ihm erteilte. Der einführende Überblick sollte ihr die gebührende Aufmerksamkeit schenken. Der Verfasser des alphabetischen Gedichts ab 31,10 wird nicht eigens genannt.
+- Beleg: Sprüche 22,17; 24,23; 30,1; 31,1–9.10–31.
+- Vorschlag EN: Other sayings are associated with wise men, Agur and King Lemuel, who received instruction from his mother.
+- Vorschlag DE: Andere Sprüche stammen von weisen Männern und von Agur. König Lemuel gibt weiter, was seine Mutter ihn gelehrt hat.
+- Gewicht: kleiner Hinweis
+
+### Teil 20, Der Aufbau: Sprüche 1–9
+- Im Englischen steht: Wisdom is pictured as a woman calling in the streets, present with God at creation, while folly is a seductress whose house leads to death.
+- Problem: Richtig ist, dass Gottes Weisheit dichterisch als Frau spricht und ihre Beziehung zur Schöpfung beschrieben wird. Im Hinblick auf die Geschichte der arianischen Auslegung von 8,22 sollte ausdrücklich klar sein, dass die Dichtung kein geschaffenes göttliches Wesen beschreibt. Die Verführerin in Kapitel 7 und die Frau Torheit in 9,13–18 sind verwandte, aber nicht genau dieselben Bilder.
+- Beleg: Sprüche 1,20–33; 7,6–27; 8,22–31; 9,1–18.
+- Vorschlag EN: Wisdom is personified as a woman who calls in the streets and speaks of her place in God’s work of creation. The seductive woman and the rival figure of Folly warn of paths that lead to death.
+- Vorschlag DE: Die Weisheit wird als Frau dargestellt. Sie ruft auf den Strassen und spricht davon, wie Gott in Weisheit die Welt schuf. Die Verführerin und die Gestalt der Frau Torheit warnen vor Wegen, die zum Tod führen.
+- Gewicht: wichtig
+
+### Teil 20, Der Aufbau: Sprüche 10–29
+- Im Englischen steht: Short sayings, usually in pairs, contrast the wise and the foolish, the righteous and the wicked, the diligent and the lazy.
+- Problem: Das ist als Beschreibung besonders der Kapitel 10–22 zutreffend. Im zweiten Teil wechseln die literarischen Formen: Die Worte der Weisen (22,17–24,34) umfassen auch längere Mahnreden, und 25–29 bilden die von Hiskias Männern gesammelte Gruppe. Für einen Überblick lohnt sich die innere Gliederung in einem kurzen Satz.
+- Beleg: Sprüche 10,1; 22,17; 24,23; 25,1–7; 27,23–27.
+- Vorschlag EN: Solomon’s short sayings often contrast wisdom and folly, righteousness and wickedness, diligence and laziness (10:1–22:16). The sayings of the wise follow (22:17–24:34), then another collection of Solomon’s proverbs (25–29).
+- Vorschlag DE: Salomos kurze Sprüche stellen oft Weisheit und Torheit, Gerechtigkeit und Gottlosigkeit, Fleiss und Faulheit einander gegenüber (10,1–22,16). Dann folgen die Worte der Weisen (22,17–24,34) und eine weitere Sammlung der Sprüche Salomos (25–29).
+- Gewicht: kleiner Hinweis
+
+### Teil 20, Wie man das Buch liest
+- Im Englischen steht: “Train up a child in the way he should go” (Proverbs 22:6) describes what usually happens, not a guarantee.
+- Problem: Die seelsorgerlich wichtige Abgrenzung ist richtig. Der zitierte Halbvers enthält allerdings selbst noch nicht die beobachtete Folge; dazu braucht es den zweiten Halbvers. Der hebräische Ausdruck ‹seinem Wege gemäss› ist zudem umstritten. Aus ihm lässt sich weder eine Methode, die garantiert gläubige Kinder hervorbringt, noch eindeutig eine Anweisung zur Förderung individuell angeborener Neigungen ableiten. Wichtig: Eltern mit erwachsenen, vom Glauben abgekehrten Kindern nicht vorschnell die Schuld geben.
+- Beleg: Sprüche 22,6 vollständig; 19,18; 20,11; Hesekiel 18. Der Spruch beschreibt keine Verheissung der Wiedergeburt.
+- Vorschlag EN: Proverbs 22:6 teaches the lasting importance of early training. This wisdom saying is not a guarantee that every well-taught child will remain faithful, and a child’s later unbelief does not by itself prove parental failure.
+- Vorschlag DE: Sprüche 22,6 lehrt, wie prägend die frühe Erziehung ist. Dieser Weisheitsspruch ist keine Garantie, dass jedes gut erzogene Kind im Glauben bleibt. Sein späterer Unglaube beweist für sich allein kein Versagen der Eltern.
+- Gewicht: wichtig
+
+### Teil 20, Christus in den Sprüchen
+- Im Englischen steht: The wisdom by which God made the world became flesh in him.
+- Problem: Der Satz kann die personifizierte Weisheit mit der zweiten Person der Dreieinigkeit gleichsetzen oder nahelegen, ein göttliches Attribut habe sich in einen Menschen verwandelt. Das NT nennt Christus Gottes Weisheit, sagt aber nicht, dass Sprüche 8 ausdrücklich von seiner Person spricht. Nach Johannes 1 ist der ewige Sohn das Wort, durch das alles wurde, und dieser Sohn nahm menschliche Natur an. Er ist nicht eine geschaffene Weisheit und hört nicht auf, wahrer Gott zu sein.
+- Beleg: Sprüche 3,19; 8,22–31; Johannes 1,1–3.14; 1. Korinther 1,24.30; Kolosser 1,15–17; 2,3; Bekenntnis von 1689, 8.2.
+- Vorschlag EN: Proverbs poetically portrays the wisdom with which God created the world. The eternal Son, through whom all things were made, became man, and in him God’s wisdom is revealed to us.
+- Vorschlag DE: Die Sprüche beschreiben in dichterischer Sprache die Weisheit, mit der Gott die Welt erschuf. Der ewige Sohn, durch den alles geschaffen wurde, wurde Mensch. In ihm offenbart Gott uns seine Weisheit.
+- Gewicht: wichtig
