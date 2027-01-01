@@ -79,3 +79,27 @@
 - Vorschlag EN: John uses a verb for dwelling that evokes a tent; together with the reference to glory, it recalls God’s presence in the tabernacle.
 - Vorschlag DE: Johannes gebraucht ein Wort für Wohnen, das an ein Zelt erinnert. Zusammen mit dem Hinweis auf die Herrlichkeit lässt es Gottes Gegenwart in der Stiftshütte anklingen.
 - Gewicht: wichtig
+
+### Teil 3, Opferarten
+- Im Englischen steht: They express dedication, thanksgiving and, above all, atonement for sin through the death of a substitute.
+- Problem: Der zusammenfassende Satz kann irreführen: Das Speisopfer ist unblutig, und die Armen durften als Sündopfer unter bestimmten Umständen Mehl bringen. Beim Friedensopfer stehen Gemeinschaft und Dank, beim Sündopfer auch kultische Reinigung im Vordergrund.
+- Beleg: 3. Mose 1–7, besonders 2,1–16; 4,1–35; 5,11–13; 7,11–18.
+- Vorschlag EN: The offerings express dedication, thanksgiving and fellowship; the sin and guilt offerings provide purification and atonement, and the shedding of blood stands at the heart of the sacrificial system.
+- Vorschlag DE: Die Opfer drücken Hingabe, Dank und Gemeinschaft aus. Sünd- und Schuldopfer dienen der Reinigung und Sühnung; die Vergiessung von Blut steht im Mittelpunkt des Opfersystems.
+- Gewicht: wichtig
+
+### Teil 3, Versöhnungstag
+- Im Englischen steht: Once a year the high priest enters the Most Holy Place with blood, and a second goat carries the people’s sins away into the wilderness.
+- Problem: Die beiden Böcke bilden zusammen das Sündopfer des Volkes. Ausserdem opfert Aaron zuvor einen Stier für sich und sein Haus. Der kurze Überblick könnte die Einheit des Rituals durch einen Halbsatz deutlicher machen.
+- Beleg: 3. Mose 16,3–10.15–22.29–34.
+- Vorschlag EN: The high priest enters with sacrificial blood; the two goats together constitute the people's sin offering, one slain and the other bearing confessed sins away.
+- Vorschlag DE: Der Hohepriester betritt das Allerheiligste mit Opferblut. Die beiden Böcke bilden zusammen das Sündopfer des Volkes: Einer wird geschlachtet, der andere trägt die bekannten Sünden fort.
+- Gewicht: wichtig
+
+### Teil 3, Heiligkeitsgesetz
+- Im Englischen steht: 17–27 · Holiness in everyday life.
+- Problem: Das eigentliche Heiligkeitsgesetz wird gewöhnlich auf Kapitel 17–26 bezogen; Kapitel 27 ergänzt Vorschriften über Gelübde und Weihegaben. Für eine Buchlandkarte genügt ein kurzer Hinweis.
+- Beleg: 3. Mose 26,46; 27,1–34.
+- Vorschlag EN: 17–27 · Holiness in everyday life. The Holiness Code (17–26) concludes with covenant blessings and curses; chapter 27 concerns vows and dedicated gifts.
+- Vorschlag DE: 17–27 · Heiligkeit im täglichen Leben. Das Heiligkeitsgesetz (17–26) schliesst mit Segen und Fluch des Bundes; Kapitel 27 behandelt Gelübde und Weihegaben.
+- Gewicht: kleiner Hinweis
