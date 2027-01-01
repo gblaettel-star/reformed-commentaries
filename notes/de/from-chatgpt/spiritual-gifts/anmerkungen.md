@@ -350,3 +350,110 @@
 - Beleg: 2. Korinther 8,18–21, 1. Korinther 16,3–4. Aus der Vorlage ist die Herkunft der Geschichte nicht ersichtlich.
 - Vorschlag: EN Imagine a retired accountant who thinks all he does is keep the church books. One day the elders thank him for making it easy for others to check how every gift was used. For the first time he thanks God for spreadsheets. DE Stell dir einen pensionierten Buchhalter vor, der meint, er führe doch bloss die Bücher der Gemeinde. Eines Tages danken ihm die Ältesten dafür, dass andere so leicht nachprüfen können, wie jede Spende verwendet wurde. Zum ersten Mal dankt er Gott für Tabellenkalkulationen.
 - Gewicht: kleiner Hinweis
+
+## Teil 4
+
+### Teil 4, Der noch bessere Weg
+- Im Englischen steht: In the middle of a tense argument about gifts, Paul stops and begins to sing.
+- Problem: Das Singen ist ein schönes Bild, keine Nachricht über die Entstehung. Auch inhaltlich unterbricht Paulus seine Argumentation nicht. Die Liebe bestimmt, wie die Korinther nach Gaben streben sollen. Zēloute in 12,31 kann grammatisch Aufforderung oder Feststellung sein. Manche hören eine kritische Beschreibung ihres Ehrgeizes. Für die Aufforderung der vorgegebenen Übersetzung sprechen besonders 14,1.12.39. Grösser ist im Kontext, was andere aufbaut.
+- Beleg: 1. Korinther 12,28–31, 13,1–3 und 14,1–5.12.39.
+- Vorschlag: EN Paul’s words almost turn to song. He is still showing the Corinthians how to seek the gifts that help others most. The way is love. DE Was Paulus schreibt, klingt fast wie ein Lied. Noch immer zeigt er den Korinthern, wie sie nach den Gaben streben sollen, die anderen am meisten helfen. Der Weg dazu ist die Liebe.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Gaben ohne Liebe
+- Im Englischen steht: The most exalted speech in heaven or earth, without love, is noise.
+- Problem: Die Steigerungen umfassen alle Geheimnisse, alle Erkenntnis, allen Glauben und den ganzen Besitz. Der Bedingungssatz entscheidet weder, dass die Korinther tatsächlich Engelsprachen redeten, noch, dass Paulus solche Sprachen ausschloss. Als Beweis für eine besondere Gebetssprache oder dagegen reicht er nicht. Für Teil 5 wichtig.
+- Beleg: 1. Korinther 13,1–3, vgl. 14,2.10–14.
+- Vorschlag: EN Paul imagines the highest speech conceivable. His point is what it amounts to without love, not whether anyone at Corinth spoke the language of angels. DE Paulus stellt sich die erhabenste Rede vor, die man sich denken kann. Er fragt, was sie ohne Liebe wert ist. Ob jemand in Korinth die Sprache der Engel redete, entscheidet er hier nicht.
+- Gewicht: wichtig
+
+### Teil 4, Gaben ohne Liebe
+- Im Englischen steht: Even martyrdom, without love, is a loss.
+- Problem: Die Elberfelder 1905 und die Vorlage folgen der Lesart mit Verbrennen. Für καυχήσωμαι im Sinn von sich rühmen sprechen unter anderem Papyrus 46 und die Codices Sinaiticus, Alexandrinus und Vaticanus. Auch die Lesart mit Verbrennen hat alte Zeugen. Selbst dann benennt der Satz das Motiv eines christlichen Märtyrers nicht ausdrücklich. Gewinnlosigkeit ist zudem nicht ganz dasselbe wie Verlust. Das Bibelzitat lassen, die Auslegung nicht vom schwierigsten Wort abhängig machen.
+- Beleg: 1. Korinther 13,3, [textkritische Anmerkung mit Handschriften](https://classic.net.bible.org/verse.php/verse.php?book=1Co&chapter=13&tab=commentaries&verse=3).
+- Vorschlag: EN Some early manuscripts speak of giving up my body so that I may boast. Either way, even the most costly sacrifice gains me nothing without love. DE Einige frühe Handschriften sprechen davon, dass ich meinen Leib hingebe, um mich zu rühmen. In beiden Fällen gilt, dass mir ohne Liebe selbst das grösste Opfer nichts einbringt.
+- Gewicht: wichtig
+
+### Teil 4, Gaben ohne Liebe
+- Im Englischen steht: Every gift, multiplied by no love, equals zero.
+- Problem: Das Rechenbild bleibt einprägsam, wenn klar ist, auf wen sich die Null bezieht. Ich mache Lärm, ich bin nichts, mir nützt es nichts. Paulus sagt nicht, dass der Arme keinen Nutzen vom Essen hätte oder dass aus einer aus Eitelkeit gehaltenen Predigt niemand das Evangelium hören könnte.
+- Beleg: 1. Korinther 13,1–3, vgl. Philipper 1,15–18.
+- Vorschlag: EN Notice who gains nothing. I may feed a hungry person, but without love my generosity gives me nothing to boast about before God. DE Achte darauf, wem es nichts nützt. Ein hungriger Mensch kann durch meine Gabe satt werden. Doch ohne Liebe habe ich vor Gott keinen Grund, mich meiner Grosszügigkeit zu rühmen.
+- Gewicht: wichtig
+
+### Teil 4, Gaben ohne Liebe
+- Im Englischen steht: It is possible to be used by God and not known by him.
+- Problem: Matthäus gibt die Selbstaussage der Abgewiesenen wieder. Jesus bestätigt die behaupteten Wunder nicht ausdrücklich, bestreitet sie aber auch nicht. Sein Urteil gilt Menschen, die Unrecht tun. Die Warnung richtet sich gegen die Sicherheit, die jemand aus seiner religiösen Bilanz ableitet. Der Text allein beweist keine echten Geistesgaben bei Unwiedergeborenen. Bei Lukas ist die Vollmacht dagegen ausdrücklich verbürgt. Jesus lenkt die Freude der zurückkehrenden Jünger auf ihre Zugehörigkeit zu Gott.
+- Beleg: Matthäus 7,15–27, besonders V. 21 und das im Zitat ausgelassene Ende von V. 23, Lukas 10,17–21.
+- Vorschlag: EN Jesus does not say whether all their claims were true. Even the most impressive record of ministry cannot prove that we belong to him. When his disciples returned rejoicing in the authority he had given them, he pointed them to a deeper joy. DE Jesus sagt nicht, ob alle ihre Behauptungen stimmten. Selbst die eindrücklichsten Berichte über unseren Dienst beweisen nicht, dass wir zu ihm gehören. Als seine Jünger sich über die Vollmacht freuten, die er ihnen gegeben hatte, zeigte er ihnen einen tieferen Grund zur Freude.
+- Gewicht: wichtig
+
+### Teil 4, Die Liebe bekommt ein Gesicht
+- Im Englischen steht: Every line is aimed at Corinth.
+- Problem: Die griechischen Verben sind gut beobachtet. Im Deutschen stehen auch Adjektive, darum ist die Sprachangabe hilfreich. Die Parallelen im Brief sind aufschlussreich, aber 12,15 nennt Neid nicht ausdrücklich, 8,1 formuliert einen Grundsatz und 14,26–33 ordnet Redebeiträge, ohne zu berichten, dass wirklich alle gleichzeitig sprachen. Der englische Ausdruck puffed up zu 8,1 ist im Deutschen als Erklärung wiedergegeben, da der Vers in der Zitatdatei dieses Teils fehlt.
+- Beleg: 1. Korinther 3,3, 4,6.18, 8,1.9–13, 11,20–22, 12,15 und 14,26–33.
+- Vorschlag: EN Corinth had seen jealousy, pride in knowledge and humiliation of the poor at the Lord’s Supper. Paul also had to tell speakers to take turns and make room for others. DE In Korinth gab es Eifersucht und Stolz auf das eigene Wissen. Beim Abendmahl wurden Arme beschämt. Paulus musste die Redenden auch dazu anhalten, nacheinander zu sprechen und anderen Raum zu lassen.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Die Liebe bekommt ein Gesicht
+- Im Englischen steht: It fits perfectly, as if it had been drawn from life. It was.
+- Problem: Die Übung kann zur Selbstprüfung und zur Betrachtung Christi dienen. Das anschliessende It was behauptet aber eine nicht belegte Entstehungsgeschichte. Das Subjekt ist die Liebe, die die Korinther einander schulden. Ein mechanischer Namenswechsel bereitet bei V. 7 Schwierigkeiten. Jesus glaubt nicht jede Behauptung, und V. 6 schliesst das Decken von Unrecht aus. Das Tragen der Sünden ist seine einzigartige Erlösungstat und keine direkte Erklärung von V. 7.
+- Beleg: 1. Korinther 10,33–11,1 und 13,4–7, Johannes 2,24–25, Philipper 2,3–8, 1. Petrus 2,24.
+- Vorschlag: EN Paul describes how we are to love one another. Read these lines alongside the life of Jesus. Where do you see him putting the good of others before his own? Love never asks us to believe a lie or hide wrongdoing. DE Paulus beschreibt, wie wir einander lieben sollen. Lies diese Zeilen neben den Berichten über Jesus. Wo siehst du, wie er das Wohl anderer vor seinen eigenen Vorteil stellt? Die Liebe verlangt nie, einer Lüge zu glauben oder Unrecht zu verbergen.
+- Gewicht: wichtig
+
+### Teil 4, Die Liebe bekommt ein Gesicht
+- Im Englischen steht: And the love he showed he now pours into us by his Spirit: “the fruit of the Spirit is love” (Galatians 5:22).
+- Problem: Galater 5,22 stützt die Aussage, dass der Geist Liebe in uns wachsen lässt. Das Bild vom Ausgiessen stammt aus Römer 5,5. Dort steht im Kontext von V. 6–8 zuerst Gottes Liebe zu uns im Blick. Die Antwort unserer Liebe sollte davon unterschieden werden. Auch die Selbsterniedrigung des Sohnes in Philipper 2,7 wird durch das Annehmen der Knechtsgestalt erklärt, nicht durch einen Verlust seiner Gottheit.
+- Beleg: Römer 5,5–8, Galater 5,13–16.22–25, 1. Johannes 4,9–11.19, Philipper 2,6–8.
+- Vorschlag: EN The Spirit assures us of God’s love for us in Christ and grows in us a love for one another. DE Der Geist macht uns der Liebe gewiss, die Gott uns in Christus geschenkt hat, und lässt in uns die Liebe zueinander wachsen.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Was aufhört und was bleibt
+- Im Englischen steht: This commentary takes it, most likely, to be the return of Christ, for a simple reason: Paul explains it in the next verses.
+- Problem: Die bevorzugte Auslegung ist sehr gut begründet. Präziser ist die Vollendung bei der Wiederkunft. To teleion ist sächlich und bezeichnet im Gegensatz zum Stückwerk den Zustand der Vollständigkeit. Für eine Deutung auf Reife spricht das Kindheitsbild, für den abgeschlossenen Kanon wird die vorläufige Offenbarung angeführt. Weder das Erwachsenwerden einer Gemeinde noch das Vorliegen aller Schriften erklärt den Wechsel zum unmittelbaren Gegenüber so gut wie die Vollendung. Gleichwie verspricht keine Allwissenheit des Menschen.
+- Beleg: 1. Korinther 13,9–12, 1,7–8, 15,22–28, 1. Johannes 3,2, vgl. 4. Mose 12,6–8.
+- Vorschlag: EN The contrast is between what is partial now and the fullness that will come when Christ returns. Then we shall see face to face. We shall still be creatures, not all-knowing as God is. DE Paulus stellt unserem heutigen Stückwerk die Vollendung gegenüber, die wir bei der Wiederkunft Christi erwarten. Dann werden wir von Angesicht zu Angesicht sehen. Auch dann bleiben wir Geschöpfe und werden nicht allwissend wie Gott.
+- Gewicht: wichtig
+
+### Teil 4, Was aufhört und was bleibt
+- Im Englischen steht: So this verse cannot settle whether some gifts have ceased; that needs other grounds, weighed in the next chapter.
+- Problem: Der Verzicht auf einen Beweis für das Aufhören mit dem Kanon ist richtig. Der stärkste Einwand der Gegenseite verdient aber schon hier einen Satz. In V. 9–10 nennt Paulus gerade das gegenwärtige Prophezeien stückweise und verbindet das Ende des Stückwerks mit dem Kommen der Vollendung. Die Annahme eines früheren Endes einzelner Gaben braucht darum eine positive Begründung. Die abweichende Verbform für Sprachen in V. 8 datiert deren Ende nicht.
+- Beleg: 1. Korinther 13,8–12, 1,7 und 14,39. Für die in Teil 5 zu prüfende Begründung Epheser 2,20 und 3,5.
+- Vorschlag: EN Those who expect prophecy to continue point out that Paul links our partial prophesying with the coming of fullness. That is a serious argument. If particular gifts ended earlier, we need to show why from other passages. DE Wer mit fortdauernder Prophetie rechnet, weist darauf hin, dass Paulus unser stückweises Prophezeien mit dem Kommen der Vollendung verbindet. Das ist ein gewichtiges Argument. Wenn einzelne Gaben früher aufgehört haben, müssen wir das aus anderen Stellen begründen.
+- Gewicht: wichtig
+
+### Teil 4, Was aufhört und was bleibt
+- Im Englischen steht: On the last day no one will need a gift of administration, or teaching, or encouragement.
+- Problem: Das Gerüst ist als Bild für die vorläufige Funktion von Gaben hilfreich. Paulus nennt hier Prophetie, Sprachen und Erkenntnis, nicht jede künftige Tätigkeit in der neuen Schöpfung. Auch das Bild vom Bauwerk sollte nicht zu eng geführt werden. In anderen Briefstellen ist die Gemeinde das Bauwerk, die Liebe baut sie auf. Was wegfällt, ist die Hilfe, die wir wegen unserer jetzigen Begrenzung brauchen.
+- Beleg: 1. Korinther 3,9, 8,1, 13,8–12 und 14,3–5.12, Epheser 4,15–16.
+- Vorschlag: EN Gifts help to build up the church while our knowledge is still partial. Paul tells us what will never be outgrown. We shall never outgrow the need to love. DE Solange wir nur stückweise erkennen, helfen die Gaben, die Gemeinde aufzubauen. Eines werden wir nie hinter uns lassen. Wir werden einander immer lieben.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Was aufhört und was bleibt
+- Im Englischen steht: Faith will become sight and hope will become possession. But love will go on growing for ever, because it is the life of God himself.
+- Problem: Das ist eine gut begründete Zusammenschau, aber V. 13 sagt zunächst von allen dreien, dass sie bleiben. Nyni de lässt eine zeitliche oder folgernde Lesart zu. Manche verstehen das Bleiben als Dauer über die gegenwärtigen Gaben hinaus und rechnen auch künftig mit Vertrauen und freudiger Erwartung. Sicher ist, dass das jetzt Unsichtbare sichtbar und die erhoffte Erlösung Wirklichkeit wird. Dass Liebe ewig weiterwächst, ist mehr als ihr Nichtvergehen. Gottes eigene Liebe und unser Anteil daran sind zu unterscheiden.
+- Beleg: 1. Korinther 13,8.12–13, Römer 8,23–25, 2. Korinther 5,7, 1. Johannes 4,7–12.
+- Vorschlag: EN We shall see the Lord we now trust without seeing, and receive what we hope for. Paul does not tell us all that trust and hope will mean then. He does tell us that love never ends. DE Wir werden den Herrn sehen, dem wir jetzt vertrauen, ohne ihn zu sehen. Was wir erhoffen, werden wir empfangen. Was Vertrauen und Hoffnung dann bedeuten, führt Paulus nicht aus. Von der Liebe sagt er ausdrücklich, dass sie nie vergeht.
+- Gewicht: wichtig
+
+### Teil 4, Durch und durch erkannt
+- Im Englischen steht: Mirrors in Paul’s day were polished metal, and they gave a blurred, dim image.
+- Problem: Poliertes Metall, häufig Bronze, stimmt als typische Beschreibung. Eine generell unscharfe Abbildung ist sachlich zu pauschal. Der Ausdruck en ainigmati trägt selbst den Gedanken des Rätselhaften. Auch ein guter Spiegel vermittelt nur ein Spiegelbild. Der Gegensatz zum unmittelbaren Sehen ist entscheidend und erinnert möglicherweise an Gottes Reden mit Mose.
+- Beleg: [Sprachliche und historische Anmerkung zu 1. Korinther 13,12](https://classic.net.bible.org/verse.php?book=1Co&chapter=13&tab=commentaries&theme=false&verse=12), 4. Mose 12,6–8.
+- Vorschlag: EN In Paul’s day mirrors were often made of polished bronze. Even a good mirror gives you a reflection. Paul contrasts our present, indirect knowledge with seeing face to face. DE Zur Zeit des Paulus bestanden Spiegel oft aus polierter Bronze. Auch ein guter Spiegel zeigt dir ein Spiegelbild. Paulus stellt unserem heutigen, mittelbaren Erkennen das Sehen von Angesicht zu Angesicht gegenüber.
+- Gewicht: wichtig
+
+### Teil 4, Durch und durch erkannt
+- Im Englischen steht: We do not become loving by trying harder to be like 1 Corinthians 13.
+- Problem: Der Hinweis auf Gottes vorausgehendes Erkennen ist im selben Brief gut verankert. V. 12 allein sagt aber noch nicht alles über Gottes Liebe zu uns. Vor allem darf der Übergang den ausdrücklichen Imperativ in 14,1 nicht abschwächen. Das Wissen um Gottes Liebe macht konkrete Umkehr möglich. Gerade im Beispiel des Musikers sollte der Schlagzeuger eine Entschuldigung hören dürfen.
+- Beleg: 1. Korinther 8,3, 13,12 und 14,1, 1. Johannes 4,19, Philipper 2,12–13.
+- Vorschlag: EN God’s love comes first. That is why we can take Paul’s call to pursue love seriously. Whom do I need to listen to, and of whom should I ask forgiveness? DE Gott hat uns zuerst geliebt. Darum können wir den Aufruf des Paulus ernst nehmen, der Liebe nachzujagen. Wem muss ich zuhören? Wen sollte ich um Vergebung bitten?
+- Gewicht: wichtig
+
+### Teil 4, Die Probe am Donnerstag
+- Im Englischen steht: A gifted young worship leader in a growing church was admired by everyone and quietly dreaded by his team.
+- Problem: Der Kontrast zwischen öffentlicher Anerkennung und Angst bei der Probe ist treffend. Everyone umfasst sprachlich auch das Team. Die Angaben zu Donnerstag und einem Jahr wirken wie ein dokumentierter Bericht, dessen Herkunft aus der Vorlage nicht ersichtlich ist. Falls die Szene erfunden ist, als solche markieren. Eine konkrete Verhaltensänderung würde die Pointe stärken, ohne den Humor zu verlieren.
+- Beleg: 1. Korinther 13,4–5, 14,1 und Epheser 4,29–32.
+- Vorschlag: EN Imagine a young musician admired by the congregation whose team dreads rehearsals. After reading this chapter he asks the drummer to forgive him and starts listening when others speak. A year later the music is no better, but nobody dreads Thursdays. DE Stell dir einen jungen Musiker vor, den die Gemeinde bewundert, während sein Team sich vor den Proben fürchtet. Als er dieses Kapitel liest, bittet er den Schlagzeuger um Vergebung und lernt, den anderen zuzuhören. Ein Jahr später ist die Musik nicht besser, aber niemandem graut mehr vor dem Donnerstag.
+- Gewicht: kleiner Hinweis
