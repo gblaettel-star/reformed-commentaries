@@ -469,3 +469,51 @@
 - Vorschlag EN: She began to believe that the shame she felt was not her guilt, that Christ received her without disgust, and that his loving care could heal wounds others had inflicted.
 - Vorschlag DE: Sie begann zu glauben, dass die empfundene Scham nicht ihre Schuld war, dass Christus sie ohne Abscheu annahm und dass seine liebevolle Fürsorge die Wunden heilen konnte, die andere ihr zugefügt hatten.
 - Gewicht: wichtig
+
+### Teil 11, Die Einleitung und das Passah
+- Im Englischen steht: Three times a year every man went up to worship […] Each household took a lamb […] and kept it in the house for four days.
+- Problem: 5. Mose 16,16 schreibt die Wallfahrten vor, sagt nicht, dass jeder sie tatsächlich durchgehend unternahm. 2. Mose 12,3–6 erlaubt zu kleine Haushalte mit dem Nachbarn zusammenzufassen, und das Tier konnte Schaf oder Ziege sein; es sollte vom 10. bis 14. verwahrt werden, nicht ausdrücklich im Haus.
+- Beleg: 2. Mose 12,3–6; 5. Mose 16,16.
+- Vorschlag EN: Three times a year Israel's men were commanded to go up to worship. Each household, or neighbouring households together, selected a year-old male from the sheep or goats and kept it until the fourteenth day.
+- Vorschlag DE: Dreimal im Jahr sollten Israels Männer zum Gottesdienst hinaufziehen. Jeder Haushalt oder mehrere benachbarte Haushalte zusammen wählten ein einjähriges männliches Schaf oder eine Ziege aus und verwahrten es bis zum vierzehnten Tag.
+- Gewicht: kleiner Hinweis
+
+### Teil 11, Christus, unser Passahlamm
+- Im Englischen steht: And on the night before he died, Jesus sat down to a Passover meal with his disciples. […] The Lord’s Supper is not a Passover Seder, but it grew out of one.
+- Problem: Lukas 22 und die anderen Synoptiker nennen das letzte Mahl Passah; Johannes 18,28 und 19,14 scheinen auf eine andere zeitliche Einordnung zu weisen. Mehrere harmonisierende Vorschläge werden vertreten; man muss nicht entscheiden, sollte die Schwierigkeit jedoch bei der starken kalenderbezogenen Schlussfolgerung nennen. «Seder» bezeichnet häufig die später rabbinisch geordnete Feier, deren Form nicht einfach mit dem Mahl des ersten Jahrhunderts gleichzusetzen ist.
+- Beleg: Matthäus 26,17–20; Markus 14,12–17; Lukas 22,7–15; Johannes 13,1; 18,28; 19,14.36.
+- Vorschlag EN: The Synoptic Gospels describe the meal Jesus ate with his disciples as Passover, although John's chronology raises a much-discussed question about its precise timing. The Lord's Supper arose in this Passover setting; it is not identical with the later Jewish Seder.
+- Vorschlag DE: Die synoptischen Evangelien beschreiben Jesu letztes Mahl mit den Jüngern als Passah, obwohl die zeitliche Einordnung bei Johannes eine viel diskutierte Frage aufwirft. Das Abendmahl entstand in diesem Passahzusammenhang. Es ist nicht mit der späteren jüdischen Sederfeier gleichzusetzen.
+- Gewicht: wichtig
+
+### Teil 11, Ungesäuerte Brote
+- Im Englischen steht: The bread was flat because Israel left Egypt with no time to let it rise. […] Israel did not clean the house in order to be rescued. They were rescued, and so they cleaned the house.
+- Problem: 2. Mose 12,8.15–20 gebietet ungesäuertes Brot und das Entfernen des Sauerteigs bereits vor dem Auszug. 12,39 und 5. Mose 16,3 verbinden das Brot mit dem Aufbruch in Eile. Der theologische Vorrang von Gottes rettender Gnade in 1. Korinther 5,7 ist klar, doch die behauptete historische Abfolge ist ungenau.
+- Beleg: 2. Mose 12,8.15–20.34.39; 5. Mose 16,3; 1. Korinther 5,6–8.
+- Vorschlag EN: Israel was commanded to eat unleavened bread and remove leaven as part of the Passover observance, and the hurried departure gave that bread its lasting significance. Removing leaven did not earn Israel's rescue; it was God's appointed response to his saving act. Paul likewise grounds our cleansing in Christ's sacrifice.
+- Vorschlag DE: Israel sollte bei der Passahfeier ungesäuertes Brot essen und den Sauerteig entfernen. Der Aufbruch in Eile gab diesem Brot seine bleibende Bedeutung. Israel verdiente sich durch das Entfernen des Sauerteigs nicht seine Rettung. Es war die von Gott bestimmte Antwort auf sein rettendes Handeln. Auch Paulus begründet unsere Reinigung mit Christi Opfer.
+- Gewicht: wichtig
+
+### Teil 11, Fest der Erstlinge und Wochenfest
+- Im Englischen steht: Jesus rose on the first day of the week, the day after the Sabbath of Passover week. […] Then, fifty days after the resurrection, “When the day of Pentecost arrived” (Acts 2:1), the Holy Spirit came.
+- Problem: Jesu Sonntagsauferstehung ist klar. Die Bedeutung «Tag nach dem Sabbat» in 3. Mose 23,11 war aber umstritten: Pharisäer verstanden den ersten Festtag, sodass die Garbe am 16. Nisan dargebracht wurde; die Sadduzäer/Böthusäer bezogen es auf den wöchentlichen Sabbat (erster Wochentag). Paulus nennt Christus die Erstlingsfrucht, verbindet sie nicht ausdrücklich mit dem Datum der Garbe. Fünfzig Tage werden einschliesslich des ersten Tages gezählt, daher ist «fifty days after the resurrection» als gewöhnliche exklusive Zählung um einen Tag ungenau, auch abhängig von der Kalenderfrage.
+- Beleg: 3. Mose 23,10–16; Johannes 20,1; 1. Korinther 15,20–23; Apostelgeschichte 2,1; Josephus, Altertümer 3.250–251; Babylonischer Talmud Menachot 65a–66a.
+- Vorschlag EN: Jesus rose on the first day of the week. Paul calls him the firstfruits of the dead; this certainly expresses the promise of the harvest to come, although he does not tie it explicitly to the date of the wave sheaf. Jewish groups calculated the day after the Sabbath differently. At Pentecost, the fiftieth day of the festival count, the Spirit came.
+- Vorschlag DE: Jesus ist am ersten Tag der Woche auferstanden. Paulus nennt ihn den Erstling der Entschlafenen. Das drückt die Verheissung der kommenden Ernte aus, auch wenn Paulus keinen ausdrücklichen Bezug zum Datum der Erstlingsgarbe herstellt. Jüdische Gruppen bestimmten den Tag nach dem Sabbat unterschiedlich. An Pfingsten, dem fünfzigsten Tag der Festzählung, kam der Geist.
+- Gewicht: wichtig
+
+### Teil 11, Wochenfest: Die Ernte
+- Im Englischen steht: Pilgrims were in Jerusalem “from every nation under heaven” […] The harvest feast became the first great harvest of the nations.
+- Problem: Apostelgeschichte 2,5 nennt gottesfürchtige Juden, die in Jerusalem wohnten; ob alle Pilger waren, sagt der Text nicht. Vers 10 nimmt Proselyten hinzu. Die weltweite Herkunft weist auf die kommende Mission, aber Pfingsten selbst ist noch nicht die allgemeine Aufnahme der Heidenchristen; diese wird besonders in Apostelgeschichte 10 und 15 erzählt. Römer 8,23 bezeichnet die Gabe des Geistes als Erstlinge der künftigen leiblichen Erlösung, nicht unmittelbar die dreitausend Bekehrten.
+- Beleg: Apostelgeschichte 2,5–11.41; 10,44–48; 15,7–11; Römer 8,18–25.
+- Vorschlag EN: Jews and proselytes from many nations were in Jerusalem, and about three thousand were added that day. The feast became a striking first harvest, foreshadowing the gospel's spread to all nations. Paul calls the Spirit the firstfruits of our final redemption (Romans 8:23).
+- Vorschlag DE: Juden und zum Judentum Übergetretene aus vielen Völkern waren in Jerusalem, und etwa dreitausend Menschen kamen an diesem Tag hinzu. Das Fest wurde zu einer bemerkenswerten ersten Ernte, die auf die Ausbreitung des Evangeliums zu allen Völkern vorauswies. Paulus nennt den Geist die Erstlingsgabe unserer endgültigen Erlösung (Römer 8,23).
+- Gewicht: wichtig
+
+### Teil 11, Ein Frühling, ein Evangelium
+- Im Englischen steht: God wrote the dates of the gospel into Israel’s farming year more than a thousand years before. No clever reader invented that pattern.
+- Problem: Passah und Pfingsten sind ausdrücklich mit den neutestamentlichen Ereignissen verbunden; Christus als Erstlingsfrucht ebenfalls. Die genaue Übereinstimmung der Termine der Garbe und der Auferstehung ist ohne Entscheidung der Kalenderfrage nicht erwiesen. Die Einheit der Heilsgeschichte kann ohne überzogene Gewissheit der einzelnen Datumskorrespondenz bekannt werden. Auch heute wird beim jüdischen Seder der Auszug erzählt, aber nicht gewöhnlich ein Passahlamm geopfert oder gegessen; das Beispiel sagt nicht, dass es gegessen wurde und ist so plausibel.
+- Beleg: 1. Korinther 5,7; 15,20.23; Apostelgeschichte 2,1; 3. Mose 23,10–16.
+- Vorschlag EN: The New Testament itself connects Christ with Passover and with the firstfruits, and tells us that the Spirit came at Pentecost. The pattern is deeply rooted in the biblical story, even where the exact calendar correspondence remains debated. We see here the hand of the God who rules history.
+- Vorschlag DE: Das Neue Testament selbst verbindet Christus mit dem Passah und mit den Erstlingen. Und es berichtet, dass der Geist an Pfingsten kam. Dieses Muster ist tief in der biblischen Geschichte verwurzelt, auch wo die genaue Übereinstimmung der Daten umstritten bleibt. Hier erkennen wir die Hand Gottes, der die Geschichte lenkt.
+- Gewicht: wichtig
