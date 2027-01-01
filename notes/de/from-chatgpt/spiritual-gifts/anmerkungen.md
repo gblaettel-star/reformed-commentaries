@@ -129,3 +129,103 @@
 - Beleg: 1. Petrus 4,9–10, 1. Korinther 3,5–7, 12,22–26.
 - Vorschlag: EN Imagine a young mother who thinks she has no gift. A friend asks her, ‘Have you noticed how many newcomers feel free to ask their questions at your kitchen table?’ DE Stell dir eine junge Mutter vor, die meint, sie habe keine Gabe. Eine Freundin fragt sie: ‹Ist dir schon aufgefallen, wie viele Neue sich an deinem Küchentisch trauen, ihre Fragen zu stellen?›
 - Gewicht: kleiner Hinweis
+
+## Teil 2
+
+### Teil 2, Ein Leib, viele Glieder
+- Im Englischen steht: Paul hears both voices in Corinth, and in 1 Corinthians 12 he answers each of them with the gospel.
+- Problem: Paulus lässt in einem Gedankenexperiment Körperteile sprechen. V. 15–16 beginnen bedingt, V. 21 verneint, dass die Glieder so reden können. Die Formulierungen sind keine protokollierten Stimmen aus Korinth. Vor allem kann ein Mensch nach wirklicher Ausgrenzung sagen, er gehöre nicht dazu. Der Einstieg lässt ihn dann als Gefahr für die Gemeinde erscheinen, noch bevor er den Trost von V. 18 hört.
+- Beleg: 1. Korinther 12,12–21.25–27, zur tatsächlichen Beschämung 11,22.
+- Vorschlag: EN Paul imagines two voices. To those who fear they do not belong he gives assurance. To those who think they can dispense with others he gives a warning. DE Paulus lässt zwei Stimmen zu Wort kommen. Wer fürchtet, nicht dazuzugehören, dem spricht er Mut zu. Wer meint, ohne die anderen auszukommen, den warnt er.
+- Gewicht: wichtig
+
+### Teil 2, Wenn der Neid spricht
+- Im Englischen steht: Notice who the foot compares itself with.
+- Problem: Hand und Fuss sind vergleichbare Gliedmassen, aber nicht die nächsten Nachbarn. Die Nähe von Ohr und Auge lässt sich nicht ohne Weiteres auf das erste Paar übertragen. Weder Neid noch der Wunsch, selbst Hand zu sein, wird genannt. Der Vergleich mit einem ähnlichen Menschen bleibt eine gute mögliche Anwendung. Auch die vermeintliche Folgsamkeit der Kinder ist kein Mass für die Begabung der Mutter.
+- Beleg: 1. Korinther 12,15–19. In 3,3 nennt Paulus Neid und Streit tatsächlich, aber nicht als Erklärung für jede Unsicherheit.
+- Vorschlag: EN The foot compares itself with the hand, the ear with the eye. Sometimes envy creeps in when we compare ourselves with someone whose work is much like ours. DE Der Fuss vergleicht sich mit der Hand, das Ohr mit dem Auge. Manchmal schleicht sich Neid ein, wenn wir uns mit jemandem vergleichen, der eine ähnliche Aufgabe hat wie wir.
+- Gewicht: wichtig
+
+### Teil 2, Wenn der Neid spricht
+- Im Englischen steht: Second, your place was chosen.
+- Problem: V. 18 trägt die Zusage, dass Gott den Gliedern ihren Platz im Leib gibt. Er erklärt damit nicht jede gegenwärtige Verteilung von Aufgaben in einer Ortsgemeinde für Gottes unabänderliche Entscheidung. Für übergangene Geschwister kann gerade das ein wichtiger Unterschied sein. Der Trostpreis ist ein schönes Bild, das ich behalten würde.
+- Beleg: 1. Korinther 12,11.18.27–31 und 14,1.12.
+- Vorschlag: EN God has given you a place in the body. If others have missed what you could contribute, that does not mean God has overlooked you. DE Gott hat dir einen Platz im Leib gegeben. Wenn andere übersehen haben, was du beitragen könntest, hat Gott dich deswegen nicht übersehen.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Wenn der Stolz spricht
+- Im Englischen steht: Those with money and striking gifts were concluding that the rest were optional.
+- Problem: Die Demütigung beim Mahl ist belegt. Paulus sagt sogar, dass einer betrunken ist, während ein anderer hungert. Dass die Wohlhabenden zugleich die auffälligsten Gaben besassen und bewusst auf andere verzichten wollten, steht nirgends. Die beiden Abschnitte lassen sich ohne diese Identifizierung verbinden. Die doppelte Frage in 11,22 macht das Gewicht deutlich. Wer die Armen beschämt, verachtet Gottes Gemeinde.
+- Beleg: 1. Korinther 11,17–22.33–34 und 12,21–26.
+- Vorschlag: EN At the Lord’s Supper some humiliated those who had nothing. We can treat others with that same contempt when we act as though only conspicuous gifts matter. DE Beim Abendmahl beschämten manche diejenigen, die nichts hatten. Dieselbe Verachtung können wir anderen zeigen, wenn wir so tun, als zählten nur auffällige Gaben.
+- Gewicht: wichtig
+
+### Teil 2, Wenn der Stolz spricht
+- Im Englischen steht: The judgment of weakness is ours, not God’s.
+- Problem: Scheinen markiert die menschliche Wahrnehmung, erklärt aber nicht jede Schwäche zur Täuschung. Ein Organ kann verletzlich und lebenswichtig zugleich sein. In V. 23–24 kommen die weniger angesehenen und die schambedeckten Körperteile hinzu. Gott gleicht fehlende Ehre aus. Das Ziel ist gegenseitige Sorge, nicht ein Wechsel der Stars. Auch wer tatsächlich schwach bleibt, braucht seine Unentbehrlichkeit nicht erst zu beweisen.
+- Beleg: 1. Korinther 12,22–26, 1,26–29 und 2. Korinther 12,9–10.
+- Vorschlag: EN What looks weaker to us may need special protection. Paul’s point is that we cannot do without it. God gives greater honour where it was lacking so that we care for one another. DE Was uns schwächer erscheint, braucht vielleicht besonderen Schutz. Paulus sagt, dass wir gerade darauf nicht verzichten können. Gott gibt mehr Ehre, wo sie fehlte, damit wir füreinander sorgen.
+- Gewicht: wichtig
+
+### Teil 2, Gaben, die kaum jemand bemerkt
+- Im Englischen steht: Its verb turns up when Paul tells the Ephesian elders that “we must help the weak” (Acts 20:35).
+- Problem: Die Verbindung ist richtig. In 1. Korinther 12,28 steht der Plural antilēmpseis, im Neuen Testament nur hier. In Apostelgeschichte 20,35 steht das verwandte Verb antilambanesthai. Dort macht Paulus die Unterstützung der Schwachen an eigener Arbeit und am Geben fest. Das illustriert den Dienst, ohne den Plural als technisches Wort für ein bestimmtes Amt oder als ausschliesslich finanzielle Hilfe zu definieren.
+- Beleg: [ἀντίλημψις](https://biblehub.com/greek/484.htm) und [ἀντιλαμβάνομαι](https://biblehub.com/greek/482.htm), Apostelgeschichte 20,33–35.
+- Vorschlag: EN Paul uses a related verb when he reminds the Ephesian elders how he worked with his own hands to help the weak. DE Ein verwandtes Wort gebraucht Paulus, als er die Ältesten von Ephesus daran erinnert, wie er mit eigenen Händen arbeitete, um den Schwachen zu helfen.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Gaben, die kaum jemand bemerkt
+- Im Englischen steht: God lists the person who quietly holds things up in the same breath as miracles.
+- Problem: Der schöne Satz stimmt als Bild. In der Liste stehen allerdings Hilfeleistungen, nicht ausdrücklich eine Person. Auch die Reihenfolge ist absichtlich markiert. Auf erstens, zweitens und drittens folgt zweimal sodann. Manche sehen die Abfolge der Gemeindegründung, andere einen Vorrang der Dienste, die durch verständliches Reden aufbauen. 14,5 stützt die unterschiedliche Bedeutung für den konkreten Aufbau. Eine lückenlose Rangfolge aller weiteren Dienste folgt so wenig wie eine Rangfolge des Wertes der Personen.
+- Beleg: 1. Korinther 12,18–28.31 und 14,3–5.12.19, vgl. [Working Preacher zu 12,27–31](https://www.workingpreacher.org/commentaries/revised-common-lectionary/third-sunday-after-epiphany-3/commentary-on-1-corinthians-1212-31a-5).
+- Vorschlag: EN Paul gives apostles, prophets and teachers a particular place in that order. Yet in the very list that names miracles he also names everyday help. The priority of a task does not measure the worth of a person. DE Paulus hebt in dieser Reihenfolge Apostel, Propheten und Lehrer hervor. Doch in derselben Liste, in der er Wunder nennt, steht auch die alltägliche Hilfe. Der Vorrang einer Aufgabe bestimmt nicht den Wert eines Menschen.
+- Gewicht: wichtig
+
+### Teil 2, Gaben, die kaum jemand bemerkt
+- Im Englischen steht: Giving is meant to be done so secretly that your left hand does not know what your right hand is doing (Matthew 6:3).
+- Problem: Matthäus 6 richtet sich gegen das Geben um des Beifalls willen. Die zugespitzte Rede von den Händen gilt dem Almosen. Sie verlangt keine ausnahmslose Geheimhaltung jeder Gabe und schon gar keine undurchsichtige Verwaltung von Gemeindegeldern. Den Kontrast zu Matthäus 5,16 entscheidet die Frage, wer gelobt werden soll.
+- Beleg: Matthäus 5,16 und 6,1–4, 2. Korinther 8,18–21.
+- Vorschlag: EN When you give to someone in need, Jesus says, do it so quietly that even your other hand need not know. You do not need an audience. DE Wenn du einem Bedürftigen etwas gibst, sagt Jesus, tu es so still, dass nicht einmal die andere Hand davon wissen muss. Du brauchst keine Zuschauer.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Gaben, die kaum jemand bemerkt
+- Im Englischen steht: Heaven keeps the records that the church forgets.
+- Problem: Das Bild ist einprägsam. Hebräer 6,10 sagt etwas Persönlicheres. Gott vergisst den aus Liebe zu seinem Namen geleisteten und noch andauernden Dienst nicht. Der Verfasser selbst hat ihn sehr wohl wahrgenommen. Es geht nach der ernsten Warnung um Ermutigung zum Ausharren, nicht um ein Verdienstkonto. Auch die Gemeinde darf das Beispiel des Verfassers nachahmen und ausdrücklich danken.
+- Beleg: Hebräer 6,4–12, besonders der Wechsel in V. 9.
+- Vorschlag: EN Even when we forget to thank someone, God remembers the love shown for his name in serving his people. DE Auch wenn wir vergessen, jemandem zu danken, vergisst Gott die Liebe nicht, die sich im Dienst an seinem Volk zeigt und ihm selbst gilt.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Das Haupt, das selbst das schwache Glied war
+- Im Englischen steht: Because that is exactly what he did with his Son.
+- Problem: Hier würde ich Überschrift und Begründung unbedingt ändern. Die Vorlage sagt weak member, nicht weakest member. Aber schon das vermischt zwei Bilder. In 1. Korinther 12,21 ist der Kopf im Vergleich selbst auf die Füsse angewiesen. Paulus identifiziert ihn dort nicht mit Christus. In Epheser 4 ist Christus das Haupt, von dem her der ganze Leib wächst. 2. Korinther 13,4 bestätigt die wirkliche Schwachheit am Kreuz, nicht die Rolle Jesu als schwaches Gemeindeglied. 1. Korinther 12,25 nennt als Ziel bereits die gegenseitige Sorge.
+- Beleg: 1. Korinther 12,21–27, Epheser 4,15–16, 2. Korinther 13,3–4, Philipper 2,3–11.
+- Vorschlag: EN The Lord who was crucified in weakness. When we honour those others despise, we follow the example of our Lord. He humbled himself even to death on a cross, and God exalted him. DE Der Herr, der in Schwachheit gekreuzigt wurde. Wenn wir Menschen ehren, die andere verachten, folgen wir dem Vorbild unseres Herrn. Er erniedrigte sich bis zum Tod am Kreuz, und Gott hat ihn erhöht.
+- Gewicht: wichtig
+
+### Teil 2, Das Haupt, das selbst das schwache Glied war
+- Im Englischen steht: On the cross he was the least presentable member of the human race: stripped, mocked and hung outside the city among criminals.
+- Problem: Die konkreten Angaben zu Kleidern, Spott, Ort und Mitgekreuzigten sind belegt. Die Superlative über die ganze Menschheit und das Übersehenwerden gehen über die Texte hinaus. Verachtung ist zudem etwas anderes als fehlende Aufmerksamkeit. Der englische Übergang von body zu him kann verschleiern, dass Gott den gekreuzigten Jesus leiblich auferweckte. Philipper 2,9 spricht von Erhöhung und knüpft das Darum an den Gehorsam bis zum Tod. Die Auferweckung wird dort nicht gesondert erzählt.
+- Beleg: Jesaja 53,2–3, Markus 15,24–32, Hebräer 13,12, Apostelgeschichte 2,32–33, Philipper 2,8–9.
+- Vorschlag: EN They stripped Jesus, mocked him and crucified him outside the city between criminals. God raised this very Jesus bodily from the dead and exalted him. DE Sie nahmen Jesus die Kleider, verspotteten ihn und kreuzigten ihn vor der Stadt zwischen Verbrechern. Eben diesen Jesus hat Gott leiblich von den Toten auferweckt und erhöht.
+- Gewicht: wichtig
+
+### Teil 2, Das Haupt, das selbst das schwache Glied war
+- Im Englischen steht: When you seat the awkward newcomer beside you, or thank the person who cleans the toilets, you are acting out the resurrection.
+- Problem: Die Auferstehung wird hier unvermittelt zum Bild für freundliches Verhalten. Die nähere Brücke ist die Gesinnung Christi in Philipper 2. Auch das Etikett awkward stellt den Gast als Problem dar. Vielleicht erschwert es ihm gerade unsere eingespielte Runde, Anschluss zu finden.
+- Beleg: Philipper 2,1–5 und Römer 15,7, vgl. 1. Korinther 15,58 zum Zusammenhang von Auferstehung und Dienst.
+- Vorschlag: EN When you make room beside you for someone who knows nobody, or thank the person who cleans the toilets, you are learning to see others as Christ does. DE Wenn du neben dir Platz für jemanden machst, der noch niemanden kennt, oder dem Menschen dankst, der die Toiletten putzt, lernst du, andere mit den Augen Christi zu sehen.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Wenn das Vergleichen aufhört
+- Im Englischen steht: Timothy Keller often pointed out, from this same letter, that the gospel does not make us think more of ourselves or less of ourselves: it frees us to think of ourselves less.
+- Problem: Der Gedanke ist bei Keller nachweisbar. Er entwickelt ihn anhand von 1. Korinther 3,21 bis 4,7, nicht als unmittelbare Auslegung des Leibbilds. Im Zentrum steht die Freiheit von menschlichen Urteilen, auch vom eigenen Urteil, weil dem Herrn das letzte Wort gehört. Der Satz im Lesetext ist eine sinngemässe Wiedergabe. Die Verbindung mit Lewis ist kein Grund, die pointierte Formulierung als wörtliches Lewis-Zitat auszugeben.
+- Beleg: Timothy Keller, [The Freedom of Self-Forgetfulness, S. 32](https://www.wacmm.org/Timothy-Keller-The-Freedom-of-Self-Forgetfulness.pdf#page=32), deutsch [Vom Glück, selbstlos zu leben](https://www.adeo-verlag.de/vom-glueck-selbstlos-zu-leben.html), 1. Korinther 4,3–7.
+- Vorschlag: EN Reflecting on 1 Corinthians 3:21–4:7, Timothy Keller explains how the gospel frees us from constantly assessing ourselves. The Lord has the final word. DE Timothy Keller hat oft darauf hingewiesen, dass das Evangelium uns davon befreit, uns ständig selbst zu beurteilen. Er zeigt an 1. Korinther 3,21–4,7, dass der Herr das letzte Wort hat.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Das Heft neben dem Sessel
+- Im Englischen steht: When she died, the children’s workers found the notebook by her chair, years of names and dates and answered prayers in a shaky hand.
+- Problem: Das Heft mit Gebetserhörungen ist eine berührende, aber aus der Vorlage nicht verifizierbare Geschichte. Falls sie erfunden ist, bitte als Beispiel einführen. Wichtiger noch ist die ungewollte Pointe. Die Frau scheint ihren Wert nun durch einen anderen Dienst zu beweisen. Wer betet für sie, wer besucht sie und wer kümmert sich um die Treppe? Gerade die Gegenseitigkeit in V. 25–26 fordert die Gemeinde heraus.
+- Beleg: 1. Korinther 12,22–26, 1. Timotheus 5,3–5.16.
+- Vorschlag: EN Imagine an older woman who can no longer climb the stairs to the church hall. She prays for the children by name. Who visits her? Could we meet where she can join us? Even on days when she cannot pray, she belongs. DE Stell dir eine ältere Frau vor, die die Treppe zum Gemeindesaal nicht mehr schafft. Sie betet für die Kinder und nennt jedes beim Namen. Wer besucht sie? Könnten wir uns dort treffen, wo sie dabei sein kann? Auch an Tagen, an denen sie nicht beten kann, gehört sie dazu.
+- Gewicht: wichtig
