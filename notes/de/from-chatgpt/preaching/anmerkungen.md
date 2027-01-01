@@ -29,3 +29,96 @@
 - Beleg: 1. Thessalonicher 1,1.5 und 2,2–4.9.13–14. Galater 1,8. Apostelgeschichte 17,11.
 - Vorschlag: EN The Thessalonians received the gospel Paul and his companions brought as God’s own word. Today God addresses us through that same message as Scripture is faithfully explained. We test the preacher’s words by Scripture. DE Die Thessalonicher nahmen das Evangelium, das Paulus und seine Mitarbeiter ihnen brachten, als Gottes eigenes Wort auf. Durch dieselbe Botschaft spricht Gott heute zu uns, wo die Schrift treu ausgelegt wird. An ihr prüfen wir die Worte des Predigers.
 - Gewicht: wichtig
+
+## Teil 1
+
+### Teil 1, Die Wörter für Verkündigung
+- Im Englischen steht: The New Testament uses several words for this work.
+- Problem: Die Bedeutungen stimmen als Beispiele. Kēryssō bezeichnet öffentliches Verkündigen, euangelizomai das Überbringen guter Nachricht. Didaskō, dialegomai, parakaleō und martyreō bezeichnen Lehren, Erörtern, Ermahnen oder Ermutigen und Bezeugen. Nicht alle sind Fachwörter für die Gemeindepredigt. Gerade parakaleō kann auch trösten. Der Herold erklärt die Bindung an den Auftrag, nicht jede Einzelheit des Dienstes.
+- Beleg: Markus 1,14–15. Lukas 4,18. Apostelgeschichte 17,2–3 und 20,20–24. 1. Thessalonicher 5,14.
+- Vorschlag: EN The same preacher may proclaim good news, reason from Scripture, teach, urge and encourage. The needs of the hearers help him see which is called for. DE Derselbe Prediger kann gute Nachricht verkünden, aus der Schrift Gründe darlegen, lehren, ermahnen und ermutigen. Was seine Hörer brauchen, hilft ihm zu erkennen, was gerade nötig ist.
+- Gewicht: kleiner Hinweis
+
+### Teil 1, Wer wird zur Versöhnung gerufen?
+- Im Englischen steht: So preaching is both teaching and appeal.
+- Problem: Paulus spricht als beauftragter Gesandter. Man kann Vers 20 als Wiedergabe seines Rufes an die Welt aus Vers 19 lesen. Zugleich hören die Korinther selbst die Bitte in der zweiten Person. Der anschliessende Appell in 6,1 spricht dafür, sie nicht auszuklammern. Der Text erklärt weder die ganze Gemeinde zu Ungläubigen noch jeden Prediger zum Apostel. Gottes vorausgehendes Handeln in Christus trägt die Bitte.
+- Beleg: 2. Korinther 5,18–6,2 und 6,11–13.
+- Vorschlag: EN Paul shows the Corinthians how he pleads with people on Christ’s behalf. The appeal reaches them too. It rests on what God has already done in Christ to reconcile sinners to himself. DE Paulus zeigt den Korinthern, wie er im Auftrag Christi um Menschen wirbt. Seine Bitte gilt auch ihnen. Sie gründet in dem, was Gott in Christus getan hat, um Sünder mit sich zu versöhnen.
+- Gewicht: wichtig
+
+### Teil 1, Christus hören oder von ihm hören?
+- Im Englischen steht: Through the preacher’s voice, people hear Christ himself.
+- Problem: In Vers 14 ist der Genitiv hou bei akouō gut als gehörte Person zu verstehen. Dann hören Menschen Christus selbst durch den Boten. Die Übersetzung ‹von welchem› ist ebenfalls verbreitet. Vers 17 allein entscheidet die Frage nicht. Die englische Vorlage folgt der Lesart Christou, die gelieferte Elberfelder hat ‹Gottes Wort› entsprechend theou. Selbst bei Christou kommt die Botschaft über Christus als Sinn infrage. ‹Notice the last phrase› führt deutsche Leser daher an die falsche Stelle. Den Gedankengang von Sendung, Verkündigung, Hören, Glauben und Anrufen zeigen.
+- Beleg: Römer 10,8–17. [Textkritische Anmerkung zu Vers 17](https://classic.net.bible.org/verse.php/verse.php?book=Rom&chapter=10&verse=17). Epheser 2,17.
+- Vorschlag: EN Paul’s question in verse 14 can also be understood as asking how people can believe in someone they have not heard. We believe that as the gospel is faithfully proclaimed, Christ himself addresses us through his messengers. DE Die Frage in Vers 14 lässt sich auch so verstehen, dass die Menschen Christus selbst hören müssen, um an ihn zu glauben. Wir sind überzeugt, dass Christus selbst uns durch seine Boten anspricht, wenn sie sein Evangelium treu verkündigen.
+- Gewicht: wichtig
+
+### Teil 1, Der Auftrag in Lukas 10
+- Im Englischen steht: Jesus said to those he sent, “The one who hears you hears me” (Luke 10:16).
+- Problem: Das Wort gilt zunächst den in Vers 1 ausgesandten Jüngern, die Jesu Kommen vorbereiten und seine Königsherrschaft ankündigen. Wer einem heutigen Prediger widerspricht, verwirft damit nicht automatisch Christus. Diese Grenze gehört gerade neben die starke Aussage über das Hören.
+- Beleg: Lukas 10,1–16. Apostelgeschichte 17,11. Galater 1,8.
+- Vorschlag: EN Jesus said this to the disciples he sent ahead of him. Today too, the authority belongs to his message. We test the messenger’s words by Scripture. DE Jesus sagte das den Jüngern, die er vor sich hersandte. Auch heute liegt die Vollmacht in seiner Botschaft. Was der Bote sagt, prüfen wir an der Schrift.
+- Gewicht: wichtig
+
+### Teil 1, Bullingers Satz
+- Im Englischen steht: Heinrich Bullinger’s Second Helvetic Confession of 1566 says, “The preaching of the Word of God is the Word of God.”
+- Problem: 1566 ist das Veröffentlichungsjahr. Die Formel steht in Kapitel I als Zwischenüberschrift. Der Absatz spricht von der Verkündigung dieses Schriftwortes durch rechtmässig berufene Prediger und schliesst ein anderes, neu vom Himmel erwartetes Wort aus. Die Unabhängigkeit vom moralischen Wert des Boten entschuldigt keinen Amtsmissbrauch. Der belegte deutsche Wortlaut steht bereits im Lesetext.
+- Beleg: [Zweites Helvetisches Bekenntnis, TVZ, Kapitel I, S. 11](https://www.tvz-verlag.ch/_files_media/leseproben/9783290171919.pdf#page=11).
+- Vorschlag: EN A heading in chapter one of the Second Helvetic Confession reads, ‘The preaching of the Word of God is the Word of God.’ The paragraph speaks of proclaiming Scripture and rules out waiting for another word from heaven. DE Eine Zwischenüberschrift im ersten Kapitel des Zweiten Helvetischen Bekenntnisses lautet: ‹Die Predigt des Wortes Gottes ist Gottes Wort.› Der folgende Absatz spricht von der Verkündigung der Schrift und schliesst aus, dass wir ein weiteres Wort vom Himmel erwarten sollen.
+- Gewicht: wichtig
+
+### Teil 1, Der Grosse Westminster-Katechismus
+- Im Englischen steht: The Westminster Larger Catechism (Question 155) says that the Spirit of God makes the reading, but especially the preaching, of the word an effectual means of enlightening, convincing and humbling sinners, of driving them out of themselves and drawing them to Christ, and of building believers up in grace and comfort.
+- Problem: Die Wiedergabe ist eine zutreffende Auswahl aus Antwort 155. Ausgelassen sind unter anderem die Umgestaltung in Christi Bild und die Stärkung gegen Versuchungen. Gerade für Hörer lohnt sich eines dieser konkreten Ziele. Die Antwort ist kein Versprechen einer spürbaren Wirkung jeder einzelnen Predigt.
+- Beleg: [Grosser Westminster-Katechismus, Frage 155](https://www.opc.org/documents/LC_handouts/WLC_bulletin_inserts.pdf#page=71).
+- Vorschlag: EN Among other things, the Spirit uses preaching to draw us to Christ, make us more like him and strengthen us against temptation. DE Durch die Predigt zieht der Geist uns unter anderem zu Christus, macht uns ihm ähnlicher und stärkt uns in Versuchungen.
+- Gewicht: kleiner Hinweis
+
+### Teil 1, Was erscheint töricht?
+- Im Englischen steht: He chose this one, and he chose it partly because it looks weak. “For since, in the wisdom of God, the world did not know God through wisdom, it pleased God through the folly of what we preach to save those who believe” (1 Corinthians 1:21).
+- Problem: Die Überschrift und die Elberfelder können den Eindruck erwecken, Gott habe vor allem eine unzeitgemässe Redeform gewählt. Kērygma bezeichnet hier im Zusammenhang besonders den verkündigten Inhalt. Die Verse 18 und 23 benennen das Anstössige, den gekreuzigten Messias. Der bisherige Abschnitt lässt ausgerechnet ihn ungenannt. Damit fehlt auch die gute Nachricht für Leser, die noch nicht glauben.
+- Beleg: 1. Korinther 1,18–25.30–31 und 2,1–5.
+- Vorschlag: EN What sounded foolish was above all the message itself. Paul announced a crucified Messiah. The very cross that looked like defeat is where God acted to save those who trust Christ. DE Töricht klang vor allem die Botschaft selbst. Paulus verkündigte einen gekreuzigten Messias. Gerade am Kreuz, das wie eine Niederlage aussah, hat Gott gehandelt, um Menschen zu retten, die Christus vertrauen.
+- Gewicht: wichtig
+
+### Teil 1, Redekunst und Geist
+- Im Englischen steht: Paul came to Corinth, a city that loved polished speakers, and refused to compete with them: “my speech and my message were not in plausible words of wisdom, but in demonstration of the Spirit and of power, so that your faith might not rest in the wisdom of men but in the power of God” (1 Corinthians 2:4–5).
+- Problem: Die Gemeinde schätzte offenkundig menschliche Weisheit. Eine Vorliebe der ganzen Stadt oder einen konkreten Wettbewerb erzählt Paulus hier nicht. Sein Ziel in Vers 5 ist der Grund des Glaubens. Sorgfältige Argumentation und verständliche Sprache widersprechen dem nicht. Wie genau sich die Kraft zeigte, legt der Vers nicht abschliessend fest.
+- Beleg: 1. Korinther 1,10–17 und 2,1–5. Apostelgeschichte 18,4.
+- Vorschlag: EN In Corinth Paul refused to make his own eloquence the ground of anyone’s faith. He wanted his hearers to depend on God’s power. DE In Korinth wollte Paulus auf keinen Fall, dass der Glaube seiner Hörer auf seiner Redekunst beruhte. Sie sollten sich auf Gottes Kraft verlassen.
+- Gewicht: kleiner Hinweis
+
+### Teil 1, Was Gottes Wort ausrichtet
+- Im Englischen steht: And it never fails in what God intends: “it shall not return to me empty” (Isaiah 55:11).
+- Problem: Jeremia stellt Gottes Wort den Träumen falscher Propheten gegenüber. Jesaja verheisst Gottes wirksames Wort im Zusammenhang mit Umkehr, Vergebung und freudigem Auszug. Der Erfolg gehört zu Gottes Absicht. Das garantiert weder die Richtigkeit jeder Anwendung noch die vom Prediger erhoffte sofortige Bekehrung. Für einen Bruder, der nach Monaten wieder predigt und kaum Rückmeldungen erhält, ist diese Unterscheidung entlastend.
+- Beleg: Jeremia 23,25–32. Jesaja 55,6–13. Römer 10,16.
+- Vorschlag: EN God promises that his word will accomplish his purpose. The preacher can trust that promise even when he cannot yet see what God is doing. DE Gott verheisst, dass sein Wort ausrichtet, was er damit vorhat. Darauf darf der Prediger vertrauen, auch wenn er noch nicht sieht, was Gott tut.
+- Gewicht: wichtig
+
+### Teil 1, Esra und die Leviten
+- Im Englischen steht: One of the earliest pictures of preaching comes after the exile.
+- Problem: Ein frühes Beispiel öffentlicher Lesung mit Erklärung ist treffend. Die zeitliche Rangfolge ist unklar, weil schon Mose das Gesetz auslegte. Nehemia 8 beschreibt mehrere Beteiligte und keine einzelne heutige Predigt. Das ermutigt gerade Gemeinden, in denen mehrere Brüder den Dienst teilen.
+- Beleg: 5. Mose 1,5. Nehemia 8,1–8.
+- Vorschlag: EN After the exile we see a vivid example of public reading and explanation. Ezra read the Law and the Levites helped the people understand it. DE Nach der Verbannung sehen wir anschaulich, wie Gottes Wort öffentlich vorgelesen und erklärt wurde. Esra las das Gesetz vor, und die Leviten halfen dem Volk, es zu verstehen.
+- Gewicht: kleiner Hinweis
+
+### Teil 1, Tränen und Freude
+- Im Englischen steht: And the people wept, then rejoiced, because they had understood.
+- Problem: Vers 9 verbindet die Tränen mit dem Hören. Vers 12 begründet die Freude ausdrücklich mit dem Verstehen. Dazwischen steht die Ermutigung, den heiligen Tag zu feiern und Essen zu teilen. Vers 9 nennt Nehemia, Esra und die Leviten. Vers 10 wechselt zu einer nicht namentlich bezeichneten Einzelperson. Nehemia ist plausibel, aber der Vers nennt ihn nicht nochmals ausdrücklich.
+- Beleg: Nehemia 8,9–12. Vgl. ‹Der Gottesdienst und der Tag des Herrn›, Teil 3.
+- Vorschlag: EN The people wept as they heard the Law. Their leaders urged them to celebrate and share their food. They rejoiced because they understood what they had been told. DE Als das Volk das Gesetz hörte, weinte es. Die Leiter ermutigten die Menschen, zu feiern und ihr Essen zu teilen. Sie freuten sich, weil sie verstanden hatten, was man ihnen gesagt hatte.
+- Gewicht: wichtig
+
+### Teil 1, Der letzte Brief
+- Im Englischen steht: Paul’s last letter gives Timothy a solemn charge, made “in the presence of God and of Christ Jesus, who is to judge the living and the dead” (2 Timothy 4:1).
+- Problem: Der Brief zeichnet eine Abschiedssituation. Eine vollständige Chronologie aller Briefe lässt sich daraus nicht gewinnen. Die Ernsthaftigkeit trägt die Nähe des Todes, nicht der Nachweis, dass Paulus danach keine Zeile mehr schrieb.
+- Beleg: 2. Timotheus 4,1–8.16–18.
+- Vorschlag: EN As he faces death, Paul solemnly charges Timothy to preach the word. DE Im Angesicht des Todes gibt Paulus Timotheus den feierlichen Auftrag, das Wort zu predigen.
+- Gewicht: kleiner Hinweis
+
+### Teil 1, Gott redet im Sohn
+- Im Englischen steht: He still speaks that finished word by his Spirit, through ordinary people with Bibles open.
+- Problem: Hebräer 1 betont die einzigartige Stellung des Sohnes als Erben und Schöpfungsmittler. Der Satz über das abgeschlossene Wort und seine heutige Verkündigung ist eine begründbare Zusammenschau, nicht der unmittelbare Inhalt von 1,1–2. Hebräer 2 zeigt die Überlieferung durch die ersten Hörer. In 3,7 redet der Geist gegenwärtig durch das geschriebene Psalmwort. Das ist die stärkere Brücke zum heutigen Hörer.
+- Beleg: Hebräer 1,1–3 und 2,1–4 und 3,7–15. 1689, 1.1.
+- Vorschlag: EN God has spoken decisively in his Son. Hebrews later introduces the words of a written psalm as the Holy Spirit speaking today. We listen for that voice as Scripture is explained, without expecting a new revelation. DE Gott hat in seinem Sohn sein entscheidendes Wort gesprochen. Später lässt der Hebräerbrief den Heiligen Geist durch einen geschriebenen Psalm zu uns heute reden. Auf diese Stimme hören wir, wenn die Schrift erklärt wird. Eine neue Offenbarung erwarten wir dabei nicht.
+- Gewicht: wichtig
