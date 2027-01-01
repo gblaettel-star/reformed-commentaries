@@ -128,3 +128,84 @@ Die dreizehn Gruppen entsprechen den dreizehn Kapiteln der Vorlage. Die Zahl bes
 **EN** Perhaps you read about election and wonder whether your faith is strong enough. Notice where Paul begins in Ephesians 1:3–5. He looks to Christ and praises the Father for what he has given us in his Son. When you are afraid, begin where Paul begins.
 
 **DE** Vielleicht liest du von der Erwählung und fragst dich, ob dein Glaube stark genug ist. Achte darauf, wo Paulus in Epheser 1,3–5 ansetzt. Er schaut auf Christus und lobt den Vater für das, was er uns in seinem Sohn geschenkt hat. Wenn dir bange ist, fang dort an, wo Paulus anfängt.
+
+## Teil 2 – Lutheraner
+
+### Teil 2, Was 1517 feststeht
+- Im Englischen steht: He meant to call the church back to the gospel he had rediscovered in Romans: the righteousness of God is not the standard that condemns us but the gift that saves us.
+- Problem: Das vorsichtige ‹soll› beim Thesenanschlag ist angemessen. Die 95 Thesen zielen unmittelbar auf Ablass und Busse. Sie setzen nicht nachweislich die ganze 1545 geschilderte Einsicht bereits voraus. Die Forschung diskutiert einen längeren Erkenntnisweg. Luther beschreibt die gefürchtete Gerechtigkeit genauer als die Gerechtigkeit, mit der Gott Sünder straft.
+- Beleg: [EKD, 95 Thesen samt Text](https://www.ekd.de/glauben/e-wie-evangelisch/95-Thesen-10864.htm); [Sächsische Biografie, Martin Luther](https://saebi.isgv.de/files/saebi/pdf/2749_Martin_Luther_%281483-1546%29.pdf#page=3); [Luthers Vorrede, WA 54, 185–186](https://www.inlibra.com/document/download/pdf/uuid/36b3a2e1-8d66-34d9-8a22-81373513b144#page=93).
+- Vorschlag: EN Luther wanted to debate indulgences, not found a new church. Looking back, he described how Romans 1:17 had changed his understanding of God’s righteousness. DE Luther wollte über den Ablass streiten und keine neue Kirche gründen. Rückblickend beschrieb er, wie Römer 1,17 sein Verständnis der Gerechtigkeit Gottes verändert hatte.
+- Gewicht: wichtig
+
+### Teil 2, Was die Gegenwartsform trägt
+- Im Englischen steht: The verb “revealed” is present tense: every time the good news is announced, the gift of God’s righteousness is held out again to the empty-handed sinner.
+- Problem: Die Form stimmt. Das griechische apokalyptetai ist hier Präsens Passiv. Die Aussage über jede einzelne Predigt folgt nicht allein aus der Zeitform. Sie ist eine Anwendung der Verbindung von Verkündigung und Glaube. Schon im nächsten Vers steht dasselbe Verb für die Offenbarung von Gottes Zorn.
+- Beleg: [Form zu Römer 1,17](https://biblehub.com/lexicon/romans/1-17.htm); Römer 1,16–18; 10,14–17.
+- Vorschlag: EN Paul speaks in the present tense. In the gospel God reveals his righteousness (Romans 1:16–17). So whenever we proclaim Christ we may invite sinners to receive this gift by faith. DE Paulus spricht in der Gegenwart. Im Evangelium offenbart Gott seine Gerechtigkeit (Römer 1,16–17). Darum dürfen wir, sooft wir Christus verkündigen, Sünder einladen, dieses Geschenk im Glauben anzunehmen.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Was der Prediger töten soll
+- Im Englischen steht: The preacher’s task is to kill with the law and raise with the gospel.
+- Problem: Ohne Erklärung kann ein Prediger darin die Aufforderung hören, Menschen psychisch zu brechen. Der Satz ist keine nachgewiesene wörtliche Lutherstelle. Lutherisch geht es um die Anklage des Gesetzes und den Trost des Evangeliums für das erschrockene Gewissen. Verzweifeln soll der Mensch an der eigenen Gerechtigkeit. Die Konkordienformel kennt daneben das Gesetz als Weisung für Gläubige. Reformierte kennen die Unterscheidung ebenfalls.
+- Beleg: [Konkordienformel, Solida Declaratio V](https://bookofconcord.org/solid-declaration/law-and-gospel/) und [VI](https://bookofconcord.org/solid-declaration/third-use-of-the-law/); Römer 3,19–24; 7,9–13; 8,1.
+- Vorschlag: EN The law puts an end to our hope of justifying ourselves. To the very person whose sin it exposes, the preacher must announce what Christ has done and the forgiveness he freely gives. DE Das Gesetz nimmt uns die Hoffnung, uns selbst rechtfertigen zu können. Gerade dem Menschen, dessen Sünde es aufdeckt, soll der Prediger sagen, was Christus für ihn getan hat und dass er ihm umsonst vergibt.
+- Gewicht: wichtig
+
+### Teil 2, Gerechtsprechung und Erneuerung
+- Im Englischen steht: It is forensic, external and complete: not the beginning of a process of becoming righteous, as Rome teaches, but an instant declaration.
+- Problem: Der Gegensatz trifft einen echten Unterschied, zeichnet Rom aber so, als lehre es nur einen allmählichen Prozess. Katholisch umfasst die Rechtfertigung Vergebung und innere Erneuerung, deren erste Gnade unverdient ist. Lutherisch wird das Urteil ganz auf Christi Gerechtigkeit gegründet. Die Erneuerung folgt, gehört aber nicht zum Grund dieses Urteils.
+- Beleg: [Konkordienformel III](https://bookofconcord.org/solid-declaration/righteousness-of-faith/); [Katechismus der Katholischen Kirche, 1989–1995, 2010](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_2/grace_and_justification.html); Römer 4,4–5.
+- Vorschlag: EN Lutherans and Reformed Christians understand justification as God’s complete verdict in the sinner’s favour on account of Christ. They distinguish it from the renewal that follows. Catholic teaching includes both forgiveness and inward renewal in justification and regards its initial grace as unmerited. DE Lutheraner und Reformierte verstehen Rechtfertigung als Gottes vollständigen Freispruch um Christi willen. Davon unterscheiden sie die Erneuerung, die darauf folgt. Nach katholischer Lehre gehören Vergebung und innere Erneuerung zur Rechtfertigung. Ihre erste Gnade könne niemand verdienen.
+- Gewicht: wichtig
+
+### Teil 2, Was Gott in der Taufe schenkt
+- Im Englischen steht: Infant baptism is kept, understood as a means by which God creates and sustains faith.
+- Problem: Richtig, aber so knapp, dass ein lutherischer Leser den eigentlichen Zuspruch vermissen dürfte. Die Bekenntnisse sprechen ausdrücklich von Vergebung und Rettung. Entscheidend ist das mit dem Wasser verbundene Wort. Den Glauben als Empfang der Verheissung zu nennen verhindert eine mechanische Lesart.
+- Beleg: [Augsburger Bekenntnis IX](https://bookofconcord.org/augsburg-confession/of-baptism/); [Luthers Kleiner Katechismus, Taufe, Fragen 2 und 3](https://www.velkd.de/schwerpunkte/theologie/bekenntnisse/kleiner-katechismus).
+- Vorschlag: EN Lutherans baptise infants because they believe that in baptism God joins his promise to the water, gives forgiveness and awakens faith. Faith receives what God promises. DE Lutheraner taufen Säuglinge, weil Gott nach ihrer Überzeugung in der Taufe seine Verheissung mit dem Wasser verbindet, Vergebung schenkt und Glauben weckt. Der Glaube empfange, was Gott verheisst.
+- Gewicht: wichtig
+
+### Teil 2, Marburg und das Brot des Lebens
+- Im Englischen steht: Jesus, “the bread of life” (John 6:35), gives himself to his people in the Supper.
+- Problem: Im Vers selbst stehen Kommen und Glauben parallel. Die lutherische Konkordienformel unterscheidet gerade das geistliche Essen in Johannes 6 vom sakramentalen Empfang. Für die Abendmahlsaussage empfiehlt sich ein direkter Beleg. ‹Konsubstantiation› ist eine Fremdbezeichnung, die lutherische Lehre spricht von sakramentaler Vereinigung.
+- Beleg: Johannes 6,35; 1. Korinther 10,16–17; 11,23–26; [Konkordienformel VII, besonders 35–38 und 61–63](https://bookofconcord.org/solid-declaration/the-holy-supper/); [lutherisches Lehrmaterial zur Fremdbezeichnung](https://communication.cph.org/hubfs/_education/2018/09/518592_Hallmarks%20of%20Lutheran%20Identity%20-%20TEACHING%20GUIDE.pdf#page=15).
+- Vorschlag: EN Jesus calls himself the bread of life and invites us to believe in him (John 6:35). In the Supper he gives us a share in his body and blood (1 Corinthians 10:16). Lutherans and Reformed Christians differ about how we receive this gift. DE Jesus nennt sich das Brot des Lebens und lädt uns ein, an ihn zu glauben (Johannes 6,35). Im Abendmahl gibt er uns Anteil an seinem Leib und Blut (1. Korinther 10,16). Wie wir diese Gabe empfangen, verstehen Lutheraner und Reformierte unterschiedlich.
+- Gewicht: wichtig
+
+### Teil 2, Zwei Reiche und zwei Regimente
+- Im Englischen steht: Beyond justification, Luther left the church the theology of the cross, the doctrine of vocation (all lawful work is a sacred calling), the two-kingdoms framework (church and state as distinct realms of God’s rule), and a hymn-singing tradition that gave us “A Mighty Fortress Is Our God”.
+- Problem: Kirche und Staat sind als Kurzform zu eng. Luther spricht auch von zwei Weisen, wie Gott regiert. Der Christ lebt zugleich unter beiden. Die Würde der Arbeit gründet im Dienst am Nächsten, nicht allein darin, dass eine Tätigkeit gesetzlich erlaubt ist.
+- Beleg: Luther, Von weltlicher Obrigkeit, wie weit man ihr Gehorsam schuldig sei, 1523, WA 11, 245–281; [EKD, Regimente](https://www.ekd.de/26981.htm); [Beruf und Dienst am Nächsten](https://www.ekd.de/070422_huber_wittenberg.htm).
+- Vorschlag: EN Luther distinguished God’s spiritual rule through the word from his temporal rule through law and public authority. Christians live under both and serve their neighbours in their daily callings. DE Luther unterschied Gottes geistliches Regieren durch sein Wort von seinem weltlichen Regieren durch Recht und Obrigkeit. Christen leben unter beiden und dienen ihren Nächsten in ihrem täglichen Beruf.
+- Gewicht: kleiner Hinweis
+
+### Quellenprüfung
+
+- Martin Luther als Augustiner-Eremit, Wittenberg und der 31. Oktober 1517 sind bei der [EKD](https://www.ekd.de/wer-ist-martin-luther-29667.htm) belegt. Zum Unterschied zwischen Veröffentlichung und persönlichem Thesenanschlag siehe die erste Anmerkung. Eine genaue Zahl von Jahren des inneren Ringens lässt sich daraus nicht ableiten.
+- Der berühmte Satz stammt aus der **lateinischen** Vorrede von 1545, WA 54, 186, im Abschnitt Zeilen 5–13. ‹Hic me prorsus renatum esse sensi, et apertis portis in ipsam paradisum intrasse.› [Lateinischer Text mit WA-Nachweis](https://www.inlibra.com/document/download/pdf/uuid/36b3a2e1-8d66-34d9-8a22-81373513b144#page=93). Im Lesetext eigene Übertragung aus dem Lateinischen, keine Rückübersetzung und kein vorgeblich deutscher Urtext. ‹Turmerlebnis› ist eine traditionelle Bezeichnung, keine Ortsangabe dieses Satzes.
+- Zum Glaubensartikel, mit dem die Kirche steht oder fällt, vgl. [Wittenberg Center for Reformation Studies](https://wittenbergcenter.de/articulus-stantis-et-cadentis-ecclesiae), mit Luthers verwandter Aussage zu Psalm 130,4, WA 40 III, 351,34–35. Die Kurzform nicht als wörtlichen Luther-Ausspruch ausgeben. Die erste Verwendung der späteren Formel habe ich nicht gesichert.
+- [Apologie des Augsburger Bekenntnisses XXIV,1](https://bookofconcord.org/defense/of-the-mass/) bezeugt die sonntägliche Feier für die dort beschriebenen Gemeinden. Daraus folgt keine einheitliche heutige Häufigkeit. ‹In, mit und unter› fasst die Wendungen in Konkordienformel VII,35 zusammen, kein durchgehendes wörtliches Lutherzitat.
+- Martin Luther, Huldrych Zwingli und Marburg 1529 sind belegt [bei der EKD](https://temp.ekd.de/aktuell/edi_2016_09_17_luther_marburg.html). Die Kreideszene mit ‹Hoc est corpus meum› findet sich beim [Hessischen Landesarchiv](https://landesarchiv.hessen.de/sites/landesarchiv.hessen.de/files/2022-12/archivnachrichten_1-2017.pdf#page=9). [Die historisch-kritische Max-Weber-Ausgabe](https://mwg-digital.badw.de/de/antikritisches-schlusswort/) formuliert vorsichtig. Einen zeitgenössischen Augenzeugenbericht zur genauen Schreibfläche habe ich nicht selbst verifiziert. Das deutsche Einsetzungswort steht in der Zitatdatei etwa in 1. Korinther 11,24.
+- Zur Theologie des Kreuzes siehe [Heidelberger Disputation](https://www.ekd.de/kirche-erinnert-an-heidelberger-disputation-34486.htm), zum deutschen Liedtitel [EKD, Ein feste Burg](https://www.ekd.de/ein-feste-burg-rolf-becker-55174.htm), zum österreichischen Kürzel [Evangelische Kirche in Österreich](https://evang.at/glaube-leben/evangelisch-von-a-bis-z/). Die Gegenüberstellung von Gesetz und Evangelium in der Vorlage bleibt eine Zusammenfassung des Autors.
+- Dietrich Bonhoeffer, **Nachfolge**, DBW 4, Kapitel ‹Die teure Gnade›, S. 29–43, besonders S. 29–31. [Deutscher Textauszug](https://www.dietrich-bonhoeffer.net/fileadmin/media/projekte/werkbuch-4/m-4_texte.pdf#page=4). Seine Wendungen ‹billige Gnade›, ‹teure Gnade› und ‹Gnade ohne Nachfolge› sind beibehalten. Der ganze Absatz ist keine wörtliche Rede. Bonhoeffer wendet seine Kritik gegen die eigene Kirche. Zur Hinrichtung durch die Nationalsozialisten 1945 in Flossenbürg siehe [EKD, Dietrich Bonhoeffer](https://www.ekd.de/dietrich-bonhoeffer-54680.htm).
+
+### Was hier fehlt
+
+#### Wo begegnet uns lutherischer Glaube?
+
+**EN** In Austria the letters A.B. refer to the Augsburg Confession. In Germany, ask a Lutheran neighbour what the words of forgiveness in the service mean to them. In Switzerland, a conversation about the Lord’s Supper might begin with a question for both sides: What did Luther and Zwingli each fear losing?
+
+**DE** In Österreich weist das Kürzel A.B. auf das Augsburger Bekenntnis hin. In Deutschland könntest du einen lutherischen Nachbarn fragen, was ihm der Zuspruch der Vergebung im Gottesdienst bedeutet. In der Schweiz könnte ein Gespräch über das Abendmahl mit einer Frage an beide Seiten beginnen: Was fürchteten Luther und Zwingli jeweils zu verlieren?
+
+#### Wenn das Gewissen nicht zur Ruhe kommt
+
+**EN** You have admitted that you lied and have gone back to correct the lie. Now you wonder whether you have felt sorry enough. Read Romans 8:1 again. Where does Paul direct your attention when he tells you why you need no longer fear condemnation?
+
+**DE** Du hast zugegeben, dass du gelogen hast, und die Lüge richtiggestellt. Jetzt fragst du dich, ob du genug Reue empfunden hast. Lies Römer 8,1 noch einmal. Worauf lenkt Paulus deinen Blick, wenn er dir sagt, weshalb du die Verurteilung nicht mehr fürchten musst?
+
+#### Bonhoeffers Warnung trifft auch uns
+
+**EN** When we speak of costly grace, we can easily start calculating what we must pay. Bonhoeffer directs us first to the price God paid in giving his Son. The Christ who forgives us is the very one who calls us to follow him.
+
+**DE** Wenn wir von teurer Gnade hören, rechnen wir leicht aus, was wir selbst bezahlen müssten. Bonhoeffer lenkt unseren Blick auf den Preis, den Gott bezahlt hat, als er seinen Sohn gab. Derselbe Christus, der uns vergibt, ruft uns in seine Nachfolge.
