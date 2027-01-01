@@ -1071,3 +1071,51 @@
 - Vorschlag EN: Christ bore our sins on the cross so that we might die to sins and live to righteousness (1 Peter 2:24). His saving work is the foundation of our new life, and his patient suffering is its pattern.
 - Vorschlag DE: Christus trug unsere Sünden am Kreuz, damit wir der Sünde abgestorben der Gerechtigkeit leben (1. Petrus 2,24). Sein Erlösungswerk ist die Grundlage unseres neuen Lebens, und sein geduldiges Leiden ist unser Vorbild.
 - Gewicht: kleiner Hinweis
+
+### Teil 61, Der Hintergrund
+- Im Englischen steht: Peter wrote shortly before his death, around AD 64–67. Its authorship has been questioned since early times, but the church received it as from Peter.
+- Problem: Die traditionelle Datierung passt zur Selbstaussage über den nahen Tod; die Jahreszahlen sind jedoch nicht im Brief bezeugt. Dass die frühe Kirche Zweifel diskutierte, ist historisch korrekt. Eusebius zählt den Brief zu den umstrittenen, aber den meisten bekannten Schriften; erst im weiteren Verlauf der Kanongeschichte erlangte er breite Anerkennung. Der Ausdruck die Kirche sollte diese Entwicklung nicht als von Anfang an einheitlich darstellen.
+- Beleg: 2. Petrus 1,1.13–18; 3,1.15–16; Eusebius, Kirchengeschichte 3.25 und 6.25; https://www.christianitytoday.com/1959/12/bible-book-of-month-ii-peter/.
+- Vorschlag EN: Peter wrote as he anticipated his death, probably around AD 64–67. Although some in the early church questioned the letter’s authorship, it came to be widely received as his second epistle.
+- Vorschlag DE: Petrus schrieb im Blick auf seinen nahen Tod, wahrscheinlich um 64–67 n. Chr. Obwohl manche in der frühen Kirche die Verfasserschaft bezweifelten, wurde der Brief schliesslich weithin als sein zweiter Brief anerkannt.
+- Gewicht: kleiner Hinweis
+
+### Teil 61, Der Aufbau, Kapitel 1
+- Im Englischen steht: Peter saw Christ’s glory at the transfiguration, and Scripture came as “men spoke from God as they were carried along by the Holy Spirit” (2 Peter 1:21).
+- Problem: V. 20–21 spricht unmittelbar vom Ursprung der prophetischen Schrift, nicht von einer erschöpfenden Beschreibung des Entstehungsprozesses sämtlicher Schriftgattungen. Vieles hängt an V. 20: Der Zusammenhang von menschlichem Willen und dem Getragenwerden durch den Geist legt nahe, dass die Weissagung nicht aus eigener Deutung oder Erfindung des Propheten stammt. Der Vers ist kein generelles Verbot persönlichen Bibellesens. Petrus stellt Augenzeugenschaft und prophetisches Wort als tragfähige Zeugnisse für Christi Macht und Wiederkunft nebeneinander.
+- Beleg: 2. Petrus 1,16–21; 2. Timotheus 3,16; NET-Anmerkung zu 2. Petrus 1,20, https://classic.net.bible.org/verse.php?book=2Pe&chapter=1&tab=commentaries&theme=false&verse=20.
+- Vorschlag EN: Peter witnessed Christ’s glory at the transfiguration. He also points to the trustworthy prophetic word, which did not originate in human will: the prophets spoke from God as the Holy Spirit carried them along (2 Peter 1:16–21).
+- Vorschlag DE: Petrus war bei der Verklärung Augenzeuge der Herrlichkeit Christi. Auch weist er auf das zuverlässige prophetische Wort hin, das nicht aus menschlichem Willen entstand. Die Propheten redeten von Gott her, getrieben vom Heiligen Geist (2. Petrus 1,16–21).
+- Gewicht: wichtig
+
+### Teil 61, Der Aufbau, Kapitel 2
+- Im Englischen steht: They will bring destructive heresies and exploit people with greed and sensuality.
+- Problem: Richtig. Die falschen Lehrer versprechen zudem Freiheit, sind aber selbst Sklaven des Verderbens. Das macht den Zusammenhang zwischen Irrlehre und Sünde besonders greifbar. Auch die schwierige Aussage, dass sie den Herrn verleugnen, der sie erkauft hat, darf nicht beiläufig als Beweis für bereits aufgehobene persönliche Wiedergeburt verwendet werden; ihre genaue heilsgeschichtliche Bedeutung ist umstritten.
+- Beleg: 2. Petrus 2,1–3.18–22.
+- Vorschlag EN: False teachers will introduce destructive heresies and exploit others for gain. They promise freedom while remaining enslaved to corruption.
+- Vorschlag DE: Falsche Lehrer werden verderbliche Irrlehren einführen und andere aus Gewinnsucht ausnutzen. Sie versprechen Freiheit, sind aber selbst Sklaven des Verderbens.
+- Gewicht: kleiner Hinweis
+
+### Teil 61, Der Aufbau, Kapitel 3
+- Im Englischen steht: But God is patient, “not wishing that any should perish, but that all should reach repentance” (2 Peter 3:9).
+- Problem: Die Aussage ist richtig, aber es ist wichtig, den ausdrücklichen Bezug geduldig gegen euch mitzunehmen. Petrus antwortet auf den Vorwurf, die Wiederkunft verzögere sich; die Geduld dient der Busse. Reformierte Ausleger verstehen den Adressatenbezug unterschiedlich weit: etwa auf die von Gott zur Rettung Bestimmten oder als Ausdruck seines offenbarten Willens für Menschen allgemein. Die Grammatik benennt nicht ausdrücklich den engeren Begriff Erwählte; der Vers sollte weder als Beweis einer universalen Rettung noch allein als Beweis einer solchen Einschränkung dienen.
+- Beleg: 2. Petrus 3,3–10.15; Römer 2,4; 1. Timotheus 2,4.
+- Vorschlag EN: The Lord is patient towards you, giving time for repentance rather than delaying through failure to keep his promise (2 Peter 3:9). His patience is to be understood as salvation (3:15), not as a promise that all will ultimately be saved.
+- Vorschlag DE: Der Herr ist geduldig gegen euch und gibt Zeit zur Busse. Er verzögert seine Wiederkunft nicht, weil er seine Verheissung nicht halten könnte (2. Petrus 3,9). Seine Geduld dient dem Heil (3,15), ist aber keine Zusage, dass am Ende alle gerettet werden.
+- Gewicht: wichtig
+
+### Teil 61, Der Aufbau, Kapitel 3
+- Im Englischen steht: The day will come, and we wait for new heavens and a new earth.
+- Problem: Die Zusammenfassung ist richtig, aber der Kontrast zwischen Sintflut und Endgericht ist wichtig. Die frühere Welt verging in der Flut, ohne dass der Planet völlig vernichtet wurde. Die verheissene neue Schöpfung lässt sich daher gut als durch Gottes Gericht hindurch erneuerte Schöpfung verstehen, statt als restlose Vernichtung und Ersatz durch eine andere Welt. V. 10 hat eine schwierige Textüberlieferung (u. a. verbrannt bzw. aufgedeckt werden); die Erneuerung sollte nicht dogmatisch allein aus einer Textvariante abgeleitet werden. Die Zielperspektive ist eine Welt, in der Gerechtigkeit wohnt.
+- Beleg: 2. Petrus 3,5–13; Römer 8,19–23; Offenbarung 21,1–5; NET-Textanmerkungen zu 2. Petrus 3,10, https://classic.net.bible.org/passage.php?mode=print&passage=2pe+3%3A6-13.
+- Vorschlag EN: The day of the Lord will come in judgment. As the old world was judged in the flood, the present creation will pass through God’s fiery judgment. We await his renewed creation, new heavens and a new earth in which righteousness dwells (2 Peter 3:5–13).
+- Vorschlag DE: Der Tag des Herrn wird als Tag des Gerichts kommen. Wie die damalige Welt durch die Flut gerichtet wurde, wird die heutige Schöpfung durch Gottes Feuergericht hindurchgehen. Wir erwarten die erneuerte Schöpfung, neue Himmel und eine neue Erde, in denen Gerechtigkeit wohnt (2. Petrus 3,5–13).
+- Gewicht: wichtig
+
+### Teil 61, Christus im 2. Petrusbrief
+- Im Englischen steht: Peter calls him “our God and Savior Jesus Christ” (2 Peter 1:1).
+- Problem: Die christologische Bedeutung des Verses ist stark und sollte ausgesprochen werden. Die Verbindung von Gott und Retter unter einem gemeinsamen bestimmten Artikel bezieht beide Bezeichnungen auf Jesus Christus. V. 2 unterscheidet zugleich Gott und Jesus, ohne der in V. 1 ausgesagten Gottheit Christi zu widersprechen.
+- Beleg: 2. Petrus 1,1–2; 3,18; Titus 2,13; Johannes 1,1.
+- Vorschlag EN: Peter calls Jesus Christ our God and Savior (2 Peter 1:1), an explicit testimony to his deity.
+- Vorschlag DE: Petrus bezeichnet Jesus Christus als unseren Gott und Retter (2. Petrus 1,1). Das ist ein ausdrückliches Zeugnis seiner Gottheit.
+- Gewicht: kleiner Hinweis
