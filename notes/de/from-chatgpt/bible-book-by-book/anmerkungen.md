@@ -295,3 +295,27 @@
 - Vorschlag EN: At Horeb, after wind, earthquake and fire, Elijah hears a faint sound or profound stillness, and God speaks to him.
 - Vorschlag DE: Am Horeb hört Elia nach Wind, Erdbeben und Feuer ein leises Geräusch oder tiefe Stille, und Gott redet zu ihm.
 - Gewicht: wichtig
+
+### Teil 12, Daten und Herrscher
+- Im Englischen steht: Israel falls to Assyria in 722 BC, and Judah to Babylon in 586 BC.
+- Problem: Diese üblichen Datierungen sind vertretbar (Samaria 722/721, Nebukadnezars Zerstörung Jerusalems 587/586 je nach Chronologie). Jojakins Freilassung wird unter Ewil-Merodak/Awel-Marduk etwa 561/560 v. Chr. datiert. Keine Korrektur nötig, wenn die bisherigen Studien einheitlich 722 und 586 verwenden; bei chronologischen Tabellen Unsicherheiten kenntlich machen.
+- Beleg: 2. Könige 17,3–6; 18,9–12; 25,8–10.27–30.
+- Vorschlag EN: Samaria falls to Assyria around 722 BC and Jerusalem to Babylon around 586 BC.
+- Vorschlag DE: Samaria fällt um 722 v. Chr. an Assyrien und Jerusalem um 586 v. Chr. an Babylon.
+- Gewicht: kleiner Hinweis
+
+### Teil 12, Manasse
+- Im Englischen steht: But Manasseh’s great evil seals Judah’s fate, and Babylon destroys Jerusalem and the temple.
+- Problem: Die Königsbücher nennen Manasses Sünden tatsächlich als wesentlichen Gerichtsgrund, aber übergehen seine persönliche Busse, die Chronika berichtet. Der nationale Gerichtsentscheid trotz Josias Reformen und Manasses persönliche Wiederherstellung sind auseinanderzuhalten, gerade weil die folgende Studie Chronika behandelt.
+- Beleg: 2. Könige 21,10–15; 23,26–27; 24,3–4; 2. Chronika 33,10–17.
+- Vorschlag EN: Kings emphasizes Manasseh’s sins as decisive in Judah’s judgment, even after Josiah’s reforms; Chronicles also records Manasseh’s personal repentance and restoration.
+- Vorschlag DE: Die Königsbücher betonen Manasses Sünden als entscheidenden Grund für Judas Gericht, selbst nach Josias Reformen. Die Chronik berichtet auch von Manasses persönlicher Busse und Wiederherstellung.
+- Gewicht: wichtig
+
+### Teil 12, Elisas Wunder
+- Im Englischen steht: Elisha’s miracles of healing, raising the dead and feeding the hungry foreshadow Christ’s, and Jesus pointed to Naaman as a sign of grace to the nations (Luke 4:27).
+- Problem: Die Wunder weisen gute literarische Parallelen auf, doch das Neue Testament bezeichnet sie nicht insgesamt ausdrücklich als Christusvorbilder. Lukas 4,27 zeigt insbesondere die souveräne Gnade Gottes über die erwarteten Grenzen hinweg und provoziert Jesu Zuhörer; die Gnade für die Nationen ist eine begründete Folgerung.
+- Beleg: 2. Könige 4,32–44; 5,1–14; Lukas 4,24–30; 7,11–17; Johannes 6,1–14.
+- Vorschlag EN: Elisha’s miracles anticipate and resemble Christ’s greater works; Jesus explicitly recalls Naaman to expose unbelief and show God’s sovereign grace beyond Israel’s boundaries.
+- Vorschlag DE: Elisas Wunder weisen in ihrer Ähnlichkeit auf Christi grössere Werke voraus. Jesus erinnert ausdrücklich an Naaman, um Unglauben aufzudecken und Gottes souveräne Gnade über Israels Grenzen hinaus zu zeigen.
+- Gewicht: kleiner Hinweis
