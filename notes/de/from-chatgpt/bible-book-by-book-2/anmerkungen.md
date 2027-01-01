@@ -727,3 +727,51 @@
 - Vorschlag EN: Unlike Edom, Jesus wept over Jerusalem as judgment approached. He teaches us to love our enemies, and through his death reconciles to God those who once were his enemies.
 - Vorschlag DE: Anders als Edom weinte Jesus über Jerusalem, als das Gericht nahte. Er lehrt uns, unsere Feinde zu lieben. Durch seinen Tod versöhnt er Menschen mit Gott, die einst seine Feinde waren.
 - Gewicht: wichtig
+
+### Teil 32, Einleitung
+- Im Englischen steht: Jonah is sent to preach to Nineveh, the capital of Israel’s cruel enemy Assyria.
+- Problem: Das ist im angegebenen historischen Zeitrahmen anachronistisch. Ninive war schon lange eine bedeutende assyrische Stadt, wurde aber erst unter Sanherib (705/704–681 v. Chr.) dauerhafte Reichshauptstadt. Zur Zeit Jerobeams II. war Kalhu (Nimrud) das assyrische Machtzentrum. Das Buch selbst nennt Ninive eine grosse Stadt, nicht die Hauptstadt. Assyriens frühere Feindschaft mit Israel macht Jonas Widerwillen verständlich; seine genaue Sendungszeit wird nicht genannt.
+- Beleg: Jona 1,2; 3,2–3; 4,11; 2. Könige 14,25; Michael Seymour, Metropolitan Museum of Art, https://www.metmuseum.org/de/essays/nineveh; Cambridge Ancient History, https://www.cambridge.org/core/books/abs/cambridge-ancient-history/assyria-sennacherib-and-esarhaddon-704669-bc/421ED6F94571C9FAF28FCB8C4A2A0181.
+- Vorschlag EN: Jonah is sent to preach to Nineveh, a great city of Assyria, Israel’s feared enemy.
+- Vorschlag DE: Jona wird nach Ninive gesandt, in eine grosse Stadt Assyriens, des gefürchteten Feindes Israels, um dort zu predigen.
+- Gewicht: wichtig
+
+### Teil 32, Der Hintergrund
+- Im Englischen steht: Jonah prophesied in the reign of Jeroboam II, around 780 BC (2 Kings 14:25).
+- Problem: 2. Könige 14,25 identifiziert Jona, den Sohn Amittais, als Propheten, dessen Wort über Israels Grenzen unter Jerobeam II. erfüllt wurde. Das belegt seinen historischen Wirkungsrahmen, nicht das genaue Datum der Sendung nach Ninive oder der Niederschrift des Buches. 780 v. Chr. ist eine mögliche ungefähre Einordnung, aber die Bibel nennt kein konkretes Jahr für diese Reise.
+- Beleg: 2. Könige 14,23–25; Jona 1,1; Matthäus 12,39–41.
+- Vorschlag EN: Jonah son of Amittai was a prophet associated with the reign of Jeroboam II, in the first half of the eighth century BC (2 Kings 14:25). The precise date of his mission to Nineveh is unknown.
+- Vorschlag DE: Jona, der Sohn Amittais, war ein Prophet aus der Zeit Jerobeams II., in der ersten Hälfte des achten Jahrhunderts v. Chr. (2. Könige 14,25). Wann genau er nach Ninive gesandt wurde, wissen wir nicht.
+- Gewicht: kleiner Hinweis
+
+### Teil 32, Der Aufbau: Die Flucht vor Gott
+- Im Englischen steht: A storm comes, and the pagan sailors fear the LORD more than Jonah does.
+- Problem: Der erzählerische Kontrast zwischen Jona und den heidnischen Seeleuten ist tatsächlich wichtig. Allerdings fürchten die Seeleute anfangs den Sturm und rufen jeweils ihre Götter an. Nachdem sie erfahren haben, wer der Herr ist, und das Meer ruhig geworden ist, wenden sie sich in grosser Furcht dem Herrn zu. Eine quantitative Aussage über Jonas Gottesfurcht macht der Text nicht. Er bekennt sogar ausdrücklich, dass er den Herrn fürchtet, während er vor ihm flieht. Diese Spannung ist die Pointe.
+- Beleg: Jona 1,4–16, besonders 1,5.9.14–16.
+- Vorschlag EN: A storm comes, and the sailors plead with God and eventually fear the LORD, while Jonah’s flight contradicts his confession that he fears him.
+- Vorschlag DE: Ein Sturm zieht auf. Die Seeleute flehen zu Gott und gelangen schliesslich zur Furcht des Herrn. Jonas Flucht dagegen steht im Widerspruch zu seinem eigenen Bekenntnis, dass er den Herrn fürchtet.
+- Gewicht: kleiner Hinweis
+
+### Teil 32, Der Aufbau: Ninive kehrt um
+- Im Englischen steht: Jonah preaches, and the whole city, from king to cattle, repents.
+- Problem: Das Vieh tut nicht im moralischen Sinn Busse. Es wird nach dem königlichen Erlass in die äusseren Zeichen der Umkehr, Fasten und Sackkleidung, einbezogen. Gott sieht ausdrücklich die Abkehr der Menschen von ihrem bösen Weg (3,10). Auch die flächendeckende Reaktion sagt nicht, dass jede einzelne Person in Ninive dadurch im neutestamentlichen Sinn wiedergeboren wurde oder dass die Stadt für alle Zukunft gläubig blieb.
+- Beleg: Jona 3,5–10; Matthäus 12,41; Nahum 1–3.
+- Vorschlag EN: Jonah preaches, and the people of Nineveh, from the king down, turn from their evil ways. Even the animals are included in the public signs of mourning and fasting.
+- Vorschlag DE: Jona predigt, und die Menschen in Ninive kehren von ihren bösen Wegen um, vom König abwärts. Selbst die Tiere werden in die öffentlichen Zeichen der Trauer und des Fastens einbezogen.
+- Gewicht: wichtig
+
+### Teil 32, Der Aufbau: Ninive kehrt um
+- Im Englischen steht: God relents from the disaster he had threatened.
+- Problem: Das entspricht 3,10 gut. Für Gottes Unveränderlichkeit ist entscheidend, dass hier eine Änderung seines angekündigten Handelns gegenüber Menschen beschrieben wird, nicht ein Wechsel seines Wesens, seiner Gerechtigkeit oder seines ewigen Ratschlusses. Gerichtswarnungen haben eine zur Umkehr rufende Funktion, die in Jeremia 18 ausdrücklich erklärt wird. Jona selbst kennt Gottes beständiges gnädiges Wesen (4,2).
+- Beleg: Jona 3,4.10; 4,2; Jeremia 18,7–10; 4. Mose 23,19; Bekenntnis von 1689, 2.1.
+- Vorschlag EN: Seeing their repentance, God withholds the threatened disaster, in keeping with his steadfast character and the purpose of his warning.
+- Vorschlag DE: Als Gott ihre Umkehr sieht, hält er das angedrohte Unheil zurück. Damit handelt er seinem unveränderlichen Wesen und dem Ziel seiner Warnung entsprechend.
+- Gewicht: kleiner Hinweis
+
+### Teil 32, Christus im Buch Jona
+- Im Englischen steht: Jesus pointed to “the sign of the prophet Jonah”: as Jonah was three days in the fish, so the Son of Man would be three days in the earth (Matthew 12:39–41).
+- Problem: Jesus sagt ausdrücklich drei Tage und drei Nächte. Die Kurzfassung ist nicht falsch; besser bewahrt sie aber den vollen Wortlaut und den ebenfalls entscheidenden Kontrast: Die Männer von Ninive kehrten auf Jonas Predigt hin um, während Jesu Hörer jemanden ablehnten, der grösser als Jona ist. Jesu Zeichen weist somit auf seine Auferstehung und auf die Dringlichkeit der Umkehr. Für die traditionelle Freitags- bis Sonntagszählung ist die inklusive jüdische Tageszählung ein häufiger Erklärungsansatz; der Abschnitt soll nicht eine Anzahl voller 24-Stunden-Perioden behaupten.
+- Beleg: Matthäus 12,39–41; 16,21; 27,63–64; Lukas 24,7.21.46; Ester 4,16–5,1.
+- Vorschlag EN: Jesus pointed to the sign of Jonah: as Jonah was in the fish for three days and three nights, so the Son of Man would be in the heart of the earth (Matthew 12:39–41). The people of Nineveh repented at Jonah’s preaching; someone greater than Jonah was now among his hearers.
+- Vorschlag DE: Jesus wies auf das Zeichen Jonas hin: Wie Jona drei Tage und drei Nächte im Fisch war, so würde der Sohn des Menschen drei Tage und drei Nächte im Herzen der Erde sein (Matthäus 12,39–41). Die Menschen von Ninive kehrten auf Jonas Predigt hin um. Nun stand einer vor Jesu Hörern, der grösser war als Jona.
+- Gewicht: wichtig
