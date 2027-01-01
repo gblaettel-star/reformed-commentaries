@@ -194,3 +194,117 @@
 - Beleg: Innerer Zusammenhang des Absatzes. Römer 13,4 zur eigenständigen Aufgabe staatlicher Gewalt.
 - Vorschlag: EN If you have been abused there, you owe no one a meeting or an explanation. Leave and report the abuse to the police. In ordinary circumstances, speak honestly and peaceably with the leaders when you leave. DE Hast du dort Missbrauch erlebt, schuldest du niemandem ein Gespräch oder eine Erklärung. Geh und melde den Missbrauch der Polizei. Unter gewöhnlichen Umständen sprich beim Abschied ehrlich und in Frieden mit den Leitern.
 - Gewicht: wichtig
+
+## Teil 3
+
+### Teil 3, Einleitung – zwei bleibende Ämter
+- Im Englischen steht: The New Testament names two ongoing offices: elders, also called overseers or pastors, and deacons.
+- Problem: Das ist die begründete Zusammenfassung des Bekenntnisses. Die beiden Ämter erscheinen zusammen, doch kein einzelner Vers erklärt alle anderen Dienste für vorübergehend. ‹Ältester› und ‹Aufseher› bezeichnen in den angeführten Zusammenhängen dieselben Personen. Das Hüten beschreibt ihren Auftrag. Damit ist die Verbindung zum Hirten besser begründet als durch eine blosse Klammer mit drei Titeln.
+- Beleg: Philipper 1,1, 1. Timotheus 3,1–13, Titus 1,5–7, Apostelgeschichte 20,17.28, 1. Petrus 5,1–4, Epheser 4,11. [Bekenntnis von 1689, 26.8](https://www.the1689confession.com/1689/chapter-26).
+- Vorschlag: EN We understand the New Testament to provide for two continuing offices in the local church. Elders, also called overseers, shepherd the flock. Deacons serve alongside them. DE Wir sind überzeugt, dass das Neue Testament für die Gemeinde am Ort zwei bleibende Ämter vorsieht. Die Ältesten, auch Aufseher genannt, hüten die Herde. Ihnen stehen die Diakone zur Seite.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Älteste sind Hirten – wessen Blut?
+- Im Englischen steht: Remember that the Spirit appointed you and that the church was bought with God’s own blood.
+- Problem: Der deutsche Folgesatz wechselt nach dem Zitat unbemerkt die Auslegung. Die Elberfelder versteht ‹seines Eigenen› als Bezug auf den Sohn. Die englische Deutung ist möglich, weil vom menschgewordenen Sohn als Gott gesprochen werden kann. Blut gehört ihm nach seiner menschlichen Natur. Weder der Vater noch die göttliche Natur als solche bluten. Besonders in der deutschen Fassung ist es unglücklich, die andere grammatische Deutung als selbstverständliche Erklärung des Zitats anzuschliessen. Siehe die Textfrage in Teil 0.
+- Beleg: Apostelgeschichte 20,28, Epheser 5,25, Bekenntnis von 1689, 8.2.7.
+- Vorschlag: EN Remember who entrusted the flock to you and what it cost. The Holy Spirit appointed you, and God made the church his own through the blood of his Son. DE Denkt daran, wer euch die Herde anvertraut hat und was sie ihn gekostet hat. Der Heilige Geist hat euch eingesetzt, und Gott hat die Gemeinde durch das Blut seines Sohnes erworben.
+- Gewicht: wichtig
+
+### Teil 3, Älteste sind Hirten – Reihenfolge
+- Im Englischen steht: Watch yourselves first, then the flock.
+- Problem: Paulus nennt die Ältesten zuerst, verbindet beide Gegenstände der Wachsamkeit aber mit ‹und›. Das ist ein treffender Anlass zur Selbstprüfung, kein zeitliches Nacheinander. Besonders Vers 30 erklärt die Dringlichkeit, weil Verführer aus dem eigenen Kreis hervorgehen werden.
+- Beleg: Apostelgeschichte 20,28–31, 1. Timotheus 4,16.
+- Vorschlag: EN As you watch over the flock, keep watch over yourselves too. Paul warned that even from their own ranks men would arise who would distort the truth (Acts 20:29–30). DE Wenn ihr über die Herde wacht, achtet auch auf euch selbst. Paulus warnte die Ältesten, dass sogar aus ihren eigenen Reihen Männer aufstehen würden, die die Wahrheit verdrehen (Apostelgeschichte 20,29–30).
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Älteste sind Hirten – anvertraute Menschen
+- Im Englischen steht: He tells elders to shepherd willingly, not for money, “not domineering over those in your charge, but being examples to the flock” (1 Peter 5:3).
+- Problem: Petrus verwirft die Gier nach schändlichem Gewinn. Eine Vergütung schliesst er damit nicht aus. Das alte deutsche Wort ‹Besitztümer› könnte zudem den Eindruck erwecken, die Herde gehöre den Ältesten. Im Kontext ist es ausdrücklich Gottes Herde. In der Übersetzung steht deshalb die Erklärung vor dem Zitat.
+- Beleg: 1. Petrus 5,2–4, 1. Timotheus 5,17–18 und 1. Korinther 9,14.
+- Vorschlag: EN Peter calls elders to serve willingly, without greed, and to set an example to the people God has entrusted to them. The flock belongs to God. DE Petrus ruft die Ältesten dazu auf, freiwillig und ohne Geldgier zu dienen. Den Menschen, die Gott ihnen anvertraut hat, sollen sie ein Vorbild sein. Die Herde gehört Gott.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Auf den Charakter kommt es an – Fähigkeiten
+- Im Englischen steht: Only one is about skill: “able to teach” (1 Timothy 3:2).
+- Problem: Das ist zu eng. Paulus fragt ausdrücklich, ob ein Mann seinem Haus vorstehen kann, und schliesst davon auf seine Fähigkeit zur Fürsorge. Titus nennt ausserdem die Fähigkeit, mit gesunder Lehre zu ermutigen und Widersprechende zu widerlegen. Diese beiden Aufgaben entfalten die Lehrfähigkeit. Hausleitung lässt sich darin nicht auflösen. Auch der gute Ruf ist ein Urteil anderer und keine Charaktereigenschaft im engeren Sinn.
+- Beleg: 1. Timotheus 3,2.4–5.7, Titus 1,9.
+- Vorschlag: EN Character dominates the lists, but ability matters too. An elder must be able to teach, and the way he leads his household shows whether he can care for the church. DE Im Vordergrund steht der Charakter. Doch ein Ältester muss auch lehren können. Wie er seiner Familie vorsteht, zeigt, ob er für die Gemeinde sorgen kann.
+- Gewicht: wichtig
+
+### Teil 3, Auf den Charakter kommt es an – eheliche Treue
+- Im Englischen steht: Almost every qualification is about character: above reproach, faithful in marriage, self-controlled, hospitable, gentle, not quarrelsome, not a lover of money, managing his household well, well thought of by outsiders.
+- Problem: ‹Faithful in marriage› ist eine gute, aber auslegende Wiedergabe von mias gynaikos andra. Der Ausdruck kann die Bindung an eine einzige Frau betonen. Andere verstehen ihn enger als Ausschluss gleichzeitiger Mehrehe oder jeder zweiten Ehe. Die entsprechende Wendung bei Witwen und die Empfehlung an jüngere Witwen, wieder zu heiraten, verdienen Beachtung. Die Empfehlung allein entscheidet die besondere Amtsfrage nicht. Aus der Wendung allein würde ich weder eine Heiratspflicht noch ein Urteil über jeden geschiedenen oder verwitweten Kandidaten ableiten.
+- Beleg: 1. Timotheus 3,2.12 und 5,9.14, Titus 1,6. Vgl. [NET, Anmerkungen zu 1. Timotheus 3](https://classic.net.bible.org/passage.php?passage=1Ti+3%3A1-15).
+- Vorschlag: EN We understand Paul’s expression to call for a man of proven sexual integrity who, if married, is faithful to his wife. DE Wir verstehen die Wendung «eines Weibes Mann» (1. Timotheus 3,2) so, dass sein Leben auch in sexueller Hinsicht untadelig sein soll. Ist er verheiratet, muss er seiner Frau treu sein.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Auf den Charakter kommt es an – die Wahl
+- Im Englischen steht: Reading 1 Timothy 3 together, the church sees which one Scripture points to.
+- Problem: Die Härte des Geschäftsmanns ist ein klarer Einwand. Ein friedliches Haus und ein langjähriger Bibelkreis sind gute Anhaltspunkte, aber keine vollständige Prüfung des Lehrers. Sonst wird ein stilles Temperament zum Gegenideal von Redegewandtheit. Die Gemeinde darf beide Kandidaten zurückstellen.
+- Beleg: 1. Timotheus 3,2–7 und 5,22, Titus 1,9.
+- Vorschlag: EN The church sees why the businessman is not ready to serve. The teacher’s life gives them good reason to examine his teaching and character more closely. DE Die Gemeinde versteht, warum sie dem Geschäftsmann diese Aufgabe noch nicht anvertrauen kann. Was sie vom Lehrer weiss, ermutigt sie, seine Lehre und sein Leben näher zu prüfen.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Warum mehrere Älteste? – Vorbild und Reichweite
+- Im Englischen steht: In the New Testament, churches were led by a group of elders, not a single pastor (Acts 14:23; Titus 1:5; James 5:14).
+- Problem: Apostelgeschichte 14,23 ist der stärkste der drei Belege, weil mehrere Älteste mit einer Verteilung auf einzelne Gemeinden verbunden werden. Titus spricht von Städten, Jakobus setzt mehrere erreichbare Älteste voraus. Die Ältesten von Ephesus sind ein konkretes Beispiel. Das stützt die Regel, beweist aber keine ausnahmslose Besetzung zu jeder Zeit. Auch schützt eine Gruppe nicht automatisch vor gemeinsamem Irrtum. Ein einzelner hauptamtlicher Pastor kann zu einem Kreis mehrerer Ältester gehören.
+- Beleg: Apostelgeschichte 14,23 und 20,17.28–30, Titus 1,5, Jakobus 5,14, 1. Timotheus 5,17.
+- Vorschlag: EN The pattern we see is several qualified elders sharing responsibility for a local church. One may do most of the preaching. The elders can help one another see what each might miss. DE Als Vorbild erkennen wir mehrere geeignete Älteste, die gemeinsam für eine Gemeinde am Ort sorgen. Einer von ihnen kann den grössten Teil der Predigten übernehmen. Gemeinsam können sie einander auf das aufmerksam machen, was der Einzelne übersieht.
+- Gewicht: wichtig
+
+### Teil 3, Diakone – die übergangenen Witwen
+- Im Englischen steht: The first serious problem in the church was a complaint that some widows were being neglected.
+- Problem: Schon Apostelgeschichte 5 berichtet von Täuschung und Gericht. ‹Erstes ernstes Problem› ist sachlich falsch. Zudem verschwindet mit ‹some widows› die entscheidende Beobachtung, dass es die Witwen einer bestimmten Gruppe traf. Die Klage kam von den Hellenisten gegen die Hebräer. Ob Absicht dahinterstand, sagt Lukas nicht.
+- Beleg: Apostelgeschichte 5,1–11 und 6,1–2.
+- Vorschlag: EN As the number of disciples grew, the Greek-speaking Jewish believers complained that their widows were being overlooked in the daily distribution (Acts 6:1). DE Als die Zahl der Jünger wuchs, beklagten sich die griechischsprachigen Judenchristen darüber, dass man ihre Witwen bei der täglichen Verteilung übersah (Apostelgeschichte 6,1).
+- Gewicht: wichtig
+
+### Teil 3, Diakone – die Sieben und das spätere Amt
+- Im Englischen steht: Deacons are servants who lead in practical care, freeing elders to shepherd, and their qualifications too are mainly about character (1 Timothy 3:8–13).
+- Problem: Lukas gebraucht diakonia sowohl für die tägliche Versorgung als auch für den Wortdienst. Er nennt die Sieben nicht diakonoi. Später bezeichnet er Philippus als einen der Sieben und als Evangelisten. Die Apostel sind hier auch nicht einfach mit späteren Ortsältesten gleichzusetzen. Der Vorgang ist ein plausibles Vorbild für eine Aufgabenteilung. 1. Timotheus 3 nennt Anforderungen an Diakone, aber keine erschöpfende Aufgabenbeschreibung. Vers 7 berichtet weiteres Wachstum, ohne einen einzigen Grund dafür festzulegen.
+- Beleg: Apostelgeschichte 6,1–8 und 21,8, Philipper 1,1, 1. Timotheus 3,8–13.
+- Vorschlag: EN Luke does not call the Seven deacons. Their work offers a helpful pattern for the way deacons can organise practical care and help elders give attention to prayer and teaching. DE Lukas nennt die Sieben nicht Diakone. Ihr Dienst zeigt aber beispielhaft, wie Diakone praktische Hilfe organisieren und Ältesten Raum für Gebet und Lehre geben können.
+- Gewicht: wichtig
+
+### Teil 3, Diakone – Phöbe und die Frauen
+- Im Englischen steht: They asked the church to choose seven men full of the Spirit and wisdom to take on the work.
+- Problem: Die sieben Männer entscheiden die Frage nach Diakoninnen nicht. Paulus nennt Phöbe diakonos einer konkreten Gemeinde. Der Gemeindebezug spricht für einen anerkannten Dienst, der breitere Wortgebrauch lässt die Amtsfrage offen. In 1. Timotheus 3,11 können gynaikas Frauen oder Ehefrauen sein. Für Diakoninnen sprechen die parallele Einleitung zu Vers 8, das fehlende ausdrückliche Besitzwort und das Fehlen eigener Vorschriften für Ältestenfrauen. Für Ehefrauen sprechen die Einbettung in den Diakonenabschnitt und die männliche Formulierung in Vers 12. Vers 12 lässt sich aber auch als Rückkehr zu den männlichen Diakonen lesen. Eine Schlussfolgerung zum Ältestenamt entscheidet diese andere Frage nicht.
+- Beleg: Römer 16,1–2, 1. Timotheus 3,8–13, zum weiteren Wortgebrauch 1. Korinther 3,5. Bekenntnis von 1689, 26.8 nennt beide Ämter, legt Vers 11 aber nicht aus.
+- Vorschlag: EN Paul commends Phoebe for her service in the church at Cenchreae (Romans 16:1–2). Some understand her to have been a deacon and the women in 1 Timothy 3:11 to be women deacons. Others understand Phoebe’s service more broadly and take the women to be deacons’ wives. DE Paulus empfiehlt Phöbe wegen ihres Dienstes in der Gemeinde in Kenchreä (Römer 16,1–2). Manche Ausleger meinen, Phöbe sei Diakonin gewesen und auch in 1. Timotheus 3,11 seien Diakoninnen gemeint. Andere verstehen Phöbes Dienst allgemeiner und beziehen den Vers auf die Ehefrauen der Diakone.
+- Gewicht: wichtig
+
+### Teil 3, Warum sind die Ältesten Männer? – der Gedankengang
+- Im Englischen steht: Scripture restricts the office of elder to qualified men (1 Timothy 2:12; 3:2).
+- Problem: 1. Timotheus 2,12 erwähnt das Amt nicht ausdrücklich. Der Schluss ergibt sich aus der Verbindung von Lehren und Autorität mit den Aufgaben der Ältesten. 3,2 allein genügt nicht, weil eine ähnliche Wendung auch bei den Diakonen steht. Die Schöpfungsfolge gewinnt ihr Gewicht durch die Begründung des Paulus, nicht durch eine allgemeine Regel, der zuerst Geschaffene müsse immer leiten. Vers 14 rechtfertigt keine pauschale Aussage über die Täuschbarkeit aller Frauen. Titus 2 und Apostelgeschichte 18 schützen vor einer Ausweitung zu einem Verbot jeder Unterweisung durch Frauen.
+- Beleg: 1. Timotheus 2,11–15, 3,1–7 und 5,17, Titus 1,9 und 2,3–5, Apostelgeschichte 18,26.
+- Vorschlag: EN We understand Paul’s instruction about teaching and authority in the light of the work he assigns to elders. Because he grounds it in creation, we believe the office of elder is entrusted to qualified men. DE Wir lesen die Weisung des Paulus über Lehre und Vollmacht im Zusammenhang mit den Aufgaben der Ältesten. Weil Paulus seine Weisung mit der Schöpfung begründet, sind wir überzeugt, dass das Ältestenamt dafür geeigneten Männern anvertraut ist.
+- Gewicht: wichtig
+
+### Teil 3, Warum sind die Ältesten Männer? – die stärkste Gegenlesart
+- Im Englischen steht: That is not because women are less gifted or less valuable, but because of God’s design for the church family, grounded in creation (1 Timothy 2:13).
+- Problem: Die Gegenposition fehlt. Ihre stärkere Form nimmt auch Adam und Eva ernst. Sie liest den Abschnitt als Korrektur angesichts lokaler Irrlehre. Das seltene authentein könne eine anmassende Machtausübung bezeichnen. Evas Täuschung illustriere die Gefahr, ungefestigt zu lehren, die Aufforderung zum Lernen weise den Weg zur Abhilfe. Nicht alle Vertreter verbinden diese Argumente. Die Schwäche liegt darin, dass der Text die Beschränkung weder ausdrücklich an die Irrlehrer noch an einen Ausbildungsstand bindet. Die Erschaffung Adams vor Eva in Vers 13 verlangt neben der Täuschung in Vers 14 eine eigene Erklärung. Die Seltenheit des Verbs beweist allein keine der beiden Deutungen.
+- Beleg: 1. Timotheus 1,3–7, 2,11–15 und 5,13–15, 2. Timotheus 3,6–7. Als Vertreter der Gegenposition [CBE, Auslegung zu 1. Timotheus 2,11–15](https://cbeinternational.org/de/Ressourcen/Kurzantworten-zu-anspruchsvollen-Texten-aus-1-Timotheus-211-15/).
+- Vorschlag: EN Some Christians read this as a response to false teaching in Ephesus. They see Eve as a warning against teaching while deceived and understand Paul to forbid an abuse of authority. We give particular weight to the fact that Paul appeals to the order of creation before he speaks of the deception. DE Manche Christen meinen, Paulus begegne hier der Irrlehre in Ephesus. Eva zeige, wie gefährlich es sei, andere zu lehren, wenn man selbst getäuscht worden sei. Paulus untersage einen Missbrauch von Vollmacht. Für uns wiegt besonders schwer, dass Paulus schon vor der Täuschung die Reihenfolge der Schöpfung anführt.
+- Gewicht: wichtig
+
+### Teil 3, Wer soll die Gemeinde leiten? – letzte Vollmacht
+- Im Englischen steht: <strong>Congregational</strong> churches govern themselves, with the members holding final authority under Christ, often led by elders.
+- Problem: Als Kurzbeschreibung vertretbar, sofern die letzte menschliche Entscheidung in Angelegenheiten der Ortsgemeinde gemeint ist. Die Gemeinde verfügt weder über das Evangelium noch über das Gewissen. Das Bekenntnis schreibt die notwendige Vollmacht der örtlichen Gemeinde als Ganzer zu, erkennt zugleich den Leitungsdienst der Ältesten an und begrenzt die Befugnisse gemeinsamer Beratungen. Es schreibt keine Abstimmung über jede Alltagsfrage vor. Bei der presbyterianischen Ordnung wäre ‹regionale und überregionale Versammlungen› international genauer als eine zwingend nationale Ebene.
+- Beleg: Matthäus 18,17–20, 1. Korinther 5,4–5.12–13, Hebräer 13,17. Bekenntnis von 1689, 26.4.7–9.15. Zum presbyterianischen Beispiel [OPC, Form of Government, Kap. XII–XIV](https://opc.org/BCO/BCO_2025.pdf).
+- Vorschlag: EN In congregational churches, the local congregation bears final responsibility under Christ for matters such as choosing its officers and exercising discipline. Elders lead and teach. DE In kongregationalistisch geleiteten Gemeinden trägt unter Christus die Gemeinde am Ort die letzte Verantwortung etwa für die Wahl ihrer Amtsträger und für die Gemeindezucht. Die Ältesten leiten und lehren.
+- Gewicht: wichtig
+
+### Teil 3, Wer soll die Gemeinde leiten? – Wahl und Einsetzung
+- Im Englischen steht: The church chose the seven in Acts 6:3, and it is the church that acts in discipline (Matthew 18:17; 1 Corinthians 5:4).
+- Problem: Vers 3 ist die Aufforderung zur Auswahl. Vers 5 berichtet die Wahl, Vers 6 die Vorstellung vor den Aposteln, Gebet und Handauflegung. Der Unterschied ist gerade für die Beteiligung der Gemeinde wichtig. Auch 1. Korinther 5,4 gewinnt seine Beweiskraft im Zusammenhang mit dem Urteil des Apostels und dem Auftrag an die Gemeinde. Das belegt Beteiligung klarer als eine bestimmte Abstimmungsordnung.
+- Beleg: Apostelgeschichte 6,3–6, Matthäus 18,15–17, 1. Korinther 5,3–5.12–13.
+- Vorschlag: EN At the apostles’ request the whole gathering chose the Seven and brought them to the apostles, who prayed and laid their hands on them (Acts 6:3–6). DE Auf Bitte der Apostel wählte die ganze Versammlung die sieben Männer aus und stellte sie den Aposteln vor. Diese beteten und legten ihnen die Hände auf (Apostelgeschichte 6,3–6).
+- Gewicht: wichtig
+
+### Teil 3, Wer soll die Gemeinde leiten? – Jerusalem
+- Im Englischen steht: Churches also rightly cooperate for counsel and mission, as at the Jerusalem council (Acts 15).
+- Problem: In Jerusalem ging es um die Heilsfrage, ob Nichtjuden beschnitten werden müssten. Antiochia entsandte Vertreter. Apostel und Älteste berieten, die ganze Gemeinde war an der Entsendung beteiligt. Die Beschlüsse wurden als verbindlich weitergegeben. Das war mehr als unverbindliche Beratung. Presbyterianische Ausleger sehen hier mit Grund ein Argument für überörtliche Entscheidungskompetenz. Aus baptistischer Sicht ist besonders die einzigartige Mitwirkung der Apostel zu beachten. Weder ein heutiger bloss beratender Gemeindeverband noch eine ständige Synode lässt sich einfach mit Jerusalem gleichsetzen. Für gemeinsame Mission ist ein eigener Beleg besser.
+- Beleg: Apostelgeschichte 15,1–6.22–29 und 16,4, für Missionspartnerschaft Philipper 4,15–18. Bekenntnis von 1689, 26.14–15.
+- Vorschlag: EN At Jerusalem the apostles and elders settled a dispute about what Gentile believers were required to do (Acts 15:1–29; 16:4). Their apostolic decision carried authority. Churches today should seek counsel together and support one another in mission (Philippians 4:15–18). DE In Jerusalem klärten die Apostel und Ältesten, was von Gläubigen aus den anderen Völkern verlangt werden durfte (Apostelgeschichte 15,1–29 und 16,4). Der apostolische Beschluss war verbindlich. Auch heute sollen Gemeinden einander um Rat fragen und in der Mission unterstützen (Philipper 4,15–18).
+- Gewicht: wichtig
