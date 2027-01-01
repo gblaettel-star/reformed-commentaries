@@ -43,3 +43,54 @@
 **EN** James mentions the way we speak and the way we care for people in distress (James 1:22–27). Before you go home, ask, ‘Who could use a visit this week?’ Leave time for someone to offer to go along.
 
 **DE** Jakobus spricht davon, wie wir reden und wie wir für Menschen in Not sorgen (Jakobus 1,22–27). Frag vor dem Heimgehen: ‹Wem täte diese Woche ein Besuch gut?› Lass noch Zeit, damit jemand anbieten kann mitzukommen.
+
+## Teil 1 – Die Aufgabe des Leiters
+
+### Teil 1, Wer die Gruppe leiten sollte
+- Im Englischen steht: Able to recognise and gently correct error (Titus 1:9 applies to elders, but the principle carries).
+- Problem: Die Einschränkung auf Älteste ist richtig und wichtig. Titus 1,9 begründet das Festhalten am zuverlässigen Wort und das Widerlegen von Widerspruch. Die Sanftmut wird in 2. Timotheus 2 ausdrücklich verlangt. Wer eine Gruppe leitet, braucht nicht jede Lehrfrage allein zu entscheiden.
+- Beleg: Titus 1,5–11, 2. Timotheus 2,24–25.
+- Vorschlag: EN Hold firmly to the gospel and correct mistakes gently. If you are unsure about a serious question, ask an elder to work through it with you. DE Halte am Evangelium fest und berichtige Irrtümer behutsam. Wenn du bei einer wichtigen Frage unsicher bist, bitte einen Ältesten, sie mit dir zu klären.
+- Gewicht: wichtig
+
+### Teil 1, Vorbild
+- Im Englischen steht: People follow example more than words (1 Timothy 4:12).
+- Problem: Paulus vergleicht die Wirksamkeit von Worten und Vorbild nicht. Das Reden gehört ausdrücklich zum Vorbild. Die Ermutigung an den jungen Timotheus ist für einen Anfänger wertvoller als die allgemeine Behauptung über menschliches Verhalten.
+- Beleg: 1. Timotheus 4,12–16.
+- Vorschlag: EN Paul encouraged young Timothy to set an example in the way he spoke and lived. He also expected others to see him make progress. DE Paulus ermutigte den jungen Timotheus, in seinem Reden und Leben ein Vorbild zu sein. Zugleich sollten die anderen sehen können, wie er Fortschritte machte.
+- Gewicht: wichtig
+
+### Teil 1, Frauen als Leiterinnen
+- Im Englischen steht: Women’s groups are best led by mature women (Titus 2:3–5).
+- Problem: Paulus fordert ältere Frauen auf, das Gute zu lehren und die jüngeren im Alltag anzuleiten. Das stützt die Empfehlung. Er regelt weder die Leitung jeder Frauengruppe noch die einer gemischten Gruppe. Die Unterscheidung zwischen biblischer Weisung und gemeindlicher Anwendung sollte deutlich bleiben.
+- Beleg: Titus 2,3–5, vgl. die gemeindliche Regelung im vorangehenden Satz.
+- Vorschlag: EN Paul encourages older women to teach younger women what is good. One way to live this out is to ask a mature woman to lead a women’s Bible study. DE Paulus ermutigt ältere Frauen, die jüngeren im Guten anzuleiten. Eine Möglichkeit dafür ist, eine im Glauben gereifte Frau zu bitten, eine Bibelgruppe für Frauen zu leiten.
+- Gewicht: kleiner Hinweis
+
+### Teil 1, Gesprächszeit
+- Im Englischen steht: If the leader talks more than a third of the time, the group has become a lecture.
+- Problem: Als Faustregel nützlich, als Grenzwert unbegründet. In einer Dreiergruppe kann ein Drittel schlicht der gleiche Redeanteil sein. Umgekehrt kann ein Leiter mit kurzen Suggestivfragen jede Antwort vorgeben. Entscheidend ist, wer am Text arbeitet.
+- Beleg: Praktische Beobachtung. Keine der angeführten Bibelstellen setzt einen Zeitanteil fest.
+- Vorschlag: EN If you regularly take more than a third of the discussion time, pause and ask yourself whether others have room to explore the text and respond to one another. DE Wenn du regelmässig mehr als ein Drittel der Gesprächszeit beanspruchst, frag dich, ob die anderen genug Raum haben, den Text selbst zu erkunden und aufeinander einzugehen.
+- Gewicht: wichtig
+
+### Teil 1, Seelsorge und Vertraulichkeit
+- Im Englischen steht: Leaders should meet with an elder regularly and report concerns.
+- Problem: Report concerns kann wie ein Auftrag wirken, persönliche Mitteilungen regelmässig weiterzuerzählen. Bei gewöhnlichem Beratungsbedarf möglichst mit Wissen der betroffenen Person handeln. Gefahr oder eine mögliche Straftat ausdrücklich ausnehmen, damit niemand das nächste Treffen mit einem Ältesten abwartet.
+- Beleg: Sprüche 11,13, 1. Petrus 5,2–3 und die Schutzregel in Teil 5.
+- Vorschlag: EN Meet regularly with an elder. If someone needs pastoral care, offer to contact an elder together. For danger or a possible crime, follow the safeguarding instructions in part 5 immediately. DE Triff dich regelmässig mit einem Ältesten. Braucht jemand Seelsorge, biete an, gemeinsam mit ihm einen Ältesten anzusprechen. Bei Gefahr oder einer möglichen Straftat beachte sofort die Hinweise zum Schutz der Betroffenen in Teil 5.
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+#### Wenn du dir die Aufgabe noch nicht zutraust
+
+**EN** You may read this list and wonder whether you are ready. Ask an experienced leader to prepare one passage with you and let you lead the first few questions. Afterwards, ask what helped the group and what you could try differently next time.
+
+**DE** Vielleicht fragst du dich nach dieser Liste, ob du schon so weit bist. Bitte einen erfahrenen Leiter, mit dir einen Abschnitt vorzubereiten und dir die ersten Fragen des Abends zu überlassen. Frag ihn hinterher, was der Gruppe geholfen hat und was du nächstes Mal anders versuchen könntest.
+
+#### Eine offene Frage wieder aufnehmen
+
+**EN** When you promise to look into a question, write it down. Begin the next meeting by saying, ‘Last week I didn’t know how to answer this. Can we read the passage again and look at what I found?’
+
+**DE** Wenn du versprichst, einer Frage nachzugehen, schreib sie auf. Fang beim nächsten Treffen so an: ‹Letzte Woche wusste ich darauf keine Antwort. Können wir den Abschnitt noch einmal lesen und zusammen anschauen, was ich herausgefunden habe?›
