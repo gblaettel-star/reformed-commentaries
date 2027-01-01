@@ -40,7 +40,7 @@
 ## Teil 1
 
 ### Teil 1, Das Passah
-- Im Englischen steht: On the night of the exodus the blood on the doorposts was a sign: “The blood shall be a sign for you, on the houses where you are.
+- Im Englischen steht: On the night of the exodus the blood on the doorposts was a sign: “The blood shall be a sign for you, on the houses where you are. And when I see the blood, I will pass over you” (Exodus 12:13), and the <a href="bible-world.html#term-passover">Passover</a> meal was kept every year afterwards to remember it.
 - Problem: Das jährliche Fest war geboten. Eine lückenlose Feier behauptet die Erzählung nicht. Bei Josia wird gerade die Aussergewöhnlichkeit der Feier hervorgehoben. Auch das Passahblut ist mehr als eine Gedächtnishilfe. Gott verbindet sein Verschonen mit dem Blut, das er sieht. Das jährliche Mahl dient dem Gedenken.
 - Beleg: 2. Mose 12,7.13–14.24–27. 4. Mose 9,1–5. 2. Könige 23,21–23.
 - Vorschlag: EN God promised to spare the houses marked with blood and told Israel to keep the Passover each year in remembrance. DE Gott versprach, die Häuser zu verschonen, die mit Blut gekennzeichnet waren. Zum Gedächtnis daran sollte Israel jedes Jahr das Passah feiern.
@@ -96,7 +96,7 @@
 - Gewicht: wichtig
 
 ### Teil 1, Welche Reformatoren?
-- Im Englischen steht: The Reformers asked a narrower question: which signs did Christ himself institute, with a visible element and a gospel promise, for the whole church to keep until he comes? Only two meet that test.
+- Im Englischen steht: The Reformers asked a narrower question: which signs did Christ himself institute, with a visible element and a gospel promise, for the whole church to keep until he comes?
 - Problem: Der bestimmte Artikel vereinnahmt die lutherische Reformation. Die Apologie zählt unter ihrer Definition auch die Absolution zu den Sakramenten. Zudem macht der katholische Einwand die Frage nach der Einsetzung selbst zum Streitpunkt. Unsere Kriterien als reformierte Lesart begründen. Die beiden positiven Einsetzungstexte sollten hier neben den Gegenbeispielen stehen.
 - Beleg: [Apologie des Augsburger Bekenntnisses XIII, 3–6](https://bookofconcord.org/defense/of-the-number-and-use-of-sacraments/). Westminster 27.4. Matthäus 28,18–20 und 1. Korinther 11,23–26.
 - Vorschlag: EN In the Reformed tradition we ask which visible signs of the gospel Christ gave the whole church to keep until he returns. We find two in his commands to baptise and to share his meal. DE In der reformierten Tradition fragen wir, welche sichtbaren Zeichen des Evangeliums Christus der ganzen Gemeinde bis zu seiner Wiederkunft aufgetragen hat. In seinem Auftrag zu taufen und sein Mahl zu feiern finden wir zwei.
