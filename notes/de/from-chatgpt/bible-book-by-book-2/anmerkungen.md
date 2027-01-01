@@ -927,3 +927,59 @@
 - Vorschlag EN: Could you, even if the fig tree does not blossom, rejoice with Habakkuk in the God of your salvation (Habakkuk 3:17–18)?
 - Vorschlag DE: Könntest du selbst dann, wenn der Feigenbaum nicht blüht, mit Habakuk über den Gott deines Heils jubeln (Habakuk 3,17–18)?
 - Gewicht: kleiner Hinweis
+
+### Teil 36, Der Hintergrund
+- Im Englischen steht: Zephaniah prophesied during the reign of Josiah (640–609 BC), probably before his reforms.
+- Problem: Die Regierungszeit ist gut belegt. Zephanja 1,4–6 beschreibt verbreiteten Götzendienst, weshalb eine frühe Datierung vor Josias Reformen plausibel ist. Ob die Botschaft jedoch vor den ersten Reformschritten, vor der grossen Reform im achtzehnten Regierungsjahr oder teilweise währenddessen verkündigt wurde, ist ungewiss. Die bereits vorsichtige Formulierung ist grundsätzlich angemessen; ‹before his major reforms› wäre etwas genauer.
+- Beleg: Zephanja 1,1.4–6; 2. Könige 22,1–3; 23,1–25; 2. Chronika 34,3–8.
+- Vorschlag EN: Zephaniah prophesied during Josiah’s reign (640–609 BC), probably before the major religious reforms, though the precise date is uncertain.
+- Vorschlag DE: Zephanja wirkte zur Zeit Josias (640–609 v. Chr.) als Prophet, wahrscheinlich vor den grossen religiösen Reformen. Die genaue Zeit ist ungewiss.
+- Gewicht: kleiner Hinweis
+
+### Teil 36, Der Aufbau: Gericht über Juda
+- Im Englischen steht: The day of the LORD is near, a day of wrath on idolaters and the complacent who say, “The LORD will not do good, nor will he do ill” (Zephaniah 1:12).
+- Problem: Die Aussage benennt die Hauptgefahr gut. Der Vers spricht von Menschen, die sich wie Wein auf seiner Hefe niedergelassen haben. Ihr praktischer Unglaube unterstellt, Gott greife weder zum Guten noch zum Gericht in die Welt ein. Das ist nicht schlicht eine falsche Lehre über Gottes Macht, sondern die entschuldigende Haltung derer, die ihr bequemes und ungerechtes Leben ungestört fortführen wollen. Die Elberfelder ‹Jehova tut nichts Gutes und tut nichts Böses› bezeichnet mit Bösem hier ein Strafgericht, keine moralische Bosheit Gottes.
+- Beleg: Zephanja 1,8–13; Amos 6,1–7; Jeremia 48,11.
+- Vorschlag EN: The day of the LORD is near. God judges idolatry and the complacency of those who assume he will neither intervene to help nor bring judgment (Zephaniah 1:12).
+- Vorschlag DE: Der Tag des Herrn ist nahe. Gott richtet den Götzendienst und die Selbstzufriedenheit derer, die meinen, er werde weder zum Guten eingreifen noch Gericht bringen (Zephanja 1,12).
+- Gewicht: kleiner Hinweis
+
+### Teil 36, Der Aufbau: Gericht über die Völker
+- Im Englischen steht: Seek the LORD, seek righteousness and humility, before the day comes.
+- Problem: Das ist eine treffende Zusammenfassung von 2,1–3, den einleitenden Ruf an Juda. Allerdings bleibt unter der Überschrift der eigentliche Inhalt von 2,4–15 unerwähnt: Gericht über die Völker in den verschiedenen Himmelsrichtungen, unter anderem über die Philister, Moab, Ammon, Kusch und Assyrien. Es geht nicht nur um die Busse Judas, sondern auch um die weltumspannende Dimension von Gottes Gericht und seiner Anbetung (2,11).
+- Beleg: Zephanja 2,1–15, besonders 2,3.11.
+- Vorschlag EN: Before the day comes, Judah is called to seek the LORD, righteousness and humility (Zephaniah 2:1–3). God also announces judgment on the surrounding nations and looks ahead to worship from distant lands.
+- Vorschlag DE: Bevor der Tag kommt, wird Juda aufgerufen, den Herrn, Gerechtigkeit und Demut zu suchen (Zephanja 2,1–3). Gott kündigt auch den umliegenden Völkern Gericht an und blickt voraus auf die Anbetung Gottes aus fernen Ländern.
+- Gewicht: wichtig
+
+### Teil 36, Der Aufbau: Reinigung und Freude
+- Im Englischen steht: Jerusalem too is corrupt, but God will purify a humble remnant.
+- Problem: Der Abschnitt spricht nicht nur von einem demütigen Überrest Israels, sondern auch von gereinigten Lippen der Völker, die gemeinsam den Herrn anrufen (3,9). Der Wechsel vom Gericht zur Hoffnung umfasst so Zion und die Völker. Diese wichtige Aussage beugt der Vorstellung vor, die Botschaft bestehe lediglich in Gottes Gericht über alle fremden Völker.
+- Beleg: Zephanja 3,1–13.18–20; vgl. 2,11.
+- Vorschlag EN: Jerusalem too is corrupt. Yet God promises to purify the peoples so that they call on him, and to preserve a humble remnant in Israel who take refuge in him (Zephaniah 3:9–13).
+- Vorschlag DE: Auch Jerusalem ist verdorben. Doch Gott verheisst, die Völker zu reinigen, damit sie ihn anrufen, und in Israel einen demütigen Überrest zu bewahren, der bei ihm Zuflucht sucht (Zephanja 3,9–13).
+- Gewicht: wichtig
+
+### Teil 36, Der Aufbau: Reinigung und Freude
+- Im Englischen steht: “The LORD your God is in your midst, a mighty one who will save; he will rejoice over you with gladness” (Zephaniah 3:17).
+- Problem: Das Zitat passt ausgezeichnet. Der Vers geht noch weiter: Gott jubelt selbst über das gerettete Zion. Die dazwischenstehende Wendung ist im Hebräischen schwierig und wird unter anderem als sein Schweigen in Liebe oder sein Beruhigen des Volkes in Liebe verstanden; alte Textzeugen liegen auch der Lesart der Erneuerung zugrunde. Die bereitgestellte Elberfelder gibt das Schweigen wieder. Die unterschiedlichen Lesarten sollten nicht zur Grundlage einer detaillierten psychologischen Aussage über Gottes Gefühle gemacht werden. Der klare Kern ist seine rettende Gegenwart und Freude über das wiederhergestellte Volk.
+- Beleg: Zephanja 3,14–20; vgl. https://rts.edu/wp-content/uploads/2019/02/Jackson-Isa-Mal.pdf (Diskussion zu 3,17).
+- Vorschlag EN: God’s people are called to rejoice because their saving King is with them, and he himself rejoices over them (Zephaniah 3:14–17).
+- Vorschlag DE: Gottes Volk wird zur Freude aufgerufen, weil sein rettender König in seiner Mitte ist und sich selbst über sein Volk freut (Zephanja 3,14–17).
+- Gewicht: kleiner Hinweis
+
+### Teil 36, Christus im Buch Zephanja
+- Im Englischen steht: The wrath of the day of the LORD fell on Christ at the cross for all who trust him.
+- Problem: Die Aussage zielt auf das biblische stellvertretende Strafleiden, sollte aber das Gericht des Tages des Herrn nicht einfach mit dem Kreuz gleichsetzen. Christus trug am Kreuz Gottes gerechten Zorn gegen die Sünden seines Volkes; deshalb werden die Gläubigen vor dem kommenden Zorn gerettet. Der Tag des Herrn bleibt als Gericht über die Welt noch zukünftig. Das NT identifiziert Zephanjas einzelne Gerichtsankündigungen nicht ausdrücklich mit dem Kreuz.
+- Beleg: Zephanja 1,14–18; Jesaja 53,4–6; Römer 5,9; Galater 3,13; 1. Thessalonicher 1,10; 5,2–10; Hebräer 9,28.
+- Vorschlag EN: Christ bore God’s righteous anger against the sins of his people at the cross. All who trust him are therefore saved from the wrath to come on the day of the Lord.
+- Vorschlag DE: Am Kreuz trug Christus Gottes gerechten Zorn gegen die Sünden seines Volkes. Darum werden alle, die ihm vertrauen, vor dem kommenden Zorn am Tag des Herrn gerettet.
+- Gewicht: wichtig
+
+### Teil 36, Zum Nachdenken
+- Im Englischen steht: Do you believe that God rejoices over you with singing, if you are in Christ?
+- Problem: Der Zuspruch an Gläubige ist aus dem gesamten NT gut begründet. Zephanja 3,17 ist im unmittelbaren Zusammenhang aber an die Tochter Zion gerichtet, an Gottes gereinigtes und wiederhergestelltes Volk, nicht an jeden Menschen einzeln und unabhängig von der Umkehr. Die christliche Anwendung auf einzelne Gläubige beruht auf ihrer Vereinigung mit Christus und Zugehörigkeit zu seinem Volk. Gottes Freude und Annahme sind nicht davon abhängig, dass wir sie jeden Tag emotional erleben.
+- Beleg: Zephanja 3,12–20; Johannes 15,9–11; Römer 8,31–39; Epheser 1,3–6; Hebräer 12,22–24.
+- Vorschlag EN: As one of Christ’s redeemed people, do you trust that God delights in his people and welcomes you in his beloved Son, even when you do not feel it?
+- Vorschlag DE: Vertraust du als einer der Erlösten Christi darauf, dass Gott sich an seinem Volk freut und dich in seinem geliebten Sohn annimmt, auch wenn du dies gerade nicht empfindest?
+- Gewicht: wichtig
