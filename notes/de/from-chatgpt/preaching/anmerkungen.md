@@ -122,3 +122,68 @@
 - Beleg: Hebräer 1,1–3 und 2,1–4 und 3,7–15. 1689, 1.1.
 - Vorschlag: EN God has spoken decisively in his Son. Hebrews later introduces the words of a written psalm as the Holy Spirit speaking today. We listen for that voice as Scripture is explained, without expecting a new revelation. DE Gott hat in seinem Sohn sein entscheidendes Wort gesprochen. Später lässt der Hebräerbrief den Heiligen Geist durch einen geschriebenen Psalm zu uns heute reden. Auf diese Stimme hören wir, wenn die Schrift erklärt wird. Eine neue Offenbarung erwarten wir dabei nicht.
 - Gewicht: wichtig
+
+## Teil 2
+
+### Teil 2, Das Sprungbrett
+- Im Englischen steht: The opposite is the “springboard” sermon.
+- Problem: Das Bild funktioniert auch im Deutschen. Für den Hörer fehlt ein einfaches Prüfkriterium. Es geht um die Beziehung der Gedanken zum Text, nicht darum, wie oft der Prediger die Versnummer nennt.
+- Beleg: 2. Timotheus 3,14–4,2. Apostelgeschichte 17,11.
+- Vorschlag: EN Ask yourself whether the preacher could have given the same sermon if he had read a quite different passage. Which words in this passage led to his main claim? DE Hätte der Prediger dieselbe Predigt halten können, wenn er einen ganz anderen Abschnitt vorgelesen hätte? Welche Worte im Text haben ihn zu seiner Hauptaussage geführt?
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Was der Arbeiter tut
+- Im Englischen steht: The picture is of a workman cutting straight.
+- Problem: Das Verb orthotomeō lässt sich nach seinen Bestandteilen mit gerade schneiden verbinden. Damit ist kein bestimmtes Handwerk belegt. In der griechischen Fassung der Sprüche geht es um gerade Wege. Im Brief stehen Wortstreit und die Verfälschung der Auferstehungsbotschaft im Gegensatz zur zuverlässigen Weitergabe. ‹Recht teilt› bedeutet hier auch keine Anweisung, die Bibel in Zeitalter einzuteilen.
+- Beleg: [Griechisches Wörterbuch, orthotomeō](https://www.billmounce.com/greek-dictionary/orthotomeo). Sprüche 3,6 und 11,5 LXX. 2. Timotheus 2,8.14–18.
+- Vorschlag: EN Paul wants Timothy to handle the message of truth faithfully. The next verses show what can go wrong when teachers distort the hope of resurrection. DE Timotheus soll die Botschaft der Wahrheit unverfälscht weitergeben. Die nächsten Verse zeigen, welchen Schaden Lehrer anrichten, wenn sie die Hoffnung auf die Auferstehung entstellen.
+- Gewicht: wichtig
+
+### Teil 2, Esras Herz
+- Im Englischen steht: The order matters.
+- Problem: Die Reihenfolge steht so da. Der Text beschreibt aber eine bleibende Ausrichtung des Herzens, keine drei abgeschlossenen Ausbildungsstufen. Gerade ein junger Prediger sollte weder Vollkommenheit abwarten noch die persönliche Anwendung überspringen.
+- Beleg: Esra 7,6–10. 1. Timotheus 4,15–16.
+- Vorschlag: EN Ezra had committed himself to all three. Before I ask the congregation to obey, where must I put this word into practice myself? DE Esra hatte sich allen drei Aufgaben verschrieben. Bevor ich die Gemeinde zum Gehorsam aufrufe, frage ich mich: Wo soll ich dieses Wort selbst in die Tat umsetzen?
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Der ganze Ratschluss
+- Im Englischen steht: And it gives “the whole counsel of God” (Acts 20:27), the hard parts as well as the comfortable ones.
+- Problem: Paulus beschreibt seinen Dienst unter den Ephesern über Jahre, öffentlich und in den Häusern. Er bezeugte Juden und Griechen Umkehr und Glauben und verschwieg auch Unbequemes nicht. Der Vers belegt weder eine fortlaufende Buchreihe noch garantiert eine solche Reihe Vollständigkeit. Wer immer nur Lieblingsevangelien wählt, kann ganze Bereiche der Schrift umgehen.
+- Beleg: Apostelgeschichte 20,17–21.24–27.31.
+- Vorschlag: EN Paul held back nothing his hearers needed. Working through whole books can help us follow his example, especially when the next passage raises a question we would rather avoid. DE Paulus verschwieg seinen Hörern nichts, was sie brauchten. Ganze Bücher auszulegen kann uns helfen, seinem Beispiel zu folgen, gerade wenn der nächste Abschnitt eine Frage aufwirft, der wir lieber ausweichen würden.
+- Gewicht: wichtig
+
+### Teil 2, Eine Hauptaussage als Hilfe
+- Im Englischen steht: If he cannot, he is not yet ready to preach it.
+- Problem: Mit ‹most› beginnt der Abschnitt behutsam. Am Ende klingt die Ein-Satz-Regel wie ein biblischer Eignungstest. Eine Spruchsammlung, mehrere Anweisungen oder ein Klagepsalm mit wechselnden Stimmen lassen sich nicht immer verlustfrei auf eine These bringen. Entscheidend ist, auch den Gang der Gedanken und die Absicht zu erfassen.
+- Beleg: Sprüche 26,4–5. Psalm 42. 1. Thessalonicher 5,12–22.
+- Vorschlag: EN Try stating the main concern in one sentence. If that flattens the passage, trace its movement or ask whether you have chosen the right boundaries. DE Versuche, das Hauptanliegen in einem Satz auszudrücken. Geht dabei Wesentliches verloren, zeichne den Gedankengang nach oder prüfe, ob du den Abschnitt sinnvoll abgegrenzt hast.
+- Gewicht: wichtig
+
+### Teil 2, Die Vollmacht Jesu
+- Im Englischen steht: The scribes quoted authorities; Jesus spoke with the authority of God.
+- Problem: Matthäus berichtet das Staunen über Jesu Vollmacht, erklärt den Unterschied aber nicht pauschal durch eine Zitierpraxis. Jesus zitiert selbst die Schrift. Er beansprucht Gehorsam gegenüber seinen eigenen Worten. Seine einzigartige Vollmacht lässt sich auch durch gründliches Studium nicht erwerben.
+- Beleg: Matthäus 4,4–10 und 5,21–22 und 7,21–29. Teil 1 über anvertraute Vollmacht.
+- Vorschlag: EN Jesus called people to build their lives on his own words. A preacher serves that authority by helping people hear what Jesus said and do it. DE Jesus rief die Menschen auf, ihr Leben auf seine eigenen Worte zu bauen. Ein Prediger dient dieser Vollmacht, indem er den Hörern hilft, Jesu Worte zu hören und danach zu handeln.
+- Gewicht: wichtig
+
+### Teil 2, Das Schwert in Hebräer 4
+- Im Englischen steht: Exposition lets the sword cut.
+- Problem: Das Wort trifft zuerst den Ausleger. Im Zusammenhang klingt die Warnung aus Psalm 95 nach. Die zugesagte Ruhe soll nicht durch Unglauben verfehlt werden. Vor Gott liegen alle offen. Die nächste Einladung gilt Menschen, die beim Hohepriester Barmherzigkeit suchen. Daraus ergibt sich eine konkretere Anwendung als eine Gleichsetzung von Predigt und Schwert.
+- Beleg: Hebräer 3,7–4,16.
+- Vorschlag: EN Before the preacher speaks, God’s word searches his own heart. The same letter that warns us against unbelief invites us to seek mercy through Jesus our high priest. DE Bevor der Prediger spricht, prüft Gottes Wort sein eigenes Herz. Derselbe Brief, der uns vor Unglauben warnt, lädt uns ein, durch Jesus, unseren Hohepriester, Barmherzigkeit zu suchen.
+- Gewicht: wichtig
+
+### Teil 2, Der junge Pastor
+- Im Englischen steht: A young man in his first pastorate used to choose a topic on Monday, then search for a verse to hang it on.
+- Problem: Die Geschichte klingt dokumentiert. Mir liegt dafür keine Quelle vor. Falls es ein Beispiel ist, so einleiten. Ein Satz für Gemeinden, in denen mehrere Brüder abwechselnd predigen, macht das Vorgehen ohne Einzelpastorat vorstellbar.
+- Beleg: Illustration und Leserkreis laut Auftrag.
+- Vorschlag: EN Imagine a young pastor preparing his first series. Where several brothers share the preaching, they could read Mark together and plan how each passage fits the whole. DE Stell dir einen jungen Pastor vor, der seine erste Predigtreihe vorbereitet. Wo mehrere Brüder abwechselnd predigen, könnten sie Markus gemeinsam lesen und besprechen, wie jeder Abschnitt zum Ganzen beiträgt.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Wie werden die Texte gewählt?
+- Im Englischen steht: Paul’s letters often gather teaching on a theme.
+- Problem: Die positive biblische Begründung sollte Ziel und Methode unterscheiden. Das Gebot, das Wort zu verkündigen, und das Beispiel der erklärenden Schriftlesung begründen die Bindung an den Text. Sie verlangen keinen bestimmten Kalender. Eine Perikopenordnung führt durch das Kirchenjahr und begrenzt ebenfalls persönliche Vorlieben. Eine Themapredigt kann auf akute Not eingehen oder mehrere Zeugnisse zusammenführen. Paulus behandelt gerade Fragen der Gemeinde.
+- Beleg: Nehemia 8,8. 1. Korinther 7,1 und 12,1. 2. Timotheus 3,16–4,2.
+- Vorschlag: EN A lectionary can lead a congregation through Christ’s life over the church year. A topical sermon can answer a painful question the church is asking. Whatever guides our choice of readings, their meaning must guide what we say. DE Eine Perikopenordnung, also ein Plan für die Bibeltexte im Kirchenjahr, kann die Gemeinde durch das Leben Jesu führen. Eine Themapredigt kann eine drängende Frage der Gemeinde aufgreifen. Wie immer wir die Texte auswählen, ihr Sinn muss bestimmen, was wir sagen.
+- Gewicht: wichtig
