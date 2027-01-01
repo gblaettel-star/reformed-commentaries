@@ -215,3 +215,19 @@
 - Vorschlag EN: The judges’ temporary rescues and the book’s longing for righteous rule prepare readers for the need for the perfect saving King, fulfilled in Christ.
 - Vorschlag DE: Die vorübergehenden Rettungen durch die Richter und die Sehnsucht nach gerechter Herrschaft bereiten die Leser auf die Notwendigkeit eines vollkommen rettenden Königs vor, der in Christus gekommen ist.
 - Gewicht: wichtig
+
+### Teil 8, Der Löser und die Ehe
+- Im Englischen steht: Boaz redeems Naomi’s land and marries Ruth.
+- Problem: Die Landlösung durch einen nahen Verwandten beruht auf 3. Mose 25,25. Die Schwagerehe in 5. Mose 25,5–10 verpflichtet den Bruder eines kinderlos Verstorbenen, nicht jeden Löser. Boas gehört zur Sippe Elimelechs, ist aber nicht Mahlons Bruder. Ruth 4 verbindet die Landlösung und die Eheschliessung zur Erhaltung des Namens; diese konkrete Verbindung wird nicht als allgemeine gesetzliche Pflicht jedes Lösers formuliert.
+- Beleg: 3. Mose 25,25; 5. Mose 25,5–10; Ruth 2,1.20; 3,9–13; 4,1–10.
+- Vorschlag EN: Boaz redeems the family land and marries Ruth to preserve the deceased man’s name. His action joins the custom of family redemption to the concern underlying the levirate law, though he was not her deceased husband’s brother.
+- Vorschlag DE: Boas löst das Familienland und heiratet Ruth, um den Namen des Verstorbenen zu erhalten. Seine Handlung verbindet das Recht der Familienlösung mit dem Anliegen der Schwagerehe, obwohl er nicht der Bruder ihres verstorbenen Mannes war.
+- Gewicht: wichtig
+
+### Teil 8, Boas als Christusvorbild
+- Im Englischen steht: Boaz is a picture of Christ, the kinsman-redeemer who pays the price to rescue those who cannot rescue themselves.
+- Problem: Die Analogie ist biblisch begründet, weil die Schrift Gott und Christus als Erlöser vorstellt und Christus unser Bruder wurde. Aber kein neutestamentlicher Text nennt Boas ausdrücklich ein Christusvorbild; Matthäus bezeugt seine Zugehörigkeit zur messianischen Linie.
+- Beleg: Ruth 4,9–17; Jesaja 44,6.24; Markus 10,45; Hebräer 2,11–18; Matthäus 1,5.
+- Vorschlag EN: Boaz’s costly family faithfulness illustrates, without being explicitly named as a type, the far greater redemption Christ provides. Ruth’s inclusion in the Messiah’s genealogy is explicitly attested.
+- Vorschlag DE: Boas' hingebungsvolle Treue gegenüber seiner Familie veranschaulicht, ohne ausdrücklich als Vorbild genannt zu werden, die weit grössere Erlösung durch Christus. Ruths Aufnahme in den Stammbaum des Messias ist ausdrücklich bezeugt.
+- Gewicht: wichtig
