@@ -10326,6 +10326,64 @@
    "vbv": []
   }
  },
+ "preaching": {
+  "0": {
+   "fields": {
+    "essay": "966d0b2c5263",
+    "ref": "954624537485",
+    "title": "6ed69f1304fd"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "397102cba4d6",
+    "ref": "22d60c4223e8",
+    "title": "08a48f31848a"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "276cd33c04c5",
+    "ref": "16daf8549c22",
+    "title": "e7fb93ba6666"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "cdbcc835466e",
+    "ref": "4bf5d4f68274",
+    "title": "6a553e6b31fe"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "2cf0b257b0e4",
+    "ref": "2e00a11533b5",
+    "title": "18fc57336a1c"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "4dce3600a432",
+    "ref": "b7a048ef7fb4",
+    "title": "9ba25dec2939"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "384dc96ff993",
+    "ref": "03b33afdbece",
+    "title": "4123d015ae1f"
+   },
+   "vbv": []
+  }
+ },
  "providence-of-god": {
   "0": {
    "fields": {
@@ -11844,6 +11902,64 @@
     "essay": "17676435cfc6",
     "ref": "03b33afdbece",
     "title": "70a45fd3a60e"
+   },
+   "vbv": []
+  }
+ },
+ "spiritual-gifts": {
+  "0": {
+   "fields": {
+    "essay": "ab25c6975e2d",
+    "ref": "954624537485",
+    "title": "8f29a8c744d6"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "b75553708d00",
+    "ref": "22d60c4223e8",
+    "title": "aa19714b9413"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "5ec1aefd191d",
+    "ref": "16daf8549c22",
+    "title": "34f77c2a567b"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "bedae35bdb8e",
+    "ref": "4bf5d4f68274",
+    "title": "948d582b40a0"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "feb9827d57ae",
+    "ref": "2e00a11533b5",
+    "title": "2222d22aeccb"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "47945322757e",
+    "ref": "b7a048ef7fb4",
+    "title": "aa2eb45d02d4"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "13b41eada42a",
+    "ref": "03b33afdbece",
+    "title": "5dd6a8a4dcc6"
    },
    "vbv": []
   }

@@ -65,6 +65,8 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | covenant-theology | Bundestheologie |
 | baptism-and-supper * | Taufe und Abendmahl |
 | worship-lords-day * | Der Gottesdienst und der Tag des Herrn |
+| preaching * | Predigen |
+| spiritual-gifts * | Die Gaben des Geistes |
 | biblical-sexuality | Sexualität, wie Gott sie gedacht hat |
 | the-tongue | Die Zunge |
 | reading-ot-well * | Das Alte Testament gut lesen |
