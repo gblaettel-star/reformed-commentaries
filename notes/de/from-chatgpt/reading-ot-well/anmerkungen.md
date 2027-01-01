@@ -93,3 +93,51 @@
 - Vorschlag EN: Here the New Testament explicitly tells us that God came to dwell among us; the link to the tabernacle is a strong biblical inference. The eternal Word truly became man, without ceasing to be God. The glory once manifested at the tabernacle was now revealed in the incarnate Son.
 - Vorschlag DE: Hier sagt das Neue Testament ausdrücklich, dass Gott kam, um bei uns zu wohnen. Die Verbindung zur Stiftshütte ist biblisch gut begründet. Das ewige Wort wurde wirklich Mensch, ohne aufzuhören, Gott zu sein. Die Herrlichkeit, die einst an der Stiftshütte sichtbar geworden war, offenbarte sich nun im menschgewordenen Sohn.
 - Gewicht: wichtig
+
+### Teil 3, Der Brandopferaltar: technische Rekonstruktion
+- Im Englischen steht: A bronze grating halfway down held the fire, and poles let the Levites carry it.
+- Problem: Die Lage des Gitters bis zur halben Höhe ist bezeugt, seine genaue Funktion bleibt umstritten. Auch die Funktion der Schaufeln (Asche oder Gitter reinigen) und Gabeln (Fleisch aus Gefässen oder vom Feuer nehmen) ist nicht im Detail beschrieben.
+- Beleg: 2. Mose 27,3–8; 38,3–7; 1. Samuel 2,13–14.
+- Vorschlag EN: A bronze grating reached to the middle of the altar; its exact arrangement is uncertain. Poles let the Levites carry it. The tools were used for removing ashes, handling blood and meat, and carrying coals.
+- Vorschlag DE: Ein bronzenes Gitter reichte bis zur Mitte des Altars. Wie es genau angeordnet war, ist nicht sicher. Mit Stangen konnten die Leviten den Altar tragen. Die Geräte dienten zum Entfernen der Asche, zum Umgang mit Blut und Fleisch und zum Tragen glühender Kohlen.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Der Brandopferaltar: Wer schlachtete?
+- Im Englischen steht: The worshipper laid his hand on the animal’s head and killed it; the priests caught the blood in bowls and threw it against the altar or smeared it on the horns. Then the fire did its work. And the fire never went out […] God himself had lit it.
+- Problem: Die Beschreibung gilt für viele Opfer von Rindern, Schafen und Ziegen; bei Vögeln tötete der Priester selbst das Tier. Das Feuer sollte ständig brennen. Der Text sagt nicht, dass es tatsächlich in allen folgenden Jahrhunderten nie erlosch oder dass das Feuer von 3. Mose 9,24 das erste Feuer auf dem Altar gewesen sei (8,16.20.28 nennt bereits Verbrennungen).
+- Beleg: 3. Mose 1,4–5.14–17; 4; 6,12–13; 8,16.20.28; 9,24.
+- Vorschlag EN: For many animal offerings the worshipper laid a hand on the animal and slaughtered it; the priests handled its blood. God commanded that the altar fire be kept burning. At the dedication of the priestly service fire came from his presence and consumed the offering.
+- Vorschlag DE: Bei vielen Tieropfern legte der Opfernde seine Hand auf das Tier und schlachtete es. Die Priester brachten das Blut dar. Gott gebot, das Feuer auf dem Altar beständig brennen zu lassen. Bei der Einsetzung des Priesterdienstes ging Feuer von ihm aus und verzehrte das Opfer.
+- Gewicht: wichtig
+
+### Teil 3, Das Waschbecken: Reihenfolge
+- Im Englischen steht: The order matters. First the altar, then the basin, then the tent. First atonement, then cleansing, then fellowship.
+- Problem: Die räumliche Reihenfolge ist richtig, die Deutung gehört ausdrücklich auf Stufe 2; die Priester wuschen sich auch vor dem Altardienst (2. Mose 30,20). Das Beispiel am Ende darf nicht die vorgeschriebenen Reinheitsbedingungen vor Opfern verneinen (3. Mose 7,20–21).
+- Beleg: 2. Mose 30,17–21; 40,29–32; 3. Mose 7,20–21; Hebräer 10,19–22.
+- Vorschlag EN: The layout can remind us (level two) that fellowship with God requires atonement and cleansing. This is not a fixed sequence of every priestly action: priests also washed before serving at the altar. (Example: No Israelite could earn acceptance by making himself morally presentable; God provided sacrifice.)
+- Vorschlag DE: Die Anordnung kann uns daran erinnern (Stufe 2), dass Gemeinschaft mit Gott Sühnung und Reinigung voraussetzt. Damit ist keine feste Reihenfolge jeder priesterlichen Handlung gemeint: Die Priester wuschen sich auch vor dem Altardienst. (Beispiel: Kein Israelit konnte sich durch eigene Rechtschaffenheit Gottes Annahme verdienen. Gott gab seinem Volk die Opfer.)
+- Gewicht: wichtig
+
+### Teil 3, In Christus erfüllt: Altar und Feuer
+- Im Englischen steht: That is level one. The altar where God’s fire fell on a substitute finds its meaning at the cross, where Christ bore the judgment our sins deserve.
+- Problem: Hebräer 13,10–13 verbindet ausdrücklich Jesu Leiden ausserhalb des Tores mit ausserhalb des Lagers verbrannten Opfern, aber der genaue Bezug des christlichen Altars ist umstritten (Christi Opfer, Kreuz oder bildhafte Bezeichnung der Teilhabe an seinem Opfer). 3. Mose 9,24 schildert Feuer als Zeichen göttlicher Annahme, nicht ausdrücklich als Strafgericht über den Stellvertreter. Die Lehre vom stellvertretenden Strafleiden ist biblisch begründet, doch dieses Detail ist nicht ihr ausdrückliches Vorbild.
+- Beleg: Hebräer 13,9–16; 3. Mose 9,22–24; 16,27; Jesaja 53,4–6; Galater 3,13.
+- Vorschlag EN: Hebrews explicitly connects Jesus' suffering outside the gate with the offerings burned outside the camp (level one). Its altar imagery points to the saving benefits of Christ's sacrifice. The altar as a picture of Christ bearing our judgment is a further inference (level two); the fire in Leviticus 9:24 itself signals God's acceptance of the offering.
+- Vorschlag DE: Der Hebräerbrief verbindet Jesu Leiden ausserhalb des Tores ausdrücklich mit den ausserhalb des Lagers verbrannten Opfern (Stufe 1). Sein Bild vom Altar weist auf die rettende Wirkung des Opfers Christi hin. Dass der Altar Christus darstellt, der unser Gericht trägt, ist ein weiterführender Schluss (Stufe 2). Das Feuer in 3. Mose 9,24 selbst zeigt Gottes Annahme des Opfers.
+- Gewicht: wichtig
+
+### Teil 3, In Christus erfüllt: Das beständige Feuer
+- Im Englischen steht: The priests’ work was never finished, and the fire never went out because the sins never stopped.
+- Problem: Hebräer 10 belegt die Unzulänglichkeit wiederholter Opfer, aber 3. Mose 6 nennt den behaupteten Grund für das beständige Feuer nicht. Die Opfer dienten zudem nicht alle unmittelbar der Sühnung persönlicher Sünden.
+- Beleg: 3. Mose 6,12–13; 2. Mose 29,38–46; Hebräer 10,1–14.
+- Vorschlag EN: The priests' work was never finished, and the altar fire was to be kept burning. The repeated sacrifices could not finally take away sins. Christ sat down because his work was done.
+- Vorschlag DE: Die Arbeit der Priester war nie abgeschlossen, und das Feuer auf dem Altar sollte beständig brennen. Die wiederholten Opfer konnten Sünden nicht endgültig wegnehmen. Christus setzte sich, weil sein Werk vollbracht war.
+- Gewicht: wichtig
+
+### Teil 3, In Christus erfüllt: Reinigung
+- Im Englischen steht: Jesus’ words to Peter fit it closely […] The believer is washed once for all in the new birth, and then comes daily for cleansing from the dust of the road.
+- Problem: Die Unterscheidung ist seelsorgerlich hilfreich, doch Johannes 13,10 wird unterschiedlich ausgelegt (Anteil an Jesus, Reinheit der Jünger, Dienst der Liebe); der Bezug zum Waschbecken steht nicht im Text. Das Gebot des täglichen Waschens galt bei den bestimmten Diensten, nicht als einmalige Tageshandlung.
+- Beleg: 2. Mose 30,19–21; Johannes 13,6–17; 1. Johannes 1,9.
+- Vorschlag EN: Jesus' words to Peter may also remind us of the distinction, although John does not identify the basin as their background. The priests were washed at ordination and washed their hands and feet whenever their service required it.
+- Vorschlag DE: Jesu Worte an Petrus können uns ebenfalls an diesen Unterschied erinnern, obwohl Johannes das Waschbecken nicht als Hintergrund nennt. Die Priester wurden bei ihrer Weihe gewaschen und wuschen Hände und Füsse, wann immer ihr Dienst es erforderte.
+- Gewicht: kleiner Hinweis
