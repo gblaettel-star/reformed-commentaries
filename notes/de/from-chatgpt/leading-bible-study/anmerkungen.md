@@ -131,3 +131,54 @@
 **EN** Draw a line under the words that led you to your reading. Now find the words the commentary draws attention to. Sometimes a single word you overlooked becomes the best question of the evening.
 
 **DE** Unterstreiche die Wörter, die dich zu deiner Auslegung geführt haben. Schau dann, auf welche Wörter die Erklärungen zum Abschnitt hinweisen. Manchmal ergibt sich aus einem einzigen überlesenen Wort die beste Frage des Abends.
+
+## Teil 3 – Wie du gute Fragen stellst
+
+### Teil 3, Verstehen
+- Im Englischen steht: “Why does Jesus end the story with the older brother still outside?”
+- Problem: Zuletzt sehen wir den älteren Sohn draussen. Die Frage ist also berechtigt, kann aber den Eindruck erwecken, sein endgültiger Entschluss sei bekannt. Die letzten Worte gehören dem Vater. Seine Begründung für das Fest und die offene Antwort des Sohnes gewinnen Gewicht, wenn die Gruppe zuerst die Zuhörer Jesu in V. 1–2 beachtet.
+- Beleg: Lukas 15,1–3.7.10.25–32.
+- Vorschlag: EN What reason does the father give for celebrating? What does Jesus leave us wondering about the older brother? How might the people who complained at the start of the chapter hear that ending? DE Welchen Grund nennt der Vater für das Fest? Was erfahren wir über den älteren Bruder am Ende nicht mehr? Wie klingt dieser Schluss wohl für die Leute, die sich am Anfang des Kapitels beschwert haben?
+- Gewicht: wichtig
+
+### Teil 3, Anwenden
+- Im Englischen steht: “Where are we more like the older brother than the younger?”
+- Problem: Die Frage ist besonders für langjährige Gemeindeglieder treffend. Als einzige Anwendung lenkt sie jedoch gleich auf unseren Fehler. Die Freude des Vaters und seine Zuwendung zu beiden Söhnen sollten die Anwendung tragen. Wer gerade selbst zurückkehrt, braucht auch die Einladung des Evangeliums.
+- Beleg: Lukas 15,17–24.28–32, vgl. V. 1–2.
+- Vorschlag: EN What does the father do for each son? Which of his actions is hardest for you to take in? Whose return would you find it hard to celebrate? DE Was tut der Vater für jeden seiner beiden Söhne? Was davon kannst du selbst am schwersten annehmen? Bei wem fiele es dir schwer, dich über seine Rückkehr zu freuen?
+- Gewicht: wichtig
+
+### Teil 3, Tipps für das Gespräch
+- Im Englischen steht: “Who is speaking?” is too easy; “What is the Greek tense here?” is too hard.
+- Problem: Die erste Frage ist im eigenen Beispiel aufschlussreich. Der ältere Bruder erhebt in V. 30 einen konkreten Vorwurf, den der Erzähler in V. 13 so nicht erhoben hat. Auch eine Ja-Nein-Frage kann einen zweiten Blick auslösen. Entscheidend ist, wohin die Nachfrage führt. Griechischkenntnisse sollten für die Teilnahme nicht vorausgesetzt werden.
+- Beleg: Lukas 15,13.30–32.
+- Vorschlag: EN Sometimes a simple question changes how we read the story. Who says the younger son spent the money on prostitutes? What had the narrator actually told us? DE Manchmal verändert eine einfache Frage unseren Blick auf die Geschichte. Wer sagt, der jüngere Sohn habe das Geld für Prostituierte ausgegeben? Was hatte uns der Erzähler tatsächlich erzählt?
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Das Herz ansprechen
+- Im Englischen steht: Ask what we love and fear, not only what we should do.
+- Problem: Das ist ein guter Zugang, solange die Gruppe zwischen Beobachtung und Vermutung unterscheidet. Lukas nennt den Zorn des älteren Sohnes ausdrücklich. Eine Angst, seinen Platz zu verlieren, wäre eine denkbare Deutung. Wer die beiden Ebenen trennt, vermeidet auch, den Teilnehmern verborgene Motive zuzuschreiben.
+- Beleg: Lukas 15,28–31.
+- Vorschlag: EN What does the older son say he wanted? What might he have feared? Which of these things does Jesus tell us, and which are we wondering about? DE Was hätte sich der ältere Sohn nach seinen eigenen Worten gewünscht? Wovor könnte er Angst gehabt haben? Was davon erzählt Jesus, und was vermuten wir?
+- Gewicht: wichtig
+
+### Teil 3, Zeit einteilen
+- Im Englischen steht: Six to eight good questions fill an hour.
+- Problem: Hilfreiche Grössenordnung, aber kein verlässlicher Zeitmesser. Eine unerwartete Beobachtung kann wichtiger sein als die letzten drei Fragen auf dem Blatt.
+- Beleg: Praktischer Hinweis zur Planung in Teil 4.
+- Vorschlag: EN Six to eight questions may be plenty for an hour. Mark the two or three you most want the group to discuss. DE Sechs bis acht Fragen können für eine Stunde gut reichen. Markiere die zwei oder drei, die du besonders gern mit der Gruppe besprechen möchtest.
+- Gewicht: kleiner Hinweis
+
+### Was hier fehlt
+
+#### Ein einziges Wort verändert das Gespräch
+
+**EN** Read verses 30 and 32 side by side. Ask, ‘How does the older son refer to the man who came home? How does the father refer to him when he answers? What is he inviting the older son to see?’
+
+**DE** Lest Vers 30 und Vers 32 direkt nacheinander. Frag dann: ‹Wie nennt der ältere Sohn den Heimgekehrten? Wie nennt ihn der Vater in seiner Antwort? Was möchte er seinem älteren Sohn damit zeigen?›
+
+#### Wenn eine Frage zu nahe geht
+
+**EN** Before a personal question, give everyone a moment to think. You can say, ‘You don’t have to tell us the story. You might want to take this question home and talk to God about it.’
+
+**DE** Lass vor einer persönlichen Frage allen einen Augenblick Zeit zum Nachdenken. Du kannst sagen: ‹Ihr müsst uns die Geschichte dahinter nicht erzählen. Vielleicht möchtet ihr die Frage mit nach Hause nehmen und mit Gott darüber sprechen.›
