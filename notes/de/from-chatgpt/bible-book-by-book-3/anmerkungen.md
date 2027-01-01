@@ -1287,3 +1287,99 @@
 - Vorschlag EN: Believers are called and kept for Jesus Christ, who will bring them to eternal life. They are therefore to keep themselves in God’s love, relying on the God who can keep them from stumbling (Jude 1, 21, 24).
 - Vorschlag DE: Die Gläubigen sind berufen und für Jesus Christus bewahrt, der sie zum ewigen Leben führen wird. Darum sollen sie sich in Gottes Liebe bewahren und auf den Gott vertrauen, der sie vor dem Straucheln bewahren kann (Judas 1.21.24).
 - Gewicht: kleiner Hinweis
+
+### Teil 66, Der Hintergrund
+- Im Englischen steht: Written by John, exiled on Patmos, around AD 95, to seven churches in Asia Minor facing persecution and compromise.
+- Problem: Die Datierung um 95 n. Chr. ist gut begründet, insbesondere durch das traditionelle Zeugnis des Irenäus, aber nicht vollständig gesichert. Manche vertreten eine frühere Entstehung unter Nero. Johannes sagt, er sei um des Wortes Gottes und des Zeugnisses Jesu willen auf Patmos; eine formelle Verbannung ist die naheliegende, nicht ausdrücklich benannte Erklärung. Die sieben Gemeinden hatten unterschiedliche Umstände; einige litten konkret, andere waren eher durch Anpassung und Selbstzufriedenheit gefährdet.
+- Beleg: Offenbarung 1,4.9–11; 2,9–10.13–15; 3,1–3.15–19; Irenäus, Gegen die Häresien 5.30.3; https://www.thegospelcoalition.org/course/revelation/.
+- Vorschlag EN: Written by John on Patmos, probably around AD 95, to seven churches in Asia Minor facing differing pressures, including persecution and the temptation to compromise.
+- Vorschlag DE: Johannes schrieb auf Patmos, wahrscheinlich um 95 n. Chr., an sieben Gemeinden in Kleinasien. Sie standen unter unterschiedlichem Druck, darunter Verfolgung und die Versuchung, Zugeständnisse an ihre Umgebung zu machen.
+- Gewicht: kleiner Hinweis
+
+### Teil 66, Der Aufbau, Kapitel 4–5
+- Im Englischen steht: In heaven, all creation worships God on the throne.
+- Problem: Die ganze Schöpfung wird ausdrücklich in 5,13 in die Anbetung einbezogen, und zwar zur Ehre dessen, der auf dem Thron sitzt, und des Lammes. Kapitel 4 betont Gott als Schöpfer, Kapitel 5 das Lamm als Erlöser. Gerade diese gemeinsame Anbetung ist ein starker Beitrag zur Christologie des Buches.
+- Beleg: Offenbarung 4,8–11; 5,8–14.
+- Vorschlag EN: Heaven worships God the Creator, and all creation joins in praising the one on the throne and the Lamb, the Redeemer.
+- Vorschlag DE: Der Himmel betet Gott, den Schöpfer, an. Die ganze Schöpfung stimmt in den Lobpreis dessen ein, der auf dem Thron sitzt, und des Lammes, des Erlösers.
+- Gewicht: wichtig
+
+### Teil 66, Der Aufbau, Kapitel 4–5
+- Im Englischen steht: Only the Lamb who was slain is worthy to open the scroll of history.
+- Problem: Die Deutung als Buchrolle der Geschichte ist verbreitet und sinnvoll, aber Johannes nennt den Inhalt nicht unmittelbar oder ausdrücklich so. Dass sie Gottes Ratschluss über Gericht und Erlösung repräsentiert, wird aus ihrer Öffnung und den nachfolgenden Visionen geschlossen. Ihre Entsiegelung gehört zum Königtum des Lammes, das Menschen für Gott erkauft hat.
+- Beleg: Offenbarung 5,1–10; 6,1–17; 8,1–5; Daniel 7,9–14.
+- Vorschlag EN: Only the slain Lamb is worthy to open the sealed scroll, which represents God’s purposes for judgment and redemption in history.
+- Vorschlag DE: Nur das geschlachtete Lamm ist würdig, die versiegelte Buchrolle zu öffnen. Sie steht für Gottes Ratschluss über Gericht und Erlösung in der Geschichte.
+- Gewicht: kleiner Hinweis
+
+### Teil 66, Der Aufbau, Kapitel 6–16
+- Im Englischen steht: Three series of judgments show God’s wrath against a rebellious world, while his people are sealed and protected.
+- Problem: Die Reihen sind korrekt benannt. Der Ausdruck protected sollte aber nicht als allgemeine körperliche Unversehrtheit gelesen werden: Heilige werden verfolgt und manche getötet; die Versiegelung bezeichnet ihre Zugehörigkeit zu Gott und schützt sie vor seinem endgültigen Zorngericht. Ausserdem enthalten die Reihen nicht nur Zorn: das fünfte Siegel zeigt die Märtyrer, und das Buch enthält Einschübe über Gottes Zeugnis. Die amillenniale Sicht versteht die Reihen typischerweise auch als teilweise wiederkehrende und sich steigernde Perspektiven, nicht einfach als 21 aufeinanderfolgende Ereignisse.
+- Beleg: Offenbarung 6,9–11; 7,1–17; 9,4; 11,7–12.15–19; 12,11; 13,7–10; 16,17–21.
+- Vorschlag EN: The seals, trumpets and bowls unfold visions of judgment in recurring and intensifying patterns. God's people are marked as his own and preserved for salvation, even though they may suffer persecution and death.
+- Vorschlag DE: Siegel, Posaunen und Schalen entfalten Gerichtsvisionen in sich wiederholenden und steigernden Bildern. Gottes Volk trägt das Zeichen seiner Zugehörigkeit zu Gott und wird zum Heil bewahrt, auch wenn es Verfolgung und Tod erleiden kann.
+- Gewicht: wichtig
+
+### Teil 66, Der Aufbau, Kapitel 6–16
+- Im Englischen steht: The dragon, Satan, wages war through the beast and the false prophet, but the saints conquer “by the blood of the Lamb” (Revelation 12:11).
+- Problem: Das Zitat ist richtig, aber die zweite Hälfte des Verses ist für die Argumentation entscheidend: Die Gläubigen überwinden auch durch ihr Zeugnis und bleiben Christus selbst im Angesicht des Todes treu. Das Blut des Lammes ist der Grund ihres Sieges; das treue Zeugnis ist dessen Ausdruck. Gerade so überwindet die nach menschlichem Ermessen besiegte Gemeinde.
+- Beleg: Offenbarung 12,10–12; 2,10–11; 13,7–10; 6,9–11.
+- Vorschlag EN: The dragon wages war against the saints through the beast and the false prophet. Yet the saints conquer by the blood of the Lamb and by their faithful testimony, even at the cost of their lives (Revelation 12:11).
+- Vorschlag DE: Der Drache führt durch das Tier und den falschen Propheten Krieg gegen die Heiligen. Doch sie überwinden durch das Blut des Lammes und durch ihr treues Zeugnis, selbst wenn es sie das Leben kostet (Offenbarung 12,11).
+- Gewicht: wichtig
+
+### Teil 66, Der Aufbau, Kapitel 17–20
+- Im Englischen steht: The great city of human pride falls.
+- Problem: Das Bild Babylons enthält mehr als menschlichen Hochmut: die Verführung durch Reichtum und Handel, Götzendienst, politische Macht und die Verfolgung der Heiligen. Rom ist ein naheliegender historischer Bezug für die ersten Leser, ohne die Bedeutung der Vision auf das damalige Rom zu beschränken. Gottes Volk wird gerufen, nicht an ihren Sünden teilzuhaben.
+- Beleg: Offenbarung 17,1–6.9–18; 18,3–5.11–24.
+- Vorschlag EN: Babylon, the proud and seductive city of worldly power, wealth and persecution, falls. God's people are called to come out of her and not share in her sins.
+- Vorschlag DE: Babylon, die hochmütige und verführerische Stadt weltlicher Macht, des Reichtums und der Verfolgung, fällt. Gottes Volk wird gerufen, sie zu verlassen und nicht an ihren Sünden teilzuhaben.
+- Gewicht: kleiner Hinweis
+
+### Teil 66, Der Aufbau, Kapitel 17–20
+- Im Englischen steht: Satan is bound and finally thrown into the lake of fire. The dead are judged.
+- Problem: Der Satz entspricht der Reihenfolge der Visionen, könnte jedoch unbeabsichtigt eine chronologische Abfolge von Kapitel 19 und 20 und damit die prämillenniale Sicht nahelegen. Nach der vertretenen amillennialen Sicht greift 20,1–6 zeitlich zurück und beschreibt die gegenwärtige, begrenzte Bindung Satans, damit er die Völker nicht wie zuvor verführen kann. Satan ist nicht gänzlich untätig; Freilassung, endgültige Niederlage und das allgemeine Endgericht folgen. Die erste Auferstehung und die Herrschaft der Heiligen sind ein zentraler, unterschiedlich ausgelegter Bestandteil der Vision, den der Überblick bislang nicht nennt. Die Reihenfolge der Visionen beweist für sich allein weder die Chronologie noch ihre Wiederholung.
+- Beleg: Offenbarung 19,11–21; 20,1–15; Matthäus 12,28–29; Johannes 5,28–29; Brian J. Tabb, https://www.thegospelcoalition.org/commentary/Revelation/.
+- Vorschlag EN: Chapter 20 depicts Satan’s binding, the saints’ reign with Christ, Satan’s final defeat and the judgment of the dead. On our amillennial reading the thousand years portray Christ’s present reign, followed at his return by the general resurrection and final judgment.
+- Vorschlag DE: Kapitel 20 zeigt die Bindung Satans, die Herrschaft der Heiligen mit Christus, Satans endgültige Niederlage und das Gericht über die Toten. Nach unserer amillennialen Sicht stehen die tausend Jahre für Christi gegenwärtige Herrschaft. Bei seiner Wiederkunft folgen die allgemeine Auferstehung und das letzte Gericht.
+- Gewicht: wichtig
+
+### Teil 66, Der Aufbau, Kapitel 21–22
+- Im Englischen steht: “Behold, the dwelling place of God is with man” (Revelation 21:3). There is no more death or tears.
+- Problem: Das Zitat trifft das Zentrum der neuen Schöpfung. V. 3 spricht aber nicht lediglich über einen zukünftigen Aufenthaltsort Gottes und der Menschen, sondern über die endgültige Erfüllung der Bundesverheissung: Sie werden sein Volk sein und er ihr Gott. Die heilige Stadt kommt aus dem Himmel herab; die Hoffnung beschränkt sich nicht auf das ewige Leben entkörperter Seelen im Himmel.
+- Beleg: Offenbarung 21,1–5.22–27; 22,1–5; 3. Mose 26,11–12; Hesekiel 37,27.
+- Vorschlag EN: The new Jerusalem descends into the renewed creation. God will dwell with his people for ever, fulfilling his covenant promise, and there will be no more death or tears (Revelation 21:1–5).
+- Vorschlag DE: Das neue Jerusalem kommt in die erneuerte Schöpfung herab. Gott wird für immer bei seinem Volk wohnen und damit seine Bundesverheissung erfüllen. Es wird keinen Tod und keine Tränen mehr geben (Offenbarung 21,1–5).
+- Gewicht: wichtig
+
+### Teil 66, Wie wir das Buch lesen
+- Im Englischen steht: Revelation is apocalyptic and full of symbols, many drawn from the Old Testament.
+- Problem: Richtig. Zugleich bezeichnet sich das Buch als prophetisches Wort und ist ein Rundschreiben an sieben wirkliche Gemeinden. Diese drei Gattungsmerkmale gehören zusammen: Die Bilder enthüllen die himmlische Wirklichkeit, die prophetische Botschaft fordert zum Gehorsam auf, und die Briefform verankert sie in konkreten historischen Umständen.
+- Beleg: Offenbarung 1,1–4.11; 22,6–10.18–19.
+- Vorschlag EN: Revelation is an apocalypse, a prophecy and a letter to seven churches. Its many symbols draw heavily on the Old Testament and address the real circumstances of its first readers.
+- Vorschlag DE: Die Offenbarung ist eine Apokalypse, eine Prophetie und ein Brief an sieben Gemeinden. Ihre vielen Bilder stammen zu einem grossen Teil aus dem Alten Testament und sprechen in die konkrete Lage der ersten Leser hinein.
+- Gewicht: kleiner Hinweis
+
+### Teil 66, Wie wir das Buch lesen
+- Im Englischen steht: Christians read it in different ways: as mainly about the first century, about the end of history, or as a picture of the whole church age.
+- Problem: Es fehlt die geschichtlich-fortlaufende (historistische) Sicht als vierte klassische Auslegungsrichtung. Sie ordnet die Visionen aufeinanderfolgenden Ereignissen der Kirchen- und Weltgeschichte zu und ist von der idealistischen Sicht zu unterscheiden, welche wiederkehrende geistliche Konflikte während der Gemeindezeit erkennt. Die präteristische Sicht sollte in ihrer gemässigten Form und die futuristische Sicht mit ihrer Erwartung einer letzten Zuspitzung dargestellt werden. Auch Mischformen sind verbreitet. Die vier Lesarten sind nicht identisch mit den drei Positionen zum Millennium.
+- Beleg: Offenbarung 1,1–4.19; 22,6–7.20; https://www.thegospelcoalition.org/course/revelation/; https://learn.ligonier.org/articles/preterist-approach-revelation-unfolding-biblical-eschatology.
+- Vorschlag EN: Four main approaches are common: preterists see much of the prophecy fulfilled in the first-century world; historicists see a sequence of events across church history; futurists expect much of the book to unfold near the end; idealists see recurring patterns of conflict and Christ’s victory throughout the church age. Many interpreters combine insights from these approaches.
+- Vorschlag DE: Vier Hauptsichten sind verbreitet. Die präteristische Sicht erkennt vieles im Umfeld des ersten Jahrhunderts erfüllt, die historistische eine Abfolge von Ereignissen der Kirchengeschichte. Die futuristische erwartet die Erfüllung grosser Teile des Buches gegen Ende der Geschichte. Die idealistische erkennt wiederkehrende Muster des Kampfes und des Sieges Christi während der ganzen Gemeindezeit. Viele Ausleger verbinden Einsichten aus diesen Sichten.
+- Gewicht: wichtig
+
+### Teil 66, Wie wir das Buch lesen
+- Im Englischen steht: This commentary takes the last view, with an amillennial reading of chapter 20, but all agree on its main message: Jesus wins, and his people must stay faithful.
+- Problem: Die feste Sicht ist klar, aber der Fachbegriff amillennial bleibt für neue Leser unerklärt. Ausserdem ist die idealistische Lesart nicht mit der amillennialen Position identisch. Die Entscheidung für die erste beschreibt primär die Deutung der Visionen, die zweite die Beziehung des Millenniums zur Wiederkunft. Die gemeinsame Hauptbotschaft gilt für die bibeltreuen Vertreter der verschiedenen Sichten; ein uneingeschränktes alle wäre angesichts etwa des Vollpräterismus zu weit. Die christliche Treue zeigt sich besonders im Zeugnis trotz Leid und in der Anbetung Gottes statt des Tieres.
+- Beleg: Offenbarung 13,10; 14,12; 19–20; 22,6–7.20; Johannes 5,28–29.
+- Vorschlag EN: We favour a reading that sees repeated patterns throughout the church age, grounded in the circumstances of the first readers and culminating in Christ’s future return. We read chapter 20 amillennially: the millennium depicts Christ’s present reign rather than a separate earthly kingdom after his return. Christians who confess his future return and final victory can agree that his people must remain faithful.
+- Vorschlag DE: Wir verstehen die Visionen vorwiegend als wiederkehrende Muster während der Gemeindezeit, die in der Lage der ersten Leser verankert sind und in Christi künftiger Wiederkunft ihren Höhepunkt finden. Kapitel 20 lesen wir amillennial: Die tausend Jahre stellen Christi gegenwärtige Herrschaft dar, nicht ein eigenes irdisches Reich nach seiner Wiederkunft. Christen, die seine künftige Wiederkunft und seinen endgültigen Sieg bekennen, sind sich darin einig, dass sein Volk ihm treu bleiben soll.
+- Gewicht: wichtig
+
+### Teil 66, Christus in der Offenbarung
+- Im Englischen steht: Christ is the Alpha and Omega, the Lion who is the Lamb, the faithful witness, the Bridegroom and the King.
+- Problem: Die Titel entsprechen dem Buch insgesamt. Bei Alpha und Omega ist der Sprecher in 1,8 und 21,6 Gott; 22,12–16 legt den Bezug auf Christus besonders nahe, auch wenn die Sprecherwechsel diskutiert werden. Die Titel Erster und Letzter sind dagegen in 1,17–18 und 2,8 eindeutig auf den gestorbenen und auferstandenen Christus bezogen. Das Buch verbindet seine Gottheit und Herrschaft ausdrücklich mit seinem Opfertod.
+- Beleg: Offenbarung 1,5.8.17–18; 2,8; 5,5–14; 21,6; 22,12–16; Jesaja 44,6.
+- Vorschlag EN: Christ is the First and the Last, who died and is alive for evermore. He is the Lion who is the slain Lamb, the faithful witness, the Bridegroom and the King. The closing vision also associates him with the title Alpha and Omega.
+- Vorschlag DE: Christus ist der Erste und der Letzte, der gestorben war und in alle Ewigkeit lebt. Er ist der Löwe, der zugleich das geschlachtete Lamm ist, der treue Zeuge, der Bräutigam und der König. Die Schlussvision verbindet ihn auch mit dem Titel Alpha und Omega.
+- Gewicht: kleiner Hinweis
