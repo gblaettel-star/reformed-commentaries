@@ -103,3 +103,35 @@
 - Vorschlag EN: 17–27 · Holiness in everyday life. The Holiness Code (17–26) concludes with covenant blessings and curses; chapter 27 concerns vows and dedicated gifts.
 - Vorschlag DE: 17–27 · Heiligkeit im täglichen Leben. Das Heiligkeitsgesetz (17–26) schliesst mit Segen und Fluch des Bundes; Kapitel 27 behandelt Gelübde und Weihegaben.
 - Gewicht: kleiner Hinweis
+
+### Teil 4, Vierzig Jahre
+- Im Englischen steht: A whole generation dies in the desert because of unbelief, yet God keeps his promise to bring their children in.
+- Problem: Josua und Kaleb werden ausdrücklich ausgenommen. Die Verurteilung betrifft die gezählten Männer ab zwanzig Jahren; auch Mose und Aaron werden später aus anderem Anlass vom Einzug ausgeschlossen.
+- Beleg: 4. Mose 14,29–38; 20,12; 26,63–65.
+- Vorschlag EN: The rebellious generation is sentenced to die in the wilderness, with Joshua and Caleb explicitly excepted.
+- Vorschlag DE: Die aufrührerische Generation wird dazu verurteilt, in der Wüste zu sterben. Josua und Kaleb werden ausdrücklich ausgenommen.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Mose am Felsen
+- Im Englischen steht: Moses strikes the rock in anger and is barred from the land.
+- Problem: Der Zorn ist aus Psalm 106,32–33 erschliessbar. Gottes ausdrücklich genannter Grund ist jedoch, dass Mose und Aaron ihm nicht glaubten und ihn vor Israel nicht heiligten. Mose sollte zum Felsen sprechen, nicht schlagen.
+- Beleg: 4. Mose 20,7–12; Psalm 106,32–33.
+- Vorschlag EN: Moses strikes the rock instead of speaking to it as God commanded; because Moses and Aaron failed to trust God and uphold his holiness before Israel, they may not enter the land.
+- Vorschlag DE: Mose schlägt den Felsen, statt zu ihm zu reden, wie Gott geboten hatte. Weil Mose und Aaron Gott nicht vertrauten und ihn vor Israel nicht heiligten, dürfen sie nicht ins Land einziehen.
+- Gewicht: wichtig
+
+### Teil 4, Christus-Bezüge
+- Im Englischen steht: Christ is also the rock that followed Israel (1 Corinthians 10:4), and the star from Jacob that Balaam foresaw (Numbers 24:17).
+- Problem: Paulus nennt ausdrücklich den geistlichen Felsen Christus. Der Text fordert nicht, einen buchstäblich mitwandernden Stein anzunehmen. Die Stern-Weissagung hat einen königlichen Bezug auf Israel (möglicherweise nahe Erfüllung in David) und findet nach christlicher Auslegung ihre letzte Erfüllung im Messias; das NT zitiert sie nicht ausdrücklich auf Christus.
+- Beleg: 4. Mose 24,17–19; 2. Samuel 8,2; 1. Korinther 10,4; Matthäus 2,1–12; Offenbarung 22,16.
+- Vorschlag EN: Paul identifies Christ as the spiritual rock sustaining Israel. Balaam’s prophecy of a royal star from Jacob points, in the unfolding promise of Israel’s king, toward its final fulfilment in Christ.
+- Vorschlag DE: Paulus bezeichnet Christus als den geistlichen Felsen, der Israel versorgte. Bileams Weissagung eines königlichen Sterns aus Jakob weist im sich entfaltenden Königsversprechen Israels auf Christus als endgültige Erfüllung voraus.
+- Gewicht: wichtig
+
+### Teil 4, Wüstenwanderung
+- Im Englischen steht: Korah rebels and is swallowed by the earth.
+- Problem: 4. Mose 16 unterscheidet die von der Erde Verschlungenen von den 250 Männern, die durch Feuer sterben. 26,10 verbindet Korah ausdrücklich mit den Verschlungenen; 26,11 stellt klar, dass seine Söhne nicht starben. Der kurze Satz ist grundsätzlich vertretbar, doch Kapitel 25 (Baal-Peor) fehlt im Überblick, obwohl es ein Höhepunkt der Auflehnung ist.
+- Beleg: 4. Mose 16,28–35; 25; 26,10–11.
+- Vorschlag EN: Korah’s rebellion brings judgment, and later Israel falls into idolatry at Baal-peor.
+- Vorschlag DE: Korahs Auflehnung zieht Gericht nach sich, und später fällt Israel bei Baal-Peor in Götzendienst.
+- Gewicht: kleiner Hinweis
