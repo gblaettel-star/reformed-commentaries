@@ -254,3 +254,163 @@ Die drei Bibelzitate sind mit bibelstellen.md abgeglichen. In Apg 1,8 beginnt de
 **EN** In Switzerland, Germany or Austria you may find it easier to imagine keeping quiet about Jesus at work than facing an arena. The cost is different. If you kept silent out of fear, remember how the risen Jesus met Peter after his denial and entrusted him with the care of his sheep.
 
 **DE** In der Schweiz, in Deutschland oder in Österreich kannst du dir vielleicht eher vorstellen, am Arbeitsplatz über Jesus zu schweigen, als in einer Arena zu stehen. Der Preis ist ein anderer. Hast du aus Angst geschwiegen? Denk daran, wie der auferstandene Jesus Petrus nach seiner Verleugnung begegnete und ihm seine Schafe anvertraute.
+
+## Teil 3 · Konstantin, Mönche und Konzilien
+
+Der Rahmen 313–451 folgt dem Überblick. Die Brücke von 312 ist Vorgeschichte, Benedikt ein Ausblick. Kein direktes Bibelzitat in der Vorlage. Die kurzen Bekenntnisausschnitte stehen in ‹…›. Den Werktitel ‹Vom Gottesstaat› habe ich wie in der Kurzstudie und entsprechend den Anführungszeichen im Englischen gesetzt.
+
+### Teil 3, Konstantin und das Kreuz
+- Im Englischen steht: He later said he had seen a sign of the cross with the words, “In this sign, conquer.”
+- Problem: Der Satz klingt nach einer erhaltenen Selbstaussage. Wir haben unterschiedliche Berichte. Das berühmte lateinische In hoc signo vinces steht so in keinem der beiden. Die geläufige deutsche Wendung im Lesetext bitte durch die quellennahe Fassung ersetzen.
+- Beleg: Laktanz, De mortibus persecutorum 44,5–6 (Traum, Schilde). [Eusebius, Vita Constantini I,28–30](https://www.newadvent.org/fathers/25021.htm) beruft sich auf Konstantins spätere Erzählung. Über der Sonne erscheint ein Lichtkreuz mit der Aufforderung τούτῳ νίκα, danach folgt ein Traum. Die Vision wird dort nicht unmittelbar an der Brücke lokalisiert. Zu Maxentius und dem Sieg vor Rom 312 vgl. Eusebius, Kirchengeschichte IX,9.
+- Vorschlag EN: In 312 Constantine defeated Maxentius at the Milvian Bridge near Rome. Lactantius tells of a dream in which Constantine was told to mark his soldiers’ shields. Eusebius later reports that Constantine also spoke of a cross of light in the sky and the words ‘Conquer by this.’
+- Vorschlag DE: Im Jahr 312 besiegte Konstantin Maxentius an der Milvischen Brücke bei Rom. Laktanz berichtet, Konstantin habe im Traum den Auftrag erhalten, die Schilde seiner Soldaten zu kennzeichnen. Eusebius erzählt später, Konstantin habe auch von einem Lichtkreuz am Himmel und den Worten ‹Hierdurch siege!› gesprochen.
+- Gewicht: wichtig
+
+### Teil 3, Mailand und das Ende der Verfolgungen
+- Im Englischen steht: In 313, with his fellow emperor Licinius, he granted freedom of worship to Christians and restored their property, a policy often called the Edict of Milan.
+- Problem: Der entscheidende Gewinn von 313 wird klarer, wenn die Duldung unter Galerius 311 schon genannt ist. Die Vereinbarung betraf auch andere Religionen. Rückgabe wurde angeordnet, nicht überall sofort vollzogen. ‘Persecution ended.’ im folgenden Abschnitt ist als allgemeiner Satz zu absolut.
+- Beleg: [Galerius und Mailand, Texte bei Fordham](https://sourcebooks.fordham.edu/source/edict-milan.asp), Laktanz 34 und 48, Eusebius X,5. Kurzstudie Teil 2 nennt nur Konstantin. Das Jahr 313 bleibt in beiden Studien sinnvoll.
+- Vorschlag EN: Galerius had already granted Christians toleration in 311. In Milan in 313 Constantine and Licinius agreed on freedom of worship for all and ordered the return of confiscated Christian property.
+- Vorschlag DE: Schon 311 hatte Galerius den Christen zugestanden, ihren Glauben auszuüben. In Mailand vereinbarten Konstantin und Licinius 313 Religionsfreiheit für alle. Sie ordneten an, den Christen den beschlagnahmten Besitz zurückzugeben.
+- Gewicht: wichtig
+
+### Teil 3, Konstantins Glaube
+- Im Englischen steht: He kept some pagan titles and was baptised only on his deathbed in 337.
+- Problem: Den Titel pontifex maximus kann ich bestätigen, mehrere spezifisch heidnische Titel nicht. Eine späte Taufe entscheidet die Frage nach seiner Aufrichtigkeit nicht. Auch die Sonntagsruhe galt nicht unterschiedslos.
+- Beleg: [Eusebius, Vita IV,61–64](https://www.newadvent.org/fathers/25024.htm), Taufe während der letzten Krankheit 337, III,25–40 zum Kirchenbau. Zosimos IV,36 zum Oberpontifikat. [Audentia episcopalis](https://ccdl.claremont.edu/digital/collection/cce/id/278/), CTh 1,27,1 zur Gerichtsbarkeit. [Codex Iustinianus 3,12](https://www.uwyo.edu/lawlib/blume-justinian/ajc-edition-2/books/book3/book%203-12rev.pdf), Gesetz von 321, Ausnahme für Feldarbeit.
+- Vorschlag EN: Constantine retained the traditional title of pontifex maximus and was baptised during his final illness in 337. His Sunday law closed courts and workshops but allowed farm work.
+- Vorschlag DE: Konstantin behielt den alten Titel des obersten Priesters, pontifex maximus. Während seiner letzten Krankheit liess er sich 337 taufen. Sein Sonntagsgesetz liess Gerichte und Werkstätten ruhen, erlaubte aber die Arbeit auf dem Feld.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Was 380 geschah
+- Im Englischen steht: Then in 380 the emperor Theodosius made Christianity the official religion of the empire.
+- Problem: Der Erlass richtet sich ausdrücklich an die Bevölkerung Konstantinopels und beansprucht allgemeine Geltung. Er grenzt zugleich Christen voneinander ab. Eine einzige reichsweite Abschaffung aller anderen Religionen an diesem Tag lässt sich daraus nicht ableiten.
+- Beleg: Codex Theodosianus 16,1,2 vom 27. Februar 380, im Namen von Gratian, Valentinian II. und Theodosius I. Die Norm ist der trinitarische Glaube des Damasus von Rom und des Petrus von Alexandria. [Pál Sáry, Remarks on the Edict of Thessalonica](https://www.truni.sk/sites/default/files/uk/f000312.pdf#page=105). Zu späteren Kultverboten CTh 16,10,10–12.
+- Vorschlag EN: In 380 Theodosius I and his fellow emperors made the faith taught by the bishops of Rome and Alexandria the legal standard for Christian belief. Christians who dissented were branded heretics.
+- Vorschlag DE: Im Jahr 380 machten Theodosius I. und seine Mitkaiser den Glauben, den die Bischöfe von Rom und Alexandria lehrten, zur gesetzlichen Norm. Christen, die davon abwichen, erklärten sie zu Irrlehrern.
+- Gewicht: wichtig
+
+### Teil 3, Gewinn und Verlust
+- Im Englischen steht: Crowds joined who had little faith.
+- Problem: Der Gegensatz zwischen Arena und Palast funktioniert als Bild. Eine Aussage über den Glauben ganzer Scharen lässt sich dagegen nicht messen. Die Kirche hatte schon vor Konstantin für Arme gesorgt. Kaiserliche Eingriffe betrafen auch Bischöfe, die wir als rechtgläubig betrachten.
+- Beleg: Justin, Erste Apologie 67 zur früheren Armenfürsorge. Eusebius, Vita IV,54 klagt über Menschen, die sich Vorteile erhofften. Athanasius, Apologia contra Arianos 86–87 zur kaiserlichen Einmischung. Das ist ein zeitgenössischer Vorwurf und keine Statistik.
+- Vorschlag EN: Christians could now worship openly and extend their care for the poor. But favour at court gave people new reasons to join the church, and emperors intervened in disputes over doctrine and office.
+- Vorschlag DE: Christen konnten nun offen Gottesdienst feiern und ihre Hilfe für die Armen ausweiten. Doch die Gunst des Kaiserhofs schuf neue Anreize, sich der Kirche anzuschliessen. Kaiser griffen in Streitfragen um Lehre und Amt ein.
+- Gewicht: wichtig
+
+### Teil 3, Der Weg in die Wüste
+- Im Englischen steht: Partly in reaction, some Christians withdrew from the comfortable church into the desert.
+- Problem: Die Reihenfolge suggeriert, Antonius sei vor der privilegierten Kirche geflohen. Sein Entschluss fiel Jahrzehnte vor 313. Das Evangelium ist in seiner Lebensbeschreibung der unmittelbare Anstoss. Die Zahl der durch das Buch Begeisterten ist nicht nachweisbar.
+- Beleg: [Athanasius, Leben des Antonius 2–3, 14, 46, 89–94](https://www.newadvent.org/fathers/2811.htm), traditionelle Zuschreibung, Tod 356. Augustinus, Bekenntnisse VIII,6,14–15 erzählt ein konkretes Beispiel aus Trier. Zur Vielfalt früher Askese [Desert Ascetics of Egypt, Kap. 3](https://www.cambridge.org/core/books/abs/desert-ascetics-of-egypt/who-was-the-first-desert-ascetic/7947C1815CF141FCB1D8270AE222D956).
+- Vorschlag EN: Long before Constantine, Antony of Egypt heard the words of Jesus to the rich young man and gave away his possessions. Later, as the church grew more comfortable, his example spoke to readers far beyond Egypt.
+- Vorschlag DE: Lange vor Konstantin hörte Antonius in Ägypten die Worte Jesu an den reichen jungen Mann und verschenkte seinen Besitz. Als die Kirche es später bequemer hatte, sprach sein Beispiel Menschen weit über Ägypten hinaus an.
+- Gewicht: wichtig
+
+### Teil 3, Gemeinsames Leben und Berufung
+- Im Englischen steht: In the West, Benedict of Nursia (died about 547) wrote the Rule that shaped monasteries for a thousand years, balancing prayer, work and study.
+- Problem: Benedikt gehört ins nächste Jahrhundert. Tausend Jahre ist eine runde Zeitangabe. Lesung trifft lectio genauer als ein modernes Studium. Die Kritik der Reformatoren richtete sich besonders gegen den Anspruch eines höheren, verdienstlichen Standes. Die Mönche selbst waren darin nicht einig.
+- Beleg: Pachomius, Praecepta, und Hieronymus, Vorrede zur Pachomiusregel. Basilius, Ausführliche Regeln 7 und 55, Gregor von Nazianz, Rede 43,63 zur Krankenfürsorge. [Benedikt von Nursia, traditionelle Datierung 547](https://www.vatican.va/content/benedict-xvi/de/audiences/2008/documents/hf_ben-xvi_aud_20080409.pdf), Benediktsregel 8–20, 36, 48, 53. Cassiodor, Institutiones I,30 zu Abschriften. Augsburger Bekenntnis XXVII über Klostergelübde.
+- Vorschlag EN: A century after Chalcedon, Benedict’s Rule gave prayer, work and reading a place in the monk’s day. The Reformers later challenged the idea that taking vows made a person more pleasing to God than serving him in a family or trade.
+- Vorschlag DE: Ein Jahrhundert nach Chalcedon gab die Benediktsregel dem Gebet, der Arbeit und der Lesung ihren Platz im Tageslauf der Mönche. Später bestritten die Reformatoren, dass Gott an einem Menschen mit Klostergelübde mehr Gefallen habe als an einem, der ihm in Familie oder Beruf dient.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Arius und sein Schlagwort
+- Im Englischen steht: Around 318 Arius, a priest in Alexandria, began teaching that the Son was the first and greatest creature: “there was when he was not.”
+- Problem: Der Anfang des Streits ist nicht jahrgenau gesichert. Der griechische Satz ἦν ποτε ὅτε οὐκ ἦν steht in der Verwerfung von Nizäa. Die deutsche Wendung mit ‹Zeit› könnte so klingen, als habe Arius die Zeit selbst vor dem Sohn angesetzt. Sein Brief ordnet die Entstehung des Sohnes vor den Zeiten ein.
+- Beleg: Arius und Gefährten an Alexander bei Athanasius, De synodis 16. Nizäa 325, Anathematismen. [St Andrews Encyclopaedia of Theology, The Theology of the Council of Nicaea](https://www.saet.ac.uk/Christianity/TheTheologyoftheCouncilofNicaea). Vgl. Joh 1,1–3 und Kol 1,16–17, die alles Geschaffene vom Sohn unterscheiden.
+- Vorschlag EN: Around 320 a dispute arose in Alexandria. Arius, a priest there, held that the Son was brought into being before the ages. The council rejected the claim that once the Son did not exist.
+- Vorschlag DE: Um 320 kam es in Alexandria zum Streit. Arius, ein Priester der Stadt, lehrte, der Sohn sei vor aller Zeit ins Dasein gerufen worden. Das Konzil verwarf die Behauptung, es habe den Sohn einmal nicht gegeben.
+- Gewicht: wichtig
+
+### Teil 3, Wer in Nizäa zusammenkam
+- Im Englischen steht: The dispute spread so widely that Constantine called the first worldwide council at Nicaea in 325. About 300 bishops affirmed that the Son is “of one substance” (homoousios) with the Father, true God from true God.
+- Problem: Ökumenisch ist die spätere Anerkennung des Konzils. Die Anwesenden kamen überwiegend aus dem Osten. Die Teilnehmerzahl ist keine genaue Zahl der Zustimmenden. Rund 300 ist als Näherung plausibel.
+- Beleg: Eusebius, Vita III,7–9 nennt über 250. [The Creed of Nicaea](https://onlinelibrary.wiley.com/doi/10.1111/erev.12782) nennt 250–300 und unterscheidet die traditionelle 318. [Deutscher Bekenntnistext der EKD](https://advent.ekd.de/glauben/nizaea_konstantinopel.html), Abschnitt über den Sohn. Beide Wendungen der Kurzstudie Teil 2 übernommen. Die EKD gibt die spätere Form wieder. Beide Aussagen stehen bereits im griechischen Text von 325.
+- Vorschlag EN: In 325 Constantine convened the gathering later known as the first ecumenical council. Some 250 to 300 bishops came to Nicaea, mostly from the East. The council confessed that the Son shares the very being of the Father.
+- Vorschlag DE: Im Jahr 325 berief Konstantin das Konzil ein, das später als erstes ökumenisches Konzil bekannt wurde. Etwa 250 bis 300 Bischöfe kamen nach Nizäa, die meisten aus dem Osten. Das Konzil bekannte, dass der Sohn eines Wesens mit dem Vater ist.
+- Gewicht: wichtig
+
+### Teil 3, Athanasius und die Verbannungen
+- Im Englischen steht: Athanasius, bishop of Alexandria, was exiled five times for refusing to give way, and his stand gave rise to the phrase Athanasius contra mundum, Athanasius against the world.
+- Problem: Fünf Zeiten fern vom Bischofssitz sind belegt. Flucht, Absetzung, kaiserlicher Befehl und theologische Gegnerschaft sind zu unterscheiden. Julian war kein Anhänger des Arius. Die Kurzstudie Teil 2 sollte ihre pauschale Zuschreibung an ariusfreundliche Kaiser ändern. Den Erstbeleg der lateinischen Wendung konnte ich nicht sichern. Von 325 bis 381 sind es 56 Jahre.
+- Beleg: [Jennifer Barry, Bishops in Flight, Einleitung](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/74/33/2019667433/2019667433.pdf#page=25), Athanasius, Apologia contra Arianos 86–87. [Schaff, Anmerkung 255](https://www.ccel.org/ccel/schaff/npnf208.vi.i.ix.html) kennzeichnet die Herleitung als Vermutung. Zur Rettung durch den Sohn Athanasius, Orationes contra Arianos II,69–70. Der Satz im Lesetext ist eine Zusammenfassung.
+- Vorschlag EN: For more than half a century imperial policy shifted. Athanasius of Alexandria was forced away from his see five times amid disputes over doctrine, church leadership and imperial power. Later generations remembered him as ‘Athanasius against the world.’
+- Vorschlag DE: Mehr als ein halbes Jahrhundert lang wechselte die Politik der Kaiser. Im Streit um Lehre, Kirchenleitung und kaiserliche Macht musste Athanasius fünfmal seinen Bischofssitz in Alexandria verlassen. Spätere Generationen nannten ihn ‹Athanasius gegen die Welt›.
+- Gewicht: wichtig
+
+### Teil 3, Konstantinopel und das Bekenntnis
+- Im Englischen steht: The Council of Constantinople in 381 expanded the Nicene Creed, confessing the Spirit as “the Lord, the giver of life, … who with the Father and the Son is worshipped and glorified.” This is the Nicene Creed most churches recite today.
+- Problem: Die Überlieferung ist komplizierter als die blosse Erweiterung einer Vorlage. In den Akten von 451 wird der Text mit 381 verbunden. Die Zahl der Kirchen, die ihn tatsächlich sprechen, kann ich nicht belegen. Die späteren westlichen Zusätze gehören nicht in den Wortlaut von 381.
+- Beleg: Chalcedon, zweite Sitzung, Bekenntnis der 150 Väter. J. A. McGuckin (Hg.), The Encyclopedia of Eastern Orthodox Christianity, Art. Council of Constantinople I. [EKD, Abschnitt zum Heiligen Geist](https://advent.ekd.de/glauben/nizaea_konstantinopel.html), Ausschnitt bis ‹verherrlicht wird› mit dem ausgelassenen Satzteil über den Ausgang. Zu Basilius von Cäsarea, seinem Bruder Gregor von Nyssa und Gregor von Nazianz vgl. Gregor von Nazianz, Reden 31 und 43, Basilius, Brief 236,6 und Über den Heiligen Geist 18, Gregor von Nyssa, An Ablabius. Ousia bezeichnet hier das gemeinsame Wesen, hypostases die drei voneinander unterschiedenen Personen.
+- Vorschlag EN: The creed associated with Constantinople in 381 gives fuller expression to the church’s faith in the Holy Spirit. Many churches still confess this faith together, though the wording differs between East and West.
+- Vorschlag DE: Im Bekenntnis, das mit dem Konzil von Konstantinopel 381 verbunden ist, spricht die Kirche ausführlicher vom Heiligen Geist. Viele Kirchen bekennen diesen Glauben bis heute gemeinsam, auch wenn der Wortlaut in Ost und West voneinander abweicht.
+- Gewicht: wichtig
+
+### Teil 3, Was Nestorius schützen wollte
+- Im Englischen steht: Nestorius, bishop of Constantinople, seemed to divide Christ into two persons, and objected to calling Mary “God-bearer” (Theotokos).
+- Problem: ‹Schien› ist wichtig. Nestorius wollte die Gottheit vor der Vorstellung bewahren, sie habe in Maria ihren Anfang genommen. Er bevorzugte Christotokos. Kyrill ging es um die Person des Geborenen. Die Zweipersonenlehre war der Vorwurf, keine faire Selbstbeschreibung.
+- Beleg: [Akten von Ephesus 431](https://www.newadvent.org/fathers/3810.htm), zweiter Brief Kyrills an Nestorius und Antwort des Nestorius. Vgl. Lk 1,43 und Gal 4,4. Diese Stellen betreffen die Identität des Sohnes und enthalten den späteren Titel nicht wörtlich.
+- Vorschlag EN: Nestorius preferred ‘Christ-bearer’, fearing that ‘God-bearer’ might suggest that Christ’s divinity began with Mary. Cyril insisted that the child she bore was none other than the eternal Son himself. He feared that Nestorius’ language divided the one Christ.
+- Vorschlag DE: Nestorius zog den Ausdruck ‹Christusgebärerin› vor. Er fürchtete, ‹Gottesgebärerin› könne so klingen, als habe die Gottheit Christi mit Maria begonnen. Kyrill hielt dagegen, das Kind, das sie gebar, sei der ewige Sohn selbst. Er fürchtete, Nestorius trenne den einen Christus in zwei Personen.
+- Gewicht: wichtig
+
+### Teil 3, Eutyches und Chalcedon
+- Im Englischen steht: Then Eutyches went to the other extreme, teaching that Christ’s humanity was swallowed up by his deity.
+- Problem: Das Bild vom Verschlungenwerden liess sich nicht als Eutyches’ eigene Lehrformel sichern. Besser bei der belegten Aussage bleiben. Beim Lehrbrief Leos auch die Bedeutung der Briefe Kyrills erwähnen.
+- Beleg: Akten der Synode von Konstantinopel 448, in den Akten von Chalcedon, erste Sitzung. Leo I., Brief 28 an Flavian, Kapitel 3–4. Glaubensdefinition von 451, DH 301–302. [Deutscher Wortlaut, LMU, Repetitorium zur katholischen Dogmatik](https://publishing.ub.uni-muenchen.de/index.php/oplmu/catalog/download/71/103/410?inline=1#page=107). Die vier Bestimmungen schützen die bleibende Verschiedenheit beider Naturen und die Einheit des einen Sohnes.
+- Vorschlag EN: Eutyches spoke of only one nature after the union. Drawing on Cyril’s letters and Leo’s letter to Flavian, Chalcedon confessed in 451 that the one Son remains fully God and fully human.
+- Vorschlag DE: Eutyches sprach nach der Vereinigung nur noch von einer Natur. Gestützt auf die Briefe Kyrills und Leos Brief an Flavian bekannte Chalcedon 451, dass der eine Sohn ganz Gott und ganz Mensch bleibt.
+- Gewicht: wichtig
+
+### Teil 3, Die orientalisch-orthodoxen Kirchen
+- Im Englischen steht: Some churches in Egypt, Syria and Armenia did not accept Chalcedon, and they remain separate today.
+- Problem: Durch die Nähe zu Eutyches klingt es, als teilten diese Kirchen dessen Lehre. Sie wollen mit Kyrill die Einheit des menschgewordenen Wortes wahren. Die Trennung entwickelte sich regional unterschiedlich. Gemeinsame Erklärungen von Kommissionen bedeuten noch keine volle Kirchengemeinschaft.
+- Beleg: [Zweite gemeinsame Erklärung der orthodoxen und orientalisch-orthodoxen Dialogkommission, Chambésy 1990, §§ 1–4 und 8–10](https://copticorthodox.church/wp-content/uploads/2024/09/2nd-Agreed-Statement-Recommendations-Switzerland-1990.pdf#page=1). Bitte auch den pauschalen Schluss des Abschnitts ‹Chalcedon› in Kurzstudie Teil 2 darauf abstimmen.
+- Vorschlag EN: The Coptic, Syriac Orthodox and Armenian Apostolic churches did not receive Chalcedon as an ecumenical council. They reject Eutyches too. They confess the one incarnate Son as fully God and fully human.
+- Vorschlag DE: Die koptisch-orthodoxe, die syrisch-orthodoxe und die armenisch-apostolische Kirche erkannten Chalcedon nicht als ökumenisches Konzil an. Auch sie verwerfen die Lehre des Eutyches. Sie bekennen den einen menschgewordenen Sohn als ganz Gott und ganz Mensch.
+- Gewicht: wichtig
+
+### Teil 3, Augustinus und Pelagius
+- Im Englischen steht: His battle with Pelagius, who taught that people can obey God without inward grace, led him to set out the doctrines of grace that the Reformers would later recover.
+- Problem: Pelagius konnte selbst von Gnade sprechen. Umstritten war, ob der gute Wille in jedem Fall Gottes vorausgehendes Wirken braucht. Die Verbindung zur Reformation ist unsere theologische Einordnung und keine Deckungsgleichheit aller Lehren. Die Kurzstudie Teil 3 macht den ersten Schritt zum Thema.
+- Beleg: [Stanford Encyclopedia of Philosophy, Augustine of Hippo](https://plato.stanford.edu/entries/augustine/), Lebensdaten 354–430 und Gnadenlehre. Augustinus, Bekenntnisse VIII,12 zur Bekehrung, De gratia Christi I,4–5 und 10–12 zur Darstellung des Pelagius durch seinen Gegner. Vgl. Phil 2,12–13.
+- Vorschlag EN: Pelagius counted our God-given ability to choose among the gifts of grace. Augustine insisted that even our willingness to turn to God comes from grace. This conviction would matter deeply to the Reformers.
+- Vorschlag DE: Pelagius zählte schon die Fähigkeit, die Gott uns zum Entscheiden gibt, zu den Gaben seiner Gnade. Augustinus hielt daran fest, dass wir der Gnade auch den Willen verdanken, uns Gott zuzuwenden. Das wurde für die Reformatoren entscheidend.
+- Gewicht: wichtig
+
+### Teil 3, Wann Augustinus schrieb
+- Im Englischen steht: And as Rome fell to the Goths in 410, he wrote “The City of God”, reminding Christians that no earthly empire is the kingdom of God.
+- Problem: 410 wurde Rom geplündert. Augustinus begann sein Werk erst einige Jahre später. Die Kurzstudie Teil 3 hat die richtige Reihenfolge und denselben deutschen Werktitel.
+- Beleg: Augustinus, Retractationes II,43 und Vom Gottesstaat I,1, XIV,28, XIX,17. [Werkchronologie](https://www.augustinus.it/francese/varie/tavole/tavole_2.htm) führt 413–426. Einzelne Chronologien reichen bis 427.
+- Vorschlag EN: After the Visigoths sacked Rome in 410, Augustine began writing The City of God. No earthly power, however enduring it seemed, could be identified with God’s kingdom.
+- Vorschlag DE: Nachdem die Westgoten Rom 410 geplündert hatten, begann Augustinus einige Jahre später mit seinem Werk ‹Vom Gottesstaat›. Kein Reich dieser Erde, so beständig es auch schien, durfte man mit Gottes Reich gleichsetzen.
+- Gewicht: wichtig
+
+### Teil 3, Mut ohne Verklärung der Einsamkeit
+- Im Englischen steht: People were exiled and died for single words, because the words protected the gospel.
+- Problem: Verbannungen sind belegt. Einen Todesfall allein wegen eines einzelnen Wortes konnte ich nicht sichern. Athanasius hatte Verbündete. Eine Mehrheit gegen ihn in jedem Umfeld ist ebenso wenig belegbar wie der innere Zustand aller, die zu einer einflussreichen Kirche stossen.
+- Beleg: Athanasius, Apologia contra Arianos 20–35, Brief des Julius von Rom. Vgl. 2Tim 1,13–14 und 2,23–25. Massstab ist das anvertraute Evangelium, nicht das Alleinstehen.
+- Vorschlag EN: A single word could help the church say why we can trust Christ to save us. Some lost their homes for defending that confession. Whose support would help you speak faithfully and gently when others disagree?
+- Vorschlag DE: Ein einziges Wort konnte der Kirche helfen zu erklären, warum wir Christus unsere Rettung anvertrauen dürfen. Manche mussten für dieses Bekenntnis ihre Heimat verlassen. Wer könnte dir helfen, bei Widerspruch treu und freundlich von Christus zu reden?
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+**1. Wer litt, als Christen Einfluss gewannen?** [Ambrosius, Brief 40,6–8](https://www.newadvent.org/fathers/340940.htm) und [41,1–3](https://www.newadvent.org/fathers/340941.htm). Zum zweiten Beispiel [Sokrates, Kirchengeschichte VII,15](https://www.newadvent.org/fathers/26017.htm). Der Bericht nennt auch den politischen Konflikt. Er belegt keinen Mordauftrag Kyrills.
+
+**EN** In 388 Christians burned the synagogue at Callinicum. Ambrose of Milan urged the emperor not to make the local bishop pay for rebuilding it. In Alexandria in 415 a Christian mob murdered Hypatia, a pagan philosopher caught up in a political conflict. What would love of neighbour have required of the Christians who saw their neighbours threatened?
+
+**DE** Im Jahr 388 brannten Christen in Kallinikon die Synagoge nieder. Ambrosius von Mailand drängte den Kaiser, dem Bischof am Ort die Kosten für den Wiederaufbau zu erlassen. In Alexandria ermordete 415 eine aufgebrachte Menge von Christen die heidnische Philosophin Hypatia, die in einen politischen Streit geraten war. Was hätte die Liebe zum Nächsten von den Christen verlangt, die sahen, wie ihre Nachbarn bedroht wurden?
+
+**2. Ein Buch aus Ägypten in Trier** [Augustinus, Bekenntnisse VIII,6,14–15](https://www.newadvent.org/fathers/110108.htm). Augustinus erzählt, was Ponticianus ihm berichtete. Die Verlobten kommen im Bericht ausdrücklich vor.
+
+**EN** In Trier two men in imperial service came across a book about Antony of Egypt. As they read, they began to ask what they were giving their lives to. When their fiancées heard of their decision to serve God, they too chose to dedicate their lives to him. Whose story has made you reconsider what you are living for?
+
+**DE** In Trier stiessen zwei Männer im kaiserlichen Dienst auf ein Buch über Antonius aus Ägypten. Beim Lesen fragten sie sich, wofür sie eigentlich lebten. Als ihre Verlobten von der Entscheidung der beiden hörten, Gott zu dienen, entschlossen auch sie sich, ihm ihr Leben zu weihen. Wessen Geschichte hat dich schon einmal fragen lassen, wofür du lebst?
+
+**3. Warum ein einziges Wort beim Beten hilft** (Joh 1,1–3.14 und Hebr 2,14–18 sowie 4,14–16). Anschluss an die Begegnung in Chambésy bei Genf, Beleg oben.
+
+**EN** In Chambésy near Geneva, representatives of churches divided over Chalcedon confessed together that the Son is truly God and truly human. What does that mean for someone praying at a hospital bedside in Switzerland, Germany or Austria? The Son to whom you pray knows human suffering from experience. In him God himself has come to your aid.
+
+**DE** In Chambésy bei Genf bekannten Vertreter von Kirchen, die der Streit um Chalcedon getrennt hatte, gemeinsam, dass der Sohn wahrer Gott und wahrer Mensch ist. Was bedeutet das, wenn du in der Schweiz, in Deutschland oder in Österreich an einem Krankenbett betest? Der Sohn, zu dem du betest, kennt menschliches Leiden aus eigener Erfahrung. In ihm ist Gott selbst dir zu Hilfe gekommen.
