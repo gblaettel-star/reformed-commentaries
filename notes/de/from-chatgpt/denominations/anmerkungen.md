@@ -1022,3 +1022,105 @@ Die dreizehn Gruppen entsprechen den dreizehn Kapiteln der Vorlage. Die Zahl bes
 **EN** When a member has been absent for weeks, who notices? A church covenant takes shape when you call, listen without drawing conclusions and ask what help would be welcome. This is one way to encourage one another to love and good works.
 
 **DE** Wenn jemand seit Wochen fehlt, wer merkt es? Der Gemeindebund wird konkret, wenn du anrufst, ohne vorschnelles Urteil zuhörst und fragst, welche Hilfe willkommen wäre. So können wir einander zur Liebe und zu guten Werken ermutigen.
+
+## Teil 12 – Die orientalisch-orthodoxen Kirchen
+
+### Teil 12, Armenien
+- Im Englischen steht: Armenia was the first nation to adopt Christianity as its state religion, traditionally in 301.
+- Problem: Die Einschränkung traditionally muss stehen bleiben. 301 ist die kirchliche Datierung. Auch die in der Forschung diskutierte Datierung 314/315 ist keine gesicherte Alternative. Die Bekehrung eines Herrschers ist noch keine Christianisierung der gesamten Bevölkerung.
+- Beleg: [Armenische Kirche](https://www.armenianchurch.org/en/Overview), [Encyclopaedia Iranica, Armenia and Iran II](https://www.iranicaonline.org/articles/armenia-ii/?generate_pdf=1#page=21).
+- Vorschlag: EN Armenia is widely regarded as the first kingdom to adopt Christianity officially. Armenian tradition dates the event to 301, though the exact year is debated. DE Armenien gilt weithin als das erste Königreich, das sich offiziell zum Christentum bekannte. Die armenische Überlieferung nennt dafür das Jahr 301. Das genaue Jahr ist umstritten.
+- Gewicht: kleiner Hinweis
+
+### Teil 12, Der Hofbeamte
+- Im Englischen steht: The Ethiopian church has read Isaiah 53 as its own story ever since.
+- Problem: Lukas berichtet von der Jesajalektüre, Verkündigung, Taufe und frohen Weiterreise. Weder die Ankunft noch die spätere Tätigkeit des Beamten wird erzählt. Der Titel Kandake weist eher nach Kusch mit dem Zentrum Meroë im heutigen Sudan. Das antike Äthiopien und der moderne Staat sind nicht deckungsgleich. Eine fortlaufende kirchliche Auslegung seit dem ersten Jahrhundert ist nicht nachgewiesen.
+- Beleg: Apostelgeschichte 8,26–40 und Jesaja 53,7–8. [Fachaufsatz zum afrikanischen Hofbeamten](https://journals.co.za/doi/full/10.17159/2312-3621/2021/v34n2a10), [äthiopische Überlieferung](https://ethiopianorthodox.org/biography/englishethiopianliturgy.pdf#page=4), [Metropolitan Museum zur Christianisierung Aksums](https://www.metmuseum.org/essays/african-christianity-in-ethiopia).
+- Vorschlag: EN Philip explained the suffering servant’s story to an African official by telling him about Jesus. The official was baptised and went on his way rejoicing. Ethiopian Christians treasure this story, though Acts does not say where he later preached or founded a church. DE Philippus erklärte einem afrikanischen Hofbeamten die Worte über den leidenden Gottesknecht, indem er ihm von Jesus erzählte. Der Mann liess sich taufen und zog voller Freude weiter. Äthiopischen Christen ist diese Geschichte kostbar. Wo der Mann später predigte oder ob er eine Gemeinde gründete, erfahren wir in der Apostelgeschichte nicht.
+- Gewicht: wichtig
+
+### Teil 12, Chalcedon
+- Im Englischen steht: These churches parted from the rest of Christendom at the Council of Chalcedon in 451, refusing its formula of Christ “in two natures”.
+- Problem: Die sechs heutigen Kirchen waren keine geschlossene Delegation, die 451 gemeinsam auszog. Die Trennungen verliefen regional und zeitlich verschieden. Auch die Wendung vom Rest der Christenheit übersieht frühere Trennungen. Das Konzil bekannte den einen und selben Sohn in zwei Naturen, keine zwei Personen.
+- Beleg: [ÖRK, sechs Kirchen und drei anerkannte Konzilien](https://www.oikoumene.org/node/6097), [Konzilstext](https://ccel.org/s/schaff/creeds2/cache/creeds2.html3), [PRO ORIENTE zu Dvin](https://www.pro-oriente.at/media/publikationen/Booklet-7-The-Vienna-Dialogue.-Five-ProOriente-Consultations-with-Oriental-Orthodoxy.-On-Ecclesiology.-3rd-Study-Seminar-July-1994-Booklet-Nr.7-1995.pdf#page=81).
+- Vorschlag: EN In 451 Chalcedon confessed one and the same Christ in two natures. The churches we now call Oriental Orthodox did not receive this definition. The separation took shape over time. DE Chalcedon bekannte 451 den einen und selben Christus in zwei Naturen. Die Kirchen, die wir heute orientalisch-orthodox nennen, übernahmen diese Lehrformel nicht. Die Trennung vollzog sich allmählich.
+- Gewicht: wichtig
+
+### Teil 12, Miaphysitisch
+- Im Englischen steht: Their theologians prefer “Miaphysite”: after the incarnation Christ has one united nature, divine and human, without confusion, mixture, separation or change.
+- Problem: Die eine geeinte Natur kann ohne Erklärung wie eine dritte Mischform klingen. Beide Seiten bekennen den Sohn als vollkommenen Gott und vollkommenen Menschen. Die alexandrinische Formel spricht von der einen fleischgewordenen Natur des göttlichen Wortes. Gemeinsame Erklärungen sind ernst zu nehmen, ihre kirchliche Rezeption und die Anerkennung der Konzilien bleiben gesonderte Fragen.
+- Beleg: [Paul VI. und Schenuda III., 1973](https://www.vatican.va/content/paul-vi/en/speeches/1973/may/documents/hf_p-vi_spe_19730510_dichiarazione-comune.html), [orthodoxe Dialogtexte 1989 und 1990](https://www.orthodoxunity.org/official-statements/).
+- Vorschlag: EN Oriental Orthodox Christians speak of the one incarnate nature of God the Word. They confess that Jesus Christ is fully God and fully human, with neither his divinity nor his humanity diminished in the union. Substantial agreement in dialogue has not yet restored full communion. DE Orientalisch-orthodoxe Christen sprechen von der einen fleischgewordenen Natur des göttlichen Wortes. Sie bekennen Jesus Christus als ganz Gott und ganz Mensch. In der Vereinigung geht weder von seiner Gottheit noch von seiner Menschheit etwas verloren. Trotz weitgehender Übereinstimmung in den Gesprächen besteht noch keine volle Kirchengemeinschaft.
+- Gewicht: wichtig
+
+### Teil 12, Wüstenväter
+- Im Englischen steht: Anthony of Egypt (251–356) and Pachomius began the movement that spread through the whole church, and the sayings of the Desert Fathers shaped Christian spirituality for centuries.
+- Problem: Die Lebensdaten sind als traditionelle Daten belegt, das Geburtsjahr nur ungefähr. Antonius fand bereits Asketen vor. Pachomius steht besonders für die gemeinschaftliche Lebensform. Beide lebten vor Chalcedon und gehören zum gemeinsamen Erbe mehrerer Kirchen. Eine Rangfolge nach Leserschaft ist nicht nachweisbar.
+- Beleg: [OCA, Antonius](https://www.oca.org/saints/lives/2024/01/17/100216-venerable-and-god-bearing-father-anthony-the-great), [Überblick zum Mönchtum](https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/fourth-century/monasticism1), Athanasius, [Leben des heiligen Antonius, Kap. 3](https://bkv.unifr.ch/de/works/cpg-2101/compare/la-vie-de-sainte-antoine/3/leben-des-heiligen-antonius-bkv).
+- Vorschlag: EN In Egypt Anthony (c. 251–356) became a model for hermits, while Pachomius organised communities of monks. Both lived long before the divisions over Chalcedon. DE In Ägypten wurde Antonius (um 251–356) zum Vorbild für Einsiedler. Pachomius organisierte das Zusammenleben von Mönchen. Beide lebten lange vor den Trennungen im Gefolge von Chalcedon.
+- Gewicht: kleiner Hinweis
+
+### Teil 12, Augustinus im Garten
+- Im Englischen steht: Augustine heard its story in Milan shortly before his conversion, and it drove him into the garden where he took up and read Romans 13.
+- Problem: Ponticianus erzählt auch von zwei Männern in Trier, deren Leben sich durch die Lektüre änderte. Im Garten erinnert sich Augustinus an Antonius, als er die Kinderstimme hört. Der direkte Sprung von der Erzählung zum Römerbrief übergeht den inneren Kampf und den Anlass der Lektüre.
+- Beleg: [Augustinus, Bekenntnisse VIII,6,14–15 und VIII,12,28–30](https://www.newadvent.org/fathers/110108.htm). Römer 13,13–14.
+- Vorschlag: EN In Milan Augustine heard how the life of Anthony had changed two readers in Trier. Later, in the garden, a child’s voice reminded him of Anthony’s response to Scripture. He opened Paul’s letters and read Romans 13:13–14. DE In Mailand hörte Augustinus, wie die Lebensgeschichte des Antonius zwei Leser in Trier verändert hatte. Später erinnerte ihn im Garten eine Kinderstimme daran, wie Antonius auf Gottes Wort reagiert hatte. Er öffnete die Briefe des Paulus und las Römer 13,13–14.
+- Gewicht: kleiner Hinweis
+
+### Teil 12, 81 Bücher
+- Im Englischen steht: The Ethiopian Orthodox Church has the largest canon of any Christian body, 81 books, including texts not found in Catholic, Orthodox or Protestant Bibles.
+- Problem: Die Kirche selbst nennt 46 und 35 Bücher. Dieselbe Gesamtzahl kann aus unterschiedlichen Listen und Zusammenfassungen entstehen. Der Superlativ und die pauschale Abgrenzung von allen orthodoxen Bibeln sind irreführend. Die äthiopische Kirche ist selbst orthodox. Ein Beispiel hilft mehr als eine Rangliste.
+- Beleg: [Äthiopisch-orthodoxe Kirche, mit Liste und Verhältnis zur apostolischen Tradition](https://www.ethiopianorthodox.org/english/canonical/books.html?lang=en), [R. W. Cowley, The Biblical Canon of the Ethiopian Orthodox Church Today](https://www.islamic-awareness.org/bible/text/canon/ethiopican.html). Zum eigenen Kanon Bekenntnis von 1689, 1.2–3, mit 39 und 27 Büchern.
+- Vorschlag: EN The Ethiopian Orthodox Church counts 81 biblical books, though lists and methods of counting vary. These include 1 Enoch and Jubilees, which are outside the 66-book Protestant canon. DE Die äthiopisch-orthodoxe Kirche zählt 81 biblische Bücher. Die Listen und die Zählweise können variieren. Dazu gehören das erste Henochbuch und das Jubiläenbuch, die im protestantischen Kanon der 66 Bücher fehlen.
+- Gewicht: wichtig
+
+### Teil 12, Verschiedene Geschichten
+- Im Englischen steht: For most of their history these churches have survived as minorities under Islamic rule, often severely persecuted.
+- Problem: Die Verallgemeinerung ist falsch. Äthiopien hatte über lange Zeit ein christliches Königtum. Für Indien ist eine weitgehend islamische Herrschaft über die ganze Kirchengeschichte ebenfalls kein tragfähiger Rahmen. Selbst in Ägypten waren Herrschaftswechsel, Minderheitenstatus und Verfolgung nicht dasselbe. Auch die Reihe von Verfolgern über siebzehn Jahrhunderte in Armenien suggeriert eine Kontinuität, die ich nicht belegen kann.
+- Beleg: [Äthiopien](https://www.metmuseum.org/essays/african-christianity-in-ethiopia), [mittelalterliches Äthiopien](https://www.cambridge.org/core/journals/antiquity/article/archaeology-of-complexity-and-cosmopolitanism-in-medieval-ethiopia-an-introduction/4F3CD1227F4A53E7732F4DAD9BE21F30), [ÖRK zu Ägypten](https://www.oikoumene.org/member-churches/coptic-orthodox-church), [UNESCO zu armenischen Klöstern im Iran](https://whc.unesco.org/en/list/1262).
+- Vorschlag: EN These churches have lived under very different rulers. Egypt’s Copts have known both fierce persecution and long periods of relative peace. In Ethiopia a Christian monarchy shaped church life for centuries. DE Diese Kirchen haben unter ganz unterschiedlichen Herrschern gelebt. Die Kopten Ägyptens kennen schwere Verfolgung und lange Zeiten relativen Friedens. In Äthiopien prägte ein christliches Königtum das kirchliche Leben über Jahrhunderte.
+- Gewicht: wichtig
+
+### Teil 12, Völkermord an den Armeniern
+- Im Englischen steht: In the Armenian Genocide of 1915–1923, about a million and a half Armenians were killed by the Ottoman state: the martyrdom of a nation.
+- Problem: Der Völkermord ist gesichert. Zeitrahmen und Opferzahl sind zu unterscheiden. Die armenische Kirche gedenkt anderthalb Millionen Märtyrern. Das US Holocaust Memorial Museum nennt für den Völkermord mit Schwerpunkt 1915–16 mindestens 664 000 bis möglicherweise 1,2 Millionen Tote. Dort bezeichnet 1,5 Millionen die geschätzte armenische Bevölkerung im Osmanischen Reich 1915. Die längere Gedenkperiode bis 1923 ist belegt, sollte aber nicht vollständig demselben Staatsapparat zugeschrieben werden. Menschen wurden wegen ihrer armenischen Zugehörigkeit verfolgt. Die kirchliche Märtyrerdeutung ist keine Einzelaussage über den Glauben jedes Opfers.
+- Beleg: [USHMM](https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview), [Katholikos Karekin II.](https://www.armenianchurch.org/en/news/message-of-his-holiness-karekin-ii-supreme-patriarch-and-catholicos-of-all-armenians-2021/10210), [Beispiel für die Gedenkperiode 1915–1923](https://www.armenian-genocide.org/Affirmation.288/current_category.24/affirmation_detail.html), [Staatsumbau und Republikgründung](https://atam.gov.tr/wp-content/uploads/2023/06/1921-TESKILAT-I-ESASIYE-KANUNU-VE-MAKALELER-1.pdf#page=249).
+- Vorschlag: EN In 1915 the Ottoman government began mass deportations and killings of Armenians. Hundreds of thousands were murdered or died from hunger, exposure and abuse. The Armenian Apostolic Church commemorates one and a half million martyrs of the genocide. DE 1915 begann die osmanische Regierung, Armenier massenhaft zu deportieren und zu töten. Hunderttausende wurden ermordet oder starben an Hunger, Kälte und Misshandlungen. Die armenisch-apostolische Kirche gedenkt anderthalb Millionen Märtyrern des Völkermords.
+- Gewicht: wichtig
+
+### Teil 12, Römer 8
+- Im Englischen steht: It has been read at gravesides, in prison cells and during genocide.
+- Problem: Für die drei konkreten Lesesituationen habe ich keine Einzelbelege. Die pauschale Gegenüberstellung von Leidenden und Menschen in Sicherheit erschwert die Anwendung. Der Vers erklärt den Sieg mitten im Leiden aus der Liebe Christi. Wer leidet, muss keine besondere geistliche Einsicht vorweisen.
+- Beleg: Römer 8,31–39, besonders die Verbindung von Vers 36 mit 37. Johannes 16,33.
+- Vorschlag: EN Paul speaks of victory in the very passage where he names persecution, hunger and the sword. The comfort is that none of them can separate us from the love of Christ. DE Paulus spricht genau dort vom Sieg, wo er Verfolgung, Hunger und Schwert nennt. Unser Trost ist, dass uns nichts davon von der Liebe Christi trennen kann.
+- Gewicht: wichtig
+
+### Quellenprüfung
+
+- Die sechs Kirchen sind beim ÖRK belegt. [Koptische Kirche zu Markus](https://copticorthodox.church/en/coptic-church/what-is-coc/) bestätigt den Traditionsanspruch, nicht unabhängig die Gründung durch den Evangelisten. Den armenischen und äthiopischen Überlieferungen sind oben eigene Hinweise gewidmet.
+- [Koptische Basiliusliturgie](https://www.copticchurch.net/pdf/liturgy/liturgy_of_st_basil.pdf#page=80), [armenischer Badarak](https://armenianchurch.us/liturgy/), [äthiopische Liturgie](https://ethiopianorthodox.org/biography/englishethiopianliturgy.pdf#page=4), [Ge’ez und Schrifttradition](https://www.ethiopianorthodox.org/english/canonical/books.html?lang=en), [Malankara-Kirche zu Syrisch und Malayalam](https://mosc.in/the_church/liturgy/west-syrian-worship/). Die Namen sind belegt. Das Alter einzelner Gebete darf nicht mit dem der gesamten heutigen Gottesdienstordnung gleichgesetzt werden. ‹Ununterbrochen› beschreibt das Erleben der Betenden.
+- Antonius, Pachomius und die Wüstenväter siehe oben. Deutscher Titel nach der Bibliothek der Kirchenväter in Freiburg. Die 251 in der traditionellen Biographie und die ungefähre Angabe um 250 im historischen Überblick sprechen für ‹um 251›.
+- Grigoris Balakian, [Armenian Golgotha, Verlagsangaben und Gespräch mit Peter Balakian](https://www.penguinrandomhouse.com/books/7649/armenian-golgotha-by-grigoris-balakian/). Die [armenische Diözesangeschichte](https://wdacna.com/file/download?action=publications&filename=publications_1427998433.pdf#page=113) nennt ihn Bischof, eine [Studie der University of Michigan](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/113641/sahakv_1.pdf?sequence=1#page=131) auch Erzbischof. Für das höhere Amt konnte ich keine Ernennungsurkunde ermitteln. ‹Bischof› ist sicher belegt. Keine verifizierte vollständige deutsche Ausgabe gefunden.
+- [Koptische Kirchengeschichte](https://www.oikoumene.org/member-churches/coptic-orthodox-church), [koptische Biographie Schenudas III.](https://copticorthodox.church/en/popes/pope-shenouda-iii/). 1971–2012 ist die Amtszeit. 1981 wurde er unter Hausarrest im Kloster gestellt. EN Pope Shenouda III led the church from 1971 to 2012, including a period of confinement in a monastery. DE Papst Schenuda III. leitete die Kirche von 1971 bis 2012. Zeitweise stand er in einem Kloster unter Hausarrest. Die einzelnen Phasen byzantinischer und osmanischer Politik konnte ich hier nicht für die ganze Zeit als Verfolgung belegen.
+- [Vatikanische Meldung zu den 21 Männern](https://www.vaticannews.va/en/pope/news/2023-05/pope-francis-tawadros-ii-coptic-orthodox-martyrs-egypt.html) und [Strand bei Sirte](https://www.vaticannews.va/en/pope/news/2021-02/libya-21-christians-martyr-pope-francis.html) bestätigen 2015, zwanzig Ägypter und einen Ghanaer. Die Anrufung Jesu ist in der [Gedenkbotschaft von Franziskus](https://www.vatican.va/content/francesco/en/messages/pont-messages/2021/documents/papa-francesco_20210215_videomessaggio-martiri-copti.pdf#page=1) bezeugt. Für wie viele Einzelne sich die letzten Worte feststellen lassen, bleibt offen. EN Witnesses to their final prayers heard the name of Jesus. DE In ihren letzten Gebeten war der Name Jesu zu hören.
+- Alle drei Bibelzitate nach der Projektdatei. Offenbarung 7,9–17 beschreibt Menschen, die dem Lamm ihr Heil verdanken. Eine Garantie für jede einzelne Institution oder Liturgiesprache folgt daraus nicht. Zum regionalen Bezug siehe [armenische Diözese der Schweiz, Zürich](https://www.armenische-kirche.ch/wp-content/uploads/2014/10/Einlad16.pdf#page=1) und [Wiener Gespräche](https://www.pro-oriente.at/media/publikationen/Booklet-2-The-Vienna-Dialogue.-Five-ProOriente-Consultations-with-Oriental-Orthodoxy.-Summaries-of-the-Papers-Booklet-Nr.2-1991.pdf#page=6).
+
+### Was hier fehlt
+
+#### Wessen Geschichte erzählt Jesaja?
+
+**EN** The official asks whom the prophet is speaking about. Philip begins with the suffering servant and tells him about Jesus. Before we ask what this journey means for the history of a church, notice who was willing to be led to his death for us.
+
+**DE** Der Hofbeamte fragt, von wem der Prophet spricht. Philippus setzt beim leidenden Gottesknecht an und erzählt ihm von Jesus. Bevor wir fragen, was diese Reise für die Geschichte einer Kirche bedeutet, wollen wir auf den schauen, der sich für uns in den Tod führen liess.
+
+#### Ein Gespräch über Christus
+
+**EN** Ask an Oriental Orthodox friend what it means to say that Jesus was hungry and yet fed thousands. The one who grew hungry is the very Son of God. If we listen to how our friend holds these truths together, we will be less likely to mistake a difference in vocabulary for a denial of Christ’s humanity.
+
+**DE** Frag einen orientalisch-orthodoxen Freund, wie er es versteht, dass Jesus Hunger hatte und doch Tausende satt machte. Gottes Sohn selbst litt Hunger. Wenn wir zuhören, wie unser Freund beides zusammen bekennt, werden wir ihm wegen ungewohnter Begriffe weniger leicht unterstellen, er leugne das Menschsein Christi.
+
+#### Wenn die Kirche nebenan trauert
+
+**EN** In Switzerland, Germany or Austria you may hear of an Armenian service of remembrance in April. Ask someone from the parish whose memory they are honouring and whether visitors are welcome. Give them room to tell their family’s story or to keep it private.
+
+**DE** Vielleicht erfährst du in der Schweiz, in Deutschland oder in Österreich von einem armenischen Gedenkgottesdienst im April. Frag jemanden aus der Gemeinde, an wen sie an diesem Tag denken und ob Gäste willkommen sind. Lass deinem Gegenüber die Freiheit, von der eigenen Familie zu erzählen oder die Geschichte für sich zu behalten.
