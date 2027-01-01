@@ -173,3 +173,68 @@
 **EN** What if the witnesses discover that the accusation was wrong? The person who made it should go back to everyone who heard it and put it right. If the church spoke publicly, it should correct its mistake just as publicly.
 
 **DE** Was geschieht, wenn sich bei der Prüfung durch die Zeugen herausstellt, dass der Vorwurf falsch war? Wer ihn erhoben hat, sollte bei allen, die ihn gehört haben, die Sache richtigstellen. Hat die Gemeinde öffentlich gesprochen, soll sie ihren Irrtum ebenso öffentlich berichtigen.
+
+## Teil 3 – Bei welchen Sünden muss die Gemeinde eingreifen?
+
+### Teil 3, Die erste Frage darf nicht ausfallen
+- Im Englischen steht: Every Christian sins daily, so the question is never whether someone has sinned.
+- Problem: Die allgemeine Sündhaftigkeit sagt nichts darüber, ob die konkrete Beschuldigung zutrifft. Das englische ‹never› klingt wie eine Vorverurteilung. Ich habe den erkennbaren Sinn mit ‹nie bloss› wiedergegeben. Im Englischen würde ich die Reihenfolge ausdrücklich korrigieren.
+- Beleg: Matthäus 18,16; Sprüche 18,17; 1. Timotheus 5,21.
+- Vorschlag: EN First establish what happened and whether Scripture calls it sin. Since we all sin, we must then ask what kind of help or correction is needed. DE Klärt zuerst, was geschehen ist und ob die Schrift es Sünde nennt. Weil wir alle sündigen, müssen wir dann fragen, welche Hilfe oder Zurechtweisung nötig ist.
+- Gewicht: wichtig
+
+### Teil 3, Schwerwiegend und erkennbar
+- Im Englischen steht: Discipline reaches the church when sin is serious, outward, and unrepented.
+- Problem: Eine brauchbare Zusammenfassung für die Frage nach einem Ausschluss, keine wörtliche biblische Dreierregel. ‹Erkennbar› ist nicht ‹öffentlich begangen›. Auch eine im Verborgenen begangene Tat kann belegt sein. Die Weigerung zu hören kann einer zunächst geringfügigen Sache Gewicht geben. Schutz und die Meldung möglicher Straftaten dürfen nicht vom Nachweis fehlender Busse abhängen.
+- Beleg: Matthäus 18,15–17; 1. Korinther 5,1–5; 2. Korinther 2,6–8.
+- Vorschlag: EN When considering exclusion, ask whether a serious wrong can be established and whether the person refuses to turn from it. A wrong can be established even if committed in secret. Protect people at once, regardless of whether the offender professes repentance. DE Wenn ein Ausschluss zur Frage steht, prüft, ob sich schweres Unrecht feststellen lässt und ob der Betreffende sich weigert umzukehren. Auch was heimlich geschieht, kann ans Licht kommen. Schützt gefährdete Menschen sofort, selbst wenn der Täter erklärt, er habe Busse getan.
+- Gewicht: wichtig
+
+### Teil 3, Wen Paulus in Korinth anspricht
+- Im Englischen steht: Paul names sexual sin, greed, idolatry, slander, drunkenness and swindling (1 Corinthians 5:1, 11).
+- Problem: Der Bezug auf jemanden, der als Bruder gilt, ist für das Verständnis entscheidend. Gerade in Versen 9–10 grenzt Paulus ein Missverständnis gegenüber Aussenstehenden ab. ‹Slander› ist zudem enger als «Schmäher». Wer andere beschimpft, kann sie auch mit wahren Einzelheiten demütigen.
+- Beleg: 1. Korinther 5,9–13, besonders Vers 11.
+- Vorschlag: EN Paul is speaking about someone known as a brother who lives in sexual immorality, greed, idolatry, verbal abuse, drunkenness or exploitation. He is not telling us to cut off contact with everyone outside the church who lives this way. DE Paulus spricht von Menschen, die als Geschwister gelten und doch in sexueller Unmoral, Habgier oder Götzendienst leben, andere beschimpfen, sich betrinken oder andere ausnehmen. Er verlangt nicht, den Kontakt zu allen Aussenstehenden abzubrechen, die so leben.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Zwei unterschiedliche Weisungen
+- Im Englischen steht: Someone goes on denying core truths of the gospel after being warned (Titus 3:10–11; 2 John 10–11).
+- Problem: Die Formulierung zieht den Inhalt aus einem Brief und die Abfolge aus dem anderen. Titus soll einen Spalter nach einer ersten und zweiten Zurechtweisung abweisen. Johannes warnt davor, Lehrer zu unterstützen, die nicht bei der Lehre Christi bleiben. Vers 7 nennt konkret das Kommen Jesu Christi im Fleisch. Johannes beschreibt kein mehrstufiges Ausschlussverfahren gegen ein Gemeindeglied.
+- Beleg: Titus 3,9–11; 2. Johannes 7–11. Für ein anderes Evangelium vgl. Galater 1,6–9.
+- Vorschlag: EN John warns against welcoming teachers who deny that Jesus Christ came in the flesh and so sharing in their work (2 John 7–11). Paul tells Titus to warn a divisive person twice before refusing further dealings with him (Titus 3:10–11). DE Johannes warnt davor, Lehrer aufzunehmen, die das Kommen Jesu Christi im Fleisch leugnen, und so ihr Werk zu unterstützen (2. Johannes 7–11). Paulus weist Titus an, einen Menschen, der Spaltungen anrichtet, zweimal zurechtzuweisen und ihn dann abzuweisen (Titus 3,10–11).
+- Gewicht: wichtig
+
+### Teil 3, Wer verursacht die Spaltung?
+- Im Englischen steht: This means stirring up factions, not honest disagreement (Romans 16:17; Titus 3:10).
+- Problem: In Römer 16 ist die Abweichung von der empfangenen Lehre zentral. Der blosse Umstand, dass nach einer Wortmeldung Streit entsteht, identifiziert den Schuldigen nicht. Wer eine unbequeme Wahrheit ausspricht oder Unrecht meldet, darf nicht mit dem Vorwurf der Spaltung zum Schweigen gebracht werden.
+- Beleg: Römer 16,17–18; Titus 3,9–11; Galater 2,11–14.
+- Vorschlag: EN Paul warns against those who cause divisions contrary to the teaching the church received (Romans 16:17). Ask what is being taught and done. A person who brings wrongdoing to light may be protecting the church even if the disclosure provokes a dispute. DE Paulus warnt vor Menschen, die entgegen der empfangenen Lehre Spaltungen anrichten (Römer 16,17). Prüft, was gelehrt und getan wird. Wer Unrecht aufdeckt, kann die Gemeinde gerade dadurch schützen, auch wenn darüber Streit entsteht.
+- Gewicht: wichtig
+
+### Teil 3, Arbeitsunwilligkeit und Bruderliebe
+- Im Englischen steht: Even here Paul says: “Do not regard him as an enemy, but warn him as a brother” (2 Thessalonians 3:6–15).
+- Problem: Paulus spricht ausdrücklich vom Willen, nicht vom Können. Arbeitslosigkeit, Krankheit und Hilfsbedürftigkeit sind keine Beweise für Unwillen. Die Gemeinde soll Abstand halten und ihn weiter als Bruder ermahnen. Ob der Abstand dieselbe Massnahme wie in 1. Korinther 5 bezeichnet, ist umstritten. Die Liste darf keinen automatischen Ausschluss nahelegen.
+- Beleg: 2. Thessalonicher 3,8–15, besonders Verse 10 und 13–15; 1. Thessalonicher 5,14.
+- Vorschlag: EN Paul speaks of those unwilling to work, not those unable to find or do work. He calls for a withdrawal that still leaves room for a brother’s warning (2 Thessalonians 3:10–15). Do not stop helping people in need. DE Paulus spricht von Menschen, die nicht arbeiten wollen. Wer keine Arbeit findet oder nicht arbeiten kann, ist damit nicht gemeint. Auch wenn die Gemeinde Abstand hält, soll sie den Betreffenden als Bruder ermahnen (2. Thessalonicher 3,10–15). Helft weiterhin denen, die in Not sind.
+- Gewicht: wichtig
+
+### Teil 3, Gewissen und ehrlicher Kampf
+- Im Englischen steht: What is not a matter for discipline: weakness and struggle that the person is fighting, disagreements over matters of conscience (Romans 14), or someone who simply leaves for another sound church.
+- Problem: Hier geht es um förmliche Schritte, nicht um die prägende Gemeindezucht aus Teil 1. In Römer 14 geht es um unterschiedliche Wege, auf denen beide dem Herrn danken können. Der blosse Verweis auf das Gewissen macht Unrecht nicht zur Ermessensfrage. Auch wer ehrlich kämpft, kann anderen schaden und Grenzen brauchen.
+- Beleg: Römer 14,2–6.13–19; 15,1–3; Galater 6,1–2.
+- Vorschlag: EN Do not seek exclusion simply because a believer struggles against sin or differs over a matter Scripture leaves open (Romans 14). Come alongside the struggling person and protect anyone affected by the conduct. DE Strebt keinen Ausschluss an, nur weil ein Christ gegen Sünde ankämpft oder in einer Frage anders urteilt, die die Schrift offenlässt (Römer 14). Steht ihm in seinem Kampf bei und schützt alle, denen sein Verhalten schadet.
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+#### Wessen Sünde fällt uns auf?
+
+**EN** Would we speak as readily to a generous donor who humiliates his employees as to a young couple whose sexual sin has become known? Read the whole list in 1 Corinthians 5:11 again. Which conduct have we learned to excuse because the person is useful to us?
+
+**DE** Würden wir einen grosszügigen Spender, der seine Angestellten demütigt, ebenso bereitwillig ansprechen wie ein junges Paar, dessen sexuelle Sünde bekannt geworden ist? Lies die ganze Liste in 1. Korinther 5,11 nochmals. Welches Verhalten entschuldigen wir inzwischen, weil uns der Betreffende so nützlich ist?
+
+#### Eine offene Tür für den, der Hilfe sucht
+
+**EN** If you are fighting a sin and have fallen again, you may be afraid to tell anyone. You can begin with a trusted brother or sister and say, ‘I need help. Will you pray with me today and ask me again next week how I am doing?’
+
+**DE** Wenn du gegen eine Sünde kämpfst und wieder gefallen bist, hast du vielleicht Angst, es jemandem zu sagen. Du kannst dich einem Bruder oder einer Schwester anvertrauen und sagen: ‹Ich brauche Hilfe. Betest du heute mit mir und fragst mich nächste Woche wieder, wie es mir geht?›
