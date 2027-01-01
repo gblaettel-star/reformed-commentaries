@@ -94,3 +94,40 @@
 **EN** When you promise to look into a question, write it down. Begin the next meeting by saying, ‘Last week I didn’t know how to answer this. Can we read the passage again and look at what I found?’
 
 **DE** Wenn du versprichst, einer Frage nachzugehen, schreib sie auf. Fang beim nächsten Treffen so an: ‹Letzte Woche wusste ich darauf keine Antwort. Können wir den Abschnitt noch einmal lesen und zusammen anschauen, was ich herausgefunden habe?›
+
+## Teil 2 – Wie du dich vorbereitest
+
+### Teil 2, Zeit für die Vorbereitung
+- Im Englischen steht: Allow two to three hours for a new passage.
+- Problem: Die Zeitangabe hilft bei der Planung. Sie kann neben Beruf und Familie aber wie eine Mindestanforderung wirken. Schwierigkeit, Länge und Vertrautheit mit dem Abschnitt verändern den Aufwand erheblich. Auch die Arbeit an mehreren Übersetzungen ist eine Hilfe, keine Voraussetzung.
+- Beleg: Praktischer Richtwert der Vorlage. Esra 7,10 verbindet Studieren, Tun und Lehren, ohne einen Zeitrahmen vorzugeben.
+- Vorschlag: EN For an unfamiliar passage, two or three hours may be a helpful starting point. If time is short, choose a shorter passage that makes sense on its own or prepare with someone else. DE Für einen ungewohnten Abschnitt können zwei bis drei Stunden ein guter Richtwert sein. Ist die Zeit knapp, wähle einen kürzeren Abschnitt, der für sich verständlich ist, oder bereite dich mit jemandem zusammen vor.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Verstehen
+- Im Englischen steht: How does it fit the whole Bible and point to Christ?
+- Problem: Die Frage ist richtig ausgerichtet. Sie lässt aber offen, ob hier eine ausdrückliche Verheissung, eine spätere biblische Aufnahme oder ein grösserer Zusammenhang vorliegt. Lukas 24 eröffnet den Blick auf die ganze Schrift, ohne jedes Detail zum verschlüsselten Hinweis auf Jesus zu erklären.
+- Beleg: Lukas 24,25–27.44–47, vgl. die ausdrückliche Aufnahme von Psalm 110 in Apostelgeschichte 2,34–36.
+- Vorschlag: EN Where does this passage belong in the story that leads to Christ? Does a later biblical writer take it up? If the connection is indirect, show the steps that lead you there. DE Wo hat dieser Abschnitt seinen Platz in der Geschichte, die zu Christus führt? Greift ein späterer biblischer Verfasser ihn auf? Wenn die Verbindung indirekt ist, zeige die Schritte, die dich dorthin führen.
+- Gewicht: wichtig
+
+### Teil 2, Die Hauptaussage
+- Im Englischen steht: If you can’t, you’re not ready to lead.
+- Problem: Ein Satz ist eine gute Verständnishilfe, aber kein zuverlässiges Urteil über die Eignung des Leiters. Einzelne Sprüche können nebeneinanderstehen, ohne zusammen ein Argument zu entfalten. In einem Klagepsalm kann gerade der Weg von der Frage über die Bitte zum Vertrauen entscheidend sein. Schwierige Abschnitte verdienen mehr Aufmerksamkeit, nicht eine erzwungene Vereinfachung.
+- Beleg: Sprüche 10,1–5, Psalm 13, vgl. auch das offene Ende von Psalm 88.
+- Vorschlag: EN Try to put the main point into one sentence. If that proves difficult, check where the passage begins and ends. With a psalm you might trace its movement, and with several proverbs you may need a sentence for each. DE Versuche, die Hauptaussage in einem Satz zu formulieren. Fällt dir das schwer, prüfe noch einmal, wo der Abschnitt beginnt und endet. Bei einem Psalm kannst du den Weg des Beters nachzeichnen. Bei mehreren Sprüchen brauchst du vielleicht für jeden einen eigenen Satz.
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+#### Wenn der Text dich selbst trifft
+
+**EN** Before asking the group what should change, think of one conversation in which you need this passage yourself. If you are preparing James 1:19–20, whose sentence did you finish for them this week? You may have a phone call to make before the group meets.
+
+**DE** Bevor du die Gruppe fragst, was sich ändern sollte, denk an ein Gespräch, in dem du diesen Abschnitt selbst brauchst. Wenn du Jakobus 1,19–20 vorbereitest, frag dich: ‹Wen habe ich diese Woche nicht ausreden lassen?› Vielleicht steht vor dem Treffen noch ein Anruf an.
+
+#### Wenn die Erklärung dich überrascht
+
+**EN** Draw a line under the words that led you to your reading. Now find the words the commentary draws attention to. Sometimes a single word you overlooked becomes the best question of the evening.
+
+**DE** Unterstreiche die Wörter, die dich zu deiner Auslegung geführt haben. Schau dann, auf welche Wörter die Erklärungen zum Abschnitt hinweisen. Manchmal ergibt sich aus einem einzigen überlesenen Wort die beste Frage des Abends.
