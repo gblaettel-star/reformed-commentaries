@@ -229,3 +229,124 @@
 - Beleg: 1. Korinther 12,22–26, 1. Timotheus 5,3–5.16.
 - Vorschlag: EN Imagine an older woman who can no longer climb the stairs to the church hall. She prays for the children by name. Who visits her? Could we meet where she can join us? Even on days when she cannot pray, she belongs. DE Stell dir eine ältere Frau vor, die die Treppe zum Gemeindesaal nicht mehr schafft. Sie betet für die Kinder und nennt jedes beim Namen. Wer besucht sie? Könnten wir uns dort treffen, wo sie dabei sein kann? Auch an Tagen, an denen sie nicht beten kann, gehört sie dazu.
 - Gewicht: wichtig
+
+## Teil 3
+
+### Teil 3, Gaben zum Reden und zum Dienen
+- Im Englischen steht: Peter sorts all the gifts into two simple groups: “whoever speaks, as one who speaks oracles of God; whoever serves, as one who serves by the strength that God supplies” (1 Peter 4:11).
+- Problem: Petrus setzt zweimal mit einem Bedingungssatz ein. Das ergibt eine hilfreiche Gliederung, aber keinen Beweis, dass er jede Gabe exklusiv einer von zwei Klassen zuordnet. Schon V. 10 bezeichnet jeden Gabengebrauch als gegenseitigen Dienst. Die ungewöhnliche Formulierung zu Gottes Aussprüchen braucht eine Erklärung. Sie adelt nicht jede Äusserung eines Redners zur Offenbarung.
+- Beleg: 1. Petrus 4,9–11, vgl. 1,23–25 und 5,1–3.
+- Vorschlag: EN Peter shows what faithful service looks like in speech and in action. Those who speak are accountable for handling God’s message faithfully. Those who serve depend on the strength God gives. DE Petrus zeigt, wie wir mit Worten und Taten treu dienen. Wer redet, ist dafür verantwortlich, Gottes Botschaft treu weiterzugeben. Wer dient, ist auf die Kraft angewiesen, die Gott schenkt.
+- Gewicht: wichtig
+
+### Teil 3, Ein paar Blumen aus dem Garten
+- Im Englischen steht: The New Testament has four main lists of gifts: Romans 12:6–8, 1 Corinthians 12:8–10 and 28, Ephesians 4:11 and 1 Peter 4:10–11.
+- Problem: Vier Hauptabschnitte ist genauer als vier Listen. 1. Korinther 12 enthält wenigstens zwei Aufzählungen, Epheser 4 nennt Menschen, 1. Petrus 4 zwei Formen des Dienens. Unterschiedliche Listen machen den Beispielcharakter wahrscheinlich, beweisen ihn aber nicht. In Korinth korrigiert Paulus die Überschätzung einzelner Gaben, in Rom leitet er zu nüchternem Dienst an. Diese Ziele erklären die Auswahl.
+- Beleg: Römer 12,3–8, 1. Korinther 12,7–11.27–30, Epheser 4,7–16, 1. Petrus 4,9–11.
+- Vorschlag: EN Four main passages give us a picture of the gifts. Each addresses a particular need, and none claims to name every gift. DE Vier wichtige Abschnitte geben uns einen Einblick in die Vielfalt der Gaben. Jeder geht auf eine bestimmte Frage ein. Keiner beansprucht, alle Gaben zu nennen.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Ein paar Blumen aus dem Garten
+- Im Englischen steht: Celibacy is called a gift (1 Corinthians 7:7), and hospitality is commanded in the verse just before Peter’s words on gifts (1 Peter 4:9).
+- Problem: V. 7 benennt Ehelosigkeit nicht ausdrücklich. Der Zusammenhang mit V. 8–9 und 32–35 legt nahe, dass Paulus sein eigenes unverheiratetes Leben im Dienst des Herrn als Gabe ansieht. Er spricht zugleich von verschiedenen Gaben. Ob er die Lebenslage selbst oder die Befähigung dazu meint, wird unterschiedlich beurteilt. Ein unverheirateter Leser muss sich weder eine besondere Leichtigkeit noch den fehlenden Wunsch nach Ehe bescheinigen. Gastfreundschaft ist in 1. Petrus 4,9 geboten, nicht ausdrücklich als eigene Gabe bezeichnet.
+- Beleg: 1. Korinther 7,6–9.17.32–35, 1. Petrus 4,9–10.
+- Vorschlag: EN Paul seems to regard his own unmarried life in the Lord’s service as a gift, while recognising that God gives differently to others. DE Paulus versteht wohl sein eigenes Leben als unverheirateter Mann im Dienst des Herrn als Gabe. Zugleich weiss er, dass Gott andere anders beschenkt.
+- Gewicht: wichtig
+
+### Teil 3, Ein paar Blumen aus dem Garten
+- Im Englischen steht: Here are some of them as they look in an ordinary church; prophecy and tongues are left for a later chapter.
+- Problem: Die Auswahl ist angekündigt, aber vier auffällige Gaben aus dem ausdrücklich angeführten Abschnitt bleiben unerklärt. Gerade bei den beiden Wortgaben sollte die Redaktion die Begrenztheit unseres Wissens offen benennen. Die Prüfung von Geistern betrifft keine unfehlbare Menschenkenntnis. Wunder sind bei Paulus eigens neben Heilungen genannt.
+- Beleg: 1. Korinther 12,8–10.28–30, 14,29, vgl. 2,6–13 und 13,2. Für die genaue Abgrenzung der Wortgaben gibt Paulus keine Definition.
+- Vorschlag: EN Paul also mentions messages of wisdom and knowledge, distinguishing between spirits and the working of miracles. He does not spell out exactly how the two kinds of speech differed. Discernment asks what is really at work when someone claims to speak by the Spirit. DE Paulus nennt auch das Wort der Weisheit und das Wort der Erkenntnis, die Unterscheidung der Geister und das Wirken von Wundern. Wie sich die beiden Wortgaben genau unterschieden, erklärt er nicht. Bei der Unterscheidung geht es darum, welcher Geist tatsächlich wirkt, wenn jemand beansprucht, durch den Geist zu reden.
+- Gewicht: wichtig
+
+### Teil 3, Gaben zum Reden
+- Im Englischen steht: The last two are closely linked in Paul’s Greek, and most take them as one group: the pastors who feed and care for a congregation.
+- Problem: Der gemeinsame Artikel verbindet die beiden Pluralbezeichnungen besonders eng. Er erzwingt keine vollständige Identität. Gut begründet ist sowohl die Lesart einer Gruppe lehrender Hirten als auch eine Überschneidung, bei der alle Hirten lehren können müssen, aber nicht alle Lehrer Hirten sind. Für most fehlt eine gesicherte Grundlage. Der Unterschied ist für Lehrer ohne Ältestenamt wichtig.
+- Beleg: [Text und grammatische Anmerkung zu Epheser 4,11](https://www.biblegateway.com/passage/?search=Ephesians+4%3A11-12&version=NET), 1. Timotheus 3,2 und 5,17, Titus 1,9.
+- Vorschlag: EN Paul links shepherds and teachers closely. Some understand this as one group of shepherds who teach. Others point out that a person may teach without having pastoral oversight. DE Paulus verbindet Hirten und Lehrer eng miteinander. Manche verstehen darunter eine Gruppe von Hirten, die lehren. Andere weisen darauf hin, dass jemand lehren kann, ohne die Verantwortung eines Hirten für die Gemeinde zu tragen.
+- Gewicht: wichtig
+
+### Teil 3, Gaben zum Reden
+- Im Englischen steht: Their purpose is striking: “to equip the saints for the work of ministry” (Ephesians 4:12).
+- Problem: Das englische Zitat enthält bereits die bevorzugte Auslegung. In der gelieferten deutschen Fassung stehen drei Wendungen mit Kommas. Man kann sie als drei parallele Aufgaben der in V. 11 Genannten lesen. Für die Ausrüstung der Heiligen zum Dienst sprechen der Wechsel von pros zu zweimal eis und vor allem das Wirken jedes Gliedes in V. 16. Die Präpositionen allein entscheiden die Frage nicht. Auch auf dieser Lesart bleibt der Hirt selbst Diener. V. 12 bezieht sich auf alle Gaben aus V. 11.
+- Beleg: Epheser 4,11–16, [Übersetzungshilfe zu V. 12](https://tips.translation.bible/tip_verse/eph-412/), 1. Petrus 5,2–3.
+- Vorschlag: EN Some read verse 12 as three tasks given to the people named in verse 11. We understand them to equip the whole church for service. Verse 16 shows every part contributing to the growth of the body. DE Manche lesen Vers 12 als drei Aufgaben der in Vers 11 genannten Menschen. Wir verstehen ihren Auftrag so, dass sie die ganze Gemeinde zum Dienst ausrüsten. Denn nach Vers 16 trägt jedes Glied zum Wachstum des Leibes bei.
+- Gewicht: wichtig
+
+### Teil 3, Gaben zum Reden
+- Im Englischen steht: A church where the pastor does everything is not well led; it is badly equipped.
+- Problem: Die Zuspitzung trifft ein gefährliches Muster, kann aber eine kleine Gemeinde im Aufbau oder einen erschöpften Pastor in einer Notlage ungerecht beurteilen. Der Text setzt auch hier einen einzigen Pastor voraus. Wo mehrere Brüder predigen oder leiten, können sie gemeinsam ebenso alles an sich ziehen. Besser zeigt eine Frage den Unterschied zwischen kurzfristigem Einspringen und dauerhaftem Ausschliessen.
+- Beleg: Epheser 4,11–16, 2. Timotheus 2,2.
+- Vorschlag: EN Whether one pastor or several elders serve your church, ask who is learning to serve alongside them. Who will be ready to take responsibility in time? DE Ob ein Pastor oder mehrere Älteste eurer Gemeinde dienen, fragt euch, wer an ihrer Seite zu dienen lernt. Wer wird mit der Zeit Verantwortung übernehmen können?
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Gaben zum Reden
+- Im Englischen steht: Philip, first chosen to help with the daily food distribution, became known as “Philip the evangelist” (Acts 21:8).
+- Problem: Apostelgeschichte 21,8 identifiziert Philippus ausdrücklich als einen der Sieben und als Evangelisten. Die tägliche Versorgung der übergangenen Witwen ist der Anlass der Auswahl. Ob die Sieben selbst Essen austeilten, Mittel verwalteten oder die Verteilung beaufsichtigten, wird nicht ausgemalt. Kapitel 8 zeigt an konkreten Menschen, was Philippus als Evangelist tat. Das ist tragfähiger als ein Schluss vom Gesprächserfolg auf eine besondere Gabe.
+- Beleg: Apostelgeschichte 6,1–6, 8,4–8.26–40 und 21,8, 1. Korinther 3,5–7.
+- Vorschlag: EN Philip was one of the seven chosen when widows were being overlooked. Later we see him proclaiming Christ in Samaria and explaining Isaiah to a traveller from Ethiopia. DE Philippus gehörte zu den sieben Männern, die man auswählte, als Witwen übergangen wurden. Später verkündigte er in Samaria Christus und erklärte einem Reisenden aus Äthiopien eine Stelle aus Jesaja.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Gaben zum Reden
+- Im Englischen steht: The church today might have neither Paul’s letters nor Mark’s Gospel without a man whose gift was to believe in people.
+- Problem: Auch mit might bleibt der doppelte geschichtliche Rückschluss gewagt. Paulus war schon vor der Begegnung mit Barnabas berufen und verkündigte Christus. Lukas erzählt den Weggang des Markus, später die Bewertung durch Paulus und die Entscheidung des Barnabas. Seine Motive und eine ursächliche Verbindung zur Abfassung eines Evangeliums nennt er nicht. Die Markusüberlieferung bei Papias stellt den Bezug zu Petrus her. Besonders stark wäre stattdessen Apostelgeschichte 11,23–26. Dort steht beim Dienst des Barnabas genau das Verb parakaleō, das Trösten, Ermutigen und Ermahnen umfasst. Sohn des Trostes folgt der vorgegebenen Übersetzung.
+- Beleg: Apostelgeschichte 4,36, 9,15–27, 11,22–26, 13,13 und 15,36–40, Galater 1,15–18, 2. Timotheus 4,11, [Eusebius, Kirchengeschichte III,39,15](https://www.newadvent.org/fathers/250103.htm).
+- Vorschlag: EN Barnabas encouraged the believers in Antioch and went to find Saul to teach alongside him. Later he took Mark with him when Paul was unwilling to do so. In time Paul himself valued Mark’s help. DE Barnabas ermutigte die Gläubigen in Antiochien und holte Saulus, damit sie dort gemeinsam lehrten. Später nahm er Markus mit, als Paulus dazu nicht bereit war. Mit der Zeit schätzte Paulus selbst die Hilfe von Markus.
+- Gewicht: wichtig
+
+### Teil 3, Gaben zum Dienen
+- Im Englischen steht: The early church did not think practical work was unspiritual.
+- Problem: Das Beispiel ist gut gewählt. Das humorvolle For food logistics kann aber verdecken, dass griechischsprachige Judenchristen wegen der Benachteiligung ihrer Witwen klagten. Es ging um Gerechtigkeit und Vertrauen über sprachliche Grenzen hinweg. Gerade das erklärt, weshalb guter Ruf und Weisheit so wichtig waren.
+- Beleg: Apostelgeschichte 6,1–7. V. 1 und 4 gebrauchen diakonia sowohl für die tägliche Versorgung als auch für den Dienst am Wort.
+- Vorschlag: EN Food mattered, and so did fairness. Widows from one part of the church were being overlooked. The seven needed wisdom to put that right. DE Es ging ums Essen und um Gerechtigkeit. Die Witwen aus einem Teil der Gemeinde wurden übergangen. Um das in Ordnung zu bringen, brauchten die Sieben Weisheit.
+- Gewicht: wichtig
+
+### Teil 3, Gaben zum Dienen
+- Im Englischen steht: The word means being at the head, leading, and it can also mean caring for or protecting.
+- Problem: Ho proïstamenos bezeichnet im Zusammenhang wahrscheinlich den, der leitet. Fürsorge gehört in anderen Verwendungen eng dazu. Schützen ist eine mögliche Nuance, kein zusätzliches Merkmal jeder Verwendung. Das Essen für eine Familie zu organisieren kann Leitung veranschaulichen, begründet aber kein Leitungsamt. Bei kybernēseis in 1. Korinther 12,28 ist das Steuern ein gutes Bild für Leitung, keine sichere biblische Abgrenzung zweier Ämter. In Apostelgeschichte 27,11 steht das verwandte Personenwort kybernētēs.
+- Beleg: [proïstēmi](https://www.bibletools.org/index.cfm/fuseaction/Lexicon.show/ID/G4291/proistemi.htm), [kybernētēs](https://www.billmounce.com/greek-dictionary/kybernetes), 1. Thessalonicher 5,12, 1. Timotheus 3,4–5, Titus 3,8.14.
+- Vorschlag: EN The word Paul uses in Romans often means taking the lead and can also express care for others. In Corinthians a related picture is that of steering a ship. These ways of serving can overlap. DE Das Wort im Römerbrief meint oft das Leiten und kann auch die Sorge für andere ausdrücken. Im Korintherbrief begegnet uns dazu das Bild vom Steuern eines Schiffes. Diese Dienste können sich überschneiden.
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Gaben zum Dienen
+- Im Englischen steht: The word for cheerfulness is the one from which we get “hilarity”.
+- Problem: Hilarotēs meint hier freudige Bereitschaft. Englisch hilarity und deutsch Hilarität kommen über das Lateinische und gehören zur selben Wortfamilie wie das griechische Adjektiv hilaros. Eine direkte Ableitung aus dem Substantiv in Römer 12,8 ist ungenau. Das seltene deutsche Fremdwort hilft kaum. Bei Demenz oder in der Trauer ist zugewandte Freude auch ohne sichtbare Reaktion wertvoll.
+- Beleg: Römer 12,8.15, 2. Korinther 9,7, [Duden](https://www.duden.de/rechtschreibung/Hilaritaet), [Herkunft von hilarity](https://www.etymonline.com/word/hilarity).
+- Vorschlag: EN Paul means a glad willingness to be there. You can weep with someone and still make it clear that caring for them is no burden to you. DE Paulus geht es darum, dass du gern für den anderen da bist. Du kannst mit ihm weinen und ihn zugleich spüren lassen, dass du dich ihm gern zuwendest.
+- Gewicht: wichtig
+
+### Teil 3, Gaben zum Dienen
+- Im Englischen steht: The word also means singleness of mind: giving without strings, without wanting control or credit.
+- Problem: Haplotēs kann Aufrichtigkeit oder Freigebigkeit bezeichnen. Beim Teilen in Römer 12,8 ist Grosszügigkeit gut begründet. Die alte Wiedergabe Einfalt meint hier keine Naivität. Geben ohne Hintergedanken ist eine sinnvolle Anwendung, aber die beiden Bedeutungen sollten nicht als zwei gleichzeitig erforderliche Übersetzungen erscheinen.
+- Beleg: [Lexikon zu haplotēs](https://billmounce.com/greek-dictionary/haplotes), 2. Korinther 8,2 und 9,11.13, Epheser 6,5.
+- Vorschlag: EN Paul calls for generous giving. Ask yourself whether you can give freely without expecting recognition or a say in every decision. DE Paulus ermutigt zu grosszügigem Geben. Kannst du etwas schenken, ohne dafür Anerkennung zu erwarten oder bei jeder Entscheidung mitreden zu wollen?
+- Gewicht: kleiner Hinweis
+
+### Teil 3, Gaben zum Dienen
+- Im Englischen steht: Dorcas was “full of good works and acts of charity” (Acts 9:36), and when she died the widows stood weeping, holding the tunics she had made them (Acts 9:39).
+- Problem: Die Witwen zeigen Petrus die von Dorkas hergestellten Kleidungsstücke. Dass alle Kleider für sie bestimmt waren, liegt nahe, steht aber nicht ausdrücklich da. Auch das Halten in den Händen ist Bildausgestaltung. Bei Phöbe kann prostatis eine einflussreiche Förderin oder Patronin bezeichnen. Die Elberfelder gibt den weiteren Sinn mit Beistand wieder. Weder rein finanzielle Unterstützung noch ein bestimmtes Gemeindeamt ist dadurch bewiesen. Paulus selbst gehörte zu denen, die ihre Hilfe erfahren hatten.
+- Beleg: Apostelgeschichte 9,36–39, Römer 16,1–2, [Cambridge Greek Testament zu prostatis](https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/romans/16/2).
+- Vorschlag: EN The widows showed Peter the clothes Dorcas had made while she was with them. Phoebe supported many people, including Paul himself, perhaps as a patron. DE Die Witwen zeigten Petrus die Kleider, die Dorkas zu ihren Lebzeiten genäht hatte. Phöbe stand vielen Menschen bei, auch Paulus selbst, möglicherweise als einflussreiche Förderin.
+- Gewicht: wichtig
+
+### Teil 3, Gaben zum Dienen
+- Im Englischen steht: Faith (1 Corinthians 12:9) is not saving faith, which all believers share, but an unusual confidence in God’s promises.
+- Problem: Das besondere Vertrauen ist eine plausible Deutung. Dessen genaue Gestalt definiert V. 9 nicht. Die Nachbarschaft zu Heilungen und Wundern und das Bild vom Berge versetzenden Glauben in 13,2 legen auch ein besonderes Zutrauen zu aussergewöhnlichem Eingreifen Gottes nahe. Das Gebet der Eltern ist eine mögliche Veranschaulichung. Gott hat die Rückkehr eines bestimmten Kindes nicht zugesagt. Ausbleibende Umkehr beweist keinen Glaubensmangel.
+- Beleg: 1. Korinther 12,9–11 und 13,2, vgl. Markus 9,22–24 und 1. Johannes 5,14.
+- Vorschlag: EN Paul seems to mean a special confidence that God can act even when the obstacles look insurmountable. Such trust can sustain our prayers without claiming that God has promised the outcome we long for. DE Paulus meint wohl ein besonderes Vertrauen darauf, dass Gott auch dann handeln kann, wenn die Hindernisse unüberwindlich scheinen. Dieses Vertrauen trägt uns im Gebet, ohne dass wir den ersehnten Ausgang für eine Zusage Gottes halten.
+- Gewicht: wichtig
+
+### Teil 3, Wozu wir alle gerufen sind
+- Im Englischen steht: A gift is a special capacity and joy in something all of us must do.
+- Problem: Für die Beispiele im ersten Satz trägt die Unterscheidung. Als Definition aller Gaben ist sie zu weit. Nicht alle sind Lehrer oder Apostel. Freude kann wachsen und in Erschöpfung zeitweise fehlen. Die humorvolle Bemerkung über Mund und Nachbarn darf niemanden zu einem Dienst drängen, den er gerade nicht leisten kann. Auch die Gemeinde trägt Verantwortung, Lasten zu teilen.
+- Beleg: 1. Korinther 12,29–30, Jakobus 3,1, 1. Petrus 3,15 und 4,10, Galater 6,2.
+- Vorschlag: EN Many gifts help us do especially well what all Christians are called to do in some measure. Sometimes love means stepping in. Sometimes it means helping an exhausted brother or sister rest. DE Viele Gaben helfen uns, etwas besonders gut zu tun, wozu alle Christen in gewissem Mass gerufen sind. Manchmal springt die Liebe ein. Manchmal sorgt sie dafür, dass ein erschöpfter Bruder oder eine erschöpfte Schwester ausruhen kann.
+- Gewicht: wichtig
+
+### Teil 3, Der Buchhalter
+- Im Englischen steht: Then the treasurer of a nearby congregation was found to have taken money, and that church nearly closed.
+- Problem: Die Anschuldigung einer Unterschlagung, die Beinaheauflösung und die fünfzehn Jahre klingen dokumentarisch. Falls die Geschichte erfunden ist, bitte kennzeichnen. Die Pointe mit den Tabellen verdient es zu bleiben. Ergänzend sollte der Schutz der Gemeinde nicht vom tadellosen Charakter eines Einzelnen abhängen. Paulus achtete auch darauf, dass mehrere Personen am Umgang mit der Gabe beteiligt waren.
+- Beleg: 2. Korinther 8,18–21, 1. Korinther 16,3–4. Aus der Vorlage ist die Herkunft der Geschichte nicht ersichtlich.
+- Vorschlag: EN Imagine a retired accountant who thinks all he does is keep the church books. One day the elders thank him for making it easy for others to check how every gift was used. For the first time he thanks God for spreadsheets. DE Stell dir einen pensionierten Buchhalter vor, der meint, er führe doch bloss die Bücher der Gemeinde. Eines Tages danken ihm die Ältesten dafür, dass andere so leicht nachprüfen können, wie jede Spende verwendet wurde. Zum ersten Mal dankt er Gott für Tabellenkalkulationen.
+- Gewicht: kleiner Hinweis
