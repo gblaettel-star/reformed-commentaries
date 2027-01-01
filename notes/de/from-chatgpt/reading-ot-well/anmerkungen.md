@@ -517,3 +517,51 @@
 - Vorschlag EN: The New Testament itself connects Christ with Passover and with the firstfruits, and tells us that the Spirit came at Pentecost. The pattern is deeply rooted in the biblical story, even where the exact calendar correspondence remains debated. We see here the hand of the God who rules history.
 - Vorschlag DE: Das Neue Testament selbst verbindet Christus mit dem Passah und mit den Erstlingen. Und es berichtet, dass der Geist an Pfingsten kam. Dieses Muster ist tief in der biblischen Geschichte verwurzelt, auch wo die genaue Übereinstimmung der Daten umstritten bleibt. Hier erkennen wir die Hand Gottes, der die Geschichte lenkt.
 - Gewicht: wichtig
+
+### Teil 12, Posaunenfest und Versöhnungstag
+- Im Englischen steht: Ten days later came the Day of Atonement.
+- Problem: Das Posaunenfest lag am ersten, der Versöhnungstag am zehnten Tag des siebten Monats, also neun Tage später. Die Posaune bei Christi Wiederkunft ist ausdrücklich bezeugt, der Bezug auf das Posaunenfest aber nicht zwingend: Posaunen markieren in der Schrift zahlreiche Ereignisse (2. Mose 19,16–19; 4. Mose 10,1–10). Die Deutung des gesamten Herbstkalenders als Zukunftsschema muss umso vorsichtiger sein, als der Versöhnungstag am Kreuz bereits erfüllt ist.
+- Beleg: 3. Mose 23,24.27.34; 1. Thessalonicher 4,16.
+- Vorschlag EN: On the tenth day of the month came the Day of Atonement. The trumpet imagery may remind us of Christ's return, but Scripture does not set out a prophetic calendar of the autumn feasts.
+- Vorschlag DE: Am zehnten Tag des Monats folgte der grosse Versöhnungstag. Das Bild der Posaune kann uns an Christi Wiederkunft erinnern, doch die Schrift entwirft aus den Herbstfesten keinen prophetischen Zeitplan.
+- Gewicht: wichtig
+
+### Teil 12, Laubhüttenfest: Wasser und Lichter
+- Im Englischen steht: By Jesus’ day, Jewish sources tell us, two ceremonies had been added at the temple: each morning a priest poured water from the Pool of Siloam beside the altar, and at night huge lamps lit up the temple courts. […] Against the water and the lights of Booths, Jesus was saying: this feast is about me.
+- Problem: Mischna Sukka wurde um 200 n. Chr. redigiert und überliefert ältere Tempelbräuche. Sie bietet einen plausiblen Hintergrund, ist aber kein zeitgenössischer Bericht über Jesu konkreten Festbesuch. Die Wasserzeremonie wird in 4,9 beschrieben, die Lichter besonders im Frauenvorhof in 5,2–4. Johannes 7 nennt das Fest und erklärt den Geist ausdrücklich. Johannes 8,12 nennt das Wasser- oder Lichtritual nicht; der zeitliche Anschluss ist auch wegen der textkritischen Frage von 7,53–8,11 vorsichtig zu formulieren. Der Bezug ist Stufe 2.
+- Beleg: Mischna Sukka 4,1.9; 5,2–4; Johannes 7,2.37–39; 8,12.20.
+- Vorschlag EN: Later Jewish sources preserving temple traditions describe water poured at the altar and great lamps in the Court of Women. These ceremonies provide a plausible background to Jesus' words about living water and light (level two). John explicitly explains the living water as the Spirit.
+- Vorschlag DE: Spätere jüdische Quellen, die Überlieferungen des Tempels bewahren, beschreiben das Ausgiessen von Wasser am Altar und grosse Leuchter im Frauenvorhof. Diese Bräuche bieten einen plausiblen Hintergrund für Jesu Worte über lebendiges Wasser und Licht (Stufe 2). Johannes erklärt das lebendige Wasser ausdrücklich als den Geist.
+- Gewicht: wichtig
+
+### Teil 12, Laubhüttenfest: endgültige Erfüllung
+- Im Englischen steht: John had already used the feast’s own language when he wrote that the Word “dwelt” among us […] Its final fulfilment is the new creation […] There a great multitude stands […] (Revelation 7:9).
+- Problem: Das Zeltwort in Johannes 1,14 erinnert an die Stiftshütte, nicht spezifisch an das Laubhüttenfest. Palmen können an das Fest erinnern, aber auch allgemein Freude und Sieg anzeigen. Offenbarung 7 ist eine eigene Vision, nicht ausdrücklich dieselbe Szene wie die neue Schöpfung in Kapitel 21.
+- Beleg: Johannes 1,14; 3. Mose 23,40–43; Offenbarung 7,9–17; 21,1–4.
+- Vorschlag EN: John's language of dwelling recalls God's tent among his people. Revelation's palm-bearing multitude may also remind us of the festival. These images fit the final reality promised in Revelation 21: God dwelling with his people forever (level two).
+- Vorschlag DE: Die Sprache des Wohnens bei Johannes erinnert an Gottes Zelt unter seinem Volk. Auch die Volksmenge mit Palmzweigen in der Offenbarung kann uns an das Fest erinnern. Diese Bilder passen zu der in Offenbarung 21 verheissenen endgültigen Wirklichkeit: Gott wohnt für immer bei seinem Volk (Stufe 2).
+- Gewicht: kleiner Hinweis
+
+### Teil 12, Sabbat und Tag des Herrn
+- Im Englischen steht: the Lord’s Day, the first day, the day of resurrection (Revelation 1:10), is his gift. […] Here this commentary differs from the 1689 Confession it otherwise follows.
+- Problem: Die Abweichung vom Bekenntnis ist erfreulich transparent. Offenbarung 1,10 benennt den Tag des Herrn, identifiziert ihn aber nicht ausdrücklich als ersten Wochentag. Apostelgeschichte 20,7 und 1. Korinther 16,2 bezeugen die Praxis am ersten Tag; frühe christliche Zeugnisse stützen die übliche Sonntagsdeutung. Die Sabbatarier berufen sich zusätzlich auf die Schöpfungsordnung und das vierte Gebot, und verstehen Kolosser 2,16–17 teils als Bezug auf zeremonielle Sabbate, Römer 14 auf freiwillige Festtage; diese Einwände verdienen einen Satz. Die Befreiungsperspektive ist gut, «Slaves never get a day off» ist jedoch zu absolut (vgl. 2. Mose 23,12).
+- Beleg: 1. Mose 2,2–3; 2. Mose 20,8–11; 5. Mose 5,12–15; Apostelgeschichte 20,7; 1. Korinther 16,2; Kolosser 2,16–17; 1689, 22.7–8; Justin, Erste Apologie 67.
+- Vorschlag EN: Confessional Sabbatarians appeal to the creation pattern and the fourth commandment, and often understand Paul's statements on days as concerning ceremonial observances. We understand the weekly Sabbath as fulfilled in Christ. The first-day gatherings of the church and early Christian usage support identifying the Lord's Day in Revelation 1:10 with Sunday.
+- Vorschlag DE: Bekenntnistreue Sabbatarier berufen sich auf die Schöpfungsordnung und das vierte Gebot. Die Aussagen des Paulus über Tage verstehen sie oft als Aussagen über zeremonielle Feiern. Wir verstehen den wöchentlichen Sabbat als in Christus erfüllt. Die Zusammenkünfte der Gemeinde am ersten Wochentag und der frühe christliche Sprachgebrauch stützen die Deutung des Tages des Herrn in Offenbarung 1,10 als Sonntag.
+- Gewicht: wichtig
+
+### Teil 12, Das siebte und das fünfzigste Jahr
+- Im Englischen steht: No poverty was meant to be permanent […] Israel seems seldom to have kept it (2 Chronicles 36:21).
+- Problem: Die Jubeljahrregel schützt israelitisches Familienland und israelitische Schuldarbeiter, nicht ausnahmslos alle Bewohner; 3. Mose 25,29–34 kennt Sonderregeln für Stadthäuser, 25,44–46 für nichtisraelitische Sklaven. 5. Mose 15,11 setzt fortdauernde Armut voraus. 2. Chronika 36,21 spricht von Sabbatzeiten des Landes, nicht spezifisch Jubeljahren; die tatsächliche Umsetzung des Jubeljahres bleibt unbekannt.
+- Beleg: 3. Mose 25,23–55; 26,34–35; 5. Mose 15,11; 2. Chronika 36,21.
+- Vorschlag EN: The Jubilee protected Israelite families from permanently losing their ancestral land and gave Israelite debt servants freedom. Scripture records Israel's failure to honour the land's Sabbaths, but does not tell us how often the Jubilee itself was observed.
+- Vorschlag DE: Das Jubeljahr schützte israelitische Familien davor, ihr angestammtes Land für immer zu verlieren, und gab israelitischen Schuldarbeitern die Freiheit. Die Schrift berichtet, dass Israel die Sabbatzeiten des Landes missachtete. Wie oft das Jubeljahr selbst eingehalten wurde, erfahren wir nicht.
+- Gewicht: wichtig
+
+### Teil 12, Lukas 4 und das Jubeljahr
+- Im Englischen steht: That is named in the New Testament. The Jubilee trumpet sounded on the Day of Atonement, and our liberty is bought by the blood of the cross.
+- Problem: Lukas nennt ausdrücklich die Erfüllung von Jesaja 61, mit einer Anspielung auf Jesaja 58,6. Das Jahr der Gnade und das Wort für Freiheit erinnern stark an das Jubeljahr (3. Mose 25,10 LXX aphesis), das aber nicht ausdrücklich genannt ist. Die Verbindung des Posaunenschalls mit dem Kreuz ist eine gute weiterführende Anwendung (Stufe 2).
+- Beleg: Jesaja 58,6; 61,1–2; 3. Mose 25,9–10; Lukas 4,18–21.
+- Vorschlag EN: Jesus explicitly declares Isaiah's promise fulfilled (level one). The announcement of liberty and the year of the Lord's favour strongly recall the Jubilee (level two). Our freedom is bought through Christ’s sacrifice.
+- Vorschlag DE: Jesus erklärt die Verheissung Jesajas ausdrücklich für erfüllt (Stufe 1). Die Ankündigung der Freiheit und des Gnadenjahres des Herrn erinnern stark an das Jubeljahr (Stufe 2). Unsere Freiheit ist durch Christi Opfer erkauft.
+- Gewicht: wichtig
