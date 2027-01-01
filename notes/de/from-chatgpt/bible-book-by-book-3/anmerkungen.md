@@ -719,3 +719,51 @@
 - Vorschlag EN: 2 Thessalonians gives stability in confusing times: Christ will win, and even if his people suffer now, he will bring them safely into his final rest.
 - Vorschlag DE: Der zweite Thessalonicherbrief gibt uns Halt in Zeiten der Verunsicherung. Christus wird siegen. Auch wenn sein Volk jetzt leidet, wird er es sicher zur endgültigen Ruhe bringen.
 - Gewicht: kleiner Hinweis
+
+### Teil 54, Einleitung
+- Im Englischen steht: Paul writes to Timothy, his young colleague leading the church in Ephesus, to guard sound doctrine, order the church’s life and qualify its leaders, so that people may know “how one ought to behave in the household of God” (1 Timothy 3:15).
+- Problem: Timotheus war ein apostolischer Mitarbeiter mit einem besonderen Auftrag, nicht notwendigerweise der einzige Pastor oder der Gemeindeleiter im heutigen Sinn. Die Gemeinde hatte bereits Älteste. Der Auftrag umfasst die Prüfung ihrer Eignung, nicht das Herstellen ihrer Qualifikation durch Timotheus.
+- Beleg: 1. Timotheus 1,3; 3,1–13; 5,17–22; Apostelgeschichte 20,17.28.
+- Vorschlag EN: Paul writes to his younger coworker Timothy, whom he has charged with combating false teaching in Ephesus, to preserve sound doctrine, order church life and ensure its leaders meet the stated qualifications.
+- Vorschlag DE: Paulus schreibt an seinen jüngeren Mitarbeiter Timotheus, der in Ephesus falscher Lehre wehren soll. Er soll die gesunde Lehre bewahren, das Gemeindeleben ordnen und darauf achten, dass die Leiter die genannten Voraussetzungen erfüllen.
+- Gewicht: kleiner Hinweis
+
+### Teil 54, Der Hintergrund
+- Im Englischen steht: Written around AD 62–64, after Paul’s release from his first Roman imprisonment.
+- Problem: Die traditionelle Rekonstruktion ist plausibel, aber die Entlassung nach Apostelgeschichte 28 und die genaue weitere Reiseroute sind nicht ausdrücklich berichtet. Deshalb sollte man das Datum und die Einordnung vorsichtig vertreten, ohne die paulinische Verfasserschaft infrage zu stellen.
+- Beleg: Apostelgeschichte 28,30–31; 1. Timotheus 1,3; Titus 1,5; vgl. https://www.esv.org/resources/esv-global-study-bible/chart-40-00-nt-timeline/.
+- Vorschlag EN: Probably written around AD 62–64, after Paul’s release from his first Roman imprisonment.
+- Vorschlag DE: Paulus schrieb wahrscheinlich um 62–64 n. Chr., nachdem er aus seiner ersten römischen Gefangenschaft entlassen worden war.
+- Gewicht: kleiner Hinweis
+
+### Teil 54, Der Aufbau, Kapitel 2–3
+- Im Englischen steht: Pray for all people, for God desires all to be saved.
+- Problem: Der Satz stimmt mit 2,1–4 überein, könnte aber isoliert als Beweis für Allversöhnung oder als Aussage über Gottes unwirksamen Heilsratschluss gelesen werden. Paulus begründet das Gebet für alle Menschen, ausdrücklich auch Könige und Machthaber, mit Gottes Heilswillen. Die reformierte Unterscheidung zwischen Gottes offenbartem Willen und seinem Ratschluss oder die Deutung auf alle Menschengruppen sollte nicht einfach als einzige mögliche Wortbedeutung von alle ausgegeben werden.
+- Beleg: 1. Timotheus 2,1–7; 4,10; Römer 9,15–18; Bekenntnis 1689, 3.5–6; 8.8.
+- Vorschlag EN: Pray for all people, including rulers, for God desires all to be saved. His salvation is not restricted to any nation or social class; this does not mean that every individual will be saved.
+- Vorschlag DE: Betet für alle Menschen, auch für die Machthaber, denn Gott will, dass alle gerettet werden. Sein Heil ist nicht auf ein Volk oder eine gesellschaftliche Gruppe beschränkt. Das bedeutet nicht, dass jeder einzelne Mensch gerettet wird.
+- Gewicht: wichtig
+
+### Teil 54, Der Aufbau, Kapitel 2–3
+- Im Englischen steht: Instructions for men and women in worship, and qualifications for elders and deacons.
+- Problem: Die Zusammenfassung stimmt, ist aber für einen Überblick zu allgemein: V. 8–15 behandelt Gebet, Bescheidenheit, Lernen und die Grenze autoritativer Lehre gegenüber Männern; Kapitel 3 zeichnet den Charakter geeigneter Ältester und Diakone. Die Schöpfungsbegründung in 2,13–14 ist wesentlich für eure Position. V. 15 darf nicht als Rettung durch Gebären verstanden werden; der schwer auszulegende Vers verbindet die Aussage mit dem Bleiben in Glaube, Liebe und Heiligung.
+- Beleg: 1. Timotheus 2,8–15; 3,1–13; Titus 1,5–9.
+- Vorschlag EN: Paul gives instructions for prayer, modesty and learning in the church, reserving authoritative teaching and oversight of the congregation for qualified men. He lays out the character and abilities required of elders and deacons.
+- Vorschlag DE: Paulus gibt Anweisungen zum Gebet, zur Bescheidenheit und zum Lernen in der Gemeinde. Die verbindliche Lehre und Leitung der Gemeinde vertraut er geeigneten Männern an. Er beschreibt den Charakter und die Fähigkeiten, die Älteste und Diakone brauchen.
+- Gewicht: wichtig
+
+### Teil 54, Der Aufbau, Kapitel 5–6
+- Im Englischen steht: Godliness with contentment is great gain, but the love of money is a root of all kinds of evils.
+- Problem: Die englische Vorlage vermeidet erfreulicherweise die verbreitete Übertreibung, Geld sei die einzige Wurzel alles Bösen. Der Zusammenhang kontrastiert Lehrer, die Frömmigkeit zum Gewinn machen, mit genügsamer Gottesfurcht. Auch Besitz an sich wird nicht verurteilt, sondern Reiche sollen nicht auf ihn hoffen und freigebig sein.
+- Beleg: 1. Timotheus 6,5–10.17–19.
+- Vorschlag EN: Godliness with contentment is great gain, but love of money is a root of all kinds of evils. Those who have wealth are to trust God and be generous.
+- Vorschlag DE: Gottesfurcht zusammen mit Zufriedenheit ist ein grosser Gewinn, doch die Geldliebe ist eine Wurzel für allerlei Böses. Wer reich ist, soll auf Gott vertrauen und freigebig sein.
+- Gewicht: kleiner Hinweis
+
+### Teil 54, Christus im 1. Timotheusbrief
+- Im Englischen steht: “For there is one God, and there is one mediator between God and men, the man Christ Jesus, who gave himself as a ransom for all” (1 Timothy 2:5–6).
+- Problem: Das Zitat ist korrekt. Wichtig ist der Zusammenhang von einem Gott, einem Mittler und dem Gebet für alle. Das Lösegeld für alle darf nicht stillschweigend mit einer tatsächlich vollzogenen Rettung jedes einzelnen Menschen gleichgesetzt werden. Umgekehrt sollte auch die reformierte Lehre von der besonderen Heilsabsicht nicht allein aus diesem Ausdruck abgeleitet werden.
+- Beleg: 1. Timotheus 2,1–7; 4,10; Johannes 10,11.15; Bekenntnis 1689, 8.5.8.
+- Vorschlag EN: There is one God and one mediator, the man Christ Jesus, who gave himself as a ransom for all (1 Timothy 2:5–6). No people or class has another way to God; salvation is found in Christ alone.
+- Vorschlag DE: Es gibt einen Gott und einen Mittler, den Menschen Christus Jesus, der sich selbst als Lösegeld für alle gegeben hat (1. Timotheus 2,5–6). Kein Volk und keine gesellschaftliche Gruppe hat einen anderen Weg zu Gott. Heil gibt es allein in Christus.
+- Gewicht: wichtig
