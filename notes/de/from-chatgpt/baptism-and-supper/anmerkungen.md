@@ -564,3 +564,89 @@
 - Beleg: 1. Korinther 11,20–22.33. Kein Herkunftsnachweis für das Gespräch.
 - Vorschlag: EN Imagine a woman who grew up Catholic asking an elder whether Christ is really present. He explains what the church believes. Her question stays with him. Could anyone tell from the way they celebrated? DE Stell dir vor, eine katholisch aufgewachsene Frau fragt einen Ältesten, ob Christus wirklich gegenwärtig sei. Er erklärt ihr, was die Gemeinde glaubt. Ihre Frage geht ihm nach. Konnte man das ihrer Feier anmerken?
 - Gewicht: kleiner Hinweis
+
+## Teil 6
+
+### Teil 6, Wen der Herr einlädt
+- Im Englischen steht: The table is the Lord’s, so he sets the guest list: baptised believers who trust Christ, who are not under the discipline of a church, and who examine themselves as Paul commands.
+- Problem: Das Neue Testament bietet keine zusammenhängende Gästeliste. Die Taufe vor der Mahlgemeinschaft ergibt sich aus dem üblichen Ablauf. Die Offenheit gegenüber anderen Gemeinden ist eine verantwortete Anwendung. ‹Under discipline› kann schon ein seelsorgerliches Gespräch einschliessen. Nicht jede Ermahnung ist ein Ausschluss. Zusammen mit Teil 3 könnte der Satz die bewusst offene Gästefrage unversehens entscheiden.
+- Beleg: Apostelgeschichte 2,41–42. 1. Korinther 5,11–13 und 11,28. 2. Thessalonicher 3,14–15. 1689, 30.7–8.
+- Vorschlag: EN We understand the ordinary pattern to be baptism followed by the Supper. We welcome believers from other congregations. If your church has asked you to refrain from the Supper, speak with the elders before taking part. DE Wir verstehen die Taufe und anschliessend die Teilnahme am Abendmahl als die übliche Reihenfolge. Gläubige aus anderen Gemeinden sind uns willkommen. Hat deine Gemeinde dich gebeten, vom Abendmahl fernzubleiben, sprich vor der Teilnahme mit den Ältesten.
+- Gewicht: wichtig
+
+### Teil 6, Kinder am Tisch
+- Im Englischen steht: Some Christians give the Supper to young children of believers (paedocommunion), and the Orthodox give it to baptised infants, wanting to show that children belong to God’s family.
+- Problem: Die orthodoxe Praxis ist mehr als ein Zeichen der Zugehörigkeit. Getaufte und mit Myron gesalbte Kinder gelten als Glieder des Leibes, die Christus nährt. Reformierte Befürworter der Kinderkommunion wenden ein, Paulus korrigiere Menschen, die andere demütigen können, und lege kein Mindestalter fest. Die Forderung eines eigenen Bekenntnisses ist unsere Folgerung. Kinder sollten dafür keine Erwachsenensprache brauchen.
+- Beleg: 1. Korinther 10,16–17 und 11,20–22.28–29. [Orthodox Church in America, Guidelines for Clergy](https://www.oca.org/files/PDF/official/2023-OCA-Guidelines-for-Clergy.pdf), Abschnitte zu Taufe und Kommunion.
+- Vorschlag: EN Orthodox Christians give communion to baptised and chrismated infants as members of Christ’s body who need his nourishment. We understand Paul’s call to examine ourselves to mean that a child should be able to confess faith in Christ in the child’s own words. DE Orthodoxe Christen reichen getauften und mit Myron gesalbten Säuglingen die Kommunion, weil sie als Glieder des Leibes Christi seine Nahrung brauchen. Aus dem Aufruf zur Selbstprüfung schliessen wir, dass ein Kind seinen Glauben an Christus mit eigenen Worten bekennen können sollte.
+- Gewicht: wichtig
+
+### Teil 6, Demenz und Selbstprüfung
+- Im Englischen steht: And a believer with dementia, who has professed faith for many years and can no longer explain it, should not be turned away.
+- Problem: Den letzten Satz über Christi Treue unbedingt behalten. Wer die beiden Absätze zusammen liest, braucht eine Erklärung, warum ein früheres Bekenntnis zählt, wenn Worte heute fehlen. Das Mahl ist keine wiederkehrende Sprachprüfung. Auf vertraute Zeichen der Zustimmung achten, ohne Teilnahme zu erzwingen. Auch die Zugehörigkeit dessen, der nicht mehr mitessen kann, bleibt bestehen.
+- Beleg: 1. Korinther 11,28 und 12,22–26. Johannes 10,27–29. Seelsorgerliche Folgerung, keine direkte Regel zur Demenz.
+- Vorschlag: EN The church can remember a person’s confession when that person can no longer put it into words. Offer the meal gently, respect signs of refusal and keep the person close even when sharing the bread is no longer possible. DE Die Gemeinde kann sich an das Glaubensbekenntnis eines Menschen erinnern, wenn er es selbst nicht mehr in Worte fassen kann. Bietet ihm das Mahl behutsam an und achtet darauf, ob er es möchte. Bleibt ihm auch dann nahe, wenn er nicht mehr mitessen kann.
+- Gewicht: wichtig
+
+### Teil 6, Was Paulus beanstandet
+- Im Englischen steht: In Corinth the wealthy were feasting and getting drunk while the poor went hungry.
+- Problem: Dass Menschen mit Besitz andere beschämten, liegt nahe. Paulus ordnet aber nicht pauschal allen Reichen Trunkenheit zu. Der entscheidende Missstand ist, dass jeder sein eigenes Essen vorwegnimmt. Die ausdrückliche Abhilfe in Vers 33 fehlt. Sie macht die Selbstprüfung konkret und führt den Blick weg vom endlosen Grübeln über die eigene Würdigkeit.
+- Beleg: 1. Korinther 11,17–22.33–34.
+- Vorschlag: EN Some went ahead with their own meals. One went hungry while another got drunk. Paul tells them to wait for one another. Whom am I overlooking at the Lord’s table? DE Manche begannen schon mit ihrem eigenen Essen. Einer blieb hungrig, ein anderer war betrunken. Paulus fordert sie auf, aufeinander zu warten. Wen übersehe ich am Tisch des Herrn?
+- Gewicht: wichtig
+
+### Teil 6, John Duncan und die Tränen
+- Im Englischen steht: Her tears showed she was the very person the table was for.
+- Problem: Der Zuspruch ist als Duncan-Anekdote verbreitet. Für Tränen, Bewegungen und gerade den Kelch fand ich keinen zeitnahen Beleg. Vor allem sind Tränen kein Nachweis des Glaubens. Ein angefochtener Mensch ohne Tränen soll dieselbe Einladung hören. Markus 2,17 trägt den Vergleich mit dem Arzt, ist aber keine unmittelbare Zulassungsregel.
+- Beleg: [Spätere Nacherzählung bei S. Lewis Johnson](https://sljinstitute.net/pauls-epistles/1corinthians/paul-and-the-lords-supper-part-v/). Markus 2,15–17. Heidelberger Katechismus, Frage 81.
+- Vorschlag: EN A story told of John Duncan says he encouraged a hesitant woman to receive the Supper because it was for sinners. Christ welcomes those who turn to him, whether or not they can weep. DE Von John Duncan wird erzählt, er habe eine zögernde Frau ermutigt, das Mahl zu nehmen, weil es für Sünder sei. Christus heisst alle willkommen, die sich ihm zuwenden, ob sie weinen können oder nicht.
+- Gewicht: wichtig
+
+### Teil 6, Den Leib unterscheiden
+- Im Englischen steht: That probably means both recognising the Lord’s body given for us and recognising his body the church gathered around us, whom the Corinthians were despising.
+- Problem: Das vorsichtige ‹probably› ist gut. Dennoch sollte man einen doppelten Wortsinn von einer notwendigen Folgerung unterscheiden. Für Christi hingegebenen Leib spricht die unmittelbare Verbindung mit Vers 27. Für die Gemeinde sprechen 10,17 und die Beschämung der Armen. Die Anwendung gilt auch, wenn nur einer der beiden Bezüge unmittelbar gemeint ist.
+- Beleg: 1. Korinther 10,16–17 und 11,22–29.33 sowie 12,27.
+- Vorschlag: EN Some understand the body here as Christ’s body given for us, others as the gathered church. The two belong together. How can we honour the body Christ gave for us while humiliating those who belong to him? DE Manche verstehen unter dem Leib hier Christi Leib, den er für uns hingegeben hat, andere die versammelte Gemeinde. Beides gehört zusammen. Wie können wir den Leib ehren, den Christus für uns hingab, und zugleich Menschen demütigen, die ihm gehören?
+- Gewicht: wichtig
+
+### Teil 6, Krankheit und Tod in Vers 30
+- Im Englischen steht: Even God’s discipline here is kind: “when we are judged by the Lord, we are disciplined so that we may not be condemned along with the world” (1 Corinthians 11:32).
+- Problem: Zwischen Gericht und Trost fehlt die schwerste Aussage. Paulus selbst deutet konkrete Ereignisse in Korinth. Das ermächtigt uns nicht, bei Kranken heute verborgene Schuld zu diagnostizieren. Vers 32 unterscheidet die Zurechtweisung des Herrn ausdrücklich von der endgültigen Verurteilung. Den Zusatz direkt vor Vers 32 setzen.
+- Beleg: 1. Korinther 11,29–32. Johannes 9,1–3.
+- Vorschlag: EN Paul says that in Corinth the Lord’s judgment had brought weakness, illness and even death to some. This gives us no warrant to trace someone’s illness today to a particular sin. DE Paulus sagt, dass das Gericht des Herrn in Korinth Schwäche, Krankheit und sogar Todesfälle zur Folge hatte. Das gibt uns kein Recht, die Krankheit eines Menschen heute auf eine bestimmte Sünde zurückzuführen.
+- Gewicht: wichtig
+
+### Teil 6, Warnen und einladen
+- Im Englischen steht: Done well, it is pastoral love: a brief explanation, a warning to those not trusting Christ or living in deliberate sin, and a warm welcome to every weak, struggling believer.
+- Problem: ‹Living in deliberate sin› kann gerade bei einem ängstlichen Leser bedeuten, jeder bewusst begangene Rückfall schliesse ihn aus. Die Unterscheidung im Absatz davor ist genauer. Ein konkreter Satz an die Gemeinde hilft mehr als eine Beschreibung guter Praxis.
+- Beleg: 1. Korinther 5,1–5 und 11,28. 1. Johannes 1,8–2,2.
+- Vorschlag: EN If you intend to hold on to your sin, hear Christ’s call to turn back. If you are fighting sin and feel how much you need him, come to his table. DE Wenn du an deiner Sünde festhalten willst, höre auf Christi Ruf zur Umkehr. Wenn du gegen die Sünde kämpfst und spürst, wie sehr du ihn brauchst, komm an seinen Tisch.
+- Gewicht: wichtig
+
+### Teil 6, Troas und Genf
+- Im Englischen steht: Calvin wanted the Supper every Lord’s Day, but the Geneva city council allowed it only four times a year.
+- Problem: Apostelgeschichte 20,7 belegt den Zweck dieser Versammlung am ersten Wochentag. Ein allgemeines wöchentliches Gebot ergibt sich daraus nicht. Calvins Wunsch ist belegt. Die Genfer Ordnung von 1541 nennt vier jährliche Feiern. Die vereinbarte Praxis ist besser belegt als die Vorstellung eines schlichten Verbots aller weiteren Feiern durch den Rat.
+- Beleg: Apostelgeschichte 20,7–12. 1. Korinther 11,25–26. Calvin, Institutio IV.17.43–44. [Calvin’s Objective: Lord’s Supper Each Lord’s Day](https://www.pcusa.org/sites/default/files/geneva1.pdf).
+- Vorschlag: EN The meeting at Troas is a beautiful precedent, not a rule for every church. Calvin wanted weekly communion. Geneva’s church ordinances of 1541 provided for four celebrations a year. DE Die Versammlung in Troas ist ein schönes Vorbild für uns. Einen festen Rhythmus für alle Gemeinden schreibt Lukas damit nicht vor. Calvin wünschte eine wöchentliche Feier. Die Genfer Kirchenordnung von 1541 sah vier Feiern im Jahr vor.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Versöhnung vor dem Mahl
+- Im Englischen steht: If you know someone has something against you, try to put it right, as Jesus said: “First be reconciled to your brother, and then come and offer your gift” (Matthew 5:24).
+- Problem: Jesus spricht von einer Gabe am Altar. Die Anwendung auf das Abendmahl ist gut, solange sie als Übertragung erkennbar bleibt. Ein Mensch kann eigenes Unrecht eingestehen und Wiedergutmachung suchen, aber weder die Antwort des anderen erzwingen noch jeden Vorwurf als berechtigt anerkennen. Bei Gefährdung keinen ungeschützten Kontakt nahelegen.
+- Beleg: Matthäus 5,23–24. Römer 12,18.
+- Vorschlag: EN Jesus spoke of bringing a gift to the altar. Take his words to heart as you prepare for the Supper. Where you have wronged someone, take the first step towards putting it right. You cannot decide how the other person will respond. DE Jesus sprach von einer Gabe am Altar. Nimm dir seine Worte auch bei der Vorbereitung auf das Abendmahl zu Herzen. Hast du jemandem Unrecht getan, geh den ersten Schritt, um es wiedergutzumachen. Wie der andere darauf antwortet, liegt nicht in deiner Hand.
+- Gewicht: wichtig
+
+### Teil 6, Wenn die Selbstprüfung zum Zwang wird
+- Im Englischen steht: Talk to your pastor, and ask for a biblical counsellor, through your church or an organisation such as ACBC or CCEF in the United States or Biblical Counselling UK.
+- Problem: Die Reihenfolge und der Grund für die ärztliche Untersuchung bleiben vollständig. ACBC, CCEF und Biblical Counselling UK habe ich gemäss Auftrag weggelassen. Die Übung vom Vorabend als Hilfe kennzeichnen. Bei religiösen Zwangsängsten können wiederholtes Bekennen und das ständige Einholen neuer Bestätigungen Teil des Leidens sein. Keine Ferndiagnose. Bei anhaltender Belastung sollte auch eine fachliche Abklärung möglicher Zwangssymptome ausdrücklich Platz haben.
+- Beleg: 1. Korinther 11,28. [International OCD Foundation, Scrupulosity](https://iocdf.org/wp-content/uploads/2014/10/IOCDF-Scrupulosity-Fact-Sheet.pdf).
+- Vorschlag: EN The suggestions above are helps, not tests. You do not have to repeat your confession until you feel certain. Speak first with your pastor or a biblical counsellor. Seek medical assessment too, since physical factors may play a part. Ask about help for persistent intrusive fears. Receiving treatment is no failure of faith. DE Die Vorschläge zur Vorbereitung sind Hilfen. Du musst dein Bekenntnis nicht wiederholen, bis du dich ganz sicher fühlst. Sprich zuerst mit deinem Pastor oder einem biblischen Seelsorger. Lass dich auch ärztlich untersuchen, weil körperliche Faktoren mitspielen können. Frage nach fachlicher Hilfe für die Ängste, die sich dir immer wieder aufdrängen. Eine Behandlung ist kein Zeichen mangelnden Glaubens.
+- Gewicht: wichtig
+
+### Teil 6, Der Mann mit den zitternden Händen
+- Im Englischen steht: A man in his forties had not taken communion for three years.
+- Problem: Für Dauer und wörtliche Rede liegt mir kein Nachweis vor. Falls es ein veranschaulichendes Beispiel ist, als solches markieren. Die zitternden Hände sind der wertvollste Zug. Er darf mit noch vorhandener Angst kommen, ohne dass ein bestimmter Heilungsverlauf versprochen wird.
+- Beleg: Keine Herkunftsangabe in der Vorlage.
+- Vorschlag: EN Imagine a believer who has stayed away for three years. One Sunday he takes the bread while his hands are still trembling. DE Stell dir einen Gläubigen vor, der drei Jahre lang dem Abendmahl ferngeblieben ist. An einem Sonntag nimmt er das Brot, obwohl seine Hände noch zittern.
+- Gewicht: kleiner Hinweis
