@@ -403,3 +403,61 @@
 **EN** Ask the person who spoke up whom they would trust to stay in touch, independently of the elder concerned. Agree when that person will call again. Ask specifically about pressure to withdraw the report, loss of responsibilities or exclusion from church life, and act promptly if any of these occur.
 
 **DE** Fragt den Menschen, der sich gemeldet hat, wer ihn unabhängig vom betroffenen Ältesten begleiten könnte und sein Vertrauen geniesst. Vereinbart, wann sich diese Person wieder meldet. Fragt ausdrücklich nach, ob jemand ihn zum Widerruf drängt, ihm Aufgaben wegnimmt oder ihn aus dem Gemeindeleben ausschliesst. Greift in solchen Fällen umgehend ein.
+
+## Teil 7 – Wenn ein Ältester die Voraussetzungen für sein Amt nicht mehr erfüllt
+
+### Teil 7, Untadelig vor wem?
+- Im Englischen steht: Being above reproach is about reputation, and trust rebuilt takes time.
+- Problem: Die Aussage verengt den Massstab auf den Ruf. Paulus unterscheidet den Lebenswandel einschliesslich des Verhaltens zu Hause vom Zeugnis Aussenstehender. Der beste Ruf kann auf Täuschung beruhen. Umgekehrt macht eine widerlegte Verleumdung einen Mann nicht schuldig. Das ist für die Frage nach einem Ortswechsel entscheidend.
+- Beleg: 1. Timotheus 3,2–7; Titus 1,6–9.
+- Vorschlag: EN Being above reproach concerns how a man actually lives, including at home. His reputation with outsiders also matters (1 Timothy 3:2–7). A good name cannot excuse hidden harm. DE Ob ein Mann untadelig ist, zeigt sich daran, wie er tatsächlich lebt, auch zu Hause. Ebenso zählt sein Ruf bei Aussenstehenden (1. Timotheus 3,2–7). Ein guter Name entschuldigt kein Unrecht, das im Verborgenen geschieht.
+- Gewicht: wichtig
+
+### Teil 7, Frau und Kinder
+- Im Englischen steht: His wife and children are often the hardest hit and the least at fault.
+- Problem: ‹Least at fault› kann den Angehörigen eine Mitschuld unterstellen. Der Vergleich mit anderen Opfern ist entbehrlich. Frau oder Kinder können selbst unmittelbar betroffen sein. Ihr Schutz muss bereits bei der Meldung beginnen.
+- Beleg: Hesekiel 18,20; 1. Timotheus 3,4–5. Die Verantwortung des Vaters lässt sich nicht auf seine Kinder umkehren.
+- Vorschlag: EN His wife and children may themselves have been harmed. Do not hold them responsible for his actions. Offer them support independent of those caring for him, beginning as soon as concerns arise. DE Seine Frau und seine Kinder können selbst unmittelbar betroffen sein. Macht sie nicht für sein Handeln verantwortlich. Bietet ihnen von Anfang an Hilfe an, unabhängig von denen, die ihn begleiten.
+- Gewicht: wichtig
+
+### Teil 7, Was Paulus von Korinth verlangt
+- Im Englischen steht: Forgiveness and restoration to fellowship are immediate upon repentance (2 Corinthians 2:7–8).
+- Problem: Paulus hält die erfolgte Strafe für ausreichend und fordert die Gemeinde zu Vergebung, Ermutigung und sichtbarer Liebe auf. Er nennt weder eine feste Frist noch den Augenblick eines Bekenntnisses. Der Mann wird hier nicht als Ältester bezeichnet. Die Gemeinde darf einen Bussfertigen nicht in Trauer versinken lassen. Daraus folgt kein Anspruch auf sofortigen persönlichen Kontakt mit Betroffenen.
+- Beleg: 2. Korinther 2,5–11, besonders Verse 6–8.
+- Vorschlag: EN Paul urges the church to forgive, comfort and reaffirm its love once the discipline has served its purpose (2 Corinthians 2:6–8). Welcome the repentant brother without requiring those he harmed to meet him or trust him again. DE Paulus drängt die Gemeinde, dem Bruder zu vergeben, ihn zu trösten und ihm ihre Liebe zu zeigen, nachdem die Zurechtweisung ihren Zweck erfüllt hat (2. Korinther 2,6–8). Nehmt den bussfertigen Bruder an. Verlangt von den Betroffenen weder eine Begegnung mit ihm noch erneutes Vertrauen.
+- Gewicht: wichtig
+
+### Teil 7, Eheliche Treue und bleibende Folgen
+- Im Englischen steht: Some hold that certain sins, such as adultery while in office, permanently disqualify, since he can no longer be “the husband of one wife” in the sense of a faithful one-woman man.
+- Problem: Für einen bleibenden Ausschluss spricht in dieser Sicht besonders der Bruch des Vertrauens, das dem Mann gerade als Vorbild geschenkt wurde. Die Formulierung «eines Weibes Mann» legt aber für sich allein keine zeitliche Regel fest. Die andere Seite muss erklären, wie erneute Treue und Glaubwürdigkeit konkret erkennbar wären. Teil 1 setzt bei sündiger Scheidung als Gläubiger eine feste Grenze. Der Leser sollte wissen, was hier offenbleibt.
+- Beleg: 1. Timotheus 3,2.7; Titus 1,6; 1. Petrus 5,3. Zu ‹Mann einer Frau› im Lesetext stehen einfache Zeichen, weil die Formulierung die Auslegung wiedergibt.
+- Vorschlag: EN Some believe adultery in office permanently destroys the credibility required of an example to the flock. Others understand Paul to describe a settled character that might again be evident after years of faithfulness. The phrase alone does not settle that question. DE Manche meinen, Ehebruch im Amt zerstöre für immer die Glaubwürdigkeit, die ein Vorbild der Herde brauche. Andere verstehen Paulus so, dass er eine beständige Haltung beschreibe, die nach Jahren der Treue wieder erkennbar sein könne. Die Wendung allein entscheidet diese Frage nicht.
+- Gewicht: wichtig
+
+### Teil 7, Wer die Entscheidung tragen muss
+- Im Englischen steht: Has his wife’s trust been rebuilt? Do the people he harmed support restoration?
+- Problem: Die Fragen können Angehörige und Betroffene unter Druck setzen. Zustimmung ist kein Nachweis der Eignung. Widerspruch, Schweigen oder der Wunsch nach Abstand dürfen ihnen nie als Unversöhnlichkeit ausgelegt werden. Die Gemeinde trägt die Entscheidung selbst.
+- Beleg: 1. Timotheus 3,1–7; 5,21–22; 1. Petrus 5,2–3.
+- Vorschlag: EN Offer those harmed a safe, independent way to be heard if they wish. Never ask them to certify his fitness for office or treat their forgiveness as consent to his return. DE Gebt den Betroffenen eine sichere, unabhängige Möglichkeit, sich zu äussern, wenn sie das möchten. Verlangt von ihnen nie, seine Eignung für das Amt zu bestätigen. Ihre Vergebung ist keine Zustimmung zu seiner Rückkehr.
+- Gewicht: wichtig
+
+### Teil 7, Keine Verlagerung des Risikos
+- Im Englischen steht: Could he serve in another church where the history is not a stumbling block, with full disclosure?
+- Problem: Diese Frage würde ich streichen. Volle Offenlegung ist wichtig, doch ein anderer Ort verändert weder die Tat noch die Eignung. Auch eine einzelne schwere Tat kann einen Mann dauerhaft ausschliessen. Bei erwiesenem Missbrauch empfehle ich ausdrücklich den bleibenden Ausschluss vom Hirtenamt, auch anderswo. Das ist eine begründete Schutzentscheidung aus dem Gesamtauftrag des Hirten, keine wörtliche Zeitangabe eines Einzelverses. Eine erneute Prüfung kommt nur infrage, wo eine Rückkehr überhaupt verantwortbar ist.
+- Beleg: Apostelgeschichte 20,28–31; 1. Timotheus 3,2–7; Titus 1,7; 1. Petrus 5,2–3.
+- Vorschlag: EN A change of church cannot make an unfit shepherd fit. We believe a man found to have committed abuse must never again be entrusted with pastoral office, here or elsewhere. Do not transfer him to another role that would give him similar power or access. Where a return is appropriate in other cases, repeat the full assessment. DE Ein Gemeindewechsel macht einen ungeeigneten Hirten nicht geeignet. Wir sind überzeugt, dass einem Mann, der nachweislich Missbrauch begangen hat, nie wieder ein Hirtenamt anvertraut werden darf, weder hier noch anderswo. Übertragt ihm auch keine andere Aufgabe, die ihm vergleichbare Macht oder vergleichbaren Zugang zu Schutzbedürftigen gäbe. Kommt in anderen Fällen eine Rückkehr infrage, prüft die Eignung nochmals von Grund auf.
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+#### Wenn mit dem Amt die Wohnung auf dem Spiel steht
+
+**EN** If the family lives in church housing, ask where they can safely stay and how they will meet next month’s expenses. Offer help without making it depend on what his wife says about him or whether she attends a meeting with him.
+
+**DE** Wohnt die Familie in einer Gemeindewohnung, klärt mit ihr, wo sie sicher wohnen und wovon sie im nächsten Monat leben kann. Macht eure Hilfe weder davon abhängig, was seine Frau über ihn sagt, noch davon, ob sie zu einem gemeinsamen Gespräch mit ihm kommt.
+
+#### Was einem Bruder bleibt, der nie wieder Ältester sein wird
+
+**EN** Christ laid down his life for the sheep (John 10:11). If you must lay down your office for good, you can still come to him as a sheep who needs his care. One fruit of repentance may be that you gladly accept limits which protect those you once harmed.
+
+**DE** Christus hat sein Leben für die Schafe gegeben (Johannes 10,11). Musst du dein Amt für immer abgeben, darfst du immer noch als eines seiner Schafe zu ihm kommen und dich von ihm hüten lassen. Eine Frucht deiner Busse kann darin bestehen, dass du bereitwillig Grenzen annimmst, die den Menschen Schutz bieten, denen du geschadet hast.
