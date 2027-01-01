@@ -57,3 +57,54 @@
 **EN** Perhaps a church condemned you without listening to you. Jesus knows the difference between a shepherd who looks for a lost sheep and one who drives it away (Ezekiel 34:4, 11–16). You may ask a trustworthy Christian outside that circle to listen and help you examine what happened.
 
 **DE** Vielleicht hat eine Gemeinde dich verurteilt, ohne dir zuzuhören. Jesus kennt den Unterschied zwischen einem Hirten, der ein verlorenes Schaf sucht, und einem, der es vertreibt (Hesekiel 34,4.11–16). Du darfst einen vertrauenswürdigen Christen ausserhalb dieses Kreises bitten, dir zuzuhören und mit dir zu prüfen, was geschehen ist.
+
+## Teil 1 – Wie Gemeindezucht unseren Alltag prägt
+
+### Teil 1, Wie wir ‹formative› verstehen
+- Im Englischen steht: Strong formative discipline makes corrective discipline rare.
+- Problem: Ich wähle ‹prägende Gemeindezucht›. Lehre und Ermutigung bilden Gewissen und Glauben auch dort, wo keine konkrete Versuchung droht. ‹Vorbeugend› wäre enger. Die Behauptung zur Häufigkeit ist zu sicher. Gerade wachsendes Vertrauen kann dazu führen, dass bisher verschwiegene Sünde häufiger ans Licht kommt. Ausserdem zählt der Abschnitt selbst freundschaftliche Zurechtweisung zur prägenden Gemeindezucht.
+- Beleg: 2. Timotheus 3,16–17; Hebräer 3,12–13; Galater 6,1.
+- Vorschlag: EN As Scripture shapes our life together, we often help one another turn back early. Sometimes growing trust also brings long-hidden wrongs to light, and the church must then act. DE Wo die Schrift unser Miteinander prägt, können wir einander oft früh zur Umkehr helfen. Manchmal kommt mit wachsendem Vertrauen auch lange verborgenes Unrecht ans Licht. Dann muss die Gemeinde handeln.
+- Gewicht: wichtig
+
+### Teil 1, Wen wir täglich ermuntern
+- Im Englischen steht: “Exhort one another every day … that none of you may be hardened by the deceitfulness of sin” (Hebrews 3:13).
+- Problem: Die Elberfelder kann mit «ermuntert euch selbst» heute nach Selbstermutigung klingen. Die Überschrift gibt den gegenseitigen Sinn wieder. Der ausgelassene Teil über das Heute verbindet die Mahnung mit Psalm 95. Es geht darum, heute auf Gottes Stimme zu hören und sich nicht vom lebendigen Gott abzuwenden.
+- Beleg: Hebräer 3,7–15; Psalm 95,7–11.
+- Vorschlag: EN The warning is for all of us. While God is speaking to us today, we need one another’s encouragement to keep listening to him (Hebrews 3:7–13). DE Die Warnung gilt uns allen. Heute spricht Gott zu uns. Wir brauchen die Ermutigung der anderen, damit wir weiter auf ihn hören (Hebräer 3,7–13).
+- Gewicht: kleiner Hinweis
+
+### Teil 1, Was das Gespräch leisten kann
+- Im Englischen steht: Most sin is dealt with in a quiet conversation over coffee (Galatians 6:1).
+- Problem: Der Kaffee ist ein freundliches Beispiel. Die Mengenangabe stammt nicht aus dem Vers. Paulus hebt die geistliche Haltung, die Sanftmut und die eigene Versuchlichkeit hervor. Ein Gespräch kann der Anfang sein. Manche Folgen einer Sünde erfordern weitere Hilfe und Wiedergutmachung.
+- Beleg: Galater 6,1–2; Lukas 19,8.
+- Vorschlag: EN A quiet conversation over coffee may be a good beginning. Go gently, remembering that you too can be tempted, and be ready to help carry the burden (Galatians 6:1–2). DE Ein ruhiges Gespräch bei einer Tasse Kaffee kann ein guter Anfang sein. Geh sanftmütig auf den anderen zu und denk daran, dass auch du versucht werden kannst. Sei bereit, die Last mitzutragen (Galater 6,1–2).
+- Gewicht: wichtig
+
+### Teil 1, Zudecken ist kein Vertuschen
+- Im Englischen steht: Confront what is serious, persistent, or harming others.
+- Problem: Petrus spricht von der Liebe untereinander. Der nächste Vers nennt Gastfreundschaft ohne Murren. Der Zusammenhang erlaubt kein Schweigegebot bei Gewalt. Zudem kann ‹confront› so verstanden werden, als müsse ein Betroffener den Täter selbst zur Rede stellen. Wer persönlich eine Kränkung übergeht, kann nicht für einen anderen auf dessen Schutz verzichten.
+- Beleg: 1. Petrus 4,8–10; Sprüche 10,12; Epheser 5,11. Zur praktischen Schutzregel siehe Teil 6.
+- Vorschlag: EN You may let a personal slight pass. Never cover up abuse, intimidation or harm done to someone else. Get help to protect those at risk and report suspected abuse or other crimes to the police immediately. You do not have to confront the person first. DE Eine persönliche Kränkung darfst du übergehen. Vertusche nie Missbrauch, Einschüchterung oder Unrecht an anderen. Hol Hilfe zum Schutz gefährdeter Menschen und melde den Verdacht auf Missbrauch oder andere Straftaten sofort der Polizei. Du musst den Beschuldigten nicht zuerst selbst zur Rede stellen.
+- Gewicht: wichtig
+
+### Teil 1, Worauf die Mitgliedschaft gründet
+- Im Englischen steht: A clear membership covenant makes discipline understandable when it comes.
+- Problem: Eine gemeinsame Selbstverpflichtung kann helfen. Sie ist weder als besondere Urkunde geboten noch kann die Gemeinde mit ihr persönliche Vorlieben zu Geboten Christi erheben. Der englische Begriff ist im Deutschen als gegenseitige Verpflichtung der Gemeindeglieder wiedergegeben.
+- Beleg: 1. Korinther 5,12–13; Römer 14,1–4; Bekenntnis von 1689, 26.6 und 21.2.
+- Vorschlag: EN A written agreement can remind members what they have promised one another. It must itself be tested by Scripture, and it cannot turn a personal preference into a command of Christ. DE Eine schriftliche Vereinbarung kann uns daran erinnern, was wir einander versprochen haben. Auch sie muss sich an der Schrift messen lassen. Sie kann aus einer persönlichen Vorliebe kein Gebot Christi machen.
+- Gewicht: kleiner Hinweis
+
+### Was hier fehlt
+
+#### Eine Kränkung und ein Muster
+
+**EN** A friend gives you a curt answer after a sleepless night. You may decide to let it pass and ask how you can help. If he repeatedly humiliates someone who is afraid to speak, love for that person calls you to seek help.
+
+**DE** Ein Freund antwortet dir nach einer schlaflosen Nacht schroff. Vielleicht lässt du es dabei bewenden und fragst ihn, wie du ihm helfen kannst. Demütigt er aber immer wieder jemanden, der sich nicht zu wehren wagt, dann gebietet dir die Liebe zu diesem Menschen, Hilfe zu holen.
+
+#### Wenn ich selbst die Ermahnung brauche
+
+**EN** A friend says, ‘When you told that story, you made your wife look foolish.’ Before explaining what you meant, ask what your friend noticed. Then go to your wife and listen to her.
+
+**DE** Ein Freund sagt dir: ‹Als du die Geschichte erzählt hast, hast du deine Frau vor den anderen lächerlich gemacht.› Bevor du erklärst, wie du es gemeint hast, frag deinen Freund, was ihm aufgefallen ist. Geh dann zu deiner Frau und hör ihr zu.
