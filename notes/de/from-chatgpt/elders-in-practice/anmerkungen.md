@@ -358,7 +358,7 @@
 ### Teil 6, Zeugen und Belege
 - Im Englischen steht: Two or three witnesses can mean independent testimony, documents, or a pattern seen by several people.
 - Problem: Die Texte sprechen von Menschen, die Zeugnis ablegen. Sie erklären ein Dokument nicht zu einer Person. Ebenso wenig verlangen sie ausdrücklich, dass mehrere Personen denselben Übergriff mit eigenen Augen beobachtet haben. Einander unabhängige Berichte über ähnliche Vorgänge sind wichtig, aber nicht automatisch mehrere Zeugnisse über jede einzelne Tat. Auch die mehrfache Weitergabe desselben Berichts schafft keine voneinander unabhängigen Quellen.
-- Beleg: 1. Timotheus 5,19; 5. Mose 19,15–19. Vers 15 ist in der Zitatdatei zu diesem Teil nicht enthalten und wird hier nicht zitiert.
+- Beleg: 1. Timotheus 5,19; 5. Mose 19,15–19. Der vollständige Zusammenhang einschliesslich Vers 15 steht in der Zitatdatei unter ‹Ganze Abschnitte zum Nachschlagen› (5. Mose 19,15–21).
 - Vorschlag: EN Paul speaks of two or three witnesses. Ask what each person knows first-hand. Documents and independent reports of similar conduct may provide important corroboration. Explain what each piece of evidence supports and what remains uncertain. DE Paulus spricht von zwei oder drei Zeugen. Klärt, was jeder aus eigener Kenntnis sagen kann. Dokumente und unabhängige Berichte über ähnliches Verhalten können wichtige Hinweise bestätigen. Legt dar, was sich jeweils belegen lässt und was offenbleibt.
 - Gewicht: wichtig
 
@@ -373,7 +373,7 @@
 - Im Englischen steht: Hear him fully before any conclusion (Proverbs 18:17).
 - Problem: Der Spruch warnt vor der Überzeugungskraft der ersten Darstellung, auch wenn der Älteste zuerst spricht. Er schreibt keine direkte Gegenüberstellung vor. Schutz und Polizeimeldung dürfen nicht bis zur Anhörung warten. Interne Befragungen dürfen Ermittlungen nicht gefährden.
 - Beleg: Sprüche 18,13.17; 1. Timotheus 5,21. Römer 13,1–4 begründet die Aufgabe der staatlichen Gewalt, formuliert jedoch selbst keine moderne Meldefrist.
-- Vorschlag: EN Give the accused a fair opportunity to respond before reaching a finding. Do not postpone protection or a police report. Coordinate any church inquiry with the authorities so that it does not interfere with their work. DE Gebt dem Beschuldigten Gelegenheit, sich umfassend zu äussern, bevor ihr ein Urteil fällt. Wartet damit weder beim Schutz der Betroffenen noch bei der Meldung an die Polizei. Stimmt die Abklärung der Gemeinde mit den Behörden ab, damit ihr deren Arbeit nicht behindert.
+- Vorschlag: EN Give the accused a fair opportunity to respond before reaching a finding. Do not postpone protection or a police report. Coordinate any church inquiry with the authorities so that it does not interfere with their work. DE Gebt dem Beschuldigten Gelegenheit, sich umfassend zu äussern, bevor ihr ein Urteil fällt. Schützt die Betroffenen sofort und wartet mit der Meldung an die Polizei nicht bis zur Anhörung. Stimmt die Abklärung der Gemeinde mit den Behörden ab, damit ihr deren Arbeit nicht behindert.
 - Gewicht: wichtig
 
 ### Teil 6, Wenn sich der Vorwurf nicht klären lässt
