@@ -564,3 +564,77 @@ Die dreizehn Gruppen entsprechen den dreizehn Kapiteln der Vorlage. Die Zahl bes
 **EN** When you pray for a family that cannot pay for groceries this week, remember the Philippians. They sent Paul what he needed (Philippians 4:14–18). Could the answer to your prayer begin with a visit and a bag of groceries?
 
 **DE** Wenn du für eine Familie betest, der diese Woche das Geld für Lebensmittel fehlt, denk an die Philipper. Sie schickten Paulus, was er brauchte (Philipper 4,14–18). Könnte die Antwort auf dein Gebet mit einem Besuch und einer gefüllten Einkaufstasche beginnen?
+
+## Teil 7 – Pfingstler und Charismatiker
+
+### Teil 7, Wachstum
+- Im Englischen steht: Today Pentecostal and charismatic Christianity, broadly defined, is the fastest-growing part of world Christianity, numbering in the hundreds of millions.
+- Problem: Die Grössenordnung stimmt. Der Superlativ braucht Vergleichsgruppen und Zeitraum. Charismatiker zählen zugleich zu ihren jeweiligen Kirchen. Bestandszahlen belegen keine Wachstumsrangfolge.
+- Beleg: [Pew, Global Christianity, S. 17](https://assets.pewresearch.org/wp-content/uploads/sites/11/2011/12/Christianity-fullreport-web.pdf#page=17) schätzt für 2010 rund 279 Millionen Pfingstler und 305 Millionen Charismatiker. [Gordon-Conwell](https://www.gordonconwell.edu/center-for-global-christianity/research/facts-global-christianity/) nennt für 2015 rund 600 Millionen im weiteren Sinn.
+- Vorschlag: EN By 2015, an estimated 600 million Christians worldwide belonged to Pentecostal or charismatic movements, broadly defined. DE Für 2015 schätzt man, dass weltweit rund 600 Millionen Christen zur Pfingstbewegung oder zur charismatischen Bewegung im weiteren Sinn gehörten.
+- Gewicht: wichtig
+
+### Teil 7, Azusa Street
+- Im Englischen steht: That the revival began under a one-eyed son of former slaves, in an era of rigid segregation, was itself a sign.
+- Problem: Seymours Herkunft und die Blindheit auf einem Auge sind belegt. Die Verbindung mit dem Törichten und Schwachen könnte seine Hautfarbe oder Behinderung als Makel erscheinen lassen. Paulus untergräbt menschlichen Stolz. Er liefert kein Kriterium, um eine Erweckung als Geistwirken zu beglaubigen.
+- Beleg: 1. Korinther 1,26–31. [Christian History](https://christianhistoryinstitute.org/magazine/article/ch153-asuza), [Los Angeles Times, historischer Essay](https://www.latimes.com/opinion/story/2025-08-07/los-angeles-azusa-street-pentecostalism-great-migration-religion), [Frank Bartleman, How Pentecost Came to Los Angeles, S. 54](https://www.ccel.org/ccel/bartleman/los/formats/los.pdf#page=54).
+- Vorschlag: EN In a society that ranked people by race, a son of formerly enslaved parents led black and white worshippers together. Paul reminds us that no one can boast before God. Christ himself is our wisdom. DE In einer Gesellschaft, die Menschen nach ihrer Hautfarbe einstufte, leitete der Sohn ehemals versklavter Eltern einen Gottesdienst für Schwarze und Weisse gemeinsam. Paulus erinnert uns daran, dass sich vor Gott niemand rühmen kann. Christus selbst ist unsere Weisheit.
+- Gewicht: wichtig
+
+### Teil 7, Der zweite Segen
+- Im Englischen steht: Pentecostals identified that blessing as baptism in the Holy Spirit, shown first by speaking in tongues, as at Pentecost: “And they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit gave them utterance” (Acts 2:4).
+- Problem: Für wesleyanisch geprägte Pfingstler konnte der zweite Segen weiterhin die völlige Heiligung bezeichnen. Zur Geistestaufe als Ausrüstung zum Zeugnis kam es in diesem Verständnis nochmals gesondert. Andere Pfingstler zählten anders. Lukas beschreibt in Vers 4 die Erfüllung. Die Verbindung zur Taufe ergibt sich erst aus der Verheissung und ihrem späteren Rückbezug.
+- Beleg: [Enrichment, Frühjahr 2006, S. 40](https://enrichmentjournal.ag.org/-/media/Enrichment/Issue-PDFs/2006/EJ_2006_02_Spring.pdf#page=40). Apostelgeschichte 1,5–8 und 11,15–17. [Assemblies of God, Baptism in the Holy Spirit](https://ag.org/Beliefs/Position-Papers/Baptism-in-the-Holy-Spirit).
+- Vorschlag: EN Some early Pentecostals distinguished conversion, entire sanctification and empowerment for witness. Many Pentecostals understand the tongues of Acts 2:4 as the first outward sign of baptism in the Spirit. DE Manche frühen Pfingstler unterschieden Bekehrung, völlige Heiligung und Ausrüstung mit Kraft zum Zeugnis. Viele Pfingstler verstehen das Sprachenreden in Apostelgeschichte 2,4 als erstes äusseres Zeichen der Geistestaufe.
+- Gewicht: wichtig
+
+### Teil 7, Was jeder empfängt
+- Im Englischen steht: The charismatic movement has pressed on a sometimes unwilling church the truth that every believer is gifted and every gift is for others.
+- Problem: Die Anwendung ist gut. Vers 7 beschreibt, wie der Geist sich durch jeden zum Nutzen anderer zeigt. Er verspricht weder eine feste Zahl persönlicher Gaben noch dieselbe Gabe für alle. Der stärkste pfingstliche Einwand zu Vers 30 unterscheidet das anfängliche Zeichen vom öffentlichen Dienst. Paulus selbst führt diese Unterscheidung hier nicht aus.
+- Beleg: 1. Korinther 12,4–11.27–30 und 14,5.26–28. [Assemblies of God, Antwort zu 12,30](https://ag.org/Beliefs/Position-Papers/Baptism-in-the-Holy-Spirit).
+- Vorschlag: EN The Spirit works through each believer for the good of others. Many Pentecostals distinguish tongues as an initial sign from a message in tongues for the congregation. Paul explicitly discusses the latter here. DE Der Geist wirkt durch jeden Gläubigen zum Wohl anderer. Viele Pfingstler unterscheiden das Reden in Zungen als erstes Zeichen von einer Botschaft in Zungen an die Gemeinde. Um den Dienst in der Gemeinde geht es Paulus hier ausdrücklich.
+- Gewicht: wichtig
+
+### Teil 7, Ein Leib
+- Im Englischen steht: Reformed theologians, and many continuationists such as Wayne Grudem, hold that Spirit baptism is the same as the new birth: “in one Spirit we were all baptized into one body” (1 Corinthians 12:13), and that Pentecost, like the resurrection, is a historical, unrepeatable event rather than a pattern for every believer.
+- Problem: Alle sind in den einen Leib aufgenommen. Das ist ein starkes Argument gegen zwei Klassen von Christen. Gleichzeitigkeit bei der Bekehrung und begriffliche Identität mit der Wiedergeburt sind aber zweierlei. Grudem sollte man nur Ersteres zuschreiben. Die Einmaligkeit von Pfingsten schliesst wiederholte Erfüllung nicht aus. Pfingstler können das heilsgeschichtliche Ereignis ebenfalls für einmalig halten.
+- Beleg: 1. Korinther 12,12–13. Apostelgeschichte 2,32–36 und 4,31. Epheser 5,18–21. [Grudem, Baptism in and Filling of the Holy Spirit](https://www.rfcc.org/hp_wordpress/wp-content/uploads/2021/01/Baptism-in-and-Filling-with-the-Holy-Spirit.pdf#page=1), [pfingstliche Auslegung](https://ag.org/Beliefs/Position-Papers/Baptism-in-the-Holy-Spirit).
+- Vorschlag: EN With Wayne Grudem and others we understand baptism in the Spirit as part of becoming a Christian. All belong to one body. The risen Lord poured out the Spirit at Pentecost once for all, and the same believers could be filled again. DE Mit Wayne Grudem und anderen verstehen wir die Geistestaufe als Teil dessen, was geschieht, wenn ein Mensch Christ wird. Alle gehören zum einen Leib. Der auferstandene Herr hat an Pfingsten ein für alle Mal den Geist ausgegossen. Dieselben Gläubigen konnten erneut erfüllt werden.
+- Gewicht: wichtig
+
+### Teil 7, Was die Belegstellen tragen
+- Im Englischen steht: The revelatory and sign gifts attested the apostles and their message (2 Corinthians 12:12; Hebrews 2:3–4), and once the foundation was laid (Ephesians 2:20) they ceased.
+- Problem: 2. Korinther 12,12 gehört zur Verteidigung des Aposteldienstes und betont auch das Ausharren. Die Zeichen waren kein exklusives Kennzeichen der Zwölf oder des Paulus. Stephanus und Philippus wirkten ebenfalls Wunder. Hebräer 2 bezeugt Gottes Bestätigung der überlieferten Botschaft, ohne ein Enddatum zu nennen. Epheser 2 beschreibt den Bau aus Juden und Heiden mit Christus als Eckstein. Die Brücke vom einmaligen Fundament zu sämtlichen Zeichengaben fehlt. Am schwächsten ist der Schluss bei Heilungen, deren Funktion eigens begründet werden müsste.
+- Beleg: 2. Korinther 12,11–13. Apostelgeschichte 6,8 und 8,6–7. Hebräer 2,1–4. Epheser 2,11–22 und 3,5. 1. Korinther 12,9.28.
+- Vorschlag: EN God bore witness to the first proclamation of salvation through signs. We understand revelatory gifts and the signs that authenticated that foundational witness to have ended with it. This is an inference from their purpose. None of these verses dates their end, and God can still heal in answer to prayer. DE Gott bestätigte die erste Verkündigung des Heils durch Zeichen. Wir sind überzeugt, dass die Offenbarungsgaben und die Zeichen, die dieses grundlegende Zeugnis beglaubigten, mit ihm aufhörten. Das schliessen wir aus ihrer Aufgabe. Keiner dieser Verse nennt einen Endzeitpunkt. Gott kann auch heute auf Gebet hin heilen.
+- Gewicht: wichtig
+
+### Teil 7, Die stärkste Gegenlesart
+- Im Englischen steht: This commentary’s view: the cessationist position is the more faithful.
+- Problem: Die Buchtitel ersetzen das exegetische Gegenargument nicht. Das Schauen von Angesicht zu Angesicht spricht stark für die Vollendung bei Christi Wiederkunft. Eine Gleichsetzung des Vollkommenen mit dem fertigen Kanon wäre hier unplausibel. Der direkte Auftrag in Kapitel 14 verlangt eine Begründung dafür, weshalb seine damalige Anwendung zeitgebunden gewesen sein soll.
+- Beleg: 1. Korinther 1,7 und 13,8–12 sowie 14,29.39–40. [Carson, Showing the Spirit](https://www.logos.com/product/6875/showing-the-spirit-a-theological-exposition-of-1-corinthians-12-14) und [Gaffin, Perspectives on Pentecost](https://books.google.com/books/about/Perspectives_on_Pentecost.html?id=Wnfj0AEACAAJ) als weiterführende Literatur.
+- Vorschlag: EN Continuationists point out that Paul looks ahead to seeing face to face and tells the Corinthians not to forbid tongues. We too understand that encounter as still future. Where we differ is whether Paul promises that every particular gift will remain in use until then. DE Kontinuationisten erinnern daran, dass Paulus auf das Schauen von Angesicht zu Angesicht vorausblickt und den Korinthern verbietet, das Sprachenreden zu untersagen. Auch wir glauben, dass diese Begegnung noch vor uns liegt. Strittig ist, ob Paulus damit zusagt, dass bis dahin jede einzelne Gabe in Gebrauch bleibt.
+- Gewicht: wichtig
+
+### Quellenprüfung
+
+- William J. Seymour, Heiligungsbewegung, Los Angeles und April 1906 stimmen. Die Versammlungen an der Bonnie Brae Street gingen dem Umzug in die frühere methodistische Kirche voraus. Azusa war ein Ausgangspunkt der weltweiten Ausbreitung. [Enrichment, S. 29](https://enrichmentjournal.ag.org/-/media/Enrichment/Issue-PDFs/2006/EJ_2006_02_Spring.pdf#page=29), [Christian History](https://christianhistoryinstitute.org/magazine/article/ch153-asuza). Bartlemans Satz steht im eigenen Rückblick, oben verlinkt. ‹Christi› verdeutlicht in der Übersetzung den Bezug von ‹the blood›. Der Satz schildert eine Erfahrung vor Ort und belegt keine dauerhafte Überwindung der Rassentrennung.
+- Die 1960er-Jahre als Zeit des Durchbruchs sind plausibel. [Dennis Bennett 1960](https://enrichmentjournal.ag.org/-/media/Enrichment/Issue-PDFs/2006/EJ_2006_02_Spring.pdf#page=156), [katholische Erneuerung in Duquesne 1967](https://www.charis.international/wp-content/uploads/NL14-1_Pt.pdf#page=2). Die pauschale Reihenfolge, reformierte Kirchen seien erst nach den katholischen erreicht worden, konnte ich nicht bestätigen. EN The renewal spread across Protestant and Catholic churches, including Reformed congregations. DE Die Erneuerung erfasste evangelische und katholische Kirchen, darunter auch reformierte Gemeinden auf evangelischer Seite.
+- John Wimber und C. Peter Wagner sind mit der Dritten Welle verbunden. [Zeitzeuge aus Fuller](https://lausanne.org/content/contemporary-trends) und [kritische Darstellung, nur zur Namenszuordnung](https://www.febc.edu.sg/assets/pdfs/febc_press/Charismatism%20Q%20%26%20A.pdf#page=20). Jack Hayford, The Church on the Way und das Lied ‹Majesty› sind [kirchlich belegt](https://www.foursquare.org/celebrating-the-legacy-of-jack-hayford/). Die trinitarische Deutung ist ein Urteil über seine Anbetung. Das Lied allein belegt keine ausdrückliche Aussage über alle drei Personen.
+- Wayne Grudem, [englischer Volltitel](https://www.crossway.org/books/the-gift-of-prophecy-in-the-new-testament-and-tpb/) und [deutsche Ausgabe](https://vgtg.net/die-gabe-der-prophetie/). Für D. A. Carson und Richard Gaffin konnte ich zu den oben verlinkten Titeln keine deutsche Ausgabe sicher nachweisen. Die Einordnung als sorgfältig ist ein Werturteil.
+- Bibelwortlaut nach der Projektdatei, einschliesslich Joel 2,28. Apostelgeschichte 2,16 führt das Joelwort ein. Die Reichweite über Geschlecht, Alter und Stand hinweg ist zu unterscheiden von der Frage, ob jeder weissagt (1. Korinther 12,29). Lukas 11,13 ermutigt zum Bitten und verspricht keine bestimmte Gabe.
+- Regionale Anlaufstellen für das Gespräch unten: [Schweizerische Pfingstmission](https://www.pfingstmission.ch/wp-content/uploads/Glaubensbekenntnis-Vollversion-1.pdf#page=1), [BFP, Abschnitt 6.3](https://bfp.de/de/bfp-ordnungen?_hash=3s81DGAAxt90w2q_72h8SstP3q2Dt2QjUeJ8tU_-Ess&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A12110%3B%7D&file=files%2Fdocs%2Fbfp-statements%2FBFP-Stellungnahme-Predigt-vom-Kreuz-2023.pdf&p=docs%2Fbfp-statements%2FBFP-Stellungnahme-Grundlegende-Wirkungen-Heiliger-Geist-2019.pdf#page=9), [FCGÖ](https://www.fcgoe.at/). Die US-amerikanische Lehrformel sollte nicht ungeprüft auf alle drei Verbände übertragen werden.
+
+### Was hier fehlt
+
+#### Wenn jemand im Namen Gottes spricht
+
+**EN** Someone in your church may say, ‘God told me that you should marry this person.’ You are free to ask what Scripture teaches and to seek counsel without pressure. No one’s impression can bind your conscience or decide whom you marry.
+
+**DE** Jemand in deiner Gemeinde sagt dir vielleicht: ‹Gott hat mir gezeigt, dass du diesen Menschen heiraten sollst.› Du darfst in Ruhe prüfen, was die Schrift lehrt, und dir Rat holen. Der Eindruck eines anderen kann dein Gewissen nicht binden und dir die Entscheidung über deine Ehe nicht abnehmen.
+
+#### Das Gespräch vor Ort
+
+**EN** You may have neighbours in the Swiss Pentecostal Mission, Germany’s Bund Freikirchlicher Pfingstgemeinden or Austria’s Freie Christengemeinde – Pfingstgemeinde. Ask them what they would say to a believer who has never spoken in tongues. Their answer will tell you how they distinguish belonging to Christ from being equipped for service.
+
+**DE** Vielleicht gehören deine Nachbarn zur Schweizerischen Pfingstmission, zum Bund Freikirchlicher Pfingstgemeinden in Deutschland oder zur Freien Christengemeinde – Pfingstgemeinde in Österreich. Frag sie, was sie einem Gläubigen sagen würden, der noch nie in Zungen geredet hat. An ihrer Antwort hörst du, wie sie zwischen der Zugehörigkeit zu Christus und der Ausrüstung zum Dienst unterscheiden.
