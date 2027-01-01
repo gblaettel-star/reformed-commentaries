@@ -175,3 +175,59 @@
 - Vorschlag EN: In the Reformed Baptist understanding adopted here, the covenant of works with Adam was broken. The covenant of grace was promised and progressively revealed throughout the Old Testament, including through God’s covenants with Noah, Abraham, Moses and David, and established in history as the new covenant sealed with Christ’s blood. All believers in every age are saved by the grace of that one covenant.
 - Vorschlag DE: Nach der hier vertretenen reformiert-baptistischen Bundestheologie wurde der Bund der Werke mit Adam gebrochen. Der Bund der Gnade wurde im Alten Testament verheissen und fortschreitend offenbart, auch durch Gottes Bündnisse mit Noah, Abraham, Mose und David. In der Geschichte wurde er als neuer Bund geschlossen und mit Christi Blut besiegelt. Alle Gläubigen aller Zeiten werden durch die Gnade dieses einen Bundes gerettet.
 - Gewicht: wichtig
+
+### Teil 4, Erfüllen statt auflösen
+- Im Englischen steht: Its moral law still binds us; its ceremonies and its laws for the nation of Israel find their completion in Christ and his people.
+- Problem: Die dreifache Unterscheidung ist eine reformierte theologische Zusammenschau und nicht ausdrücklich in Matthäus 5,17 enthalten. Jesus spricht dort vom Gesetz und den Propheten als Ganzem. Das Verb plēroō entscheidet für sich nicht, wie einzelne Vorschriften gelten.
+- Beleg: Matthäus 5,17–20; 22,37–40; Römer 13,8–10; Hebräer 7–10; Bekenntnis 1689, 19.2–5.
+- Vorschlag EN: Christ brings the Law and the Prophets to their intended fulfilment. Reading the whole New Testament, we distinguish the enduring moral law from the fulfilled ceremonial laws and the expired civil laws, whose underlying equity still instructs us.
+- Vorschlag DE: Christus führt das Gesetz und die Propheten zu ihrer beabsichtigten Erfüllung. Im Licht des ganzen Neuen Testaments unterscheiden wir das bleibende Moralgesetz von den erfüllten Zeremonialgesetzen und den nicht mehr geltenden bürgerlichen Gesetzen, deren zugrunde liegende Gerechtigkeit uns weiterhin unterweist.
+- Gewicht: wichtig
+
+### Teil 4, Typikōs
+- Im Englischen steht: Paul explicitly reads the Old Testament typologically.
+- Problem: 1. Korinther 10,11 versteht Israels Geschichte ausdrücklich als Beispiel und Ermahnung für die Gemeinde. Das Wort typikōs allein belegt nicht, dass jeder geschilderte Vorgang ein Christusvorbild ist. Paulus selbst nennt allerdings Christus in Vers 4 und verbindet die Ereignisse mit der Heilsgeschichte.
+- Beleg: 1. Korinther 10,1–13, besonders Verse 4.6.11.
+- Vorschlag EN: Paul reads Israel’s wilderness history as a God-given warning and pattern for the church, explicitly relating it to Christ in verse 4. The word typikōs in verse 11 means by way of example or pattern.
+- Vorschlag DE: Paulus liest Israels Wüstengeschichte als von Gott gegebenes warnendes Vorbild für die Gemeinde und stellt in Vers 4 ausdrücklich die Verbindung zu Christus her. Das Wort typikōs in Vers 11 bedeutet ‹als Beispiel oder Vorbild›.
+- Gewicht: wichtig
+
+### Teil 4, Tieferer Sinn
+- Im Englischen steht: Both meanings are real; neither cancels the other.
+- Problem: Hier werden ausdrücklich zwei Bedeutungen behauptet, während Teil 2 von einer Bedeutung spricht. Die Spannung lässt sich durch die Unterscheidung zwischen ursprünglicher Bedeutung, prophetischer Tragweite und Erfüllung auflösen. Der Psalm schliesst zudem mit Lob und weltweiter Anbetung; seine Bedeutung erschöpft sich nicht im Verlassenheitsruf.
+- Beleg: Psalm 22; Matthäus 27,35.39–46; Hebräer 2,12; Bekenntnis 1689, 1.9.
+- Vorschlag EN: David’s lament is real in its own setting. Its divinely intended pattern reaches its fullest realization in Christ’s suffering and vindication, without erasing its original meaning.
+- Vorschlag DE: Davids Klage ist in ihrem eigenen Zusammenhang wirklich. Das von Gott beabsichtigte Vorbild erreicht seine volle Erfüllung in Christi Leiden und seiner Rechtfertigung vor aller Welt, ohne den ursprünglichen Sinn aufzuheben.
+- Gewicht: wichtig
+
+### Teil 4, Jesaja 7
+- Im Englischen steht: Ahaz received a sign in his own day, but the true Immanuel, God really with us, came only at the incarnation.
+- Problem: Jesaja kündigt das Zeichen innerhalb der syrisch-ephraimitischen Krise an; der konkrete Bezug des Kindes im nahen Horizont ist umstritten. Der Text berichtet nicht ausdrücklich, welches Kind Ahas als Erfüllung sah. Das zuvor vorsichtiger formulierte Kapitel 2 sollte hier konsequent fortgesetzt werden.
+- Beleg: Jesaja 7,1–17; 8,1–10; Matthäus 1,22–23.
+- Vorschlag EN: Isaiah’s words addressed Ahaz’s own crisis and imply a near horizon for the sign; the child's precise historical identity is debated. Matthew identifies the full fulfilment in Jesus, truly God with us.
+- Vorschlag DE: Jesajas Worte richteten sich an Ahas in seiner eigenen Krise und lassen einen nahen Horizont des Zeichens erkennen. Wer das betreffende Kind damals genau war, ist umstritten. Matthäus erkennt die volle Erfüllung in Jesus, in dem Gott wirklich mit uns ist.
+- Gewicht: wichtig
+
+### Teil 4, Jesus und Israel
+- Im Englischen steht: Jesus is the true Israel, reliving Israel’s story and succeeding where Israel failed.
+- Problem: Die Formulierung ist ohne Erklärung missverständlich. Sie kann so klingen, als werde das jüdische Volk insgesamt verworfen. Die in der vorherigen Studie vereinbarte Präzisierung eignet sich hier.
+- Beleg: Hosea 11,1–11; Matthäus 2,15; 4,1–11; Jesaja 49,3–6; Römer 11,1–2.
+- Vorschlag EN: Jesus is Israel’s Messiah and representative, fulfilling Israel’s calling as the faithful Son and succeeding where Israel failed.
+- Vorschlag DE: Jesus ist Israels Messias und Stellvertreter. Er erfüllt Israels Berufung als treuer Sohn und bleibt dort gehorsam, wo Israel versagte.
+- Gewicht: wichtig
+
+### Teil 4, Jesaja 53
+- Im Englischen steht: In Isaiah 40–55 the servant is sometimes Israel, but here an individual suffers for the nation: innocent, bearing others’ sins, vindicated after death.
+- Problem: Der individuelle Knecht, der für andere leidet, ist gut aus Jesaja 52,13–53,12 begründet. Die Beziehung ist aber schon in Jesaja 49 differenziert: Der Knecht wird Israel genannt und zugleich zu Israel gesandt. Eine kurze Ergänzung vertieft den christologischen Zusammenhang.
+- Beleg: Jesaja 41,8–9; 49,3.5–6; 52,13–53,12; Apostelgeschichte 8,32–35.
+- Vorschlag EN: Isaiah sometimes names Israel the servant; already in chapter 49 the servant is distinguished from the Israel he is sent to restore. In chapter 53 the innocent servant bears the sins of others and is vindicated.
+- Vorschlag DE: Jesaja nennt manchmal Israel den Knecht. Schon in Kapitel 49 wird der Knecht von dem Israel unterschieden, zu dessen Wiederherstellung er gesandt ist. In Kapitel 53 trägt der unschuldige Knecht die Sünden anderer und wird von Gott ins Recht gesetzt.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Grenzen der Nachahmung
+- Im Englischen steht: Once we learn their patterns, they become our tools too.
+- Problem: Der Satz braucht die Einschränkung aus der letzten Studie: Apostel hatten inspirierte Autorität; wir ziehen nachprüfbare, aber fehlbare Schlüsse. Die drei Stufen sollten hier ausdrücklich auftauchen, weil dies das zentrale Kapitel der Studie zur Typologie ist.
+- Beleg: Lukas 24,44–47; Johannes 16,13; 2. Timotheus 3,16–17; vgl. Das Alte Testament gut lesen, Teil 1.
+- Vorschlag EN: We follow the patterns Scripture establishes, distinguishing what is explicitly attested from what is biblically warranted and from speculation to avoid. Our new conclusions do not carry apostolic authority.
+- Vorschlag DE: Wir folgen den Vorbildern, die die Schrift begründet, und unterscheiden, was ausdrücklich bezeugt, was biblisch begründet und was Spekulation ist, die wir meiden. Unsere neuen Schlussfolgerungen haben keine apostolische Autorität.
+- Gewicht: wichtig
