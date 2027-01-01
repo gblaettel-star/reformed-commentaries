@@ -343,3 +343,27 @@
 - Vorschlag EN: The promise has an initial realization in Solomon, who builds God’s house, and its final, everlasting fulfilment in Christ.
 - Vorschlag DE: Die Verheissung erfüllt sich zunächst in Salomo, der Gottes Haus baut, und findet ihre endgültige, ewige Erfüllung in Christus.
 - Gewicht: wichtig
+
+### Teil 14, 2. Chronika 7,14
+- Im Englischen steht: Solomon builds and dedicates the temple, and God answers: “if my people who are called by my name humble themselves, and pray and seek my face and turn from their wicked ways, then I will hear from heaven” (2 Chronicles 7:14).
+- Problem: Die Verheissung gehört zum Tempelbund-Kontext Israels, insbesondere den zuvor genannten Bundesgerichten über das Land. Der bleibende Grundsatz der Busse und Vergebung darf nicht zu einer Garantie für die politische, wirtschaftliche oder gesundheitliche Heilung heutiger Nationen gemacht werden.
+- Beleg: 2. Chronika 6,24–31.36–39; 7,12–22; 5. Mose 28.
+- Vorschlag EN: God promises covenant restoration to Israel in connection with the temple and the land when the people repent; this reveals his mercy without guaranteeing national restoration to every modern country.
+- Vorschlag DE: Gott verheisst Israel im Zusammenhang mit dem Tempel und dem Land die Wiederherstellung der Bundessegnungen, wenn das Volk Busse tut. Darin zeigt sich seine Barmherzigkeit, ohne dass jedem heutigen Staat nationale Wiederherstellung garantiert wird.
+- Gewicht: wichtig
+
+### Teil 14, Segen und Gericht
+- Im Englischen steht: Some seek the LORD and are blessed, such as Asa, Jehoshaphat, Hezekiah and Josiah. Others forsake him and suffer.
+- Problem: Die Grundlinie ist richtig, aber die Chronik ist keine einfache Vergeltungsformel. Asa verlässt sich später auf Aram und sucht nicht den Herrn; Josaphat erhält wegen problematischer Bündnisse Tadel; Hiskia wird stolz und demütigt sich; Josia stirbt nach der Missachtung von Nechos Worten. Gerade diese Wechsel und Manasses Busse zeigen die Absicht der Chronik.
+- Beleg: 2. Chronika 16,7–12; 19,2; 20,35–37; 32,24–26; 35,20–24; 33,10–17.
+- Vorschlag EN: The Chronicler shows the blessing of seeking God, yet even faithful kings could later stumble, while the wicked Manasseh humbled himself and was restored.
+- Vorschlag DE: Die Chronik zeigt den Segen, den das Suchen Gottes bringt. Doch selbst treue Könige konnten später zu Fall kommen, während der gottlose Manasse sich demütigte und wiederhergestellt wurde.
+- Gewicht: wichtig
+
+### Teil 14, Chronologische Reichweite
+- Im Englischen steht: it covers about 970 to 538 BC.
+- Problem: Der Erlass des Kores wird üblicherweise auf 538 v. Chr. datiert (Eroberung Babylons 539). Die traditionelle Datierung ist angemessen; bei der Verknüpfung zu Esra sollte berücksichtigt werden, dass 2. Chronika 36,22–23 und Esra 1,1–3 dieselbe Wende erzählen, statt zwei unabhängige chronologische Schritte.
+- Beleg: 2. Chronika 36,22–23; Esra 1,1–3.
+- Vorschlag EN: The book ends at Cyrus’s decree, usually dated to 538 BC, the same event with which Ezra opens.
+- Vorschlag DE: Das Buch endet mit dem gewöhnlich auf 538 v. Chr. datierten Erlass des Kores, demselben Ereignis, mit dem das Buch Esra beginnt.
+- Gewicht: kleiner Hinweis
