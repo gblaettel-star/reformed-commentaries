@@ -276,3 +276,60 @@
 **EN** Listen without pressing the child for details or suggesting answers. You can say, ‘I’m glad you told me. I’m going to get help, and I’ll tell you what happens next.’ Follow the safeguarding instructions straight away.
 
 **DE** Hör dem Kind zu, ohne es auszufragen oder ihm Antworten nahezulegen. Du kannst sagen: ‹Gut, dass du mir das erzählt hast. Ich hole Hilfe und sage dir, wie es jetzt weitergeht.› Handle gleich nach der Schutzregel.
+
+## Teil 6 – Miteinander beten, füreinander sorgen und wachsen
+
+### Teil 6, Miteinander beten
+- Im Englischen steht: Encourage requests about spiritual growth, not only health and travel.
+- Problem: Das Anliegen ist gut. Doch die Gegenüberstellung kann bei einer Kranken oder einem Reisenden so ankommen, als sei die eigene Bitte geistlich zweitrangig. Paulus verbindet seine Bitte um eine gelingende Reise mit dem Wunsch nach gegenseitiger Ermutigung. Jakobus ruft ausdrücklich zum Gebet für Kranke auf. Neben Bitten um Wachstum sollte auch Raum für Klage bleiben.
+- Beleg: Römer 1,9–12 und 15,30–32, Jakobus 5,14–16, Psalm 13.
+- Vorschlag: EN Pray for the operation and the journey. Ask too what the person would like you to pray for as they face the week. They may need courage to tell the truth or patience with someone who is caring for them. DE Betet für die Operation und für die Reise. Fragt auch, was ihr für die kommende Woche noch erbitten könnt. Vielleicht braucht jemand Mut, die Wahrheit zu sagen, oder Geduld mit einem Menschen, der ihn pflegt.
+- Gewicht: wichtig
+
+### Teil 6, Gebetserhörungen
+- Im Englischen steht: Keep a simple record and look back on it.
+- Problem: Eine dauerhafte Liste kann vertrauliche Angaben über Menschen enthalten, die selbst nie zugestimmt haben. Die Zustimmung, heute gemeinsam zu beten, ist keine Zustimmung zur Aufnahme in eine Liste oder zum Versand an den Gruppenchat. Die Schutzregel aus Teil 5 bleibt davon unberührt. Ausserdem sollten diejenigen, die lange auf eine Antwort warten, beim Rückblick nicht vergessen gehen.
+- Beleg: Sprüche 11,13, Römer 12,15, Galater 6,2. Praktische Folgerung für den vertraulichen Umgang mit Anliegen.
+- Vorschlag: EN Ask permission before writing down a request or sharing it with anyone who was absent. Record only what is needed. When you look back, remember those who are still waiting as well as those who have good news. DE Frag nach, bevor du ein Anliegen aufschreibst oder an Abwesende weitergibst. Halte nur das Nötige fest. Denkt beim Rückblick auch an die, die noch warten, und nicht nur an die, die etwas Erfreuliches erzählen können.
+- Gewicht: wichtig
+
+### Teil 6, Andere auf die Leitung vorbereiten
+- Im Englischen steht: Give an apprentice a part of the evening, then a whole study, with feedback (2 Timothy 2:2).
+- Problem: Der Schwerpunkt liegt auf der zuverlässigen Weitergabe dessen, was Timotheus von Paulus vor vielen Zeugen gehört hat. Treue und die Fähigkeit, andere zu lehren, sind ausdrücklich genannt. Die schrittweise Übergabe eines Abends ist eine gute Anwendung. Der Vers schreibt weder diese Methode vor noch ermächtigt er den bisherigen Leiter, allein seinen Nachfolger einzusetzen. Hier sollte die Verbindung zu den Ältesten aus Teil 1 sichtbar bleiben.
+- Beleg: 2. Timotheus 1,13–14 und 2,1–2.15.24–25, Teil 1 dieser Studie.
+- Vorschlag: EN Paul asks Timothy to entrust what he has heard to trustworthy people who can teach others. With the elders, look for someone who handles Scripture faithfully. Prepare together and gradually give that person more of the discussion to lead. DE Paulus fordert Timotheus auf, das Gehörte zuverlässigen Menschen anzuvertrauen, die andere lehren können. Achte zusammen mit den Ältesten darauf, wer treu mit der Schrift umgeht. Bereitet euch gemeinsam vor und überlass dieser Person nach und nach mehr von der Gesprächsleitung.
+- Gewicht: wichtig
+
+### Teil 6, Eine weitere Gruppe gründen
+- Im Englischen steht: When a group grows beyond about twelve, discussion suffers.
+- Problem: Das about kennzeichnet die Zahl als Näherung, die Folge wird dennoch als sicher dargestellt. Bei den 40 Gesprächsminuten aus Teil 4 bleiben für zwölf Personen im Mittel gut drei Minuten pro Kopf, noch ohne Übergänge. Das erklärt den Hinweis, ergibt aber keine feste Grenze. Wichtiger ist, ob Menschen dauerhaft zu kurz kommen. Eine neue Gruppe braucht auch eine geeignete Leitung und die Begleitung der Gemeinde.
+- Beleg: Teil 4, Zeitplan. Die Zahl zwölf ist ein praktischer Richtwert ohne biblische Verbindlichkeit.
+- Vorschlag: EN Once there are about twelve of you, notice who still gets to speak and who is being overlooked. Try talking in smaller groups for part of the evening. Discuss with the elders when a second group might help. DE Wenn ihr etwa zwölf seid, achtet darauf, wer noch zu Wort kommt und wer übersehen wird. Teilt euch für einen Teil des Abends probeweise in kleinere Gruppen auf. Besprecht mit den Ältesten, wann eine zweite Gruppe hilfreich wäre.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Jahresrückblick
+- Im Englischen steht: Review once a year with your elder: what is going well, who is growing, who is struggling.
+- Problem: Ein Jahresrückblick ist hilfreich, solange er nicht zur Beurteilung Abwesender nach ihrer Redefreude wird. Eine hilfreiche Ergänzung wäre, die Beteiligten zuerst selbst zu fragen. Dringende Anliegen gehören zum regelmässigen Austausch aus Teil 1 und dürfen nicht bis zum Jahresgespräch liegen bleiben.
+- Beleg: 1. Thessalonicher 5,14, Teil 1 und Teil 5 dieser Studie.
+- Vorschlag: EN Before the annual review, ask the group what has helped them follow Christ and where they would welcome support. Bring urgent concerns to the right people without waiting for the review. DE Frag die Gruppe vor dem Jahresgespräch, was ihr in der Nachfolge Jesu geholfen hat und wo sie sich Unterstützung wünscht. Wende dich bei dringenden Anliegen gleich an die zuständigen Personen.
+- Gewicht: kleiner Hinweis
+
+### Was hier fehlt
+
+#### Gäste, die sich noch nicht zum Glauben zählen
+
+**EN** A guest may be opening a Bible for the first time. Show everyone how to find the passage and say, ‘You’re welcome to listen, even if you’re not sure what you believe. If we use a word you don’t understand, please stop us.’
+
+**DE** Vielleicht schlägt ein Gast heute zum ersten Mal eine Bibel auf. Zeig allen, wie sie den Abschnitt finden, und sag: ‹Du darfst einfach zuhören, auch wenn du noch nicht weisst, was du glaubst. Wenn wir ein Wort gebrauchen, das du nicht verstehst, frag ruhig nach.›
+
+#### Wenn Lesen oder die Sprache Mühe macht
+
+**EN** Send the passage ahead of time so people can read it at their own pace or listen to it. Ask for volunteers to read aloud. After a long sentence, pause and ask, ‘How would we say that in everyday language?’
+
+**DE** Gib den Abschnitt vorher bekannt, damit jeder ihn in Ruhe lesen oder anhören kann. Frag, wer gern vorlesen möchte. Halte nach einem langen Satz inne und frag: ‹Wie würden wir das im Alltag sagen?›
+
+#### Wenn die Gruppe sich online trifft
+
+**EN** Before sharing anything personal, check who else might be listening in each room. Use headphones where needed and agree not to record the meeting. Give people a moment to unmute before moving on to the next question.
+
+**DE** Klärt vor dem Austausch persönlicher Anliegen, wer in den einzelnen Räumen mithören könnte. Verwendet bei Bedarf Kopfhörer und vereinbart, das Treffen nicht aufzuzeichnen. Lasst den anderen einen Moment Zeit, ihr Mikrofon einzuschalten, bevor ihr zur nächsten Frage übergeht.
