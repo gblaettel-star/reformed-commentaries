@@ -1124,3 +1124,104 @@ Die dreizehn Gruppen entsprechen den dreizehn Kapiteln der Vorlage. Die Zahl bes
 **EN** In Switzerland, Germany or Austria you may hear of an Armenian service of remembrance in April. Ask someone from the parish whose memory they are honouring and whether visitors are welcome. Give them room to tell their family’s story or to keep it private.
 
 **DE** Vielleicht erfährst du in der Schweiz, in Deutschland oder in Österreich von einem armenischen Gedenkgottesdienst im April. Frag jemanden aus der Gemeinde, an wen sie an diesem Tag denken und ob Gäste willkommen sind. Lass deinem Gegenüber die Freiheit, von der eigenen Familie zu erzählen oder die Geschichte für sich zu behalten.
+
+## Teil 13 – Die Siebenten-Tags-Adventisten
+
+### Teil 13, Wer legte den Termin fest?
+- Im Englischen steht: The Seventh-day Adventist Church grew out of the “Great Disappointment” of 1844, when William Miller’s prediction that Christ would return on 22 October failed.
+- Problem: Die Zuschreibung an William Miller allein verdeckt, dass Samuel Sheffield Snow den Termin vertrat und Miller sich erst kurz zuvor anschloss. Millers Anhänger gingen nach der Enttäuschung verschiedene Wege. Die spätere Heiligtumslehre ist nicht einfach Millers Lehre.
+- Beleg: [Adventistische Enzyklopädie, Millerite Movement](https://encyclopedia.adventist.org/article?id=C9SQ), [Samuel Sheffield Snow](https://encyclopedia.adventist.org/article?highlight=Ile&id=9A6O).
+- Vorschlag: EN Samuel Snow argued that Christ would return on 22 October 1844. William Miller eventually accepted the date. After the Great Disappointment, one group within the movement came to understand the date quite differently. DE Samuel Snow vertrat die Ansicht, Christus werde am 22. Oktober 1844 wiederkommen. Schliesslich übernahm auch William Miller dieses Datum. Nach der Grossen Enttäuschung deutete eine Gruppe innerhalb der Bewegung den Termin ganz anders.
+- Gewicht: wichtig
+
+### Teil 13, Mitgliederzahl
+- Im Englischen steht: It is one of the fastest-growing Protestant bodies in the world, with about 21 million baptised members, strongest in Africa, Latin America and Southeast Asia.
+- Problem: 21 Millionen ist überholt. Die Archivübersicht nennt 24 372 139 Mitglieder am 31. Dezember 2025. Sie trägt im Dokumenttitel einen Vorläufigkeitsvermerk. Die getrennte Statistikseite und die Rückschau im Archiv nennen sogar für Ende 2024 verschiedene Werte. Daher Datum und Quelle direkt nennen. Ranglisten für Wachstum, Regionen, Gesundheits- und Bildungsnetze sowie Erforschung der Langlebigkeit konnte ich mit vergleichbaren Daten nicht bestätigen.
+- Beleg: [Weltstatistik 2025, S. 1](https://documents.adventistarchives.org/Statistics/Other/SDAWorldChurchStatsSummary2025.pdf#page=1), [separate Statistikseite](https://adventist.org/identity/statistics), [AdventHealth](https://www.adventhealth.com/legacy/adventhealth-today), [Loma Linda](https://news.llu.edu/health-wellness/loma-linda-s-longevity-legacy).
+- Vorschlag: EN The church’s statistical summary for the end of 2025 reports about 24.4 million members worldwide. Adventists run an extensive network of schools and health institutions. DE Die Freikirche nennt in ihrer statistischen Übersicht für Ende 2025 weltweit rund 24,4 Millionen Mitglieder. Adventisten unterhalten ein weitverzweigtes Netz von Schulen und Gesundheitseinrichtungen.
+- Gewicht: wichtig
+
+### Teil 13, Die Brüder Kellogg
+- Im Englischen steht: Its emphasis on health (no pork, alcohol or tobacco, and a preference for vegetarianism) produced the Kellogg cereal company, through John Harvey Kellogg, later expelled from the church, and some of the most studied long-lived communities in the world.
+- Problem: Die Gesundheitsbewegung ist der Hintergrund. Den späteren Kellogg-Konzern gründete Will Keith, nicht sein Bruder John Harvey. Dessen Ausschluss ist für 1907 belegt. Eine vegetarische Ernährung wird empfohlen, ist aber kein Merkmal jedes Mitglieds.
+- Beleg: [Will Keith Kellogg](https://encyclopedia.adventist.org/article?highlight=Health&id=8IOO), [John Harvey Kellogg](https://encyclopedia.adventist.org/assets/pdf/article-89LQ.pdf#page=1), [Gesundheitsverständnis](https://adventist.org/en/impact/health), [Adventist Health Studies](https://news.llu.edu/health-wellness/loma-linda-s-longevity-legacy).
+- Vorschlag: EN The brothers John Harvey and Will Keith Kellogg helped develop flaked cereals in an Adventist health setting. In 1906 Will Keith founded the company later known as Kellogg’s. John Harvey was removed from church membership the following year. DE Die Brüder John Harvey und Will Keith Kellogg entwickelten im Umfeld der adventistischen Gesundheitsarbeit Getreideflocken mit. 1906 gründete Will Keith das Unternehmen, das später als Kellogg’s bekannt wurde. Im folgenden Jahr wurde John Harvey aus der Kirche ausgeschlossen.
+- Gewicht: wichtig
+
+### Teil 13, Sonntag und Malzeichen
+- Im Englischen steht: In their sharper forms, they call Sunday worship a post-apostolic innovation or even part of the “mark of the beast” system, and read “those who keep the commandments of God” (Revelation 14:12) as those who keep the seventh-day Sabbath.
+- Problem: Die Warnung betrifft in der klassischen adventistischen Deutung eine künftige erzwungene Sonntagsheiligung und eine bewusste Entscheidung gegen Gottes erkannten Willen. Wer heute am Sonntag Gottesdienst feiert, trägt danach nicht schon damit das Malzeichen. Umgekehrt enthält Offenbarung 14,12 weder einen Wochentag noch eine Gleichsetzung des Gehorsams mit der Sabbatfeier. Auch die Bindung an Jesus gehört zum Vers.
+- Beleg: [Adventistisches Biblical Research Institute](https://adventistbiblicalresearch.org/en/articles/answers-to-questions-on-the-mark-of-the-beast-and-end-time-events), [White, Der grosse Kampf](https://m.egwwritings.org/de/book/167.2731). Offenbarung 13,12–17 und 14,6–12.
+- Vorschlag: EN In the classic Adventist reading, a future law enforcing Sunday observance will test allegiance to God. Attending worship on Sunday now is not itself the mark of the beast. We find no identification of the mark with a particular weekday in Revelation. DE Nach klassischer adventistischer Auslegung wird ein künftiges Gesetz zur Sonntagsheiligung die Treue zu Gott auf die Probe stellen. Wer heute am Sonntag Gottesdienst feiert, trägt damit noch nicht das Malzeichen des Tieres. Wir finden in der Offenbarung keine Gleichsetzung des Malzeichens mit einem bestimmten Wochentag.
+- Gewicht: wichtig
+
+### Teil 13, Was der erste Tag belegt
+- Im Englischen steht: The church gathers on the first day, the day of resurrection (Matthew 28:1; Mark 16:2), the Lord’s Day and the day of new creation (Acts 20:7; 1 Corinthians 16:2; Revelation 1:10), as a gift, gladly set apart for worship, fellowship and rest, rather than as a transferred Sabbath law with rules about work.
+- Problem: Die Grabberichte datieren die Entdeckung des leeren Grabes. Apostelgeschichte 20 berichtet von einer konkreten Versammlung. 1. Korinther 16 nennt das persönliche Zurücklegen einer Gabe, Offenbarung 1 den Tag des Herrn ohne Wochentagsangabe. Die Schlussfolgerung ist eine Zusammenschau. Kolosser 2 ist stärker für die Gewissensfreiheit als Römer 14 allein. Adventisten beziehen die Sabbate dort auf Festtage. Dagegen spricht die aus dem Alten Testament bekannte Abfolge Jahr, Monat, Woche. Die bleibende Ruhe in Hebräer 4 erschöpft sich nicht in einem Wochenrhythmus.
+- Beleg: Hosea 2, 1. Chronika 23,31 und 2. Chronika 2,4 zum Kalender. Kolosser 2,16–17. Hebräer 4,1–11. Johannes 20,1.19. [Westminster XXI.7](https://blessed25.opc.org/qa.html?question_id=464), [1689, 22.7](https://www.reformedreader.org/ccc/1689lbc/english/Chapter22.htm).
+- Vorschlag: EN The New Testament records a gathering to break bread on the first day. We gladly meet on the day of Christ’s resurrection. We understand the sequence of festival, new moon and Sabbaths in Colossians to include the weekly Sabbath and therefore do not impose its restrictions on Sunday. DE Das Neue Testament berichtet, dass sich Christen am ersten Wochentag zum Brotbrechen versammelten. Wir kommen gern am Tag der Auferstehung Christi zusammen. Die Folge von Fest, Neumond und Sabbaten im Kolosserbrief schliesst nach unserem Verständnis den wöchentlichen Sabbat ein. Darum übertragen wir seine Vorschriften nicht auf den Sonntag.
+- Gewicht: wichtig
+
+### Teil 13, Zwischen Tod und Auferstehung
+- Im Englischen steht: Adventists reject the natural immortality of the soul: the dead are unconscious until the resurrection.
+- Problem: Natürliche Unsterblichkeit und ein von Gott erhaltenes Bewusstsein sind verschiedene Fragen. Die Auferstehungstexte beschreiben, was bei der Wiederkunft geschieht. In 1. Thessalonicher 4 steht zuerst im Gegensatz zur anschliessenden Entrückung der Lebenden. Matthäus 22 verteidigt unmittelbar die Auferstehung. Adventisten können einwenden, für einen Bewusstlosen sei die Auferstehung das nächste erlebte Ereignis. Paulus verbindet aber das Verlassen des Leibes positiv mit dem Zuhause beim Herrn, obwohl er in 2. Korinther 5,1–4 weiter nach leiblicher Vollendung verlangt.
+- Beleg: [Adventistische Grundüberzeugung 26](https://gc.adventist.org/beliefs/). Philipper 1,20–26. 2. Korinther 5,1–10. 1. Thessalonicher 4,13–18. Matthäus 22,23–33. Bekenntnis von 1689, 31.1.
+- Vorschlag: EN Adventists may reply that the resurrection is the next event a person who dies will experience. We understand Paul to say more. He longs to leave the body and be at home with the Lord, even as he awaits the resurrection of the body. DE Adventisten können erwidern, die Auferstehung sei das Nächste, was ein Verstorbener erlebt. Wir verstehen Paulus so, dass er mehr sagt. Er sehnt sich danach, den Leib zu verlassen und beim Herrn daheim zu sein, während er noch auf die Auferstehung des Leibes wartet.
+- Gewicht: wichtig
+
+### Teil 13, Was das Gericht offenbart
+- Im Englischen steht: Adventists teach that since 1844 Christ has been reviewing the records of all professing believers in the heavenly sanctuary to determine who is truly saved, a process that will end before his return.
+- Problem: Die offizielle Lehre spricht von einer letzten Phase des himmlischen Dienstes, die für himmlische Wesen offenbar macht, wer in Christus bleibt. Sie setzt kein Wissensdefizit Gottes voraus. Die bange Frage nach einer ausreichenden Bekehrung ist ein mögliches seelsorgerliches Problem, kein adventistisches Bekenntnis. Grundüberzeugung 10 bejaht gegenwärtige Heilsgewissheit.
+- Beleg: [Grundüberzeugungen 9, 10 und 24](https://gc.adventist.org/beliefs/), [ausführlicher Wortlaut](https://sau.adventist.org/wp-content/uploads/2022/04/GC-MG-Curriculum-2015.pdf#page=50). Römer 8,1.31–39. 1. Johannes 5,11–13.
+- Vorschlag: EN Adventists teach that Christ’s sacrifice was offered once for all and that since 1844 his heavenly ministry has revealed to heavenly beings who belongs to him. Adventists affirm present assurance. Our concern is whether linking the final verdict to this investigation may lead troubled believers to look away from Christ’s completed sacrifice. DE Adventisten lehren, Christus habe sich ein für alle Mal geopfert. Seit 1844 werde durch seinen himmlischen Dienst den himmlischen Wesen offenbar, wer zu ihm gehört. Adventisten bejahen gegenwärtige Heilsgewissheit. Wir fragen uns, ob die Verbindung des letzten Urteils mit dieser Prüfung angefochtene Gläubige vom vollbrachten Opfer Christi ablenken kann.
+- Gewicht: wichtig
+
+### Teil 13, Warum gerade 1844?
+- Im Englischen steht: This teaching has no biblical warrant and has been widely criticised by evangelical scholars; even Walter Martin, who counted Adventists as fellow Christians, rejected it.
+- Problem: Eine Berufung auf evangelikale Kritiker ersetzt die Exegese nicht. Die adventistische Rechnung verbindet die 2300 Abende und Morgen mit den Jahrwochen, versteht Tage als Jahre und setzt für beide Perioden denselben Beginn 457 v. Chr. voraus. Daniel 8,13–14 fragt nach dem geschändeten Heiligtum und dem unterbrochenen Opfer. Der Text nennt kein Gericht über die Bekenner aller Zeiten. Hebräer beschreibt den Zugang zu Gott bereits für seine damaligen Leser. Das widerlegt nicht jede Vorstellung eines Gerichts vor der Wiederkunft, trifft aber die behauptete Datierung und Funktion.
+- Beleg: [Adventistisches Studienheft zu Daniel](https://absg.adventist.org/assets/public/files/lessons/2020/1Q/SE/PDFs/EAQ120_10.pdf#page=7). Daniel 7,9–14 und 8,9–14.20–26 sowie 9,24–27. Hebräer 6,19–20 und 9,11–12.24–28 sowie 10,14.19–22.
+- Vorschlag: EN We believe Christ intercedes for us now. But Daniel 8 does not say that its evenings and mornings are years starting with the period in Daniel 9. Nor does Hebrews tell us that Christ waited until 1844 to begin reviewing believers’ lives. DE Wir glauben, dass Christus jetzt für uns eintritt. Doch Daniel 8 sagt nicht, dass seine Abende und Morgen Jahre sind, die gleichzeitig mit der Frist in Daniel 9 beginnen. Auch der Hebräerbrief sagt nicht, Christus habe 1844 begonnen, das Leben der Gläubigen zu prüfen.
+- Gewicht: wichtig
+
+### Teil 13, Ellen Whites Autorität
+- Im Englischen steht: Ellen White’s writings are treated as “the Spirit of Prophecy”, a continuing gift that, while not equal to Scripture, functions as an authoritative interpreter of it.
+- Problem: Die Kirche nennt die Bibel den Prüfstein und schreibt Whites Schriften zugleich prophetische Autorität und eine Korrekturfunktion zu. Das ist der sachliche Streitpunkt. Eine verbindliche Letztauslegung für alle Mitglieder wäre eine zusätzliche empirische Behauptung. Der Begriff Geist der Weissagung darf nicht ohne Erklärung mit einem Bücherbestand gleichgesetzt werden.
+- Beleg: [Grundüberzeugung 18](https://gc.adventist.org/beliefs/), [Erklärung der Generalkonferenz 2015](https://gc.adventist.org/official-statements/statement-of-confidence-in-the-writings-of-ellen-g-white/). Offenbarung 19,10. Bekenntnis von 1689, 1.1 und 1.6.
+- Vorschlag: EN Adventists affirm that the Bible tests all teaching and that Ellen White’s writings speak with prophetic authority. We cannot recognise that prophetic authority, even when we find an observation in her work helpful. DE Adventisten bekennen, dass die Bibel jede Lehre prüft und dass Ellen Whites Schriften mit prophetischer Autorität sprechen. Diese prophetische Autorität können wir auch dort nicht anerkennen, wo uns eine Beobachtung in ihren Schriften hilft.
+- Gewicht: wichtig
+
+### Teil 13, Welche Vorhersagen?
+- Im Englischen steht: Reformed Christianity rejects this both because the revelatory gifts have ceased and because of the biblical test of a prophet: several of her specific predictions did not come to pass.
+- Problem: Den Plural several konnte ich nicht hinreichend absichern. Ein konkreter, ernster Fall ist dokumentiert. White berichtete 1856, einige Anwesende würden die Wiederkunft lebend erleben. Der White Estate räumt ein, dass alle gestorben sind, und verweist auf eine unausgesprochene Bedingung. Jeremia 18 betrifft bedingte Gerichts- und Heilsansagen an Völker. Man müsste zeigen, weshalb gerade diese Aussage über Anwesende ebenfalls bedingt war. Im angeführten Wortlaut steht keine solche Bedingung. Die noch künftige Sonntagsgesetz-Prognose ist kein zweiter Beleg für Nichterfüllung.
+- Beleg: [White Estate, Some in 1856 Alive When Jesus Returns?](https://whiteestate.org/about/issues1/unusual/unfulfilled-predictions/some-1856-alive-when-jesus-returns/), [adventistisches Studienheft zur Prophetenprüfung](https://absg.adventist.org/pdf.php?file=2009%3A1Q%3ATE%3APDFs%3AETQ109_06.pdf#page=6). 5. Mose 18,20–22. Jeremia 18,7–10. Jona 3–4.
+- Vorschlag: EN In 1856 Ellen White reported that some present would live to see Christ return. All have since died. Adventist interpreters understand the prediction as conditional, but we find no such condition stated in the prediction itself. DE 1856 berichtete Ellen White, einige der Anwesenden würden die Wiederkunft Christi noch erleben. Inzwischen sind alle gestorben. Adventistische Ausleger verstehen die Vorhersage als bedingt. In der Aussage selbst finden wir keine solche Bedingung.
+- Gewicht: wichtig
+
+### Teil 13, Wer gehört zu Christus?
+- Im Englischen steht: Many Adventists hold firmly to the Trinity, the deity of Christ and salvation by grace through faith, and many evangelicals have counted them brothers and sisters despite serious errors.
+- Problem: Die genannten drei Lehren stehen im offiziellen Bekenntnis. Many lässt sie zu leicht wie eine private Ausnahme erscheinen. Bei Personen gilt derselbe Massstab wie in der Einleitung und bei Rom. Weder Mitgliedschaft noch ein Etikett beantwortet die Vertrauensfrage.
+- Beleg: [Grundüberzeugungen 2, 4, 9 und 10](https://gc.adventist.org/beliefs/). Römer 3,21–28 und Galater 2,16.
+- Vorschlag: EN The church officially confesses the Trinity, Christ’s deity and salvation by grace through faith. When we ask an Adventist friend what gives them confidence before God, we should be ready to answer the same question ourselves. DE Die Freikirche bekennt sich offiziell zur Dreieinigkeit, zur Gottheit Christi und zur Errettung aus Gnade durch den Glauben. Wenn wir einen adventistischen Freund fragen, was ihm vor Gott Gewissheit gibt, sollten wir dieselbe Frage auch selbst beantworten können.
+- Gewicht: wichtig
+
+### Quellenprüfung
+
+- [Kirchliche Organisation 1863](https://encyclopedia.adventist.org/article?highlight=raft&id=DC19) und [Ellen G. White 1827–1915](https://whiteestate.org/about/issues1/woman-of-god/) sind belegt. Ihre prophetische Berufung ist das Urteil der Adventisten. EN Ellen White, whom Adventists recognise as a prophet, helped shape the movement. DE Ellen White, die Adventisten als Prophetin anerkennen, prägte die Bewegung mit.
+- [White Estate, Ausgabe 1888 und Revision 1911](https://whiteestate.org/legacy/issues-4sop-supp-html/?hl=adventist+education), [deutscher Titel Der grosse Kampf und Deutung des Papsttums](https://m.egwwritings.org/de/book/167.1962), [Sonntagsgesetz und Malzeichen](https://m.egwwritings.org/de/book/167.2731). 1888 ist eine Ausgabe, nicht der Beginn des Stoffes. Eine Rangliste nach Einfluss fehlt. Die deutsche Ausgabe wurde nicht als wortgleicher Text der Ausgabe von 1888 vorausgesetzt.
+- [William Tyndale, Untersuchung zum Streit mit George Joye, S. 139](https://era.ed.ac.uk/server/api/core/bitstreams/1460b8c9-c3a2-4c90-a601-2cbda706055f/content#page=148) stützt die vorsichtige Formulierung einer Nähe zur Lehre. Eine völlige Übereinstimmung mit der heutigen adventistischen Position oder den Anteil der Protestanten mit dieser Auffassung konnte ich nicht belegen. [Walter Martin, adventistischer Rückblick](https://encyclopedia.adventist.org/article?highlight=Conference&id=6JJ3) und [Diskussion seines Buches mit Zitaten](https://documents.adventistarchives.org/books/dd.pdf#page=178) stützen die Unterscheidung zwischen seiner Anerkennung von Christen und seiner Ablehnung der Lehre. Die Breite der evangelikalen Kritik ist nicht quantifiziert.
+- Die kirchlichen Richtlinien zur Lebensweise sind keine Aussage über jedes einzelne Mitglied. [Einrichtungen in Deutschland, der Schweiz und Österreich](https://overview.eud.adventist.org/health.html). Die Wochentagszählung und die Bezeichnung viertes Gebot folgen hier der adventistischen und reformierten Zählung.
+- Bibelzitate nach der Projektdatei. Matthäus 24,36 enthält dort den englischen Zusatz zum Sohn nicht. Deshalb wurde er nicht aus einer anderen Ausgabe ergänzt. Die Zitate in 1. Thessalonicher 4 und Philipper 1 bewahren ‹Christo›. ‹Ausheimisch› wird im Lesetext erläutert.
+
+### Was hier fehlt
+
+#### Wenn die Gewissheit schwindet
+
+**EN** When your conscience accuses you, what do you think Christ is doing for you now? Romans 8:34 places his death, resurrection and intercession side by side. The one who speaks for you is the one who gave his life for you.
+
+**DE** Wenn dein Gewissen dich anklagt, was tut Christus gerade jetzt für dich? In Römer 8,34 nennt Paulus den Tod, die Auferstehung und die Fürbitte Christi in einem Atemzug. Der für dich eintritt, hat sein Leben für dich gegeben.
+
+#### Ein freier Samstag
+
+**EN** A colleague in Switzerland, Germany or Austria may ask to exchange a Saturday shift in order to worship. You can help without sharing your colleague’s understanding of the Sabbath. Ask what the day means to the family before explaining why you set Sunday apart.
+
+**DE** Vielleicht bittet dich ein Arbeitskollege in der Schweiz, in Deutschland oder in Österreich, eine Samstagsschicht mit ihm zu tauschen, damit er zum Gottesdienst gehen kann. Du kannst ihm helfen, auch wenn du den Sabbat anders verstehst. Frag ihn, was dieser Tag seiner Familie bedeutet, bevor du erklärst, weshalb du den Sonntag freihältst.
