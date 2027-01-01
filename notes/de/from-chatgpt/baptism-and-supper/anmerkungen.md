@@ -668,7 +668,7 @@
 - Gewicht: wichtig
 
 ### Teil 7, Anklage und Umkehr
-- Im Englischen steht: When temptation or accusation says, “This is who you really are”, the baptised believer can answer, “No.
+- Im Englischen steht: When temptation or accusation says, “This is who you really are”, the baptised believer can answer, “No. I have been washed. I bear another name now.”
 - Problem: Römer 6 führt von der neuen Zugehörigkeit zur konkreten Hingabe des Leibes. Die Antwort ‹Nein› gilt dem Urteil, die Sünde bestimme endgültig, wer ich bin. Sie darf nicht dazu verleiten, berechtigte Schuldhinweise abzuwehren. Gerade nach der Geschichte von der Grausamkeit gegenüber einem anderen Menschen fehlt ein Satz über Verantwortung. Dabei keine endlose Suche nach bereits bekannter Schuld fördern.
 - Beleg: Römer 6,11–14. Römer 8,1. 1. Johannes 1,8–2,2.
 - Vorschlag: EN If you have done wrong, name it before God and make amends where you can. When an accusation tells you that your sin owns you, remember that you belong to Christ. DE Wenn du Unrecht getan hast, bekenne es Gott und bring in Ordnung, was du in Ordnung bringen kannst. Wenn die Anklage dir einredet, die Sünde habe das letzte Wort über dich, erinnere dich daran, dass du Christus gehörst.
