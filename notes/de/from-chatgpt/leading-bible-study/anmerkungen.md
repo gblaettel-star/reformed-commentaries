@@ -219,3 +219,60 @@
 **EN** Before you pray, ask, ‘What have we seen about God tonight that we can thank him for? Where do we need his help tomorrow?’ Let the first prayer grow out of one of the answers.
 
 **DE** Frag vor dem Gebet: ‹Was haben wir heute Abend über Gott erfahren, wofür wir ihm danken können? Wo brauchen wir morgen seine Hilfe?› Greif eine der Antworten im ersten Gebet auf.
+
+## Teil 5 – Wenn es in der Gruppe schwierig wird
+
+### Teil 5, Eine falsche Antwort
+- Im Englischen steht: “Interesting. How does that fit with verse 12?”
+- Problem: Interesting kann wie ein höfliches Signal für eine falsche Antwort klingen. Wenn der Leiter die Frage zum eigenen Lernprozess macht, können alle noch einmal nachlesen, ohne dass jemand vor der Gruppe seine Antwort verteidigen muss.
+- Beleg: Teil 4, Wertschätzung der Beiträge. Vgl. 2. Timotheus 2,24–25.
+- Vorschlag: EN ‘Let’s read verse 12 together. Is there anything there that changes how we understood the previous sentence?’ DE ‹Lesen wir Vers 12 zusammen. Gibt es da etwas, das uns den Satz davor anders verstehen lässt?›
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Falsche Lehre
+- Im Englischen steht: If someone persistently promotes serious error, speak privately and involve the elders (Titus 3:10).
+- Problem: Der Auftrag ergeht an Titus. Im Anschluss an die Warnung vor törichten Streitfragen geht es um jemanden, der Spaltungen hervorruft. Vor der Abweisung stehen ausdrücklich eine erste und eine zweite Zurechtweisung. Weder ein Gespräch unter vier Augen noch die Einschaltung der Ältesten wird hier angeordnet. Beides ist als gemeindliche Praxis sinnvoll. Ein Gruppenleiter sollte aus dem Vers keine Vollmacht zum eigenmächtigen Ausschluss ableiten.
+- Beleg: Titus 1,5.9–11 und 3,9–11, zur Zurechtweisung mit Geduld auch 2. Timotheus 2,24–26.
+- Vorschlag: EN Distinguish an honest question from persistent efforts to divide the group. Speak privately and involve the elders. Paul told Titus to warn a divisive person twice before refusing further dealings with them (Titus 3:10–11). DE Unterscheide eine ehrliche Frage von beharrlichen Versuchen, die Gruppe zu spalten. Suche das persönliche Gespräch und zieh die Ältesten hinzu. Paulus wies Titus an, einen Menschen, der Spaltungen verursacht, zweimal zurechtzuweisen, bevor er ihn abweist (Titus 3,10–11).
+- Gewicht: wichtig
+
+### Teil 5, Wenn jemand von seinem Schmerz erzählt
+- Im Englischen steht: Pause the study. Listen, pray for them there, and follow up afterwards.
+- Problem: Die Unterbrechung ist richtig. Gebet vor allen sollte der Person aber nicht aufgezwungen werden. Der Leiter kann verhindern, dass die Gruppe gleich Einzelheiten erfragt oder Ratschläge erteilt. Bei Gefahr gilt unmittelbar die Schutzregel am Schluss.
+- Beleg: Römer 12,15 und Jakobus 1,19. Bei Berichten von Kindern siehe [Kinderschutz Schweiz](https://www.kinderschutz.ch/themen/kindswohlgefaehrdung/melderechte-meldepflichten/vorgehen-bei-vermutung-kindesmisshandlung).
+- Vorschlag: EN Pause and listen. ‘Thank you for trusting us. Would you like us to pray for you now, or would you prefer to talk privately afterwards?’ Make sure someone follows up. DE Halte inne und hör zu. ‹Danke, dass du uns das anvertraust. Möchtest du, dass wir jetzt für dich beten, oder wäre dir ein Gespräch unter vier Augen nachher lieber?› Sorge dafür, dass später jemand nachfragt.
+- Gewicht: wichtig
+
+### Teil 5, Nebenfragen
+- Im Englischen steht: Allow it graciously, explain the church’s position, and don’t let it divide the group (Romans 14:1).
+- Problem: Paulus geht weiter als bis zur Duldung einer anderen Ansicht. Es geht um die Aufnahme eines Menschen, den Gott angenommen hat, im Streit um Speisen und Tage. Der Starke soll den Schwachen nicht verachten, der Schwache den anderen nicht richten. Das erklärt auch, wo die Analogie endet. Übergriffe und die Verfälschung des Evangeliums sind keine Gewissensfragen dieser Art.
+- Beleg: Römer 14,1–6.13–15.19 und 15,7, Galater 1,6–9.
+- Vorschlag: EN On questions like food and days in Romans 14, welcome one another without contempt or judgment. Explain your church’s understanding where it has taken a position. Ask how you can show consideration for one another. DE Bei Fragen wie denen nach Speisen und Tagen in Römer 14 nehmt einander an, ohne euch zu verachten oder zu verurteilen. Hat eure Gemeinde dazu Stellung genommen, erkläre ihre Sicht. Fragt euch, wie ihr aufeinander Rücksicht nehmen könnt.
+- Gewicht: wichtig
+
+### Teil 5, Schutz bei Gefahr
+- Im Englischen steht: Never promise absolute secrecy.
+- Problem: Die Schutzregel bleibt vollständig und in der vorgegebenen Reihenfolge erhalten. Noch am selben Tag darf bei akuter Gefahr nicht als Wartefrist verstanden werden. Falls ein Ältester selbst beschuldigt wird, darf er nicht über den internen Meldeweg vorgewarnt werden. Als Handlungsregel der Studie formulieren, nicht als pauschale Aussage zur Rechtslage in jedem Land.
+- Beleg: [Opferhilfe Schweiz, Notruf und Beratung](https://www.opferhilfe-schweiz.ch/de/wo-finde-ich-hilfe/), [Kinderschutz Schweiz, Vorgehen bei Verdacht](https://www.kinderschutz.ch/themen/kindswohlgefaehrdung/melderechte-meldepflichten/vorgehen-bei-vermutung-kindesmisshandlung).
+- Vorschlag: EN Never promise absolute secrecy. If someone is being harmed or is at risk, or a crime may be involved, contact the police that same day, especially if a child is involved. In immediate danger, call at once. Then inform elders who are not implicated, taking care not to endanger anyone. DE Versprich nie unbedingte Verschwiegenheit. Wenn jemandem Leid zugefügt wird, jemand in Gefahr ist oder eine Straftat vorliegen könnte, informiere noch am selben Tag die Polizei, besonders wenn es um ein Kind geht. Bei akuter Gefahr ruf sofort an. Informiere danach unbeteiligte Älteste und achte darauf, niemanden zu gefährden.
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+#### Wenn ein Gebetsanliegen zu Klatsch wird
+
+**EN** ‘Let’s stop there. Has she asked us to share those details? We can pray for her without telling her story.’ If someone may be in danger, act on the safeguarding guidance even when the matter is private.
+
+**DE** ‹Halten wir hier kurz inne. Hat sie uns gebeten, diese Einzelheiten weiterzuerzählen? Wir können für sie beten, ohne ihre Geschichte zu erzählen.› Wenn jemand in Gefahr sein könnte, gilt auch bei vertraulichen Informationen die Schutzregel.
+
+#### Wenn aus Widerspruch ein persönlicher Angriff wird
+
+**EN** ‘Let’s leave each other’s motives out of this. Could each of you first say what you understood the other person to mean?’ If the hurt continues, stop the exchange and speak with each person afterwards.
+
+**DE** ‹Bleiben wir bei dem, was gesagt wurde. Könnt ihr beide zuerst einmal sagen, wie ihr den anderen verstanden habt?› Wenn die beiden einander weiter verletzen, unterbrich das Gespräch und sprich nachher mit jedem einzeln.
+
+#### Wenn ein Kind dir etwas erzählt
+
+**EN** Listen without pressing the child for details or suggesting answers. You can say, ‘I’m glad you told me. I’m going to get help, and I’ll tell you what happens next.’ Follow the safeguarding instructions straight away.
+
+**DE** Hör dem Kind zu, ohne es auszufragen oder ihm Antworten nahezulegen. Du kannst sagen: ‹Gut, dass du mir das erzählt hast. Ich hole Hilfe und sage dir, wie es jetzt weitergeht.› Handle gleich nach der Schutzregel.
