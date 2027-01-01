@@ -128,3 +128,61 @@
 **EN** If you tell a brother he is not ready, give him a concrete reason and offer to walk with him. ‘Would you like to prepare the next Bible study with me? Afterwards we could talk about where the passage was clear to the group and where they needed more help.’
 
 **DE** Wenn ihr einem Bruder sagt, dass er noch nicht so weit ist, nennt ihm einen konkreten Grund und bietet ihm Begleitung an. ‹Möchtest du die nächste Bibelstunde mit mir vorbereiten? Hinterher könnten wir besprechen, wo die Gruppe den Text gut verstanden hat und wo sie noch Hilfe brauchte.›
+
+## Teil 2 – Wie Älteste gemeinsam entscheiden
+
+### Teil 2, Mehrere Älteste
+- Im Englischen steht: The New Testament consistently speaks of elders in the plural (Acts 14:23; 20:17; Philippians 1:1; Titus 1:5; James 5:14).
+- Problem: Als Beschreibung des wiederkehrenden Musters überzeugend. Als Aussage über die grammatische Form zu weit. Paulus kann einen einzelnen Ältesten im Blick haben. Philipper 1,1 nennt Aufseher. Dasselbe Amt wird besonders in Apostelgeschichte 20 erkennbar. Mehrere Männer können zudem denselben Irrtum teilen.
+- Beleg: 1. Timotheus 5,19; Apostelgeschichte 20,17.28–30; Philipper 1,1.
+- Vorschlag: EN The New Testament repeatedly shows several elders caring for one church. One may see a danger another has missed, though the whole group must remain watchful. DE Im Neuen Testament sehen wir immer wieder, wie mehrere Älteste für eine Gemeinde sorgen. Einer erkennt vielleicht eine Gefahr, die dem anderen entgangen ist. Wachsam bleiben müssen sie alle.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Der Brief aus Jerusalem
+- Im Englischen steht: The goal is not unanimity at any price, nor majority rule by habit, but a shared mind under Scripture (Acts 15:28: “it has seemed good to the Holy Spirit and to us”).
+- Problem: Es ging um die Forderung, Heiden müssten sich beschneiden lassen, um gerettet zu werden. Apostel und Älteste berieten, Jakobus legte die Propheten aus, die ganze Gemeinde wirkte an der Entsendung mit. Der Brief gibt einer heutigen Mehrheit keine Vollmacht, ihren Beschluss dem Geist zuzuschreiben. Für die Art der Beratung sind die Verse 7–22 ergiebiger als die Briefformel allein.
+- Beleg: Apostelgeschichte 15,1–2.6–22.28; 16,4.
+- Vorschlag: EN In Jerusalem the apostles and elders heard testimony and weighed it in the light of Scripture (Acts 15:6–22). We can learn from their deliberations without claiming the authority of their letter (Acts 15:28) for our decisions. DE In Jerusalem hörten die Apostel und Ältesten die Berichte und prüften sie im Licht der Schrift (Apostelgeschichte 15,6–22). Von ihrer Beratung können wir lernen. Für unsere Beschlüsse können wir die Autorität ihres Briefes (Apostelgeschichte 15,28) nicht beanspruchen.
+- Gewicht: wichtig
+
+### Teil 2, Bekenntnis und Gewissen
+- Im Englischen steht: The confession decides.
+- Problem: Das Bekenntnis hält fest, was die Gemeinde gemeinsam lehrt. Als letzte Instanz widerspräche es dem eigenen Schriftverständnis. Ein begründeter Einwand aus der Schrift muss prüfbar bleiben.
+- Beleg: Bekenntnis von 1689, 1.10 und 21.2.
+- Vorschlag: EN The confession states what the church has agreed to teach. An elder who believes it conflicts with Scripture should explain his reasons openly and ask the church to examine them. DE Das Bekenntnis hält fest, was die Gemeinde gemeinsam lehren will. Hält ein Ältester eine Aussage für unvereinbar mit der Schrift, soll er seine Gründe offen darlegen und die Gemeinde bitten, sie zu prüfen.
+- Gewicht: wichtig
+
+### Teil 2, Mit einer Stimme sprechen
+- Im Englischen steht: If he cannot support the decision in conscience, he raises it again with the elders, not around them.
+- Problem: Bitte vor Veröffentlichung eingrenzen. Eine Absprache gegen Lagerbildung kann Betroffenen den einzigen Fürsprecher nehmen, gerade wenn die Mehrheit selbst beteiligt ist. Ein Ältester darf seine abweichende Stimme wahrheitsgemäss benennen. Bei Unrecht oder Gefahr darf der Kreis weder Schweigen noch vorherige interne Genehmigung verlangen.
+- Beleg: Apostelgeschichte 5,29; 20,28–31; 1. Timotheus 5,20–21; 3. Johannes 9–10. Die konkrete Schutzregel ist eine Anwendung.
+- Vorschlag: EN On matters of judgement, explain the decision honestly and do not recruit a faction. Never hide sin or danger in the name of unity. Protect those at risk and report suspected abuse or other crimes to the police immediately, without waiting for the elders’ consent. The church’s response proceeds alongside this. DE Erklärt bei Ermessensfragen den Beschluss ehrlich und sammelt keine Partei um euch. Verschweigt um der Einheit willen nie Sünde oder Gefahr. Schützt gefährdete Menschen und meldet den Verdacht auf Missbrauch oder andere Straftaten sofort der Polizei, ohne die Zustimmung der Ältesten abzuwarten. Die Gemeinde geht der Sache parallel nach.
+- Gewicht: wichtig
+
+### Teil 2, Einheit und Aufschub
+- Im Englischen steht: Unity is worth more than speed (Ephesians 4:3).
+- Problem: Paulus setzt die vom Geist geschenkte Einheit voraus und fordert alle zu Demut und Geduld auf. Er gibt keine Regel für den Zeitpunkt eines Beschlusses. Auch bei einer Budgetfrage kann Aufschub Menschen belasten, die auf Hilfe warten.
+- Beleg: Epheser 4,1–6.15.25.
+- Vorschlag: EN The Spirit has already made us one (Ephesians 4:3–6). If the matter can wait, give one another time. Before postponing it, ask who would bear the cost of delay. DE Der Geist hat uns schon zu einer Einheit verbunden (Epheser 4,3–6). Kann die Sache warten, dann gebt einander Zeit. Fragt vor einem Aufschub, wer die Folgen des Wartens tragen müsste.
+- Gewicht: kleiner Hinweis
+
+### Teil 2, Der lehrende Pastor
+- Im Englischen steht: The senior or teaching pastor: he is one elder among equals in authority, even if he is first among equals in labour (1 Timothy 5:17).
+- Problem: Paulus begründet besondere Wertschätzung und im Zusammenhang materielle Unterstützung. Er ordnet weder den Arbeitsumfang nach Rang noch regelt er Stimmrechte. Der ehrenamtliche Älteste, der neben der Arbeit Kranke besucht, trägt womöglich die schwerere Last.
+- Beleg: 1. Timotheus 5,17–18; 1. Petrus 5,1–3.
+- Vorschlag: EN Paul calls for particular honour for elders who labour in preaching and teaching (1 Timothy 5:17–18). In our understanding of shared oversight, that honour gives a pastor no veto. DE Paulus ruft dazu auf, besonders die Ältesten zu ehren, die sich in Verkündigung und Lehre abmühen (1. Timotheus 5,17–18). So wie wir gemeinsame Verantwortung verstehen, gibt diese Ehre einem Pastor kein Vetorecht.
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+#### Ehrlich über eine Gegenstimme sprechen
+
+**EN** ‘I preferred a different meeting time because some of our members work shifts. The elders have decided to try this time for three months. If you find you can no longer come, please tell us so that we can take that into account.’
+
+**DE** ‹Ich war für eine andere Zeit, weil einige von uns im Schichtdienst arbeiten. Wir Ältesten haben beschlossen, es drei Monate lang mit dieser Zeit zu versuchen. Wenn du dann nicht mehr kommen kannst, sag es uns bitte, damit wir das berücksichtigen können.›
+
+#### Die Frage vor der Abstimmung
+
+**EN** Before outvoting a brother, ask him, ‘What do you fear we have missed?’ He may be the only one who has spoken to the family most affected by the decision. Hear them before deciding for them.
+
+**DE** Bevor ihr einen Bruder überstimmt, fragt ihn: ‹Was könnten wir deiner Meinung nach übersehen haben?› Vielleicht hat er als Einziger mit der Familie gesprochen, die der Beschluss am stärksten betrifft. Hört sie an, bevor ihr für sie entscheidet.
