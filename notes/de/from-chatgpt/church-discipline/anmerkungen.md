@@ -296,3 +296,68 @@
 **EN** ‘Please do not try to fill in the details we have left out. If you know something that affects another person’s safety, tell someone who can act. Our request for discretion must never stop you from seeking help or going to the police.’
 
 **DE** ‹Bitte versucht nicht, die Einzelheiten herauszufinden, die wir weggelassen haben. Wenn ihr etwas wisst, das die Sicherheit eines Menschen betrifft, sagt es jemandem, der handeln kann. Unsere Bitte um Verschwiegenheit darf euch nie daran hindern, Hilfe zu holen oder zur Polizei zu gehen.›
+
+## Teil 5 – Wie die Gemeinde einen Bruder wieder aufnimmt
+
+### Teil 5, Der Mann in Korinth
+- Im Englischen steht: In 2 Corinthians 2:6–8 Paul tells the church to “forgive and comfort him, or he may be overwhelmed by excessive sorrow,” and to “reaffirm your love for him.”
+- Problem: Die Vorlage behauptet hier zu Recht keine Identität. Die Abfolge der Studie könnte sie aber nahelegen. Für dieselbe Person spricht die Übereinstimmung von Zurechtweisung durch die Gemeinde und späterer Aufnahme. Für einen anderen Anlass spricht die enge Verbindung mit der schmerzlichen Begegnung und dem unter Tränen geschriebenen Brief. Weder Name noch Vergehen werden hier genannt. Im Vers selbst erklärt Paulus die bisherige Massnahme für ausreichend. Das sollte im Zitatumfeld hörbar sein.
+- Beleg: 1. Korinther 5,1–5; 2. Korinther 2,1–11; 7,8–12.
+- Vorschlag: EN We do not know whether this was the man in 1 Corinthians 5. What we do know is that Paul judged the discipline sufficient. He now feared that grief might overwhelm the man and urged the church to show him its love (2 Corinthians 2:6–8). DE Wir wissen nicht, ob es sich um den Mann aus 1. Korinther 5 handelt. Eines wissen wir aber. Für Paulus war die Zurechtweisung nun genug. Er fürchtete, der Mann könnte in seiner Trauer versinken, und drängte die Gemeinde, ihm ihre Liebe zu zeigen (2. Korinther 2,6–8).
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Das Bekenntnis vor Gott und vor Menschen
+- Im Englischen steht: He names his sin plainly, without excuses or blaming others (Psalm 51:3–4).
+- Problem: Die Angabe stimmt mit der Zählung der bereitgestellten Datei überein. David bekennt seine Schuld vor Gott, zählt hier aber die einzelnen Taten nicht auf. «Gegen dich, gegen dich allein» leugnet das Unrecht an Menschen nicht. Nathan nennt ausdrücklich, was David Uria angetan hat. Ein Gebet allein ersetzt kein Eingeständnis gegenüber Geschädigten, sofern eine Kontaktaufnahme überhaupt erwünscht und sicher ist.
+- Beleg: Psalm 51,3–4 gemäss bibelstellen.md; 2. Samuel 12,9.13; Lukas 19,8.
+- Vorschlag: EN Like David, he admits before God that he has sinned (Psalm 51:3–4). He also acknowledges the wrong he did to others without making excuses or blaming them. DE Wie David bekennt er vor Gott, dass er gesündigt hat (Psalm 51,3–4). Er gesteht auch ein, was er anderen angetan hat, ohne sich herauszureden oder ihnen die Schuld zu geben.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Zachäus und die Frucht der Busse
+- Im Englischen steht: He seeks to make right what he can, as Zacchaeus did (Luke 19:8).
+- Problem: Das Beispiel ist gut. Lukas überliefert die Erklärung des Zachäus vor dem Herrn, keinen späteren Bericht über jede einzelne Zahlung. Die Hälfte für die Armen und der vierfache Ersatz für unrechtmässig Genommenes sind zu unterscheiden. Johannes der Täufer verlangt Frucht von denen, die zu ihm kommen. Weder eine pauschale Ersatzquote noch eine Wartezeit vor der Vergebung folgt daraus.
+- Beleg: Lukas 19,5–10; Matthäus 3,7–10.
+- Vorschlag: EN Zacchaeus spoke of returning four times what he had wrongfully taken (Luke 19:8). Fruit in keeping with repentance takes a form suited to the wrong done (Matthew 3:8). Someone who spread a lie can go back to those who heard it and correct it. DE Zachäus sprach davon, vierfach zu erstatten, was er zu Unrecht genommen hatte (Lukas 19,8). Wie die Frucht der Busse aussieht, hängt auch davon ab, welches Unrecht geschehen ist (Matthäus 3,8). Wer eine Lüge verbreitet hat, kann sie bei denen richtigstellen, die sie gehört haben.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Kein Test der Gefühlslage
+- Im Englischen steht: He accepts consequences without bitterness.
+- Problem: Schmerz, Klage und die Bitte um Überprüfung einer unverhältnismässigen Massnahme sind keine sicheren Zeichen fehlender Busse. Gerade Paulus nimmt die Gefahr übermässiger Traurigkeit ernst. Älteste sollten weder Tränen verlangen noch Trauer gegen den Betroffenen verwenden.
+- Beleg: 2. Korinther 2,7; 7,9–11; Matthäus 3,8.
+- Vorschlag: EN He takes responsibility for the harm and respects necessary safeguards, even when the consequences are painful. He may still ask for a mistake in the church’s decision to be corrected. DE Er übernimmt Verantwortung für den Schaden und hält sich an notwendige Schutzmassnahmen, auch wenn ihm die Folgen wehtun. Hat die Gemeinde in ihrer Entscheidung einen Fehler gemacht, darf er weiterhin um Korrektur bitten.
+- Gewicht: wichtig
+
+### Teil 5, Die Sache ist abgeschlossen
+- Im Englischen steht: Nobody brings it up again.
+- Problem: Unbedingt ersetzen. Niemand soll vergangene Schuld als Waffe einsetzen. Ein Schweigegebot kann jedoch Betroffene isolieren, spätere Meldungen verhindern und gefährliche Wissenslücken beim Wechsel der Verantwortlichen schaffen. Die Wiederaufnahme des einen beschliesst nicht die Geschichte eines anderen. Schutzinformationen nur soweit erforderlich, rechtmässig und zugriffsgeschützt aufbewahren, die weitere Notwendigkeit prüfen.
+- Beleg: 2. Korinther 2,6–8 verlangt tätige Liebe, keine Löschung der Vorgeschichte. Apostelgeschichte 20,28–31; zum Datenschutz siehe die Rechtsquellen in Teil 4.
+- Vorschlag: EN Do not use forgiven sin against him or spread it as gossip. Those harmed remain free to speak, seek help and report what happened. Keep necessary safeguards in place and pass on essential information lawfully to those responsible for protection. DE Haltet ihm vergebene Schuld nicht vor und tragt sie nicht als Gerücht weiter. Wer geschädigt wurde, darf weiterhin darüber sprechen, Hilfe suchen und das Geschehene melden. Haltet nötige Schutzmassnahmen aufrecht und gebt den Verantwortlichen die dafür unerlässlichen Informationen im rechtlich zulässigen Rahmen weiter.
+- Gewicht: wichtig
+
+### Teil 5, Wessen Vergebung?
+- Im Englischen steht: Forgiveness is full and immediate.
+- Problem: Der Auftrag an die Gemeinde, jetzt zu vergeben und zu trösten, ist deutlich. Eine allgemeine Frist für die innere Verarbeitung bei Betroffenen steht hier nicht. Die Gemeinde kann eigenes Unrecht vergeben und Gemeinschaft gewähren. Sie kann nicht stellvertretend im Namen Geschädigter sprechen oder eine Begegnung verlangen.
+- Beleg: 2. Korinther 2,6–10; Lukas 17,3–4; Römer 12,18.
+- Vorschlag: EN When a brother repents, the church should not make him earn forgiveness through a further season of shame. The church cannot speak for those he harmed or demand that they resume contact. DE Tut ein Bruder Busse, darf die Gemeinde ihm keine weitere Zeit der Beschämung auferlegen, in der er sich Vergebung verdienen müsste. Sie kann nicht im Namen der Betroffenen sprechen oder von ihnen verlangen, den Kontakt wieder aufzunehmen.
+- Gewicht: wichtig
+
+### Teil 5, Gemeinschaft ohne Rückkehr ins Amt
+- Im Englischen steht: Trust, and any office or role he held, may take longer to rebuild.
+- Problem: ‹May take longer› klingt, als sei die Rückkehr in jede Aufgabe nur eine Zeitfrage. Ein Amt ist kein Teil der geschuldeten Vergebung. Um mit der Empfehlung zu ‹Älteste im Dienst der Gemeinde›, Teil 7, übereinzustimmen, sollte bei erwiesenem Missbrauch eine bleibende Grenze genannt werden. Das ist eine begründete Schutzentscheidung, keine ausdrückliche Frist im Bibeltext.
+- Beleg: 1. Timotheus 3,1–7; Titus 1,6–9; 1. Petrus 5,2–3.
+- Vorschlag: EN Trust may take years to grow and may never be the same. Restored fellowship gives no right to a former role. We believe someone who has committed abuse must never again be entrusted with pastoral office or equivalent power over vulnerable people. DE Vertrauen wächst vielleicht erst über Jahre und wird womöglich nie mehr dasselbe sein. Aus der Wiederaufnahme in die Gemeinschaft erwächst kein Anspruch auf eine frühere Aufgabe. Wir sind überzeugt, dass nach erwiesenem Missbrauch weder ein Hirtenamt noch vergleichbare Macht über schutzbedürftige Menschen je wieder anvertraut werden darf.
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+#### Der Vater läuft ihm entgegen
+
+**EN** While the son was still far away, his father saw him and ran to him (Luke 15:20). Think of the first Sunday a brother returns. Who will be looking out for him at the door, and who will ask him to sit with them?
+
+**DE** Als der Sohn noch weit weg war, sah ihn sein Vater und lief ihm entgegen (Lukas 15,20). Denk an den ersten Sonntag, an dem ein Bruder zurückkommt. Wer hält an der Tür nach ihm Ausschau und fragt ihn, ob er sich zu ihm setzen möchte?
+
+#### Zwei Menschen am selben Sonntag
+
+**EN** The day one person is welcomed back may be a hard day for someone else. Ask those affected privately and in good time what would help them attend safely. Do not surprise them with a public embrace or expect them to tell their story to explain why they need space.
+
+**DE** Der Tag, an dem die Gemeinde einen Menschen wieder willkommen heisst, kann für einen anderen schwer sein. Fragt die Betroffenen frühzeitig und im Vertrauen, was sie brauchen, um sicher am Gottesdienst teilnehmen zu können. Überrascht sie nicht mit einer öffentlichen Umarmung. Sie müssen ihre Geschichte nicht erzählen, um zu erklären, weshalb sie Abstand brauchen.
