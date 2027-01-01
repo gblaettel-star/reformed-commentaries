@@ -380,3 +380,103 @@
 - Beleg: Offenbarung 5,8–14. Zum Vergleich Teil 2 über die Harfen.
 - Vorschlag: EN John sees the four living creatures and the twenty-four elders fall before the Lamb. He hears a new song celebrating the people the Lamb bought for God by his blood. Angels join in the praise, then every creature. DE Johannes sieht die vier lebendigen Wesen und die vierundzwanzig Ältesten vor dem Lamm niederfallen. Er hört ein neues Lied darüber, wie das Lamm durch sein Blut Menschen für Gott erkauft hat. Engel stimmen in das Lob ein, dann jedes Geschöpf.
 - Gewicht: wichtig
+
+## Teil 5
+
+### Teil 5, Eine Schöpfungsordnung?
+- Im Englischen steht: From the beginning, God built a rhythm into creation.
+- Problem: Der Auftakt nennt den Rhythmus, übergeht aber die stärkste Folgerung der Gegenseite. Gott segnet und heiligt vor Sinai einen bestimmten Tag. Das vierte Gebot begründet Israels Ruhe ausdrücklich mit Gottes Schöpfungswoche. Auch das Manna vor Sinai und der Mensch in Markus 2,27 sprechen für mehr als eine spätere Sonderregel. Umgekehrt ergeht in 1. Mose 2 kein ausdrücklicher wöchentlicher Ruheauftrag an Adam. Das Schweigen allein widerlegt eine Schöpfungsordnung nicht. Hier liegt die eigentliche Streitfrage.
+- Beleg: 1. Mose 2,1–3. 2. Mose 16,22–30 und 20,8–11. Markus 2,27. 1689, 22.7.
+- Vorschlag: EN Those who see the Sabbath as a creation ordinance point out that God blessed and set apart the seventh day long before Sinai. The fourth commandment itself appeals to creation. We agree that this pattern matters for everyone. We differ over whether it binds every generation to a particular day of rest. DE Wer den Sabbat als Schöpfungsordnung versteht, erinnert daran, dass Gott den siebten Tag lange vor dem Sinai segnete und heiligte. Das vierte Gebot selbst beruft sich auf die Schöpfung. Auch wir sehen in diesem Rhythmus etwas Wertvolles für alle Menschen. Strittig ist, ob damit jeder Generation ein bestimmter Ruhetag geboten ist.
+- Gewicht: wichtig
+
+### Teil 5, Wem die Ruhe zugutekommt
+- Im Englischen steht: In Deuteronomy the Sabbath also recalled the rescue from Egypt (Deuteronomy 5:15): slaves get no rest, but God’s freed people do.
+- Problem: Die Zuspitzung über Sklaven ist historisch zu pauschal und kollidiert mit den Knechten und Mägden, die gerade mitruhen sollen. Das Gebot richtet sich auch an den, der über die Arbeit anderer verfügt. Die Erinnerung an Ägypten soll den Umgang mit Abhängigen verändern. Für Leser mit Personalverantwortung und für Familien ist das ein wichtiger Prüfstein.
+- Beleg: 5. Mose 5,12–15, besonders der Zweck in Vers 14. 2. Mose 23,12.
+- Vorschlag: EN Israel knew what it was to labour under a master in Egypt. Now those who had power over another person’s work were to make sure that person could rest as they did. DE Israel wusste aus Ägypten, wie es war, unter einem fremden Herrn zu arbeiten. Wer nun über die Arbeit anderer bestimmen konnte, sollte dafür sorgen, dass sie ebenso zur Ruhe kamen wie er selbst.
+- Gewicht: wichtig
+
+### Teil 5, Was Jesus über den Sabbat sagt
+- Im Englischen steht: And the one who made it has authority to interpret it, and to fulfil it.
+- Problem: Markus 2,27–28 betont den Zweck des Tages und die Vollmacht des Menschensohnes. Dass Jesus als Schöpfungsmittler den Tag eingesetzt hat, ist eine Zusammenschau. Seine Sabbatheilungen zeigen die Berechtigung barmherzigen Handelns und entscheiden noch nicht, ob ein wöchentlicher Ruhetag bleibt. Die Nähe von Matthäus 11 und 12 stützt die Verbindung zur Ruhe bei Christus. ‹Only pictured› unterschätzt die wirkliche Ruhe, die der Sabbat schon gab.
+- Beleg: Markus 2,23–3,6. Matthäus 11,28–12,14. Kolosser 1,16.
+- Vorschlag: EN Jesus claims authority over the Sabbath and shows by healing that doing good belongs on that day. We see in the rest he offers a gift greater than even the real rest Israel enjoyed each week. DE Jesus beansprucht Vollmacht über den Sabbat. Mit seinen Heilungen zeigt er, dass es gerade an diesem Tag recht ist, Gutes zu tun. In der Ruhe, die er schenkt, sehen wir eine noch grössere Gabe als die Ruhe, die Israel jede Woche erfahren durfte.
+- Gewicht: wichtig
+
+### Teil 5, Was in Kolossä geschah
+- Im Englischen steht: False teachers in Colossae were judging believers for not keeping food laws and holy days.
+- Problem: Paulus nennt die Gegenstände des Richtens. Dass genau die Nichtbeachtung mosaischer Speisegesetze der Anlass war, rekonstruiert die Vorlage. Die Warnung vor asketischen Vorschriften in Vers 20–23 macht die Lage komplexer. Die Auslegung braucht keine genaue Rekonstruktion der Gegner.
+- Beleg: Kolosser 2,8.16–23.
+- Vorschlag: EN In Colossae believers were being judged over what they ate and drank and which days they observed. Paul directs their attention to Christ. DE In Kolossä wurden Gläubige danach beurteilt, was sie assen und tranken und welche Tage sie hielten. Paulus lenkt ihren Blick auf Christus.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Sind wöchentliche Sabbate gemeint?
+- Im Englischen steht: A shadow is real, but it points to something greater.
+- Problem: Die alttestamentliche Reihenfolge Fest, Neumond und Sabbat legt Jahres-, Monats- und Wochenrhythmus nahe. Das ist ein gewichtiger Grund gegen eine Beschränkung auf jährliche Festsabbate. Aber ein Vertreter des christlichen Sabbats kann den wöchentlichen Sabbat Israels als Schatten anerkennen und trotzdem ein bleibendes moralisches Gebot von einem Tag unter sieben unterscheiden. Die eigene Schlussfolgerung braucht darum diesen zweiten Schritt.
+- Beleg: 1. Chronika 23,31. 2. Chronika 2,4 und 31,3. Hosea 2,13 (englisch 2,11). Kolosser 2,13–17.
+- Vorschlag: EN The familiar sequence of annual festivals, monthly new moons and weekly Sabbaths suggests that Paul includes the weekly Sabbath. Some distinguish its old covenant form from a lasting duty to keep one day in seven. We do not find that distinction required by Paul’s words here. DE Die vertraute Folge von jährlichen Festen, monatlichen Neumonden und wöchentlichen Sabbaten spricht dafür, dass Paulus auch den wöchentlichen Sabbat meint. Manche unterscheiden seine Form im alten Bund von der bleibenden Pflicht, einen Tag von sieben zu heiligen. Wir sehen diese Unterscheidung hier bei Paulus nicht gefordert.
+- Gewicht: wichtig
+
+### Teil 5, Schon jetzt und noch vor uns
+- Im Englischen steht: It is entered by ceasing from our own works and trusting Christ, and it will be completed in glory.
+- Problem: Der Glaube ist in Vers 3 ausdrücklich genannt. In Vers 10 ist das Ruhen von Werken mit Gottes Ruhen nach vollendetem Schöpfungswerk verglichen. Gott ruhte nicht von einem Versuch, sich Gerechtigkeit zu verdienen. Darum die Werke hier nicht ohne Weiteres zu Werkgerechtigkeit machen. Der seltene Begriff sabbatismos hält die Sabbatvorstellung fest. Die zukünftige Vollendung und der Aufruf zum beharrlichen Glauben in Vers 11 gehören dazu. Ein Hinweis auf jeden Sonntag ist Anwendung.
+- Beleg: Hebräer 3,16–4,11. Psalm 95,7–11. 1. Mose 2,2.
+- Vorschlag: EN By faith we already enter God’s rest. Yet the promise still lies before us, so Hebrews urges us to persevere. Just as God rested when his work was done, his people will one day rest from theirs. DE Im Glauben gehen wir schon jetzt in Gottes Ruhe ein. Zugleich liegt die Verheissung noch vor uns. Deshalb ruft uns der Hebräerbrief zum Durchhalten auf. Wie Gott nach vollendetem Werk ruhte, wird eines Tages auch sein Volk von seiner Arbeit ruhen.
+- Gewicht: wichtig
+
+### Teil 5, Welcher Tag ist des Herrn Tag?
+- Im Englischen steht: John calls it “the Lord’s day” (Revelation 1:10).
+- Problem: Offenbarung 1,10 nennt keinen Wochentag. Der Sonntag ist historisch plausibel, ein direkter Verweis zurück auf den ersten Wochentag fehlt aber. Das Adjektiv kyriakē unterscheidet sich von der üblichen Wendung für den endzeitlichen Tag des Herrn. Justin bezeugt die sonntägliche Versammlung ausdrücklich erst im zweiten Jahrhundert. Die Auferstehungsberichte sind der unmittelbare Beleg für den ersten Tag der Woche. Im Deutschen ‹an des Herrn Tage› im Zitat beibehalten.
+- Beleg: Johannes 20,1.19. Offenbarung 1,10. 1. Korinther 11,20. [Justin, Erste Apologie 67](https://www.newadvent.org/fathers/0126.htm).
+- Vorschlag: EN Jesus rose on the first day of the week. We understand the Lord’s Day in Revelation 1:10 to be Sunday, although John does not name the weekday. By the second century Justin explicitly describes Christians gathering on Sunday. DE Jesus ist am ersten Tag der Woche auferstanden. Wir verstehen den Tag des Herrn in Offenbarung 1,10 als Sonntag, auch wenn Johannes dort keinen Wochentag nennt. Im zweiten Jahrhundert beschreibt Justin ausdrücklich, wie Christen am Sonntag zusammenkamen.
+- Gewicht: wichtig
+
+### Teil 5, Die Nacht in Troas
+- Im Englischen steht: The gathering was so precious that it lasted all night.
+- Problem: Lukas nennt einen konkreten Grund für die lange Rede. Paulus wollte am nächsten Tag abreisen. Nach Mitternacht schildert Lukas Brotbrechen und Gespräch bis zum Morgen. Dass alle bis zum Ende blieben und dass die Kostbarkeit des Treffens die Dauer erklärte, erfahren wir nicht. Lukas hebt ausdrücklich den Trost hervor, den die Gemeinde empfängt, als sie den jungen Mann lebend zurückbekommt.
+- Beleg: Apostelgeschichte 20,7–12.
+- Vorschlag: EN Paul was leaving the next day, so he spoke until midnight. After the fall of Eutychus, Paul went back upstairs, broke bread and talked until dawn. The believers were deeply comforted to have the young man alive. DE Weil Paulus am nächsten Tag abreisen wollte, sprach er bis Mitternacht. Nach dem Sturz des Eutychus ging er wieder hinauf, brach das Brot und redete bis zum Morgen weiter. Dass der junge Mann lebte, war für die Gläubigen ein grosser Trost.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Der christliche Sabbat in seiner stärksten Form
+- Im Englischen steht: Many godly Christians, following the Westminster and 1689 Baptist Confessions, hold that the fourth commandment is a moral law for all time, so that Sunday is “the Christian Sabbath”, to be kept holy by rest from ordinary work and recreation.
+- Problem: Westminster und 1689 lehren gerade keine unveränderte Übertragung aller jüdischen Vorschriften. Sie verbinden das bleibende Verhältnis eins zu sieben mit dem Wechsel des Tages aufgrund der Auferstehung. Zum positiven Inhalt gehören öffentlicher und persönlicher Gottesdienst sowie Werke der Notwendigkeit und Barmherzigkeit. Die Beschränkung auf Arbeits- und Freizeitverzicht lässt die Gegenposition unnötig freudlos aussehen. Die Sonntagsarbeit einer Pflegenden ist auch für diese Sicht nicht einfach Ungehorsam.
+- Beleg: [Westminster 21.7–8](https://opc.org/wcf.html#Chapter_XXI). [Bekenntnis von 1689, 22.7–8](https://www.the1689confession.com/1689/chapter-22). Jesaja 58,13–14. Matthäus 12,7–12.
+- Vorschlag: EN They believe God set apart one day in seven for all people and that Christ’s resurrection marked the change to the first day. They gladly reserve it for public and private worship, making room for works of necessity and mercy. DE Nach ihrer Überzeugung hat Gott für alle Menschen einen Tag von sieben geheiligt. Mit Christi Auferstehung sei der erste Wochentag an die Stelle des siebten getreten. Diesen Tag hielten sie gerne für den gemeinsamen und persönlichen Gottesdienst frei. Was notwendig ist und dem Nächsten in seiner Not hilft, hat dabei ausdrücklich Platz.
+- Gewicht: wichtig
+
+### Teil 5, Die Abweichung offen benennen
+- Im Englischen steht: This commentary’s view: the Sabbath is fulfilled in Christ, and the Lord’s Day is his gift.
+- Problem: Der Leser kann die Abweichung erschliessen. Ausdrücklich gesagt wird sie nicht. Das ist angesichts der wiederholten Berufung auf 1689 in diesem Kommentar zu wenig. Beide Seiten können von Erfüllung und Geschenk sprechen. Strittig ist die Fortgeltung des vierten Gebots als verbindlicher Wochenordnung. Auch 2. Mose 31,13 allein widerlegt den moralischen Kern nicht. Er belegt zunächst den Zeichencharakter für Israel.
+- Beleg: 2. Mose 31,12–17. 1689, 19.5 und 22.7–8. Kolosser 2,16–17.
+- Vorschlag: EN Here we differ from paragraphs 7 and 8 of chapter 22 of the 1689 Baptist Confession. We believe the Sabbath is fulfilled in Christ. We receive Sunday as the Lord’s gift without treating the fourth commandment as a law requiring Christians to keep Sunday as a Sabbath. DE Hier weichen wir in unserer Überzeugung vom baptistischen Bekenntnis von 1689 ab, Kapitel 22, Absätze 7 und 8. Wir glauben, dass der Sabbat in Christus erfüllt ist. Wir empfangen den Sonntag als Geschenk des Herrn. Aus dem vierten Gebot leiten wir keine Pflicht für Christen ab, den Sonntag als Sabbat zu halten.
+- Gewicht: wichtig
+
+### Teil 5, Römer 14 und das Gewissen
+- Im Englischen steht: Colossians 2:16–17 calls it a shadow, and Romans 14 lets believers differ over days: “One person esteems one day as better than another, while another esteems all days alike. Each one should be fully convinced in his own mind” (Romans 14:5).
+- Problem: Paulus sagt in Römer 14 nicht ausdrücklich Sabbat. Jüdische Fest- und Ruhetage kommen infrage, ebenso besondere Fastentage. Wer den Sonntag als geboten ansieht, wird gerade bestreiten, dass er hier zu den freigestellten Tagen gehört. Den Abschnitt deshalb als starke Anleitung zum Umgang miteinander heranziehen, nicht als alleinigen Entscheid des Streits.
+- Beleg: Römer 14,1–9.13–19 und 15,1–7.
+- Vorschlag: EN Paul does not name the Sabbath in Romans 14. Whatever days were disputed in Rome, his appeal challenges us to honour the Lord without despising or condemning one another. DE Paulus nennt den Sabbat in Römer 14 nicht ausdrücklich. Welche Tage in Rom auch umstritten waren, sein Aufruf trifft uns. Wir sollen den Herrn ehren, ohne einander zu verachten oder zu verurteilen.
+- Gewicht: wichtig
+
+### Teil 5, Das einzige nicht wiederholte Gebot?
+- Im Englischen steht: Of the Ten Commandments, the Sabbath alone is not repeated as a command in the New Testament.
+- Problem: In dieser Form streichen. Jesus greift das Sabbatgebot mehrfach auf. Die engere Frage ist, ob die Apostel den Gemeinden die Einhaltung eines bestimmten Tages als Sabbat auferlegen. Zählung und Art der Wiederaufnahme der anderen Gebote variieren. Selbst das Fehlen einer wörtlichen Wiederholung wäre für den, der vom bleibenden Sittengesetz ausgeht, kein Aufhebungsbeweis.
+- Beleg: Matthäus 12,1–14 und 19,16–19. Römer 13,8–10. Epheser 6,1–3. Kolosser 2,16–17.
+- Vorschlag: EN We find no apostolic command requiring the churches to keep Sunday as the Sabbath. Our conclusion rests especially on Paul’s treatment of Sabbaths in Colossians 2. DE Wir finden keinen apostolischen Auftrag an die Gemeinden, den Sonntag als Sabbat zu halten. Besonders wichtig für unsere Überzeugung ist, was Paulus in Kolosser 2 über die Sabbate schreibt.
+- Gewicht: wichtig
+
+### Teil 5, Was das apostolische Vorbild trägt
+- Im Englischen steht: Yet gathering on the Lord’s Day is the clear apostolic pattern and must not be neglected (Hebrews 10:25), and the rhythm of rest God built into creation remains wise.
+- Problem: Apostelgeschichte 20 bezeugt eine konkrete Versammlung. 1. Korinther 16,2 bezeugt einen wöchentlichen Rhythmus des Zurücklegens, nicht zwingend ein Treffen. Hebräer 10,25 gebietet das Zusammenkommen und gegenseitige Ermutigen, nennt aber keinen Sonntag. Der nahende Tag meint im Zusammenhang die kommende Vollendung. Wiederkunft und Wochentag sollten im Deutschen nicht verschwimmen.
+- Beleg: Apostelgeschichte 20,7. 1. Korinther 16,1–2. Hebräer 10,23–25.35–37.
+- Vorschlag: EN The gathering in Troas gives us an early example of meeting on the first day of the week. Hebrews urges us to keep meeting and encouraging one another as Christ’s return draws near. It does not specify a weekday. DE Die Gemeinde in Troas zeigt uns ein frühes Beispiel für eine Versammlung am ersten Wochentag. Der Hebräerbrief ruft uns auf, weiter zusammenzukommen und einander zu ermutigen, während Christi Wiederkunft näher rückt. Einen Wochentag schreibt er nicht vor.
+- Gewicht: wichtig
+
+### Teil 5, Wenn andere den Sonntag nicht frei haben
+- Im Englischen steht: A family has filled Sundays with sport, errands and work emails, squeezing in church when they can.
+- Problem: Das Beispiel unterscheidet frei gewählte Ablenkung noch nicht von notwendiger Arbeit. Für Schichtarbeitende, Alleinerziehende und pflegende Angehörige kann aus dem idealen Familienbild eine neue Last werden. Gerade die doppelte Sabbatbegründung in Schöpfung und Befreiung führt zur Frage, wem wir Ruhe ermöglichen können. Der Gemeinde ebenfalls eine Aufgabe geben.
+- Beleg: 5. Mose 5,14–15. Markus 3,1–5. Matthäus 12,11–12. Galater 6,2.
+- Vorschlag: EN Perhaps you work a hospital shift on Sunday or care for someone who cannot be left alone. Your service matters to Christ. How could our church help you find time to rest and worship with others? Whose rest could we make possible this week? DE Vielleicht hast du sonntags Dienst im Spital oder sorgst für jemanden, der nicht allein bleiben kann. Dein Dienst ist Christus kostbar. Wie könnte unsere Gemeinde dir Zeit zum Ausruhen und zum gemeinsamen Gottesdienst ermöglichen? Wem könnten wir diese Woche Ruhe verschaffen?
+- Gewicht: wichtig
