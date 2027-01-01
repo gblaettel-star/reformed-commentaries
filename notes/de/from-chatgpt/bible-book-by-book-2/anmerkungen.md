@@ -239,3 +239,67 @@
 - Vorschlag EN: We should first hear the Song as poetry about human love, then read it within the whole Bible. Since marriage itself points to Christ and the church (Ephesians 5:31–32), the Song’s portrayal of faithful love can deepen our appreciation of Christ without requiring every detail to be an allegory.
 - Vorschlag DE: Zuerst hören wir das Hohelied als Dichtung über menschliche Liebe, dann lesen wir es im Zusammenhang der ganzen Bibel. Weil die Ehe selbst auf Christus und die Gemeinde weist (Epheser 5,31–32), lässt uns die besungene Treue Christi Liebe tiefer verstehen. Dazu müssen wir nicht jedes einzelne Bild als Allegorie deuten.
 - Gewicht: wichtig
+
+### Teil 23, Einleitung
+- Im Englischen steht: Isaiah is the greatest of the prophetic books.
+- Problem: Die Wertung ist subjektiv und unnötig. Jesaja ist in seiner theologischen Spannweite ausserordentlich reich, doch die übrigen prophetischen Bücher sind genauso Gottes Wort. Der Satz lässt sich ohne Rangfolge ebenso kraftvoll formulieren.
+- Beleg: Jesaja 1; 6; 40; 53; 65–66; 2. Timotheus 3,16.
+- Vorschlag EN: Isaiah is a prophetic book of extraordinary breadth and beauty.
+- Vorschlag DE: Jesaja ist ein prophetisches Buch von ausserordentlicher Weite und Schönheit.
+- Gewicht: Geschmackssache
+
+### Teil 23, Der Hintergrund
+- Im Englischen steht: Isaiah prophesied in Jerusalem from about 740 to 700 BC, during the threat from Assyria.
+- Problem: Die Berufung um 740 und Sanheribs Feldzug 701 sind gut begründet; 700 als Enddatum ist jedoch nicht gesichert. Jesaja 37,38 berichtet Sanheribs Tod, historisch 681 v. Chr. Daraus lässt sich nicht ohne Weiteres ein genaues Ende der öffentlichen Verkündigung ableiten, wohl aber eine mögliche spätere Lebens- oder Schreibzeit. Konservative Einleitungen rechnen entsprechend bis in die 680er Jahre.
+- Beleg: Jesaja 1,1; 6,1; 36,1; 37,38; https://www.thegospelcoalition.org/course/isaiah/.
+- Vorschlag EN: Isaiah ministered in Judah from around 740 BC, during the Assyrian threat, and may have lived into the 680s BC.
+- Vorschlag DE: Jesaja wirkte etwa ab 740 v. Chr. in Juda, als Assyrien das Land bedrohte. Möglicherweise lebte er bis in die 680er Jahre v. Chr.
+- Gewicht: kleiner Hinweis
+
+### Teil 23, Der Hintergrund
+- Im Englischen steht: Many scholars divide the book between several authors. The New Testament quotes all parts of it as from Isaiah (John 12:38–41), and this commentary, with conservative scholars, holds it to be one book from the prophet.
+- Problem: Die konservative Verfasserposition ist nachvollziehbar; die Begründung muss aber genauer sein. Johannes 12 verbindet ausdrücklich Jesaja 53,1 mit 6,10, nicht alle drei meist unterschiedenen Buchteile. Lukas 4,17–21 liefert mit 61,1 einen weiteren wichtigen Beleg. Die andere Sicht beruht nicht nur auf Vorbehalten gegen Voraussage, sondern auch auf wechselnden historischen Horizonten und literarischen Merkmalen. Die gemeinsame Zuschreibung ist gewichtig, beantwortet jedoch nicht automatisch alle Fragen zur Entstehungsgeschichte; die konservative Position lässt sich positiv formulieren.
+- Beleg: Johannes 12,38–41; Lukas 4,17–21; Jesaja 1,1; 40–55; 56–66; https://www.thegospelcoalition.org/course/isaiah/.
+- Vorschlag EN: Many scholars propose several authors, appealing to differences in historical setting and literary features. Yet the New Testament attributes passages from different sections to Isaiah (John 12:38–41; Luke 4:17–21). We hold that the book comes from the prophet Isaiah, whose God could reveal the future.
+- Vorschlag DE: Viele Gelehrte nehmen aufgrund unterschiedlicher geschichtlicher Horizonte und sprachlicher Merkmale mehrere Verfasser an. Das Neue Testament schreibt jedoch verschiedene Teile Jesaja zu (Johannes 12,38–41; Lukas 4,17–21). Wir sind überzeugt, dass das Buch vom Propheten Jesaja stammt, dessen Gott ihm die Zukunft offenbaren konnte.
+- Gewicht: wichtig
+
+### Teil 23, Der Aufbau: Gericht und Hoffnung für Juda
+- Im Englischen steht: He promises a child called Immanuel, and a Son who will reign on David’s throne (Isaiah 9:6–7).
+- Problem: Der ausdrückliche Beleg für Immanuel ist 7,14, nicht 9,6–7. Das Zeichen wird in den bedrohten Tagen des Ahas gegeben, und die Zeitangabe 7,15–16 gehört zu diesem unmittelbaren Kontext. Die Identität eines möglichen zeitgenössischen Kindes ist umstritten; nicht als gesichert festlegen. Matthäus 1,22–23 bezeugt die Erfüllung in Jesu jungfräulicher Geburt. Der Sohn in Kapitel 9 wird im Horizont des davidischen Königtums verheissen; der königliche Bezug auf Jesus ist neutestamentlich klar.
+- Beleg: Jesaja 7,1–17; 9,6–7; Matthäus 1,22–23; Lukas 1,32–33.
+- Vorschlag EN: Amid the threat to Judah, Isaiah promises the sign of Immanuel (Isaiah 7:14) and a Son who will reign on David’s throne (Isaiah 9:6–7). These promises find their fulfilment in Jesus (Matthew 1:22–23; Luke 1:32–33).
+- Vorschlag DE: Als Juda bedroht wird, verheisst Jesaja das Zeichen Immanuel (Jesaja 7,14) und einen Sohn, der auf Davids Thron regieren wird (Jesaja 9,6–7). In Jesus finden diese Verheissungen ihre Erfüllung (Matthäus 1,22–23; Lukas 1,32–33).
+- Gewicht: wichtig
+
+### Teil 23, Der Aufbau: Die Völker
+- Im Englischen steht: Oracles against the surrounding nations, ending with a vision of God’s final victory over death.
+- Problem: 13–23 enthalten hauptsächlich Gerichtsankündigungen gegen einzelne Völker, aber 24–27 weiten den Blick auf die Welt, einschliesslich Gericht und Hoffnung für Gottes Volk. Die Vernichtung des Todes steht in 25,8, nicht am Ende von Kapitel 27, das mit der Sammlung und Anbetung der Zurückgekehrten schliesst.
+- Beleg: Jesaja 13–23; 24,1–23; 25,6–9; 27,12–13; 1. Korinther 15,54.
+- Vorschlag EN: Oracles against the nations broaden into worldwide judgment, God’s victory over death and the gathering of his people (Isaiah 24–27).
+- Vorschlag DE: Die Gerichtsworte gegen einzelne Völker weiten sich zum Gericht über die ganze Welt, zu Gottes Sieg über den Tod und zur Sammlung seines Volkes (Jesaja 24–27).
+- Gewicht: kleiner Hinweis
+
+### Teil 23, Der Aufbau: Trost für die Verbannten
+- Im Englischen steht: God, the only Creator, will bring his people home through Cyrus. And his Servant will bear their sins (Isaiah 52:13–53:12).
+- Problem: Kores ist tatsächlich namentlich genannt und Werkzeug der Befreiung, aber nicht der eigentliche Heilsträger. Zentral für die Einheit des Buches ist der unterschiedliche Gebrauch des Knecht-Titels: Israel ist Gottes Knecht, und zugleich tritt eine einzelne Knechtsgestalt hervor, die Israel zu Gott zurückführt und die Sünden anderer trägt. Das verhindert, den Knecht ohne Begründung entweder nur kollektiv oder in jeder Stelle unmittelbar christologisch zu lesen.
+- Beleg: Jesaja 41,8–9; 44,28; 45,1; 49,3–6; 52,13–53,12; Esra 1,1–4; Apostelgeschichte 8,32–35.
+- Vorschlag EN: God will bring his exiled people home through Cyrus (Isaiah 44:28; 45:1). Israel is called God’s servant, yet a faithful Servant also comes into view who restores Israel, brings light to the nations and bears the sins of others (Isaiah 49:3–6; 52:13–53:12).
+- Vorschlag DE: Gott wird sein verbanntes Volk durch Kores heimführen (Jesaja 44,28; 45,1). Israel wird Gottes Knecht genannt. Zugleich erscheint ein treuer Knecht, der Israel zurückführt, den Völkern Licht bringt und die Sünden anderer trägt (Jesaja 49,3–6; 52,13–53,12).
+- Gewicht: wichtig
+
+### Teil 23, Der Aufbau: Die neue Schöpfung
+- Im Englischen steht: God calls all nations to his house, promises an anointed one who brings good news to the poor (Isaiah 61:1), and ends with new heavens and a new earth.
+- Problem: Die Zusammenfassung ist gut. Als notwendige Ergänzung endet Jesaja nicht nur mit neuer Schöpfung, sondern mit der Gegenüberstellung von Anbetung und Gericht. 65,17–25 enthält prophetische Bilder mit langer Lebenszeit; deren Verhältnis zur endgültigen Abschaffung des Todes in Offenbarung 21 darf nicht durch eine blosse Gleichsetzung übersprungen werden. Jesaja selbst schliesst mit 66,24.
+- Beleg: Jesaja 56,6–8; 61,1; 65,17–25; 66,22–24; Markus 9,48; 2. Petrus 3,13; Offenbarung 21,1–4.
+- Vorschlag EN: God calls peoples to worship him, announces good news through his Anointed One and promises new heavens and a new earth, where his saving purpose and his final judgment are brought into view.
+- Vorschlag DE: Gott ruft die Völker zur Anbetung, verheisst frohe Botschaft durch seinen Gesalbten und kündigt einen neuen Himmel und eine neue Erde an. Dabei geraten sein Heilsplan und sein endgültiges Gericht in den Blick.
+- Gewicht: kleiner Hinweis
+
+### Teil 23, Christus im Buch Jesaja
+- Im Englischen steht: Isaiah has been called the fifth Gospel.
+- Problem: Das ist eine geläufige Bezeichnung, aber der Unterschied zwischen einem alttestamentlichen Prophetenbuch und den vier Evangelien sollte deutlich bleiben. In 53,5 ist das zentrale Moment nicht bloss die Verwundung, sondern das stellvertretende Tragen unserer Schuld und Strafe. Apostelgeschichte 8,32–35 und 1. Petrus 2,24 sind besonders klare NT-Bezüge.
+- Beleg: Jesaja 53,4–6.10–12; Lukas 4,17–21; Apostelgeschichte 8,32–35; 1. Petrus 2,24–25.
+- Vorschlag EN: Isaiah is sometimes called the fifth Gospel because it so richly anticipates Christ. The New Testament identifies Jesus with the suffering Servant who bore our sins (Acts 8:32–35; 1 Peter 2:24).
+- Vorschlag DE: Wegen seiner reichen Verheissungen auf Christus wird Jesaja manchmal das fünfte Evangelium genannt. Das Neue Testament erkennt in Jesus den leidenden Knecht, der unsere Sünden trug (Apostelgeschichte 8,32–35; 1. Petrus 2,24).
+- Gewicht: kleiner Hinweis
