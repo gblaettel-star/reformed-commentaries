@@ -565,3 +565,51 @@
 - Vorschlag EN: Jesus explicitly declares Isaiah's promise fulfilled (level one). The announcement of liberty and the year of the Lord's favour strongly recall the Jubilee (level two). Our freedom is bought through Christ’s sacrifice.
 - Vorschlag DE: Jesus erklärt die Verheissung Jesajas ausdrücklich für erfüllt (Stufe 1). Die Ankündigung der Freiheit und des Gnadenjahres des Herrn erinnern stark an das Jubeljahr (Stufe 2). Unsere Freiheit ist durch Christi Opfer erkauft.
 - Gewicht: wichtig
+
+### Teil 13, Rettung zuerst
+- Im Englischen steht: God did not give Israel the law in Egypt as a test to pass before he would save them. He gave it at Sinai, after the Red Sea.
+- Problem: Der heilsgeschichtliche Vorrang der Gnade ist richtig. Bereits in Ägypten gab Gott jedoch Gebote (Passah, ungesäuerte Brote, Erstgeburt), und Israels gehorsames Anbringen des Blutes gehörte zur Rettungsgeschichte, ohne sie zu verdienen. Präziser vom mosaischen Bundesgesetz am Sinai sprechen.
+- Beleg: 2. Mose 12–13; 19,4–6; 20,2.
+- Vorschlag EN: God did not give Israel the covenant law as an entrance exam to earn deliverance. He gave the law at Sinai after rescuing Israel through the sea.
+- Vorschlag DE: Gott gab Israel das Bundesgesetz nicht als Prüfung, durch die es sich die Rettung verdienen sollte. Er gab es am Sinai, nachdem er Israel durch das Meer gerettet hatte.
+- Gewicht: kleiner Hinweis
+
+### Teil 13, Moralgesetz, bürgerliches Gesetz und Zeremonialgesetz
+- Im Englischen steht: The <strong>moral</strong> law, summed up in the Ten Commandments, reflects God’s own character and binds everyone always. […] while it repeats moral commands as still binding […]
+- Problem: Die Formulierung fasst die Bekenntnisposition richtig zusammen. Sie wirft in Verbindung mit dem ausdrücklich abweichenden Sabbatverständnis aber die Frage auf, wie das vierte Gebot im Moralgesetz zusammengefasst sein kann und dennoch die konkrete Tagesregel nicht bleibend ist. Der Unterschied zwischen moralischem Kern (Gottesdienst, Ruhe und Liebe) und der Frage nach dem heilsgeschichtlichen Bundeszeichen sollte klar werden. Die drei Gebrauchsweisen bei Calvin sind sachlich korrekt zusammengefasst (Institutio II.7.6–12).
+- Beleg: 1689, 19.2–5; 22.7–8; 2. Mose 20,8–11; 31,13–17; Kolosser 2,16–17.
+- Vorschlag EN: We understand the Decalogue as a summary of God's abiding moral will, while recognising that some commands include forms specific to Israel's covenant. In the case of the Sabbath we differ from the confession as explained in Unit 12.
+- Vorschlag DE: Wir verstehen die Zehn Gebote als Zusammenfassung von Gottes bleibendem moralischem Willen. Zugleich erkennen wir an, dass manche Gebote Formen enthalten, die zu Israels Bund gehörten. Beim Sabbat weichen wir, wie in Teil 12 erklärt, vom Bekenntnis ab.
+- Gewicht: wichtig
+
+### Teil 13, Christus erfüllt das Gesetz
+- Im Englischen steht: the end as the goal it aimed at, and the end of it as a way to earn God’s favour.
+- Problem: Römer 10,4 (telos) umfasst in der Auslegung Ziel und/oder Ende. Doch die Aussage kann so verstanden werden, als sei das Gesetz zuvor ein legitimer Weg gewesen, Gottes rettende Gunst zu verdienen. Die Studie lehrt im übrigen Text zu Recht das Gegenteil. Paulus spricht von Christus als Ende/Ziel des Gesetzes zur Gerechtigkeit für jeden Glaubenden.
+- Beleg: Römer 9,30–10,13; Galater 3,10–22; 1689, 19.6.
+- Vorschlag EN: Christ is the goal to which the law pointed, and in him the attempt to establish righteousness by works of the law comes to an end. God never intended the law as a means for sinners to earn salvation.
+- Vorschlag DE: Christus ist das Ziel, auf das das Gesetz hinwies. In ihm kommt der Versuch zu Ende, durch Werke des Gesetzes eigene Gerechtigkeit aufzurichten. Gott hat das Gesetz nie als Mittel gegeben, mit dem Sünder sich das Heil verdienen könnten.
+- Gewicht: wichtig
+
+### Teil 13, Wo Christen unterschiedlich denken
+- Im Englischen steht: Theonomy […] holds that Israel’s civil laws, including their penalties, should guide modern governments unless the New Testament changes them […] New Covenant Theology […] takes up the moral commands the New Testament repeats; they note that Paul calls the covenant “carved in letters on stone” a ministry “which was being brought to an end” (2 Corinthians 3:7). […] Theonomy, in this commentary’s judgment, overlooks how much changed […]
+- Problem: Theonomie ist in der Grundrichtung treffend, aber ihre Vertreter argumentieren gewöhnlich, dass die bleibende Gerechtigkeit der Rechtsnormen für Staaten aus Gottes Charakter folge, nicht daraus, dass die Gemeinde eine Nation sei. Sie unterscheiden zivilen Staat und Gemeinde. Die Theologie des Neuen Bundes ist differenzierter als eine Liste wiederholter Gebote; sie fragt nach der Aufnahme der gesamten Schrift durch Christi Lehre und das apostolische Zeugnis. 2. Korinther 3,7 bezeichnet den Dienst des Todes, mit Buchstaben in Steine eingegraben; die vergehende Herrlichkeit in Vers 7 und der Gegensatz zum bleibenden Dienst in Vers 11 tragen das Argument gemeinsam. Dispensationalismus ist ebenfalls nicht gleichbedeutend mit Ablehnung moralischer Gebote oder mit der Behauptung, dass Israel ohne Gnade gelebt habe. Die reformierte Antwort muss die Geltung nationaler Bundesstrafen für heutige staatliche Gewalt begründet verneinen.
+- Beleg: Matthäus 5,17–20; Römer 13,1–7; 1. Korinther 5,12–13; 9,20–21; 2. Korinther 3,6–11; 1689, 19.4.
+- Vorschlag EN: Theonomists distinguish civil government from the church and argue that the justice expressed in Israel's judicial laws remains normative, unless revised by later revelation. New Covenant theologians see the law of Christ, as conveyed by Jesus and the apostles in the light of the whole Bible, as the believer's norm and appeal to 2 Corinthians 3:7–11. Dispensationalists distinguish Israel's Mosaic administration from the church's present rule while affirming salvation by grace. We agree that God's justice does not change, but Israel's national judicial sanctions belonged to its particular covenant administration. The New Testament distinguishes the state's task from the church's discipline and gives no commission to enforce Israel's penalties as a code today.
+- Vorschlag DE: Theonomen unterscheiden staatliche Regierung und Gemeinde. Sie argumentieren, die in Israels Rechtsgesetzen ausgedrückte Gerechtigkeit bleibe verbindlich, sofern spätere Offenbarung sie nicht ändere. Vertreter der Theologie des Neuen Bundes sehen das Gesetz Christi, wie Jesus und die Apostel es im Licht der ganzen Bibel vermitteln, als Richtschnur und berufen sich auf 2. Korinther 3,7–11. Dispensationalisten unterscheiden Israels mosaische Bundesordnung von der heutigen Ordnung der Gemeinde und bejahen die Rettung aus Gnade. Wir stimmen zu, dass Gottes Gerechtigkeit sich nicht ändert. Die nationalen Strafbestimmungen Israels gehörten jedoch zu seiner besonderen Bundesordnung. Das Neue Testament unterscheidet den Auftrag des Staates von der Gemeindezucht und erteilt keinen Auftrag, Israels Strafbestimmungen heute als Gesetzbuch durchzusetzen.
+- Gewicht: wichtig
+
+### Teil 13, Wie man heute ein Gesetz liest: Geländer
+- Im Englischen steht: Christ fulfils it as the neighbour who did more than build a wall: he laid down his life to keep us from falling.
+- Problem: Das ist gerade die allegorisierende Einzelzuordnung, vor der Teil 1 warnt. Das Geländer verhindert physisches Unglück; «falling» wird ohne textualen Anhaltspunkt auf ewiges Heil übertragen. Die Verbindung mit Christus läuft über sein Gebot der Nächstenliebe und seinen vollkommenen Gehorsam, nicht über das Bild des Geländers. Die konkreten Anwendungen sind ausgezeichnet.
+- Beleg: 5. Mose 22,8; Matthäus 22,39–40; Römer 13,8–10; 1. Johannes 3,16–18.
+- Vorschlag EN: Jesus teaches and perfectly embodies the neighbour-love that this law expresses. Because he laid down his life for us, we too should act to protect our neighbours. Love today puts a fence round a swimming pool, keeps the workplace safe and drives with care.
+- Vorschlag DE: Jesus lehrt und verkörpert vollkommen die Nächstenliebe, die in diesem Gesetz zum Ausdruck kommt. Weil er sein Leben für uns hingegeben hat, sollen auch wir handeln, um unsere Mitmenschen zu schützen. Heute stellt die Liebe einen Zaun um den Swimmingpool, sorgt für Sicherheit am Arbeitsplatz und fährt vorsichtig Auto.
+- Gewicht: wichtig
+
+### Teil 13, Wie man heute ein Gesetz liest: Mischgewebe
+- Im Englischen steht: Like the food laws, they were part of a visible system of separation that taught Israel to keep things distinct and to be a distinct people […] The lesson behind it, an undivided life given to God, remains.
+- Problem: Die Absonderung ist ein gut begründeter allgemeiner Zusammenhang von 3. Mose 19–20, aber das konkrete Motiv für Gewebemischung wird nicht genannt. 5. Mose 22,11 präzisiert Wolle und Leinen. Der Schluss auf ein ungeteiltes Herz ist eine Anwendung, nicht ausdrücklich der Sinn des Verbots. Auch Priesterkleidung enthält verschiedene Stoffe und Farben.
+- Beleg: 3. Mose 19,2.19; 20,24–26; 5. Mose 22,11; 2. Mose 28,5–6; Matthäus 22,37.
+- Vorschlag EN: The prohibition of mixed fabrics belongs to Israel's distinctive holiness laws, although its precise symbolism is not explained. In Christ those ceremonial distinctions no longer bind believers. The broader calling to wholehearted love for God remains.
+- Vorschlag DE: Das Verbot von Mischgeweben gehört zu Israels besonderen Heiligkeitsgesetzen, obwohl seine genaue symbolische Bedeutung nicht erklärt wird. In Christus binden diese zeremoniellen Unterscheidungen die Gläubigen nicht mehr. Die umfassendere Berufung, Gott mit ganzem Herzen zu lieben, bleibt.
+- Gewicht: kleiner Hinweis
