@@ -466,3 +466,89 @@
 - Beleg: 1. Könige 6,20, Offenbarung 21,16.22 und 22,3–4.
 - Vorschlag: EN In the final vision there is no separate temple. God and the Lamb are the city’s temple. As we shall see, the very shape of the city recalls the Most Holy Place. DE In der letzten Vision gibt es keinen eigenen Tempelbau mehr. Gott und das Lamm sind der Tempel der Stadt. Wie wir noch sehen werden, erinnert schon die Gestalt der Stadt an das Allerheiligste.
 - Gewicht: kleiner Hinweis
+
+## Teil 6
+
+### Teil 6, Einleitung – die häufigste Bezeichnung
+- Im Englischen steht: The New Testament’s most frequent name for Christians is not “believers” or “saints” or “disciples”.
+- Problem: Der Kern ist gut belegt. Trebilco zählt 271 übertragene Verwendungen der Geschwisterbezeichnung. Darunter sind auch Bezüge auf jüdische Landsleute. Das ist keine Zählung von 271 eindeutigen Belegen ausschliesslich für Christen. Gemeint ist die häufigste Anrede oder Selbstbezeichnung. Das deutsche ‹Brüder› kann den Eindruck erwecken, die Frauen würden nicht mit angesprochen.
+- Beleg: Paul Trebilco, [Brothers and sisters, Kapitel 2](https://www.cambridge.org/core/books/abs/selfdesignations-and-group-identity-in-the-new-testament/brothers-and-sisters/3673F14E987C237883E71C7A879F7BFD), vgl. Philipper 4,1–3.
+- Vorschlag: EN The most common way Christians address or describe one another in the New Testament is as brothers and sisters. DE Am häufigsten reden Christen im Neuen Testament einander als Geschwister an oder bezeichnen sich so. Wo du in den Briefen ‹Brüder› liest, sind oft auch die Schwestern angesprochen.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Die Wurzeln im Alten Testament – Israel
+- Im Englischen steht: Israel was literally a family, the sons of Jacob, and the law was full of care for the brother, the stranger and the widow within the household of the nation.
+- Problem: Jakobs Familie ist der geschichtliche Ausgangspunkt. Israel war nicht zu jeder Zeit eine geschlossene Abstammungsgemeinschaft. Gerade die Aufnahme Fremder und das Gebot, sie zu lieben, vertiefen das Familienbild. Die Sohnschaft Israels in 2. Mose 4 sollte als Brücke zu Paulus wiederkehren.
+- Beleg: 2. Mose 4,22–23 und 12,38.48–49, 5. Mose 10,17–19, Rut 1,16, Römer 9,4.
+- Vorschlag: EN Israel grew from Jacob’s family. The God who called Israel his firstborn also taught his people to love the foreigner living among them. DE Israel ging aus Jakobs Familie hervor. Gott nannte Israel seinen erstgeborenen Sohn und lehrte sein Volk zugleich, die Fremden in seiner Mitte zu lieben.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Wen Jesus zu seiner Familie zählt – Markus 3
+- Im Englischen steht: When his mother and brothers came to fetch him, he looked at the people sitting around him and said, “Here are my mother and my brothers! For whoever does the will of God, he is my brother and sister and mother” (Mark 3:34–35).
+- Problem: Markus 3,31 berichtet, dass sie draussen stehen und nach ihm rufen lassen. Die Absicht, ihn zu holen, erschliesst sich aus der naheliegenden Verbindung mit Vers 21. Dort sind die Seinen nicht namentlich bestimmt. Auch eine erschütterte Reaktion wird nicht erzählt. Die räumliche Pointe ist stark genug. Gehorsam kennzeichnet Jesu Familie, er erkauft keine Sohnschaft.
+- Beleg: Markus 3,20–21.31–35, Galater 4,4–7.
+- Vorschlag: EN His mother and brothers stood outside and sent word to him. Jesus looked around at those sitting close to him. He recognised as his family all who do God’s will. DE Seine Mutter und seine Brüder standen draussen und liessen ihn rufen. Jesus blickte in die Runde derer, die bei ihm sassen. Alle, die Gottes Willen tun, zählte er zu seiner Familie.
+- Gewicht: wichtig
+
+### Teil 6, Wen Jesus zu seiner Familie zählt – hundertfach
+- Im Englischen steht: And he promised that those who lost homes and relatives for his sake would receive “a hundredfold now in this time, houses and brothers and sisters and mothers and children and lands, with persecutions” (Mark 10:30).
+- Problem: Vers 29 nennt das Verlassen um Jesu und des Evangeliums willen. Verlust durch Verstossung ist ein möglicher Fall, keine vollständige Wiedergabe. ‹Ersatz› kann so klingen, als seien Menschen austauschbar oder Besitz garantiert. Das gegenwärtige Geschenk, Verfolgung und das künftige ewige Leben gehören zusammen. Eine Häufigkeitsangabe zum Familienausschluss ist hier nicht belegt.
+- Beleg: Markus 10,28–31 und 13,12–13, vgl. Markus 7,9–13 und Johannes 19,26–27.
+- Vorschlag: EN Jesus promised those who left home or family for him and the gospel a hundredfold even now, along with persecution, and eternal life in the age to come. Many found new homes open to them among fellow believers. DE Wer um Jesu und des Evangeliums willen Haus oder Familie verliess, dem versprach Jesus schon jetzt hundertfachen Empfang, mitten in Verfolgungen, und in der kommenden Welt ewiges Leben. Unter den Gläubigen öffneten sich ihnen neue Türen.
+- Gewicht: wichtig
+
+### Teil 6, Vom Vater als Kinder angenommen – Geburt
+- Im Englischen steht: Not by birth, but by adoption.
+- Problem: Paulus spricht von der Annahme an Sohnes statt. Johannes spricht ebenso positiv von der Geburt aus Gott. Die Verneinung muss sich auf natürliche Abstammung beschränken. Deshalb im Deutschen ausdrücklich ‹leibliche Abstammung›. Annahme beschreibt die geschenkte Stellung und das Erbe, Geburt den Ursprung des neuen Lebens.
+- Beleg: Johannes 1,12–13, 1. Johannes 2,29 und 3,9, Galater 4,5–7, Bekenntnis von 1689, Kapitel 12.
+- Vorschlag: EN Our ancestry gives us no claim on this family. Paul says God adopts us. John describes the same children as born of God. DE Unsere Abstammung gibt uns keinen Anspruch auf einen Platz in dieser Familie. Paulus spricht davon, dass Gott uns als seine Kinder annimmt. Johannes sagt von denselben Kindern, dass sie aus Gott geboren sind.
+- Gewicht: wichtig
+
+### Teil 6, Vom Vater als Kinder angenommen – römisches Erbrecht
+- Im Englischen steht: In the Roman world an adopted son received a new name, a new father and the full rights of an heir.
+- Problem: Ein Adoptierter konnte unter die väterliche Gewalt des Adoptivvaters treten und in dessen Familie erbberechtigt sein. Namensführung und Folgen waren nicht in jedem Fall gleich. Die gesetzliche Erbenstellung war keine Garantie eines bestimmten Erbteils. Vor allem waren Töchter ebenfalls gesetzliche Erbinnen, sofern die rechtlichen Voraussetzungen vorlagen. Der spätere Satz über den Sohn als den Erben ist daher irreführend. Auch 4. Mose 27 kennt erbberechtigte Töchter unter anderen Voraussetzungen.
+- Beleg: Gaius, Institutiones 1,97–107 und 3,1–3, [Quellenauszug](https://amesfoundation.law.harvard.edu/CDMisc/ReadingGrp/GaiusInst1_3.pdf#page=33). 4. Mose 27,1–11, Galater 3,26–29.
+- Vorschlag: EN Roman adoption could give a child a new legal place in a family, including rights of inheritance. Daughters too could inherit. Paul makes his point explicit. Everyone who belongs to Christ, male or female, shares the promised inheritance. DE Durch eine Adoption konnte ein Kind im römischen Recht einen neuen Platz in einer Familie und damit Erbrechte erhalten. Auch Töchter konnten erben. Paulus sagt ausdrücklich, dass alle, die Christus gehören, am verheissenen Erbe teilhaben, Männer wie Frauen.
+- Gewicht: wichtig
+
+### Teil 6, Vom Vater als Kinder angenommen – Paulus
+- Im Englischen steht: Paul uses exactly that picture.
+- Problem: Das römische Recht ist ein möglicher Verständnishintergrund, kein vollständiger Schlüssel. Paulus hat zuvor von Abrahams Erbe gesprochen. Der unmündige Erbe ist bereits Sohn, während der Losgekaufte aus der Knechtschaft befreit wird. Die Bilder nicht zu einer einzigen römischen Rechtsgeschichte verschmelzen. Die Sendung des Sohnes und die Sendung seines Geistes gehören zusammen. In Vers 6 ist der Geist die Gabe an die Söhne. Vers 7 zieht ausdrücklich den Schluss auf das Erbe. Israel als Sohn und der Auszug geben dem Bild zusätzliche Tiefe.
+- Beleg: 2. Mose 4,22–23, Galater 3,26–4,7, Römer 8,15–17 und 9,4.
+- Vorschlag: EN God once called Israel his son and brought him out of slavery. Now Paul speaks of two sendings. God sent his Son to redeem us. Because we are his children, he sent his Son’s Spirit into our hearts. As children we are heirs (Galatians 4:4–7). DE Gott nannte Israel seinen Sohn und führte ihn aus der Knechtschaft. Nun spricht Paulus davon, dass Gott zweimal jemanden sandte. Er sandte seinen Sohn, um uns loszukaufen. Weil wir seine Kinder sind, sandte er den Geist seines Sohnes in unsere Herzen. Als Kinder sind wir auch Erben (Galater 4,4–7).
+- Gewicht: wichtig
+
+### Teil 6, Vom Vater als Kinder angenommen – 1. Johannes
+- Im Englischen steht: John can hardly contain himself: “See what kind of love the Father has given to us, that we should be called children of God; and so we are” (1 John 3:1).
+- Problem: Der Nachsatz der englischen Vorlage ist in der bereitgestellten Elberfelder in Vers 1 nicht enthalten. Er ist im kritischen griechischen Text gut bezeugt. Im Deutschen steht der Gedanke ausserhalb der Zitatzeichen. Vers 2 bestätigt die gegenwärtige Kindschaft ausdrücklich.
+- Beleg: 1. Johannes 3,1–2. [Textanmerkung zu Vers 1](https://classic.net.bible.org/passage.php?mode=print&passage=1jo+3%3A1-3).
+- Vorschlag: EN John marvels at the Father’s love. We are called his children, and that is what we already are (1 John 3:1–2). DE Johannes staunt über die Liebe des Vaters. Wir heissen seine Kinder und sind es schon jetzt (1. Johannes 3,1–2).
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Was das Bild über Christus sagt – der Sohn
+- Im Englischen steht: The writer to the Hebrews says that Christ “is not ashamed to call them brothers” (Hebrews 2:11).
+- Problem: Hebräer 2,11 verbindet die Geschwisterbezeichnung ausdrücklich mit dem, der heiligt, und den Geheiligten. Die genaue Ergänzung zu ‹von einem› ist umstritten. Verse 12–18 erklären den Zusammenhang durch Psalm 22 und die Teilhabe an Fleisch und Blut. Johannes 20,17 verbindet uns mit Christus und unterscheidet zugleich seine einzigartige Sohnschaft von unserer geschenkten Kindschaft.
+- Beleg: Hebräer 2,10–18, Psalm 22, Johannes 20,17 und Römer 8,29.
+- Vorschlag: EN The eternal Son shared our flesh and blood. He is the one who makes us holy, yet he is not ashamed to call us his brothers and sisters. DE Der ewige Sohn hat unser Menschsein geteilt. Er ist es, der uns heiligt, und doch schämt er sich nicht, uns seine Geschwister zu nennen.
+- Gewicht: wichtig
+
+### Teil 6, Das Haus Gottes – Artemis
+- Im Englischen steht: Paul says that the real pillar in that city is not marble.
+- Problem: Die Säulen des Artemistempels sind historisch belegt. Der Vergleich mit Marmor ist eine Veranschaulichung des Autors. Paulus nennt Artemis hier nicht. Sein Anliegen ist das Verhalten im Haus Gottes und dessen Verantwortung für die Wahrheit. Vers 16 gibt dieser Wahrheit einen christologischen Inhalt. Der Wechsel vom Familienbild zum Bau ist im Text selbst angelegt.
+- Beleg: 1. Timotheus 1,3 und 3,14–16, Apostelgeschichte 19,23–35, Plinius, Naturalis historia 36,95, [Artemistempel](https://www.livius.org/articles/place/ephesus/ephesus-photos/ephesus-temple-of-artemis).
+- Vorschlag: EN In Ephesus the word pillar may have brought the columns of the temple of Artemis to mind. Paul calls the church a pillar of the truth. How this family lives matters for its witness to Christ. DE In Ephesus konnte das Wort ‹Pfeiler› an die Säulen des Artemistempels erinnern. Paulus nennt die Gemeinde einen Pfeiler der Wahrheit. Wie diese Familie lebt, ist für ihr Zeugnis von Christus von Bedeutung.
+- Gewicht: wichtig
+
+### Teil 6, Das Haus Gottes – wer gehörte dazu?
+- Im Englischen steht: It included grandparents, servants, workers, guests: a whole community under one roof and one head.
+- Problem: Die Zusammensetzung variierte. ‹Servants› verdeckt die rechtliche Unfreiheit vieler Hausangehöriger. Gäste waren nicht automatisch Mitglieder der Hausgemeinschaft. Gerade die gemeinsame Zugehörigkeit von Freien und Versklavten zu Christus ist für das Bild wichtig. Nicht alle Hausgemeinden bestanden nur aus den Angehörigen eines einzelnen Hauses.
+- Beleg: 1. Korinther 12,13, Römer 16,3–5, Philemon 1–2.15–16, Epheser 6,5–9.
+- Vorschlag: EN A household could include several generations and enslaved people. When believers met in a home, free people and slaves could hear one another addressed as brothers and sisters in Christ. DE Zu einer Hausgemeinschaft konnten mehrere Generationen und auch versklavte Menschen gehören. Wenn die Gemeinde in einem Haus zusammenkam, hörten Freie und Sklaven, dass sie in Christus Geschwister waren.
+- Gewicht: wichtig
+
+### Teil 6, Was es über uns sagt – ältere Brüder
+- Im Englischen steht: Elders lead, but they lead as older brothers, not as lords.
+- Problem: Der Vergleich beschreibt den Dienst, keine Altersvoraussetzung gegenüber jedem Mitglied. Gerade Timotheus sollte ältere Männer wie Väter behandeln. Matthäus 23 begründet die Gleichheit mit dem einen Lehrer. Für die Art der Leitung ist Petrus der direkte Beleg.
+- Beleg: Matthäus 23,8–12, 1. Timotheus 4,12 und 5,1–2, 1. Petrus 5,1–4.
+- Vorschlag: EN Elders lead as brothers who themselves answer to Christ. They are to set an example rather than lord it over the flock. DE Älteste leiten als Brüder, die selbst Christus verantwortlich sind. Sie sollen der Herde ein Vorbild sein und nicht über sie herrschen.
+- Gewicht: kleiner Hinweis
