@@ -639,3 +639,51 @@
 - Vorschlag EN: Paul applies Joel’s promise of salvation for those who call on the LORD to the Lord Jesus, the one Lord of Jew and Gentile alike (Romans 10:9–13).
 - Vorschlag DE: Paulus bezieht Joels Heilsverheissung für die, die den Namen des Herrn anrufen, auf Jesus, den einen Herrn über Juden und Menschen aus den anderen Völkern (Römer 10,9–13).
 - Gewicht: kleiner Hinweis
+
+### Teil 30, Der Hintergrund
+- Im Englischen steht: Amos prophesied around 760 BC, during the long, wealthy reign of Jeroboam II.
+- Problem: Die ungefähre Datierung ist plausibel. Amos 1,1 nennt auch Usija von Juda und den Zeitpunkt zwei Jahre vor einem Erdbeben, dessen genaue Datierung nicht feststeht. Die Wohlstandsangabe ist auf das Reich bzw. vor allem seine Oberschicht zu beziehen, nicht auf die Bevölkerung insgesamt; gerade dieser Gegensatz ist zentral.
+- Beleg: Amos 1,1; 3,15; 4,1; 6,1–7; 2. Könige 14,23–29; 15,1–7.
+- Vorschlag EN: Amos prophesied around 760 BC, in the time of Uzziah and Jeroboam II, when Israel’s ruling classes enjoyed prosperity amid widespread injustice.
+- Vorschlag DE: Amos wirkte etwa um 760 v. Chr., zur Zeit Usijas und Jerobeams II. Israels Oberschicht lebte damals in Wohlstand, während im Land grosses Unrecht herrschte.
+- Gewicht: kleiner Hinweis
+
+### Teil 30, Der Aufbau: Gericht über die Völker
+- Im Englischen steht: Amos condemns the nations around Israel, then Judah, and finally Israel itself for selling “the righteous for silver, and the needy for a pair of sandals” (Amos 2:6).
+- Problem: Die Steigerung zum eigenen Volk trifft. Ergänzend wäre deutlich zu machen, dass die vorherigen Gerichtsworte auch Unrecht gegen andere Völker als Israel betreffen. Gottes Gericht ist nicht mit parteiischem Nationalismus gleichzusetzen. Die genaue Bedeutung des Schuhmotivs (eine geringfügige Schuld, Bestechung oder ein ausbeuterisches Rechtsgeschäft) ist umstritten.
+- Beleg: Amos 1,3–2,16, besonders 2,1; 5,10–12; 8,4–6.
+- Vorschlag EN: God holds the surrounding nations, Judah and finally Israel accountable for their wrongdoing. Israel, too, exploits the needy and perverts justice (Amos 2:6–8).
+- Vorschlag DE: Gott zieht die umliegenden Völker, Juda und schliesslich Israel selbst für ihr Unrecht zur Verantwortung. Auch Israel beutet Bedürftige aus und beugt das Recht (Amos 2,6–8).
+- Gewicht: kleiner Hinweis
+
+### Teil 30, Der Aufbau: Israels Sünden
+- Im Englischen steht: God hates their feasts: “But let justice roll down like waters, and righteousness like an ever-flowing stream” (Amos 5:24).
+- Problem: Das ist richtig, sofern deutlich bleibt, warum Gott ihre Feste hasst: Er verurteilt nicht Gottesdienst an sich, sondern Gottesdienst, der sich mit Unrecht und einem unbussfertigen Leben verbindet. Der Vers gehört zudem in die Rede über den Tag des Herrn, den Israel fälschlich als garantierten Sieg erwartete; das ist ein Schlüsselgedanke des Buches.
+- Beleg: Amos 5,4–6.14–15.18–24.
+- Vorschlag EN: Israel expects the day of the LORD to bring victory, but it will bring judgment unless they repent. God rejects their worship while they practise injustice, and calls for righteousness (Amos 5:18–24).
+- Vorschlag DE: Israel erwartet vom Tag des Herrn den Sieg, doch ohne Umkehr wird dieser Tag Gericht bringen. Gott verwirft ihren Gottesdienst, solange sie Unrecht tun, und ruft sie zu Gerechtigkeit (Amos 5,18–24).
+- Gewicht: wichtig
+
+### Teil 30, Der Aufbau: Visionen des Gerichts und der Hoffnung
+- Im Englischen steht: Visions of locusts, fire, a plumb line and a basket of summer fruit announce the end.
+- Problem: Die ersten beiden Visionen enden gerade nicht mit dem angekündigten Gericht: Amos bittet für Jakob, und Gott nimmt das jeweilige Unheil zurück. Erst die dritte und vierte Vision betonen das Ende des Verschonens. Die fünfte Vision (9,1–4, der Herr am Altar) fehlt in der Aufzählung. Ausserdem ist die genaue Bedeutung des hebräischen Wortes für das Senkblei umstritten; dessen klassische Deutung ist weiterhin möglich.
+- Beleg: Amos 7,1–9; 8,1–3; 9,1–4.8–15.
+- Vorschlag EN: In the first two visions, Amos intercedes and God relents. The later visions of the plumb line, summer fruit and the Lord at the altar announce inescapable judgment, yet God promises to restore David’s fallen house.
+- Vorschlag DE: In den ersten beiden Visionen tritt Amos für das Volk ein, und Gott nimmt das angedrohte Unheil zurück. Die späteren Visionen vom Senkblei, von den Sommerfrüchten und vom Herrn am Altar kündigen unausweichliches Gericht an. Doch Gott verheisst, Davids verfallenes Haus wieder aufzurichten.
+- Gewicht: wichtig
+
+### Teil 30, Christus im Buch Amos
+- Im Englischen steht: At the Council of Jerusalem, James quoted Amos 9:11–12 to show that the inclusion of the Gentiles in the church fulfilled God’s promise to rebuild David’s house (Acts 15:15–17).
+- Problem: Der christologische Bezug ist tragfähig. Die eigentliche Streitfrage des Konzils war jedoch, ob nichtjüdische Gläubige beschnitten werden und das mosaische Gesetz halten müssten, um gerettet zu werden. Zudem unterscheidet sich die Zitatform in Apostelgeschichte 15 von Amos 9 im masoretischen Text: Sie steht der Septuaginta nahe und spricht vom Suchen des Herrn durch die übrigen Menschen, statt von der Inbesitznahme Edoms. Die ursprüngliche Verheissung der Wiederherstellung des davidischen Königtums und die Aufnahme der Völker gehören zusammen; Jakobus sagt ausdrücklich, die Prophetenworte stimmten mit Gottes gegenwärtigem Handeln überein. Daraus folgt nicht, dass alle Aspekte von Amos 9 bereits abschliessend erfüllt seien oder Israel verworfen worden sei.
+- Beleg: Amos 9,11–15; Apostelgeschichte 15,1–21; Römer 11,17–29. Zur Zitatform: https://archive.gci.org/articles/exploring-the-book-of-acts-chapter-15/.
+- Vorschlag EN: At the Jerusalem Council, James appealed to Amos 9:11–12, using wording close to the Greek Old Testament, to show that the admission of Gentile believers without circumcision accords with God’s promise to restore David’s house. In the risen Son of David, that promised reign has begun (Acts 15:13–19).
+- Vorschlag DE: Beim Apostelkonzil in Jerusalem berief sich Jakobus auf Amos 9,11–12 in einer Form, die dem griechischen Alten Testament nahesteht. Die Aufnahme nichtjüdischer Gläubiger ohne Beschneidung entspricht Gottes Verheissung, Davids Haus wieder aufzurichten. Im auferstandenen Sohn Davids hat diese verheissene Herrschaft begonnen (Apostelgeschichte 15,13–19).
+- Gewicht: wichtig
+
+### Teil 30, Zur Anbetung
+- Im Englischen steht: God cares how we treat the poor, and he sees what we do on Monday as well as Sunday.
+- Problem: Die Anwendung ist passend und soll bleiben. Wer am Montag Gerechtigkeit übt, verdient dadurch allerdings nicht Gottes Annahme; Amos 5 verbindet die Aufforderung zum rechten Handeln mit dem Ruf, den Herrn zu suchen. Für christliche Leser könnte die Verbindung als Frucht wahrer Gottesverehrung noch expliziter werden. Sonntag ist hier eine gegenwärtige christliche Anwendung, nicht der Gottesdiensttag zur Zeit des Amos.
+- Beleg: Amos 5,4.14–15.21–24; Jakobus 2,1–17; Epheser 2,8–10.
+- Vorschlag EN: God cares how we treat the poor. Genuine worship bears fruit in justice and mercy throughout the week, not only in words on Sunday.
+- Vorschlag DE: Gott ist es nicht gleichgültig, wie wir die Armen behandeln. Echter Gottesdienst trägt die ganze Woche Frucht in Gerechtigkeit und Barmherzigkeit, nicht nur in den Worten, die wir am Sonntag sprechen.
+- Gewicht: kleiner Hinweis
