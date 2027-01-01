@@ -911,3 +911,59 @@
 - Vorschlag EN: Paul’s offer to take responsibility for any debt Onesimus may owe reminds us of Christ, who took our sin upon himself and brings us to God. Paul does not explicitly make this comparison, but it accords with the gospel.
 - Vorschlag DE: Das Angebot des Paulus, für eine mögliche Schuld des Onesimus aufzukommen, erinnert uns an Christus, der unsere Sünde auf sich nahm und uns zu Gott bringt. Paulus zieht diesen Vergleich im Brief nicht ausdrücklich, doch er passt zum Evangelium.
 - Gewicht: wichtig
+
+### Teil 58, Einleitung
+- Im Englischen steht: Hebrews was written to Jewish Christians tempted to turn back to the old ways under persecution.
+- Problem: Die jüdisch-christliche Prägung und die Rückkehrgefahr sind plausibel, aber weder die ethnische Zusammensetzung der Leserschaft noch ihr konkretes Vorhaben werden ausdrücklich benannt. Möglicherweise gehörten auch ehemals dem Judentum verbundene Nichtjuden dazu. Die Verfolgung wird als frühere Erfahrung beschrieben; gegenwärtig drohen Ermüdung und Abfall.
+- Beleg: Hebräer 2,1–3; 3,12–14; 10,25.32–39; 12,3–4; https://www.thegospelcoalition.org/course/hebrews-introduction/.
+- Vorschlag EN: Hebrews was written to Christians well acquainted with Israel’s Scriptures and worship, probably including many Jewish believers. Having endured persecution, they were in danger of abandoning their confession of Christ.
+- Vorschlag DE: Der Hebräerbrief wurde an Christen geschrieben, die mit Israels Schriften und Gottesdienst gut vertraut waren, wahrscheinlich darunter viele Judenchristen. Sie hatten Verfolgung erlitten und standen in Gefahr, ihr Bekenntnis zu Christus aufzugeben.
+- Gewicht: wichtig
+
+### Teil 58, Einleitung
+- Im Englischen steht: Its message: Jesus is better than angels, Moses, the priesthood and the sacrifices.
+- Problem: Die Überlegenheit ist richtig, doch Jesus ist nicht einfach besser als das Priestertum oder die Opfer als Kategorien. Er ist selbst der vollkommene Hohepriester und sein Opfer ist endgültig. Die Erklärung des besseren Bundes ist für die Argumentation zentral.
+- Beleg: Hebräer 7,23–28; 8,6–13; 9,11–15; 10,11–18.
+- Vorschlag EN: Its message: Jesus is greater than angels and Moses, and his priesthood, covenant and sacrifice surpass those of the old covenant.
+- Vorschlag DE: Seine Botschaft: Jesus steht höher als die Engel und Mose. Sein Priestertum, sein Bund und sein Opfer übertreffen die des alten Bundes.
+- Gewicht: kleiner Hinweis
+
+### Teil 58, Der Aufbau, Kapitel 1–2
+- Im Englischen steht: He became human to destroy death and help us.
+- Problem: Hebräer 2,14 sagt genauer, dass Christus durch seinen Tod den entmachtete, der die Macht des Todes hat, nämlich den Teufel. Er befreit die durch Todesfurcht Versklavten und hilft als barmherziger Hoherpriester den Versuchten. Die endgültige Beseitigung des leiblichen Todes steht noch aus.
+- Beleg: Hebräer 2,14–18; 1. Korinther 15,26.
+- Vorschlag EN: He shared our humanity so that through his death he might break the devil’s power and free those enslaved by fear of death. As our merciful high priest he helps those who are tempted.
+- Vorschlag DE: Er wurde Mensch, um durch seinen Tod die Macht des Teufels zu brechen und diejenigen zu befreien, die durch Todesfurcht versklavt waren. Als unser barmherziger Hoherpriester hilft er den Versuchten.
+- Gewicht: wichtig
+
+### Teil 58, Der Aufbau, Kapitel 5–10
+- Im Englischen steht: Christ is a high priest after the order of Melchizedek, mediator of a better covenant.
+- Problem: Richtig, doch Kapitel 7 erklärt den entscheidenden Unterschied: Jesus hat ein unvergängliches Priestertum, das auf Gottes Eid und der Kraft unauflöslichen Lebens beruht; deshalb kann er endgültig retten und tritt bleibend für die Seinen ein. Kapitel 8 verbindet das mit Jeremias Verheissung des neuen Bundes.
+- Beleg: Hebräer 7,11–28; 8,6–13; Jeremia 31,31–34.
+- Vorschlag EN: Christ is a high priest after the order of Melchizedek. Because he lives for ever, his priesthood is permanent and he always intercedes for his people. He is the mediator of the promised better covenant.
+- Vorschlag DE: Christus ist Hoherpriester nach der Ordnung Melchisedeks. Weil er ewig lebt, bleibt sein Priestertum bestehen, und er tritt immerzu für die Seinen ein. Er ist Mittler des verheissenen besseren Bundes.
+- Gewicht: wichtig
+
+### Teil 58, Die warnenden Abschnitte
+- Im Englischen steht: Some say true believers can lose their salvation.
+- Problem: Die alternative Sicht wird nicht in ihrer stärksten Form dargestellt. Ihre Vertreter stützen sich auf die starken Beschreibungen in 6,4–5, die Heiligungssprache in 10,29 und die Ernsthaftigkeit der Warnungen. Sie behaupten nicht notwendig, dass jede einzelne Sünde das Heil aufs Spiel setzt; der Streitpunkt ist vielmehr bewusster endgültiger Abfall.
+- Beleg: Hebräer 6,4–6; 10,26–31. Die Frage in 10,29, auf wen sich die Heiligung bezieht, ist umstritten.
+- Vorschlag EN: Some Christians understand these warnings to mean that people who have truly shared in the saving blessings of Christ can forfeit salvation through deliberate apostasy, pointing especially to the strong descriptions in Hebrews 6:4–5 and 10:29.
+- Vorschlag DE: Manche Christen verstehen diese Warnungen so, dass Menschen, die tatsächlich an den Heilsgaben Christi Anteil hatten, durch bewussten Abfall ihr Heil verlieren könnten. Sie stützen sich besonders auf die starken Beschreibungen in Hebräer 6,4–5 und 10,29.
+- Gewicht: wichtig
+
+### Teil 58, Die warnenden Abschnitte
+- Im Englischen steht: The Reformed view, which fits the whole of Scripture best, is that the warnings describe people who tasted the blessings of the gospel without being truly born again, and that God uses such warnings to keep his true people persevering (Hebrews 6:9).
+- Problem: Die reformierte Position ist vertretbar, doch die Begründung sollte die reale Teilnahme an Segnungen der Bundesgemeinschaft nicht abschwächen. Das Schmecken bedeutet nicht notwendig oberflächliches Probieren (vgl. 2,9). V. 6,9 unterscheidet die beschriebenen Segnungen von solchen, die mit dem Heil verbunden sind; die Funktion der Warnungen als Mittel der Bewahrung wird eher durch 3,12–14, 10,35–39 und die Verheissungen der Bewahrung im ganzen NT gestützt. Der Verfasser will nicht, dass bedrängte Glaubende aus Angst vor einem unwiderruflichen Abfall Christus fernbleiben.
+- Beleg: Hebräer 2,9; 3,12–14; 6,4–12; 10,26–39; Johannes 10,27–29; Bekenntnis 1689, 17.1–3.
+- Vorschlag EN: We understand the warnings to describe the terrible reality of apostasy after substantial participation in the blessings of the Christian community, without final saving union with Christ. Hebrews 6:9 distinguishes blessings that accompany salvation, and God uses real warnings to preserve his people in faith (3:12–14; 10:35–39).
+- Vorschlag DE: Wir verstehen die Warnungen als Beschreibung des schrecklichen Abfalls nach wirklicher Teilhabe an Segnungen der christlichen Gemeinschaft, ohne dass eine rettende Vereinigung mit Christus bestand. Hebräer 6,9 unterscheidet davon die mit dem Heil verbundenen Dinge. Gott gebraucht die ernsthaften Warnungen, um sein Volk im Glauben zu bewahren (3,12–14; 10,35–39).
+- Gewicht: wichtig
+
+### Teil 58, Christus im Hebräerbrief
+- Im Englischen steht: The whole book is about Christ: Son, Creator, priest, sacrifice and King.
+- Problem: Das ist eine treffende Kurzfassung. Einer der grossen pastoralen Gedanken des Buches könnte noch sichtbar werden: Der Sohn ist zugleich der leidende, mitfühlende Bruder und der bleibende Hohepriester, der den Zugang zu Gott eröffnet.
+- Beleg: Hebräer 2,10–18; 4,14–16; 7,25; 10,19–22.
+- Vorschlag EN: The whole book is about Christ: Son, Creator, King, sacrifice and everlasting high priest, through whom we draw near to God.
+- Vorschlag DE: Das ganze Buch handelt von Christus: Sohn, Schöpfer, König, Opfer und ewiger Hoherpriester, durch den wir zu Gott kommen dürfen.
+- Gewicht: kleiner Hinweis
