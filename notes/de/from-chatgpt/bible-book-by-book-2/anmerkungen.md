@@ -303,3 +303,67 @@
 - Vorschlag EN: Isaiah is sometimes called the fifth Gospel because it so richly anticipates Christ. The New Testament identifies Jesus with the suffering Servant who bore our sins (Acts 8:32–35; 1 Peter 2:24).
 - Vorschlag DE: Wegen seiner reichen Verheissungen auf Christus wird Jesaja manchmal das fünfte Evangelium genannt. Das Neue Testament erkennt in Jesus den leidenden Knecht, der unsere Sünden trug (Apostelgeschichte 8,32–35; 1. Petrus 2,24).
 - Gewicht: kleiner Hinweis
+
+### Teil 24, Einleitung und Hintergrund
+- Im Englischen steht: Jeremiah ministered from about 627 to 586 BC, during the final decades of Judah, and saw Jerusalem fall.
+- Problem: Das Anfangsdatum um 627 v. Chr. ist gut begründet. Der Fall Jerusalems 587/586 markiert jedoch nicht das Ende seines Dienstes. Nach der Ermordung Gedaljas sprach Jeremia weiterhin zu den Übriggebliebenen. Er wurde später nach Ägypten gebracht und verkündete auch dort Gottes Wort. Die Angabe ‹forty years› in der Einleitung sollte zu ‹more than forty years› werden; das genaue letzte Jahr ist unbekannt.
+- Beleg: Jeremia 1,1–3; 40–44, besonders 42,7; 43,6–8; 44,1; https://www.thegospelcoalition.org/course/knowing-the-bible-jeremiah/.
+- Vorschlag EN: Jeremiah was called around 627 BC and ministered for more than forty years. He witnessed Jerusalem’s fall in 587/586 BC and prophesied afterwards, both in Judah and in Egypt.
+- Vorschlag DE: Jeremia wurde etwa 627 v. Chr. berufen und wirkte mehr als vierzig Jahre lang. Er erlebte den Fall Jerusalems 587/586 v. Chr. und verkündete auch danach Gottes Wort, in Juda und in Ägypten.
+- Gewicht: wichtig
+
+### Teil 24, Der Aufbau: Die Berufung
+- Im Englischen steht: God appoints Jeremiah as a prophet before he was born, and puts his words in his mouth.
+- Problem: Jeremia 1,5 beschreibt Gottes Bestimmung vor der Geburt; das persönliche Berufungsgespräch und das Bild von Gottes Berührung seines Mundes folgen später. Die Zusammenstellung ist verständlich, aber eine zeitliche Unterscheidung macht die Geschichte klarer. Die Berufung gilt ausdrücklich den Völkern.
+- Beleg: Jeremia 1,4–10.
+- Vorschlag EN: Before Jeremiah was born, God set him apart as a prophet to the nations. When God called him, he put his words in Jeremiah’s mouth.
+- Vorschlag DE: Noch vor Jeremias Geburt bestimmte Gott ihn zum Propheten für die Völker. Als Gott ihn berief, legte er ihm seine Worte in den Mund.
+- Gewicht: kleiner Hinweis
+
+### Teil 24, Der Aufbau: Widerstand und der Fall Jerusalems
+- Im Englischen steht: He writes to the exiles to settle in Babylon and seek its welfare.
+- Problem: Das trifft 29,4–7. Der Brief richtet sich aber zunächst an die bereits nach Babylon Verschleppten, während Jerusalem noch steht (29,1–3). Viele Leser kennen 29,11 als individuelles Erfolgsversprechen. Ein Satz zum langen historischen Horizont (70 Jahre) und zur Hoffnung des ganzen Volkes ist bei einer Einführung besonders hilfreich. Die Erwartung der Rückkehr macht das friedliche Leben in der Fremde nicht zu einem Verzicht auf die Verheissung.
+- Beleg: Jeremia 29,1–14, besonders 7.10–11.
+- Vorschlag EN: He tells the exiles already in Babylon to settle there and seek the city’s welfare. God promises to restore his people after seventy years (Jeremiah 29:7, 10–11), not immediate prosperity for every individual.
+- Vorschlag DE: Den bereits nach Babylon Verschleppten schreibt Jeremia, sie sollen dort heimisch werden und das Wohl der Stadt suchen. Gott verheisst seinem Volk nach siebzig Jahren die Heimkehr (Jeremia 29,7.10–11), nicht jedem Einzelnen sofortiges Wohlergehen.
+- Gewicht: wichtig
+
+### Teil 24, Der Aufbau: Das Trostbuch
+- Im Englischen steht: In the Book of Consolation (30–33) he promises restoration and a new covenant (Jeremiah 31:31–34).
+- Problem: Die ursprünglichen Adressaten des neuen Bundes sind ausdrücklich das Haus Israel und das Haus Juda. Die Wiederherstellungsverheissung darf nicht so zusammengefasst werden, als hätte sie von Anfang an nur die mehrheitlich nichtjüdische Gemeinde bezeichnet. Jesus stiftet den Bund durch seinen Tod; das NT sieht auch gläubige Nichtjuden als Teilhaber an seinen Segnungen. Damit ist die Treue Gottes zu seinen Verheissungen nicht aufgehoben. Die Kernstücke des Bundes fehlen im Überblick: Gottes Gesetz im Herzen, persönliche Gotteserkenntnis und Vergebung.
+- Beleg: Jeremia 31,31–34; Lukas 22,20; Hebräer 8,6–13; 10,15–18; Epheser 2,11–22; Römer 11,17–29.
+- Vorschlag EN: God promises a new covenant with the houses of Israel and Judah: his law written on their hearts, the knowledge of God and the forgiveness of sins (Jeremiah 31:31–34). Through Christ, believers from all nations share in its blessings.
+- Vorschlag DE: Gott verheisst dem Haus Israel und dem Haus Juda einen neuen Bund: sein Gesetz im Herzen, die Erkenntnis Gottes und die Vergebung der Sünden (Jeremia 31,31–34). Durch Christus haben Gläubige aus allen Völkern Anteil an seinen Segnungen.
+- Gewicht: wichtig
+
+### Teil 24, Christus im Buch Jeremia
+- Im Englischen steht: Jesus established the new covenant in his blood at the Last Supper (Luke 22:20).
+- Problem: Das Abendmahl kündigt den neuen Bund an und bezeichnet dessen Grundlage; der Bund wird durch Christi vergossenes Blut im bevorstehenden Opfertod wirksam begründet. Die Formulierung könnte sonst die Mahlhandlung an die Stelle des Kreuzes setzen. Zudem unterscheidet Jeremia selbst ausdrücklich den neuen Bund vom gebrochenen Sinai-Bund.
+- Beleg: Jeremia 31,31–34; Lukas 22,19–20; Hebräer 9,15–22; 10,14–18.
+- Vorschlag EN: At the Last Supper Jesus announced the new covenant, established through his sacrificial death (Luke 22:20; Hebrews 9:15).
+- Vorschlag DE: Beim letzten Abendmahl kündigte Jesus den neuen Bund an, den er durch seinen Opfertod begründete (Lukas 22,20; Hebräer 9,15).
+- Gewicht: wichtig
+
+### Teil 24, Christus im Buch Jeremia
+- Im Englischen steht: He is the righteous Branch of David (Jeremiah 23:5), and like Jeremiah, he wept over Jerusalem and was rejected by his own people.
+- Problem: Die Parallele ist tragfähig (Jeremia klagt über sein Volk und Jerusalem; Jesus weint tatsächlich über die Stadt). Sie ist keine ausdrückliche neutestamentliche Typuszuordnung. Wichtig: ‹his own people› nicht als Verwerfung durch sämtliche Juden verstehen. Jesus, seine Jünger und die erste Gemeinde waren selbst Juden; seine Ablehnung geschah durch viele seiner Zeitgenossen unter Beteiligung der römischen Macht.
+- Beleg: Jeremia 8,18–9,1; 13,17; 23,5–6; Matthäus 16,14; Lukas 19,41–44; Johannes 1,11–12; Apostelgeschichte 4,27.
+- Vorschlag EN: Jesus is the righteous Branch of David (Jeremiah 23:5). Like Jeremiah, he grieved over Jerusalem and suffered rejection, though many of his fellow Jews received him.
+- Vorschlag DE: Jesus ist der gerechte Spross Davids (Jeremia 23,5). Wie Jeremia trauerte er über Jerusalem und erfuhr Ablehnung, obwohl auch viele seiner jüdischen Landsleute ihn annahmen.
+- Gewicht: kleiner Hinweis
+
+### Teil 24, Zur Anbetung
+- Im Englischen steht: Jeremiah shows a God who grieves over his people’s sin, judges them justly, and yet promises to give them a new heart.
+- Problem: Die Aussage über Gottes Trauer hat eine biblische Grundlage (Jeremia 3,19–20; 31,20), auch wenn manche Klageworte in Jeremia nicht eindeutig Gott oder dem Propheten zuzuordnen sind. Gottes Trauer bezeichnet seine heilige, unveränderliche Liebe und nicht menschliche Ohnmacht oder einen Wandel seiner göttlichen Natur. Das neue Herz ist in 24,7 und 32,39 angesprochen; 31,33 betont das Gesetz im Herzen. Die Wendung ‹new heart› ist besonders für Hesekiel charakteristisch.
+- Beleg: Jeremia 24,7; 31,20.33; 32,39–40; Hesekiel 36,26; Bekenntnis von 1689, 2.1.
+- Vorschlag EN: Jeremiah shows God’s holy sorrow over his people’s sin, his righteous judgment and his faithful promise to give them hearts that know and obey him.
+- Vorschlag DE: Jeremia zeigt Gottes heiligen Schmerz über die Sünde seines Volkes, sein gerechtes Gericht und seine treue Verheissung, ihm ein Herz zu schenken, das ihn erkennt und ihm gehorcht.
+- Gewicht: kleiner Hinweis
+
+### Teil 24, Zum Nachdenken
+- Im Englischen steht: Jeremiah stayed faithful though no one listened.
+- Problem: Das rhetorische ‹no one› ist zu absolut. Baruch schrieb Jeremias Worte und las sie öffentlich, einige Beamte schützten ihn, und Ebed-Melech vertraute auf Gott und rettete den Propheten. Die Hauptaussage bleibt: Treue wird nicht an Mehrheiten oder äusserem Erfolg gemessen.
+- Beleg: Jeremia 26,24; 36,4–19; 38,7–13; 39,15–18.
+- Vorschlag EN: Jeremiah stayed faithful though so few heeded his words. How do you measure faithfulness in your own service: by results or by obedience?
+- Vorschlag DE: Jeremia blieb treu, obwohl so wenige auf seine Worte hörten. Woran misst du die Treue in deinem eigenen Dienst: am sichtbaren Erfolg oder am Gehorsam?
+- Gewicht: kleiner Hinweis
