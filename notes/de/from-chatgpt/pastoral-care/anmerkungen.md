@@ -64,3 +64,60 @@
 **EN** On the way there you may wonder what you could possibly say. Remember that the good shepherd knows this person by name (John 10:3, 14). You can begin with a simple question. ‘Would you like to talk, or shall I just sit with you for a while?’
 
 **DE** Vielleicht fragst du dich auf dem Weg zum ersten Besuch, was du überhaupt sagen sollst. Denk daran, dass der gute Hirte diesen Menschen mit Namen kennt (Johannes 10,3.14). Du kannst ganz einfach fragen: ‹Möchtest du erzählen, oder soll ich eine Weile still bei dir sitzen?›
+
+## Teil 1 – Wie ein Besuch guttun kann
+
+### Teil 1, Wie ein Besuch guttun kann
+- Im Englischen steht: Presence matters more than words; Job’s friends did best in the seven days they sat silent (Job 2:13).
+- Problem: Die Wertung did best ist nachvollziehbar, steht so aber nicht im Text. Die Freunde kommen gemeinsam, weinen und setzen sich zu Hiob auf die Erde. Sie schweigen ihm gegenüber, weil sie die Grösse des Schmerzes sehen. Hiob selbst eröffnet das Gespräch mit seiner Klage. Gottes spätere Zurechtweisung betrifft ihr Reden über ihn. Der Trost liegt im genauen Hinsehen und im Warten auf Hiobs Worte, nicht in einer Regel, wie lange Schweigen gut ist.
+- Beleg: Hiob 2,11–13, 3,1–3 und 42,7–9, vgl. Römer 12,15.
+- Vorschlag: EN When Job’s friends saw how deeply he was suffering, they sat on the ground with him for seven days and nights without saying a word to him. Job was the first to speak. Sometimes the kindest thing you can do is stay and let the other person begin. DE Als Hiobs Freunde sahen, wie gross sein Schmerz war, sassen sie sieben Tage und Nächte bei ihm auf der Erde, ohne ein Wort zu ihm zu sagen. Hiob sprach zuerst. Manchmal ist es das Liebevollste, einfach dazubleiben und zu warten, bis der andere selbst zu erzählen beginnt.
+- Gewicht: wichtig
+
+### Teil 1, Vor dem Besuch
+- Im Englischen steht: Go in pairs where wise, especially when visiting someone of the opposite sex.
+- Problem: Die Einschränkung where wise ist wichtig. Ein vereinbarter Besuch zu zweit kann beiden Sicherheit geben. Eine unangekündigte zweite Person kann aber ein vertrauliches Gespräch verhindern. Alleinstehende sollten weder als besonderes Risiko gelten noch länger auf Besuch warten, weil sich kein Zweiter findet. Nach den Wünschen des Besuchten fragen und die Schutzregeln der Gemeinde beachten.
+- Beleg: Praktische Abwägung im Sinne von Philipper 2,4 und 1. Timotheus 5,1–2. Die Stellen schreiben keine feste Besucherzahl vor.
+- Vorschlag: EN When a visit in pairs seems wise, particularly with someone of the opposite sex, agree beforehand who will come. Ask what would put the person at ease. Make sure people who live alone are not the ones who get the fewest visits. DE Wenn ein Besuch zu zweit sinnvoll ist, besonders bei jemandem vom anderen Geschlecht, vereinbart vorher, wer mitkommt. Frag, was dem anderen die Begegnung erleichtern würde. Achte darauf, dass gerade Menschen, die allein leben, regelmässig Besuch bekommen.
+- Gewicht: wichtig
+
+### Teil 1, Während des Besuchs
+- Im Englischen steht: Avoid “Everything happens for a reason” or stories about someone else’s illness.
+- Problem: Der Rat ist gut. Gerade in einer reformierten Studie hilft die Unterscheidung zwischen dem Vertrauen auf Gottes Vorsehung und dem Anspruch, seinen konkreten Grund für ein Leiden zu kennen. Römer 8 gibt dem Leidenden Raum zum Seufzen und verweist auf Christi Fürbitte. Das ist mehr als ein allgemeiner Hinweis auf einen verborgenen Sinn.
+- Beleg: Hiob 42,7, Römer 8,22–29.34–39, Johannes 9,1–3.
+- Vorschlag: EN Trusting God does not mean we know why this has happened. If someone asks why, it is all right to say, ‘I don’t know. I’m so sorry you’re going through this. I’m here with you.’ DE Gott zu vertrauen heisst nicht, dass wir wissen, warum gerade das geschehen ist. Wenn jemand nach dem Warum fragt, darfst du sagen: ‹Ich weiss es nicht. Es tut mir so leid, was du gerade durchmachst. Ich bleibe bei dir.›
+- Gewicht: wichtig
+
+### Teil 1, Dauer des Besuchs
+- Im Englischen steht: Fifteen to thirty minutes in hospital is usually plenty.
+- Problem: Die Angabe ist als Orientierung brauchbar, nicht als Mindestdauer oder medizinische Empfehlung. Die Einleitung ist mit is short strenger als dieser Absatz. An einem schweren Tag reichen vielleicht wenige Minuten. Wer auf einen Besuch gewartet hat, wünscht sich womöglich längere Gesellschaft. Auch die Besuchsregeln der Station spielen eine Rolle.
+- Beleg: Praktischer Richtwert der Vorlage. [NHS, Visiting someone in hospital](https://www.nhs.uk/nhs-services/hospitals/going-into-hospital/visiting-someone-in-hospital/) zu örtlichen Regeln und Besuchszeiten, nicht als Beleg für eine feste Minutenzahl.
+- Vorschlag: EN In hospital, fifteen to thirty minutes is often enough, and sometimes five minutes is plenty. Make it easy for the person to end the visit. ‘Would you like me to stay a little longer, or would you rather rest now?’ DE Im Spital genügen oft 15 bis 30 Minuten, manchmal auch fünf. Mach es dem anderen leicht, den Besuch zu beenden. ‹Soll ich noch ein wenig bleiben, oder möchtest du dich jetzt lieber ausruhen?›
+- Gewicht: kleiner Hinweis
+
+### Teil 1, Nach dem Besuch
+- Im Englischen steht: Tell the elders or care team what help is needed, keeping confidences.
+- Problem: Zwischen Hilfe organisieren und Vertrauliches bewahren liegt eine konkrete Frage, die sich noch vor dem Abschied klären lässt. Jemand kann einen Fahrdienst wünschen, ohne dass die Diagnose bekannt wird. Bei Gefahr oder möglicher Straftat darf die normale Rückfrage den Schutz nicht verzögern. Die Ausnahme sollte in Teil 7 selbst erklärt werden.
+- Beleg: Sprüche 11,13, vgl. Teil 7 dieser Studie.
+- Vorschlag: EN Before leaving, agree on what help is wanted and what you may tell whom. ‘May I ask the visiting team to arrange a lift for Friday? They don’t need to know why you’re going.’ DE Kläre vor dem Abschied, welche Hilfe erwünscht ist und wem du was sagen darfst. ‹Darf ich den Besuchsdienst bitten, für Freitag eine Fahrt zu organisieren? Den Grund brauche ich nicht zu nennen.›
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+#### Wenn dir die Worte zum Beten fehlen
+
+**EN** Ask, ‘Would you like me to pray with you before I go?’ If the answer is yes, a few words are enough. ‘Lord Jesus, you know how hard the nights are for Ruth. Please give her rest tonight and help her know that you are near. Amen.’
+
+**DE** Frag: ‹Möchtest du, dass ich vor dem Gehen noch mit dir bete?› Wenn der andere das möchte, reichen wenige Worte. ‹Herr Jesus, du weisst, wie schwer die Nächte für Ruth sind. Schenk ihr heute Nacht Ruhe und lass sie spüren, dass du ihr nahe bist. Amen.›
+
+#### Wenn der Besuch heute zu viel ist
+
+**EN** A cancelled visit need not be the end of your care. You might write, ‘You don’t need to reply. I’ll be thinking of you today and will ask again on Friday if you’d like a visit.’
+
+**DE** Auch wenn der Besuch heute zu viel ist, kannst du für den anderen da sein. Schreib ihm zum Beispiel: ‹Du brauchst nicht zu antworten. Ich denke heute an dich und frage am Freitag wieder, ob du gern Besuch hättest.›
+
+#### Wenn das Gespräch mitten in der Klage abbricht
+
+**EN** You do not have to find a bright ending to every conversation. Paul tells us that Christ himself intercedes for us (Romans 8:34). When you leave the room, his care continues.
+
+**DE** Du musst nicht jedem Gespräch eine fröhliche Wendung geben. Paulus erinnert uns daran, dass Christus selbst für uns eintritt (Römer 8,34). Wenn du aus dem Zimmer gehst, hört seine Fürsorge nicht auf.
