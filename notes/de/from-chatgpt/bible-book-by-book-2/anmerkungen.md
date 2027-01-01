@@ -775,3 +775,59 @@
 - Vorschlag EN: Jesus pointed to the sign of Jonah: as Jonah was in the fish for three days and three nights, so the Son of Man would be in the heart of the earth (Matthew 12:39–41). The people of Nineveh repented at Jonah’s preaching; someone greater than Jonah was now among his hearers.
 - Vorschlag DE: Jesus wies auf das Zeichen Jonas hin: Wie Jona drei Tage und drei Nächte im Fisch war, so würde der Sohn des Menschen drei Tage und drei Nächte im Herzen der Erde sein (Matthäus 12,39–41). Die Menschen von Ninive kehrten auf Jonas Predigt hin um. Nun stand einer vor Jesu Hörern, der grösser war als Jona.
 - Gewicht: wichtig
+
+### Teil 33, Der Hintergrund
+- Im Englischen steht: Micah came from a small town in Judah and prophesied from about 735 to 700 BC.
+- Problem: Die Datierung ist plausibel. Micha nennt seinen Heimatort ausdrücklich: Morescheth (traditionell mit Morescheth-Gath verbunden) in Juda. Micha 1,1 nennt die Könige Jotham, Ahas und Hiskia; je nach Chronologie und Verteilung der Orakel lässt sich der Dienst auch etwas früher ansetzen oder länger verstehen. Jeremia 26,18 bezeugt seine Verkündigung unter Hiskia. Das genaue Anfangs- und Endjahr bleibt offen.
+- Beleg: Micha 1,1.14; Jeremia 26,18–19; 2. Könige 15,32–20,21.
+- Vorschlag EN: Micah came from Moresheth in Judah. He prophesied in the latter half of the eighth century BC, during the reigns of Jotham, Ahaz and Hezekiah.
+- Vorschlag DE: Micha stammte aus Morescheth in Juda. Er wirkte in der zweiten Hälfte des achten Jahrhunderts v. Chr. zur Zeit Jothams, Ahas’ und Hiskias als Prophet.
+- Gewicht: kleiner Hinweis
+
+### Teil 33, Der Aufbau: Gericht und ein Überrest
+- Im Englischen steht: Samaria and Jerusalem will fall because of idolatry and the theft of land from the poor.
+- Problem: Der Zusammenhang trifft. Samaria fiel 722/721 v. Chr., Jerusalem erst 587/586 v. Chr.; zur Zeit Hiskias unterblieb das angekündigte Gericht über Zion. Jeremia 26,17–19 führt gerade Michas Warnung als Beispiel dafür an, dass Hiskias Gottesfurcht und Gebet mit der Abwendung des angedrohten Gerichts verbunden waren. Der Leser sollte nicht annehmen, beide Städte fielen unmittelbar in demselben Feldzug oder zu Michas Lebzeiten.
+- Beleg: Micha 1,5–9; 2,1–2; 3,12; 2. Könige 17,3–6; 19,32–36; 25,1–10; Jeremia 26,17–19.
+- Vorschlag EN: Micah announces judgment on Samaria and Jerusalem because of idolatry and oppression. Samaria falls, but God spares Jerusalem in Hezekiah’s day; later judgment does come. Yet God promises to gather a remnant.
+- Vorschlag DE: Micha kündigt Samaria und Jerusalem wegen ihres Götzendienstes und ihrer Unterdrückung der Schwachen das Gericht an. Samaria fällt, doch zur Zeit Hiskias verschont Gott Jerusalem; später kommt auch dort das Gericht. Und doch verheisst Gott, einen Überrest zu sammeln.
+- Gewicht: kleiner Hinweis
+
+### Teil 33, Der Aufbau: Korrupte Leiter und ein kommender König
+- Im Englischen steht: A ruler will come from Bethlehem, “whose coming forth is from of old, from ancient days” (Micah 5:2).
+- Problem: Das Zitat ist korrekt und in der Elberfelder besonders altertümlich formuliert. Ausgänge bezeichnet hier die Herkunft bzw. das Hervorkommen des angekündigten Herrschers; von der Urzeit und den Tagen der Ewigkeit her kann den ewigen Ursprung bezeichnen, aber auch weit zurückliegende Zeiten, insbesondere Davids alte Königslinie. Die Wendung sollte im Lesetext verständlich gemacht werden. Die Verheissung an Bethlehem ist durch den unmittelbaren Zusammenhang mit David und die Hirtenaufgabe des Herrschers geprägt.
+- Beleg: Micha 5,2–5; 7,14.20; 1. Samuel 16,1–13; 2. Samuel 7,12–16; Matthäus 2,5–6. Vgl. die Auslegungsalternativen in https://study.bible.org/article/22369.
+- Vorschlag EN: A ruler will come from Bethlehem whose origins reach back to ancient times (Micah 5:2), recalling God’s ancient promise to David’s house.
+- Vorschlag DE: Aus Bethlehem wird ein Herrscher kommen, dessen Herkunft weit zurückreicht (Micha 5,2). Darin klingt Gottes alte Verheissung an das Haus Davids an.
+- Gewicht: kleiner Hinweis
+
+### Teil 33, Der Aufbau: Gottes Anklage und sein Erbarmen
+- Im Englischen steht: God brings a lawsuit against his people: “what does the LORD require of you but to do justice, and to love kindness, and to walk humbly with your God?” (Micah 6:8).
+- Problem: Der Ausdruck Rechtsstreit ist für die Form des Bundesprozesses passend. In 6,1–5 erinnert Gott aber zuerst an seine rettenden Taten und lässt seinem Volk Gelegenheit zu antworten. Verse 6–8 stellen die immer grösser werdenden Opferangebote dem bereits bekannten Willen Gottes gegenüber. Ohne diesen Rahmen kann 6,8 als moralische Kurzformel zur Selbsterlösung missverstanden werden. Gerechtigkeit, Güte und demütiges Leben sind die Antwort des von Gott geretteten Bundesvolkes, kein Ersatz für Christi Sühnopfer.
+- Beleg: Micha 6,1–8; 2. Mose 20,2; 5. Mose 10,12–15; Epheser 2,8–10.
+- Vorschlag EN: In a covenant lawsuit God reminds his people of his saving acts (Micah 6:1–5). Extravagant offerings cannot replace the justice, faithful love and humble walk with God that he requires (Micah 6:6–8).
+- Vorschlag DE: In einem Rechtsstreit mit seinem Bundesvolk erinnert Gott an seine rettenden Taten (Micha 6,1–5). Noch so grosse Opfer können die Gerechtigkeit, treue Güte und das demütige Leben mit Gott nicht ersetzen, die er fordert (Micha 6,6–8).
+- Gewicht: wichtig
+
+### Teil 33, Christus im Buch Micha
+- Im Englischen steht: The scribes quoted Micah 5:2 to tell Herod where the Christ would be born (Matthew 2:5–6).
+- Problem: In Matthäus 2,4 sind es die Hohenpriester und Schriftgelehrten, die Herodes befragt. Ihre Antwort greift Micha 5,2 auf, formuliert Bethlehem aber nicht mehr als zu klein, sondern als keineswegs die geringste unter Judas Fürsten. Der hinzugefügte Hirtenausdruck erinnert an 2. Samuel 5,2. Die Zitatform macht die davidische Königserwartung besonders deutlich und ist keine mechanische Wiedergabe des hebräischen Textes.
+- Beleg: Micha 5,2.4; Matthäus 2,4–6; 2. Samuel 5,2.
+- Vorschlag EN: When Herod asked the chief priests and scribes where the Christ would be born, they answered from Micah 5:2, drawing also on David’s commission to shepherd Israel (Matthew 2:4–6; 2 Samuel 5:2).
+- Vorschlag DE: Als Herodes die Hohenpriester und Schriftgelehrten fragte, wo der Christus geboren werden sollte, antworteten sie mit Micha 5,2. Ihre Worte greifen auch Davids Auftrag auf, Israel zu weiden (Matthäus 2,4–6; 2. Samuel 5,2).
+- Gewicht: kleiner Hinweis
+
+### Teil 33, Christus im Buch Micha
+- Im Englischen steht: Christ is the ruler from Bethlehem whose origin is eternal, and the shepherd who brings peace.
+- Problem: Die ewige Präexistenz Christi gehört zum gesicherten biblischen Zeugnis. Micha 5,2 allein beweist sie aber nicht zwingend: Die hebräischen Zeitangaben können auch die lange zurückliegende Herkunft der davidischen Dynastie bezeichnen (vgl. Micha 7,14.20). Matthäus 2 betont ausdrücklich Bethlehem und den königlichen Hirten, nicht Jesu Präexistenz. Es ist besser, die sichere Lehraussage auf das ganze NT zu gründen und die alttestamentliche Verheissung in ihrem historischen Sinn zu respektieren.
+- Beleg: Micha 5,2–5; 7,14.20; Matthäus 2,5–6; Johannes 1,1–3.14; 8,58; 17,5; Hebräer 1,2–3.
+- Vorschlag EN: Jesus fulfils Micah’s promise of the Davidic ruler from Bethlehem, who shepherds his people and brings peace. The New Testament reveals that this promised King is himself the eternal Son of God (John 1:1–3, 14).
+- Vorschlag DE: Jesus erfüllt Michas Verheissung des Herrschers aus Davids Linie, der aus Bethlehem kommt, sein Volk weidet und Frieden bringt. Das Neue Testament offenbart uns, dass dieser verheissene König selbst der ewige Sohn Gottes ist (Johannes 1,1–3.14).
+- Gewicht: wichtig
+
+### Teil 33, Zur Anbetung
+- Im Englischen steht: Micah ends with a God who delights in steadfast love and casts our sins into the depths of the sea.
+- Problem: Die wunderbare Aussage darf bleiben. Der Abschluss nennt ausdrücklich auch den Überrest des Erbteils und Gottes Treue zu seinem Eid an Jakob und Abraham. Damit beruht die Hoffnung auf Vergebung nicht bloss auf einem allgemeinen göttlichen Wohlwollen, sondern auf seiner Treue zu seinen Bundesverheissungen. In Christus haben auch die Gläubigen aus den Völkern Anteil am verheissenen Segen, ohne dass Israels ursprünglicher Bezug verschwindet.
+- Beleg: Micha 7,18–20; 1. Mose 12,3; 22,16–18; Lukas 1,72–75; Galater 3,8.14.29; Römer 11,28–29.
+- Vorschlag EN: Micah ends in wonder at the God who forgives the sins of his people and remains faithful to his promises to Jacob and Abraham. There is no one like him.
+- Vorschlag DE: Micha endet im Staunen über den Gott, der die Sünden seines Volkes vergibt und seinen Verheissungen an Jakob und Abraham treu bleibt. Niemand ist wie er.
+- Gewicht: wichtig
