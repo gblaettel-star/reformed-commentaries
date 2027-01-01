@@ -594,3 +594,103 @@
 **EN** In Bern it was a Reformed government that persecuted Anabaptist women and men. In parts of Austria Protestant families kept Bibles hidden and handed them down to their children. Christ also built his church through those who kept a book safe so that someone else could read it.
 
 **DE** In Bern war es eine reformierte Regierung, die Täuferinnen und Täufer verfolgte. In Teilen Österreichs hielten evangelische Familien Bibeln versteckt und gaben sie an ihre Kinder weiter. Christus baute seine Kirche auch durch Menschen, die ein Buch in Sicherheit brachten, damit andere darin lesen konnten.
+
+## Teil 7 – Die grossen Erweckungen (1700–1850)
+
+### Teil 7, Der Zustand vor der Erweckung
+- Im Englischen steht: Before it, church membership in America was declining, the Lord’s Supper was rarely kept, and many sermons had become moral essays.
+- Problem: Für die ganze englischsprachige Welt sind der behauptete Verfall und für alle Kolonien sinkende Mitgliederzahlen, seltene Abendmahlsfeiern und der Anteil moralistischer Predigten nicht belegt. Falls die Bergleute auf Whitefield zielen, lag Kingswood bei Bristol in England. Wales hatte eine eigene Erweckung.
+- Beleg: [Library of Congress](https://www.loc.gov/exhibits/religion/rel02), [Methodist Heritage, Kingswood](https://media.methodist.org.uk/media/documents/heritage-news-spring-2014.pdf#page=4), [Nationalbibliothek von Wales, Howell Harris](https://archives.library.wales/index.php/harris-howell-1714-1773%3Bisaar?sf_culture=en).
+- Vorschlag: EN In the 1730s people in places as different as Northampton in Massachusetts and the Welsh countryside began to ask with fresh urgency how they could be saved. Near Bristol George Whitefield preached outdoors to miners. DE In den 1730er-Jahren fragten Menschen in Northampton in Massachusetts und auf dem Land in Wales mit neuer Dringlichkeit, wie sie gerettet werden könnten. Bei Bristol predigte George Whitefield unter freiem Himmel vor Bergleuten.
+- Gewicht: wichtig
+
+### Teil 7, Wer kann Bekehrungen zählen?
+- Im Englischen steht: After it, tens of thousands had been truly converted, churches had been planted, Princeton had been founded to train ministers, and American Christianity had changed for good.
+- Problem: Bekenntnisse und länger sichtbare Veränderungen sind beobachtbar, der innere Stand von Zehntausenden nicht. Das widerspricht der eigenen Mahnung zur Prüfung. Hunderte in Northampton sind als zeitgenössische Einschätzung vertretbar. Princeton ist der heutige Name der Hochschule.
+- Beleg: [Northampton 1734–35](https://www.loc.gov/exhibits/religion/rel02), [Schätzung](https://www.desiringgod.org/articles/uncommon-wife-of-revival), [College of New Jersey, 1746](https://slavery.princeton.edu/stories/founding-trustees), 2. Timotheus 2,19 und Matthäus 7,16–23.
+- Vorschlag: EN Edwards believed that hundreds had come to faith in Northampton. New congregations formed, and supporters of the revival founded the College of New Jersey, now Princeton University, in 1746 to train ministers. DE Edwards war überzeugt, dass in Northampton Hunderte zum Glauben gekommen waren. Neue Gemeinden entstanden. Um Pastoren auszubilden, gründeten Freunde der Erweckung 1746 das College of New Jersey, die heutige Universität Princeton.
+- Gewicht: wichtig
+
+### Teil 7, Der Zusammenhang von Römer 11
+- Im Englischen steht: Edwards preached in the spirit of Paul’s words, “Note then the kindness and the severity of God” (Romans 11:22).
+- Problem: Die Predigt in Enfield am 8. Juli 1741 geht von 5. Mose 32,35 aus. Römer 11,22 ist der Vergleich des Autors. Paulus warnt Heidenchristen, die sich über herausgebrochene Zweige erheben. Vers 23 öffnet den Blick für Gottes Erbarmen mit Israel. Das passt besonders zur Warnung vor geistlichem Hochmut.
+- Beleg: [Predigt einschliesslich Schlussappell](https://www.ccel.org/ccel/edwards/sermons/files/sinners.html), Römer 11,17–24. Das Teilzitat entspricht der Projektdatei.
+- Vorschlag: EN Edwards ended his warning with an urgent invitation to come to Christ. Paul’s warning in Romans 11:22 also speaks to those who think a spiritual privilege makes them superior to others, in this case Gentiles looking down on Israel. DE Edwards schloss seine Warnung mit einer dringenden Einladung zu Christus. In Römer 11,22 warnt Paulus Menschen, die sich wegen eines geistlichen Vorrechts anderen überlegen fühlen. Hier sind es Christen aus den Völkern, die auf Israel herabsehen.
+- Gewicht: wichtig
+
+### Teil 7, Edwards und Venus
+- Im Englischen steht: Genuine revival always produces humility; false revival produces pride, the sense of having had an experience others lack.
+- Problem: Ausgerechnet beim Massstab der Lebensführung fehlt die schwerwiegendste Gegenfrage. Edwards hielt selbst Menschen in Sklaverei. Die erhaltene Quittung nennt Venus und ihr ungefähres Alter. Ein pauschales Urteil über Edwards’ Bekehrung folgt daraus ebenso wenig wie eine Entschuldigung seiner Tat.
+- Beleg: [Historic Northampton, Kaufbeleg von 1731 und Transkription, S. 28](https://historicnorthampton.org/wp-content/uploads/teaching_slavery_freedom_through_primary_sources_full.pdf#page=28), [Princeton](https://slavery.princeton.edu/stories/princeton-and-slavery-holding-the-center), [Religious Affections, III, Zeichen VI und XII](https://www.ccel.org/ccel/edwards/affections/affections.html).
+- Vorschlag: EN Edwards himself bought an enslaved girl named Venus in 1731. She was about fourteen. How searching is our test of spiritual fruit if we never ask how a preacher treats the people over whom he has power? DE Edwards selbst kaufte 1731 ein versklavtes Mädchen namens Venus. Sie war etwa vierzehn Jahre alt. Wie gründlich prüfen wir geistliche Frucht, wenn wir nie fragen, wie ein Prediger mit den Menschen umgeht, über die er Macht hat?
+- Gewicht: wichtig
+
+### Teil 7, Whitefields Stimme
+- Im Englischen steht: Benjamin Franklin, no Christian, attended his Philadelphia meetings and calculated that his voice could reach thirty thousand people in the open air.
+- Problem: Franklin ging in Philadelphia rückwärts, bis er die Stimme nicht mehr deutlich verstand, und schätzte die mögliche Menge in einem Halbkreis auf mehr als 30 000. Keine Zählung. Das abschliessende Urteil über seinen Glauben, der weltweite Rekord und das David Garrick zugeschriebene ‹Mesopotamia› sind so nicht gesichert. Die Anekdote streichen.
+- Beleg: [Franklin, Autobiography, Market Street](https://www.gutenberg.org/cache/epub/20203/pg20203-images.html), [dreizehn Überfahrten](https://www.churchsociety.org/wp-content/uploads/2021/05/Cman_126_1_Melton.pdf#page=5), [Lebensdaten](https://www.georgiaencyclopedia.org/articles/arts-culture/george-whitefield-1714-1770).
+- Vorschlag: EN In Philadelphia Benjamin Franklin walked away from Whitefield as he preached to see how far his voice carried. He estimated that more than thirty thousand people could have heard him under favourable conditions. DE In Philadelphia entfernte sich Benjamin Franklin beim Predigen Schritt für Schritt von Whitefield, um die Reichweite seiner Stimme zu prüfen. Er schätzte, dass ihn unter günstigen Bedingungen über dreissigtausend Menschen hätten hören können.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Mehr als ein blinder Fleck
+- Im Englischen steht: He was also, to the church’s shame, a slaveholder who campaigned for slavery to be permitted in Georgia: a sober reminder that God’s greatest servants can be gravely wrong.
+- Problem: Die Vorlage benennt Whitefields Einsatz für die Legalisierung zu Recht. Die Nutzniesser und der Preis für die Betroffenen gehören in die Anwendung. Die Schlussfrage sollte beide Prediger betreffen.
+- Beleg: [Christian History, Whitefield und Georgia](https://christianhistoryinstitute.org/uploaded/50cf7fab039903.84269873.pdf#page=45), [Edwards](https://historicnorthampton.org/wp-content/uploads/teaching_slavery_freedom_through_primary_sources_full.pdf#page=28), Jakobus 2,1–9.
+- Vorschlag: EN Whitefield wanted enslaved labour to finance his orphanage. Whose suffering do we tolerate because a ministry we value benefits from it? What would it cost us to put that right? DE Whitefield wollte mit der Arbeit versklavter Menschen sein Waisenhaus finanzieren. Wessen Leid nehmen wir hin, weil es einem Dienst zugutekommt, der uns am Herzen liegt? Was würde es uns kosten, dieses Unrecht zu beenden?
+- Gewicht: wichtig
+
+### Teil 7, Wesleys Reisen
+- Im Englischen steht: He went on to ride a quarter of a million miles on horseback, preach some forty thousand sermons and organise the Methodist movement, which became for a time the largest Protestant denomination in America.
+- Problem: Die Zahlen sind Grössenordnungen. Nicht jede Meile ist als Ritt nachgewiesen. Beim Rang in Amerika ist zwischen der methodistischen Kirchenfamilie und einer einzelnen Organisation zu unterscheiden. Die Erwählung war ein zentraler Streitpunkt, nicht der einzige.
+- Beleg: [Reiseschätzung, dort 42 000 Predigten](https://christianhistoryinstitute.org/magazine/article/start-the-presses), [Methodisten um 1850](https://www.weinreblaw.com/app/download/16263323/2020-02-04%2B-%2BFaith-Based%2BDispute%2BResolution%2BCLE%2BCourse%2BMaterials%2B-%2BNYCLA%2BADR%2BCLE.pdf#page=56), [Wesleys Predigt auf Whitefields Tod](https://wesley.nnu.edu/john-wesley/the-sermons-of-john-wesley-1872-edition/sermon-53-on-the-death-of-the-rev-mr-george-whitefield/).
+- Vorschlag: EN Wesley is estimated to have travelled some 250,000 miles, much of the way on horseback, and to have preached about 40,000 times. By the mid-nineteenth century Methodists were the largest Protestant family in the United States. DE Wesley legte schätzungsweise 250 000 Meilen zurück, vielfach zu Pferd, und predigte rund 40 000 Mal. Um die Mitte des 19. Jahrhunderts bildeten die Methodisten die grösste protestantische Kirchenfamilie der USA.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Carey und die Anfänge der Mission
+- Im Englischen steht: His 1792 Enquiry into the Obligations of Christians to Use Means for the Conversion of the Heathens launched the modern missionary movement.
+- Problem: Die Schrift gab der baptistischen Missionsgesellschaft entscheidenden Anstoss. Die Brüdergemeine war längst missionarisch tätig. Der häufig John Ryland zugeschriebene Zwischenruf ist kein gesichertes Wortprotokoll. Auch die längere Fassung des Leitspruchs sollte als Überlieferung gelten. Gottes Souveränität allein begründet keinen konkreten Missionsauftrag. Christus erteilt ihn.
+- Beleg: [Schrift von 1792](https://careycenter.wmcarey.edu/enquiry/enquiry.html), [Boston University](https://www.bu.edu/missiology/missionary-biography/c-d/carey-william-1761-1834/), [Überlieferung zum Zwischenruf, Anm. 93](https://www.bucer.de/fileadmin/dateien/Dokumente/Buecher/978-3-86269-060-2.pdf#page=101), [Nottingham, 30. Mai 1792](https://careycenter.wmcarey.edu/expect/), Matthäus 28,18–20 und Römer 10,13–17.
+- Vorschlag: EN Other Protestants had already sent missionaries overseas. In 1792 Carey helped his fellow Baptists see that Christ’s command to make disciples applied to them as well. Trusting God to give faith gave them reason to go. DE Andere Protestanten hatten bereits Missionare nach Übersee gesandt. 1792 half Carey seinen baptistischen Glaubensgeschwistern zu erkennen, dass Jesu Auftrag, Menschen zu Jüngern zu machen, auch ihnen galt. Im Vertrauen darauf, dass Gott Glauben schenkt, machten sie sich auf den Weg.
+- Gewicht: wichtig
+
+### Teil 7, Spurgeon und die Zeitgrenze
+- Im Englischen steht: The Metropolitan Tabernacle held six thousand, with thousands more turned away.
+- Problem: Spurgeons Londoner Wirken liegt nach 1850. Die Bibliothek nennt 5600 Sitzplätze. 6000 als Gesamtkapazität ist plausibel. Für Tausende regelmässig Abgewiesene fehlt mir ein unabhängiger Nachweis. Spurgeon hatte Mitstreiter. Die Kontroverse als medizinische Ursache seines frühen Todes wäre nicht belegt.
+- Beleg: [Spurgeon Library](https://www.spurgeon.org/about), [erste Predigt](https://www.spurgeon.org/blog/christ-is-precious), [Kontroverse](https://www.spurgeon.org/blog/why-spurgeon-refused-to-name-names-in-the-downgrade-controversy), [Baptist Quarterly](https://www.gospelstudies.org.uk/biblicalstudies/pdf/bq/28-4_146.pdf#page=10).
+- Vorschlag: EN The story reaches beyond 1850. In 1861 the Metropolitan Tabernacle opened in London with 5,600 seats. Spurgeon later left the Baptist Union over what he believed was a departure from the gospel. Others shared his concerns. DE Die Geschichte reicht über 1850 hinaus. 1861 öffnete in London das Metropolitan Tabernacle mit 5600 Sitzplätzen seine Türen. Später verliess Spurgeon den Baptistenbund, weil er eine Abkehr vom Evangelium sah. Andere teilten seine Sorge.
+- Gewicht: wichtig
+
+### Teil 7, Wie lange wurde gebetet?
+- Im Englischen steht: The great revivals were bathed in it: the Moravian prayer watch at Herrnhut, begun in 1727, which ran for a hundred years, and the concerts of prayer Edwards urged, which helped prepare for the revivals and missionary movement of the 1790s.
+- Problem: Die Brüdergemeine sagt ungefähr hundert Jahre und beschreibt eine Praxis in vielen Gemeinden. Kein Nachweis für jede Stunde in Herrnhut. Edwards griff schottische Anregungen auf. Ein Zusammenhang über John Sutcliff ist greifbar, ein Automatismus nicht.
+- Beleg: [Brüdergemeine](https://www.moravian.org/southern/2026/01/unity-prayer-watch/), [Edwards, An Humble Attempt](https://content.www.wellcomecollection.org/works/hqxj59vg), [Haykin zu Sutcliff und 1784](https://cdn.sbts.edu/documents/icw/haykin2.enclosedgardensfull.pdf#page=14).
+- Vorschlag: EN In 1727 women and men in Herrnhut began taking turns to pray day and night. Moravian congregations kept up this practice for about a century. Edwards encouraged churches to agree on times to pray together for revival. DE 1727 begannen Frauen und Männer in Herrnhut, einander Tag und Nacht im Gebet abzulösen. Gemeinden der Brüderunität pflegten diesen Brauch rund ein Jahrhundert lang. Edwards ermutigte Gemeinden, feste Zeiten zu vereinbaren, um gemeinsam um Erweckung zu beten.
+- Gewicht: wichtig
+
+### Quellenprüfung
+
+- [Edwards, deutscher Buchtitel](https://www.evangelium21.net/media/198/buchauszug-sind-religioese-gefuehle-zuverlaessige-anzeichen-fuer-wahren-glauben). Die Rangurteile zu Edwards und seinem Werk sind Wertungen. [Whitefield](https://www.georgiaencyclopedia.org/articles/arts-culture/george-whitefield-1714-1770) und [Predigtweise](https://www.churchsociety.org/wp-content/uploads/2021/05/Cman_126_1_Melton.pdf#page=5). Einzelne Tränenmotive und genaue Menschenmengen bei jeder Predigt sind nicht nachprüfbar.
+- [John Wesley, Aldersgate Street, 24. Mai 1738 und Luthers Vorrede](https://www.umc.org/content/glossary-aldersgate). Eigene Übersetzung von ‹strangely warmed›. [Charles Wesley, über 6000 Lieder](https://www.umc.org/en/content/complete-answers-to-the-united-methodist-advent-and-christmas-quiz), [Liedbeispiele](https://christianhistoryinstitute.org/magazine/article/wesley-joyful-sound), [O for a Thousand Tongues](https://www.hymnary.org/text/o_for_a_thousand_tongues_to_sing_my?extended=true), [Weihnachtslied](https://www.umc.org/en/content/stories-behind-the-songs-of-charles-wesley-get-your-spirit-in-shape-ep-130). Gebräuchliche englische Liedtitel beibehalten. Heutige Fassungen müssen nicht in jedem Wort von Wesley stammen.
+- [Careys Lebensdaten, Herkunft, Schuhmacherlehre und Sprachen](https://careycenter.wmcarey.edu/bios/wc-dnb-1887.htm). Dass Carey jede Sprache ganz ohne Hilfe lernte, bleibt offen. [Erstausgabe](https://careycenter.wmcarey.edu/enquiry/enquiry.html), keine gesicherte deutsche Buchausgabe gefunden. [Reise 1793 und Leben in Indien](https://christianhistoryinstitute.org/uploaded/50cf7f6c8edab1.22614948.pdf#page=26), [Dorothy Carey, gestorben 1807](https://careycenter.wmcarey.edu/obits/epitaph.htm), [Bengalische Bibel 1809](https://www.wmcarey.edu/_assets/documents/alumni/magazine/2011spring.pdf#page=12). Vierzig Jahre beschreiben ungefähr die Zeit in Indien, nicht die Übersetzungsdauer. Die Brüdergemeine sandte [bereits 1732](https://www.moravian.org/mission/about/) Missionare aus.
+- [Spurgeon, Biografie](https://www.spurgeon.org/blog/who-is-charles-haddon-spurgeon), [Krankheiten](https://document.desiringgod.org/charles-spurgeon-en.pdf?ts=1609951214#page=19), [Tod](https://www.spurgeon.org/blog/10-spurgeon-quotes-on-dying-well), [63 Predigtbände bis 1917](https://www.spurgeon.org/articles/the-new-park-street-pulpit-and-spurgeons-commitment-to-faithful-exposition). 1834–1892 und 57 Jahre passen zusammen, da er vor seinem Geburtstag starb. Bergleute und Herzoginnen sind ein Bild für die soziale Spannweite, keine verifizierte Teilnehmerliste.
+- Ergänzungen [amerikanische Erweckungen](https://loc.gov/exhibits/religion/rel07.html), [Bethel](https://tile.loc.gov/storage-services/service/rbc/lcrbmrp/t0d11/t0d11.pdf#page=99), [Henri Pyt](https://hls-dhs-dss.ch/de/articles/011311/2012-04-12/), [Basler Mission](https://baselmission.org/ueber-uns/geschichte/), [Herrnhut](https://www.moravian.org/mission/about/), [Zillertal](https://evang.at/neues-buch-ueber-zillertaler-protestanten/).
+
+### Was hier fehlt
+
+#### Wer die Gemeinde mit aufbaute
+
+**EN** When we tell the story of American Methodism, whose names come to mind? In Philadelphia Richard Allen and other Black Christians built a congregation of their own. In 1794 they opened Bethel Church. Christ was building his church through the very people whom white Christians so often pushed aside.
+
+**DE** An wen denkst du, wenn du vom amerikanischen Methodismus hörst? In Philadelphia bauten Richard Allen und andere schwarze Christen eine eigene Gemeinde auf. 1794 eröffneten sie die Bethelkirche. Christus baute seine Kirche gerade auch durch Menschen, die weisse Christen so oft an den Rand drängten.
+
+#### Genf und Basel
+
+**EN** In Geneva the revival known as the Réveil drew young people such as Henri Pyt together. Pyt went on to preach in France. In German-speaking Switzerland, Pietists founded the Basel Mission in 1815 to train people for service abroad.
+
+**DE** In Genf führte die Erweckungsbewegung, der sogenannte Réveil, junge Leute wie Henri Pyt zusammen. Später predigte Pyt in Frankreich. In der Deutschschweiz gründeten Pietisten 1815 die Basler Mission, um Menschen für den Dienst im Ausland auszubilden.
+
+#### Von Herrnhut bis ins Zillertal
+
+**EN** Long before Carey sailed, Christians in Herrnhut sent missionaries to the Caribbean in 1732. In 1837 Protestant families in the Austrian Ziller valley also left their homes, but they had no choice. They had been refused permission to form a congregation and were forced to leave because of their faith. When we pray for revival, do we pray for people who cannot even gather freely?
+
+**DE** Lange vor Careys Abreise sandten Christen aus Herrnhut 1732 Missionare in die Karibik. Auch evangelische Familien im Tiroler Zillertal verliessen 1837 ihre Heimat. Sie hatten allerdings keine Wahl. Man hatte ihnen die Gründung einer Gemeinde verweigert und zwang sie wegen ihres Glaubens fortzugehen. Denken wir beim Gebet um Erweckung auch an Menschen, die sich nicht einmal frei versammeln dürfen?
