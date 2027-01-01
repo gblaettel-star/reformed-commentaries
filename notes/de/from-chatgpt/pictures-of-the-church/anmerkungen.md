@@ -312,7 +312,7 @@
 - Gewicht: wichtig
 
 ### Teil 4, Die Wurzeln im Alten Testament – die dritte Zusage
-- Im Englischen steht: “I will betroth you to me forever.
+- Im Englischen steht: “I will betroth you to me forever. I will betroth you to me in righteousness and in justice, in steadfast love and in mercy” (Hosea 2:19).
 - Problem: Vers 19 endet mitten in der dreifachen Zusage. Gerade für den Trost nach Untreue ist die Treue in Vers 20 der Höhepunkt. Gericht bezeichnet hier im Zusammenhang mit Gerechtigkeit die Durchsetzung des Rechts. Die Verszählung folgt der bereitgestellten Elberfelder, andere deutsche Ausgaben zählen 2,21–22.
 - Beleg: Hosea 2,19–20 im Anhang unter 2,14–23.
 - Vorschlag: EN Three times God promises to betroth Israel to himself. His final promise is faithfulness, and Israel will know the Lord. DE Dreimal verspricht Gott, sich mit Israel zu verloben. Zuletzt sagt er: «Und ich will dich mir verloben in Treue; und du wirst Jehova erkennen» (Hosea 2,20).
@@ -373,3 +373,96 @@
 - Beleg: Offenbarung 19,7–9 und 21,2–4, 1. Korinther 7,7–8.32–35.
 - Vorschlag: EN This picture may hurt if you have been betrayed, lost your spouse or longed to marry. You do not have to hide that grief. Married or single, you already belong fully to the people Christ loves. His wedding joy will be yours too. DE Vielleicht tut dir dieses Bild weh, weil du betrogen wurdest, deinen Ehepartner verloren hast oder dich nach einer Ehe sehnst. Du musst deine Trauer nicht verbergen. Ob verheiratet oder ledig, du gehörst schon heute ganz zu dem Volk, das Christus liebt. Seine Hochzeitsfreude wird auch deine sein.
 - Gewicht: wichtig
+
+## Teil 5
+
+### Teil 5, Einleitung – tausend Jahre
+- Im Englischen steht: For a thousand years, if you wanted to be near the living God, you went to one place: the temple in Jerusalem.
+- Problem: Als grobe Zeitspanne vom salomonischen Tempel bis 70 n. Chr. ist etwa ein Jahrtausend plausibel. Der erste Tempel wurde 587/586 v. Chr. zerstört, der zweite erst um 516/515 v. Chr. vollendet. Schwerer wiegt die Ausschliesslichkeit. Vorher gab es die Stiftshütte. Salomo rechnet mit Gebeten aus der Ferne und Gott selbst verheisst den Verschleppten seine Nähe. Die Einleitung widerspricht sonst dem folgenden Abschnitt.
+- Beleg: 2. Mose 25,8, 1. Könige 8,27.46–50, 2. Könige 25,8–10, Esra 6,15, Hesekiel 11,16. [Historischer Überblick](https://www.ebsco.com/research-starters/history/temple-jerusalem/).
+- Vorschlag: EN For centuries Israel looked to the temple in Jerusalem as the place where God had chosen to dwell among his people. Even when the temple lay in ruins, God was near his people in exile. DE Jahrhundertelang blickte Israel auf den Tempel in Jerusalem. Dort wollte Gott mitten unter seinem Volk wohnen. Selbst als der Tempel in Trümmern lag, war Gott den Verschleppten in der Fremde nahe.
+- Gewicht: wichtig
+
+### Teil 5, Die Wurzeln im Alten Testament – Eden
+- Im Englischen steht: In Eden he walked with Adam and Eve.
+- Problem: 1. Mose 3,8 beschreibt Gott im Garten und das Menschenpaar, das sich vor ihm versteckt. Ein gemeinsamer Spaziergang ist eine verbreitete Ausmalung. Die vorherige Gemeinschaft lässt sich aus Gottes Reden und Handeln erkennen. Gerade das Verstecken macht die spätere Verheissung seiner Nähe kostbar.
+- Beleg: 1. Mose 2,15–22 und 3,8–10.
+- Vorschlag: EN In Eden God spoke with the man and the woman. After they sinned, they hid when they heard him walking in the garden. DE In Eden sprach Gott mit den Menschen. Nach ihrer Sünde versteckten sie sich, als sie ihn durch den Garten gehen hörten.
+- Gewicht: wichtig
+
+### Teil 5, Die Wurzeln im Alten Testament – Herrlichkeit
+- Im Englischen steht: It was also, sadly, the place Israel defiled, and the glory left it before the Babylonians destroyed it.
+- Problem: Hesekiel sieht in einer Vision, wie die Herrlichkeit stufenweise den Tempel und die Stadt verlässt. Die Vision als solche benennen. Das Gericht bedeutet keine Abwesenheit Gottes im Exil. Schon in der Vision ergeht die Zusage seiner Nähe in der Fremde.
+- Beleg: Hesekiel 8,6–18, 10,18–19 und 11,16.22–23.
+- Vorschlag: EN Before the Babylonians destroyed the temple, Ezekiel saw in a vision how the Lord’s glory left the sanctuary and then the city. DE Noch vor der Zerstörung des Tempels durch die Babylonier sah Hesekiel in einer Vision, wie die Herrlichkeit des Herrn das Heiligtum und dann die Stadt verliess.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Christus, der wahre Tempel – Haggai
+- Im Englischen steht: That greater glory came in a person. “The Word became flesh and dwelt among us” (John 1:14), literally “pitched his tent” among us.
+- Problem: Haggai redet während der Bauarbeiten zu Menschen, denen der neue Bau gering erscheint. Er nennt Gottes bleibende Gegenwart, die Schätze der Völker und den Frieden an diesem Ort. Die christologische Deutung hat im Gesamtzeugnis der Schrift Gewicht. Johannes nennt Jesus aber nicht ausdrücklich die Erfüllung von Haggai 2,9. Hebräer greift das Erschüttern aus Vers 6 auf. Die unmittelbare Ermutigung und das spätere Licht des Evangeliums sollten beide hörbar bleiben.
+- Beleg: Haggai 2,1–9, Esra 3,12–13, Johannes 1,14 und 2,19–22, Hebräer 12,26–28.
+- Vorschlag: EN Haggai encouraged the builders who could hardly imagine the glory God promised for this house. Reading on into John’s Gospel, we see God’s glory among us in a person, Jesus Christ. DE Haggai machte den Bauleuten Mut. Sie konnten sich kaum vorstellen, welche Herrlichkeit Gott diesem Haus verheissen hatte. Im Johannesevangelium sehen wir Gottes Herrlichkeit mitten unter uns in einer Person, Jesus Christus.
+- Gewicht: wichtig
+
+### Teil 5, Christus, der wahre Tempel – das Zelt
+- Im Englischen steht: “The Word became flesh and dwelt among us” (John 1:14), literally “pitched his tent” among us.
+- Problem: Das Verb eskēnōsen kann das Wohnen im Zelt bezeichnen. Die Übersetzung ‹wohnte› ist vollwertig. ‹Wörtlich› suggeriert, Johannes habe ausdrücklich ein Zelt erwähnt. Das Echo der Stiftshütte wird gerade durch das anschliessende Zeugnis von der Herrlichkeit gestützt, das im Zitat fehlt.
+- Beleg: Johannes 1,14–18, 2. Mose 25,8 und 40,34–35.
+- Vorschlag: EN John’s word for dwelling can evoke pitching a tent. When he goes on to speak of seeing Christ’s glory, we are reminded of the glory that filled the tabernacle. DE Das Wort, das Johannes für ‹wohnen› gebraucht, lässt an das Aufschlagen eines Zeltes denken. Gleich darauf spricht er von der Herrlichkeit Christi. Das erinnert an die Herrlichkeit, die einst die Stiftshütte erfüllte.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Christus, der wahre Tempel – Kreuz und Auferstehung
+- Im Englischen steht: And his body was destroyed on the cross, the true sacrifice to which every altar pointed, and raised on the third day.
+- Problem: Johannes erklärt das Tempelwort ausdrücklich vom Leib Jesu. Der Bildwechsel zum Opfer ist sachlich berechtigt, aber ‹jeder Altar› ist weiter als der Beleg. Selbst im Heiligtum gibt es einen Räucheraltar. Präziser sind die Opfer für Sünden. Vers 22 macht deutlich, wann die Jünger den Sinn erkannten.
+- Beleg: Johannes 2,19–22, 2. Mose 30,1–10, Hebräer 10,1–14.
+- Vorschlag: EN Only after Jesus rose did the disciples understand his words about the temple. On the cross he offered himself once for all, fulfilling what the sacrifices for sin foreshadowed. DE Erst nach Jesu Auferstehung verstanden die Jünger sein Wort vom Tempel. Am Kreuz hat er sich ein für alle Mal selbst geopfert. So erfüllte sich, worauf die Opfer für die Sünde hingewiesen hatten.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Was es für die ersten Leser bedeutete – ein Tempel
+- Im Englischen steht: In Paul’s question, “you are God’s temple”, in the Greek the “you” is plural.
+- Problem: Der Plural stimmt. Das stärkere Argument ist die Verbindung mehrerer Angesprochener mit dem einen Tempel im Singular und dem einen Bau in Vers 9. Auch in 6,19 sind mehrere Menschen angesprochen. Dort spricht der Zusammenhang von sexueller Unmoral und dem eigenen Leib für die individuelle Anwendung. Im Deutschen ist die Mehrzahl an ‹ihr› schon erkennbar. Der Hinweis auf das Griechische gewinnt durch den Singular seinen eigentlichen Wert.
+- Beleg: 1. Korinther 3,3–17 und 6,15–20.
+- Vorschlag: EN Paul addresses many people, but speaks of one temple. The very people who have split into rival groups together form the sanctuary where God’s Spirit lives. DE Paulus redet viele Menschen an und spricht von einem einzigen Tempel. Ausgerechnet diese Menschen, die sich in rivalisierende Gruppen aufgeteilt haben, bilden zusammen das Heiligtum, in dem Gottes Geist wohnt.
+- Gewicht: wichtig
+
+### Teil 5, Was es für die ersten Leser bedeutete – heiliger Boden
+- Im Englischen steht: When this quarrelling church met in someone’s house, that room was holier than any shrine in Corinth, because the Spirit of God was among them.
+- Problem: Die Vorlage springt von den Menschen zum Raum und wiederholt das beim Vergleich mit der Kathedrale. Paulus nennt die Gemeinde heilig, auch wenn sie gerade nicht versammelt ist. Er wertet weder Räume nach Heiligkeitsgraden noch macht er die Anwesenheit des Geistes vom Betreten eines Hauses abhängig. ‹Heiliger Boden› ist ein mögliches Bild, sofern es die Ehrfurcht im Umgang miteinander erklärt. Die Warnung betrifft die Zerstörung der Gemeinde, nicht jede sachliche Meinungsverschiedenheit.
+- Beleg: 1. Korinther 3,5–17, 14,23–25, Epheser 2,22. Vgl. 2. Mose 3,5.
+- Vorschlag: EN Imagine these quarrelling believers looking around the room. The people they were tempted to despise were part of the very temple God calls holy. The same is true in a rented hall or a cathedral. DE Stell dir vor, wie diese zerstrittenen Christen sich im Raum umsehen. Ausgerechnet die Menschen, auf die sie herabzusehen drohten, gehörten zu dem Tempel, den Gott heilig nennt. Das gilt im gemieteten Saal ebenso wie in einer Kathedrale.
+- Gewicht: wichtig
+
+### Teil 5, Was es für die ersten Leser bedeutete – die Schranke
+- Im Englischen steht: In Ephesians, writing to Gentiles who had been kept out of the temple courts by a dividing wall, Paul says they are now part of the building: “built on the foundation of the apostles and prophets, Christ Jesus himself being the cornerstone, in whom the whole structure, being joined together, grows into a holy temple in the Lord.
+- Problem: Menschen aus anderen Völkern durften den äusseren Vorhof betreten. Die Schranke vor den inneren Bereichen ist durch erhaltene Warninschriften belegt. Paulus sagt weder, seine Leser seien persönlich dort abgewiesen worden, noch benennt er die Schranke ausdrücklich als die Mauer von Vers 14. Ein Anklang ist möglich. Entscheidend ist der gemeinsame Zugang beider Gruppen zum Vater durch Christus in einem Geist. Vers 22 spricht die zuvor Fernen als Mitauferbaute an.
+- Beleg: Josephus, Jüdischer Krieg 5,193–194. [Warninschrift vom Jerusalemer Tempel](https://www.posenlibrary.com/entry/temple-warning-inscription). Epheser 2,11–22, Apostelgeschichte 21,27–29.
+- Vorschlag: EN In Jerusalem Gentiles could enter the outer court but could go no farther than the barrier around the inner precincts. Paul’s picture is astonishing. In Christ Jews and Gentiles together form the dwelling place of God. DE In Jerusalem durften Menschen aus den anderen Völkern den äusseren Vorhof betreten. An der Schranke vor den inneren Bezirken mussten sie stehen bleiben. Umso erstaunlicher ist das Bild des Paulus. In Christus bilden Juden und Menschen aus den anderen Völkern gemeinsam die Wohnung Gottes.
+- Gewicht: wichtig
+
+### Teil 5, Lebendige Steine – Petrus
+- Im Englischen steht: Peter, whose name means “rock”, loved this picture. “As you come to him, a living stone rejected by men but in the sight of God chosen and precious, you yourselves like living stones are being built up as a spiritual house, to be a holy priesthood, to offer spiritual sacrifices acceptable to God through Jesus Christ” (1 Peter 2:4–5).
+- Problem: Petros ist mit dem griechischen Wort für Fels verwandt. Johannes 1,42 nennt auch den aramäischen Namen Kephas. In 1. Petrus 2 steht für Stein lithos. Ein ausdrückliches Wortspiel mit seinem Namen oder die persönliche Vorliebe des Verfassers wird nicht behauptet. Matthäus 16 und 1. Petrus 2 beantworten verschiedene Fragen. Aus dem Eckstein Christus folgt nicht, dass Petrus keinerlei grundlegende Rolle haben könne.
+- Beleg: Johannes 1,42, Matthäus 16,16–18, 1. Petrus 2,4–8 und Epheser 2,20.
+- Vorschlag: EN Peter, whose own name recalls a rock, invites us to come to Christ, the living stone. DE Petrus, dessen eigener Name an einen Felsen erinnert, lädt uns ein, zu Christus zu kommen, dem lebendigen Stein.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Lebendige Steine – Eckstein oder Schlussstein?
+- Im Englischen steht: Most interpreters take the cornerstone to be the great stone at the corner of the foundation, by which the rest of the building was aligned.
+- Problem: Psalm 118 spricht vom Haupt der Ecke. Ob dort ein Stein im Fundament oder ein bekrönender Stein gemeint ist, bleibt umstritten. Für den Grundstein in Epheser 2 sprechen die genannte Grundlage, der noch wachsende Bau und Jesaja 28,16. Petrus verbindet die beiden alttestamentlichen Stellen. Das Ausrichten der Mauern ist eine hilfreiche Veranschaulichung, keine technische Angabe des Psalms. Für eine zahlenmässige Mehrheit der Ausleger liegt mir kein Nachweis vor.
+- Beleg: Psalm 118,22–23, Jesaja 28,16, 1. Petrus 2,6–8, [Auslegungsnotiz zu Epheser 2,20](https://classic.net.bible.org/passage.php?passage=Eph+2%3A20).
+- Vorschlag: EN Some picture a stone that crowns the building. In Ephesians the foundation is already laid and the building is still growing. We therefore picture a cornerstone at the base, giving the walls their direction. DE Manche denken an einen Stein, der den Bau krönt. Im Epheserbrief ist das Fundament schon gelegt, während der Bau noch wächst. Darum denken wir hier an einen Eckstein im Fundament, an dem sich die Mauern ausrichten.
+- Gewicht: wichtig
+
+### Teil 5, Lebendige Steine – Priester
+- Im Englischen steht: Every believer is a priest, and there is no longer a special priestly caste between God and his people.
+- Problem: Petrus spricht zuerst vom gemeinsamen Priestertum. Der persönliche Zugang aller beruht auf Christus, dem bleibenden Hohenpriester. Die Opfer sind Gott durch Christus willkommen, kein neuer Beitrag zur Sühnung. Das allgemeine Priestertum beseitigt nicht die unterschiedlichen Dienste. Eine konfessionell faire Formulierung benennt die eigene Überzeugung positiv, statt anderen Kirchen eine von Christus unabhängige Mittlerschaft zu unterstellen.
+- Beleg: 1. Petrus 2,5.9, Hebräer 4,14–16 und 10,19–25, 13,15–16, Epheser 4,11–12.
+- Vorschlag: EN Together we are a holy priesthood. Through Jesus, our great high priest, each of us may draw near to God. Through him our praise, generosity and service are welcome to God. DE Gemeinsam sind wir ein heiliges Priestertum. Durch Jesus, unseren grossen Hohenpriester, darf jeder von uns zu Gott kommen. Durch ihn hat Gott Freude an unserem Lob, unserer Freigebigkeit und unserem Dienst.
+- Gewicht: wichtig
+
+### Teil 5, Was es über uns sagt – das Allerheiligste
+- Im Englischen steht: It will not be finished until the end, when, as the last chapter shows, the whole city becomes the Holy of Holies.
+- Problem: Johannes sieht ausdrücklich keinen Tempelbau in der Stadt. Gott und das Lamm sind ihr Tempel. Die gleichen Masse der Stadt in drei Richtungen erinnern an das Allerheiligste. Diese starke typologische Lesart sollte als solche erkennbar bleiben, damit Teil 10 die Verbindung entfalten kann.
+- Beleg: 1. Könige 6,20, Offenbarung 21,16.22 und 22,3–4.
+- Vorschlag: EN In the final vision there is no separate temple. God and the Lamb are the city’s temple. As we shall see, the very shape of the city recalls the Most Holy Place. DE In der letzten Vision gibt es keinen eigenen Tempelbau mehr. Gott und das Lamm sind der Tempel der Stadt. Wie wir noch sehen werden, erinnert schon die Gestalt der Stadt an das Allerheiligste.
+- Gewicht: kleiner Hinweis
