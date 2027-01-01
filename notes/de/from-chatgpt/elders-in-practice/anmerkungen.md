@@ -43,3 +43,88 @@
 **EN** When an elder says, ‘We must do this,’ ask him to show you the passage that binds the conscience. If two courses are faithful to Scripture, you can give good reasons for preferring one without treating a brother who prefers the other as disobedient.
 
 **DE** Wenn ein Ältester sagt, ‹So müssen wir es machen›, bitte ihn, euch die Stelle zu zeigen, die euer Gewissen bindet. Lassen sich beide Wege mit der Schrift vereinbaren, kannst du gute Gründe für den einen nennen, ohne dem Bruder, der den anderen vorzieht, Ungehorsam vorzuwerfen.
+
+## Teil 1 – Wie die Gemeinde Älteste auswählt
+
+### Teil 1, Wer die Hirten einsetzt
+- Im Englischen steht: The church’s task is to discern men whom the Holy Spirit has already been shaping for the work (Acts 20:28), and to test them before laying on hands (1 Timothy 5:22).
+- Problem: Paulus ermahnt bereits eingesetzte Älteste aus Ephesus. Der Geist hat sie zu Aufsehern gesetzt. Wie er sie vorher formte und wie die Gemeinde das erkannte, erzählt der Vers nicht. 1. Timotheus 5,22 warnt vor Eile. Die Deutung auf die Einsetzung liegt im Zusammenhang nahe, doch der Vers beschreibt kein Prüfverfahren.
+- Beleg: Apostelgeschichte 20,17.28; 1. Timotheus 3,1–7 und 5,17–22; Titus 1,5–9.
+- Vorschlag: EN Paul reminds the Ephesian elders that the Holy Spirit made them overseers (Acts 20:28). Weigh a man’s life and teaching carefully (1 Timothy 3:1–7; Titus 1:5–9). Paul warns Timothy against haste in laying on hands (1 Timothy 5:22). DE Paulus erinnert die Ältesten von Ephesus daran, dass der Heilige Geist sie als Aufseher eingesetzt hat (Apostelgeschichte 20,28). Prüft das Leben und die Lehre eines Mannes sorgfältig (1. Timotheus 3,1–7; Titus 1,5–9). Paulus warnt Timotheus davor, jemandem vorschnell die Hände aufzulegen (1. Timotheus 5,22).
+- Gewicht: wichtig
+
+### Teil 1, Charakter und Können
+- Im Englischen steht: Of the roughly fifteen qualifications in 1 Timothy 3 and Titus 1, only one is a skill: able to teach.
+- Problem: Die Zahl hängt davon ab, wie man beide Listen zusammenfasst. Auch die Sorge für das eigene Haus verlangt Können. Titus entfaltet die Lehrfähigkeit in zwei Richtungen. Reife und guter Ruf bei Aussenstehenden gehen über die Einteilung in Charakter und Familie hinaus.
+- Beleg: 1. Timotheus 3,2.4–7; Titus 1,9.
+- Vorschlag: EN Both lists give great weight to a man’s character. He must also know how to care for people, encourage them by sound teaching and answer those who contradict it. DE Beide Listen legen grosses Gewicht auf den Charakter. Ein Ältester muss auch für Menschen sorgen können, sie durch gesunde Lehre ermutigen und denen antworten, die ihr widersprechen.
+- Gewicht: wichtig
+
+### Teil 1, Eine belastete Ehe
+- Im Englischen steht: A gifted speaker with a short temper, a troubled marriage or a love of money is not ready.
+- Problem: Eine belastete Ehe beschreibt die Lage zweier Menschen. Jähzorn und Geldliebe beschreiben das Verhalten des Mannes. Gerade in einer Krise kann sich seine Treue zeigen. Auch bei erwiesener Treue kann die Familie seine Zeit jetzt dringender brauchen.
+- Beleg: 1. Timotheus 3,2–5; Titus 1,6–8.
+- Vorschlag: EN A quick temper or love of money cannot be excused by eloquence. If his marriage is under strain, ask how he treats his wife and whether he can take on this work without neglecting her. DE Redegabe entschuldigt weder Jähzorn noch Geldliebe. Ist seine Ehe belastet, fragt, wie er mit seiner Frau umgeht und ob er diesen Dienst übernehmen kann, ohne sie zu vernachlässigen.
+- Gewicht: wichtig
+
+### Teil 1, Wen Paulus erproben lässt
+- Im Englischen steht: Testing (1 Timothy 3:10).
+- Problem: ‹Diese› nimmt unmittelbar die Diakone aus Vers 8 auf. Das ‹auch› im griechischen Text kann eine entsprechende Prüfung bei Aufsehern voraussetzen. Es macht sie nicht zum direkten Gegenstand des Satzes. Die vorgeschlagene Dauer ist eine praktische Empfehlung.
+- Beleg: 1. Timotheus 3,8–10 im Vergleich mit 3,4–7 und 5,22.
+- Vorschlag: EN Testing. Paul explicitly requires testing for deacons (1 Timothy 3:10). The qualifications for overseers likewise take time to assess (1 Timothy 3:4–7). DE Den Mann erproben. Für Diakone verlangt Paulus ausdrücklich eine Prüfung (1. Timotheus 3,10). Auch bei einem Aufseher braucht es Zeit, um zu beurteilen, ob er die Voraussetzungen erfüllt (1. Timotheus 3,4–7).
+- Gewicht: wichtig
+
+### Teil 1, Die Sieben
+- Im Englischen steht: Acts 6:3–6 shows the congregation choosing and the apostles appointing.
+- Problem: Der Satz trifft den Vorgang, aber seine Stellung macht ihn leicht zur Belegstelle für Ältestenwahlen. Die Sieben übernehmen eine Aufgabe im Zusammenhang mit der Versorgung übergangener Witwen. Lukas nennt sie hier weder Älteste noch ausdrücklich Diakone.
+- Beleg: Apostelgeschichte 6,1–6; 14,23; Titus 1,5; Bekenntnis von 1689, 26.9.
+- Vorschlag: EN In Acts 6:3–6 the congregation chooses seven men to oversee a practical need and the apostles appoint them. This illustrates shared responsibility. The appointment of elders is described elsewhere (Acts 14:23; Titus 1:5). DE In Apostelgeschichte 6,3–6 wählt die Gemeinde sieben Männer für die tägliche Versorgung aus, und die Apostel setzen sie ein. Daran sehen wir, wie Verantwortung geteilt werden kann. Von der Einsetzung von Ältesten lesen wir an anderer Stelle (Apostelgeschichte 14,23; Titus 1,5).
+- Gewicht: wichtig
+
+### Teil 1, Wer wählt und wer einsetzt
+- Im Englischen steht: Depending on polity: a congregational vote, a session or synod decision, or elders’ appointment with congregational consent.
+- Problem: Die Alternativen vermischen Wahl, Prüfung und Einsetzung. Auch in presbyterianischen Kirchen kann die Gemeinde wählen. Die eigene Bekenntnisgrundlage nennt ausdrücklich die Wahl durch die Gemeinde und unterscheidet davon die Handauflegung.
+- Beleg: Bekenntnis von 1689, 26.9; als presbyterianisches Beispiel Westminster Form of Presbyterial Church-Government, The Directory for the Ordination of Ministers, zur Beteiligung der Gemeinde.
+- Vorschlag: EN Ask who nominates, who examines, who elects and who ordains. In our confession the church chooses its elders, and the elders already serving, if any, lay hands on them with prayer and fasting. DE Fragt, wer vorschlägt, wer prüft, wer wählt und wer einsetzt. Nach unserem Bekenntnis wählt die Gemeinde ihre Ältesten. Sind schon Älteste da, legen sie den Gewählten unter Gebet und Fasten die Hände auf.
+- Gewicht: wichtig
+
+### Teil 1, Die Kinder und der Wortlaut der Elberfelder
+- Im Englischen steht: This commentary holds that an elder’s children must be orderly and respectful, not necessarily converted (Titus 1:6; see Positions at a Glance).
+- Problem: Unsere Bibelausgabe liest ausdrücklich «gläubige Kinder». Das muss der Leser hier erfahren. Für ‹gläubig› spricht der Gebrauch von pistos für glaubende Personen in 1. Timotheus 6,2. Für ‹treu, zuverlässig› sprechen die anschliessenden Verhaltensmerkmale und die Parallele bei Timotheus. Die Zusätze können allerdings auch weitere Anforderungen sein. Die Parallele entscheidet die Wortbedeutung nicht allein.
+- Beleg: Titus 1,6.9; 1. Timotheus 3,4–5; 6,2. Die Unterscheidung erwachsener Kinder nach dem Auszug ist eine Anwendung.
+- Vorschlag: EN Some understand Paul to require believing children, as in 1 Timothy 6:2, where the word refers to believers. We understand it here as faithful, since Paul goes on to describe conduct and elsewhere asks how the man leads his household (1 Timothy 3:4–5). DE Die Elberfelder übersetzt «gläubige Kinder» (Titus 1,6). Auch in 1. Timotheus 6,2 bezeichnet das griechische Wort Menschen, die glauben. Wir verstehen es hier als ‹treu›, weil Paulus gleich darauf vom Verhalten der Kinder spricht und andernorts fragt, wie der Mann seine Familie leitet (1. Timotheus 3,4–5).
+- Gewicht: wichtig
+
+### Teil 1, Scheidung und Verantwortung
+- Im Englischen steht: A divorce on biblical grounds, or one before he came to Christ, need not bar a man long proven faithful; a sinful divorce as a believer would.
+- Problem: Die feste Position bleibt erhalten. Die zeitliche Unterscheidung und der Ausschluss sind jedoch eine Anwendung mehrerer Texte. Die Listen nennen diese Fallgruppen nicht. Wer verlassen wurde, darf nicht für die Entscheidung des anderen verantwortlich gemacht werden. Auch der Zeitpunkt vor der Bekehrung erledigt keine offenen Pflichten.
+- Beleg: 1. Timotheus 3,2.4–7; Titus 1,6; Matthäus 19,3–9; 1. Korinther 7,12–16.
+- Vorschlag: EN Our conclusion concerns a believer who sinfully broke the marriage. Establish what each spouse actually did and whether the man is meeting his continuing responsibilities to his family. DE Unser Urteil betrifft einen Mann, der als Gläubiger seine Ehe in sündiger Weise aufgelöst hat. Klärt, was jeder Ehepartner tatsächlich getan hat und ob der Mann seinen bleibenden Verpflichtungen gegenüber seiner Familie nachkommt.
+- Gewicht: wichtig
+
+### Teil 1, Bereitschaft
+- Im Englischen steht: A man who fears the weight of the office is often closer to ready than one who seeks it eagerly.
+- Problem: Der Vergleich ist eine Erfahrungseinschätzung. Er kann den guten Wunsch aus 1. Timotheus 3,1 unter Verdacht stellen. Petrus erwartet gerade Bereitwilligkeit.
+- Beleg: 1. Timotheus 3,1; 1. Petrus 5,2–3.
+- Vorschlag: EN Ask the hesitant man what he fears and the eager man what he hopes to do for the flock. Look for a willing heart in both. DE Fragt den Zögernden, wovor er sich fürchtet, und den Eifrigen, was er für die Herde tun möchte. Achtet bei beiden darauf, ob sie von Herzen bereit sind zu dienen.
+- Gewicht: kleiner Hinweis
+
+### Was hier fehlt
+
+#### Vertrauen während der Erprobung
+
+**EN** A woman who has asked an elder for help has not thereby agreed to train his successor. Ask her privately before inviting a candidate to join a visit. If she declines, keep the visit and leave the candidate at home.
+
+**DE** Eine Frau, die einen Ältesten um Hilfe bittet, hat damit noch nicht zugesagt, bei der Ausbildung seines Nachfolgers mitzuhelfen. Frag sie unter vier Augen, bevor du einen Kandidaten zum Besuch mitbringst. Sagt sie Nein, besuche sie wie vereinbart ohne ihn.
+
+#### Wenn der Kandidat dem Ältesten nahesteht
+
+**EN** Tell members in advance whom they can approach if the candidate is a close friend or relative of the elder they would normally turn to. An elder whose own family is involved should let others examine the concern. No one should have to take a concern to the very person whose conduct is in question.
+
+**DE** Sagt den Gemeindegliedern im Voraus, an wen sie sich wenden können, wenn der Kandidat ein enger Freund oder Verwandter ihres vertrauten Ältesten ist. Betrifft ein Einwand die eigene Familie, sollte der Älteste die Prüfung anderen überlassen. Niemand sollte gezwungen sein, sich ausgerechnet an den Mann zu wenden, dessen Verhalten Anlass zur Sorge gibt.
+
+#### Wenn es noch zu früh ist
+
+**EN** If you tell a brother he is not ready, give him a concrete reason and offer to walk with him. ‘Would you like to prepare the next Bible study with me? Afterwards we could talk about where the passage was clear to the group and where they needed more help.’
+
+**DE** Wenn ihr einem Bruder sagt, dass er noch nicht so weit ist, nennt ihm einen konkreten Grund und bietet ihm Begleitung an. ‹Möchtest du die nächste Bibelstunde mit mir vorbereiten? Hinterher könnten wir besprechen, wo die Gruppe den Text gut verstanden hat und wo sie noch Hilfe brauchte.›
