@@ -270,7 +270,7 @@
 ## Teil 4
 
 ### Teil 4, Wie Timotheus rettet
-- Im Englischen steht: Paul told Timothy, “Keep a close watch on yourself and on the teaching.
+- Im Englischen steht: Paul told Timothy, “Keep a close watch on yourself and on the teaching. Persist in this, for by so doing you will save both yourself and your hearers” (1 Timothy 4:16).
 - Problem: Der erste Vers kann einen ohnehin erschöpften Prediger unter unerträglichen Druck setzen. Vers 10 nennt Gott den Retter. Der Prediger lebt selbst von der Botschaft, durch die Gott auch andere bewahrt. Die Aussage ist stärker als blosse Vorbildwirkung, aber keine Garantie für die Bekehrung aller Hörer.
 - Beleg: 1. Timotheus 1,15–16 und 4,10–16. Vgl. ‹Der Gottesdienst und der Tag des Herrn›, Teil 3.
 - Vorschlag: EN Timothy himself needs the gospel he teaches. God is the Saviour. He uses Timothy’s perseverance in life and teaching to keep both him and his hearers in the faith. DE Timotheus braucht selbst das Evangelium, das er lehrt. Gott ist der Retter. Er gebraucht die Treue, mit der Timotheus lebt und lehrt, um ihn und seine Hörer im Glauben zu bewahren.
@@ -326,7 +326,7 @@
 - Gewicht: wichtig
 
 ### Teil 4, Die stärkere egalitäre Lesart
-- Im Englischen steht: They read 1 Timothy 2:12 as a word for a particular situation in Ephesus. Complementarians agree that women and men are equal in dignity and gifts, and that women teach in many settings.
+- Im Englischen steht: They read 1 Timothy 2:12 as a word for a particular situation in Ephesus.
 - Problem: ‹Besondere Situation› allein erklärt nicht, warum Paulus auf Adam und Eva verweist. Manche Ausleger verbinden das Lerngebot in Vers 11 mit der Irrlehre in Ephesus und sehen in Eva ein warnendes Beispiel für Täuschung. Andere argumentieren vor allem mit dem Sinn von authentein. Dass alle Frauen in Ephesus ungebildet waren oder dass gerade die angesprochenen Frauen Irrlehrerinnen waren, steht dort nicht. Auch die Gegenposition muss Vers 14 erklären.
 - Beleg: 1. Timotheus 1,3–7 und 2,11–15 und 5,13–15. 2. Korinther 11,3. [Egalitäre Argumentation zur Wortbedeutung](https://www.cbeinternational.org/resource/papyri-women-and-word-meaning-new-testament/).
 - Vorschlag: EN Some egalitarians start with Paul’s instruction that women should learn. In a church troubled by false teaching, they understand Eve’s deception as a warning about being misled, not as a permanent restriction on women who are equipped to teach. DE Manche egalitäre Ausleger setzen bei der Aufforderung an, dass Frauen lernen sollen. Angesichts der Irrlehre in Ephesus verstehen sie Evas Täuschung als Warnung davor, sich irreführen zu lassen. Daraus folge keine bleibende Einschränkung für Frauen, die zum Lehren befähigt sind.
@@ -351,4 +351,97 @@
 - Problem: Die Namen allein erklären das Argument nicht. Phöbe wird als diakonos der Gemeinde und als Unterstützerin vieler einschliesslich des Paulus empfohlen. Bei Junia spricht viel für einen Frauennamen. Strittig ist, ob sie und Andronikus unter den Aposteln hervorragen oder bei ihnen angesehen sind. Auch die erste Lesart entscheidet nicht, wie weit Apostel hier gefasst ist oder ob sie das örtliche Ältestenamt innehatte. Die deutsche Elberfelder 1905 kann Leser durch die Namensform irritieren. Vor einem wörtlichen Zitat die Verse in die Datei aufnehmen.
 - Beleg: Römer 16,1–2.7. 2. Korinther 8,23. Philipper 2,25. [Burer und Wallace zur umstrittenen Syntax](https://www.cambridge.org/core/journals/new-testament-studies/article/abs/was-junia-really-an-apostle-a-reexamination-of-rom-167/BC9E5BDE2A3F9573004A47AF9122A388).
 - Vorschlag: EN Paul commends Phoebe for her ministry and her support of many, including himself. Many understand Junia and Andronicus to be outstanding among the apostles, others to be well known to them. Neither reading tells us whether Junia served as a local elder. DE Paulus würdigt Phöbes Dienst und ihre Hilfe für viele, auch für ihn selbst. Viele verstehen Junia und Andronikus als herausragende Mitglieder des Apostelkreises im weiteren Sinn. Andere meinen, sie seien bei den Aposteln hoch angesehen gewesen. Keine der beiden Lesarten sagt uns, ob Junia vor Ort als Älteste diente.
+- Gewicht: wichtig
+
+## Teil 5
+
+### Teil 5, Das Herz erreichen
+- Im Englischen steht: The Westminster Larger Catechism (Question 159) asks ministers to preach plainly, faithfully, wisely and zealously, “applying themselves to the necessities and capacities of the hearers.”
+- Problem: Das englische Teilzitat stimmt. Im Katechismus erläutert es gerade die Weisheit. Der Eifer wiederum wird an der Liebe zu Gott und den Menschen gemessen. Das wäre eine hilfreiche Brücke zum Schluss, wo Leser Eifer mit sichtbarer Erregung verwechseln könnten.
+- Beleg: [Grosser Westminster-Katechismus, Frage 159](https://opc.org/documents/LC_handouts/larger_cat_Q158-160.pdf).
+- Vorschlag: EN Wisdom considers what people need and can grasp. Zeal shows itself in love for God and for them. DE Weisheit achtet darauf, was Menschen brauchen und verstehen können. Eifer zeigt sich in der Liebe zu Gott und zu ihnen.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Wenn die Wahrheit das Herz erreicht
+- Im Englischen steht: Sermons must engage the mind, but they aim through the mind at the heart.
+- Problem: Das Bild der Schaltzentrale ist als Bild brauchbar. Aber die folgende Wegbeschreibung legt nahe, der Verstand sei vom Herzen getrennt. In der Schrift denkt und urteilt der Mensch auch mit dem Herzen. In Jerusalem fragen die Getroffenen nach dem nächsten Schritt, in Emmaus erkennen die Jünger rückblickend, was unterwegs geschah. Keiner der Berichte liefert ein psychologisches Ablaufmodell.
+- Beleg: Sprüche 4,23 und 16,9, Markus 2,6–8, Apostelgeschichte 2,36–41, Lukas 24,25–35.
+- Vorschlag: EN The Bible speaks of the heart as the place where we think, love, trust and decide. A sermon addresses us in all of this. DE Mit dem Herzen denken wir, lieben wir, vertrauen wir und treffen Entscheidungen. In all dem spricht uns eine Predigt an.
+- Gewicht: wichtig
+
+### Teil 5, Wenn die Wahrheit das Herz erreicht
+- Im Englischen steht: He liked to cite the Scottish preacher Thomas Chalmers, whose sermon The Expulsive Power of a New Affection argued that the love of the world is driven out not by denouncing it alone, but by a greater love.
+- Problem: Der Titel stimmt und ist im Deutschen frei übersetzt. Chalmers geht über den Tausch eines schwächeren gegen ein stärkeres Gefühl hinaus. Entscheidend ist, wie der Schuldige Gott im Evangelium als versöhnten Vater lieben lernt. Sonst kann gerade ein niedergeschlagener Hörer hier eine neue Forderung hören, stärker empfinden zu müssen.
+- Beleg: [Thomas Chalmers, The Expulsive Power of a New Affection](https://www.unionpublishing.org/resource/the-expulsive-power-of-a-new-affection/), zu 1. Johannes 2,15. Vgl. 1. Johannes 4,9–10.19.
+- Vorschlag: EN Where does that stronger love come from? The gospel shows us what God has done for sinners in his Son. DE Woher kommt diese grössere Liebe? Das Evangelium zeigt uns, was Gott in seinem Sohn für Sünder getan hat.
+- Gewicht: wichtig
+
+### Teil 5, Was die einzelnen Hörer brauchen
+- Im Englischen steht: Different people need different words: “admonish the idle, encourage the fainthearted, help the weak, be patient with them all” (1 Thessalonians 5:14).
+- Problem: Die Anwendung auf Prediger ist gut. Paulus spricht hier jedoch die Geschwister an, nachdem er in V. 12 von ihren Leitern gesprochen hat. Der Wechsel vom englischen idle zu Unordentlichen folgt der vorgegebenen Bibelausgabe. Untätigkeit ist im Zusammenhang plausibel, aber die Bezeichnung ist weiter. Für Hörer liegt hier eine konkrete Aufgabe nach dem Gottesdienst.
+- Beleg: 1. Thessalonicher 4,11–12 und 5,11–15, 2. Thessalonicher 3,6–12.
+- Vorschlag: EN Paul asks the brothers and sisters to do this for one another. Who might need you to stay and listen after the service? DE Paulus bittet die Geschwister, so füreinander da zu sein. Wer braucht es vielleicht, dass du nach dem Gottesdienst noch bleibst und zuhörst?
+- Gewicht: wichtig
+
+### Teil 5, Was die einzelnen Hörer brauchen
+- Im Englischen steht: The Puritans taught preachers to think about the various kinds of people in the room, and apply the same text to each.
+- Problem: Die sechs Beispiele sind eine sinnvolle eigene Auswahl. Sie entsprechen keiner wörtlichen Einteilung von Perkins. Er unterscheidet sieben Situationen, darunter Menschen, die noch nichts wissen und sich belehren lassen oder dagegen wehren, und die gemischte Hörerschaft. Sein Ansatz verlangt nicht sechs Anwendungen in jeder Predigt. Gerade Brüder, die sich beim Predigen abwechseln, dürfen die Hörer nach ihren wirklichen Fragen fragen.
+- Beleg: [William Perkins, The Art of Prophesying, Application](https://www.sermonindex.net/ebooks/p/perkins-william-the-art-of-prophesying.pdf#page=33).
+- Vorschlag: EN Following Perkins’s example, consider how the same passage might speak to different people. Here are some examples of our own. DE Überlege wie William Perkins, was derselbe Bibelabschnitt verschiedenen Menschen zu sagen hat. Hier einige Beispiele von uns.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Was die einzelnen Hörer brauchen
+- Im Englischen steht: The sufferer needs comfort, not quick answers, and the gentle Saviour of whom it was promised, “a bruised reed he will not break” (Isaiah 42:3).
+- Problem: Die Anwendung hat durch Matthäus einen guten christologischen Grund. Jesaja beschreibt zunächst den Knecht, der den Völkern Recht bringt. Das geknickte Rohr ist nicht ausdrücklich eine Bezeichnung für jeden Leidenden. Gerade die Verbindung von Sanftmut und beharrlichem Einsatz für das Recht tröstet Menschen, denen Unrecht widerfahren ist.
+- Beleg: Jesaja 42,1–4, Matthäus 12,14–21.
+- Vorschlag: EN Matthew sees this servant in Jesus. He is gentle with the bruised and does not give up until justice prevails. DE Matthäus erkennt in diesem Knecht Jesus. Er geht behutsam mit den Verwundeten um und lässt nicht nach, bis das Recht siegt.
+- Gewicht: wichtig
+
+### Teil 5, Was die einzelnen Hörer brauchen
+- Im Englischen steht: The self-righteous person needs to see that his goodness cannot save him.
+- Problem: Beide letzten Gruppen kommen zu kurz. Nur der Skeptiker erhält ein ausgeführtes Beispiel. In der Schlussfrage fehlt der Selbstgerechte ganz. Gerade ein treuer Gottesdienstbesucher kann sich seiner Bibelkenntnis rühmen oder jede Warnung auf andere beziehen. Beide brauchen eine konkrete Einladung zu Christus.
+- Beleg: Lukas 18,9–14, Römer 2,1–5, 2. Korinther 6,1–2, Schlussfrage dieses Teils.
+- Vorschlag: EN Do you thank God that you are better than the person beside you? Or do you keep putting off the call to repent? Come to Christ today for the mercy you both need. DE Dankst du Gott dafür, dass du besser bist als dein Nachbar? Oder schiebst du die Umkehr immer wieder auf? Komm heute zu Christus. Ihr braucht beide sein Erbarmen.
+- Gewicht: wichtig
+
+### Teil 5, Was die einzelnen Hörer brauchen
+- Im Englischen steht: A man in his thirties came to church only because a friend asked him.
+- Problem: Das Beispiel klingt wie ein Tatsachenbericht bis hin zu den Gedanken des Besuchers und dem wörtlichen Ausspruch. Eine Quelle oder Einwilligung ist aus der Vorlage nicht ersichtlich. Falls es ein Lehrbeispiel ist, bitte als solches einführen und im Präsens weitererzählen. Falls es einen wirklichen Besucher gab, Herkunft und Schutz seiner Privatsphäre klären.
+- Beleg: Vorlage Teil 5, eigene Regel unter Illustration.
+- Vorschlag: EN Imagine a man in his thirties who comes to church only because a friend invited him. DE Stell dir einen Mann zwischen dreissig und vierzig vor, der nur zum Gottesdienst kommt, weil ein Freund ihn eingeladen hat.
+- Gewicht: wichtig
+
+### Teil 5, Gottes Gebote stehen auf dem Boden seiner Gnade
+- Im Englischen steht: Romans gives eleven chapters of grace before it says, “I appeal to you therefore, brothers, by the mercies of God, to present your bodies as a living sacrifice” (Romans 12:1).
+- Problem: Römer 12,1 ist ein grosser Übergang. Aber bereits 6,12–13 fordert Paulus die Leser auf, ihre Glieder Gott zur Verfügung zu stellen, fast genau die spätere Anwendung. Auch 11,18–22 warnt und gebietet. Das nun zieht eine Folgerung. Die Gnade begründet den Gehorsam auch dort, wo beides im selben Absatz steht.
+- Beleg: Römer 6,1–14, 11,18–22.30–36 und 12,1–2.
+- Vorschlag: EN Paul has already called us to obey. In Romans 12:1 he draws together what he has taught about God’s mercy and calls us to give ourselves wholly to God. DE Paulus hat uns schon vorher zum Gehorsam gerufen. In Römer 12,1 greift er auf alles zurück, was er über Gottes Erbarmen gesagt hat, und ruft uns auf, uns Gott ganz hinzugeben.
+- Gewicht: wichtig
+
+### Teil 5, Klar und einfach reden
+- Im Englischen steht: He warned that unclear speech is useless: “if the bugle gives an indistinct sound, who will get ready for battle?” (1 Corinthians 14:8).
+- Problem: Paulus behandelt verständliche Rede in der Gemeinde, unmittelbar das Zungenreden ohne Auslegung. Der Ton muss ein erkennbares Signal geben. Das begründet die Anwendung auf die Predigt gut, aber keine bestimmte Gliederung. Kolosser 4,4 spricht im gelieferten deutschen Wortlaut vom Offenbaren des Geheimnisses. Die Klarheit ist dort als Erklärung vom Zitat getrennt.
+- Beleg: 1. Korinther 14,5–13.19.27–28, Kolosser 4,3–4.
+- Vorschlag: EN Paul is discussing tongues without interpretation. His illustration helps preachers too. What good is a signal if nobody can tell what it means? DE Paulus spricht vom Zungenreden ohne Auslegung. Sein Bild hilft auch Predigern. Was nützt ein Signal, wenn niemand weiss, was es bedeutet?
+- Gewicht: wichtig
+
+### Teil 5, Klar und einfach reden
+- Im Englischen steht: William Perkins, in The Art of Prophesying (1592), taught preachers to read the text, explain its sense from Scripture itself, draw out a few profitable points of doctrine from its natural meaning, and apply them in simple, plain speech.
+- Problem: Die vier Schritte stimmen mit dem Schluss des Werks überein. 1592 ist das Jahr der lateinischen Ausgabe, 1606 das der englischen. Der deutsche Titel ist hier eine sinngemässe Wiedergabe. Mit dem Verbergen der Gelehrsamkeit meint Perkins, Wissen nicht zur Schau zu stellen. Die Gemeinde muss anhand des Textes prüfen können, wie der Prediger zu seiner Auslegung kommt.
+- Beleg: [Perkins, The Art of Prophesying, Editionshinweis und Schluss](https://www.monergism.com/thethreshold/sdg/perkins_prophesying.html).
+- Vorschlag: EN William Perkins’s The Art of Prophesying appeared in Latin in 1592 and in English in 1606. DE William Perkins’ Buch über die Kunst des Predigens erschien 1592 auf Latein und 1606 auf Englisch.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Bilder und Beispiele
+- Im Englischen steht: The story did what a lecture could not.
+- Problem: Was ein Vortrag nicht vermocht hätte, wissen wir nicht. Ebenso wenig berichtet der Erzähler, wann Davids Zorn abklang. Das eigentlich Überraschende ist, dass David selbst das Urteil spricht. Und Nathan belässt es nicht beim Bild, sondern nennt konkret Davids Schuld an Uria und dessen Frau.
+- Beleg: 2. Samuel 12,1–13, besonders V. 5–9.
+- Vorschlag: EN David condemned the rich man. Then Nathan turned David’s own verdict back on him and named what he had done. DE David verurteilte den reichen Mann. Dann zeigte Nathan ihm, dass sein eigenes Urteil ihn selbst traf, und sprach aus, was David getan hatte.
+- Gewicht: wichtig
+
+### Teil 5, Mit Leidenschaft und in der Kraft des Geistes
+- Im Englischen steht: Paul’s gospel came “not only in word, but also in power and in the Holy Spirit and with full conviction” (1 Thessalonians 1:5).
+- Problem: Den englischen Ausruf bei Lloyd-Jones kann ich bestätigen, den genauen deutschen Buchwortlaut nicht. Die Übersetzung ist meine eigene. Die grössere Gefahr liegt im Übergang zu Paulus. Die grosse Gewissheit in V. 5 kann die Verkündiger kennzeichnen, V. 6 beschreibt die Aufnahme der Botschaft. Salbung ist hier ein späterer Ausdruck. Weder Gefühl noch Vortragsweise sind ein zuverlässiger Massstab für das Wirken des Geistes.
+- Beleg: 1. Thessalonicher 1,4–10 und 2,3–8.13, [Lloyd-Jones, englischer Auszug](https://www.eqotw.org/eqotw/080200.htm), [deutsche Ausgabe bei 3L](https://www.3lverlag.de/kategorien/264-die-predigt-und-der-prediger-hardcover-2-auflage.html).
+- Vorschlag: EN A quiet preacher may speak with deep conviction. Look also at what happened among the hearers in Thessalonica. In spite of suffering they received the message with joy and turned from idols to serve God. DE Auch ein ruhiger Prediger kann aus tiefer Überzeugung sprechen. Schau auch auf die Hörer in Thessalonich. Trotz aller Bedrängnis nahmen sie die Botschaft mit Freude an und wandten sich von den Götzen ab, um Gott zu dienen.
 - Gewicht: wichtig
