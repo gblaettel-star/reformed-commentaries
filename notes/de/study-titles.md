@@ -61,7 +61,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | prayer * | Beten |
 | big-story * | Die grosse Geschichte der Bibel |
 | word-of-god * | Das Wort Gottes |
-| the-church | Die Gemeinde |
+| the-church * | Die Gemeinde |
 | covenant-theology | Bundestheologie |
 | worship-lords-day | Der Gottesdienst und der Tag des Herrn |
 | biblical-sexuality | Sexualität, wie Gott sie gedacht hat |
@@ -86,7 +86,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | attributes-of-god * | Wie Gott ist |
 | trinity * | Die Dreieinigkeit |
 | pictures-of-god * | Bilder für Gott |
-| pictures-of-the-church | Bilder der Gemeinde |
+| pictures-of-the-church * | Bilder der Gemeinde |
 | good-shepherd * | Der Herr ist mein Hirte |
 | creation-fall * | Schöpfung und Sündenfall |
 | what-is-man * | Was ist der Mensch? |
