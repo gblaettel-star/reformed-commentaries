@@ -724,3 +724,89 @@
 - Beleg: Johannes 15,8–17, Galater 5,22–23, Kolosser 1,10, Römer 1,13.
 - Vorschlag: EN Long before the baptisms, fruit was already growing. People who were lonely received visits, and neighbours found a place at the table. Three years later the church also rejoiced at four baptisms. DE Schon lange vor den Taufen wuchs Frucht. Einsame Menschen bekamen Besuch, und Nachbarn fanden am Tisch einen Platz. Drei Jahre später konnte sich die Gemeinde auch über vier Taufen freuen.
 - Gewicht: kleiner Hinweis
+
+## Teil 9
+
+### Teil 9, Salz und Licht – die Adressaten
+- Im Englischen steht: Jesus said to a crowd of ordinary Galileans, “You are the salt of the earth … You are the light of the world.
+- Problem: Die Jünger treten zu Jesus, die Volksmenge hört mit. Matthäus nennt auch Menschen aus der Dekapolis, Jerusalem, Judäa und dem Gebiet jenseits des Jordan. ‹Galiläer› engt das Publikum unnötig ein. Das betonte Ihr führt die Seligpreisung der Verfolgten weiter.
+- Beleg: Matthäus 4,25 und 5,1–2.11–16 sowie 7,28.
+- Vorschlag: EN Jesus spoke to his disciples within earshot of the crowds. The very people he had just called blessed when persecuted were to be salt and light. DE Jesus sprach zu seinen Jüngern, und die Menschen ringsum hörten zu. Gerade denen, die er angesichts von Verfolgung glückselig genannt hatte, sagte er, dass sie Salz und Licht seien.
+- Gewicht: kleiner Hinweis
+
+### Teil 9, Salz und Licht – die Grenze des Bildes
+- Im Englischen steht: Christians slow a society’s decay and give life its true taste, not by shouting from a distance but by being rubbed in.
+- Problem: Würzen und Haltbarmachen sind historisch plausible Funktionen. Das Salz bei den Speisopfern ist ebenfalls belegt. Jesus entscheidet hier nicht, welche Verwendung er meint. Sicher ist die Warnung vor dem Verlust der Wirksamkeit und dem Wegwerfen. ‹Eingerieben werden› ist die Anwendung des Autors. Die Formulierung über gesellschaftlichen Verfall klingt wie eine garantierte Wirkung. Die Verbindung zum Bund ist eine mögliche Assoziation, keine ausdrücklich benannte Auslegung.
+- Beleg: Matthäus 5,13, 3. Mose 2,13, Markus 9,50, Kolosser 4,6. [Auslegungsnotiz zu Matthäus 5,13](https://classic.net.bible.org/verse.php?book=Mat&chapter=5&verse=13).
+- Vorschlag: EN Salt gave food flavour and helped preserve it. Jesus does not tell us which use to picture. He asks what good salt is once it has lost its distinctive power. DE Salz gab Speisen Geschmack und machte sie haltbar. Jesus sagt nicht, an welche Verwendung wir denken sollen. Er fragt, was Salz noch nützt, wenn es seine Kraft verloren hat.
+- Gewicht: wichtig
+
+### Teil 9, Salz und Licht – der Knecht
+- Im Englischen steht: God’s servant would be “a light for the nations, that my salvation may reach to the end of the earth” (Isaiah 49:6), a promise fulfilled in Christ, the light of the world, and shared with his people.
+- Problem: Der Gedankengang ist gut. Wichtig ist die doppelte Aufgabe des Knechts. Die Hinwendung zu den Völkern verdrängt die Sammlung Israels nicht. Lukas bezieht das Lichtwort auf Jesus. Paulus und Barnabas begründen damit ihren Auftrag. Diese Verbindung zeigt, wie die Gemeinde an Christi Sendung teilhat.
+- Beleg: Jesaja 49,5–6, Lukas 2,29–32, Apostelgeschichte 13,46–48, Johannes 8,12.
+- Vorschlag: EN The servant is to gather Israel and bring light to the nations. Simeon sees that light in Jesus. Paul and Barnabas later draw on the same promise as they carry the gospel to the nations. DE Der Knecht soll Israel sammeln und den Völkern Licht bringen. Simeon erkennt dieses Licht in Jesus. Später berufen sich Paulus und Barnabas auf dieselbe Verheissung, als sie das Evangelium zu den Völkern tragen.
+- Gewicht: kleiner Hinweis
+
+### Teil 9, Eine Stadt auf dem Berg – Zion
+- Im Englischen steht: Jesus says his people are already that city.
+- Problem: Matthäus 5,14 spricht von einer Stadt, nicht ausdrücklich von Zion. Jesaja 2 nennt den Berg des Hauses des Herrn und die Völker, die Weisung suchen. Der Anklang ist möglich. Die Aussage, Jesus identifiziere die Gemeinde hier ausdrücklich mit der Stadt Jesajas, trägt der Vers nicht. Die Sichtbarkeit der Jünger folgt aus dem Bild selbst.
+- Beleg: Jesaja 2,2–4, Matthäus 5,14–16 und 6,1.
+- Vorschlag: EN Jesus’ image may remind us of Isaiah’s vision of the nations streaming to the Lord’s mountain. His immediate point is clear. A city on a hill cannot be hidden. DE Jesu Bild erinnert vielleicht an Jesajas Vision von den Völkern, die zum Berg des Herrn strömen. Worauf Jesus hier hinauswill, ist klar. Eine Stadt auf einem Berg bleibt nicht verborgen.
+- Gewicht: wichtig
+
+### Teil 9, Eine Stadt auf dem Berg – Winthrop
+- Im Englischen steht: In 1630 the Puritan John Winthrop, as he and his fellow settlers set out for New England, told them they would be like a city upon a hill, with the eyes of the world on them.
+- Problem: A Model of Christian Charity wird mit der Auswanderung von 1630 verbunden. Ungewiss ist, ob, wo und wann der Text vorgetragen wurde. Keine gesicherte Predigt auf der Arbella oder bei der Abfahrt daraus machen. Der Text formuliert einen Vergleich und warnt vor öffentlicher Schande bei Untreue. Gerade das stützt die kritische Anwendung gegen nationalen Stolz.
+- Beleg: John Winthrop, [A Model of Christian Charity, Schlussabschnitt](https://history.hanover.edu/courses/excerpts/212winth.html). [Historische Einordnung der Überlieferung](https://christianhistoryinstitute.org/magazine/article/a-city-on-a-hill-ch-138).
+- Vorschlag: EN In A Model of Christian Charity, associated with the 1630 migration to New England, John Winthrop compared the settlers to a city on a hill. He warned them how visible their failure would be if they broke faith with one another. DE In seiner Schrift ‹A Model of Christian Charity›, die mit der Auswanderung nach Neuengland 1630 verbunden ist, verglich John Winthrop die Siedler mit einer Stadt auf einem Berg. Er warnte sie, wie deutlich alle es sehen würden, wenn sie einander die Treue brächen.
+- Gewicht: wichtig
+
+### Teil 9, Ein Heer – Epheser 6
+- Im Englischen steht: The church is an army, and the battle is real.
+- Problem: Wie in Teil 1 angekündigt ist das Heer ein erschlossenes Bild. Die beiden ersten Belege gelten konkreten Mitarbeitern. In Epheser 6 wird die ganze Gemeinde angesprochen. Die wiederholte Aufforderung lautet standzuhalten. Der Text nennt auch Gerechtigkeit, Heil und ausdrücklich das Evangelium des Friedens. Gebet begleitet den Einsatz der Waffenrüstung. Die Aussage über die Ablehnung von Gewalt zur Verbreitung des Evangeliums ist als Anwendung überzeugend.
+- Beleg: Philipper 2,25, 2. Timotheus 2,3–4, Epheser 6,10–20, 2. Korinther 10,3–5.
+- Vorschlag: EN Paul pictures the whole church putting on God’s armour and standing firm together. Even its footwear belongs to the gospel of peace. The people around us are not the enemy we are sent to defeat. DE Paulus zeichnet das Bild einer Gemeinde, die Gottes Waffenrüstung anlegt und gemeinsam standhält. Selbst ihre Schuhe gehören zum Evangelium des Friedens. Die Menschen um uns herum sind keine Gegner, die wir besiegen sollen.
+- Gewicht: wichtig
+
+### Teil 9, Ein Brief von Christus – Empfehlungen
+- Im Englischen steht: Some in Corinth wanted Paul to show letters of recommendation.
+- Problem: Paulus fragt rhetorisch, ob er wie andere Empfehlungsbriefe an die Korinther oder von ihnen brauche. Eine konkrete Forderung wird nicht berichtet. Der unmittelbare Punkt ist die Gemeinde als Beglaubigung seines Dienstes. Erst daraus folgt die Anwendung auf Nachbarn. Der Gegensatz von Stein und Herz führt in den neuen Bund. ‹Fleischern› meint hier ein lebendiges, empfängliches Herz. Der Geist schreibt, eine Gleichsetzung mit Tinte ist allenfalls eine freie Zuspitzung.
+- Beleg: 2. Korinther 3,1–6, Jeremia 31,33, Hesekiel 36,26–27.
+- Vorschlag: EN Does Paul need a letter of recommendation? The Corinthians themselves are his letter. Christ has written it through Paul’s ministry by the Spirit of the living God, on human hearts. DE Braucht Paulus einen Empfehlungsbrief? Die Korinther selbst sind sein Brief. Christus hat ihn durch den Dienst des Paulus geschrieben. Durch den Geist des lebendigen Gottes schreibt er auf lebendige Herzen.
+- Gewicht: wichtig
+
+### Teil 9, Gesandte an Christi statt – wer ist wir?
+- Im Englischen steht: Every believer, not only preachers, carries the King’s appeal to his neighbours.
+- Problem: Der Abschnitt unterscheidet die Boten, durch die Gott bittet, und die Angeredeten. Im Zusammenhang mit der Verteidigung seines Dienstes meint Paulus zunächst sich und seine Mitarbeiter. Auch wenn alle Versöhnten das Evangelium bezeugen, tragen sie nicht alle die Vollmacht der ersten Boten. Epheser 6 unterscheidet den Gesandten in Ketten von der Gemeinde, die für seinen Freimut betet. Für das Zeugnis aller gibt es direkte Belege. Ein antiker Gesandter musste überdies keinen dauerhaften Wohnsitz im Ausland haben.
+- Beleg: 2. Korinther 5,18–6,2, Epheser 6,18–20, 1. Petrus 2,9 und 3,15, Kolosser 4,3–6.
+- Vorschlag: EN Paul speaks first of himself and his fellow workers as Christ’s ambassadors. Through their message God appeals to us. All of us can pass on that good news and explain to our neighbours why we hope in Christ. DE Als Gesandte an Christi statt bezeichnet Paulus hier zunächst sich und seine Mitarbeiter. Durch ihre Botschaft wendet sich Gott an uns. Wir alle können diese gute Nachricht weitergeben und unseren Nachbarn erklären, warum wir auf Christus hoffen.
+- Gewicht: wichtig
+
+### Teil 9, Fremdlinge – erwählt und zerstreut
+- Im Englischen steht: Peter writes to “elect exiles of the Dispersion” (1 Peter 1:1) and urges them “as sojourners and exiles to abstain from the passions of the flesh” (1 Peter 2:11).
+- Problem: Die Erwählung gehört zur Anrede. In der deutschen Vorlage steht das entsprechende Wort erst in Vers 2. Die Fremdlingssprache greift die Geschichte Israels auf. Über den rechtlichen Aufenthaltsstatus jedes Lesers entscheidet sie nicht. Vers 12 gehört dazu, weil die Nachbarn gerade durch das sichtbare Leben der Christen auf Gott aufmerksam werden. Das schliesst den Kreis zu Matthäus 5,16.
+- Beleg: 1. Petrus 1,1–2 und 2,11–12, Matthäus 5,16. Im Anhang steht 1. Petrus 1,1–2.
+- Vorschlag: EN Peter calls his readers God’s chosen people living as strangers (1 Peter 1:1–2). He urges them to live honourably among their neighbours so that others may give glory to God (2:11–12). DE Petrus schreibt Menschen, die Gott erwählt hat und die als Fremde leben (1. Petrus 1,1–2). Er ermutigt sie, vor ihren Nachbarn so zu leben, dass auch diese Gott die Ehre geben (2,11–12).
+- Gewicht: kleiner Hinweis
+
+### Teil 9, Fremdlinge – Babylon und das Bürgerrecht
+- Im Englischen steht: Christians are at home everywhere and nowhere. “Our citizenship is in heaven” (Philippians 3:20), so we hold this world lightly; yet we build houses, plant gardens, work hard and seek the good of our towns, because God has sent us there.
+- Problem: Jeremia gibt den Verschleppten in Babylon einen konkreten Auftrag angesichts einer langen Verbannung. Dasselbe Sendungswort gilt nicht ohne Erklärung unmittelbar für jeden heutigen Wohnort. Im deutschen Zitat sollte klar werden, dass Gott durch Jeremia spricht. Zum Wohl der Stadt gehört ausdrücklich das Gebet. Bei Paulus führt das himmlische Bürgerrecht zur Erwartung des Retters und der Verwandlung unseres Leibes. Damit ist die Hoffnung konkreter als eine lockere Bindung an die Welt.
+- Beleg: Jeremia 29,4–10, Philipper 3,17–21, Hebräer 11,8–10.13–16.
+- Vorschlag: EN Through Jeremiah God told the exiles in Babylon to seek the city’s welfare and pray for it. We can learn from them. As we await our Saviour from heaven, we can work and pray for the good of the place where we live. DE Durch Jeremia trug Gott den Verschleppten in Babylon auf, den Frieden der Stadt zu suchen und für sie zu beten. Davon können wir lernen. Während wir unseren Retter vom Himmel erwarten, können wir für unseren Wohnort beten und uns für die Menschen dort einsetzen.
+- Gewicht: wichtig
+
+### Teil 9, Fremdlinge – der Brief an Diognet
+- Im Englischen steht: An early Christian letter, the <em>Epistle to Diognetus</em>, put it memorably: Christians live in their own countries but as resident aliens; they share in everything as citizens and endure everything as foreigners; every foreign land is their homeland, and every homeland a foreign land.
+- Problem: Die freie Wiedergabe trifft Kapitel 5,5 gut. Die Schrift ist anonym und wird häufig ins zweite Jahrhundert datiert, auch eine spätere Entstehung wird erwogen. Eine genaue Datierung ist hier unnötig. Das anschliessende ‹exactly› klingt nach vollständiger Gleichsetzung. Der Brief entfaltet eine frühchristliche Parallele, keine nachgewiesene Auslegung des Petrusbriefs.
+- Beleg: [An Diognet, Kapitel 5](https://www.newadvent.org/fathers/0101.htm), 1. Petrus 2,11–17.
+- Vorschlag: EN The anonymous early Christian Letter to Diognetus captures a similar tension. Christians share in the life of their country and yet live there as strangers. DE Der anonyme frühchristliche Brief an Diognet beschreibt eine ähnliche Spannung. Christen nehmen am Leben ihrer Heimat teil und leben dort doch als Fremde.
+- Gewicht: kleiner Hinweis
+
+### Teil 9, Was das Bild über Christus sagt – nicht jede Rolle ist gleich
+- Im Englischen steht: Every one of these outward pictures is first true of Jesus.
+- Problem: Jesus wird ausdrücklich Licht genannt. Der Sieg am Kreuz und seine Sendung sind gut begründet. Christus ist in 2. Korinther 3 aber der Verfasser, die Gemeinde der Brief. Matthäus 5 nennt die Jünger Salz, ohne zuvor Jesus so zu bezeichnen. Die pauschale Einleitung verwischt gerade diese unterschiedlichen Beziehungen. Der deutsche Wortlaut zur Verachtung stammt aus Jesaja 53,3 in der Datei. Die englische Vorlage nennt die Stelle nicht ausdrücklich.
+- Beleg: Johannes 8,12 und 20,21, Kolosser 2,15, 2. Korinther 3,3, Jesaja 53,3, Epheser 2,17–19.
+- Vorschlag: EN Each picture brings us back to Christ in a different way. He is the light we reflect, the victor in whose strength we stand and the author of the letter our neighbours read. DE Jedes Bild führt uns auf seine Weise zu Christus zurück. Er ist das Licht, das wir widerspiegeln, der Sieger, in dessen Kraft wir standhalten, und der Verfasser des Briefes, den unsere Nachbarn lesen.
+- Gewicht: wichtig
