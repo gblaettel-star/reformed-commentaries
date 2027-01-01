@@ -510,3 +510,87 @@
 **EN** In 1543 Luther urged the authorities to burn synagogues in his pamphlet On the Jews and Their Lies. Think of the Jewish families whose houses of prayer he wanted destroyed. Gratitude for what Luther taught us about grace must never silence us about the evil he urged others to do.
 
 **DE** 1543 forderte Luther in seiner Schrift ‹Von den Juden und ihren Lügen› die Obrigkeit auf, Synagogen niederzubrennen. Denk an die jüdischen Familien, deren Gebetshäuser er zerstört sehen wollte. Bei aller Dankbarkeit für das, was Luther uns über die Gnade gelehrt hat, dürfen wir das Unrecht nicht verschweigen, zu dem er aufrief.
+
+## Teil 6 – Die Zeit nach der Reformation und die Puritaner (1560–1700)
+
+### Teil 6, Heidelberg
+- Im Englischen steht: The Heidelberg Catechism, written in 1563 under Elector Frederick III, is the most beloved of the Reformed confessions.
+- Problem: 1563 ist das Jahr der Veröffentlichung und Einführung in der Kurpfalz. ‹Beliebtestes› ist nicht messbar. Frage 2 erschliesst die drei Teile von der ersten Frage her. Elend umfasst mehr als persönliche Schuld.
+- Beleg: [EKD zu Friedrich III.](https://www.ekd.de/pm8_2013_uek_450_jahre_heidelberger_katechismus.htm), [Fragen 1 und 2, deutsche Fassung 1997](https://www.heidelberger-katechismus.net/daten/File/Upload/HK%202013%2C%20Kurz-Infos%20Pr%C3%A4sentation%283%29.pdf#page=10). Im Lesetext stehen Frage 1 und genau der erste Satz der Antwort. Vgl. auch Fragen 5–8.
+- Vorschlag: EN Published in 1563 under Elector Frederick III, the Heidelberg Catechism begins with comfort. It asks what we need to know to live and die in that comfort. DE Der Heidelberger Katechismus erschien 1563 unter Kurfürst Friedrich III. Er beginnt mit dem Trost und fragt dann, was wir wissen müssen, um in diesem Trost zu leben und zu sterben.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Berufung und Teilnahme
+- Im Englischen steht: They were the work of 121 ministers and some thirty laymen, meeting for years under the pressure of war.
+- Problem: 121 und 30 beschreiben die ursprüngliche Berufung. Nicht alle nahmen teil, andere rückten nach. Schottische Delegierte wirkten ohne Stimmrecht mit. 1643–1649 passt für die Hauptarbeit. Bekenntnis, Katechismen und Gottesdienstordnung hatten nicht in allen reformierten Kirchen denselben Rang.
+- Beleg: [Einberufung](https://westminsterassembly.org/2018/07/06/the-375th-anniversary-of-the-convening-of-the-westminster-assembly-read-parliaments-order-to-convene-and-john-lightfoots-brief-account-of-opening-day-july-1-1643/), [Church of Scotland, Book of Confessions](https://www.churchofscotland.org.uk/__data/assets/pdf_file/0007/143584/printBookofConfessions.pdf#page=72), [Teilnahme und Zeitraum](https://understanding-ministries.com/docs/A%20New%20Epitome%20of%20Church%20History.pdf#page=68), [Gottesdienst](https://westminsterassembly.org/assembly-document-subject/public-worship/).
+- Vorschlag: EN In 1643 Parliament named 121 ministers and thirty parliamentarians to the Assembly. Attendance varied, and Scottish commissioners helped shape the texts without a vote. The confession and catechisms became especially influential in Presbyterian churches. DE 1643 berief das Parlament 121 Geistliche und dreissig Parlamentarier in die Versammlung. Die Besetzung wechselte. Schottische Delegierte prägten die Texte mit, auch wenn sie kein Stimmrecht hatten. Besonders in presbyterianischen Kirchen gewannen das Bekenntnis und die Katechismen grossen Einfluss.
+- Gewicht: wichtig
+
+### Teil 6, Der Weg zum Bekenntnis von 1689
+- Im Englischen steht: These documents have been the doctrinal standard of Presbyterian and Reformed churches around the world for nearly four centuries, and Particular Baptists adapted the Confession as the 1689 London Baptist Confession.
+- Problem: Die direkte Linie unterschlägt Savoy und den Erstdruck. ‹Fast vier Jahrhunderte› ist als Zeitabstand vertretbar, nicht als ununterbrochene weltweite Geltung aller Texte.
+- Beleg: [Druck von 1677](https://www.ccel.org/ccel/a/anonymous/bcf/cache/bcf.pdf#page=195), [Textvergleich](https://founders.org/articles/of-gods-covenant/).
+- Vorschlag: EN Particular Baptists drew on both Westminster and the Congregationalist Savoy Declaration. Their confession first appeared in 1677 and became known as the London Baptist Confession of 1689. DE Die Partikularbaptisten griffen auf Westminster und auf die Savoy-Erklärung der Kongregationalisten zurück. Ihr Bekenntnis erschien erstmals 1677 und wurde als Londoner Bekenntnis von 1689 bekannt.
+- Gewicht: wichtig
+
+### Teil 6, Welche Bundestheologie?
+- Im Englischen steht: Together they offer a way of reading the whole Bible as one story of redemption, not imposed on Scripture but discovered in it.
+- Problem: Die drei Begriffe sind eine theologische Zusammenschau. Römer 5 begründet die Gegenüberstellung Adams und Christi, nennt aber keinen Bund der Werke. Johannes 17 zeigt den Auftrag des Sohnes, keinen Vertrag dreier getrennter Willen. Westminster 7.5–6 spricht von verschiedenen Verwaltungen desselben Bundes. 1689 übernimmt diese Sätze nicht. Auch 1689 setzt die Rettung der Gläubigen vor Christus voraus.
+- Beleg: [Westminster 7](https://westminsterstandards.org/westminster-confession-of-faith/), [1689, 7.2–3](https://www.the1689confession.com/1689/chapter-7), Johannes 17,1–5.24, Römer 5,12–21 und Hebräer 9,15.
+- Vorschlag: EN We see one saving purpose running through Scripture. Westminster speaks of one covenant of grace administered in different ways. The Baptist confession stresses how God revealed this covenant by stages and how all who were ever saved owe their salvation to Christ. DE Wir erkennen in der ganzen Schrift einen Heilsplan Gottes. Westminster spricht von verschiedenen Verwaltungen des einen Gnadenbundes. Das baptistische Bekenntnis betont, wie Gott diesen Bund Schritt für Schritt offenbarte. Alle, die je gerettet wurden, verdanken ihre Rettung Christus.
+- Gewicht: wichtig
+
+### Teil 6, Owen und seine Leser
+- Im Englischen steht: His works fill twenty-four volumes and range across the Trinity, the Holy Spirit, justification, the priesthood of Christ and the mortification of sin.
+- Problem: Die Zahl stimmt für die Ausgabe von William H. Goold. Neuausgaben haben eine andere Einteilung. Die Rangfolge aller englischen Theologen ist ein Werturteil. Im Schlussabsatz wird aus einer Leseempfehlung eine garantierte geistliche Wirkung.
+- Beleg: [Reformed Theological Journal, Ausgabe und Lebensdaten](https://www.rpc.org/wp-content/uploads/2025/01/RTJ-2001.pdf#page=90), [Banner of Truth](https://banneroftruth.org/us/store/collected-workssets/the-works-of-john-owen-2/), [Gemeinschaft mit den drei Personen](https://www.ccel.org/ccel/owen/communion).
+- Vorschlag: EN The nineteenth-century edition of Owen’s works edited by William H. Goold fills twenty-four volumes. His searching questions can help us recognise the sins we excuse and turn to Christ for help. DE Die von William H. Goold im 19. Jahrhundert herausgegebenen Werke Owens füllen vierundzwanzig Bände. Seine Fragen können uns helfen, Sünden zu erkennen, für die wir Ausreden finden, und uns damit an Christus zu wenden.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Bunyan in Bedford
+- Im Englischen steht: Bunyan (1628–1688) was a tinker, a mender of pots and pans, who spent twelve years in Bedford jail for preaching without a licence, and in prison began what was for centuries one of the most widely read books in English after the Bible.
+- Problem: Die etwa zwölf Jahre betreffen die lange Haft 1660–1672. Entscheidend war seine Weigerung, das Predigen in nicht zugelassenen Versammlungen aufzugeben. Der Beginn der Niederschrift in Haft ist wahrscheinlich. Eine belastbare jahrhundertelange Leserangliste und die Aussage über jede Kultur fehlen.
+- Beleg: [Bunyan Meeting, Bedford](https://www.bunyanmeeting.co.uk/about-john-bunyan), [Lebensdaten und Handwerk](https://christianhistoryinstitute.org/magazine/article/ch-150-johns-worth-knowing), [Pilgerreise, englischer Text](https://ccel.org/ccel/bunyan/pilgrim.all.html).
+- Vorschlag: EN Bunyan spent about twelve years in prison in Bedford because he would not give up preaching outside the established church. He probably began The Pilgrim’s Progress in prison. Its first part appeared in 1678. DE Bunyan sass rund zwölf Jahre in Bedford im Gefängnis, weil er weiter ausserhalb der Staatskirche predigen wollte. Wahrscheinlich begann er im Gefängnis mit der Pilgerreise. Der erste Teil erschien 1678.
+- Gewicht: wichtig
+
+### Teil 6, Zwei Gesetze, zwei Zeitpunkte
+- Im Englischen steht: On 24 August 1662, St Bartholomew’s Day, some two thousand Puritan ministers were ejected from their parishes for refusing to conform to the restored Prayer Book and episcopacy.
+- Problem: Der Bartholomäustag war die Frist. Die häufig genannten rund zweitausend schliessen je nach Zählung frühere Amtsverluste und Rücktritte ein. Das Fünf-Meilen-Gesetz kam 1665. Es beschränkte bereits die Anwesenheit, nicht bloss das Predigen. Die Eidesbedingung fehlt.
+- Beleg: [Parlament](https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/collections/common-prayer/act-of-uniformity-1662/), [Stichtag](https://api.pageplace.de/preview/DT0400.9781134786824_A26574053/preview-9781134786824_A26574053.pdf#page=44), [Zählweise](https://banneroftruth.org/uk/resources/articles/2012/how-many-were-ejected-in-1662/), [Five Mile Act, 17 Charles II c. 2](https://www.lacunaproject.org/exhibits/parliament-1665-five-mile-act/).
+- Vorschlag: EN By 24 August 1662 ministers had to accept the revised Prayer Book and meet the Act’s other requirements to keep their posts. Around two thousand lost or left their posts in the wider upheaval. In 1665 many who refused a further oath were barred even from coming within five miles of their former parishes and certain towns. DE Bis zum 24. August 1662 mussten Geistliche dem revidierten Gebetbuch zustimmen und weitere gesetzliche Bedingungen erfüllen, um im Amt zu bleiben. In den Jahren dieses Umbruchs verloren rund zweitausend ihr Amt oder gaben es auf. Wer 1665 einen weiteren Eid verweigerte, durfte sich vielfach seiner früheren Gemeinde und bestimmten Städten nicht einmal auf fünf Meilen nähern.
+- Gewicht: wichtig
+
+### Teil 6, Baxter und die Freikirchen
+- Im Englischen steht: The ejected ministers are the fathers of English Nonconformity: Congregationalists, Presbyterians and Baptists who would not let the state dictate their worship or silence their preaching.
+- Problem: Baptisten und Kongregationalisten bestanden schon vorher. Auch Baxter verlor seinen Dienst in Kidderminster nicht erst durch das Gesetz von 1665. Dass er Familien persönlich unterwies, ist besser abgesichert als die Vorstellung, er habe jede Familie daheim aufgesucht. Sein Buch richtet sich ausdrücklich an Pastoren. Der abschliessende Satz über die Zielgruppe aller vier Bücher stimmt deshalb nicht.
+- Beleg: [Baxter, The Reformed Pastor, Vorrede und Anwendung](https://www.ccel.org/b/baxter/pastor/cache/pastor.pdf#page=147), [Kidderminster und die Restauration](https://files.core.ac.uk/download/pdf/108596.pdf#page=41), [Londoner Bekenntnis, Fassung von 1646](https://www.reformedreader.org/ccc/1646lbc.htm).
+- Vorschlag: EN The ejections strengthened dissenting traditions that already existed. Baxter urged fellow pastors to make time for individual households. His book asks ministers a searching question. Do we know the people to whom we preach? DE Die Amtsenthebungen stärkten bereits bestehende Bewegungen ausserhalb der Staatskirche. Baxter legte seinen Mitpastoren ans Herz, sich für die einzelnen Familien Zeit zu nehmen. Sein Buch fragt uns Pastoren, wie gut wir die Menschen kennen, denen wir predigen.
+- Gewicht: wichtig
+
+### Quellenprüfung
+
+- [Kleiner Katechismus, Frage 1](https://westminsterstandards.org/westminster-shorter-catechism/), eigene Übersetzung. ‹For ever› steht dort getrennt. Wer genau die englische Stilwertung abgab, konnte ich nicht bestätigen. Auch die Rangurteile über die Puritaner und die zehn Minuten Andachtszeit sind Rhetorik, keine vergleichende Erhebung.
+- Deutsche Titel nach [Heidelberger Übersetzungsbibliographie, Baxter](https://hues.hueb.iued.uni-heidelberg.de/de/document/625/), [Owen](https://shop.ebtc.org/products/von-der-abtotung-der-sunde), [Watson](https://www.voh-shop.de/Darlegung-der-christlichen-Lehre-und-ihre-Anwendung.html) und [Bunyan](https://www.bibelpraxis.de/a2195.html). Für Owens Communion with God konnte ich nur einen [deutschen Auszug](https://herold-mission.com/die-gemeinschaft-der-heiligen-mit-gott/) sicher zuordnen. Die Ortsnamen in der Pilgerreise sind nach dem [englischen Text](https://ccel.org/ccel/bunyan/pilgrim.all.html) übertragen, kein Zitat einer bestimmten deutschen Ausgabe. Zum Jahr 1656 [Baxter](https://files.core.ac.uk/download/pdf/108596.pdf#page=41). Den genauen Umfang eines persönlichen Ortsverbots für Baxter konnte ich nicht sicher bestätigen.
+- Ergänzungen nach [Spener](https://frankfurter-personenlexikon.de/node/1268), [Pietismus](https://www.ekd.de/Pietismus-11528.htm), [Halle](https://kultur.francke-halle.de/digitale-angebote/kulturdenkmal), [Zinzendorf](https://www.zinzendorf.de/zinzendorf/), [Bern](https://www.ref.ch/news/mennoniten-versoehnen-sich-mit-dem-kanton-bern/), [Österreich und der Weg des Buches](https://evang.at/auf-den-spuren-protestantischer-bibelschmuggler/). Herrnhut ausdrücklich als Ausblick. Das Krankenbett ist ein Anwendungsbeispiel.
+
+### Was hier fehlt
+
+#### Eine Frage am Krankenbett
+
+**EN** The first word of Heidelberg’s answer is personal. When you sit beside someone who can no longer remember a whole catechism, ask gently, ‘Whom do you belong to?’ If the person has no strength to answer, you can speak of the faithful Saviour who holds on to his own.
+
+**DE** Die Antwort aus Heidelberg ist ganz persönlich. Wenn du am Bett eines Menschen sitzt, der sich längst nicht mehr an den ganzen Katechismus erinnert, frag ihn behutsam: ‹Wem gehörst du?› Fehlt ihm die Kraft zu antworten, kannst du ihm von dem treuen Heiland erzählen, der die Seinen festhält.
+
+#### Der Pietismus und ein Ausblick auf Herrnhut
+
+**EN** In Frankfurt Philipp Jakob Spener invited people into his home to discuss how faith shaped daily life. In Halle August Hermann Francke opened a school for poor children and founded an orphanage. The story continues in the next century. In 1722 refugees from Moravia founded Herrnhut on the estate of Count Nikolaus Ludwig von Zinzendorf.
+
+**DE** In Frankfurt lud Philipp Jakob Spener Menschen zu sich nach Hause ein. Sie sprachen darüber, wie der Glaube den Alltag prägt. In Halle eröffnete August Hermann Francke eine Armenschule und gründete ein Waisenhaus. Die Geschichte geht im nächsten Jahrhundert weiter. 1722 gründeten Glaubensflüchtlinge aus Mähren auf dem Gut des Grafen Nikolaus Ludwig von Zinzendorf die Siedlung Herrnhut.
+
+#### Wer gab den Glauben zu Hause weiter?
+
+**EN** In Bern it was a Reformed government that persecuted Anabaptist women and men. In parts of Austria Protestant families kept Bibles hidden and handed them down to their children. Christ also built his church through those who kept a book safe so that someone else could read it.
+
+**DE** In Bern war es eine reformierte Regierung, die Täuferinnen und Täufer verfolgte. In Teilen Österreichs hielten evangelische Familien Bibeln versteckt und gaben sie an ihre Kinder weiter. Christus baute seine Kirche auch durch Menschen, die ein Buch in Sicherheit brachten, damit andere darin lesen konnten.
