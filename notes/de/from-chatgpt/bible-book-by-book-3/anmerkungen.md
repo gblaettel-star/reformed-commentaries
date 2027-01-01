@@ -967,3 +967,51 @@
 - Vorschlag EN: The whole book is about Christ: Son, Creator, King, sacrifice and everlasting high priest, through whom we draw near to God.
 - Vorschlag DE: Das ganze Buch handelt von Christus: Sohn, Schöpfer, König, Opfer und ewiger Hoherpriester, durch den wir zu Gott kommen dürfen.
 - Gewicht: kleiner Hinweis
+
+### Teil 59, Der Hintergrund
+- Im Englischen steht: Written by James, the brother of Jesus and leader of the Jerusalem church, probably in the 40s AD, making it one of the earliest New Testament books.
+- Problem: Die frühe Datierung ist plausibel und ausdrücklich als wahrscheinlich gekennzeichnet. Der Brief selbst nennt aber kein Datum, und eine spätere Entstehung vor dem Tod des Jakobus um 62 ist möglich. Ein Konditionalsatz würde die Folgerung von der Datierung abhängig machen.
+- Beleg: Jakobus 1,1; Apostelgeschichte 15,13; Galater 1,19; Josephus, Jüdische Altertümer 20.9.1; https://www.esv.org/resources/esv-global-study-bible/introduction-to-james/.
+- Vorschlag EN: Written by James, the brother of Jesus and a leader of the Jerusalem church, possibly in the 40s AD. If so, it is one of the earliest New Testament books.
+- Vorschlag DE: Jakobus, der Bruder Jesu und ein Leiter der Gemeinde in Jerusalem, schrieb den Brief möglicherweise in den 40er-Jahren n. Chr. Wenn diese Datierung stimmt, gehört er zu den frühesten Büchern des Neuen Testaments.
+- Gewicht: kleiner Hinweis
+
+### Teil 59, Der Aufbau, Kapitel 1
+- Im Englischen steht: Count it all joy when you meet trials.
+- Problem: Der Aufruf ist korrekt, verlangt aber nicht, dass Leidende sich über die Schmerzen an sich freuen oder Trauer unterdrücken. Die Freude hat einen ausdrücklich genannten Grund: Die Prüfung des Glaubens bewirkt Ausharren, und Gott arbeitet dadurch an der Reife der Gläubigen.
+- Beleg: Jakobus 1,2–4.12; 5,13.
+- Vorschlag EN: Count it all joy when you meet trials, because the testing of your faith produces steadfastness and leads towards maturity.
+- Vorschlag DE: Achtet es für lauter Freude, wenn ihr in Prüfungen geratet, denn die Bewährung eures Glaubens bewirkt Ausharren und führt euch zur Reife.
+- Gewicht: kleiner Hinweis
+
+### Teil 59, Der Aufbau, Kapitel 4–5
+- Im Englischen steht: Be patient until the Lord comes, and pray for one another.
+- Problem: Das Gebet füreinander umfasst im Brief besonders das Gebet der Ältesten für Kranke, das Bekenntnis von Sünden und die Zusage wirksamen Gebets. Der Abschnitt sollte nicht übergangen werden, weil er oft als bedingungslose Heilungsgarantie missverstanden wird. Er steht unter der Souveränität des Herrn (4,15); Krankheit beweist weder Sünde noch Glaubensmangel. Die Frage der Ölsalbung ist umstritten.
+- Beleg: Jakobus 4,15; 5,13–18; 2. Korinther 12,7–10; 2. Timotheus 4,20.
+- Vorschlag EN: Be patient until the Lord comes. Let the suffering pray, let the sick call the elders to pray for them, and confess sins and pray for one another, entrusting the outcome to the Lord.
+- Vorschlag DE: Seid geduldig bis zur Wiederkunft des Herrn. Wer leidet, soll beten, und wer krank ist, soll die Ältesten zum Gebet rufen. Bekennt einander eure Sünden, betet füreinander und vertraut den Ausgang dem Herrn an.
+- Gewicht: wichtig
+
+### Teil 59, Jakobus und Paulus
+- Im Englischen steht: Paul says we are justified by faith apart from works of the law (Romans 3:28), meaning works do not earn our acceptance before God.
+- Problem: Das entspricht der reformierten Position. Noch präziser ist, dass gute Werke weder Grund noch empfangendes Mittel der Rechtfertigung sind. Paulus stellt nicht lediglich das Verdienstprinzip infrage, sondern die Rechtfertigung durch Werke des Gesetzes überhaupt. Der rechtfertigende Glaube empfängt Christus und dessen Gerechtigkeit.
+- Beleg: Römer 3,21–28; 4,4–5; Galater 2,16; Bekenntnis 1689, 11.1–2.
+- Vorschlag EN: Paul says we are justified through faith apart from works of the law (Romans 3:28). Our works are neither the ground nor the instrument of justification; faith receives Christ and his righteousness.
+- Vorschlag DE: Paulus sagt, dass wir durch den Glauben gerechtfertigt werden, ohne Gesetzeswerke (Römer 3,28). Unsere Werke sind weder der Grund noch das Mittel der Rechtfertigung. Der Glaube empfängt Christus und seine Gerechtigkeit.
+- Gewicht: wichtig
+
+### Teil 59, Jakobus und Paulus
+- Im Englischen steht: James says a person is justified by works and not by faith alone (James 2:24), meaning that true faith is shown to be real by its works.
+- Problem: Die Schlussfolgerung ist gut begründet, sollte aber aus dem Argument des Jakobus selbst entwickelt werden, nicht bloss durch unterschiedliche Bedeutungen des Wortes rechtfertigen. Jakobus fragt, ob ein behaupteter Glaube ohne Werke retten kann (2,14), und zeigt bei Abraham, dass Glaube und Werke zusammenwirken und der Glaube durch Werke vollendet wird (2,22–23). Abraham wurde bereits in 1. Mose 15,6 Gerechtigkeit zugerechnet; die Opferung Isaaks in 1. Mose 22 bestätigt und erfüllt dieses frühere Schriftzeugnis. Die Werke sind die notwendige Frucht und Bestätigung des lebendigen Glaubens, nicht eine weitere Grundlage der Annahme bei Gott.
+- Beleg: Jakobus 2,14–26; 1. Mose 15,6; 22,1–19; Römer 4,1–5.
+- Vorschlag EN: James confronts a claim to faith that produces no works (James 2:14). Abraham’s obedience shows his faith to be living and brings it to maturity, fulfilling the earlier Scripture that he believed God and was counted righteous (2:21–24). Works demonstrate genuine faith; they do not earn justification.
+- Vorschlag DE: Jakobus tritt dem blossen Bekenntnis eines Glaubens entgegen, der keine Werke hervorbringt (Jakobus 2,14). Abrahams Gehorsam zeigt, dass sein Glaube lebt, und bringt ihn zur Reife. Damit erfüllt sich das frühere Schriftzeugnis, dass Abraham Gott glaubte und ihm dies zur Gerechtigkeit gerechnet wurde (2,21–24). Werke erweisen den Glauben als echt, verdienen aber keine Rechtfertigung.
+- Gewicht: wichtig
+
+### Teil 59, Christus im Jakobusbrief
+- Im Englischen steht: James calls himself “a servant of God and of the Lord Jesus Christ” (James 1:1), and much of the letter echoes Jesus’ Sermon on the Mount.
+- Problem: Beides stimmt. Der Brief nennt Jesus ausdrücklich den Herrn der Herrlichkeit bzw. unseren Herrn Jesus Christus der Herrlichkeit (2,1, Übersetzung unterschiedlich), und ruft angesichts seiner Wiederkunft zur Geduld auf. Dadurch wird sichtbar, dass die Ethik des Jakobus vom Glauben an Christus und seiner kommenden Herrschaft geprägt ist.
+- Beleg: Jakobus 1,1; 2,1; 5,7–9; Matthäus 5,3–12.33–37; 7,21–27.
+- Vorschlag EN: James calls himself a servant of God and the Lord Jesus Christ (1:1), speaks of Jesus as the Lord of glory (2:1) and urges patience until his coming (5:7–9). Much of the letter echoes the Sermon on the Mount.
+- Vorschlag DE: Jakobus nennt sich einen Knecht Gottes und des Herrn Jesus Christus (1,1). Er spricht von Jesus als dem Herrn der Herrlichkeit (2,1) und ruft dazu auf, bis zu seiner Wiederkunft geduldig zu sein (5,7–9). Vieles im Brief erinnert an Jesu Bergpredigt.
+- Gewicht: kleiner Hinweis
