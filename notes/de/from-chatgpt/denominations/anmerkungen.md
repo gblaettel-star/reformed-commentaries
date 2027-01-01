@@ -392,3 +392,90 @@ Die dreizehn Gruppen entsprechen den dreizehn Kapiteln der Vorlage. Die Zahl bes
 **EN** In 1 Peter 2:9 Peter speaks to the whole congregation. Who in your church has helped you tell someone what Christ has done for you? Whom could you help in the same way?
 
 **DE** In 1. Petrus 2,9 spricht Petrus die ganze Gemeinde an. Wer hat dir in deiner Gemeinde geholfen, einem anderen Menschen zu erzählen, was Christus für dich getan hat? Wem könntest du auf dieselbe Weise helfen?
+
+## Teil 5 – Methodisten
+
+### Teil 5, Bekehrung oder Heilsgewissheit?
+- Im Englischen steht: Methodism began not as a new denomination but as a renewal movement within the Church of England, and it took fire after John Wesley’s conversion in 1738.
+- Problem: Das Jahr stimmt. Methodistische Darstellungen selbst sprechen teils von Bekehrung, teils von persönlicher Heilsgewissheit. Wesleys Bericht über den 24. Mai beschreibt, wie er Christus allein zur Rettung vertraute und Gewissheit der Vergebung empfing. Es wäre zu weitgehend, aus dem Erlebnis den sicheren Beginn jedes Glaubens bei ihm abzuleiten.
+- Beleg: [United Methodist Church, Aldersgate](https://www.umc.org/content/glossary-aldersgate); [methodistische Einordnung des schrittweisen Glaubenswegs](https://www.umc.org/en/content/ask-the-umc-are-we-saved-if-accepting-gods-grace-happens-gradually); [Aldersgate und Charles Wesley](https://www.umcdiscipleship.org/blog/may-21-1738-charles-wesleys-experience-of-assurance).
+- Vorschlag: EN The movement gained fresh impetus after John Wesley’s experience in Aldersgate Street in London in 1738, when he received a personal assurance of forgiveness through Christ. DE Die Bewegung erhielt neuen Auftrieb, als John Wesley 1738 in der Londoner Aldersgate Street die persönliche Gewissheit empfing, dass Christus ihm seine Sünden vergeben hatte.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Wesleys stärkere These
+- Im Englischen steht: Wesley’s best-known teaching is entire sanctification, or Christian perfection: the conviction that the Spirit can so work in a believer as to cleanse the heart of its ruling desire to sin, enabling wholehearted love for God and neighbour.
+- Problem: ‹Ruling› nimmt der Kontroverse ihre Spitze. Auch das reformiert-baptistische Bekenntnis lehrt, dass die Herrschaft der Sünde gebrochen ist. Wesley erwartete schon hier eine Liebe, die jede ihr widersprechende Herzensregung ausschliesst. Er unterscheidet willentliche Übertretung eines erkannten Gebots von Irrtum und menschlicher Schwäche. Auch der Vollkommene bleibt auf Christus angewiesen, kann versucht werden und in der Liebe wachsen. Die beiden Liebesgebote bestimmen das Ziel. Ob es schon jetzt so erreicht wird, entscheiden sie allein nicht.
+- Beleg: Wesley, [A Plain Account of Christian Perfection](https://wesley.nnu.edu/john-wesley/a-plain-account-of-christian-perfection/), besonders die Schlusszusammenfassung, und [Predigt 40](https://wesley.nnu.edu/john-wesley/the-sermons-of-john-wesley-1872-edition/sermon-40-christian-perfection/); [Predigt 85, II](https://wesley.nnu.edu/john-wesley/the-sermons-of-john-wesley-1872-edition/sermon-85-on-working-out-our-own-salvation/); [1689, 13.1–3](https://www.the1689confession.com/chapter-13). Matthäus 22,37–39; 1. Thessalonicher 4,3–8; Hebräer 12,14.
+- Vorschlag: EN Wesley believed that even in this life the Spirit could fill the heart with love for God and neighbour so that no disposition contrary to love remained. He did not mean freedom from mistakes, weakness or temptation. Reformed Christians believe that sin loses its dominion but that remnants of it still affect every part of us. DE Wesley war überzeugt, der Geist könne unser Herz schon in diesem Leben so mit Liebe zu Gott und zum Nächsten erfüllen, dass keine Regung bleibe, die dieser Liebe widerspricht. Irrtum, Schwäche und Versuchung schloss er damit nicht aus. Reformierte glauben, dass die Sünde ihre Herrschaft verliert, ihre Überreste aber noch unser ganzes Wesen berühren.
+- Gewicht: wichtig
+
+### Teil 5, Gnade vor der ersten Antwort
+- Im Englischen steht: This is not the same as Reformed common grace; it is a saving, preparatory grace, and it is the Arminian answer to total depravity.
+- Problem: Wesley spricht vom Anfang des rettenden Handelns Gottes. Wer ‹saving› als bereits vollzogene Rechtfertigung versteht, verfehlt die Unterscheidung zwischen vorlaufender, überführender und rechtfertigender Gnade. Das Vermögen zu antworten ist selbst geschenkt. ‹Zuvorkommende Gnade› ist verständlich. Die deutschsprachige EmK sagt auch ‹vorlaufende Gnade›.
+- Beleg: [Wesley, On Working Out Our Own Salvation, II–III](https://wesley.nnu.edu/john-wesley/the-sermons-of-john-wesley-1872-edition/sermon-85-on-working-out-our-own-salvation/); [Verfassung, Lehre und Ordnung der EmK Deutschland, S. 40](https://www.emk.de/fileadmin/kirche/vlo-2022-v2.pdf#page=40).
+- Vorschlag: EN For Wesley, grace is already at work in our first desire to please God. It enables a response and can be resisted. This beginning of God’s saving work is not yet justification. DE Für Wesley wirkt Gottes Gnade schon im ersten Wunsch, ihm zu gefallen. Sie befähigt den Menschen zu antworten, doch er kann ihr widerstehen. Mit diesem Anfang seines rettenden Handelns hat Gott den Menschen noch nicht gerechtfertigt.
+- Gewicht: wichtig
+
+### Teil 5, Was Gott voraussieht
+- Im Englischen steht: He held that election rests on foreseen faith, and that a true believer can fall away from grace.
+- Problem: Als Kurzform vertretbar, wenn der vorausgesehene Glaube nicht als menschlicher Verdienst erscheint. Wesley betont Gottes Beschluss, Glaubende zu retten. Für den reformierten Einwand ist wichtig, dass Paulus Personen als Gegenstand des Vorhererkennens nennt. Das allein schliesst Wesleys Lesart noch nicht aus. Beide Auslegungen müssen auch den Zusammenhang mit Vers 30 erklären.
+- Beleg: [Wesley, On Predestination, besonders §§ 7–8](https://wesley.nnu.edu/john-wesley/the-sermons-of-john-wesley-1872-edition/sermon-58-on-predestination/); [Serious Thoughts upon the Perseverance of the Saints](https://wesleyscholar.com/wp-content/uploads/2021/05/08-Serious-Thoughts-Perseverance-of-Saints-1751.pdf#page=24); [Calvin zu Römer 8,29–30](https://ccel.org/ccel/c/calvin/calcom38/cache/calcom38.pdf#page=284).
+- Vorschlag: EN Wesley taught that God has determined to save those who believe and knows beforehand who will respond to his grace. Calvin understood God’s foreknowledge here as his prior choice of persons. Both saw likeness to Christ as the goal. DE Wesley lehrte, Gott habe beschlossen, die Glaubenden zu retten, und wisse im Voraus, wer auf seine Gnade antworten werde. Calvin verstand Gottes Vorhererkennen hier als seine vorgängige Erwählung von Menschen. Beide sahen das Ziel darin, Christus gleich zu werden.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Eine Freundschaft mit einem Bruch
+- Im Englischen steht: Wesley and Whitefield remained close friends despite their disagreement, a model of evangelical partnership across Reformed and Arminian lines.
+- Problem: ‹Remained close› glättet den öffentlichen Streit über die Erwählung und die Spaltung der Bewegung. Der Ausstellungskatalog der Emory University beschreibt eine Freundschaft auf Distanz. Die spätere Achtung lässt sich gerade an der Predigt zeigen, in der Wesley den Verstorbenen würdigte. Das ist menschlich glaubwürdiger und seelsorgerlich hilfreicher.
+- Beleg: [Emory University, Pitts Theology Library, George Whitefield and the Great Awakening](https://digital.pitts.emory.edu/files/exfiles/gallery/2019-EvangelicalismCatalog.pdf#page=48); [Christian History zur Trennung](https://christianhistoryinstitute.org/uploaded/50cf7fab039903.84269873.pdf#page=36); [Wesleys Predigt auf Whitefields Tod](https://wesley.nnu.edu/john-wesley/the-sermons-of-john-wesley-1872-edition/sermon-53-on-the-death-of-the-rev-mr-george-whitefield/).
+- Vorschlag: EN Their public dispute over predestination divided the early Methodist movement and strained their friendship. Yet Wesley later preached in Whitefield’s memory and warmly commended his proclamation of Christ. DE Ihr öffentlicher Streit über die Vorherbestimmung spaltete die frühe methodistische Bewegung und belastete ihre Freundschaft. Dennoch würdigte Wesley nach Whitefields Tod in einer Predigt mit grosser Herzlichkeit, wie sein Freund Christus verkündigt hatte.
+- Gewicht: wichtig
+
+### Teil 5, Heiligkeit in Gemeinschaft
+- Im Englischen steht: “The gospel of Christ knows of no religion but social; no holiness but social holiness,” Wesley wrote, meaning that holiness grows in fellowship, not in solitude.
+- Problem: Der Wortlaut stimmt. Im Kontext wendet sich die Vorrede gegen eine Frömmigkeit, die auf äusseres Handeln ganz verzichten will. Unmittelbar folgt der durch Liebe tätige Glaube. Die tätige Nächstenliebe gehört also schon zum Sinn der Aussage. Stilles Gebet wird nicht abgewertet. ‹Heiligkeit in Gemeinschaft› vermeidet das Missverständnis einer ausschliesslich sozialpolitischen Aussage.
+- Beleg: [John und Charles Wesley, Hymns and Sacred Poems, 1739, Vorrede § 5, S. viii](https://divinity.duke.edu/sites/default/files/documents/04_Hymns_and_Sacred_Poems_%281739%29_mod.pdf#page=6). Eigene Übersetzung des englischen Satzes. Galater 5,6.
+- Vorschlag: EN Wesley was challenging the idea that we can become holy in isolation. The faith he describes takes practical shape in love for another person, both inside and outside the congregation. DE Wesley widersprach der Vorstellung, wir könnten für uns allein heilig werden. Der Glaube, von dem er spricht, zeigt sich in tätiger Liebe zu anderen Menschen, innerhalb wie ausserhalb der Gemeinde.
+- Gewicht: kleiner Hinweis
+
+### Teil 5, Wer die Schule begann
+- Im Englischen steht: He founded schools for miners’ children, dispensaries for the poor and loan funds for the unemployed.
+- Problem: In Kingswood ergriff Whitefield die Initiative und legte den Grundstein. Wesley führte die Arbeit weiter. Die spätere Kingswood School ist nicht ohne Weiteres mit dieser ersten Schule gleichzusetzen. In London sind eine medizinische Anlaufstelle und eine Darlehenskasse für Menschen in Not belegt. Mehrere speziell für Arbeitslose eingerichtete Fonds konnte ich nicht nachweisen.
+- Beleg: [Historischer Überblick zur Schule für Bergarbeiterkinder](https://www.primitivemethodistwomen.org/hq-pr/wp-content/uploads/2018/07/EXPLORING-METHODISM-June-2018-Minimum.pdf#page=59); [medizinische Hilfe in der Londoner Foundery](https://pmc.ncbi.nlm.nih.gov/articles/PMC7946131/pdf/#page=2); [Methodist Church, Darlehen](https://www.methodist.org.uk/about/news/churches-call-for-an-end-to-credit-slavery/).
+- Vorschlag: EN Wesley carried forward Whitefield’s plans for a school for miners’ children at Kingswood. In London he helped poor people obtain medical care and small loans. DE Wesley führte Whitefields Vorhaben weiter, in Kingswood eine Schule für die Kinder der Bergleute einzurichten. In London verhalf er armen Menschen zu medizinischer Versorgung und kleinen Darlehen.
+- Gewicht: wichtig
+
+### Teil 5, Wie weit und wie reiste Wesley?
+- Im Englischen steht: He preached in fields because the working poor rarely came to church, and rode some quarter of a million miles on horseback over fifty years.
+- Problem: Die Viertelmillion wird tatsächlich auch als Schätzung der Rittstrecke tradiert. Andere methodistische Quellen rechnen für eine ähnlich hohe Gesamtstrecke ausdrücklich Kutsche und Fusswege ein. Für genau fünfzig Jahre ausschliesslich zu Pferd fehlt eine belastbare Grundlage. Auch die Häufigkeit des Kirchgangs der gesamten armen Arbeiterschaft ist nicht nachgewiesen.
+- Beleg: [United Methodist Church, Schätzung zu Pferd](https://www.umc.org/content/the-wesleys-take-the-web-discussion-questions); [Methodist Church in Singapore, 240 000 Meilen mit verschiedenen Verkehrsmitteln](https://www.methodist.org.sg/methodist-message/no-time-wasting-in-john-wesleys-journeys/); [weitere Schätzung für 52 Jahre](https://www.gbs.edu/wp-content/uploads/2015/10/0309_gods_revivalist.pdf#page=17).
+- Vorschlag: EN By preaching outdoors Wesley reached people who might never have heard him in church. Over more than half a century he travelled an estimated quarter of a million miles, much of it on horseback. DE Unter freiem Himmel erreichte Wesley Menschen, die ihn in einer Kirche vielleicht nie gehört hätten. In mehr als einem halben Jahrhundert legte er schätzungsweise eine Viertelmillion Meilen zurück, einen grossen Teil davon zu Pferd.
+- Gewicht: wichtig
+
+### Quellenprüfung
+
+- Oxford, John und Charles Wesley, George Whitefield und die Spottbezeichnungen sind im Zusammenhang der frühen Bewegung belegt. Die Rollen veränderten sich. Charles gehörte zu den Anfängen des Kreises, John übernahm die Leitung. Whitefield kam später hinzu. Vgl. [United Methodist Church](https://www.umc.org/content/the-wesleys-take-the-web-discussion-questions), [Emory University](https://digital.pitts.emory.edu/files/exfiles/gallery/2019-EvangelicalismCatalog.pdf#page=48), [Fasten in der methodistischen Tradition](https://www.umc.org/content/ask-the-umc-what-does-the-united-methodist-church-say-about-fasting). Den gesamten Tätigkeitskatalog als feste Ordnung aller Beteiligten konnte ich nicht bestätigen.
+- Die beiden Liebesgebote in Matthäus 22,37–39 sind eine sachgerechte Zusammenfassung. Östliche und westliche Einflüsse sind plausibel. Gerade bei der Beziehung zu Makarios ist der Grad direkter Abhängigkeit umstritten. Vgl. [Wesley and Eastern Orthodoxy](https://divinity.duke.edu/sites/default/files/documents/05_John_Wesley_Eastern_Orthodoxy_0.pdf#page=3).
+- [United Methodist Church, Wesleyan Quadrilateral](https://www.umc.org/-/media/umc-media/2026/02/25/17/41/2025_2028_umc_handbook_26.pdf#page=10) bestätigt die nachträgliche Systematisierung durch Albert Outler und die Vorrangstellung der Schrift. Ein genaues Datum der ersten Wortprägung habe ich nicht gesichert. Die Viererformel ist kein Wesley-Zitat. Die [Wurzeln der Pfingstbewegung in der Heiligungsbewegung](https://assets.pewresearch.org/wp-content/uploads/sites/11/2011/12/Christianity-fullreport-web.pdf#page=69) sind belegt. Aus der indirekten Wirkung folgt keine Gleichsetzung der Geisterfüllung mit Wesleys Vollkommenheitslehre.
+- [Brief an William Wilberforce, Februar 1791](https://wesley.nnu.edu/john-wesley/the-letters-of-john-wesley/wesleys-letters-1791/) und [Telford, The Life of John Wesley, Kap. XXI](https://uecf.net/books/the-life-of-john-wesley/chapter21.html). Der Brief richtet sich umfassender gegen die Sklaverei. ‹Letzter bekannter Brief› ist besser als die Behauptung, John Wesley habe danach sicher nichts mehr geschrieben.
+- [United Methodist Church, Charles Wesley](https://www.umc.org/content/the-wesleys-take-the-web-discussion-questions) stützt die Zahl von über 6000 Liedern und die Zuordnung der drei genannten englischen Titel. [Duke, Werkverzeichnis](https://divinity.duke.edu/initiatives/wesleyan-methodist/cswt-cw-published); [Hintergrund zu O for a Thousand Tongues to Sing](https://www.umcdiscipleship.org/resources/history-of-hymns-o-for-a-thousand-tongues-to-sing); [Überlieferung von Hark! the Herald Angels Sing](https://www.umc.org/en/content/stories-behind-the-songs-of-charles-wesley-get-your-spirit-in-shape-ep-130). Die Titel bezeichnen die heute bekannten Lieder, keine Garantie für einen unveränderten ursprünglichen Wortlaut. ‹Jedes Mal› beim Aufschlagen eines Gesangbuches ist eine rhetorische Überhöhung, gerade für deutschsprachige Leser.
+- Zur regionalen Sprache und Frömmigkeit: [EmK Schweiz](https://emk-schweiz.ch/methodistisch/spiritualitaet/), [EmK Deutschland](https://www.emk.de/fileadmin/kirche/vlo-2022-v2.pdf#page=40), [EmK Österreich](https://www.emk.at/en/glaubensimpulse/2023/wofuer-brauchen-wir-eine-kirche).
+
+### Was hier fehlt
+
+#### Wenn ein Bibelvers ganz konkret wird
+
+**EN** Read on after the first words of 1 Thessalonians 4:3. Paul speaks about sexual conduct and about wronging another person. Where does love for Christ call you to change the way you treat someone when no one else is watching?
+
+**DE** Lies nach den ersten Worten von 1. Thessalonicher 4,3 noch ein Stück weiter. Paulus spricht darüber, wie wir mit unserer Sexualität umgehen und wie wir einem anderen Menschen Unrecht tun. Wo ruft die Liebe zu Christus dich dazu, jemanden anders zu behandeln, gerade wenn niemand zusieht?
+
+#### Eine Frage für den Hauskreis
+
+**EN** Whether your group meets in a Swiss Methodist chapel, a German parish hall or a living room in Austria, try ending the evening with one question. ‘Who will have an easier week because we met tonight?’ Decide together who will visit, cook a meal or listen, and make time next week to ask how it went.
+
+**DE** Ob ihr euch in einer methodistischen Kapelle in der Schweiz trefft, in einem Gemeindehaus in Deutschland oder in einer Wohnung in Österreich, versucht einmal, den Abend mit einer Frage zu beschliessen. ‹Für wen wird die kommende Woche leichter, weil wir heute Abend zusammen waren?› Überlegt, wer jemanden besucht, eine Mahlzeit kocht oder zuhört. Fragt nächste Woche nach, wie es gegangen ist.
+
+#### Wenn du an deiner Heiligung verzweifelst
+
+**EN** You may be more aware of your impatience today than you were a year ago. That alone does not tell you whether you have grown. When you hurt someone now, are you quicker to admit it, ask forgiveness and turn to Christ for help?
+
+**DE** Vielleicht merkst du heute viel deutlicher als vor einem Jahr, wie ungeduldig du bist. Daran allein kannst du noch nicht ablesen, ob du gewachsen bist. Wenn du jemanden verletzt hast, bist du heute eher bereit, es einzugestehen, um Vergebung zu bitten und bei Christus Hilfe zu suchen?
