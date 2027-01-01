@@ -67,7 +67,8 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | biblical-sexuality | Sexualität, wie Gott sie gedacht hat |
 | the-tongue | Die Zunge |
 | reading-ot-well * | Das Alte Testament gut lesen |
-| hermeneutics | Die Bibel richtig auslegen |
+| hermeneutics * | Die Bibel richtig auslegen |
+| bible-book-by-book | Die Bibel Buch für Buch |
 | common-grace * | Gottes Güte zu allen Menschen |
 | wonders-of-creation * | Die Wunder der Schöpfung |
 | angels * | Engel |

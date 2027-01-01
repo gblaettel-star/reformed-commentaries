@@ -5024,6 +5024,80 @@
    ]
   }
  },
+ "hermeneutics": {
+  "0": {
+   "fields": {
+    "essay": "c851d8297aa1",
+    "ref": "954624537485",
+    "title": "88cec79cee01"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "257289bce1da",
+    "ref": "22d60c4223e8",
+    "title": "7f232cba3402"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "027808a4a931",
+    "ref": "16daf8549c22",
+    "title": "7932b8427698"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "9fd8af8828da",
+    "ref": "4bf5d4f68274",
+    "title": "d0696dadb905"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "2d799632166d",
+    "ref": "2e00a11533b5",
+    "title": "d91ede7e32d8"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "646045517fd6",
+    "ref": "b7a048ef7fb4",
+    "title": "f9fed5ad6995"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "cfff16827d02",
+    "ref": "03b33afdbece",
+    "title": "f940bc66cd59"
+   },
+   "vbv": []
+  },
+  "7": {
+   "fields": {
+    "essay": "69d5ecbfe7cc",
+    "ref": "ea91f30f110c",
+    "title": "cb8893f22dbd"
+   },
+   "vbv": []
+  },
+  "8": {
+   "fields": {
+    "essay": "bf9bca172c55",
+    "ref": "80b12e8898b7",
+    "title": "b0475332c5b7"
+   },
+   "vbv": []
+  }
+ },
  "holiness-of-god": {
   "0": {
    "fields": {
