@@ -69,6 +69,8 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | spiritual-gifts * | Die Gaben des Geistes |
 | leading-bible-study * | Eine Bibelgruppe leiten |
 | pastoral-care * | Seelsorge in der Gemeinde |
+| elders-in-practice * | Älteste im Dienst der Gemeinde |
+| church-discipline * | Gemeindezucht |
 | biblical-sexuality | Sexualität, wie Gott sie gedacht hat |
 | the-tongue | Die Zunge |
 | reading-ot-well * | Das Alte Testament gut lesen |

@@ -3814,6 +3814,64 @@
    "vbv": []
   }
  },
+ "church-discipline": {
+  "0": {
+   "fields": {
+    "essay": "cf7a85374311",
+    "ref": "954624537485",
+    "title": "fc5e474540ae"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "f2040b665b78",
+    "ref": "22d60c4223e8",
+    "title": "30625d33acb8"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "9529535ae804",
+    "ref": "16daf8549c22",
+    "title": "b6a3c0a6bc66"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "2d7156f6ade7",
+    "ref": "4bf5d4f68274",
+    "title": "04dceb4e1671"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "6679858151e3",
+    "ref": "2e00a11533b5",
+    "title": "c0d179783d4e"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "1407c45bbdea",
+    "ref": "b7a048ef7fb4",
+    "title": "d0962fba0f29"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "718eb99e5d85",
+    "ref": "03b33afdbece",
+    "title": "4657ccf595bc"
+   },
+   "vbv": []
+  }
+ },
  "colossians": {
   "0": {
    "fields": {
@@ -4325,6 +4383,80 @@
     "essay": "7d3b46a804b3",
     "ref": "b7a048ef7fb4",
     "title": "783d8ccca3c6"
+   },
+   "vbv": []
+  }
+ },
+ "elders-in-practice": {
+  "0": {
+   "fields": {
+    "essay": "90e65bfe25c5",
+    "ref": "954624537485",
+    "title": "07c039ad87d0"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "376b22eee863",
+    "ref": "22d60c4223e8",
+    "title": "93a15df03553"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "e3eafd705253",
+    "ref": "16daf8549c22",
+    "title": "d23565d65457"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "e1228bf00bfc",
+    "ref": "4bf5d4f68274",
+    "title": "7b6356bf7d29"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "fe6ad237e9d0",
+    "ref": "2e00a11533b5",
+    "title": "d1fb18c29d99"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "c71bc394a7ef",
+    "ref": "b7a048ef7fb4",
+    "title": "28dc76e0c7e3"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "c0e405dd55ab",
+    "ref": "03b33afdbece",
+    "title": "2150a9f06b78"
+   },
+   "vbv": []
+  },
+  "7": {
+   "fields": {
+    "essay": "e13b8b481dd1",
+    "ref": "ea91f30f110c",
+    "title": "c56008d55676"
+   },
+   "vbv": []
+  },
+  "8": {
+   "fields": {
+    "essay": "60a6fbbaf856",
+    "ref": "80b12e8898b7",
+    "title": "17f675c2984a"
    },
    "vbv": []
   }
