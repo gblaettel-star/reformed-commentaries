@@ -7004,6 +7004,64 @@
    "vbv": []
   }
  },
+ "leading-bible-study": {
+  "0": {
+   "fields": {
+    "essay": "7bbcc66b44de",
+    "ref": "954624537485",
+    "title": "bb2c8114d37f"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "9f7a1f307870",
+    "ref": "22d60c4223e8",
+    "title": "7ddd31e338a7"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "5e536b9ef0c6",
+    "ref": "16daf8549c22",
+    "title": "a48102049c9f"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "b6e25f4c6644",
+    "ref": "4bf5d4f68274",
+    "title": "206f34f46d18"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "e95a43fa1c5b",
+    "ref": "2e00a11533b5",
+    "title": "b97c2b163609"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "902d358c5c00",
+    "ref": "b7a048ef7fb4",
+    "title": "b2a5ac17b98d"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "9702b4a27f9b",
+    "ref": "03b33afdbece",
+    "title": "a90e62497dc6"
+   },
+   "vbv": []
+  }
+ },
  "life-of-jesus": {
   "0": {
    "fields": {
@@ -9898,6 +9956,72 @@
     "essay": "1b42fcce5909",
     "ref": "80b12e8898b7",
     "title": "c5a115ece520"
+   },
+   "vbv": []
+  }
+ },
+ "pastoral-care": {
+  "0": {
+   "fields": {
+    "essay": "6186abf803ae",
+    "ref": "954624537485",
+    "title": "1e8080b2e877"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "999b2f96371c",
+    "ref": "22d60c4223e8",
+    "title": "6a2ddc709f15"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "cc9e3a02afc8",
+    "ref": "16daf8549c22",
+    "title": "ab24d310aa8b"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "572fa260dd1b",
+    "ref": "4bf5d4f68274",
+    "title": "c79fcdcc43de"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "a5773f7c5d2f",
+    "ref": "2e00a11533b5",
+    "title": "c0bfc6339a5a"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "a8fbae1f0e0c",
+    "ref": "b7a048ef7fb4",
+    "title": "65900dbf814b"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "971b932d3374",
+    "ref": "03b33afdbece",
+    "title": "df7a6975e941"
+   },
+   "vbv": []
+  },
+  "7": {
+   "fields": {
+    "essay": "64d72b597509",
+    "ref": "ea91f30f110c",
+    "title": "e0f1aa9edfb9"
    },
    "vbv": []
   }

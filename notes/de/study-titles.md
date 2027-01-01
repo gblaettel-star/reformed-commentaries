@@ -67,6 +67,8 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | worship-lords-day * | Der Gottesdienst und der Tag des Herrn |
 | preaching * | Predigen |
 | spiritual-gifts * | Die Gaben des Geistes |
+| leading-bible-study * | Eine Bibelgruppe leiten |
+| pastoral-care * | Seelsorge in der Gemeinde |
 | biblical-sexuality | Sexualität, wie Gott sie gedacht hat |
 | the-tongue | Die Zunge |
 | reading-ot-well * | Das Alte Testament gut lesen |
