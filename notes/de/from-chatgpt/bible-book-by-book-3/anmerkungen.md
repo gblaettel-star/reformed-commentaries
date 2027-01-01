@@ -191,3 +191,67 @@
 - Vorschlag EN: The account is absent from the earliest witnesses and appears at different locations in later manuscripts. We therefore do not regard it as part of John’s original Gospel, although it may preserve an authentic episode. Our teaching rests on the securely attested text.
 - Vorschlag DE: Die Erzählung fehlt in den ältesten Textzeugen und erscheint in späteren Handschriften an verschiedenen Stellen. Wir zählen sie deshalb nicht zum ursprünglichen Johannesevangelium, obwohl sie eine wirkliche Begebenheit bewahren könnte. Unsere Lehre stützen wir auf den sicher bezeugten Schrifttext.
 - Gewicht: kleiner Hinweis
+
+### Teil 44, Einleitung
+- Im Englischen steht: Acts tells how the risen Christ, by his Spirit, spread the gospel from Jerusalem to Rome.
+- Problem: Das ist eine treffende Zusammenfassung der erzählten Bewegung. Rom steht jedoch nicht für die vollständige Erfüllung von 1,8: Der Auftrag reicht über Rom hinaus bis an das Ende der Erde. Das offene Ende (28,31) hebt die ungehinderte Verkündigung hervor, obwohl Paulus selbst Gefangener ist. Es ist sinnvoll, beide Gedanken zu verbinden.
+- Beleg: Apostelgeschichte 1,8; 13,47; 19,20; 28,16.30–31.
+- Vorschlag EN: Acts follows the risen Christ’s work by his Spirit as the gospel spreads from Jerusalem to Rome, pointing beyond Rome to the ends of the earth.
+- Vorschlag DE: Die Apostelgeschichte verfolgt das Wirken des auferstandenen Christus durch seinen Geist, während sich das Evangelium von Jerusalem bis nach Rom ausbreitet. Der Auftrag reicht über Rom hinaus bis ans Ende der Erde.
+- Gewicht: kleiner Hinweis
+
+### Teil 44, Der Hintergrund
+- Im Englischen steht: Written by Luke as the second volume of his work, probably around AD 62, when Paul was under house arrest in Rome.
+- Problem: Das frühe Datum wird sinnvollerweise mit ‹probably› bezeichnet. Die zweijährige römische Haft und das Schweigen über den Ausgang des Prozesses machen eine Abfassung um 62 plausibel. Sie beweisen nicht, dass Lukas zu diesem Zeitpunkt schrieb: Er konnte auch aus literarisch-theologischen Gründen dort enden, wo das Evangelium Rom erreicht. Die überlieferte Verfasserschaft durch Lukas bleibt unabhängig von der genauen Datierung bestehen.
+- Beleg: Apostelgeschichte 1,1–3; 28,16.30–31; https://www.esv.org/resources/esv-global-study-bible/introduction-to-acts/.
+- Vorschlag EN: Luke wrote Acts as the second volume of his work. A date around AD 62, at the end of Paul’s two-year imprisonment in Rome, is plausible, although the book does not give its date of composition.
+- Vorschlag DE: Lukas schrieb die Apostelgeschichte als zweiten Band seines Werkes. Eine Abfassung um 62 n. Chr., gegen Ende der zweijährigen Haft des Paulus in Rom, ist plausibel, obwohl das Buch sein Entstehungsdatum nicht nennt.
+- Gewicht: kleiner Hinweis
+
+### Teil 44, Der Aufbau: Jerusalem
+- Im Englischen steht: The Spirit comes at Pentecost, and three thousand are saved.
+- Problem: Apostelgeschichte 2,41 sagt genauer, dass ungefähr dreitausend Menschen, die das Wort annahmen, getauft und hinzugetan wurden. Die Aussage ihrer Rettung ist aus 2,38–47 plausibel, aber die Zahl ist keine exakte statistische Angabe, und Lukas beschreibt nicht jedes einzelne Herz. Die sichtbare Aufnahme durch Taufe und ihr gemeinsames Verharren in apostolischer Lehre, Gemeinschaft, Brotbrechen und Gebeten sind für die Entstehung der Gemeinde besonders wichtig. Das Kommen des Geistes meint hier die verheissene Ausgiessung, nicht seine erstmalige Tätigkeit überhaupt.
+- Beleg: Apostelgeschichte 1,4–5; 2,1–4.37–47; Lukas 1,15.41; Johannes 7,39.
+- Vorschlag EN: At Pentecost the promised Spirit is poured out. About three thousand receive the word, are baptised and are added to the church, devoting themselves to apostolic teaching, fellowship, breaking bread and prayer (Acts 2:41–42).
+- Vorschlag DE: An Pfingsten wird der verheissene Geist ausgegossen. Etwa dreitausend Menschen nehmen das Wort an, lassen sich taufen und werden der Gemeinde hinzugetan. Sie bleiben bei der Lehre der Apostel, in der Gemeinschaft, im Brotbrechen und in den Gebeten (Apostelgeschichte 2,41–42).
+- Gewicht: wichtig
+
+### Teil 44, Der Aufbau: Judäa und Samaria
+- Im Englischen steht: <strong>8–12 · Judea and Samaria.</strong> Philip preaches in Samaria and to an Ethiopian official.
+- Problem: Die Überschrift greift das Schema von 1,8 auf, doch der Abschnitt reicht bereits deutlich über Judäa und Samaria hinaus: Der Äthiopier wird auf dem Heimweg getroffen, Saulus kommt nahe Damaskus zum Glauben, in Caesarea empfängt das Haus des Kornelius den Geist, in Antiochia (Syrien) entsteht ein wichtiges Zentrum der Völkermission. Der Übergang zwischen den drei Hauptabschnitten ist heilsgeschichtlich, nicht eine strikt regionale Abgrenzung.
+- Beleg: Apostelgeschichte 8,4–40; 9,1–22; 10,1–48; 11,19–26; 12,24–25.
+- Vorschlag EN: 8–12 · Beyond Jerusalem. The gospel spreads through Samaria, reaches an Ethiopian official and the Gentile household of Cornelius, and a new centre of mission emerges in Antioch.
+- Vorschlag DE: 8–12 · Über Jerusalem hinaus. Das Evangelium breitet sich in Samaria aus, erreicht einen äthiopischen Beamten und das nichtjüdische Haus des Kornelius. In Antiochia entsteht ein neues Zentrum der Mission.
+- Gewicht: kleiner Hinweis
+
+### Teil 44, Der Aufbau: Bis ans Ende der Erde
+- Im Englischen steht: The Council of Jerusalem confirms that Gentiles are saved by grace without circumcision.
+- Problem: Das ist der zentrale Entscheid. In 15,11 sagt Petrus jedoch stärker, dass auch die jüdischen Gläubigen durch dieselbe Gnade gerettet werden wie die Nichtjuden, nicht umgekehrt. Die apostolische Versammlung behandelt auch die Forderung nach dem mosaischen Gesetz und beschliesst konkrete Anweisungen über Götzenopfer, Blut, Ersticktes und sexuelle Unmoral. Deren genaue Begründung wird unterschiedlich ausgelegt; jedenfalls sind sie kein zusätzliches Mittel zur Rechtfertigung. Das Konzil begründet die Einheit der Gemeinde, nicht zwei verschiedene Heilswege oder eine Abwertung jüdischer Herkunft.
+- Beleg: Apostelgeschichte 15,1–11.19–29; 21,20–25; Galater 2,16; Römer 3,29–30.
+- Vorschlag EN: The Jerusalem Council affirms that Jews and Gentiles alike are saved through the grace of Jesus, not by circumcision or keeping the law of Moses. It also issues practical instructions for Gentile believers (Acts 15:7–29).
+- Vorschlag DE: Das Apostelkonzil in Jerusalem bestätigt, dass Juden und Menschen aus den anderen Völkern gleichermassen durch die Gnade Jesu gerettet werden, nicht durch die Beschneidung oder das Halten des mosaischen Gesetzes. Die Versammlung gibt den nichtjüdischen Gläubigen auch praktische Anweisungen (Apostelgeschichte 15,7–29).
+- Gewicht: wichtig
+
+### Teil 44, Christus in der Apostelgeschichte
+- Im Englischen steht: Luke says that his first book was about all that Jesus “began to do and teach” (Acts 1:1). Acts is what he continues to do, by his Spirit through his church.
+- Problem: Die heilsgeschichtliche Lesart ist sehr gut und entspricht dem Buch. Das griechische Verb für anfangen kann jedoch auch idiomatisch verwendet werden, ohne allein eine programmatische Aussage über einen zweiten Band zu tragen. Die Fortsetzung von Jesu Handeln durch seinen Geist ist durch 1,4–8 und die nachfolgenden Erzählungen selbst gesichert. Aus der Wendung allein sollte man nicht ableiten, dass die Gemeinde jedes einzigartige Wunder oder jede apostolische Vollmacht in identischer Weise fortsetzen müsse.
+- Beleg: Apostelgeschichte 1,1–8; 2,33; 4,33; 9,4–6.15; 14,3; 2. Korinther 12,12.
+- Vorschlag EN: Acts continues the account of Jesus’ saving work: the risen Lord pours out his Spirit and sends his witnesses to proclaim the gospel (Acts 1:1–8; 2:33).
+- Vorschlag DE: Die Apostelgeschichte setzt den Bericht über Jesu rettendes Handeln fort. Der auferstandene Herr giesst seinen Geist aus und sendet seine Zeugen, um das Evangelium zu verkündigen (Apostelgeschichte 1,1–8; 2,33).
+- Gewicht: kleiner Hinweis
+
+### Teil 44, Christus in der Apostelgeschichte
+- Im Englischen steht: The preaching in Acts is always about the crucified and risen Christ.
+- Problem: Der gekreuzigte und auferstandene Christus ist tatsächlich der Mittelpunkt des Evangeliums in der Apostelgeschichte. ‹Always› sollte aber nicht als Beschreibung jedes einzelnen aufgezeichneten Redebeitrags verstanden werden: Stephanus erzählt Israels Geschichte, Paulus spricht in Lystra vom Schöpfer, auf dem Areopag von Schöpfung, Gericht und Auferstehung. Lukas zeigt, wie die gleiche Botschaft je nach Hörern unterschiedlich entfaltet wird.
+- Beleg: Apostelgeschichte 2,22–36; 7,2–53; 13,16–41; 14,15–17; 17,22–31; 28,23.31.
+- Vorschlag EN: The crucified and risen Christ stands at the heart of the gospel proclaimed in Acts, though the speakers adapt their approach to different hearers.
+- Vorschlag DE: Der gekreuzigte und auferstandene Christus steht im Zentrum des Evangeliums, das in der Apostelgeschichte verkündigt wird. Die Verkündiger passen ihren Zugang den unterschiedlichen Hörern an.
+- Gewicht: kleiner Hinweis
+
+### Teil 44, Zur Anbetung
+- Im Englischen steht: Acts shows the unstoppable power of the gospel, and calls every Christian to be a witness.
+- Problem: Der Gedanke des Zeugnisses ist gut; im ersten Kontext von 1,8 sind Jesu angesprochene Jünger bzw. Apostel berufene Zeugen seiner Auferstehung, und 1,21–22 nennt besondere Bedingungen für die Ergänzung des Apostelkreises. Darüber hinaus verkündigen auch nichtapostolische Gläubige das Wort (8,4; 11,19–21). Christen heute sollen das Evangelium bezeugen, aber sind keine Augenzeugen der Ereignisse im gleichen historischen und bevollmächtigten Sinn und besitzen nicht automatisch das apostolische Amt. Zudem bedeutet die unaufhaltsame Macht des Evangeliums nicht, dass jeder einzelne missionarische Versuch sichtbaren Erfolg hat.
+- Beleg: Apostelgeschichte 1,8.21–22; 4,33; 8,4–5; 11,19–21; 1. Petrus 3,15; 2. Korinther 4,5–7.
+- Vorschlag EN: Acts shows the power of the gospel. Through the unique testimony of the apostles we know the risen Christ, and every Christian is called to bear faithful witness to that message.
+- Vorschlag DE: Die Apostelgeschichte zeigt die Kraft des Evangeliums. Durch das einzigartige Zeugnis der Apostel kennen wir den auferstandenen Christus. Jeder Christ ist dazu berufen, diese Botschaft treu weiterzugeben.
+- Gewicht: wichtig
