@@ -308,3 +308,138 @@
 - Beleg: Apostelgeschichte 15,1–6.22–29 und 16,4, für Missionspartnerschaft Philipper 4,15–18. Bekenntnis von 1689, 26.14–15.
 - Vorschlag: EN At Jerusalem the apostles and elders settled a dispute about what Gentile believers were required to do (Acts 15:1–29; 16:4). Their apostolic decision carried authority. Churches today should seek counsel together and support one another in mission (Philippians 4:15–18). DE In Jerusalem klärten die Apostel und Ältesten, was von Gläubigen aus den anderen Völkern verlangt werden durfte (Apostelgeschichte 15,1–29 und 16,4). Der apostolische Beschluss war verbindlich. Auch heute sollen Gemeinden einander um Rat fragen und in der Mission unterstützen (Philipper 4,15–18).
 - Gewicht: wichtig
+
+## Teil 4
+
+### Teil 4, Am Anfang der Nachfolge – Auftrag
+- Im Englischen steht: Jesus’ last command to his disciples included baptism: “Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all that I have commanded you” (Matthew 28:19–20).
+- Problem: Matthäus überliefert hier Jesu abschliessenden Auftrag in seinem Evangelium. Eine chronologische Aussage über den letzten Befehl Jesu überhaupt wäre im Blick auf die weiteren Weisungen vor der Himmelfahrt zu stark. Das Hauptverb verlangt, Menschen zu Jüngern zu machen. Taufen und Lehren entfalten diesen Auftrag, legen aber für sich allein noch nicht jeden Schritt zeitlich fest.
+- Beleg: Matthäus 28,18–20, Lukas 24,49, Apostelgeschichte 1,3–8.
+- Vorschlag: EN At the close of Matthew’s Gospel, the risen Jesus commands his disciples to baptise as they make disciples of all nations. DE Am Ende des Matthäusevangeliums gibt der auferstandene Jesus seinen Jüngern den Auftrag, Menschen aus allen Völkern zu seinen Jüngern zu machen und sie zu taufen.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Am Anfang der Nachfolge – wem wir gehören
+- Im Englischen steht: It is done in the one name of the Father, Son and Holy Spirit, bringing the believer into relationship with the whole Trinity.
+- Problem: ‹Bringing› und später ‹places› können so klingen, als beginne jede rettende Gemeinschaft mit Gott erst beim Vollzug. Der eine Name und die drei genannten Personen tragen die trinitarische Aussage. Wann der Geist einen Menschen erneuert, wird hier nicht festgelegt. Bei Kornelius geht die Gabe des Geistes der Wassertaufe voraus.
+- Beleg: Matthäus 28,19, Apostelgeschichte 10,44–48, Galater 3,26–27. [Bekenntnis von 1689, 29.1–3](https://www.the1689confession.com/chapter-29).
+- Vorschlag: EN Baptism in the one name of the Father, the Son and the Holy Spirit marks us out as people who belong to the triune God. DE Die Taufe auf den einen Namen des Vaters, des Sohnes und des Heiligen Geistes kennzeichnet uns als Menschen, die dem dreieinigen Gott gehören.
+- Gewicht: wichtig
+
+### Teil 4, Was die Taufe bedeutet – Römer 6
+- Im Englischen steht: No, because in baptism we were united to Christ’s death and resurrection.
+- Problem: Paulus spricht stärker als von einer Illustration. Er erinnert Getaufte an ihr Mitbegräbnis mit Christus und zieht daraus eine Konsequenz für ihr Leben. Vers 4 spricht ausdrücklich vom neuen Wandel, Vers 5 blickt auch auf die künftige Auferstehung. Die Vorlage wechselt zwischen Bild und bewirkter Vereinigung, ohne beides zu verbinden. Die baptistische Unterscheidung von Zeichen und bezeichneter Wirklichkeit muss die enge Sprache des Paulus erklären. Gemeint ist das Bleiben unter der Herrschaft der Sünde, nicht jeder erneute Fall.
+- Beleg: Römer 6,1–14, insbesondere Verse 3–5.8.11–14, Kolosser 2,12, Bekenntnis von 1689, 29.1.
+- Vorschlag: EN Paul speaks of baptism and what it signifies together. In baptism we were buried with Christ. How can we go on living under the rule of sin when we belong by faith to the risen Lord? DE Paulus spricht von der Taufe und dem, was sie bezeichnet, in einem Atemzug. In der Taufe wurden wir mit Christus begraben. Wie könnten wir weiter unter der Herrschaft der Sünde leben, wenn wir durch den Glauben dem auferstandenen Herrn gehören?
+- Gewicht: wichtig
+
+### Teil 4, Was die Taufe bedeutet – Reinigung
+- Im Englischen steht: Baptism also pictures cleansing from sin: “Rise and be baptized and wash away your sins, calling on his name” (Acts 22:16).
+- Problem: Das Verb ‹pictures› allein wird dem Aufruf an Saulus kaum gerecht. Ananias verbindet Taufe, Abwaschung und Anrufung des Namens Jesu. Das Partizip erklärt, wie Saulus sich an den Herrn wendet. Die Grammatik allein beweist weder eine automatische Wirkung des Wassers noch die zeitliche Trennung von Reinigung und Taufe. Für die deutsche Fassung ist das ‹indem› besonders hilfreich.
+- Beleg: Apostelgeschichte 22,14–16, 2,21.38 und 10,43, 1. Petrus 3,21.
+- Vorschlag: EN Ananias calls Saul to be baptised and to call on the Lord for cleansing. The washing with water directs us to Christ himself, who forgives sins. DE Ananias fordert Saulus auf, sich taufen zu lassen und den Herrn anzurufen, damit er ihn reinigt. Die Waschung mit Wasser weist uns auf Christus selbst hin, der Sünden vergibt.
+- Gewicht: wichtig
+
+### Teil 4, Was die Taufe bedeutet – ein Geist und ein Leib
+- Im Englischen steht: It marks entry into the body of Christ (1 Corinthians 12:13).
+- Problem: Der Kontext von 1. Korinther 12 ist die Einheit bei verschiedenen Geistesgaben. Die Parallele zum Trinken des einen Geistes stützt den Bezug auf das gemeinsame Wirken des Geistes. Andere lesen die von allen erlebte Wassertaufe mit, gerade weil Paulus Taufe und Eingliederung eng zusammenhält. Aus dem Vers allein folgt weder, dass nur Wasser gemeint ist, noch eine formelle Aufnahme in eine Ortsgemeinde.
+- Beleg: 1. Korinther 12,4–13.27, Galater 3,26–28, Apostelgeschichte 11,15–17.
+- Vorschlag: EN By one Spirit we are all brought into one body (1 Corinthians 12:13). In water baptism our belonging to Christ and to one another becomes visible. DE Durch den einen Geist werden wir alle zu einem Leib zusammengefügt (1. Korinther 12,13). In der Wassertaufe wird sichtbar, dass wir Christus und einander gehören.
+- Gewicht: wichtig
+
+### Teil 4, Mehr als ein persönliches Zeugnis – Bundeszeichen
+- Im Englischen steht: It is God’s covenant sign, administered by the church in his name, declaring his promise to all who believe and claiming them as his.
+- Problem: Die Bezeichnung ist eine theologische Folgerung. Kapitel 29 nennt die Taufe Zeichen der Gemeinschaft mit Christus, der Einpflanzung in ihn, der Vergebung und der Hingabe an Gott. Es nennt sie nicht ausdrücklich Bundeszeichen. Gerade im anschliessenden Streit um die Empfänger sollte der Ausdruck die Frage nach der Zugehörigkeit zum Bund nicht schon entscheiden.
+- Beleg: Bekenntnis von 1689, 7.2, 28.1–2 und 29.1–2, Apostelgeschichte 2,38–41.
+- Vorschlag: EN We call baptism a sign of the new covenant because it sets before us what God promises in Christ to everyone who believes. DE Wir nennen die Taufe ein Zeichen des neuen Bundes, weil sie uns vor Augen führt, was Gott in Christus jedem verheisst, der glaubt.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Was die Taufe nicht bewirkt – der Verbrecher
+- Im Englischen steht: The thief on the cross was saved without it (Luke 23:43).
+- Problem: Lukas sagt nichts über eine frühere Taufe dieses Mannes. Sicher ist, dass Jesus seine Zusage am Kreuz nicht von einer noch zu vollziehenden Taufe abhängig macht. Der Sonderfall widerlegt für sich genommen keine konfessionelle Lehre, nach der Gott die Taufe gewöhnlich als Mittel gebraucht. Auch der katholische Katechismus unterscheidet zwischen Gottes Zusage und einer Bindung Gottes an das Sakrament.
+- Beleg: Lukas 23,39–43. Katechismus der Katholischen Kirche (KKK), 1257–1261.
+- Vorschlag: EN Jesus promised the dying criminal a place with him in paradise without requiring him to receive baptism first (Luke 23:43). DE Jesus versprach dem sterbenden Verbrecher, er werde bei ihm im Paradies sein. Er verlangte nicht von ihm, sich zuvor noch taufen zu lassen (Lukas 23,43).
+- Gewicht: wichtig
+
+### Teil 4, Was die Taufe nicht bewirkt – Simon
+- Im Englischen steht: Simon the magician was baptised without being saved (Acts 8:13, 20–23).
+- Problem: Lukas sagt ausdrücklich, Simon habe geglaubt. Seine Faszination für die Zeichen und der Versuch, Vollmacht zu kaufen, lassen an der Echtheit dieses Glaubens zweifeln. Petrus diagnostiziert ein verkehrtes Herz und fordert zur Busse auf. Er fällt kein ausdrückliches Urteil über Simons endgültiges Geschick. Auch dessen Bitte um Fürbitte löst die Frage nicht. Die Taufe allein garantiert keine aufrichtige Nachfolge, das trägt der Bericht.
+- Beleg: Apostelgeschichte 8,12–13.18–24.
+- Vorschlag: EN Luke says that Simon believed and was baptised. Yet when he tried to buy spiritual authority, Peter told him that his heart was not right before God and called him to repent. DE Lukas berichtet, dass Simon glaubte und getauft wurde. Als er jedoch geistliche Vollmacht kaufen wollte, hielt Petrus ihm vor, sein Herz sei vor Gott nicht aufrichtig, und rief ihn zur Busse.
+- Gewicht: wichtig
+
+### Teil 4, Was die Taufe nicht bewirkt – Beschneidung
+- Im Englischen steht: Paul connects baptism with “a circumcision made without hands” (Christ cutting away the old nature) and says we were “buried with him in baptism, in which you were also raised with him through faith” (Colossians 2:11–12).
+- Problem: ‹Christ cutting away the old nature› legt zwei umstrittene Fragen fest. Die Beschneidung Christi kann eine von Christus bewirkte geistliche Beschneidung oder ein Bild für seinen Tod sein, an dem Glaubende Anteil haben. Das Ablegen des Fleisches darf nicht als vollständige Beseitigung jeder sündigen Neigung erscheinen. In Vers 12 ist Gottes auferweckende Kraft Gegenstand des Glaubens. Der Text verbindet die Bilder eng, formuliert aber keine Regel über die Übertragung des Zeichens auf dieselben Empfänger.
+- Beleg: Kolosser 2,9–15 und 3,1–10, Römer 6,6.12.
+- Vorschlag: EN Paul links a circumcision no human hand can perform with burial in baptism. He says we were raised with Christ through faith in the power of God who raised him from the dead. DE Paulus verbindet eine Beschneidung, die kein Mensch vollziehen kann, mit dem Begräbnis in der Taufe. Mit Christus wurden wir auferweckt durch den Glauben an die Kraft Gottes, der ihn von den Toten auferweckt hat.
+- Gewicht: wichtig
+
+### Teil 4, Wie wird getauft? – Text und Bekenntnis
+- Im Englischen steht: Immersion best pictures burial and resurrection with Christ, and fits the New Testament descriptions of going down into the water and coming up out of it (Acts 8:38–39).
+- Problem: ‹Fits› ist angemessen vorsichtig. Philippus steigt ebenso ins Wasser wie der Täufling. Die Bewegungsverben beschreiben den Weg beider, nicht die genaue Taufhandlung. Römer 6 erklärt die Verbindung mit dem Tod Christi und gibt keine technische Anweisung. Kapitel 29.4 nennt das Untertauchen für den ordnungsgemässen Vollzug notwendig. ‹Die Regel› ist bewusst zurückhaltender. Die Bedeutung des Zeichens, der ordnungsgemässe Vollzug und die Anerkennung anderer Taufen sind drei verschiedene Fragen.
+- Beleg: Apostelgeschichte 8,38–39, Römer 6,3–5, Bekenntnis von 1689, 29.4.
+- Vorschlag: EN We practise immersion as the normal form of baptism. Philip and the official both went into the water. The account fits immersion without describing the precise action. The meaning of baptism does not depend on how much water is used. DE Wir taufen in der Regel durch Untertauchen. Philippus und der Beamte stiegen beide ins Wasser. Das passt zum Untertauchen, auch wenn Lukas den Vorgang nicht im Einzelnen beschreibt. Die Bedeutung der Taufe hängt nicht von der Wassermenge ab.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Wer soll getauft werden? – reformierte Säuglingstaufe
+- Im Englischen steht: Reformed <strong>paedobaptists</strong> argue from the unity of the covenant of grace: the children of believers received the covenant sign of circumcision in the Old Testament, and baptism has replaced circumcision (Colossians 2:11–12).
+- Problem: Das stärkste Argument ist die fortdauernde Einbeziehung der Kinder in die sichtbare Bundesgemeinschaft, nicht die blosse Ersetzung eines Ritus. Abrahams Beschneidung besiegelte Glaubensgerechtigkeit und wurde dennoch männlichen Kindern gegeben. Römer 4,11 redet zunächst von Abraham selbst. 1. Korinther 7,14 spricht von einer besonderen Heiligkeit der Kinder schon eines gläubigen Elternteils. Markus 10,14 zeigt Jesu Zuwendung, berichtet aber keine Taufe. Reformierte Christen folgern daraus weder die Wiedergeburt jedes Kindes noch dessen persönliche Glaubensentscheidung. Die baptistische Antwort muss die Frage nach den Empfängern im neuen Bund behandeln.
+- Beleg: 1. Mose 17,7–14, Römer 4,9–12, 1. Korinther 7,14, Markus 10,13–16, Apostelgeschichte 2,39. [Heidelberger Katechismus, Frage 74](https://www.crcna.org/sites/default/files/HeidelbergCatechism.pdf#page=26), Westminster 25.2 und 28.4–6.
+- Vorschlag: EN Reformed Christians who baptise infants believe that believers’ children still belong to the visible covenant community. Abraham received circumcision as a seal of righteousness by faith, yet his sons received the sign in infancy. They see support in the holiness of believers’ children and in Jesus’ welcome of children. DE Reformierte Christen, die Säuglinge taufen, sind überzeugt, die Kinder der Gläubigen gehörten weiterhin zur sichtbaren Bundesgemeinschaft. Abraham habe die Beschneidung als Siegel der Glaubensgerechtigkeit empfangen. Dennoch hätten schon die kleinen Söhne der Bundesangehörigen das Zeichen erhalten. Auch die besondere Heiligkeit der Kinder und die Art, wie Jesus sie willkommen hiess, sprächen dafür.
+- Gewicht: wichtig
+
+### Teil 4, Wer soll getauft werden? – römisch-katholische Begründung
+- Im Englischen steht: Most of the historic Reformed tradition, along with Roman Catholic, Orthodox, Lutheran and Anglican churches, baptises the infants of believers.
+- Problem: Die gemeinsame Praxis darf nicht mit einer gemeinsamen Begründung verwechselt werden. Katholisch ist Taufe Sakrament der Wiedergeburt, das von der Erbsünde befreit und in Christus und die Kirche eingliedert. Die unverdiente Gnade wird gerade am Kind sichtbar. Getauft wird im Glauben der Kirche. Eltern und Paten sollen dem heranwachsenden Kind helfen, den Glauben zu leben. Weder eine stellvertretende persönliche Entscheidung des Kindes noch ein blosses Aufnahmeritual trifft die Lehre.
+- Beleg: KKK 1213, 1250–1255, [1257–1261](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_1/vi_the_necessity_of_baptism.html), 1262–1267.
+- Vorschlag: EN Roman Catholics teach that in baptism God frees the child from original sin, gives new life and incorporates the child into the Church. The child is baptised in the faith of the Church and is to grow in that faith. DE Nach römisch-katholischer Lehre befreit Gott das Kind in der Taufe von der Erbsünde, schenkt ihm neues Leben und nimmt es in die Kirche auf. Das Kind werde im Glauben der Kirche getauft und solle in diesem Glauben wachsen.
+- Gewicht: wichtig
+
+### Teil 4, Wer soll getauft werden? – lutherische Begründung
+- Im Englischen steht: Most of the historic Reformed tradition, along with Roman Catholic, Orthodox, Lutheran and Anglican churches, baptises the infants of believers.
+- Problem: Lutheraner begründen die Taufe von Kindern vor allem mit Christi Auftrag und der mit dem Wasser verbundenen Verheissung. Der Geist kann auch in einem Kind Glauben wirken. Die Gültigkeit der Taufe hängt für Luther nicht von der Feststellbarkeit des Glaubens ab. Der Glaube empfängt die Gabe. Weder die Vorstellung einer blossen Vorwegnahme der Konfirmation noch eine vom Glauben unabhängige Heilsgarantie trifft die Position.
+- Beleg: Augsburgisches Bekenntnis IX und XIII, Kleiner Katechismus, Taufe II–III, [Grosser Katechismus IV, 47–63](https://bookofconcord.org/large-catechism/).
+- Vorschlag: EN Lutherans emphasise Christ’s command and his promise joined to the water. They believe that in baptism God gives forgiveness and that the Holy Spirit can awaken faith even in an infant. Faith receives what God gives. DE Lutheraner betonen Christi Auftrag und seine mit dem Wasser verbundene Verheissung. In der Taufe schenke Gott Vergebung. Der Heilige Geist könne auch in einem Säugling Glauben wirken. Der Glaube empfange, was Gott schenkt.
+- Gewicht: wichtig
+
+### Teil 4, Wer soll getauft werden? – der neue Bund
+- Im Englischen steht: Reformed <strong>credobaptists</strong> hold that baptism is for those who profess faith, because the new covenant is made with those who know the Lord.
+- Problem: Auch reformierte Vertreter der Säuglingstaufe bekennen, dass alle, die an der rettenden Wirklichkeit des Bundes teilhaben, Gott erkennen. Sie unterscheiden davon die sichtbare Verwaltung des Bundes. Der eigentliche Streitpunkt lautet, wem Christus das Zeichen zuspricht. Baptisten können kein Herz lesen. Sie taufen auf ein glaubwürdiges Bekenntnis hin und sehen darin die dem neuen Bund entsprechende sichtbare Grenze. Bei Jeremia gehören Vergebung und Gottes Weisung im Herzen zur Begründung.
+- Beleg: Jeremia 31,31–34, Hebräer 8,6–13, Apostelgeschichte 2,38–41, Bekenntnis von 1689, 26.2.6 und 29.2.
+- Vorschlag: EN We believe the promise that all in the new covenant will know the Lord should guide us in giving its sign. We cannot see the heart, so we baptise those who credibly profess repentance and faith in Christ. DE Wir sind überzeugt, dass die Verheissung des neuen Bundes auch darüber entscheidet, wem sein Zeichen gilt. Alle, die diesem Bund angehören, kennen den Herrn. Da wir niemandem ins Herz sehen, taufen wir Menschen, die glaubwürdig Busse und Glauben an Christus bekennen.
+- Gewicht: wichtig
+
+### Teil 4, Wer soll getauft werden? – Pfingsten
+- Im Englischen steht: Peter’s promise was for “everyone whom the Lord our God calls to himself” (Acts 2:39), and it was “those who received his word” who were baptised (Acts 2:41).
+- Problem: Die Verheissung stammt von Gott und betrifft im unmittelbaren Zusammenhang die Gabe des Geistes. Weder das isolierte ‹euren Kindern› noch der Schlusssatz allein regelt die Kindertaufe. Die Berufungsklausel begrenzt den Kreis der Empfänger, erklärt aber nicht von sich aus Zeitpunkt und Form der Berufung. Vers 41 ist der deutlichere positive Beleg für die berichtete Taufpraxis.
+- Beleg: Apostelgeschichte 2,16–21.33.38–41.
+- Vorschlag: EN Peter includes his hearers’ children and those far away in the scope of God’s promise and speaks of those God calls. Luke then identifies the people baptised that day as those who received the message. DE Petrus nennt ausdrücklich die Kinder seiner Zuhörer und die Menschen in der Ferne. Gottes Verheissung gilt denen, die er zu sich ruft. Lukas berichtet dann, dass an diesem Tag die Menschen getauft wurden, die das Wort annahmen.
+- Gewicht: wichtig
+
+### Teil 4, Wer soll getauft werden? – Lydia
+- Im Englischen steht: Every baptism the New Testament describes follows repentance and faith.
+- Problem: Der Allsatz ist nicht haltbar. Bei Lydia berichtet Lukas ausdrücklich von ihrem geöffneten Herzen, bei den übrigen Hausangehörigen weder das Alter noch eine individuelle Glaubensantwort. Selbst in ausführlichen Bekehrungsberichten werden Busse und Glaube nicht immer beide eigens genannt. Die positive Begründung sollte sich auf klare Beispiele stützen. Schweigen beweist in keine Richtung.
+- Beleg: Apostelgeschichte 2,38–41, 8,12, 10,44–48, 16,14–15 und 18,8.
+- Vorschlag: EN Where the response of those baptised is described, we repeatedly see people hear the gospel, believe and receive baptism. Luke tells us that the Lord opened Lydia’s heart but says nothing about the age or response of each member of her household. DE Wo die Reaktion der Täuflinge beschrieben wird, begegnet uns immer wieder dieselbe Folge. Menschen hören das Evangelium, glauben und lassen sich taufen. Der Herr öffnete Lydia das Herz. Wie alt ihre Hausangehörigen waren und wie jeder Einzelne reagierte, sagt Lukas nicht.
+- Gewicht: wichtig
+
+### Teil 4, Wer soll getauft werden? – der Kerkermeister
+- Im Englischen steht: The household baptisms do not mention infants; in Philippi the word was first spoken “to all who were in his house”, and the whole household rejoiced “that he had believed in God” (Acts 16:32–34).
+- Problem: Vers 32 nennt ausdrücklich alle als Hörer. In Vers 34 sind das Verb der Freude und das Partizip pepisteukōs grammatisch Singular. Das Adverb panoikei kann sich auf die Freude oder auch auf das Gläubigwerden beziehen. Die Elberfelder lässt die Verbindung relativ offen. Die englische Fassung ist möglich. Weder der Glaube jedes Einzelnen noch der ausschliessliche Glaube des Hausherrn folgt zwingend aus der Form. Darum nicht mit Vers 34 allein entscheiden.
+- Beleg: Apostelgeschichte 16,31–34. [UBS, Übersetzungskommentar zu Vers 34](https://tips.translation.bible/es/story/translation-commentary-on-acts-1634/).
+- Vorschlag: EN Everyone in the jailer’s house heard the word. After the baptism Luke describes the jailer’s faith and the joy he shared with his household. He gives us no ages. DE Alle im Haus des Kerkermeisters hörten das Wort. Nach der Taufe berichtet Lukas vom Glauben des Kerkermeisters und von der Freude, die er mit seinem ganzen Haus teilte. Altersangaben macht er nicht.
+- Gewicht: wichtig
+
+### Teil 4, Was hindert mich? – Vers 37
+- Im Englischen steht: Faith, then baptism, then joy.
+- Problem: Die Abfolge ist als Schluss aus der Verkündigung Jesu, der Taufbitte und der Freude plausibel. Ein ausdrückliches Bekenntnis in Vers 37 fehlt im bereitgestellten Text. Die Elberfelder 1905 kennzeichnet die Stelle in der überprüften Ausgabe als nicht ursprünglich. Die längere Lesart ist alt, aber in frühen wichtigen griechischen Zeugen nicht belegt. Daher keinen Wortlaut ergänzen. Vers 35 sollte als Brücke zum Glauben sichtbar werden.
+- Beleg: Apostelgeschichte 8,35–39. [Elberfelder 1905, Hinweis zu Vers 37](https://biblia.com/bible/elberfelder1905/apostelgeschichte/8/36-37), [Metzger, Textual Commentary](https://www.bibliaplus.org/en/commentaries/428/a-textual-commentary-on-the-greek-new-testament-by-bruce-m-metzger/acts/8/37).
+- Vorschlag: EN Philip told him the good news about Jesus. His request for baptism shows how he responded, and after his baptism he went on his way with joy. DE Philippus verkündigte ihm das Evangelium von Jesus. Wie der Mann darauf antwortete, zeigt seine Bitte um die Taufe. Nach seiner Taufe zog er voller Freude weiter.
+- Gewicht: kleiner Hinweis
+
+### Teil 4, Was hindert mich? – als Säugling getauft
+- Im Englischen steht: If you are a believer who has not been baptised, what is holding you back from obeying Christ in this?
+- Problem: Für viele deutschsprachige Leser ist gerade unklar, ob diese Frage sie meint. Eine bewusste Weigerung ist etwas anderes als die Gewissensfrage eines Menschen, der sich bereits für getauft hält. Reformierte und lutherische Christen bejahen die Einmaligkeit der Taufe und lehnen deshalb eine weitere Taufe ab. Die baptistische Überzeugung offen aussprechen, ohne der Familie oder der früheren Gemeinde die Aufrichtigkeit abzusprechen. Auch keine öffentliche Rede als Bedingung verlangen.
+- Beleg: Epheser 4,5, Apostelgeschichte 2,41, Bekenntnis von 1689, 29.2, Westminster 28.7, Grosser Katechismus IV, 52–57.
+- Vorschlag: EN Were you baptised as an infant and have you since come to trust Christ? You may feel that asking for baptism would deny what your parents meant for your good. Talk it through with your elders. We believe Christ calls you to be baptised on your own confession of faith. In our understanding this is the one baptism he commanded. DE Bist du als Säugling getauft worden und vertraust heute auf Christus? Vielleicht fragst du dich, ob du damit zurückweisen würdest, was deine Eltern dir Gutes tun wollten. Sprich mit deinen Ältesten darüber. Wir sind überzeugt, dass Christus dich ruft, dich auf dein eigenes Glaubensbekenntnis hin taufen zu lassen. Darin sehen wir die eine Taufe, die er geboten hat.
+- Gewicht: wichtig
