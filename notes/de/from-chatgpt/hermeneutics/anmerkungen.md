@@ -335,3 +335,75 @@
 - Vorschlag EN: A faithful sermon or study serves the word God has given; its authority and hope lie in that word, not in the preacher’s own words or in immediately visible results.
 - Vorschlag DE: Eine treue Predigt oder Bibelstunde dient dem Wort, das Gott gegeben hat. Ihre Autorität und Hoffnung liegen in diesem Wort, nicht in den eigenen Worten des Predigers oder in unmittelbar sichtbaren Ergebnissen.
 - Gewicht: wichtig
+
+### Teil 7, Deutsche Beispiele für Bedeutungswandel
+- Im Englischen steht: English shows the danger. “Nice” once meant foolish; “silly” once meant blessed.
+- Problem: Die englischen Beispiele helfen deutschsprachigen Lesern wenig. Auftragsgemäss wurden sie durch zwei deutsche Beispiele ersetzt: Magd und Weib. Der Bedeutungswandel ist belegbar; es ist wichtig, auch wechselnde Stilebene und Wertung von einer völlig neuen Wortbedeutung zu unterscheiden.
+- Beleg: Duden, Magd (Herkunft und veraltete Bedeutung), https://www.duden.de/rechtschreibung/Magd ; Duden, Weib; historische Wörterbücher.
+- Vorschlag EN: Words change their meanings and associations: historically the German word Magd meant a girl or maiden, later a servant; Weib was an ordinary word for woman but often sounds derogatory today.
+- Vorschlag DE: ‹Magd› bezeichnete früher ein Mädchen oder eine Jungfrau, später gewöhnlich eine Dienerin. ‹Weib› war einst die übliche Bezeichnung für eine Frau, klingt heute aber oft abwertend.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Ekklēsia
+- Im Englischen steht: But in actual use it simply meant an assembly.
+- Problem: Für den gewöhnlichen griechischen Gebrauch ist Versammlung richtig; in der Septuaginta kann ekklēsia auch die versammelte Gemeinde Israels bezeichnen, und im Neuen Testament bezeichnet es spezifisch christliche Gemeinden beziehungsweise die Gemeinde Christi. ‹Einfach› sollte nicht so verstanden werden, dass der Kontext keine heilsgeschichtliche Bedeutung vermitteln könne.
+- Beleg: Apostelgeschichte 7,38; 19,32.39.41; Matthäus 16,18; 18,17.
+- Vorschlag EN: In ordinary Greek usage it denoted an assembly, and its specific reference to God’s people comes from its usage in Scripture, not from splitting the word into parts.
+- Vorschlag DE: Im gewöhnlichen Griechisch bezeichnete es eine Versammlung. Sein besonderer Bezug auf Gottes Volk ergibt sich aus dem Gebrauch in der Schrift, nicht aus der Zerlegung des Wortes.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Dynamit und hilaros
+- Im Englischen steht: Likewise, God loves “a cheerful giver” (2 Corinthians 9:7); the Greek word is the root of “hilarious,” but Paul does not mean God wants us to laugh as we give.
+- Problem: Das Dynamit-Beispiel ist im Deutschen ebenso wirksam und sollte erhalten bleiben. Das englische hilar(i)ous-Beispiel ist für deutsche Leser nicht anschaulich. Der Bedeutungsfehler bleibt derselbe; ein zweites deutsches Beispiel wäre etwa ‹Fleisch› im Zusammenhang des Paulus mit moderner Umgangssprache zu verwechseln. Alternativ lässt sich das englische Beispiel knapp durch Erläuterung von hilaros (fröhlich/bereitwillig) ersetzen. Die Übersetzung hat Letzteres gewählt.
+- Beleg: Römer 1,16; 2. Korinther 9,5–7.
+- Vorschlag EN: The Greek adjective hilaros describes a cheerful, willing giver rather than someone laughing uncontrollably. Its meaning comes from the contrast with reluctance and compulsion, not later related words.
+- Vorschlag DE: Das griechische Wort hilaros bezeichnet einen freudigen, bereitwilligen Geber. Das ergibt sich aus dem Gegensatz zu Widerwillen und Zwang, nicht aus später verwandten Wörtern für ausgelassene Heiterkeit.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Agapē und phileō
+- Im Englischen steht: Perhaps the most common example is the claim that agapē always means a special, self-giving, divine love, while phileō means mere human affection.
+- Problem: Es wird ein Substantiv mit einem Verb verglichen. Der eigentliche Vergleich betrifft agapaō und phileō; beide können Liebe unterschiedlicher Qualität bezeichnen. Die Beispiele aus 2. Samuel 13,1 (Septuaginta), 2. Timotheus 4,10, Lukas 11,43, Johannes 3,35 und 5,20 sind passend. Auch in Johannes 21 ist ein Bedeutungsunterschied nicht prinzipiell ausgeschlossen, aber die behauptete feste Rangordnung ist nicht lexikalisch begründbar.
+- Beleg: Johannes 11,3.5.36; 21,15–17; 1. Johannes 4,10; 2. Samuel 13,1 LXX.
+- Vorschlag EN: A common error is to claim that agapaō always denotes self-giving divine love, while phileō denotes mere human affection. Both verbs can express genuine love, and their precise force depends on context.
+- Vorschlag DE: Ein häufiger Fehler besteht darin, agapaō immer auf göttliche, sich selbst hingebende Liebe und phileō bloss auf menschliche Zuneigung zu beziehen. Beide Verben können echte Liebe ausdrücken, und ihre genaue Bedeutung ergibt sich aus dem Zusammenhang.
+- Gewicht: wichtig
+
+### Teil 7, Johannes 21
+- Im Englischen steht: his Gospel uses the two verbs interchangeably.
+- Problem: Die Belege zeigen einen erheblich überlappenden Gebrauch, nicht notwendigerweise vollständige Austauschbarkeit in jedem Kontext. Gerade ein Kapitel über Wortfehler sollte auch die Gegenübertreibung vermeiden.
+- Beleg: Johannes 3,35; 5,20; 11,3.5.36; 20,2; 21,15–17.
+- Vorschlag EN: His Gospel uses both verbs for closely comparable relationships, so the proposed contrast cannot be established from the vocabulary alone.
+- Vorschlag DE: Sein Evangelium gebraucht beide Verben für sehr ähnliche Beziehungen. Der behauptete Gegensatz lässt sich daher nicht aus der Wortwahl allein ableiten.
+- Gewicht: wichtig
+
+### Teil 7, Fleisch und Aorist
+- Im Englischen steht: “Flesh” in Paul can mean the body, human nature, human weakness, or the sinful nature.
+- Problem: ‹Sündige Natur› kann den Eindruck eines abtrennbaren inneren Bestandteils erwecken. Paulus gebraucht sarx teils für die ganze menschliche Existenz unter der Macht der Sünde. Der anschliessende Aorist-Abschnitt ist im Wesentlichen präzise (perfektiver Aspekt bedeutet nicht zwingend einmalige Handlung).
+- Beleg: Römer 1,3; 8,4–9; Galater 2,20; 5,16–24; Römer 12,1.
+- Vorschlag EN: Paul’s word sarx can refer to bodily life, human descent or weakness, or human existence under the power of sin, depending on the passage.
+- Vorschlag DE: Paulus gebraucht sarx je nach Stelle für das leibliche Leben, die menschliche Abstammung oder Schwachheit oder die menschliche Existenz unter der Macht der Sünde.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Nadelöhr
+- Im Englischen steht: There is no evidence such a gate existed.
+- Problem: Die wichtige Korrektur der verbreiteten Legende stimmt. Historisch präziser ist das Fehlen belastbarer zeitgenössischer Belege für ein solches Tor im Jerusalem zur Zeit Jesu. Späte Benennungen wären kein Beleg für Jesu Bild.
+- Beleg: Matthäus 19,24–26; Markus 10,25–27; Lukas 18,25–27.
+- Vorschlag EN: There is no reliable evidence of a gate of that name in Jerusalem in Jesus’ time, and the context makes the intended impossibility unmistakable.
+- Vorschlag DE: Es gibt keinen zuverlässigen Beleg für ein Tor mit diesem Namen im Jerusalem zur Zeit Jesu. Und der Zusammenhang macht die gemeinte Unmöglichkeit unmissverständlich klar.
+- Gewicht: kleiner Hinweis
+
+### Teil 7, Rettung und unsere Antwort
+- Im Englischen steht: Is salvation God’s work or our response? Scripture says both, in their proper order.
+- Problem: Die Aussage kann so klingen, als sei unsere Antwort zusammen mit Gottes Werk die Ursache der Rettung. Die reformierte Unterscheidung benennt Gottes Gnade als alleinige Grundlage und den Glauben als von Gott bewirkte, wirkliche Antwort.
+- Beleg: Epheser 2,8–10; Philipper 1,29; 2,12–13.
+- Vorschlag EN: Salvation is God’s work of grace, to which we truly respond in faith and repentance. These are not competing explanations or equal causes.
+- Vorschlag DE: Rettung ist Gottes Werk der Gnade, auf das wir wirklich mit Glauben und Busse antworten. Diese sind weder konkurrierende Erklärungen noch gleichrangige Ursachen.
+- Gewicht: wichtig
+
+### Teil 7, Jeremia 29
+- Im Englischen steht: was spoken to exiles who would remain in Babylon for seventy years (Jeremiah 29:10).
+- Problem: Die siebzig Jahre gelten Babel beziehungsweise der babylonischen Herrschaft. Nicht alle Adressaten des Briefes würden persönlich noch siebzig Jahre im Exil leben; der Brief richtet sich an die Gemeinschaft. Der pastorale Hauptpunkt ist richtig.
+- Beleg: Jeremia 25,11–12; 29,4–14.
+- Vorschlag EN: It was addressed to the exiled community, to whom God promised restoration after Babylon’s appointed seventy years, not immediate individual prosperity.
+- Vorschlag DE: Das Wort galt der Gemeinschaft der Verbannten, der Gott nach den für Babel bestimmten siebzig Jahren Wiederherstellung verhiess, nicht sofortigen persönlichen Wohlstand.
+- Gewicht: kleiner Hinweis
