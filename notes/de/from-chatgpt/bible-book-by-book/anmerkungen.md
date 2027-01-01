@@ -431,3 +431,43 @@
 - Vorschlag EN: Nehemiah’s costly leadership illustrates, by analogy, Christ’s far greater self-giving for his people. The repeated failure of reforms points us to the need for the new heart God promises in the new covenant.
 - Vorschlag DE: Nehemias aufopfernder Dienst veranschaulicht im Vergleich Christi weit grössere Selbsthingabe für sein Volk. Das wiederholte Scheitern der Reformen weist auf die Notwendigkeit des neuen Herzens hin, das Gott im neuen Bund verheisst.
 - Gewicht: wichtig
+
+### Teil 17, Gottes Name und Susa
+- Im Englischen steht: Esther never mentions the name of God.
+- Problem: Für das hebräische Buch Esther ist das richtig. Die griechischen Zusätze, die in den katholischen und orthodoxen Kanontraditionen aufgenommen sind, nennen Gott ausdrücklich. Susa war eine königliche Residenz des persischen Reiches, nicht die einzige Hauptstadt. Ahasveros ist sehr wahrscheinlich Xerxes I. (486–465 v. Chr.).
+- Beleg: Esther 1,1–3; griechische Zusätze zu Esther; die bekannte persische Residenzstruktur (Susa, Persepolis, Babylon und andere).
+- Vorschlag EN: In the Hebrew book of Esther God is never named. The story is set principally in Susa, a Persian royal residence, under Ahasuerus, generally identified as Xerxes I.
+- Vorschlag DE: Im hebräischen Buch Esther wird Gott nie ausdrücklich genannt. Die Geschichte spielt vor allem in Susa, einer persischen Königsresidenz, unter Ahasveros, der gewöhnlich mit Xerxes I. identifiziert wird.
+- Gewicht: kleiner Hinweis
+
+### Teil 17, Esther 4,14
+- Im Englischen steht: Mordecai urges Esther to act: “who knows whether you have not come to the kingdom for such a time as this?” (Esther 4:14).
+- Problem: Der zentrale Vers enthält zuerst Mordokais Überzeugung, dass den Juden von anderer Seite Rettung erstehen werde. Seine Frage an Esther bezeichnet eine mögliche Berufung, keine ausdrücklich offenbarte individuelle Bestimmung. Auch im Reflexionsimpuls sollte dieser Unterschied sichtbar bleiben.
+- Beleg: Esther 4,13–16.
+- Vorschlag EN: Mordecai trusts that deliverance will arise for the Jews, and asks whether Esther may have been placed where she is for this opportunity.
+- Vorschlag DE: Mordokai vertraut darauf, dass den Juden Rettung erstehen wird, und fragt Esther, ob sie möglicherweise gerade für diese Gelegenheit in ihre Stellung gelangt sei.
+- Gewicht: wichtig
+
+### Teil 17, Haman
+- Im Englischen steht: he is hanged on the gallows he built for Mordecai.
+- Problem: Das hebräische ez bezeichnet Holz, Baum oder Pfahl; die Wendung für Hängen lässt die genaue Methode offen. Für die persische Zeit kommt auch Pfählung oder Aufhängen an einem Pfahl in Betracht. Ein Galgen im heutigen Sinn ist nicht ausdrücklich beschrieben.
+- Beleg: Esther 5,14; 7,9–10; 9,13–14.
+- Vorschlag EN: Haman is executed on the wooden structure he prepared for Mordecai.
+- Vorschlag DE: Haman wird an dem Holz hingerichtet, das er für Mordokai hatte errichten lassen.
+- Gewicht: kleiner Hinweis
+
+### Teil 17, Erlass und Gewalt
+- Im Englischen steht: A new decree allows the Jews to defend themselves. They are saved, and the feast of Purim is established.
+- Problem: Die Vorlage lässt offen, weshalb ein zweiter Erlass nötig ist: Der erste konnte nicht aufgehoben werden (8,8). Kapitel 8–9 beschreibt nicht nur Verteidigung, sondern umfangreiche Tötungen, eine zusätzliche Erlaubnis für Susa und ausdrücklich den Verzicht auf Beute. Dies darf weder verschwiegen noch zu einem Muster für heutige Gewalt gemacht werden. Zudem ist die Reaktion der Völker von Furcht geprägt, nicht durchweg freiwilliges Ansehen des Judentums.
+- Beleg: Esther 8,8.11–17; 9,1–16.20–32.
+- Vorschlag EN: Since the earlier decree cannot simply be revoked, a second decree permits the Jews to defend themselves. The resulting violence is narrated with particular emphasis on the reversal and the refusal to take plunder; Purim commemorates their deliverance.
+- Vorschlag DE: Da der frühere Erlass nicht einfach aufgehoben werden kann, erlaubt ein zweiter Erlass den Juden, sich zu verteidigen. Die daraus folgende Gewalt wird mit besonderem Gewicht auf die Wende des Geschehens und den Verzicht auf Beute berichtet. Purim erinnert an ihre Rettung.
+- Gewicht: wichtig
+
+### Teil 17, Christus und Esther
+- Im Englischen steht: Esther risks her life to stand between her people and death. Christ did more: he gave his life to save his people.
+- Problem: Der Vergleich ist anschaulich und als Analogie begründet, aber kein ausdrücklich neutestamentlich bestätigtes Christusvorbild. Die Aussage, dass Gott das jüdische Volk und damit die messianische Linie bewahrt, ist heilsgeschichtlich besonders tragfähig.
+- Beleg: Esther 4,14–16; Matthäus 1,1–17; Römer 9,4–5; Johannes 10,11.
+- Vorschlag EN: Esther's courageous intercession gives an analogy for, rather than an explicitly identified type of, Christ’s greater self-giving. God’s preservation of the Jewish people preserved the line from which the Messiah came.
+- Vorschlag DE: Esthers mutiges Eintreten für ihr Volk gibt uns ein Vergleichsbild für Christi weit grössere Selbsthingabe, ohne ausdrücklich als Vorbild bezeichnet zu werden. Gott bewahrte das jüdische Volk und damit die Linie, aus der der Messias kam.
+- Gewicht: wichtig
