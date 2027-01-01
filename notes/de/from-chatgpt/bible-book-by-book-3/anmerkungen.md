@@ -47,3 +47,51 @@
 - Vorschlag EN: He is Immanuel, God with us, who came to save his people from their sins and promises to remain with his disciples to the end of the age (Matthew 1:21–23; 28:20).
 - Vorschlag DE: Er ist Emmanuel, Gott mit uns. Er kam, um sein Volk von seinen Sünden zu retten, und verheisst seinen Jüngern, bis zum Ende des Zeitalters bei ihnen zu bleiben (Matthäus 1,21–23; 28,20).
 - Gewicht: kleiner Hinweis
+
+### Teil 41, Der Hintergrund
+- Im Englischen steht: Early tradition says that John Mark wrote down Peter’s preaching, probably in Rome, in the 50s or 60s AD.
+- Problem: Diese traditionelle Zuschreibung ist gut belegt. Papias, von Eusebius überliefert, berichtet, Markus sei der Dolmetscher bzw. Vermittler des Petrus gewesen und habe dessen Erinnerungen an Worte und Taten des Herrn zuverlässig niedergeschrieben, jedoch nicht als systematisch geordnete Redensammlung. Das ist differenzierter als eine unmittelbare Mitschrift von Petruspredigten. Rom ergibt sich aus weiteren alten Überlieferungen; der genaue Entstehungszeitpunkt und Ort sind nicht ausdrücklich im Evangelium genannt.
+- Beleg: Eusebius, Kirchengeschichte 3.39.15; 2.15; 6.14.6–7; 1. Petrus 5,13; C. E. B. Cranfield, https://www.cambridge.org/core/books/abs/gospel-according-to-st-mark/authorship-date-and-place-of-writing/86E58E84851CE55478A540E51E77DDC7.
+- Vorschlag EN: Early Christian tradition associates the Gospel with John Mark, who faithfully recorded Peter’s testimony about Jesus. It was probably written in Rome, in the AD 50s or 60s.
+- Vorschlag DE: Die frühe kirchliche Überlieferung verbindet das Evangelium mit Johannes Markus, der das Zeugnis des Petrus über Jesus zuverlässig niederschrieb. Wahrscheinlich entstand es in Rom in den Fünfziger- oder Sechzigerjahren des ersten Jahrhunderts.
+- Gewicht: kleiner Hinweis
+
+### Teil 41, Der Aufbau: Der Weg des Kreuzes
+- Im Englischen steht: Three times Jesus foretells his death and resurrection, and three times the disciples misunderstand.
+- Problem: Die drei grossen Leidensankündigungen mit jeweils folgender Fehlreaktion sind richtig erkannt. Der literarische Aufbau erhält zusätzliche Bedeutung durch zwei Blindenheilungen, in 8,22–26 und 10,46–52. Sie rahmen den Weg vom nur teilweise verstehenden Bekenntnis des Petrus zum bewusst nachfolgenden Bartimäus. Das kann als sorgfältig begründete literarische Beobachtung formuliert werden, ohne zu behaupten, Markus erkläre ausdrücklich jede Heilung zum Symbol.
+- Beleg: Markus 8,22–38; 9,30–37; 10,32–45.46–52.
+- Vorschlag EN: Between two accounts of restored sight, Jesus three times foretells his death and resurrection, and the disciples fail to understand. He teaches the true meaning of following him on the way of the cross.
+- Vorschlag DE: Zwischen zwei Blindenheilungen kündigt Jesus dreimal seinen Tod und seine Auferstehung an, und die Jünger verstehen ihn nicht. Er lehrt, was es wirklich bedeutet, ihm auf dem Weg des Kreuzes zu folgen.
+- Gewicht: kleiner Hinweis
+
+### Teil 41, Der Aufbau: Jerusalem
+- Im Englischen steht: A Roman centurion says, “Truly this man was the Son of God!” (Mark 15:39). The tomb is empty.
+- Problem: Die Aussage ist richtig. Der Hauptmann spricht beim Kreuz die Identität Jesu aus, auf die das Evangelium hinführt; welche volle theologische Tragweite er als einzelner römischer Soldat verstand, bleibt offen. Die blosse Feststellung eines leeren Grabes könnte zudem die positive Auferstehungsbotschaft in 16,6 überdecken. Auch ohne die späteren Verse 9–20 verkündigt der älteste erreichbare Text Jesu Auferstehung und die angekündigte Begegnung in Galiläa ausdrücklich.
+- Beleg: Markus 1,1.11; 9,7; 14,61–62; 15,39; 16,6–7.
+- Vorschlag EN: A Roman centurion confesses Jesus as God’s Son at the cross (Mark 15:39). At the empty tomb the women hear the joyful announcement that Jesus has risen, just as he promised (Mark 16:6–7).
+- Vorschlag DE: Am Kreuz bekennt ein römischer Hauptmann Jesus als Gottes Sohn (Markus 15,39). Am leeren Grab hören die Frauen die frohe Botschaft, dass Jesus auferstanden ist, wie er es verheissen hatte (Markus 16,6–7).
+- Gewicht: wichtig
+
+### Teil 41, Zum Wortlaut
+- Im Englischen steht: The oldest manuscripts of Mark end at 16:8, with the frightened women leaving the tomb.
+- Problem: Die vertretene textkritische Position ist gut begründet. Genauer sind die beiden ältesten vollständigen erhaltenen griechischen Handschriften, Codex Sinaiticus und Codex Vaticanus (viertes Jahrhundert), in denen die Verse 9–20 fehlen. Der längere Schluss ist dennoch schon früh nachweisbar: Irenäus zitiert um 180 Markus 16,19 ausdrücklich (Gegen die Häresien 3.10.5). Er ist also keine mittelalterliche Ergänzung. Die Mehrheit der späteren Handschriften enthält ihn. Zudem bleibt umstritten, ob Markus selbst bewusst mit 16,8 schloss oder ein ursprünglicher Schluss verlorenging. Die beiden Fragen – Echtheit von 9–20 und beabsichtigter Endpunkt in 16,8 – sind zu unterscheiden.
+- Beleg: Codices Sinaiticus und Vaticanus, Markus 16; Irenäus, Adversus haereses 3.10.5; https://www.cambridge.org/core/books/abs/on-the-independence-of-matthew-and-mark/end-of-mark/CF4FC5D2845891EE3E8089992474B516.
+- Vorschlag EN: The two oldest complete surviving Greek manuscripts end at 16:8. The longer ending is ancient, already known to Irenaeus around AD 180, and is present in most later manuscripts. Nevertheless, the earliest recoverable text does not include verses 9–20; whether Mark intended to stop at verse 8 remains debated.
+- Vorschlag DE: Die beiden ältesten vollständig erhaltenen griechischen Handschriften enden bei 16,8. Der längere Schluss ist alt, war Irenäus bereits um 180 n. Chr. bekannt und steht in den meisten späteren Handschriften. Dennoch gehören die Verse 9–20 nicht zum ältesten erreichbaren Text. Ob Markus selbst bei Vers 8 enden wollte, ist weiterhin umstritten.
+- Gewicht: wichtig
+
+### Teil 41, Zum Wortlaut
+- Im Englischen steht: Most scholars, including most conservative ones, believe they were added later, though they draw on true events found in the other Gospels. The church can read them with profit, but should not build doctrine on them alone.
+- Problem: Die Einschätzung, dass 9–20 später hinzugefügt wurden, entspricht der vertretenen Sicht. Eine pauschale Zusicherung, alle darin berichteten Einzelheiten seien durch die anderen Evangelien als wahr bestätigt, geht aber zu weit. Ein erheblicher Teil hat Parallelen, anderes (etwa die genaue Aussage über Gift in 16,18) nicht. Wer den Abschnitt nicht als ursprünglich inspirierten Markustext versteht, sollte Lehre nicht auf seine einzigartige Aussage gründen; bezeugte Wahrheiten können anhand der unbestrittenen Stellen gelehrt werden. Gerade Taufe, Rettung und Zeichen in 16,16–18 werden sonst leicht missverstanden. Die Behauptung einer Mehrheit unter konservativen Forschern ist zudem ohne Zählung nicht präzise belegbar, obwohl viele dieser Position folgen.
+- Beleg: Markus 16,9–20 im Vergleich mit Matthäus 28; Lukas 24; Johannes 20–21; Apostelgeschichte 28,3–6; Epheser 2,8–9. Zur abweichenden Auffassung: https://www.tbsbibles.org/page/Mark16; zur verbreiteten textkritischen Auffassung: https://www.cambridge.org/core/books/abs/on-the-independence-of-matthew-and-mark/end-of-mark/CF4FC5D2845891EE3E8089992474B516.
+- Vorschlag EN: We understand verses 9–20 to be an early addition. Much of their content echoes events attested elsewhere in the New Testament, but not every detail has an independent parallel. Christian doctrine should rest on the securely attested text of Scripture, not on distinctive claims of this disputed passage.
+- Vorschlag DE: Wir verstehen die Verse 9–20 als eine frühe Ergänzung. Vieles darin erinnert an Begebenheiten, die an anderen Stellen des Neuen Testaments bezeugt werden, doch nicht jede Einzelheit hat eine unabhängige Parallele. Christliche Lehre soll auf dem sicher bezeugten Schrifttext beruhen, nicht auf besonderen Aussagen dieser umstrittenen Stelle.
+- Gewicht: wichtig
+
+### Teil 41, Christus im Markusevangelium
+- Im Englischen steht: The cross is not a defeat but the reason he came.
+- Problem: Die Aussage ist sehr gut. Der Schlüsselvers 10,45 sollte jedoch hier nochmals inhaltlich aufgenommen werden: Der Tod Jesu ist nicht nur vorbildlicher Dienst und Hingabe, sondern ein Lösegeld für viele. Die Formulierung und der Zusammenhang mit Jesaja 53 weisen auf die stellvertretende Funktion seines Todes; 14,24 verknüpft dies mit dem Blut des Bundes. So bleibt die Aufforderung, Jesus im Dienst nachzufolgen, klar von seinem einzigartigen Erlösungswerk unterschieden.
+- Beleg: Markus 10,42–45; 14,24; Jesaja 53,10–12; 1. Petrus 1,18–19.
+- Vorschlag EN: The cross is not a defeat: Jesus came to give his life as a ransom for many (Mark 10:45). Only he can redeem us, and his costly service then shapes the way his disciples serve others.
+- Vorschlag DE: Das Kreuz ist keine Niederlage: Jesus kam, um sein Leben als Lösegeld für viele zu geben (Markus 10,45). Nur er kann uns erlösen. Seine kostbare Hingabe prägt dann auch den Dienst seiner Jünger an anderen.
+- Gewicht: wichtig
