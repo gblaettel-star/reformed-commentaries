@@ -108,3 +108,68 @@
 **EN** A friend says, ‘When you told that story, you made your wife look foolish.’ Before explaining what you meant, ask what your friend noticed. Then go to your wife and listen to her.
 
 **DE** Ein Freund sagt dir: ‹Als du die Geschichte erzählt hast, hast du deine Frau vor den anderen lächerlich gemacht.› Bevor du erklärst, wie du es gemeint hast, frag deinen Freund, was ihm aufgefallen ist. Geh dann zu deiner Frau und hör ihr zu.
+
+## Teil 2 – Die Schritte der zurechtweisenden Gemeindezucht
+
+### Teil 2, Die Reihenfolge und ihre Grenzen
+- Im Englischen steht: Matthew 18:15–17 gives a ladder.
+- Problem: Die nummerierte Liste verleiht fünf Schritten das gleiche Gewicht. Jesus nennt das Gespräch, die Begleitung und die Gemeinde. Danach beschreibt er den veränderten Umgang. Ein eigener Zwischenschritt bei den Ältesten ist eine mögliche Umsetzung. Das Bild einer Leiter suggeriert, jeder Fall müsse zwingend unten beginnen. Die Schutzregel gehört vor die erste Aufforderung.
+- Beleg: Matthäus 18,6.10.12–17; 1. Korinther 5,1–5; Römer 13,1–4.
+- Vorschlag: EN Jesus shows how to seek a brother who will not listen. Never require anyone who has suffered abuse to meet the abuser alone or to confront him at all. Protect those at risk and report suspected abuse or other crimes to the police immediately. The church acts alongside the authorities, never in their place. DE Jesus zeigt, wie wir einem Bruder nachgehen, der nicht hören will. Verlangt von einem Menschen, der Missbrauch erlebt hat, nie, den Täter allein aufzusuchen oder ihn überhaupt zur Rede zu stellen. Schützt gefährdete Menschen und meldet den Verdacht auf Missbrauch oder andere Straftaten sofort der Polizei. Die Gemeinde handelt parallel zu den Behörden und ersetzt deren Arbeit niemals.
+- Gewicht: wichtig
+
+### Teil 2, Was bei Busse aufhört
+- Im Englischen steht: The process stops the moment the person repents.
+- Problem: Verse 15–17 machen den nächsten Schritt davon abhängig, dass der Bruder nicht hört. Ein blosses ‹Es tut mir leid› ist noch kein verlässliches Zeichen der Umkehr. Selbst echte Busse beendet weder nötige Hilfe und Wiedergutmachung noch den Schutz anderer, eine polizeiliche Untersuchung oder die Prüfung der Amtseignung.
+- Beleg: Matthäus 18,15–17; 3,8; Lukas 19,8; 1. Timotheus 3,2.
+- Vorschlag: EN When a brother listens and turns back, there is no need to widen the circle merely to press him to repent. Help him put right what he can. Continue any necessary protection and cooperation with the authorities. DE Hört ein Bruder und kehrt er um, brauchen wir keine weiteren Menschen hinzuzuziehen, nur um ihn zur Busse zu rufen. Helft ihm, wiedergutzumachen, was er kann. Schützt weiterhin alle, die Schutz brauchen, und arbeitet weiter mit den Behörden zusammen.
+- Gewicht: wichtig
+
+### Teil 2, Wider dich und die eigene Prüfung
+- Im Englischen steht: Matthew 18 is for private sins.
+- Problem: ‹Wider dich› bedeutet ‹gegen dich›. Manche Handschriften lassen die beiden griechischen Wörter aus. Auch in der längeren Lesart sind ‹gegen dich› und ‹unter Ausschluss der Öffentlichkeit› nicht dasselbe. Die Vertraulichkeit beschreibt zunächst das erste Gespräch. Matthäus 7 ruft den Zurechtweisenden zur Selbstprüfung auf. Ein Opfer muss keinen eigenen Anteil am erlittenen Unrecht suchen.
+- Beleg: Matthäus 18,15.21; 7,3–5; [W. Willker, Textual Commentary, zu Mt 18,15](https://www.willker.de/wie/TCG/TC-Matthew.pdf#page=382).
+- Vorschlag: EN Some manuscripts omit ‘against you’. Either way, Jesus tells us to begin discreetly where a personal conversation is appropriate. A wrong committed in secret may still demand immediate protection and outside help. DE Manche Handschriften lassen die Worte «wider dich» aus. In beiden Lesarten lehrt Jesus uns, die Sache zunächst vertraulich anzusprechen, wo ein persönliches Gespräch angebracht ist. Auch was im Verborgenen geschieht, kann sofortigen Schutz und Hilfe von aussen erfordern.
+- Gewicht: wichtig
+
+### Teil 2, Begleiter sind keine Parteigänger
+- Im Englischen steht: They confirm the facts and add weight to the appeal.
+- Problem: Wer erst zum zweiten Gespräch dazukommt, ist kein Augenzeuge des ersten Geschehens. Die Begleiter können den Sachverhalt prüfen und das bezeugen, was sie selbst erfahren. Sie müssen auch dem ersten Sprecher widersprechen dürfen.
+- Beleg: Matthäus 18,16; 5. Mose 19,15–18; Sprüche 18,17.
+- Vorschlag: EN Take people who will listen fairly to both of you. They can help establish what happened and bear witness to what they themselves hear and see. They may find that you too need correction. DE Nimm Menschen mit, die euch beiden unvoreingenommen zuhören. Sie können helfen zu klären, was geschehen ist, und bezeugen, was sie selbst hören und sehen. Vielleicht stellen sie fest, dass auch du Zurechtweisung brauchst.
+- Gewicht: wichtig
+
+### Teil 2, Der Weg über die Ältesten
+- Im Englischen steht: In practice, before going to the whole church, the matter comes to the elders.
+- Problem: ‹In practice› deutet die Unterscheidung an. In einer nummerierten Bibelauslegung sollte sie unmissverständlich sein. Auch der Zeitraum von Wochen oder Monaten ist kein Gebot. Sind Älteste selbst beteiligt, darf dieser Schritt keinen Zugang zu unabhängiger Hilfe versperren.
+- Beleg: Matthäus 18,16–17; 1. Petrus 5,1–3; 1. Timotheus 5,19–21.
+- Vorschlag: EN Jesus moves from the witnesses to the church. We usually ask the elders to help prepare the church to hear the matter fairly. This is our way of applying his instruction, not an extra step he commands. DE Jesus geht von den Zeugen unmittelbar zur Gemeinde über. Wir bitten in der Regel die Ältesten, dafür zu sorgen, dass die Gemeinde beide Seiten gerecht anhören kann. So setzen wir Jesu Weisung um. Einen zusätzlichen Schritt schreibt er hier nicht vor.
+- Gewicht: wichtig
+
+### Teil 2, Der Heide und der Zöllner
+- Im Englischen steht: “If he refuses to listen even to the church, let him be to you as a Gentile and a tax collector” (18:17).
+- Problem: Eine Erklärung ist nötig. ‹Versammlung› meint hier die Gemeinde. Wer mit der damaligen Abgrenzung nicht vertraut ist, könnte Verachtung oder Kontaktverbot hören. Jesus beschreibt einen Wechsel der geistlichen Zuordnung. Er selbst ruft Zöllner in seine Nachfolge. Die konkreten Grenzen gemeinsamer Mahlzeiten behandelt Paulus gesondert.
+- Beleg: Matthäus 18,17; 9,9–13; 1. Korinther 5,9–13.
+- Vorschlag: EN The church can no longer assure him that he is living as a brother in Christ. Yet Jesus himself called a tax collector to follow him (Matthew 9:9). We can still pray for him and invite him to turn back. DE Die Gemeinde kann ihm nicht länger bestätigen, dass er als Bruder in Christus lebt. Doch Jesus selbst hat einen Zöllner in seine Nachfolge gerufen (Matthäus 9,9). Wir dürfen weiter für ihn beten und ihn zur Umkehr einladen.
+- Gewicht: wichtig
+
+### Teil 2, Ausschluss und Mitwirkung
+- Im Englischen steht: The church formally removes him from membership and from the Lord’s Table (1 Corinthians 5:4–5, 13).
+- Problem: Der Ausschluss aus der Mitte ist ausdrücklich geboten. Das Abendmahl wird in diesen Versen nicht genannt. Sein Entzug folgt nach unserer Überzeugung aus dem Zusammenhang von Mahl und Gemeinschaft. Die Beteiligung vieler in 2. Korinther 2,6 stützt die Mitwirkung der Gemeinde. Sie legt weder eine Abstimmungsquote fest noch beweist sie, dass derselbe Mann gemeint ist.
+- Beleg: 1. Korinther 5,4–5.11–13; 10,16–17; 2. Korinther 2,6.
+- Vorschlag: EN Paul calls the gathered church to put the man out of its fellowship (1 Corinthians 5:4–5, 13). Since the Lord’s Supper expresses our unity in Christ (10:16–17), we understand this to include exclusion from the Table. DE Paulus fordert die versammelte Gemeinde auf, den Mann aus ihrer Mitte auszuschliessen (1. Korinther 5,4–5.13). Weil das Abendmahl unsere Einheit in Christus ausdrückt (10,16–17), gehört nach unserem Verständnis dazu auch der Ausschluss vom Abendmahl.
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+#### Wie ein erstes Gespräch beginnen kann
+
+**EN** ‘Yesterday you told the group something I had shared with you in confidence. I was hurt, and I would like to understand what happened. What did you understand me to be asking you to keep private?’
+
+**DE** ‹Gestern hast du in der Gruppe etwas erzählt, das ich dir im Vertrauen gesagt hatte. Das hat mich verletzt, und ich möchte gern verstehen, wie es dazu kam. Was sollte deiner Meinung nach unter uns bleiben?›
+
+#### Wenn die Gemeinde sich geirrt hat
+
+**EN** What if the witnesses discover that the accusation was wrong? The person who made it should go back to everyone who heard it and put it right. If the church spoke publicly, it should correct its mistake just as publicly.
+
+**DE** Was geschieht, wenn sich bei der Prüfung durch die Zeugen herausstellt, dass der Vorwurf falsch war? Wer ihn erhoben hat, sollte bei allen, die ihn gehört haben, die Sache richtigstellen. Hat die Gemeinde öffentlich gesprochen, soll sie ihren Irrtum ebenso öffentlich berichtigen.
