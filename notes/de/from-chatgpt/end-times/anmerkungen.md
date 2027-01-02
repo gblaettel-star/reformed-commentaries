@@ -199,3 +199,56 @@
 ### Was hier fehlt
 - **EN:** Love for the Jewish people is not conditional on agreement about modern politics or prophetic timetables. It means repudiating antisemitism, praying with Paul for their salvation and remembering that Gentile believers owe everything to God’s mercy through Israel’s Messiah.
 - **DE:** Die Liebe zum jüdischen Volk hängt nicht davon ab, dass wir in politischen Fragen oder endzeitlichen Zeitplänen übereinstimmen. Sie bedeutet, Antisemitismus entschieden abzulehnen, mit Paulus für Israels Errettung zu beten und daran zu denken, dass Gläubige aus den Nationen alles Gottes Erbarmen durch Israels Messias verdanken.
+
+## Teil 4 – Postmillennialismus
+
+### Die Sicht in Kürze
+- Im Englischen steht: “It is the most optimistic of the views.”
+- Problem: Alle Sichtweisen erwarten denselben endgültigen Triumph Christi. Postmillennialismus ist spezifisch im Blick auf die Ausbreitung des Evangeliums und die Verhältnisse vor Christi Wiederkunft optimistischer. Keith Mathison (*The Millennial Maze*, [Ligonier](https://learn.ligonier.org/articles/millennial-maze)) weist darauf hin, dass zahlreiche neuere Postmillennialisten das ganze Zeitalter zwischen Christi beiden Kommen als Millennium verstehen, in dem sich die erwartete Blüte entfaltet. Das Hauptunterscheidungsmerkmal gegenüber dem Amillennialismus ist dann nicht der Zeitpunkt, sondern das Ausmass des erwarteten Erfolgs.
+- Im Englischen steht: “‘The kingdom of the world has become the kingdom of our Lord and of his Christ’ (Revelation 11:15), in a real historical sense, before the end.”
+- Problem: Offenbarung 11,15 folgt auf die siebte Posaune; V. 18 nennt ausdrücklich die Zeit des Gerichts der Toten und des Lohnes der Heiligen. «Before the end» ist daher eine umstrittene Folgerung und kein unmittelbar durch den Vers belegter zeitlicher Hinweis. Manche Postmillennialisten verstehen dies als prophetische Vorwegnahme oder eine endzeitliche Gerichtsvision mit geschichtlichen Vorverwirklichungen.
+- Vorschlag EN: “Postmillennialism is the most optimistic about the gospel’s historical progress before Christ returns. Its advocates expect an extensive historical manifestation of the kingdom whose final triumph Revelation 11:15–18 celebrates.”
+- Vorschlag DE: «Der Postmillennialismus erwartet von allen Sichtweisen die weitreichendste Ausbreitung des Evangeliums innerhalb der Geschichte vor Christi Wiederkunft. Seine Vertreter erwarten eine umfassende geschichtliche Entfaltung des Reiches, dessen endgültigen Triumph Offenbarung 11,15–18 feiert.»
+- Gewicht: wichtig.
+
+### Bedeutende Wurzeln in der reformierten Tradition
+- Die Einordnung von Edwards, Hodge, Boettner und Mathison ist sachlich stimmig. B. B. Warfield bildet einen wichtigen Sonderfall: Er erwartete einen umfassenden Erfolg des Evangeliums, las Offenbarung 20 aber als himmlische Herrschaft der verstorbenen Gläubigen, also auf eine Weise, die heute gewöhnlich amillennialistisch genannt würde. Primärquelle: Warfield, *The Millennium and the Apocalypse*, in [Biblical Doctrines](https://ntarchive.org/works/warfield-1929-biblical-doctrines/), S. 643–664. Das verdeutlicht, dass die Modelle nicht jede einzelne exegetische Frage entscheiden.
+- Careys Motto ist gut wiedergegeben: Die [William Carey University, Center for Study of the Life and Work of William Carey](https://careycenter.wmcarey.edu/expect/expect.htm) dokumentiert die komplexe Überlieferung und frühe Druckbelege (u. a. 1811). Das Originalmanuskript der Predigt von 1792 ist nicht erhalten; daher besser nicht «lautet» als gesicherten exakten Predigtwortlaut behaupten. Die grossen Missionsbewegungen wurden von verschiedenen theologischen Erwartungen geprägt, nicht exklusiv vom Postmillennialismus.
+- Vorschlag EN: “Warfield shared the postmillennial expectation of widespread gospel success, although he interpreted Revelation 20’s millennial reign as taking place in heaven. The earliest surviving forms of Carey’s famous motto are shorter than its familiar wording.”
+- Vorschlag DE: «Warfield teilte die postmillennialistische Erwartung einer weitreichenden Ausbreitung des Evangeliums, obwohl er die tausendjährige Herrschaft in Offenbarung 20 im Himmel verortete. Die frühesten erhaltenen Fassungen von Careys bekanntem Aufruf sind kürzer als der geläufige Wortlaut.»
+- Gewicht: wichtig.
+
+### Alle Nationen werden ihm dienen
+- Im Englischen steht: “The postmillennialist reads it as a promise to be fulfilled in history, before Christ returns.”
+- Problem: Psalm 72 ist königliches Gebet und Idealbild der umfassenden gerechten Herrschaft; die Aussage «für Salomo» kann der Psalmüberschrift folgen, die Autorschaft bleibt offen. In der postmillennialistischen Deutung ist die Stärke nicht nur die Breite («alle Nationen»), sondern der konkrete Schutz der Armen, Gerechtigkeit und Frieden (V. 2–4.12–14) sowie die Dauer der Herrschaft (V. 5.7.17). Die postmillennialistische Seite sollte das anführen. Der Text selbst legt jedoch nicht fest, welcher Anteil vor der Wiederkunft und welcher in der Vollendung erfüllt wird.
+- Vorschlag EN: “The psalm combines worldwide rule with concrete justice for the poor and peace. Postmillennialists argue that such language supports an extensive historical expression of Christ’s reign. Amillennialists agree on the reign and its real fruits now, but look for its universal fullness in the new creation.”
+- Vorschlag DE: «Der Psalm verbindet weltweite Herrschaft mit konkreter Gerechtigkeit für die Armen und mit Frieden. Postmillennialisten sehen darin einen Hinweis auf eine umfassende geschichtliche Entfaltung von Christi Herrschaft. Amillennialisten bejahen diese Herrschaft und ihre wirklichen Früchte schon heute, erwarten ihre weltweite Fülle aber in der neuen Schöpfung.»
+- Gewicht: kleiner Hinweis.
+
+### Bis ich deine Feinde zum Schemel deiner Füsse lege
+- Im Englischen steht: “his enemies are being subdued through the gospel.”
+- Problem: Psalm 110,1–7 umfasst einerseits Herrschaft inmitten von Feinden (V. 2), andererseits deren Unterwerfung im Gericht (V. 5–6). Nicht jede Unterwerfung ist Bekehrung. 1. Korinther 15,25–26 bezieht die Unterwerfung auch auf die Beseitigung des Todes. Matthäus 28,18–20 begründet die Gewissheit der Mission und Christi Gegenwart, nennt aber keine bestimmte christliche Bevölkerungsquote oder kulturelle Vorherrschaft vor der Wiederkunft.
+- Vorschlag EN: “Christ’s enemies may be subdued through conversion or through judgment. The commission assures us of the King’s authority and presence while we disciple the nations, but does not by itself specify the extent of the transformation before he returns.”
+- Vorschlag DE: «Christi Feinde können durch Bekehrung oder durch Gericht unterworfen werden. Der Missionsauftrag versichert uns der Vollmacht und Gegenwart des Königs, während wir die Nationen zu Jüngern machen. Für sich allein legt er aber das Ausmass der Veränderung vor seiner Wiederkunft nicht fest.»
+- Gewicht: wichtig.
+
+### Das Senfkorn und der Sauerteig / Die Erde voll der Erkenntnis des Herrn
+- Die Bezüge von Matthäus 13,32 auf Daniel 4,9.18 und Hesekiel 17,23 sind plausibel; Hesekiel 31,6 ist ein weiterer Paralleltreffpunkt. Der Einwand aus den benachbarten Gleichnissen vom Unkraut und Netz (Matthäus 13,24–30.36–43.47–50) sollte in seiner Stärke hinzukommen: Gutes und Böses bleiben bis zum Ende gemischt, wobei diese Texte keinen bestimmten zahlenmässigen Anteil angeben. Jesaja 11,4 beschreibt ebenfalls Gericht; Paulus wendet Jesaja 11,10 in Römer 15,12 auf die Hoffnung der Nationen in der heutigen Evangeliumszeit an. Damit gibt es bereits realen Anbruch, ohne dass die ganze Aussage von Jesaja 11 vor Christi Wiederkunft erfüllt sein muss.
+- Vorschlag EN: “Paul already applies Isaiah’s promise about Jesse’s root to Gentile hope in Christ (Romans 15:12). There is genuine fulfilment now, while the vision of universal peace reaches its fullness in God’s restored creation.”
+- Vorschlag DE: «Paulus bezieht Jesajas Verheissung vom Wurzelspross Isais schon auf die Hoffnung der Nationen in Christus (Römer 15,12). Es gibt wirkliche Erfüllung schon heute, während die Vision des umfassenden Friedens in Gottes erneuerter Schöpfung ihre Fülle erreicht.»
+- Gewicht: kleiner Hinweis.
+
+### Ein goldenes Zeitalter? / Die Geschichte als Herausforderung
+- Im Englischen steht: “The question is one of horizon, and of how we weigh Scripture’s promises against present experience.”
+- Problem: Der Einwand aus der Geschichte verdient Beachtung, kann die Lehre aber weder beweisen noch widerlegen, da sie keinen festen Zeitpunkt für den erwarteten Erfolg nennt. Ein stärkerer exegetischer Einwand ist die wiederholte Erwartung von Verfolgung und Abfall im Blick auf Christi Wiederkunft (Matthäus 24,9–14; 2. Thessalonicher 2,1–12); Postmillennialisten antworten u. a. mit früher Erfüllung von Teilen Matthäus 24 oder der Möglichkeit einer letzten Rebellion nach grosser Evangeliumsfrucht (Offenbarung 20,7–9). Die Ausbreitung in fast alle Staaten bedeutet zudem noch nicht, dass jede Volksgruppe erreicht oder eine Gesellschaft christianisiert ist.
+- Historisch gibt es verschiedene Formen, auch solche, die die bleibende Verbindlichkeit alttestamentlicher bürgerlicher Gesetzgebung (Theonomie) bejahen, und solche, die sie ablehnen. Die eschatologische These darf nicht mit einem bestimmten politischen oder rechtlichen Programm gleichgesetzt werden.
+- Vorschlag EN: “No particular political programme follows necessarily from the view. The decisive disagreement concerns how the Bible relates the gospel’s promised success to the continuing presence of persecution and unbelief before the return of Christ.”
+- Vorschlag DE: «Aus dieser Sicht folgt nicht zwangsläufig ein bestimmtes politisches Programm. Die entscheidende Meinungsverschiedenheit betrifft das Verhältnis zwischen dem verheissenen Erfolg des Evangeliums und dem Fortbestehen von Verfolgung und Unglauben vor Christi Wiederkunft.»
+- Gewicht: wichtig.
+
+### Länge und Wiederholungen
+- Der Abschnitt ist abwechslungsreich; «goldenes Zeitalter» und die erste Zusammenfassung überschneiden sich, wobei der erstere Platz für die Bandbreite der Positionen bieten könnte. Der Geschichte sollte keine grössere argumentative Rolle zugemessen werden als den biblischen Texten.
+
+### Was hier fehlt
+- **EN:** We may learn from postmillennial Christians to pray boldly for whole communities and to labour for justice and mercy. We need not know how extensive the visible results will be before Christ comes in order to obey his commission. The growth of the kingdom is the King’s work.
+- **DE:** Wir können von postmillennialistischen Christen lernen, mutig für ganze Ortschaften und Gesellschaften zu beten und uns für Gerechtigkeit und Barmherzigkeit einzusetzen. Wir brauchen nicht zu wissen, wie umfassend die sichtbaren Ergebnisse vor Christi Wiederkunft sein werden, um seinem Auftrag zu gehorchen. Das Wachstum des Reiches ist das Werk des Königs.
