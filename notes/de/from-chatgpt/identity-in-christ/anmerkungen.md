@@ -77,3 +77,54 @@
 - Opfer eines Unrechts und Menschen mit eigener Schuld brauchen unterschiedliche seelsorgerliche Worte. Nicht jede Wunde ist Versagen.
   - EN: There is a difference between the wrong you have done and the wrong someone has done to you. Where you have sinned, you can come to Christ in repentance and faith. Where someone has sinned against you, you need not take the blame for their sin; you may seek safety, justice and help.
   - DE: Es gibt einen Unterschied zwischen dem Unrecht, das du begangen hast, und dem Unrecht, das dir jemand angetan hat. Wo du selbst gesündigt hast, darfst du in Umkehr und Glauben zu Christus kommen. Wo jemand an dir schuldig geworden ist, musst du dessen Schuld nicht auf dich nehmen. Du darfst Schutz, Gerechtigkeit und Hilfe suchen.
+
+## Teil 2 – Wie eine gute Gabe mein Ein und Alles wird
+
+### Geschaffen, um unseren Namen zu empfangen
+- Im Englischen steht: We were made to be told by someone else who we are.
+- Problem: 1. Mose 1,27 lehrt, dass Gott den Menschen nach seinem Bild erschuf. Daraus folgt, dass unsere grundlegende Würde und Berufung Gottes Schöpfertat verdanken. Der Vers lehrt aber nicht, dass der Mensch psychologisch darauf angelegt ist, seine Identität von einer fremden Stimme zu beziehen. Diese These könnte sogar die Abhängigkeit von menschlicher Bestätigung legitimieren, welche die Studie gerade hinterfragen will.
+- Beleg: 1. Mose 1,26–31. Gott erschafft, segnet und beauftragt den Menschen; er bestimmt dessen Stellung in der Schöpfung.
+- Vorschlag EN: Before Adam had done any work, God had already made him in his image. Our deepest dignity and calling are therefore not our own achievement; they come from our Creator. It is his word, rather than other people's approval, that can guide our understanding of who we are.
+- Vorschlag DE: Noch ehe Adam irgendetwas getan hatte, hatte Gott ihn nach seinem Bild erschaffen. Unsere tiefste Würde und unsere Berufung sind deshalb nicht unsere eigene Leistung. Sie kommen von unserem Schöpfer. Sein Wort, nicht die Anerkennung anderer Menschen, darf unser Verständnis davon prägen, wer wir sind.
+- Gewicht: wichtig
+
+### Wir machen uns selbst einen Namen
+- Im Englischen steht: The city and the tower were not the worst of it. They wanted to give themselves what only God can give.
+- Problem: Babel erzählt von einem gemeinsam erbauten Namen, aber der ausdrücklich genannte Zweck ist das Verhindern der Zerstreuung. Die Menschen widersetzen sich so der Richtung des Schöpfungsauftrags. Der Vergleich mit selbst geschaffener Identität ist sinnvoll, wenn er als Anwendung kenntlich ist und nicht als erschöpfende Erklärung der Absicht aller Beteiligten.
+- Beleg: 1. Mose 1,28; 9,1; 11,1–9. Im anschliessenden Abrahambericht verheisst Gott, Abrahams Namen gross zu machen (12,2).
+- Vorschlag EN: They sought a name and a security of their own making so that they would not be scattered over the earth. Instead of yielding to God's purpose, they made their own plans supreme. We can recognise something of that same impulse in the way we seek to establish ourselves through our achievements.
+- Vorschlag DE: Sie wollten sich selbst einen Namen und Sicherheit verschaffen, damit sie nicht über die Erde zerstreut würden. Statt sich Gottes Absicht zu fügen, stellten sie ihre eigenen Pläne an die erste Stelle. Etwas von diesem Streben erkennen wir wieder, wenn wir uns durch unsere Leistungen Geltung verschaffen wollen.
+- Gewicht: wichtig
+
+### Wie wir das lernen
+- Im Englischen steht: But he heard only the second line, and from that day he looked at David with suspicion. Until then he had been the king. Now he was the one with fewer.
+- Problem: Saul hörte beide Zeilen (Vers 8 gibt seinen ausdrücklichen Vergleich wieder). Er befürchtete vor allem, David könne auch das Königtum gewinnen. Er blieb König. Die zugespitzte Deutung als blosse Kränkung greift zu kurz.
+- Beleg: 1. Samuel 18,6–9; 15,26–28.
+- Vorschlag EN: Saul compared the two lines and grew angry. He saw David's growing honour as a threat even to his kingship. From that day he watched David with suspicion.
+- Vorschlag DE: Saul verglich die beiden Zeilen und wurde zornig. In Davids wachsendem Ansehen sah er sogar eine Bedrohung für sein Königtum. Von diesem Tag an betrachtete er David mit Argwohn.
+- Gewicht: wichtig
+
+### Wenn eine Wunde Heilung sucht
+- Im Englischen steht: Each child was to give her what she longed for. ... But sons could not heal this wound. ... But in this sentence, for once, her eyes are not on Jacob or on herself.
+- Problem: Leas Worte bei Ruben und Levi drücken ausdrücklich ihre Sehnsucht nach Jakobs Liebe aus. Bei Simeon erkennt sie dagegen bereits, dass der Herr ihre Not gehört hat. ‹Each child› und ‹for once› unterschlagen diese Glaubensäusserung; Genesis berichtet auch nicht, in welchem Mass sich die Beziehung später verbessert hat. Leas tiefe Sehnsucht nach Liebe ist nicht an sich sündig. Gerade eine vernachlässigte Ehefrau sollte hier nicht meinen, das Problem liege vor allem in ihrer Sehnsucht.
+- Beleg: 1. Mose 29,30–35; 30,14–21. Die Erzählerperspektive beginnt ausdrücklich mit Gottes Blick auf Leas Not.
+- Vorschlag EN: In naming Reuben and Levi she expressed her longing for Jacob's love. In naming Simeon she had already acknowledged that the Lord had heard her distress. When Judah was born, her words centre on praising the Lord rather than on what Jacob might do. We cannot tell how fully her distress was relieved, but we can see that God had not overlooked her.
+- Vorschlag DE: Mit den Namen Ruben und Levi brachte sie ihre Sehnsucht nach Jakobs Liebe zum Ausdruck. Bei Simeon hatte sie bereits anerkannt, dass der Herr ihre Not gehört hatte. Bei Judas Geburt steht in ihren Worten das Lob des Herrn im Mittelpunkt, nicht das, was Jakob tun könnte. Wie weit ihre Not später gelindert wurde, erfahren wir nicht. Doch wir sehen, dass Gott sie nicht übersehen hatte.
+- Gewicht: wichtig
+
+### Was im Herzen dahintersteckt
+- Im Englischen steht: The Bible calls that idolatry, ... / What do you have that you did not receive?
+- Problem: Die Beschreibung eines guten Geschenks, das an Gottes Stelle tritt, ist theologisch nachvollziehbar. Trotzdem ist eine starke Bindung, Angst oder ein Satz aus tiefer Verzweiflung nicht für sich allein ein Nachweis von Götzendienst. Auch in 1. Korinther 4,7 geht es zuerst um das Sich-Rühmen und die Parteiungen in Korinth, nicht um einen psychologischen Mechanismus.
+- Beleg: 1. Korinther 4,6–7; 1,10–13; 2. Mose 20,3–5; Kolosser 3,5.
+- Vorschlag EN: When we give a gift the place that belongs to God, that is a form of idolatry. But the depth of a person's grief is not a reliable measure of whether they have done this. Paul challenges the boasting and rivalries of the Corinthians by asking what they have that they have not received; his question can help us receive our own gifts with humility and gratitude.
+- Vorschlag DE: Wenn wir einer Gabe den Platz geben, der Gott gehört, ist das eine Form von Götzendienst. Doch wie tief ein Mensch trauert, ist dafür kein verlässlicher Massstab. Paulus begegnet dem Rühmen und den Rivalitäten in Korinth mit der Frage, was sie haben, das sie nicht empfangen haben. Seine Frage kann auch uns helfen, unsere Gaben mit Demut und Dankbarkeit anzunehmen.
+- Gewicht: wichtig
+
+### Was hier fehlt
+- Was unterscheidet eine gute Bindung von einer Gabe, die an Gottes Stelle tritt?
+  - EN: It is good to love a child, a spouse or the work God gives you. The question is not whether you love them deeply, but whether you are willing to honour and obey God even when they cannot give you what you long for. Do not measure the answer by the strength of your sorrow alone.
+  - DE: Es ist gut, ein Kind, den Ehepartner oder die von Gott geschenkte Arbeit zu lieben. Die Frage ist nicht, ob du sie innig liebst, sondern ob du Gott auch dann ehren und ihm gehorchen willst, wenn sie dir nicht geben können, wonach du dich sehnst. Miss die Antwort nicht allein an der Stärke deiner Trauer.
+- Für Menschen mit einer verletzenden Kindheit.
+  - EN: If a parent made you feel that you had to earn love or never allowed you to feel safe, that was not a faithful picture of your heavenly Father. His grace is not something you must purchase by becoming impressive. You need not carry what happened to you alone; it is right to seek trustworthy help.
+  - DE: Wenn ein Elternteil dir das Gefühl gab, du müsstest dir Liebe verdienen, oder du dich nie sicher fühlen durftest, war das kein getreues Bild deines himmlischen Vaters. Seine Gnade ist nichts, das du dir durch besondere Leistungen erkaufen musst. Du musst nicht allein tragen, was dir geschehen ist. Es ist gut, dir vertrauenswürdige Hilfe zu suchen.
+
