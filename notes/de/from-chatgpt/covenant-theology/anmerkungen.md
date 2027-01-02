@@ -721,3 +721,157 @@ Beleg: Jeremia 34,8–17 und Jakobus 5,4. Gewicht: wichtig.
 
 - EN: In Austria an employer sings about God’s faithfulness on Sunday but keeps putting off paying a worker. What would repentance look like on Monday? Jeremiah helps us see why worship and keeping our word to a neighbour belong together.
 - DE: In Österreich singt ein Arbeitgeber am Sonntag von Gottes Treue. Zugleich schiebt er die Lohnzahlung an einen Mitarbeiter immer wieder hinaus. Wie sähe Busse am Montag aus? Jeremia hilft uns zu verstehen, warum Gottesdienst und Verlässlichkeit gegenüber unserem Nächsten zusammengehören.
+
+## Teil 5 · Der neue Bund
+
+### Teil 5, Von welchem alten Bund spricht der Hebräerbrief?
+- Im Englischen steht: All the Old Testament covenants are arrows pointing forward, to a covenant unlike the old in its mode, yet the fulfilment of the old in its substance.
+- Problem: ‹Mode› und ‹substance› klingen wie die beiden Verwaltungen bei Westminster. Zudem wechselt die Vorlage unbemerkt vom Plural aller früheren Bünde zum Singular des alten Bundes. Das wird heikel, wenn in Vers 13 der erste Bund veraltet. Veralten damit auch Gottes Zusagen an Abraham oder David?
+- Beleg: Hebräer 8,6–13 bestimmt den ersten Bund durch den Auszug aus Ägypten. Galater 3,15–18 unterscheidet das Gesetz von der früheren Zusage. Lukas 1,68–75 verbindet David und Abraham mit der Rettung. [Westminster 7,5–6](https://www.opc.org/documents/2025_Modern_English_Study_Version_of_The_Confession_of_Faith.pdf#page=7) beschreibt denselben Gnadenbund unter verschiedenen Ordnungen. [1689, 7,3](https://bekenntnis1689.de/chapters/der-bund-gottes/) beschreibt seine fortschreitende Offenbarung. Nicht jede Aussage über Sinai gilt von jedem älteren Bund.
+- Vorschlag EN: The earlier covenants prepared the way for Christ in different ways. When Hebrews contrasts the new covenant with the old, it means the covenant God made with Israel after the exodus. God fulfils his promises to Abraham and David in Christ.
+- Vorschlag DE: Die früheren Bünde bereiteten auf unterschiedliche Weise den Weg für Christus. Wenn der Hebräerbrief dem neuen Bund den alten gegenüberstellt, meint er den Bund, den Gott nach dem Auszug mit Israel schloss. In Christus erfüllt Gott seine Zusagen an Abraham und David.
+- Gewicht: wichtig.
+
+### Teil 5, Die Heimkehr und die beiden Häuser
+- Im Englischen steht: Jeremiah announced the new covenant as Jerusalem was about to fall to Babylon and the temple to be destroyed. Into that darkness came a promise: “Behold, the days are coming, declares the LORD, when I will make a new covenant with the house of Israel and the house of Judah, not like the covenant that I made with their fathers on the day when I took them by the hand to bring them out of the land of Egypt, my covenant that they broke” (Jeremiah 31:31–32).
+- Problem: Jeremia 31 gibt kein genaues Datum für diesen Ausspruch. Erst 32,1–2 datiert ein Geschehen während der Belagerung Jerusalems. ‹About to fall› ist für 31,31 nicht gesichert. Die Verheissung ist Teil des Trostes für zerstreute Menschen, einschliesslich des früher verschleppten Nordreichs. Die Rückkehr aus Babylon und der Wiederaufbau gehören in den Blick.
+- Beleg: Jeremia 29,10–14 und 30,1–3, 31,7–10.15–22.27–40 und 32,36–44, vgl. [Überblick zu Jeremia 30–31](https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-30-2/commentary-on-jeremiah-317-9-4). Jeremia 31,35–37 stellt ausdrücklich Israels Fortbestand vor Augen. Der erste Adressat ist Israel mit Juda. Die Beteiligung der Völker ist im Anschluss zu begründen.
+- Vorschlag EN: Jeremiah spoke to a people scattered by conquest and exile. God promised to bring them home and rebuild what had been torn down. He named both the house of Israel and the house of Judah when he promised a new covenant.
+- Vorschlag DE: Jeremia sprach zu einem Volk, das durch Eroberung und Verbannung zerstreut worden war. Gott versprach, die Menschen nach Hause zu bringen und wieder aufzubauen, was niedergerissen worden war. Als er den neuen Bund ankündigte, nannte er ausdrücklich das Haus Israel und das Haus Juda.
+- Gewicht: wichtig.
+
+### Teil 5, Ein gutes Gesetz und eine begrenzte Ordnung
+- Im Englischen steht: “Not like” is important. The new covenant is not merely a renewal of the Mosaic covenant. It is new in the way it works. Hebrews explains: “For if that first covenant had been faultless, there would have been no occasion to look for a second” (Hebrews 8:7). The fault was not in the law, which “is holy, and the commandment is holy and righteous and good” (Romans 7:12). The fault was in the people, whose hearts were hard. The new covenant deals with the heart.
+- Problem: Der erste Bund und das heilige Gebot sind im Argument nicht austauschbar. Die Menschen brachen den Bund. Zugleich konnte dessen Opferordnung den Zugang zu Gott und die Reinigung des Gewissens nicht endgültig schaffen. ‹The fault was in the people› trifft darum nur einen Teil der Erklärung.
+- Beleg: Römer 7,7–13 erklärt, wie die Sünde das gute Gebot missbraucht. Römer 8,3–4 nennt die Schwachheit des Fleisches. Hebräer 7,18–19, 8,6–9, 9,8–14 und 10,1–4 beschreiben auch die Grenze der früheren Ordnung. [Zur Lesart und zum Bezug des Tadels in 8,8](https://classic.net.bible.org/passage.php?passage=Heb+8%3A8-13). Für das Argument genügt die eindeutige Aussage über den Bundesbruch in 8,9. In [bibelstellen.md](bibelstellen.md) weicht der Schluss von Jeremia 31,32 von Hebräer 8,9 ab. Bitte die beiden Textfassungen beim Zitieren nicht angleichen.
+- Vorschlag EN: The people broke the covenant. God’s command was good, but the old order could not give them a clean conscience once for all. Jesus brings both the forgiveness and the inward renewal they needed.
+- Vorschlag DE: Das Volk brach den Bund. Gottes Gebot war gut, doch die alte Ordnung konnte das Gewissen nicht ein für alle Mal reinigen. Jesus schenkt beides, die Vergebung und die Erneuerung des Herzens.
+- Gewicht: wichtig.
+
+### Teil 5, Gab es vorher keinen Glauben von Herzen?
+- Im Englischen steht: First, it is written on the heart, not on stone. “I will put my law within them, and I will write it on their hearts” (Jeremiah 31:33). The Spirit does from within what the law could only demand from without.
+- Problem: Jeremia nennt hier das Herz, der Gegensatz zu Stein und die ausdrückliche Zuordnung zum Geist stammen aus verwandten Texten. Die Formulierung darf nicht der Aussage in Teil 3 widersprechen, dass Menschen schon früher durch den Glauben gerettet wurden.
+- Beleg: 5. Mose 6,4–6 und 30,6, Psalm 37,30–31 und 51,12–14. Hesekiel 36,25–28 verbindet neues Herz und Geist. 2. Korinther 3,3–6.14–18 gebraucht die Steintafeln im Vergleich der beiden Dienste. Jeremia 31,33 spricht von Gottes eigener Weisung im Innern. [1689, 8,6](https://bekenntnis1689.de/chapters/christus-der-mittler/) zu den Gaben Christi vor seinem Kommen.
+- Vorschlag EN: Even before Christ came, believers loved God’s commands. What Jeremiah promises for the whole new covenant people is that God himself will write his law on their hearts. Ezekiel explains how God’s Spirit moves them to obey.
+- Vorschlag DE: Schon vor dem Kommen Christi liebten Glaubende Gottes Gebote. Jeremia verheisst dem ganzen Volk des neuen Bundes, dass Gott selbst sein Gesetz in ihre Herzen schreiben wird. Hesekiel zeigt, wie Gottes Geist sie zum Gehorsam bewegt.
+- Gewicht: wichtig.
+
+### Teil 5, Was heisst es, dass alle Gott kennen?
+- Im Englischen steht: Second, all its members know the Lord. “And no longer shall each one teach his neighbor and each his brother… for they shall all know me, from the least of them to the greatest” (Jeremiah 31:34). The old covenant community was a nation joined by birth, mixing believers and unbelievers, where many needed to be told to know the Lord. The members of the new covenant are those who have been born again and know God personally.
+- Problem: Im früheren Bund gab es auch aufgenommene Fremde. Im neuen Bund entfällt nicht jede Belehrung. Es geht um die persönliche Erkenntnis des Herrn, über alle Rangunterschiede hinweg. Die Aussage über ausschliesslich Wiedergeborene ist unsere Folgerung. Ein reformierter Kindertäufer kann der Verheissung zustimmen und trotzdem zwischen ihrem vollen Heil und der äusseren Zugehörigkeit zur sichtbaren Gemeinde unterscheiden.
+- Beleg: 2. Mose 12,48–49, 5. Mose 29,9–14, Jeremia 31,34 und Hebräer 8,11. Matthäus 28,19–20 und Hebräer 5,11–14 setzen weiter Lehre voraus. [1689, 26,1–2](https://bekenntnis1689.de/chapters/die-gemeinde/) unterscheidet die Gesamtheit der Erwählten und die nach ihrem Bekenntnis erkennbaren Gläubigen. Die Frage, wen eine Gemeinde aufnehmen soll, braucht einen zusätzlichen Schritt.
+- Vorschlag EN: Jeremiah is not closing the door on teachers. He promises that everyone in the new covenant, from the least to the greatest, will know the Lord. We take this to mean that God has given each of them new life. A congregation can hear people confess faith, but only God sees every heart.
+- Vorschlag DE: Jeremia schafft die Lehrer nicht ab. Er verheisst, dass im neuen Bund alle den Herrn kennen, vom Kleinsten bis zum Grössten. Wir verstehen das so, dass Gott jedem von ihnen neues Leben geschenkt hat. Eine Gemeinde hört das Bekenntnis eines Menschen. Nur Gott sieht in jedes Herz.
+- Gewicht: wichtig.
+
+### Teil 5, Der grosse Versöhnungstag war mehr als ein Zudecken
+- Im Englischen steht: Third, it rests on a complete forgiveness. “For I will forgive their iniquity, and I will remember their sin no more” (Jeremiah 31:34). Not the yearly covering of the Day of Atonement, but the once-for-all removal of sin by the sacrifice of the Son of God.
+- Problem: Hier würde ich die Vorlage unbedingt ändern. Die Vorstellung einer blossen Decke über weiter unvergebener Schuld wird dem alten Gottesdienst nicht gerecht. Das hebräische kippēr meint im Zusammenhang die Handlung der Sühne, bei der Heiligtum und Menschen gereinigt werden. Die Herkunft eines Wortes legt nicht seine Bedeutung in jedem Satz fest. Die Forschung diskutiert den genauen Vorgang. Eine Gleichung mit bloss vorläufigem Verdecken lässt sich daraus nicht gewinnen.
+- Beleg: 3. Mose 4,26.31.35 nennt Vergebung. 16,15–22.29–34 nennt Reinigung, das Wegtragen der Schuld und die jährliche Wiederholung. [Zur Reinigung am Versöhnungstag](https://thetorah.com/article/yom-ha-kippurim-the-biblical-significance) und [zur Debatte über Reinigung und gestörte Beziehung](https://media.thegospelcoalition.org/wp-content/uploads/2020/08/10074752/Themelios-45-2-v1.pdf#page=174). Hebräer 9,13–15 und 10,1–18 begründen die Endgültigkeit im einen Opfer Christi. Das stimmt mit Teil 3 überein. Die frühere Vergebung war wirklich, ihr Grund war Christus.
+- Vorschlag EN: On the Day of Atonement Israel saw its sins carried away. God really forgave. Yet the rite had to be repeated each year. The Son of God offered himself once, and his sacrifice never needs to be repeated.
+- Vorschlag DE: Am grossen Versöhnungstag sah Israel, wie seine Schuld weggetragen wurde. Gott vergab wirklich. Doch der Gottesdienst musste Jahr für Jahr wiederholt werden. Der Sohn Gottes hat sich ein für alle Mal geopfert. Sein Opfer muss nie wiederholt werden.
+- Gewicht: wichtig.
+
+### Teil 5, Was geschah beim Mahl und was am Kreuz?
+- Im Englischen steht: In the upper room, at the Passover meal, Jesus took the cup and said, “This cup that is poured out for you is the new covenant in my blood” (Luke 22:20). The covenant Jeremiah promised six centuries earlier was being inaugurated that night, by that man, through his death. Jesus identified himself as the Mediator of the new covenant, whose sacrifice would accomplish what all the old sacrifices could only point to.
+- Problem: Die sechs Jahrhunderte sind als Rundung verständlich. Das Mahl deutet den bevorstehenden Tod. Der Ausdruck Mittler steht im Hebräerbrief, nicht im Wort über dem Kelch. Der Leser sollte erkennen, dass Jesus an jenem Abend seinen Tod ankündigte und am Kreuz sein Blut vergoss.
+- Beleg: Jeremia 31,31–34 im Umfeld der babylonischen Krise, Lukas 22,7–20 und 23,44–46, 1. Korinther 11,23–25, Hebräer 8,6 und 9,15–18. Die genaue Datierung des Spruchs ist offen. Daher ‹about›. Das Obergemach ist in Lukas 22,12 belegt.
+- Vorschlag EN: About six centuries after Jeremiah, Jesus gave his disciples the cup at the Passover meal. He told them what his coming death would mean. By giving his life he would establish the promised covenant. Hebrews calls him its mediator.
+- Vorschlag DE: Rund sechs Jahrhunderte nach Jeremia gab Jesus seinen Jüngern beim Passah den Kelch. Er erklärte ihnen, was sein bevorstehender Tod bedeuten würde. Indem er sein Leben hingab, würde er den verheissenen Bund aufrichten. Der Hebräerbrief nennt ihn dessen Mittler.
+- Gewicht: wichtig.
+
+### Teil 5, Was geschieht am Tisch des Herrn?
+- Im Englischen steht: The Passover, the covenant meal of the old, gave way to the Lord’s Supper, the covenant meal of the new. Each time the church gathers at the Table, it proclaims “the Lord’s death until he comes” (1 Corinthians 11:26), and believers are nourished by Christ, who is present by his Spirit to those who receive in faith.
+- Problem: Der Hinweis auf die wirkliche Gegenwart Christi ist wichtig. 1. Korinther 11,26 belegt die Verkündigung und das Warten auf Christus. Die Gemeinschaft mit ihm ist in 10,16–17 ausdrücklicher begründet. ‹Gave way› sollte weder jüdische Passahfeiern leugnen noch den Eindruck erwecken, das Passah sei erst mit Sinai eingesetzt worden.
+- Beleg: 2. Mose 12,1–14, 1. Korinther 5,7–8, 10,16–17 und 11,17–34. Der Streit in Korinth betrifft auch die Demütigung der Armen. [1689, 30,1–2.7](https://bekenntnis1689.de/chapters/das-abendmahl/) und [Grosser Westminster-Katechismus, Frage 170](https://www.opc.org/documents/LC_handouts/WLC_bulletin_inserts.pdf#page=77) bekennen wirkliche geistliche Gemeinschaft ohne ein neues Opfer.
+- Vorschlag EN: At Passover Israel remembered the exodus. At the Lord’s Supper we proclaim Jesus’ death and await his return. By his Spirit Christ truly gives himself to those who receive him in faith. Sharing one loaf also calls us to notice anyone we have left out.
+- Vorschlag DE: Beim Passah erinnerte sich Israel an den Auszug aus Ägypten. Beim Abendmahl verkündigen wir Jesu Tod und erwarten seine Wiederkunft. Durch seinen Geist schenkt sich Christus wirklich denen, die ihn im Glauben empfangen. Wenn wir das eine Brot teilen, sollen wir auch darauf achten, wen wir übergangen haben.
+- Gewicht: wichtig.
+
+### Teil 5, Was genau ist besser?
+- Im Englischen steht: “But as it is, Christ has obtained a ministry that is as much more excellent than the old as the covenant he mediates is better, since it is enacted on better promises” (Hebrews 8:6). Hebrews argues throughout from lesser to greater: a better priesthood, a better sacrifice, a better hope, a better country.
+- Problem: Der Überblick ist treffend, doch der Satz über das Bessere braucht Wegweiser. Gerade das ältere Deutsch verlangt bei ‹vortrefflicheren Dienst› und ‹vollkommen gemacht› eine Erklärung. Letzteres meint nicht, dass die Leser seit ihrer Bekehrung keine Sünde mehr begehen.
+- Beleg: Hebräer 7,19.23–28 zur Hoffnung und zum bleibenden Priestertum, 8,1–6 zur Aufgabe des Mittlers, 9,23–28 und 10,10–22 zum Opfer und zum Zugang zu Gott, 11,13–16 zur besseren Heimat. 10,14 hält das bleibende Ergebnis des Opfers und das Geheiligtwerden zusammen.
+- Vorschlag EN: Why is Jesus’ ministry better? No death can cut it short. His one offering opens the way to God for good, even as he continues to make us holy.
+- Vorschlag DE: Warum ist der Dienst Jesu besser? Kein Tod kann ihn mehr beenden. Sein einziges Opfer hat uns den Weg zu Gott für immer geöffnet. Zugleich wirkt er weiter an uns und heiligt uns.
+- Gewicht: kleiner Hinweis.
+
+### Teil 5, Wer wird in welchen Bund aufgenommen?
+- Im Englischen steht: The old was good; the new is better. The old had priests who died and had to be replaced; the new has a High Priest who lives for ever to intercede. The old had sacrifices repeated daily and yearly; the new has one sacrifice: “For by a single offering he has perfected for all time those who are being sanctified” (Hebrews 10:14). The promise of a land becomes a new creation. A nation becomes a people from every nation. And “In speaking of a new covenant, he makes the first one obsolete” (Hebrews 8:13). To go back to the shadows would be a tragedy.
+- Problem: ‹A nation becomes a people› lässt offen, ob Israel im neuen Volk verschwindet. Menschen aus den Völkern kommen durch Israels Messias hinzu. Weder Hebräer 8,13 noch die Rede von der besseren Heimat erklärt Israel selbst für überholt. Wie sich die Landverheissung zur neuen Erde verhält, ist eine Auslegung aus mehreren Stellen. Sie folgt nicht aus 8,13 allein.
+- Beleg: Epheser 2,11–22 und 3,4–6 nennen die einst Fernen Miterben. Römer 11,13–32 unterscheidet eingepfropfte Zweige und natürliche Zweige und verbietet Überheblichkeit. Hebräer 8,9.13 spricht vom Auszugsbund. Hebräer 11,8–16, Römer 4,13 und Offenbarung 21,1–5.24–26 öffnen den Blick über das Land hinaus. Eine künftige Hinwendung vieler Juden ist unsere Lesart von Römer 11,25–29, keine hier datierbare Vorhersage.
+- Vorschlag EN: God promised this covenant to Israel and Judah. Through Israel’s Messiah, believers from other nations have become fellow heirs. They have no reason to boast over the people into whose olive tree they were grafted. We hope that many more Jews will turn to Christ. Together we look for the renewed creation.
+- Vorschlag DE: Gott hat diesen Bund Israel und Juda verheissen. Durch Israels Messias sind Glaubende aus den anderen Völkern Miterben geworden. Als eingepfropfte Zweige haben sie keinen Grund, sich über die natürlichen Zweige zu erheben. Wir hoffen, dass sich noch viele Juden Christus zuwenden werden. Gemeinsam erwarten wir die neue Schöpfung.
+- Gewicht: wichtig.
+
+### Teil 5, Der Hebräerbrief warnt wirklich
+- Im Englischen steht: And “In speaking of a new covenant, he makes the first one obsolete” (Hebrews 8:13). To go back to the shadows would be a tragedy.
+- Problem: Die Rede von einer Tragödie ist zu unbestimmt. Ein Hörer könnte die Warnung entweder übergehen oder jedes erneute Versagen für endgültigen Abfall halten. Hebräer 6 und 10 lassen sich nicht dadurch erledigen, dass man die beschriebene Erfahrung für belanglos erklärt. Besonders 10,29 spricht sogar von Heiligung durch Bundesblut. Die Deutung, wer dort in welchem Sinn geheiligt wurde, ist umstritten.
+- Beleg: Hebräer 6,4–12 stellt ernsthafte Teilhabe und das bessere, mit Rettung verbundene Ergebnis nebeneinander. 10,19–39 verbindet Zugang, Ausharren, Verachtung des Sohnes und Zuversicht. Ein Teil der Ausleger erkennt hier den möglichen Verlust empfangenen Heils. Wir lesen die Warnung mit Johannes 10,27–30, Hebräer 3,12–14 und [1689, 17,1–3](https://bekenntnis1689.de/chapters/das-beharren-der-heiligen/) als Mittel, mit dem Gott die Seinen am Glauben festhalten lässt. Auch wer zwischen Teilhabe am Gemeindeleben und endgültiger Rettung unterscheidet, muss den starken Wortlaut stehen lassen.
+- Vorschlag EN: Hebrews warns people who have shared richly in the life of the church against turning their backs on the Son of God. There is no other sacrifice to turn to. If you grieve over your sin and long to return, hear the invitation in Hebrews 10:19–25. Come to God through Jesus and let other believers help you hold on.
+- Vorschlag DE: Der Hebräerbrief warnt Menschen, die das Leben der Gemeinde intensiv miterlebt haben, davor, dem Sohn Gottes den Rücken zu kehren. Es gibt kein anderes Opfer, zu dem wir gehen könnten. Wenn dich deine Sünde schmerzt und du umkehren willst, höre auf die Einladung in Hebräer 10,19–25. Komm durch Jesus zu Gott und lass dir von anderen Christen helfen, am Glauben festzuhalten.
+- Gewicht: wichtig.
+
+### Teil 5, Pfingsten, Vergebung und Taufe
+- Im Englischen steht: At Pentecost, Peter explained that the Spirit poured out was the fulfilment of Joel’s prophecy. Then he called the crowd: “Repent and be baptized every one of you in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit. For the promise is for you and for your children and for all who are far off, everyone whom the Lord our God calls to himself” (Acts 2:38–39).
+- Problem: Die Joel-Verheissung erklärt das Geschehen. Die zum Herzen dringende Anklage und die Verkündigung des auferstandenen Herrn erklären die Frage der Menge. Petrus verbindet Umkehr, Taufe auf Jesus, Vergebung und Gabe des Geistes. Man sollte weder ein automatisches Wirken des Wassers lehren noch die Taufe aus dem Aufruf entfernen.
+- Beleg: Joel 2,28–32 nach der Zählung in [bibelstellen.md](bibelstellen.md), in anderen Ausgaben Joel 3,1–5. Apostelgeschichte 2,14–21.32–41, besonders die Aufnahme des Wortes in 41. In 10,43–48 empfangen die Hörer den Geist vor der Wassertaufe und werden dann zur Taufe aufgefordert.
+- Vorschlag EN: Peter told his hearers that the Jesus they had rejected was Lord and Messiah. Cut to the heart, they asked what to do. Peter called them to turn back to God and be baptised in Jesus’ name. He spoke to them of forgiveness and the gift of the Spirit.
+- Vorschlag DE: Petrus verkündigte seinen Hörern, dass der von ihnen verworfene Jesus Herr und Messias ist. Das traf sie ins Herz. Sie fragten, was sie tun sollten. Petrus rief sie auf, zu Gott umzukehren und sich auf Jesu Namen taufen zu lassen. Er sprach ihnen Vergebung und die Gabe des Geistes zu.
+- Gewicht: wichtig.
+
+### Teil 5, Euch, euren Kindern und den Fernen
+- Im Englischen steht: The gift of the Spirit is the defining mark of the new covenant: not circumcision, not Torah observance, not ethnic descent, but the Spirit, received by those who repent and believe. The promise reaches as wide as the Abrahamic covenant (to them, their children, and those far off), and its scope is defined by the last phrase: “everyone whom the Lord our God calls to himself.”
+- Problem: Die Kinder sind ausdrücklich genannt. Die Schlusswendung stellt Gottes Rufen in den Mittelpunkt. Der Satz entscheidet allein weder über das Alter der Täuflinge noch darüber, ob ‹die Fernen› für die ersten Hörer nur Juden in der Zerstreuung oder bereits alle Völker bezeichnete. Die Parallele zu Abraham ist eine biblische Verbindung, kein ausdrückliches Zitat aus 1. Mose 17. Die ältere Zeit kannte ebenfalls das Wirken des Geistes.
+- Beleg: Apostelgeschichte 2,5–11.17.21.33.38–41 und 10,44–48. Jesaja 57,19 und Epheser 2,13.17–18 erhellen das Motiv der Ferne. Galater 3,14 verbindet den Segen Abrahams mit dem Geist. Vgl. 4. Mose 11,25–29 und [reformierte Gegenposition zur Einbeziehung der Kinder](https://www.opc.org/feature.html?feature_id=216). Ein gläubiger jüdischer Christ muss seine Herkunft nicht verleugnen, um den Geist zu empfangen.
+- Vorschlag EN: Peter explicitly includes children when he speaks of God’s promise. He also looks beyond the people standing in front of him. God himself calls people near. The next verse describing baptisms tells us that those who welcomed Peter’s message were baptised.
+- Vorschlag DE: Petrus nennt die Kinder ausdrücklich, wenn er von Gottes Zusage spricht. Er blickt auch über die Menschen hinaus, die vor ihm stehen. Gott selbst ruft Menschen zu sich. Als Lukas gleich danach von den Taufen erzählt, berichtet er, dass sich die taufen liessen, die die Botschaft des Petrus annahmen.
+- Gewicht: wichtig.
+
+### Teil 5, Erfüllung und bleibende Unterschiede
+- Im Englischen steht: Covenant theology holds both. Continuity: the same covenant of grace, the same Mediator, the same saving faith, the same people of God, the same moral law. Discontinuity: the ceremonial law fulfilled, Israel’s civil law expired, the covenant community now including Gentiles on equal terms, and a new covenant whose members all know the Lord. The newness is real, as Hebrews insists, but it is the newness of fulfilment, not replacement.
+- Problem: Die Aussage zur Erkenntnis Gottes ist die hier vertretene baptistische Lesart. Die Gleichberechtigung der Völker bedeutet nicht, vor Pfingsten habe niemand von ausserhalb Israels zu Gottes Volk gehört. Die Unterscheidung der Gesetzesbereiche und der Sabbat sollten mit Teil 4 übereinstimmen.
+- Beleg: Ruth 1,16–17 und Jesaja 56,3–8, Apostelgeschichte 15,7–11, Epheser 2,14–22. Römer 13,8–10 und Kolosser 2,16–17. [1689, Kapitel 19](https://bekenntnis1689.de/chapters/das-gesetz-gottes/) und [22,7](https://bekenntnis1689.de/chapters/gottesdienst-und-sabbat/). Die vorgeschlagene Ergänzung in den Anmerkungen zu Teil 4 kennzeichnet die Sabbatfrage als Auslegung dieses Kommentars.
+- Vorschlag EN: God already welcomed foreigners who sought him in Israel. Now Jews and Gentiles stand together as fellow heirs in Christ without Gentiles becoming Jews. The God who commanded love of neighbour still calls us to practise it.
+- Vorschlag DE: Schon in Israel nahm Gott Menschen aus anderen Völkern auf, die ihn suchten. Jetzt sind Juden und Nichtjuden in Christus gleichberechtigte Erben, ohne dass die Nichtjuden zuerst Juden werden müssen. Derselbe Gott, der die Liebe zum Nächsten geboten hat, ruft uns heute dazu auf, sie zu üben.
+- Gewicht: wichtig.
+
+### Teil 5, Was beschloss die Versammlung in Jerusalem?
+- Im Englischen steht: The first Christians understood themselves as the new covenant community from the start. The inclusion of Gentiles was not an afterthought but the fulfilment of the promise to Abraham (Galatians 3:14). The Jerusalem Council (Acts 15) concluded that the ceremonial requirements of the Mosaic covenant were not binding on Gentile believers.
+- Problem: ‹From the start› muss zwischen der Stiftung des Mahls und dem allmählichen Verstehen der Völkermission unterscheiden. Das Konzil erklärte nicht einfach alle zeremoniellen Fragen für erledigt. Es widersprach der Forderung nach Beschneidung und Gesetzesübernahme und schrieb zugleich vier konkrete Enthaltungen vor.
+- Beleg: Lukas 22,20, Apostelgeschichte 10,28.34–35.44–48 und 11,1–18. In 15,1.5 stehen die Streitfragen, in 7–19 Gnade und Gottes Zuwendung zu den Völkern, in 20.28–29 die Weisungen. Die genaue Begründung der vier Punkte wird diskutiert. Galater 3,13–14 verbindet Segen, Kreuz und Glauben.
+- Vorschlag EN: God’s plan always included the nations, though the first disciples needed time to grasp it. At Jerusalem they refused to require circumcision for salvation. They also asked Gentile believers to abstain from food sacrificed to idols, blood, the meat of strangled animals and sexual immorality.
+- Vorschlag DE: Gottes Plan schloss die Völker von Anfang an ein. Die ersten Jünger brauchten Zeit, um das zu verstehen. In Jerusalem lehnten sie die Forderung ab, man müsse sich beschneiden lassen, um gerettet zu werden. Zugleich sollten die Gläubigen aus den Völkern auf Götzenopferfleisch, Blut und das Fleisch erstickter Tiere verzichten und sexuelle Unmoral meiden.
+- Gewicht: wichtig.
+
+### Teil 5, Grosse Vorrechte ohne Rangliste
+- Im Englischen steht: The church is not a human organisation with spiritual ambitions. It is the new covenant community, the people of the last days, gathered into the covenant all the earlier covenants were preparing for. We are the most privileged covenant people in history: living on the far side of the cross and resurrection, in the age of the Spirit, reading Scriptures illuminated by their fulfilment.
+- Problem: Die zeitliche Stellung nach Ostern ist eine Gabe. Die pauschale Rangfolge steht so nicht in der Bibel. Sie legt nahe, wir seien geistlich überlegen. Gerade Leser aus den Völkern warnt Paulus vor diesem Schluss. Der Hebräerbrief sieht frühere und heutige Glaubende gemeinsam am Ziel.
+- Beleg: Apostelgeschichte 2,16–17 und Hebräer 1,1–2 erklären die letzten Tage. Matthäus 13,16–17 und 1. Petrus 1,10–12 stützen das Vorrecht. Hebräer 11,39–12,2 verbindet es mit den früheren Zeugen, Römer 11,17–22 mit Demut. Daraus folgt Verantwortung, vgl. Hebräer 12,25–29.
+- Vorschlag EN: We can look back on the cross and resurrection that earlier believers longed to see. That is a gift, not a measure of our worth. We still learn faith from Abraham, and we depend on the same mercy.
+- Vorschlag DE: Wir dürfen auf das Kreuz und die Auferstehung zurückblicken. Frühere Glaubende sehnten sich danach, die Erfüllung zu sehen. Das ist ein Geschenk und macht uns nicht wertvoller als sie. Wir lernen noch immer von Abraham, was Glauben heisst, und leben von derselben Barmherzigkeit.
+- Gewicht: wichtig.
+
+### Abgleich von Bibelwort und Auslegung
+
+Alle Zitate folgen [bibelstellen.md](bibelstellen.md). Die älteren Ausdrücke zum Gesetz und zum Geist sind im Lesetext erklärt. In Hebräer 8,13 sind die inneren geraden Anführungszeichen Bestandteil der Vorlage. Der englische Text setzt einige weitreichende Aussagen voraus. Vor der Freigabe würde ich besonders die Formulierung über das Zudecken, die Einbeziehung der Völker und die fehlende Warnung überprüfen. Das Bekenntnis von 1689 ist beim Abendmahl deutlicher als eine reine Erinnerungslehre. Darin stimmt es mit Westminster überein. Die in Teil 6 zu klärende Tauffrage wird dadurch nicht vorentschieden.
+
+### Was hier fehlt
+
+**1. Schweiz · Wer sitzt heute allein?**  
+Beleg: 1. Korinther 10,16–17 und 11,20–22.33. Gewicht: wichtig.
+
+- EN: A church in Switzerland celebrates the Lord’s Supper in two languages. At lunch the two groups sit apart. If we share one loaf, whose name could I learn before I leave today?
+- DE: Eine Gemeinde in der Schweiz feiert das Abendmahl in zwei Sprachen. Beim Mittagessen sitzen die beiden Gruppen getrennt. Wenn wir ein Brot miteinander teilen, wessen Namen könnte ich heute noch lernen?
+
+**2. Deutschland · Wenn eine alte Schuld wieder hochkommt**  
+Beleg: Jeremia 31,34, Hebräer 10,14–23 und Matthäus 5,23–24. Gewicht: wichtig.
+
+- EN: A man in Germany remembers a lie he told his brother years ago. He need not punish himself to complete Christ’s sacrifice. He can confess the lie to God and put the record straight with his brother. Forgiveness gives him the courage to do that.
+- DE: Ein Mann in Deutschland denkt an eine Lüge, die er seinem Bruder vor Jahren erzählt hat. Er muss sich nicht selbst bestrafen, um das Opfer Christi zu ergänzen. Er kann Gott die Lüge bekennen und die Sache seinem Bruder gegenüber richtigstellen. Die Vergebung gibt ihm den Mut dazu.
+
+**3. Österreich · Wenn die Warnung Angst macht**  
+Beleg: Hebräer 4,14–16 und 10,19–25.35–39. Gewicht: wichtig.
+
+- EN: A woman in Austria reads the warning in Hebrews and fears that Jesus will turn her away. Read the invitation to draw near with her before trying to explain every hard phrase. Offer to go with her to speak to a trusted pastor. A frightened believer should not have to face this passage alone.
+- DE: Eine Frau in Österreich liest die Warnung im Hebräerbrief und fürchtet, Jesus werde sie abweisen. Lies mit ihr zuerst die Einladung, zu Gott zu kommen, bevor du jeden schwierigen Ausdruck erklärst. Biete ihr an, sie zu einem Gespräch mit einem Pastor ihres Vertrauens zu begleiten. Mit dieser Angst soll sie nicht allein bleiben.
