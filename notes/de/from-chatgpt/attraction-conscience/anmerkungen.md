@@ -191,3 +191,44 @@
 - DE: Wenn dein Pastor dieselbe Frage schon oft beantwortet hat, wird eine weitere Antwort dich vielleicht nur kurz erleichtern und dann den Drang verstärken, wieder zu fragen. Vereinbart gemeinsam, gegebenenfalls mit fachlicher Begleitung, wie er dich unterstützen kann, ohne immer wieder zu entscheiden, ob jeder einzelne Gedanke Sünde war.
 
 - Umfang: Bei der Überführung von Sünde und falscher Anklage genügt der kurze Grundsatz mit Verweis auf ‹Die Wahrheit über die Sünde› und ‹Perfektionismus und Selbstverurteilung›. Die spezifischen Hinweise auf Zwänge sollten hingegen unbedingt bleiben.
+
+## Teil 5 – Ein reines Gewissen in Christus
+
+### ‹No condemnation›
+- Im Englischen steht: “Every lustful look you have ever given, and every one you will give, was laid on him.”
+- Problem: Der Gedanke der vollständigen Vergebung ist reformiert und tröstlich. Die Formulierung ‹you will give› klingt unnötig fatalistisch und kann bei einem beliebigen Leser eine bedingungslose Heilszusage suggerieren. Römer 8,1 bezieht sich ausdrücklich auf die, die in Christus sind; 2. Korinther 5,21 trägt die Zurechnung, nicht die Aussage, dass notwendigerweise bestimmte zukünftige Sünden begangen werden. Sacharja 3,4 ist zunächst die Reinigung Josuas im Kontext der Wiederherstellung des Priestertums; als Bild der rechtfertigenden Gnade gut, aber kein unmittelbarer Beleg der Zurechnung der aktiven Gerechtigkeit.
+- EN: “For everyone who is in Christ, his sacrifice is sufficient for every sin, past, present and future. His righteousness is counted as yours. Zechariah’s vision of Joshua, cleansed and clothed by God’s grace, gives us a beautiful picture of that gift.”
+- DE: Für alle, die in Christus sind, reicht sein Opfer für jede Sünde aus, die vergangene, die gegenwärtige und die künftige. Seine Gerechtigkeit wird dir zugerechnet. Sacharjas Vision von Josua, den Gott aus Gnade reinigt und neu bekleidet, schenkt uns ein schönes Bild dieser Gabe.
+- Gewicht: wichtig.
+
+### ‹A cleansed conscience›
+- Beleg: Hebräer 9,13–14; 10,1–4.19–22; 7,25–26.
+- Problem: Der Kontrast stimmt, doch die Opfer waren nicht bloss äussere Waschungen; sie vermittelten kultische Reinheit und verwiesen voraus auf Christi wirksames Opfer. Auch die Gläubigen des alten Bundes konnten durch den Glauben aufgrund des künftigen Opfers Vergebung und Gemeinschaft mit Gott erfahren (Römer 4,6–8).
+- EN: “The old covenant rites could grant ritual cleansing but could not themselves perfect the conscience. Christ’s once-for-all sacrifice accomplishes what they foreshadowed.”
+- DE: Die Riten des alten Bundes konnten kultische Reinheit schenken, aber nicht selbst das Gewissen vollkommen reinigen. Christi ein für alle Mal vollbrachtes Opfer wirkt, worauf sie vorauswiesen.
+- Gewicht: kleiner Hinweis.
+
+### ‹How Jesus looked at women›
+- Im Englischen steht: “Simon saw a category and a threat. Jesus saw a person, a forgiven daughter.”
+- Problem: Simon zieht aus ihrer bekannten Sündhaftigkeit einen Schluss über Jesu prophetische Erkenntnis (Lukas 7,39). Eine Bedrohung steht nicht im Text. Jesus bezeichnet die Frau dort nicht als Tochter und der Text nennt auch die Art ihrer Sünden nicht. Jesus sagt Vergebung und Frieden zu und würdigt ihre Liebe im Gegensatz zu Simons Verhalten. Keine mutmasslichen Motive oder zusätzlichen Details erforderlich.
+- EN: “Simon identified her as a sinner and questioned Jesus’ prophetic insight. Jesus turned toward her, drew attention to her loving actions, and assured her that her sins were forgiven and that she could go in peace (Luke 7:44–50).”
+- DE: Simon sah in ihr eine Sünderin und stellte Jesu prophetische Erkenntnis infrage. Jesus wandte sich ihr zu und lenkte Simons Blick auf die Liebe, die sie ihm erwies. Er versicherte ihr, dass ihre Sünden vergeben waren und sie in Frieden gehen durfte (Lukas 7,44–50).
+- Gewicht: wichtig.
+
+### ‹Sisters and mothers›
+- Problem: 1. Timotheus 5,2 spricht zunächst von der Behandlung von Frauen innerhalb der Gemeinde, im Zusammenhang mit Timotheus’ Dienst. Eine respektvolle Anwendung auf andere Menschen ist sinnvoll (1. Mose 1,27); aber nicht alle Frauen gehören im geistlichen Sinn zur Familie Gottes. ‹Altogether lovely› klingt nach Hohelied 5,16; die unmittelbare Stelle beschreibt den Geliebten der Frau, nicht ausdrücklich Christus.
+- EN: “In the church we are family; every person outside it likewise bears God’s image and deserves respect. As we behold the glory of Christ, the Spirit transforms us (2 Corinthians 3:18).”
+- DE: In der Gemeinde gehören wir zur Familie Gottes. Auch jeder Mensch ausserhalb der Gemeinde trägt Gottes Bild und verdient Achtung. Wenn wir Christi Herrlichkeit anschauen, verwandelt uns der Geist (2. Korinther 3,18).
+- Gewicht: kleiner Hinweis.
+
+### ‹An example› und ‹Beholding him›
+- Problem: Das Gebet der Fürbitte kann gut sein, aber ein Gebet nach jedem Blick kann zur Neutralisierungsstrategie bei Zwang werden. Auch führt nicht jede falsche Schuldangst nur auf unzureichendes Verständnis von Vergebung zurück. Vermeidung und zwanghafte Rituale können trotz lebendigen Glaubens bestehen. Das geistliche Fundament bleibt Christus; der Text darf zugleich Hilfe durch Fachbehandlung zulassen.
+- EN: “He sometimes prayed for the people he noticed, simply out of goodwill. He learned that he could also greet them or carry on with his day without saying a prayer to make the moment safe. Seeing Christ is the foundation of our freedom, even when anxiety takes time and professional care to resolve.”
+- DE: Manchmal betete er aus einfachem Wohlwollen für die Menschen, die ihm auffielen. Er lernte, dass er sie auch grüssen oder seinem Alltag nachgehen durfte, ohne ein Gebet sprechen zu müssen, um sich in dem Augenblick sicher zu fühlen. Christus zu sehen ist die Grundlage unserer Freiheit, auch wenn Angst Zeit und fachliche Hilfe braucht, bis sie nachlässt.
+- Gewicht: wichtig. Vgl. IOCDF, [For Faith Leaders](https://iocdf.org/faith-ocd/for-faith-leaders/).
+
+### Was hier fehlt
+- EN: “A clean conscience before God and a quiet feeling of conscience are not the same. Christ’s completed work is not made more complete by a calm feeling, nor less complete by an anxious one. We may come to him even while trembling.”
+- DE: Ein vor Gott gereinigtes Gewissen und ein ruhiges Gewissensgefühl sind nicht dasselbe. Christi vollendetes Werk wird durch ein ruhiges Gefühl nicht vollständiger und durch Angst nicht unvollständiger. Wir dürfen selbst dann zu ihm kommen, wenn wir noch zittern.
+
+- Umfang: Der Abschnitt zur Rechtfertigung trägt diese Studie. Er braucht keine ausführliche Wiederholung der gesamten Lehre von der Zurechnung; der konkrete Bezug zum Gewissen ist entscheidend.
