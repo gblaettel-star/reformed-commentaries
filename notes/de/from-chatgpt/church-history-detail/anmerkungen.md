@@ -726,3 +726,187 @@ Abgleich mit der Kurzstudie, Teil 4 auf chatgpt. Beide Texte würdigen Anselm un
 **EN** In Vienna the university was founded in 1365, but the pope withheld approval for a faculty of theology. That faculty came only in 1384. A student’s chance to study theology close to home depended in part on decisions taken far away.
 
 **DE** In Wien wurde die Universität 1365 gegründet. Doch der Papst nahm die theologische Fakultät von seiner Zustimmung aus. Erst 1384 kam sie hinzu. Ob ein junger Mann in seiner Heimatstadt Theologie studieren konnte, hing auch von Entscheidungen ab, die weit entfernt fielen.
+
+## Teil 6 · Vor der Reformation
+
+Abgleich mit ‹Kirchengeschichte›, Teile 4 und 5 auf chatgpt. Schreibweisen John Wyclif, Jan Hus und Erasmus von Rotterdam sowie der Einstieg passen zur Kurzstudie. Die stärkste Abweichung betrifft Wyclifs Anteil an der englischen Bibel. Die Aussage der Kurzstudie, er und seine Mitarbeiter hätten sie geschaffen, geht über die hier vorliegende Fassung hinaus. Für beide Texte empfehle ich dieselbe vorsichtige Formulierung. Bei ‹Peter› und beim Schwan folgt die Übersetzung der englischen Vorlage. Die Quellen erfordern dort Änderungen. Bitte die Vorschläge vor Veröffentlichung in beiden Sprachen berücksichtigen.
+
+### Teil 6, Einleitung
+- Im Englischen steht: For three centuries before Luther, there were voices calling the church back to Scripture, and God was preparing the tools that would carry their message.
+- Problem: Vom Beginn der Waldenserbewegung um 1170 bis 1517 sind es etwa 347 Jahre. Mit ‹drei Jahrhunderten› ist die Einleitung enger als die Erzählung. Die Vorbereitung durch Gott ist eine theologische Deutung. Die einzelnen Bewegungen verfolgten durchaus eigene Ziele.
+- Beleg: [Historisches Lexikon der Schweiz, Waldenser](https://hls-dhs-dss.ch/de/articles/011448/2013-08-20/), [DHM, Luthers Thesen von 1517](https://www.dhm.de/sammlung/bibliothek/virtrinenausstellung-archiv/sola-scriptura/). Die Entscheidung von 1532 und der spätere Streit über den Willen sind Ausblicke über die Zeitgrenze hinaus.
+- Vorschlag EN: For more than three centuries before Luther, Christians in different parts of Europe called for reform. Looking back, we see God at work both in their witness and in the means by which their words travelled.
+- Vorschlag DE: Schon mehr als drei Jahrhunderte vor Luther riefen Christen in verschiedenen Teilen Europas zur Erneuerung auf. Im Rückblick sehen wir, wie Gott durch ihr Zeugnis wirkte und dafür sorgte, dass ihre Worte andere erreichten.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Wie hiess der Kaufmann?
+- Im Englischen steht: Around 1170 Peter Waldo, a merchant of Lyons, paid for parts of the Bible to be translated into the local language, gave away his wealth and began preaching.
+- Problem: Waldes ist gut bezeugt. Der Vorname Petrus beziehungsweise Peter ist eine spätere Zuschreibung. Um 1170 ist als grobe Einordnung vertretbar. Der Zeitraum ist angemessener als ein Jahr für alle Schritte. Das Veranlassen einer Übersetzung ist besser greifbar als ihre genaue Finanzierung.
+- Beleg: [Historisches Lexikon der Schweiz](https://hls-dhs-dss.ch/de/articles/011448/2013-08-20/), ausdrücklich zum Vornamen. [Musée protestant](https://museeprotestant.org/en/notice/a-history-of-the-waldensians/) zur Übersetzung und Predigt. Die Überschrift des Museums verwendet noch die herkömmliche Namensform. Vgl. die rückblickende Darstellung des Stephan von Bourbon, Tractatus de diversis materiis praedicabilibus, Abschnitt zu den Armen von Lyon.
+- Vorschlag EN: In the 1170s a merchant in Lyon known as Waldes had parts of the Bible translated into the language spoken around him. He gave away his wealth and began to preach.
+- Vorschlag DE: In den 1170er-Jahren liess ein Kaufmann aus Lyon namens Waldes Teile der Bibel in die Sprache der Menschen seiner Stadt übersetzen. Er verschenkte sein Vermögen und begann zu predigen.
+- Gewicht: wichtig
+
+### Teil 6, Von Lyon bis in die Alpen
+- Im Englischen steht: His followers, the Waldensians, insisted that every Christian should hear Scripture and that the church must be judged by it. They were condemned and persecuted, and fled to the valleys of the Alps, where they survived for centuries. In 1532 they joined the Reformed churches.
+- Problem: Armut, die Bibel in der Volkssprache und die Erlaubnis zu predigen sind für die Anfänge greifbarer als eine ausformulierte reformatorische Schriftautorität. Die Alpen waren nur eines von mehreren Zielgebieten. 1532 bezeichnet eine Richtungsentscheidung und keinen gleichzeitigen Beitritt aller Gruppen zu einer Organisation.
+- Beleg: [HLS](https://hls-dhs-dss.ch/de/articles/011448/2013-08-20/), Vertreibung aus Lyon, Exkommunikation 1184 und Ausbreitung. [Musée protestant, Synode in Chanforan 1532](https://museeprotestant.org/en/notice/olivetan-1506-1538-2/?parc=62956). Für Österreich siehe unten.
+- Vorschlag EN: The early Waldensians wanted ordinary Christians to hear Scripture and took to preaching without permission. Persecution scattered them across several regions of Europe. Communities survived for centuries in the Alpine valleys. At Chanforan in 1532 Waldensian representatives decided to embrace the Reformation.
+- Vorschlag DE: Die ersten Waldenser wollten, dass einfache Christen die Schrift hörten. Sie predigten auch ohne Erlaubnis. Verfolgung zerstreute sie über mehrere Regionen Europas. In den Alpentälern blieben Gemeinden über Jahrhunderte bestehen. In Chanforan entschieden sich 1532 Vertreter der Waldenser für die Reformation.
+- Gewicht: wichtig
+
+### Teil 6, John Wyclif in Oxford
+- Im Englischen steht: John Wycliffe (around 1330–1384) was the leading theologian at Oxford. He taught that Scripture is the supreme authority over popes and councils, that the true church is the company of the elect, and that transubstantiation was unscriptural.
+- Problem: Die genaue Geburt ist ungewiss. ‹Um 1330› kann als Näherung stehen. Den ersten Rang unter allen Theologen Oxfords kann ich nicht sichern. Wyclif verwarf die Verwandlung der Substanz von Brot und Wein, ohne damit jede wirkliche Gegenwart Christi zu bestreiten. Er unterschied die Gemeinschaft der Erwählten von der sichtbaren kirchlichen Hierarchie.
+- Beleg: [Stanford Encyclopedia of Philosophy, John Wyclif, §§ 1 und 4.3](https://plato.stanford.edu/entries/wyclif/). Wyclif, De veritate sacrae scripturae, De ecclesia und De eucharistia. [Konzil von Konstanz, Sitzung 8](https://www.papalencyclicals.net/councils/ecum16.htm), besonders Artikel 1 und 2, als Zeugnis seiner Gegner zu lesen.
+- Vorschlag EN: John Wycliffe, who died in 1384, was an influential Oxford theologian. He held that even popes and councils must answer to Scripture and that the true church consists of those God has chosen. He rejected transubstantiation while still affirming Christ’s presence in the Lord’s Supper.
+- Vorschlag DE: John Wyclif, der 1384 starb, war ein einflussreicher Theologe in Oxford. Auch Päpste und Konzilien, so lehrte er, müssten sich an der Schrift messen lassen. Zur wahren Kirche gehörten alle, die Gott erwählt habe. Wyclif verwarf die Lehre von der Transsubstantiation und hielt zugleich daran fest, dass Christus im Abendmahl gegenwärtig sei.
+- Gewicht: wichtig
+
+### Teil 6, Wer übersetzte die englische Bibel?
+- Im Englischen steht: He sent out preachers, later called Lollards, and inspired the first complete translation of the Bible into English, made from the Latin.
+- Problem: ‹Inspired› ist vorsichtiger als die Kurzstudie, aber auch über Wyclifs unmittelbaren Anstoss besteht keine Einigkeit. Im Deutschen ist ‹gab den Anstoss› zu bestimmt, wenn man es als persönlichen Auftrag versteht. Dass er selbst eine organisierte Predigergruppe aussandte, ist ebenfalls umstritten. ‹Lollarden› bezeichnete mehr Menschen als solche Prediger. Bitte beide Studien gemeinsam ändern.
+- Beleg: [Christ Church, Oxford, zur ersten vollständigen mittelenglischen Bibel aus der Vulgata](https://ora.ox.ac.uk/objects/uuid%3A99c4ffc8-4cf4-4868-82dd-1e8ad0e71740/files/sgx41mk776#page=2). [Manchester University Press, Einleitung zu John Wyclif](https://dhjhkxawhe8q4.cloudfront.net/manchester-up-wp/wp-content/uploads/2019/10/22155820/John-Wyclif.pdf#page=5) referiert auch Mary Doves stärkere These zur Leitung. [The Dissemination of Wyclif’s Ideas](https://www.cambridge.org/core/journals/studies-in-church-history-subsidia/article/abs/dissemination-of-wyclifs-ideas/32A96B97A20D2DA8370C848FABBB5FC3) zur Kontroverse über die ‹armen Priester›.
+- Vorschlag EN: Preachers spread Wycliffe’s ideas. People who shared many of his convictions came to be known as Lollards. The first complete English Bible was translated from Latin in circles associated with Wycliffe. We do not know exactly what part he played.
+- Vorschlag DE: Prediger trugen Wyclifs Gedanken weiter. Menschen, die viele seiner Überzeugungen teilten, wurden als Lollarden bekannt. In Wyclifs Umfeld entstand die erste vollständige englische Übersetzung der Bibel aus dem Lateinischen. Welche Rolle er selbst dabei spielte, wissen wir nicht genau.
+- Gewicht: wichtig
+
+### Teil 6, Urteil und Ausführung
+- Im Englischen steht: He has been called the Morning Star of the Reformation. He died in his bed, but in 1428 his bones were dug up, burned and thrown into a river.
+- Problem: ‹Morgenstern der Reformation› ist ein späterer Ehrentitel. Sicher ist der Tod in Lutterworth 1384. Dass er im Bett starb, konnte ich nicht unabhängig bestätigen. Der Konzilsbeschluss von 1415 und die Ausführung 1428 gehören auseinander. Im Beschluss steht weder der Name des Flusses noch der Befehl, die Gebeine zu verbrennen.
+- Beleg: [Konstanz, Sitzung 8, 4. Mai 1415](https://www.papalencyclicals.net/councils/ecum16.htm) ordnet die Ausgrabung unter dem Vorbehalt der Identifizierbarkeit und die Entfernung aus kirchlicher Begräbnisstätte an. [National Portrait Gallery](https://www.npg.org.uk/collections/search/person/mp53902/john-wyclif-wycliffe) zum Beinamen, 1428 und zum Swift. [Stanford](https://plato.stanford.edu/entries/wyclif/) zum Tod. Die Kurzstudie Teil 4 verdichtet die zwei Vorgänge.
+- Vorschlag EN: Later admirers called him the Morning Star of the Reformation. Wycliffe died in Lutterworth in 1384. In 1415 the Council of Constance ordered his remains exhumed. In 1428 his bones were burned and, according to tradition, the ashes thrown into the River Swift.
+- Vorschlag DE: Spätere Bewunderer nannten ihn den ‹Morgenstern der Reformation›. Wyclif starb 1384 in Lutterworth. Das Konzil von Konstanz ordnete 1415 an, seine Gebeine auszugraben. Im Jahr 1428 verbrannte man sie und streute der Überlieferung nach die Asche in den Fluss Swift.
+- Gewicht: wichtig
+
+### Teil 6, Hus in Prag und Konstanz
+- Im Englischen steht: Wycliffe’s writings reached Bohemia, where Jan Hus (around 1372–1415) preached in Prague in the Czech language. He attacked the sale of indulgences and taught that Christ, not the pope, is the head of the church. Summoned to the Council of Constance under a promise of safe conduct, he was arrested, condemned and burned in 1415.
+- Problem: Um 1370 ist für die unsichere Geburt gebräuchlicher. Hus griff Anregungen Wyclifs auf, übernahm aber nicht alle Folgerungen. Der Geleitbrief stammte von König Sigismund. Er war keine Garantie des Konzils für einen Freispruch. Die Verhaftung trotz des Geleits und die kirchliche Verantwortung für die Verurteilung dürfen darüber nicht verblassen.
+- Beleg: [Konstanz, Jan Hus](https://www.konstanzer-konzil.de/index.php/de/rueckblick/nachwirkungen/44-rueckblick/personen/60), [Prozess und Geleit](https://www.konstanzer-konzil.de/de/ausblick/themenjahre/jahr-der-religionen/42-rueckblick/verlauf/49-prozess-jan-hus), [Radio Prag](https://deutsch.radio.cz/jan-hus-weltbekannter-reformator-aus-suedboehmen-8813734). Hus, De ecclesia, besonders Kap. 1 und 4. [Konstanzer Konzil, Sitzungen 15 und 19](https://www.papalencyclicals.net/councils/ecum16.htm), Hinrichtung am 6. Juli 1415 und spätere Erklärung zum Geleit. Vgl. Eph 1,22–23 und Kol 1,18 zum Haupt der Kirche.
+- Vorschlag EN: Around 1370 Jan Hus was born in Bohemia. In Prague he preached in Czech, opposed the sale of indulgences and pointed to Christ as the head of the church. Despite a safe conduct from King Sigismund, Hus was arrested in Constance. After the council condemned him, secular authorities burned him at the stake on 6 July 1415.
+- Vorschlag DE: Jan Hus wurde um 1370 in Böhmen geboren. In Prag predigte er auf Tschechisch, bekämpfte den Ablasshandel und wies auf Christus als Haupt der Kirche hin. Obwohl König Sigismund ihm freies Geleit zugesichert hatte, wurde Hus in Konstanz verhaftet. Nach seiner Verurteilung durch das Konzil verbrannte ihn die weltliche Obrigkeit am 6. Juli 1415 auf dem Scheiterhaufen.
+- Gewicht: wichtig
+
+### Teil 6, Von den Hussiten zur Brüdergemeine
+- Im Englischen steht: His followers, the Hussites, resisted for decades, and one branch became the Unity of the Brethren, ancestors of the later Moravians.
+- Problem: Die Hussiten waren keine einheitliche Bewegung. Die Brüderunität lässt sich nicht einfach als Fortsetzung des militärischen Widerstands erzählen. ‹Jahrzehntelang› ist für die Nachwirkung plausibel, für einen einheitlichen Krieg zu ungenau.
+- Beleg: [Evangelische Brüder-Unität, eigene Geschichtsdarstellung](https://www.ebu.de/brueder-unitaet/geschichte), Gründung 1457 und Neuanfang in Herrnhut ab 1722. Im Deutschen bezeichnet die Brüdergemeine hier die Herrnhuter Tradition.
+- Vorschlag EN: The Hussites followed different paths. In 1457 a community with roots in the Hussite movement formed the Unity of the Brethren. Centuries later refugees from Moravia helped renew that tradition at Herrnhut in Saxony.
+- Vorschlag DE: Die Hussiten gingen unterschiedliche Wege. Im Jahr 1457 entstand aus ihren Reihen die Gemeinschaft der Böhmischen Brüder, die Brüderunität. Jahrhunderte später führten Glaubensflüchtlinge aus Mähren diese Tradition in Herrnhut in Sachsen weiter.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Savonarola in Florenz
+- Im Englischen steht: In Florence, the Dominican friar Girolamo Savonarola preached fiery sermons against corruption in the church and the city. He was executed in 1498. He was not an evangelical in the full sense, but his call for repentance showed how widely men longed for reform.
+- Problem: Den Dominikaner daran zu messen, wie weit er bereits evangelisch war, trägt eine spätere Grenze in seine Zeit ein. Seine öffentlichen Busspredigten, sein prophetischer Anspruch, die Politik von Florenz und der Konflikt mit Alexander VI. gehören zusammen. Aus seiner Hinrichtung folgt kein Beweis dafür, dass man ihn allein wegen eines Aufrufs zur Busse tötete.
+- Beleg: [Treccani, Girolamo Savonarola](https://www.treccani.it/enciclopedia/girolamo-savonarola_%28Dizionario-di-Storia%29/) zum Orden, zu Predigten, Reformpolitik und Prozess. Savonarola wurde 1498 in Florenz hingerichtet. Seine Wirkung in einer Stadt erlaubt keine Messung der Reformsehnsucht in ganz Europa.
+- Vorschlag EN: The Dominican Girolamo Savonarola called Florence to repentance. He also claimed to speak as a prophet and played a part in the city’s politics. His conflict with Pope Alexander VI and his opponents in Florence ended in his execution in 1498.
+- Vorschlag DE: Der Dominikaner Girolamo Savonarola rief die Menschen in Florenz zur Busse. Er trat auch mit dem Anspruch auf, als Prophet zu reden, und griff in die Politik der Stadt ein. Der Konflikt mit Papst Alexander VI. und seinen Gegnern in Florenz endete 1498 mit seiner Hinrichtung.
+- Gewicht: wichtig
+
+### Teil 6, Zurück zu den Quellen
+- Im Englischen steht: The Renaissance revived the study of ancient languages and texts. Its motto was ad fontes, back to the sources. Christian humanists applied it to the Bible and the early fathers. Lorenzo Valla showed in 1440 that the Donation of Constantine, a document used to support papal claims to power, was a forgery.
+- Problem: Ad fontes fasst das Anliegen vieler Humanisten zusammen. Ein offizieller Wahlspruch der gesamten Renaissance ist nicht belegt. Ein Beispiel aus Vallas Vorgehen hilft Anfängern mehr als das Ergebnis allein. 1440 ist als Abfassungsjahr der Untersuchung belegt, nicht als Anfang aller Zweifel an der Urkunde.
+- Beleg: [Stanford, Lorenzo Valla](https://plato.stanford.edu/entries/lorenzo-valla/) und [Cambridge, Abfassung 1440](https://assets.cambridge.org/97811089/26201/excerpt/9781108926201_excerpt.pdf#page=10). Lorenzo Valla, De falso credita et ementita Constantini donatione declamatio. Zur Arbeit an Bibel und Kirchenvätern vgl. [Erasmus](https://plato.stanford.edu/entries/erasmus/). Der lateinische Ausdruck ist im Lesetext übersetzt.
+- Vorschlag EN: Many humanists wanted to go back to the sources. In 1440 Lorenzo Valla examined the language of a document supposedly issued by Constantine. Its Latin betrayed a later age. The document used to support papal claims to worldly power was a forgery.
+- Vorschlag DE: Viele Humanisten wollten zurück zu den Quellen. Im Jahr 1440 untersuchte Lorenzo Valla die Sprache einer Urkunde, die angeblich von Kaiser Konstantin stammte. Das Latein verriet eine spätere Zeit. Die Urkunde, mit der man weltliche Machtansprüche des Papstes begründete, war gefälscht.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Basel und der erste verkäufliche Druck
+- Im Englischen steht: The greatest of these scholars was Erasmus of Rotterdam. In 1516 he published the first Greek New Testament to reach the market in print, with a fresh Latin translation.
+- Problem: Die Einschränkung ‹to reach the market› ist genau richtig. Bei der Veröffentlichung unbedingt bewahren. Der Superlativ über Erasmus ist ein Werturteil. Basel, der Drucker und die Anmerkungen von Erasmus gehören hierher.
+- Beleg: [Universitätsbibliothek Basel, GG 16](https://ub.unibas.ch/cmsdata/spezialkataloge/gg/higg0016.html). Der neutestamentliche Band der Complutensischen Polyglotte war 1514 gedruckt, wurde aber erst später ausgeliefert. Das Novum Instrumentum omne erschien 1516 in Basel. Die Kurzstudie Teil 4 nennt die Arbeit an griechischen Handschriften.
+- Vorschlag EN: In 1516 Johann Froben in Basel printed Erasmus’s edition of the Greek New Testament with a revised Latin translation and notes. A Greek text had already been printed in Spain, but the Basel edition was the first readers could buy.
+- Vorschlag DE: Im Jahr 1516 druckte Johann Froben in Basel das griechische Neue Testament, das Erasmus mit einer überarbeiteten lateinischen Übersetzung und Anmerkungen herausgab. In Spanien hatte man den griechischen Text schon früher gedruckt. Doch die Basler Ausgabe war die erste, die Leser kaufen konnten.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Was bedeutet ‹Busse tun›?
+- Im Englischen steht: It showed that the Latin Bible the church used was wrong in places. For example, Jesus’ call to “repent” had been rendered in a way that suggested “do penance.”
+- Problem: Das englische Wortpaar lässt sich nicht einfach ins Deutsche übertragen. Sowohl das lateinische paenitentiam agite als auch ‹Tut Busse› kann echte Umkehr bezeichnen. Mt 4,17 kontrastiert nicht zwei mittelalterliche Busslehren. Jesus begründet seinen Ruf mit der Nähe des Himmelreichs. Mt 3,2 und 3,8 zeigen zugleich, dass Umkehr Folgen hat. Aus einem möglichen Missverständnis folgt noch kein erwiesener Übersetzungsfehler.
+- Beleg: [Griechischer Text von Mt 4,17](https://www.die-bibel.de/bibel/NA28%2CLU17/MAT.4), μετανοεῖτε. Vulgata Mt 4,17. Erasmus, Novum Instrumentum 1516, Mt 3,2 und 4,17. Zur Lesart poeniteat vos vgl. [The English New Testament at 500](https://muse.jhu.edu/article/1004454). Nicht mit resipiscite aus späterer Bearbeitung vermischen. Die genaue Verteilung über sämtliche Auflagen habe ich nicht am jeweiligen Druck bestätigt. Für ‹Tut Busse› und den längeren Vorschlag allein bibelstellen.md, Matthäus 4,17.
+- Vorschlag EN: Erasmus asked what Jesus meant when he called people to repent. Latin readers could take the familiar words to mean performing acts of penance. Jesus calls us to turn to God because his kingdom has drawn near (Matthew 4:17). Such a change bears fruit in the way we live (Matthew 3:8).
+- Vorschlag DE: Erasmus fragte, was Jesus mit seinem Ruf zur Busse meinte. Beim vertrauten lateinischen Wortlaut konnte man an einzelne Bussübungen denken. Jesus sagt: «Tut Busse, denn das Reich der Himmel ist nahe gekommen» (Matthäus 4,17). Wer so zu Gott umkehrt, dessen Leben verändert sich (Matthäus 3,8).
+- Gewicht: wichtig
+
+### Teil 6, Erasmus und Luther
+- Im Englischen steht: Erasmus mocked corrupt monks and popes. He never left the Roman church, and later he and Luther clashed over free will. But it was said that Erasmus laid the egg that Luther hatched.
+- Problem: Der Spott zeigt die Kritik an kirchlichen Missständen, aber keine Zustimmung zu allen Folgerungen Luthers. Das Bild vom Ei ist zeitgenössisch bezeugt. Es war eine zugespitzte Fremddeutung, kein Bekenntnis des Erasmus zur Reformation. Die lateinische Quelle wird im Lesetext indirekt wiedergegeben.
+- Beleg: Erasmus, Lob der Torheit, besonders §§ 54 und 59. [Stanford, Erasmus](https://plato.stanford.edu/entries/erasmus/) zum Verbleib in der römischen Kirche und zur Streitfrage. Erasmus, De libero arbitrio, 1524, Luther, De servo arbitrio, 1525. [Arnoud Visser, Anm. 2](https://research-portal.uu.nl/files/31893583/48_1e_Visser_IrreverentReading.pdf#page=2) verweist auf Erasmus an Johannes Caesarius, 16. Dezember 1524, Allen, Ep. 1528, Z. 11. 1528 ist die Briefnummer.
+- Vorschlag EN: Critics said Erasmus had laid the egg that Luther hatched. Erasmus himself reported the saying in 1524. That very year he challenged Luther over the freedom of the will. He remained in the Roman Church.
+- Vorschlag DE: Kritiker sagten, Erasmus habe das Ei gelegt, das Luther ausgebrütet habe. Erasmus selbst gab den Spruch 1524 in einem Brief wieder. Im selben Jahr widersprach er Luther in der Frage, wie frei der menschliche Wille ist. Er blieb in der römischen Kirche.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Gutenberg in Mainz
+- Im Englischen steht: Around 1450 Johannes Gutenberg developed printing with movable type in Mainz. His first great book was a Latin Bible. Within decades presses had spread across Europe.
+- Problem: Den Ort beibehalten, damit die Leistung nicht als weltweite Ersterfindung erscheint. Bewegliche Metalllettern sind in Korea lange vorher belegt. ‹Erstes grosses Buch› ist als Wertung der grossformatigen lateinischen Bibel verständlich, nicht als erste Druckarbeit überhaupt.
+- Beleg: [Mainzer Zeittafel](https://www.gutenberg.de/zeit/zeitleiste_gutenberg), [Gutenberg-Museum, 42-zeilige Bibel](https://mainz.de/en/microsite/gutenberg-museum/Forschung_Sammlung_/Gutenberg_Bibeln), Herstellung etwa 1452–1455. [UNESCO, Jikji](https://www.unesco.org/en/memory-world/baegun-hwasang-chorok-buljo-jikji-simche-yojeol-volii-second-volume-anthology-great-buddhist-priests), 1377 in Korea mit beweglichen Metalllettern gedruckt. [Library of Congress, frühe Druckausbreitung](https://guides.loc.gov/english-print).
+- Vorschlag EN: Around 1450 Johannes Gutenberg developed a way of printing with movable metal type in Mainz. Such type had long been used in East Asia. In Mainz his workshop produced a large Latin Bible in the 1450s.
+- Vorschlag DE: Um 1450 entwickelte Johannes Gutenberg in Mainz ein Verfahren zum Druck mit beweglichen Metalllettern. In Ostasien kannte man solche Lettern schon lange. In den 1450er-Jahren entstand in seiner Mainzer Werkstatt eine grosse lateinische Bibel.
+- Gewicht: kleiner Hinweis
+
+### Teil 6, Wie schnell verbreiteten sich die Thesen?
+- Im Englischen steht: Books became cheaper, and ideas spread faster than any council or inquisition could stop them. Within a few weeks of 1517, Luther’s theses were being read across Germany.
+- Problem: Die Preise sanken über längere Zeit. Dass Zensur damit überall wirkungslos wurde, ist nicht haltbar. Die Druckorte belegen rasche Verbreitung. Sie beweisen weder flächendeckende Lektüre in wenigen Wochen noch einen bestimmten Ablauf an der Schlosskirche. Der Bericht des Myconius ist ein späterer Rückblick.
+- Beleg: [London School of Economics, Buchpreise](https://cep.lse.ac.uk/pubs/download/CentrePiece_24_1.pdf#page=6). [Drucke und Bericht des Friedrich Myconius](https://www.kas.de/de/web/die-politische-meinung/artikel/detail/-/content/leseprobe-thesenanschlag-als-selbstfindung), [Stadt.Geschichte.Basel](https://emono.unibas.ch/stadtgeschichtebasel/catalog/download/band4/80/2009?inline=1#page=18). Kurzstudie Teil 5 und die geplante Darstellung in Teil 7 sollten Druckgeschichte und Überlieferung zum Anschlag getrennt behandeln.
+- Vorschlag EN: Printing gradually brought down the price of books. By the end of 1517 printers in Leipzig, Nuremberg and Basel had already issued Luther’s theses. A text meant for debate could quickly reach readers far from Wittenberg.
+- Vorschlag DE: Mit der Zeit wurden Bücher durch den Druck günstiger. Noch 1517 druckte man Luthers Thesen in Leipzig, Nürnberg und Basel. Ein Text, der zur Diskussion einladen sollte, konnte rasch Menschen weit über Wittenberg hinaus erreichen.
+- Gewicht: wichtig
+
+### Teil 6, Alexander VI. und Julius II.
+- Im Englischen steht: Meanwhile, the papacy reached a low point. Alexander VI (pope 1492–1503) had several children and used his office to enrich them. Julius II led armies in person.
+- Problem: Mehrere Kinder und die politische Förderung der Familie sind belegt. ‹Enrich them› behauptet eine Absicht für alle Kinder. Konkrete Ämter- und Territorialpolitik ist aussagekräftiger. Die persönliche Teilnahme von Julius II. an Feldzügen ist ebenfalls bezeugt.
+- Beleg: [Treccani, Alexander VI.](https://www.treccani.it/enciclopedia/alessandro-vi_%28Dizionario-di-Storia%29/), Rodrigo Borgia, Pontifikat 1492–1503, zum Herrschaftsgebiet für Cesare. [Treccani, Julius II.](https://www.treccani.it/enciclopedia/papa-giulio-ii_%28Dizionario-Biografico%29/), Feldzug und Belagerung von Mirandola 1511. Die Kurzstudie Teil 4 nennt die Borgia allgemein.
+- Vorschlag EN: Alexander VI, pope from 1492 to 1503, had several children. He used papal power to help his son Cesare build a territorial state in central Italy. Julius II later took part in military campaigns himself.
+- Vorschlag DE: Alexander VI., Papst von 1492 bis 1503, hatte mehrere Kinder. Mit päpstlicher Macht half er seinem Sohn Cesare, sich in Mittelitalien ein eigenes Herrschaftsgebiet zu schaffen. Julius II. nahm später selbst an Feldzügen teil.
+- Gewicht: wichtig
+
+### Teil 6, Leo X. und die Ablassgelder
+- Im Englischen steht: Leo X, pope from 1513, was a cultured and pleasure-loving member of the Medici family, and needed money to rebuild St Peter’s in Rome. The sale of indulgences was the method he chose.
+- Problem: Der Neubau begann unter Julius II. Die Werbung für Ablässe war eine Finanzierungsquelle. Im deutschen Fall spielte die Vereinbarung mit Albrecht von Brandenburg eine entscheidende Rolle. Die Formulierung darf nicht suggerieren, der Käufer habe nach katholischer Lehre die Vergebung der Schuld erworben. Die Verbindung von Ablass und Geldzahlung darf genauso wenig beschönigt werden.
+- Beleg: [Treccani, Leo X.](https://www.treccani.it/enciclopedia/papa-leone-x_%28Dizionario-Biografico%29/), Giovanni de’ Medici, Wahl 1513. [Cambridge University Press zur Finanzierung](https://assets.cambridge.org/97811084/91976/excerpt/9781108491976_excerpt.pdf#page=4), Beginn des Neubaus 1506, Vereinbarung mit Albrecht. Vgl. Teil 5, Absatz zum Ablass. Keine allgemeingültige Verteilungsquote unterstellen.
+- Vorschlag EN: Leo X, a member of the Medici family elected pope in 1513, promoted an indulgence to help pay for rebuilding St Peter’s. In territories of Archbishop Albrecht of Mainz some of the money also covered his debts. The campaign linked a spiritual promise to a financial transaction.
+- Vorschlag DE: Leo X. aus der Familie Medici wurde 1513 zum Papst gewählt. Um den Neubau des Petersdoms mitzufinanzieren, liess er für einen Ablass werben. In den Gebieten des Mainzer Erzbischofs Albrecht floss ein Teil des Geldes auch in die Tilgung seiner Schulden. Die Werbung verknüpfte eine geistliche Zusage mit einer Geldzahlung.
+- Gewicht: wichtig
+
+### Teil 6, Die Gans und der Schwan
+- Im Englischen steht: Hus is reported to have said before his death that though they could burn a goose (the meaning of hus in Czech), a swan would come that they could not silence.
+- Problem: Den Schwan unbedingt als spätere Legende markieren. ‹Soll gesagt haben› reicht angesichts der unterschiedlichen Quellen nicht. Hus spielte selbst mit der Gans. Das heutige tschechische Wort lautet husa. Das Wortspiel mit dem Namen ist keine gesicherte Prophezeiung am Scheiterhaufen. Die Überlieferung bei Luther darf nicht als deutscher Urtext von Hus ausgegeben werden.
+- Beleg: [The Images of Heretics in the Bohemian Religious Conflict, S. 103](https://cris.unibo.it/retrieve/handle/11585/1032181/db3db2f8-4f3a-46e9-8e80-a49f2c0fdba7/Inquisitions%2C%20Iconography%2C%20and%20Memory.%20%2813th-19th%20century%29.pdf#page=103), zum Wortspiel in einem Brief des Hus. Luther, Glosse auf das vermeinte kaiserliche Edikt, 1531, Weimarer Ausgabe 30 III, S. 378, Z. 6–10, nachgewiesen in [Luther als Kirchenvater, S. 119, Anm. 28](https://api.pageplace.de/preview/DT0400.9783110498745_A31167961/preview-9783110498745_A31167961.pdf#page=131). Ein zeitgenössischer Beleg für Hus als Urheber der Schwanenprophezeiung fehlt. Deshalb kein angeblich wörtliches Zitat.
+- Vorschlag EN: Hus sometimes made a play on his name and the Czech word for goose. A later legend says that after the goose was burned a swan would sing whom no one could silence. Luther applied that story to himself. We cannot trace the prediction to Hus.
+- Vorschlag DE: Hus spielte selbst gelegentlich mit seinem Namen und dem tschechischen Wort für Gans. Eine spätere Legende erzählt, nach dem Tod der Gans werde ein Schwan singen, den niemand zum Schweigen bringen könne. Luther bezog die Geschichte auf sich. Als Vorhersage von Hus lässt sie sich nicht belegen.
+- Gewicht: wichtig
+
+### Teil 6, Warum die Mühe nicht vergeblich ist
+- Im Englischen steht: Our labour in the Lord is not in vain, even when we do not live to see its fruit (1 Corinthians 15:58).
+- Problem: Die Anwendung auf verborgene Arbeit ist gut. Ihr Grund bei Paulus ist die Auferstehung Christi und der künftige Sieg über den Tod. Der Vers garantiert nicht, dass jede Bemühung später in einer erfolgreichen Bewegung mündet. So kann Christus selbst im Schlussabschnitt die tragende Rolle bekommen.
+- Beleg: 1. Korinther 15,14.20–23.51–58. Das einleitende Daher in Vers 58 zieht die Folgerung aus dem vorher Gesagten. Wie die Vorlage paraphrasiert die Übersetzung den Vers. Das Zitat im Vorschlag steht wortgetreu in bibelstellen.md.
+- Vorschlag EN: Paul has just told us that Christ rose and that death will be defeated. That is why our work in the Lord is not wasted, even when we never see its fruit (1 Corinthians 15:20, 54–58).
+- Vorschlag DE: Christus ist auferstanden, und der Tod wird besiegt. Darum kann Paulus den Korinthern schreiben, «dass eure Mühe nicht vergeblich ist im Herrn» (1. Korinther 15,58). Das gilt auch, wenn wir selbst keine Frucht sehen.
+- Gewicht: wichtig
+
+### Teil 6, Zum Nachdenken
+- Im Englischen steht: Wycliffe, Hus and the Waldensians gave their lives so that ordinary people could read the Bible in their own language. How does that change the way you treat the Bible you own?
+- Problem: ‹Gave their lives› kann bedeuten, sie alle seien für die Bibelübersetzung gestorben. Wyclif starb eines natürlichen Todes. Hus wurde nicht wegen einer Bibelübersetzung verurteilt. Auch bei den Waldensern standen mehrere Fragen zur Debatte. Im Lesetext ist die mögliche Bedeutung ‹setzten ihr Leben ein› gewählt.
+- Beleg: Siehe oben zu Wyclif, Hus und Waldes. Der Bezug zum Bibellesen lässt sich ohne ein gemeinsames Todesmotiv bewahren.
+- Vorschlag EN: Some translated Scripture. Others preached it in the language of their neighbours, sometimes at great cost. When did you last open your own Bible with someone who had never read it before?
+- Vorschlag DE: Die einen übersetzten die Bibel. Andere predigten in der Sprache ihrer Nachbarn. Manche kostete das viel. Wann hast du deine Bibel zuletzt mit jemandem aufgeschlagen, der noch nie darin gelesen hatte?
+- Gewicht: wichtig
+
+### Was hier fehlt
+
+**1. Österreich und die Waldenser** (im ersten Abschnitt). [Daniel Heinz, Waldenser in Oberösterreich, Oberösterreichische Heimatblätter 52, 1998](https://steyr.dahoam.net/wp-content/uploads/2019/09/Daniel-Heinz-Waldenser-in-Oberoesterreich.pdf#page=1), auch [zur Verfolgung](https://steyr.dahoam.net/wp-content/uploads/2019/09/Daniel-Heinz-Waldenser-in-Oberoesterreich.pdf#page=11). Ohne gesicherte Einzelliste würde ich auf eine Opferzahl verzichten.
+
+**EN** The story of the Waldensians also belongs to Austria. In 1397 Waldensians were burned between Steyr and Garsten in Upper Austria. When we speak of a movement surviving for centuries, we can easily forget the people who never came home.
+
+**DE** Die Geschichte der Waldenser gehört auch zu Österreich. Im Jahr 1397 wurden zwischen Steyr und Garsten in Oberösterreich Waldenser verbrannt. Wenn wir erzählen, wie eine Bewegung Jahrhunderte überdauerte, vergessen wir leicht die Menschen, die nie mehr nach Hause kamen.
+
+**2. Eine deutsche Bibel vor Luther** (beim Buchdruck). [Library of Congress, Mentelin-Bibel, Exemplar aus Augsburg](https://www.loc.gov/resource/gdcwdl.wdl_18191/?sp=33). Das Jahr ist durch den zeitgenössischen Kaufvermerk gesichert. Er ist keine Datumsangabe des Druckers. Den deutschen Wortlaut der handschriftlichen Notiz gebe ich ohne eigene Prüfung am Original nicht als Zitat aus.
+
+**EN** A German Bible was already in print long before Luther was born. A copy of the Bible printed by Johann Mentelin in Strasbourg belonged to the Augsburg merchant Hektor Mülich and his wife Ottilia Conzelmann. A handwritten note records that it was bought unbound on 27 June 1466. Someone still had to bind the book before it could stand on a shelf.
+
+**DE** Schon lange vor Luthers Geburt gab es eine gedruckte deutsche Bibel. Ein Exemplar der Bibel, die Johann Mentelin in Strassburg druckte, gehörte dem Augsburger Kaufmann Hektor Mülich und seiner Frau Ottilia Conzelmann. Ein handschriftlicher Eintrag hält fest, dass die Bibel am 27. Juni 1466 ungebunden gekauft wurde. Jemand musste die gedruckten Bogen noch zu einem Buch binden.
+
+**3. Was in Basel zusammenkam** (bei Erasmus oder als Übergang zum Schluss). [UB Basel, griechische Handschriften und Druck von 1516](https://ub.unibas.ch/cmsdata/spezialkataloge/gg/higg0016.html), [Druckorte der Thesen](https://www.kas.de/de/web/die-politische-meinung/artikel/detail/-/content/leseprobe-thesenanschlag-als-selbstfindung). Für die Anwendung vgl. 1. Korinther 15,20.54–58.
+
+**EN** In Basel in 1516 a scholar and a printer put a Greek New Testament into readers’ hands. The following year Luther’s theses were printed in the same city. What if your part in serving Christ is as quiet as putting a book into someone’s hands and helping them read the first page?
+
+**DE** In Basel sorgten 1516 ein Gelehrter und ein Drucker dafür, dass Leser das griechische Neue Testament in die Hand nehmen konnten. Schon im nächsten Jahr druckte man in derselben Stadt Luthers Thesen. Vielleicht besteht dein Dienst für Christus heute darin, jemandem ein Buch zu geben und mit ihm die erste Seite zu lesen.
