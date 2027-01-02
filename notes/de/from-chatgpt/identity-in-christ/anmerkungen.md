@@ -161,3 +161,62 @@
 - Ein kleiner Ausblick auf Gnade könnte den vielen treffenden Diagnosen entgegenstehen, ohne Teil 4 vorwegzunehmen.
   - EN: If you recognise yourself in these descriptions, do not conclude that your case is hopeless. Christ came for sinners, not for people who have already put their hearts in order. You can bring even your shame and fear to him.
   - DE: Wenn du dich in diesen Beschreibungen wiedererkennst, schliesse daraus nicht, dass dein Fall hoffnungslos sei. Christus kam für Sünder, nicht für Menschen, die ihr Herz bereits in Ordnung gebracht haben. Du darfst auch deine Scham und deine Angst zu ihm bringen.
+
+## Teil 4 – In ihm gefunden
+
+### Gewinn und Verlust
+- Im Englischen steht: Paul answers, “Look for me in Christ.”
+- Problem: Das Bild ist einprägsam und als Veranschaulichung gut geeignet. Paulus beantwortet aber keine Frage nach einem verborgenen ‹wahren Ich›. Er will in Christus gefunden werden, und zwar mit der Gerechtigkeit aus Gott durch Glauben, und Christus erkennen. Die direkte Rede klingt trotz ihrer erkennbar illustrativen Form wie ein frei erfundenes Pauluswort.
+- Beleg: Philipper 3,8–11.
+- Vorschlag EN: In Paul's words the important thing is to be found in Christ, with a righteousness from God through faith. To put it in our illustration, it is as though Paul were saying: look for me in Christ.
+- Vorschlag DE: Für Paulus kommt es darauf an, in Christus gefunden zu werden, mit der Gerechtigkeit aus Gott durch den Glauben. In unserem Bild gesprochen wäre seine Antwort: ‹Such mich in Christus.›
+- Gewicht: kleiner Hinweis
+
+### Was es heisst, in Christus zu sein
+- Im Englischen steht: When you trust Christ, God joins you to him so closely that what is his becomes yours. Christ died for your sins, and his death counts as yours.
+- Problem: Die reformierte Lehre von der Vereinigung mit Christus ist hier genau am richtigen Platz. ‹What is his becomes yours› braucht jedoch eine Grenze: Wir werden nicht göttlich, teilen nicht seine einzigartigen Eigenschaften und sind nicht die Erlöser anderer. Zudem unterscheidet die Schrift Christi stellvertretenden Tod, durch den die Schuld getragen wurde, und unser Mitgestorbensein mit ihm, durch das die Herrschaft der Sünde gebrochen wird.
+- Beleg: Römer 6,1–11; 2. Korinther 5,21; Kolosser 3,1–4; Galater 2,20; Bekenntnis von 1689, Kap. 8, 11 und 13.
+- Vorschlag EN: When you trust Christ, God unites you with him by his Spirit, and you receive the saving blessings Christ has won for you. He died in your place, bearing your sins, and in him your old life under sin's rule has come to an end. Because he lives, you have new life in him.
+- Vorschlag DE: Wenn du Christus vertraust, vereint Gott dich durch seinen Geist mit ihm, und du empfängst die Heilsgaben, die Christus für dich erworben hat. Er ist an deiner Stelle gestorben und hat deine Sünden getragen. In ihm ist dein altes Leben unter der Herrschaft der Sünde zu Ende gekommen. Weil er lebt, hast du in ihm neues Leben.
+- Gewicht: wichtig
+
+### Das Urteil ist gesprochen
+- Im Englischen steht: So you need not earn it by a good year, and you cannot lose it by a bad one.
+- Problem: Die Unverlierbarkeit der Rechtfertigung ist richtig dargestellt. ‹A bad year› könnte bei jemandem, der in unbereuter Sünde verharrt, dennoch so ankommen, als brauche Gehorsam nicht zu interessieren. Paulus unterscheidet in derselben Stelle das frühere Leben, die Abwaschung, Heiligung und Rechtfertigung. Die neue Stellung führt notwendig auch zu einem neuen Lebenswandel. Es geht nicht um moralische Vollkommenheit als Grundlage der Gewissheit (Bekenntnis von 1689, Kapitel 11, 13, 17–18).
+- Beleg: 1. Korinther 6,9–20; Römer 6,1–14; Kolosser 3,1–10.
+- Vorschlag EN: You need not earn God's verdict of righteousness by a good year, and your failures do not undo Christ's finished work. Nor does this give you permission to make peace with sin. The God who justifies you also sets you apart for himself and teaches you to turn from sin and follow Christ.
+- Vorschlag DE: Du musst dir Gottes Urteil, dass du gerecht bist, nicht mit einem guten Jahr verdienen. Dein Versagen macht Christi vollendetes Werk nicht zunichte. Das erlaubt dir aber nicht, dich mit der Sünde abzufinden. Der Gott, der dich gerecht spricht, sondert dich auch für sich aus und lehrt dich, dich von der Sünde abzuwenden und Christus nachzufolgen.
+- Gewicht: wichtig
+
+### Du bist Gottes Kind
+- Im Englischen steht: The Judge becomes our Father.
+- Problem: Das ist ein starkes Bild. Gott hört dabei nicht auf, Richter zu sein; durch Christi Werk werden wir mit ihm versöhnt und als seine Kinder angenommen. Der Abschnitt über Markus 1,11 unterscheidet bereits ausdrücklich und vorbildlich den ewigen Sohn von den angenommenen Kindern. Noch klarer würde der Übergang durch Epheser 1,5–6, wenn dort die Annahme als Kinder durch Jesus Christus selbst genannt wird, nicht nur ein allgemeiner Vergleich zweier Arten der Liebe.
+- Beleg: Epheser 1,3–6; Galater 4,4–7; Markus 1,11; 1. Johannes 3,1–3.
+- Vorschlag EN: And God does more than declare us righteous: for Christ's sake he adopts us as his children. Jesus is the eternal Son in a way that we can never be, yet through him we are graciously received into the Father's family.
+- Vorschlag DE: Und Gott tut mehr, als uns gerecht zu sprechen: Um Christi willen nimmt er uns als seine Kinder an. Jesus ist der ewige Sohn auf eine Weise, wie wir es niemals sein können. Doch durch ihn werden wir aus Gnade in die Familie des Vaters aufgenommen.
+- Gewicht: kleiner Hinweis
+
+### Bin ich dann noch ich?
+- Im Englischen steht: The differences remain, but nobody is worth more because of them.
+- Problem: Das ist eine richtige Anwendung von Galater 3,28, nicht ganz dessen unmittelbare Aussage. Paulus zeigt, dass durch den Glauben alle ohne die früheren Schranken Abrahams Nachkommen und Erben der Verheissung sind. Er behauptet nicht, alle geschöpflichen oder zwischenmenschlichen Unterschiede hätten aufgehört.
+- Beleg: Galater 3,26–29.
+- Vorschlag EN: Our different histories and callings remain, but none of them makes us a more privileged heir of God's promise. All who belong to Christ belong fully to God's family.
+- Vorschlag DE: Unsere unterschiedlichen Geschichten und Aufgaben bleiben bestehen. Doch nichts davon verschafft uns einen höheren Anteil an Gottes Verheissung. Alle, die zu Christus gehören, gehören als vollgültige Mitglieder zu Gottes Familie.
+- Gewicht: kleiner Hinweis
+
+### Wie komme ich zu ihm?
+- Im Englischen steht: Tell him honestly on what you have built your life until now, and where you have sinned against him and others. Ask him to forgive you, and entrust yourself to him.
+- Problem: Die Einladung ist persönlich und ehrlich. Ein Leser ohne christliche Vorkenntnisse erfährt jedoch nicht ganz ausdrücklich, wem und worauf er vertraut: dem für seine Sünden gestorbenen und auferstandenen Herrn. Ein noch so aufrichtig gesprochenes Gebet oder das Aufgeben falscher Identitäten wird nicht zur Bedingung, mit der ein Mensch die Annahme erarbeitet.
+- Beleg: Markus 1,15; Römer 10,9–13; Johannes 6,35–40; Epheser 2,8–10.
+- Vorschlag EN: Turn from your sins and entrust yourself to Jesus Christ, who died for sinners and rose again. Ask him for mercy, not because your words or your sincerity can earn his acceptance, but because he is a sufficient Saviour. He promises not to turn away those who come to him.
+- Vorschlag DE: Kehre um von deinen Sünden und vertraue dich Jesus Christus an, der für Sünder gestorben und auferstanden ist. Bitte ihn um Erbarmen, nicht weil du dir durch deine Worte oder deine Aufrichtigkeit seine Annahme verdienen kannst, sondern weil er ein Retter ist, auf den du dich ganz verlassen kannst. Er verspricht, niemanden abzuweisen, der zu ihm kommt.
+- Gewicht: wichtig
+
+### Was hier fehlt
+- Unterscheidung von Gottes bleibender Annahme und dem Weg der Heiligung.
+  - EN: A secure place in Christ does not mean we are finished growing. Our Father loves us too much to leave us in our sins. We repent and learn obedience, not to become his children, but because in Christ he has made us his children.
+  - DE: Ein sicherer Platz in Christus bedeutet nicht, dass wir im Glauben schon ausgewachsen sind. Unser Vater liebt uns zu sehr, als dass er uns in unseren Sünden liesse. Wir tun Busse und lernen Gehorsam, nicht damit wir seine Kinder werden, sondern weil er uns in Christus zu seinen Kindern gemacht hat.
+- Die ganze Argumentation sollte Christus selbst und die Gemeinschaft mit ihm als den eigentlichen Gewinn hervorheben.
+  - EN: The greatest gift is not merely that you can stop worrying about your own worth. It is Christ himself. Paul longs to know him, to share even in his sufferings, and to be raised with him. To belong to him is better than anything we once depended on.
+  - DE: Die grösste Gabe ist nicht einfach, dass du dich nicht mehr um deinen eigenen Wert sorgen musst. Die grösste Gabe ist Christus selbst. Paulus sehnt sich danach, ihn zu erkennen, sogar an seinen Leiden Anteil zu haben und mit ihm auferweckt zu werden. Zu ihm zu gehören ist kostbarer als alles, worauf wir uns früher gestützt haben.
+
