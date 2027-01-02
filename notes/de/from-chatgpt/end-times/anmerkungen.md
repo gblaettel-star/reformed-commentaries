@@ -146,3 +146,56 @@
 ### Was hier fehlt
 - **EN:** A faithful reading of Revelation should not leave us merely debating the date of the martyrs’ vindication. It should remind us to follow the Lamb even when obedience is costly. The apparent victory of those who persecute the church will not be the final verdict.
 - **DE:** Eine treue Auslegung der Offenbarung sollte uns nicht einfach über den Zeitpunkt streiten lassen, an dem Gott den Märtyrern Recht verschafft. Sie erinnert uns daran, dem Lamm nachzufolgen, auch wenn der Gehorsam uns etwas kostet. Der scheinbare Sieg derer, die die Gemeinde verfolgen, wird nicht Gottes endgültiges Urteil sein.
+
+## Teil 3 – Dispensationalistischer Prämillennialismus
+
+### Ernsthafte und gottesfürchtige Vertreter
+- Die USA-bezogene Aussage ist historisch plausibel, aber ohne zeitlich abgegrenzte repräsentative Daten lässt sich die quantitative Mehrheitsbehauptung nicht verlässlich bestätigen. «Highly influential in American popular evangelicalism» wäre präziser. John MacArthur, Chuck Swindoll und J. Vernon McGee sind nachvollziehbare Beispiele aus dem amerikanischen evangelikalen Raum; für deutsche Einsteiger genügt eine kurze Erklärung als bekannte Bibellehrer, anstelle einer Liste unbekannter Namen.
+- Gewicht: kleiner Hinweis.
+
+### Die Sicht in Kürze
+- Im Englischen steht: “there will be a seven-year tribulation during which God works dramatically among the nation of Israel.”
+- Problem: Die Grundlegung fehlt, obwohl Daniel 9 in Teil 0 genannt wird. Dispensationalisten verstehen die siebzig Wochen als Jahrwochen, trennen die siebzigste Woche (Dan 9,27) von den ersten 69 und sehen im handelnden «er» gewöhnlich den kommenden antichristlichen Herrscher, der einen Bund für sieben Jahre schliesst und ihn in der Mitte bricht. Die amillennialistische bzw. hier vertretene christologische Auslegung versteht die Woche in engem Zusammenhang mit Christi erstem Kommen und seinem Sühnetod, der die Opfer überholt (Hebräer 10,10–18), und die Verwüstung im Zusammenhang mit Jerusalems Zerstörung. Zu beachten: Die grammatische Rückbeziehung des «er» und die genaue Chronologie bleiben umstritten; Daniel selbst nennt keine jahrtausendelange Lücke und identifiziert hier weder eine Entrückung noch ausdrücklich den Antichristen. Nicht alle dispensationalistischen Prämillennialisten sind zwingend prätribulationistisch, auch wenn dies die klassische Position ist.
+- Vorschlag EN: “Classical dispensationalists derive the seven years chiefly from Daniel’s seventieth week (Daniel 9:24–27), which they place after an interval corresponding to the church age. They usually interpret the final ruler as the Antichrist; we understand the prophecy’s fulfilment in connection with Christ’s first coming and the end of the old sacrificial order.”
+- Vorschlag DE: «Klassische Dispensationalisten leiten die sieben Jahre vor allem aus Daniels siebzigster Woche ab (Daniel 9,24–27), die sie nach einer Zwischenzeit, dem Zeitalter der Gemeinde, ansetzen. Den letzten genannten Herrscher verstehen sie gewöhnlich als Antichristen. Wir verstehen die Erfüllung der Prophetie im Zusammenhang mit Christi erstem Kommen und dem Ende der alten Opferordnung.»
+- Gewicht: wichtig.
+
+### Zwei Grundüberzeugungen
+- Im Englischen steht: “When God promised David an eternal throne in Jerusalem, it insists, he meant a throne in Jerusalem.”
+- Problem: 2. Samuel 7,12–16 verheisst David einen Nachkommen, ein beständiges Haus und einen Thron in Ewigkeit; die Stadt Jerusalem wird in dieser Verheissung nicht ausdrücklich genannt, obwohl sie der historische Königssitz ist. Apostelgeschichte 2,29–36 bezieht Davids Verheissung auf Christi Auferstehung und Erhöhung.
+- Vorschlag EN: “They understand the Davidic covenant as requiring the future reign of David’s greater Son from Jerusalem, not merely his heavenly enthronement.”
+- Vorschlag DE: «Sie verstehen den Bund mit David so, dass Davids grösserer Sohn künftig von Jerusalem aus regieren müsse und seine Inthronisierung im Himmel allein diese Verheissung noch nicht erfülle.»
+- Gewicht: wichtig.
+
+### Die Entrückung
+- Die lateinische Ableitung stimmt (Vulgata: rapiemur von rapere). 1. Thessalonicher 4,17 verwendet harpazō, ein plötzliches Ergreifen. Das Wort für das Entgegengehen (apantēsis) kann den Empfang eines Ankommenden bezeichnen (Matthäus 25,6; Apostelgeschichte 28,15), entscheidet allein aber nicht über die anschliessende Richtung. Johannes 14,3 verheisst das Zusammensein mit Jesus, nennt keinen Zeitpunkt relativ zur Drangsal. Beides sollte in der reformierten Beurteilung fair gesagt werden.
+- Gewicht: kleiner Hinweis.
+
+### Nicht zum Zorn bestimmt
+- Im Englischen steht: “Dispensationalists see a pattern: God preserved Noah through the flood, rescued Lot before Sodom’s destruction, and kept Israel safe while the plagues fell on Egypt.”
+- Problem: Fair dargestellt, aber zwei der drei Beispiele zeigen Bewahrung mitten im Gericht, nicht räumliche Entrückung vor dem gesamten Ereignis. 1. Thessalonicher 5,9 stellt Zorn dem Heil durch Christus gegenüber (vgl. 1,10; 5,10); dies beweist nicht ohne weiteres Schutz vor aller endzeitlichen Drangsal. Nach Offenbarung 7,14 kommen Gläubige aus der grossen Drangsal. Klassische Dispensationalisten unterscheiden diese «Drangsalsheiligen» von der bereits entrückten Gemeinde. Die gemeinsame Wahrheit ist Freiheit vom verdammenden Zorn, nicht Leidensfreiheit.
+- Vorschlag EN: “These examples illustrate God’s ability to preserve his own through or from judgment. They do not by themselves establish when the church will be caught up. The decisive promise is that believers will never bear God’s condemning wrath.”
+- Vorschlag DE: «Diese Beispiele zeigen, dass Gott die Seinen im oder vor dem Gericht bewahren kann. Für sich allein bestimmen sie nicht den Zeitpunkt der Entrückung. Entscheidend ist die Verheissung, dass Gläubige niemals Gottes verdammenden Zorn tragen werden.»
+- Gewicht: wichtig.
+
+### Gott hat sein Volk nicht verstossen
+- Die Auslegung sollte ausdrücklich anerkennen, dass auch viele Amillennialisten dieselbe Erwartung einer künftigen grossen Hinwendung Israels teilen. Paulus unterscheidet natürliche und wilde Zweige, doch die wieder eingepfropften natürlichen Zweige gehören demselben Ölbaum an (Römer 11,17.24). Es gibt weder einen zweiten Heilsweg noch Anlass zu Hochmut gegenüber jüdischen Menschen. Die Frage der bleibenden nationalen Identität und der staatsrechtlichen Zukunft ist nicht identisch mit der Frage der Errettung.
+- Gewicht: wichtig.
+
+### Das verheissene Land
+- Im Englischen steht: “Was that ever fully and permanently fulfilled? Perhaps partly under Solomon, but never completely.”
+- Problem: Dies wird zu sicher in der Erzählerstimme gesagt. Josua 21,43–45 betont ausdrücklich, dass Gott Israel das ganze verheissene Land gab und kein Wort dahinfiel. 1. Könige 4,21 beschreibt Salomos Herrschaft vom Euphrat bis zur ägyptischen Grenze. Dispensationalisten erwidern, Oberherrschaft über tributpflichtige Könige sei nicht gleich dauerhaftem Besitz; 1. Mose 17,8; Hesekiel 37,25 nennen eine bleibende Verheissung. Reformiert gelesen haben die historischen Erfüllungen Gewicht, ohne die grössere Erfüllung in Christus und der neuen Schöpfung auszuschliessen (Römer 4,13; Hebräer 11,16).
+- Vorschlag EN: “Joshua 21:43–45 says that God gave Israel the land he promised, and 1 Kings 4:21 describes Solomon’s extensive rule. Dispensationalists reply that neither establishes Israel’s full and permanent possession of all the land. Covenant theologians see the historical gift as real and its ultimate scope revealed in the new creation.”
+- Vorschlag DE: «Josua 21,43–45 sagt, dass Gott Israel das verheissene Land gab, und 1. Könige 4,21 beschreibt Salomos weitreichende Herrschaft. Dispensationalisten erwidern, dass beides nicht Israels vollständigen und dauerhaften Besitz des ganzen Landes belege. Bundestheologen verstehen die geschichtliche Landgabe als wirklich und ihre endgültige Reichweite im Licht der neuen Schöpfung.»
+- Gewicht: wichtig.
+
+### Geschichte und Entwicklung
+- Die Vertreter des progressiven Dispensationalismus sind richtig genannt. Blaising und Bock, *Progressive Dispensationalism* (1993); Saucy, *The Case for Progressive Dispensationalism* (1993). Sie bejahen eine gegenwärtig begonnene Erfüllung davidischer Verheissungen in Christi Herrschaft und erwarten gleichzeitig deren künftige irdische Entfaltung samt Israels nationaler Rolle. Diese letzte Unterscheidung ist wichtig, damit es nicht wie der Übergang zur klassischen Bundestheologie klingt.
+- Gewicht: kleiner Hinweis.
+
+### Länge und Wiederholungen
+- Die gebührende Würdigung des Anliegens ist gelungen. Die historische Namensliste kann verkürzt werden, um Raum für Daniel 9 und Josua 21 zu schaffen. Wegen der eigenen Studie zum Dispensationalismus genügt ein kurzer Absatz zu jeder Grundfrage.
+
+### Was hier fehlt
+- **EN:** Love for the Jewish people is not conditional on agreement about modern politics or prophetic timetables. It means repudiating antisemitism, praying with Paul for their salvation and remembering that Gentile believers owe everything to God’s mercy through Israel’s Messiah.
+- **DE:** Die Liebe zum jüdischen Volk hängt nicht davon ab, dass wir in politischen Fragen oder endzeitlichen Zeitplänen übereinstimmen. Sie bedeutet, Antisemitismus entschieden abzulehnen, mit Paulus für Israels Errettung zu beten und daran zu denken, dass Gläubige aus den Nationen alles Gottes Erbarmen durch Israels Messias verdanken.
