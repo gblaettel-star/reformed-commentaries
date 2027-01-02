@@ -66,3 +66,54 @@ Die Studie soll nicht suggerieren, nur Dispensationalisten nähmen die Bibel wö
 - DE: Dispensationalismus und Prämillennialismus überschneiden sich, sind aber nicht dasselbe. Ein Christ kann nach Jesu Wiederkunft ein irdisches Reich erwarten, ohne eine Entrückung vor der Drangsal oder ein getrenntes Programm für Israel und die Gemeinde anzunehmen. Diese Studie behandelt die besondere Verbindung dieser Lehren, nicht alle prämillennialen Christen.
 - EN: Readers should be able to distinguish the biblical passage, the dispensational reading, and our own response at each step. We will present the strongest case first, then briefly explain why we read some passages differently.
 - DE: Der Leser soll bei jedem Teil unterscheiden können, was der Bibeltext sagt, wie Dispensationalisten ihn verstehen und wie wir ihn verstehen. Wir stellen zuerst ihre stärksten Gründe dar und erklären danach kurz, weshalb wir bestimmte Stellen anders lesen.
+
+## Teil 1 – Die Bibel wörtlich verstehen
+
+### Titel und Methode
+- EN: Reading the Bible in Its Plain Sense / Reading Prophecy in Its Plain Sense.
+- DE: Die Bibel wörtlich verstehen / Weissagungen in ihrem Wortsinn verstehen.
+- Das Wort ‹Hermeneutik› ist für Anfänger unnötig. Die Überschrift des Überblicks ist angepasst.
+
+### Gottes Wesen / Matthäus 5,18
+- Im Englischen steht: “When God promised Abraham, … he meant those borders. When he promised David … he meant a real throne. When he described a restored temple … he meant a real temple.” Ebenso: “Literal reading expects these to be fulfilled in literal history, and that is exactly what the millennium provides.”
+- Problem: Das sind dispensationalistische Schlussfolgerungen, nicht neutrale Tatsachen. Gottes Wahrheit garantiert die Erfüllung seiner Absicht, nicht unsere vorausgesetzte Art der Erfüllung. Matthäus 5,17–20 betrifft Gesetz und Propheten in Jesu Erfüllung; er beantwortet nicht die Frage nach einem späteren Tempel. Jesaja 55,11–12 verwendet selbst Bilder und verspricht Israels Heimkehr; Gottes Wort erreicht sein Ziel. Josua 21,43–45 bezeugt die Landgabe bereits als erfüllt. Römer 4,13 und Hebräer 11,8–16 zeigen die grössere Erbschaft.
+- EN: Dispensationalists infer from God's faithfulness that the geographical, royal and temple promises must receive a corresponding future earthly fulfilment. Other readers see the divine promises fulfilled and enlarged in Christ. Matthew 5:17–18 establishes their certainty and Christ's role in fulfilling Scripture; it does not by itself decide the form of that fulfilment.
+- DE: Dispensationalisten schliessen aus Gottes Treue, dass die Land-, Königs- und Tempelverheissungen eine entsprechende künftige irdische Erfüllung finden müssen. Andere Ausleger sehen Gottes Zusagen in Christus erfüllt und erweitert. Matthäus 5,17–18 bezeugt die Gewissheit der Verheissungen und Christi Rolle bei ihrer Erfüllung, entscheidet aber nicht allein über deren Gestalt.
+- Gewicht: wichtig.
+
+### Der Tempel / der Thron
+- Im Englischen steht: “When he promised David a son … he meant a real throne. When he described a restored temple … he meant a real temple.”
+- Problem: Ein wirkliches Königtum verlangt keinen buchstäblichen Sitz. Apostelgeschichte 2,30–36 verbindet Davids Verheissung mit Auferstehung und Erhöhung Jesu. Hesekiel 43,18–27 beschreibt ausdrücklich Sündopfer und Sühnung. Manche Dispensationalisten verstehen sie als Gedächtnisopfer, andere als zeremonielle Reinigung; der Text selbst nennt sie nicht Gedächtnismahl. Hebräer 10,11–18 ist die entscheidende Herausforderung.
+- EN: Dispensationalists generally expect a future temple, and often explain its sacrifices as memorials of Christ's once-for-all sacrifice or as ceremonial purification rather than a renewed means of redemption. The language of Ezekiel 43:18–27 and Hebrews 10:11–18 makes this an important question for their interpretation.
+- DE: Dispensationalisten erwarten gewöhnlich einen künftigen Tempel und erklären seine Opfer oft als Erinnerung an Christi einmaliges Opfer oder als rituelle Reinigung, nicht als erneuten Weg der Erlösung. Die Aussagen in Hesekiel 43,18–27 und Hebräer 10,11–18 stellen diese Auslegung vor eine wichtige Frage.
+- Gewicht: wichtig.
+
+### Folgerichtigkeit / Joseph
+- Im Englischen steht: “Switching method halfway through the book needs justification. Dispensationalism offers consistency: read it all the same way.”
+- Problem: Dieselbe Methode beachtet verschiedene literarische Formen; ein Brief an einen realen Ort und eine Vision mit vielen symbolischen Zahlen unterscheiden sich. Offenbarung 1,20 deutet selbst Leuchter und Sterne. Auch Kapitel 2–3 enthalten Bilder. Die ‹tausend Jahre› müssen anhand von Offenbarung 20 und dem übrigen NT untersucht werden. Der Vergleich aus Josephs Zusage beweist, dass Gott treu ist, nicht dass alle anderen Weissagungen die gleiche Art der Erfüllung haben.
+- EN: Dispensationalists argue that the specificity of prophetic visions deserves the same attention as the letters to the seven churches. Others reply that consistent interpretation involves recognising each passage's literary form, including the symbolic language found even in Revelation 2–3.
+- DE: Dispensationalisten argumentieren, dass die konkreten Angaben der prophetischen Gesichte ebenso ernst genommen werden müssen wie die Briefe an die sieben Gemeinden. Andere erwidern, folgerichtige Auslegung bedeute gerade, die literarische Form jedes Abschnitts zu beachten, darunter die Bildsprache auch in Offenbarung 2–3.
+- Gewicht: wichtig.
+
+### Nahe und ferne Erfüllung
+- Die Auslegung von Jesaja 7,14 ist gut mit unserem Standpunkt vereinbar; Jesaja 7,15–17 begründet die Nähe des Zeichens (Ahas), Matthäus 1,22–23 seine volle Erfüllung. ‹Jungfrau› in der Elberfelder ist beibehalten; das hebräische Wort 'almah bezeichnet eine junge Frau im heiratsfähigen Alter, ohne für sich allein die Jungfräulichkeit zwingend auszusagen. Matthäus bezeugt die Jungfrauengeburt ausdrücklich. Die konkrete Identität des Kindes zur Zeit Jesajas ist umstritten.
+- EN: The sign had immediate relevance in Ahaz's day, although interpreters disagree about its precise contemporary referent; Matthew presents the virgin birth of Jesus as its full fulfilment.
+- DE: Das Zeichen war schon zur Zeit des Ahas von unmittelbarer Bedeutung, auch wenn Ausleger über seinen damaligen Bezug uneinig sind. Matthäus stellt die Geburt Jesu von der Jungfrau als seine volle Erfüllung dar.
+- Gewicht: kleiner Hinweis.
+
+### Lange Tradition
+- Im Englischen steht: “The Reformers recovered the plain sense of Scripture against medieval allegory. Dispensationalists see themselves as applying that Reformation principle consistently to prophecy.”
+- Problem: Antiochia und Alexandria sind keine reinen Gegensätze (Chrysostomus kennt Typologie, Alexandriner kennen geschichtlichen Sinn). Calvin, Kommentar zu Amos 9,11–15, liest die Wiederherstellung der Hütte Davids christologisch und verbindet sie mit der Aufnahme der Nationen; die reformatorische Methode ist nicht identisch mit dispensationalistischen Ergebnissen.
+- EN: Dispensationalists appeal to the early Antiochene emphasis on the historical sense and to the Reformers' insistence on the plain meaning of Scripture. Both traditions also recognised typology and read prophecy in light of Christ; their conclusions were not necessarily those of modern dispensationalism.
+- DE: Dispensationalisten berufen sich auf den geschichtlichen Sinn in der antiochenischen Auslegung und auf das Anliegen der Reformatoren, den klaren Sinn der Bibel zu erfassen. Beide Traditionen erkannten auch Vorausbilder auf Christus und lasen Weissagungen in seinem Licht; ihre Schlussfolgerungen waren nicht zwingend die des heutigen Dispensationalismus.
+- Gewicht: wichtig.
+
+### Wie wir es sehen (Vorschlag am Ende, vor «Zum Nachdenken»)
+- EN: We too seek the intended meaning of Scripture in its grammatical and historical setting. Yet we also learn from the apostles how those same promises find their fulfilment in Christ: Peter identifies Joel's promise at Pentecost (Acts 2:16–21), James connects Amos's prophecy with the inclusion of Gentiles (Acts 15:13–18), and Hebrews 8:8–13 applies Jeremiah's new covenant to the present work of Christ. Peter calls believers God's holy nation (1 Peter 2:9–10). This is not making the promises less real, but allowing Scripture to disclose their larger, Christ-centred fulfilment.
+- DE: Auch wir suchen den beabsichtigten Sinn der Bibel in ihrem sprachlichen und geschichtlichen Zusammenhang. Zugleich lernen wir von den Aposteln, wie sich dieselben Verheissungen in Christus erfüllen: Petrus erkennt Joels Weissagung in Pfingsten wieder (Apostelgeschichte 2,16–21), Jakobus verbindet Amos’ Weissagung mit der Aufnahme der Nationen (Apostelgeschichte 15,13–18), und Hebräer 8,8–13 bezieht Jeremias neuen Bund auf Christi gegenwärtiges Wirken. Petrus nennt die Gläubigen Gottes heilige Nation (1. Petrus 2,9–10). Das macht die Verheissungen nicht weniger wirklich, sondern lässt die Bibel selbst ihre grössere Erfüllung in Christus zeigen.
+
+### Was hier fehlt
+- EN: Ask not only whether an image is literal, but what reality it was intended to communicate. A symbolic throne can represent a real king, and a temple image a real dwelling of God among his people. Symbolic does not mean imaginary.
+- DE: Frage nicht allein, ob ein Bild wörtlich gemeint ist, sondern welche Wirklichkeit es vermitteln soll. Ein bildhaft beschriebener Thron kann einen wirklichen König bezeichnen, ein Tempelbild das wirkliche Wohnen Gottes bei seinem Volk. Bildhaft bedeutet nicht unwirklich.
+- EN: Read the entire passage and then examine how later Scripture uses it. This gives us a test for our interpretation beyond our own theological expectations.
+- DE: Lies den ganzen Abschnitt und prüfe danach, wie spätere Bibelstellen ihn aufnehmen. So können wir unsere Auslegung an mehr prüfen als an unseren eigenen theologischen Erwartungen.
