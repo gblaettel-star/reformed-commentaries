@@ -162,3 +162,104 @@
 - EN: “When someone has been punished for small mistakes, learning to rest in God's love may take time. The invitation to trust him remains real even when fear has not yet subsided. A safe, patient relationship can help a person hear that invitation.”
 - DE: „Wenn ein Mensch für kleine Fehler bestraft worden ist, kann es Zeit brauchen, in Gottes Liebe Ruhe zu finden. Die Einladung, ihm zu vertrauen, gilt auch dann, wenn die Angst noch nicht nachgelassen hat. Eine sichere, geduldige Beziehung kann helfen, diese Einladung zu hören.“
 - Straffung: Selbstrechtfertigung und Stolz überschneiden sich, Kontrolle und Angst sollten mit den Nachbarstudien verknüpft statt ausführlich wiederholt werden.
+
+## Teil 4 – Der Ankläger und der Fürsprecher
+
+### Der Ankläger
+- Im Englischen: “He accuses. Day and night. And many of his charges are true”.
+- Problem: Offenbarung 12,10 bezeichnet ihn als denjenigen, der Tag und Nacht anklagte (griechisch substantiviertes Präsenspartizip, doch die Ansage ist: er wurde hinabgeworfen); V. 9–12 kontrastiert den Sieg des Lammes und die kürzere Zeit seines Wütens auf Erden. Hiob 1,9–11 zeigt gerade die Anfechtung von Hiobs Motiv, nicht konkrete bewiesene Schuld. Joh 12,31; 16,11; Kol 2,15; Lk 10,18 weisen auf einen entscheidenden Sieg im Werk Jesu hin; 1. Petrus 5,8 zeigt seine fortdauernde Bedrohung. Manche verstehen die Hinabwerfung primär als Folge von Tod/Auferstehung und Erhöhung Christi (Offb 12,5.10–11); andere sehen hier einen urzeitlichen Fall oder eine künftige endzeitliche Zuspitzung; der erzählerische Zusammenhang mit dem messianischen Kind und dem Blut des Lammes spricht besonders für den christologischen Schwerpunkt. Der Text erlaubt nicht, ein gegenwärtiges ständiges Erscheinen vor Gottes Gericht als Gewissheit zu behaupten.
+- Sicherheit: Hinabwerfung und Sieg ausdrücklich; genaue apokalyptische Chronologie umstritten. Die allgemeine Feindschaft heute klar.
+- Vorschlag EN: “John announces that the accuser has been thrown down. Satan still opposes God's people, but his accusations cannot overturn the victory Christ has won. He may use real sins or false charges to draw us into despair.”
+- DE: „Johannes verkündet, dass der Ankläger hinabgeworfen ist. Satan widersteht Gottes Volk noch immer, doch seine Anklagen können den Sieg Christi nicht umstossen. Er kann wirkliche Sünden ebenso wie falsche Vorwürfe nutzen, um uns in die Verzweiflung zu treiben.“
+- Gewicht: wichtig.
+- Hinweis zum Namen: Hebräisch śāṭān bedeutet Widersacher; in Hiob und Sacharja steht der Artikel, der Widersacher/Ankläger. Die Aussage ist grundsätzlich richtig. Nicht jede Belastung oder Warnung, die schmerzhaft ist, ist eine satanische Anklage; 2. Korinther 7,10–11 unterscheidet gottgemässe und weltliche Betrübnis an deren Frucht.
+
+### Ein Priester in schmutzigen Kleidern
+- Im Englischen: “Joshua was scorched and blackened ... That single day came at Calvary. ... See what Joshua did in this vision: nothing.”
+- Problem: Josua ist der nachexilische Hohepriester (Haggai 1,1; Sacharja 3,1). Das Brandscheit steht für Jerusalem bzw. den aus Gericht geretteten Vertreter des Volkes; versengte Haut oder schwarze Kleider werden nicht beschrieben. Die schmutzigen Kleider symbolisieren Ungerechtigkeit (V. 4), die Reinigung bereitet den priesterlichen Dienst vor. Die Verheissung in V. 8–10 betrifft das Land, den kommenden Spross und den Frieden; über Sacharja 6,12–13; Jeremia 23,5–6 und Hebräer 9–10 führt eine starke christologische Linie zum einmaligen Opfer, ohne zu behaupten, jeder Einzelzug sei bereits vollständig erfüllt. Josua empfängt die Reinigung ohne Selbstreinigung, aber V. 6–7 folgt ausdrücklich ein Auftrag zur Treue.
+- Sicherheit: Reinigung, Erwählung, Auftrag ausdrücklich; Christusbezug aus der ganzen Schrift stark, genaue Erfüllungsdetails offen.
+- Vorschlag EN: “Joshua does nothing to remove his own guilt. God rescues and cleanses him, then calls him to faithful priestly service (vv. 6–7). The promise of the Branch and of guilt removed in a single day points forward to Christ's once-for-all sacrifice.”
+- DE: „Josua tut nichts, um seine eigene Schuld wegzunehmen. Gott rettet und reinigt ihn und ruft ihn dann zum treuen Priesterdienst (V. 6–7). Die Verheissung des Sprosses und der an einem Tag weggenommenen Schuld weist auf das einmalige Opfer Christi hin.“
+- Gewicht: wichtig.
+
+### Ein Fürsprecher beim Vater
+- Im Englischen: “He points to his own wounds” / “He is the propitiation for our sins”.
+- Problem: 1. Johannes 2,1–2 nennt Christus *paraklētos* beim Vater, d. h. Beistand/Fürsprecher, und *hilasmos*, Sühnung/Sühnopfer. Die Rede von Wunden ist ein erklärendes Bild, nicht beschriebene Handlung im Text. Das Motiv, er trage Gottes gerechten Zorn, ist aus Jesaja 53,4–6; Römer 3,25–26 und Galater 3,13 zu begründen; 1. Johannes 4,10 betont zugleich die Initiative der Liebe des Vaters. Die Vorlage zitiert nur einen Teil von V. 2; die Fortsetzung über die ganze Welt sollte gerade in einer Studie über Vergebung nicht unterschlagen werden.
+- Sicherheit: Beistand und Sühnung ausdrücklich; Bild nicht im Text. Bezüglich “ganze Welt”: einige verstehen weltweite Wirksamkeit für Gottes Volk, andere eine universale Sühnung, deren Heil nur durch Glauben empfangen wird; Joh 11,51–52 und 1. Joh 5,19 müssen mit 2,2 bedacht werden; die weltweite Reichweite des Heilsangebots ist klar, die Frage der Intention der Sühne wird mit diesem Vers allein nicht entschieden.
+- Vorschlag EN: “He is the righteous one who stands with the Father on our behalf and is himself the atoning sacrifice for our sins. The Father who gave him is not a reluctant opponent whom Christ must persuade (1 John 4:10).”
+- DE: „Er ist der Gerechte, der beim Vater für uns eintritt und selbst die Sühnung für unsere Sünden ist. Der Vater, der ihn gegeben hat, ist kein widerwilliger Gegner, den Christus erst überreden müsste (1. Johannes 4,10).“
+- Gewicht: wichtig.
+
+### Wer kann uns verurteilen?
+- Im Englischen: Romans 8:33–34 quotation omits “more than that, who was raised”.
+- Problem: Auslassung formal erlaubt, inhaltlich bedauerlich. Die Auferweckung steht bei Paulus im Zentrum (Römer 4,25; 8,11). Hebräer 7,25 begründet dauernde Fürsprache durch Christi unvergängliches Leben. Lukas 22,31–32: Satan verlangt alle Jünger zu sichten (Plural), Christus betet für Petrus (Singular) und beauftragt ihn. Christi Fürsprache bewahrt nicht vor jeder Sünde, aber vor dem Ende des Glaubens.
+- Sicherheit: ausdrücklich.
+- Vorschlag EN: quote Romans 8:34 in full, retaining “more than that, who was raised”; DE: „Christus ist es, der gestorben, ja noch mehr, der auch auferweckt, der auch zur Rechten Gottes ist, der sich auch für uns verwendet.“
+- Gewicht: wichtig.
+- Lied: Titel und Zuschreibung Charitie Lees Bancroft (auch Charitie Lees Smith bzw. de Chenez) sind plausibel; die verbreitete Hymne stammt aus dem 19. Jahrhundert. Die genaue Erstpublikation habe ich nicht anhand einer historischen Edition verifiziert. Die Vorlage gibt den Inhalt wieder, kein wörtliches Zitat. Keine zusätzliche Datierung behaupten.
+
+### Wie wir antworten
+- Im Englischen: “We agree with the true charges, and point to the blood ... The case is closed.”
+- Problem: Offenbarung 12,11 beschreibt konkret den Sieg der Brüder durch das Blut des Lammes und das Wort ihres Zeugnisses, bis hin zur Bereitschaft zu sterben. Es ist mehr als eine mentale Antwort auf den inneren Kritiker. Rechtfertigung beendet das Verdammungsurteil, nicht die Verantwortung gegenüber geschädigten Menschen oder mögliche Gemeindezucht (1. Korinther 5; Galater 6,1).
+- Sicherheit: ausdrücklich; Anwendung auf das Gewissen über Römer 8,1.33–34 begründet.
+- Vorschlag EN: “Their victory rests on the Lamb's blood and is expressed in faithful testimony even unto death. When guilt troubles us, we can likewise rest in Christ's sacrifice, honestly confessing and repairing harm where necessary.”
+- DE: „Ihr Sieg gründet im Blut des Lammes und zeigt sich in treuem Zeugnis bis in den Tod. Wenn Schuld uns bedrückt, dürfen auch wir auf Christi Opfer vertrauen, unsere Sünde ehrlich bekennen und nötigenfalls Schaden gutmachen.“
+- Gewicht: wichtig.
+
+### Was hier fehlt
+- EN: “In the example, his wife may have carried deep pain from his past behaviour. Forgiveness before God never obliges her to trust instantly or pretend nothing happened. Let him respond patiently and honestly to her concerns and continue accountable, faithful behaviour.”
+- DE: „Im Beispiel hat vielleicht seine Frau tiefen Schmerz durch sein früheres Verhalten erfahren. Gottes Vergebung verpflichtet sie nie, ihm augenblicklich wieder zu vertrauen oder so zu tun, als wäre nichts geschehen. Er darf geduldig und ehrlich auf ihre Sorgen eingehen und weiterhin verlässlich Rechenschaft ablegen.“
+- EN: “Christ's intercession is not another effort of yours. If you cannot summon the right words or the right feelings, your Advocate has not ceased to live and intercede. Rest in him, not in how often you repeat a response.”
+- DE: „Christi Fürsprache ist nicht eine weitere Leistung von dir. Wenn du gerade nicht die richtigen Worte oder Gefühle findest, hat dein Fürsprecher nicht aufgehört zu leben und für dich einzutreten. Ruhe in ihm, nicht darin, wie oft du eine Antwort wiederholst.“
+- Straffung: Die Gerichtssaal-Metapher ist die Stärke dieses Teils. Die wiederholten inneren Antwortformeln in Teilen 4–6 können auf einen Abschnitt begrenzt werden, um bei Skrupulosität kein Ritual anzuregen.
+
+## Teil 5 – Vollkommen in Christus, frei zu wachsen
+
+### Für immer vollkommen gemacht
+- Im Englischen: “Notice the two tenses. Perfected: done ... Being sanctified: still in progress, unfinished.”
+- Problem: *teteleiōken* ist Perfekt Aktiv: durch ein Opfer erreichte Vollendung mit bleibender Wirkung. *tous hagiazomenous* ist Präsenspartizip Passiv, charakterisiert die durch dieses Opfer Geheiligten; das Präsens allein beweist nicht stufenweise moralische Heiligung. Hebräer 10,10 bezeichnet die Heiligung durch das einmalige Opfer als geschehen (vgl. 9,9.14; 10,19–22 Zugang zu Gott; 12,14 Streben nach Heiligung). Die Aussage “in God’s courtroom we are perfect” trägt Römer 5,19 als forensische Rechtfertigung, der Hebräerbrief spricht kultisch vom wirksamen Opfer, Gewissen und Zugang. Die Bilder ergänzen sich, nicht gleichsetzen.
+- Sicherheit: bleibender Zugang und Opfer ausdrücklich; fortdauernde Veränderung aus anderen Texten klar, nicht ausschliesslich aus der Verbform.
+- Vorschlag EN: “Christ’s single offering makes his people fit to approach God permanently. Hebrews calls them those who are sanctified. Elsewhere Scripture makes clear that these same people must still grow in holiness (Hebrews 12:14; Philippians 3:12–16).”
+- DE: „Das eine Opfer Christi befähigt sein Volk dauerhaft, Gott zu nahen. Der Hebräerbrief nennt sie Menschen, die geheiligt werden. Anderswo macht die Schrift deutlich, dass diese Menschen noch in der Heiligkeit wachsen sollen (Hebräer 12,14; Philipper 3,12–16).“
+- Gewicht: wichtig.
+- “at the same time righteous and a sinner”: sinnvolle Kurzform für keine Verdammnis (Römer 8,1) und verbleibende Sünde (1. Johannes 1,8). Nicht bedeuten lassen, dass neue Geburt oder wirklicher Gehorsam unwirklich sind (Römer 6,11–14; Epheser 4,24). Christ allein begründet unsere Rechtfertigung; seine Gnade bringt zugleich Frucht.
+
+### Christus in mir
+- Im Englischen: “The old self, the one on trial, the one who had to prove itself, has died with Christ.”
+- Problem: Galater 2,19–21 handelt von Tod gegenüber dem Gesetz, Leben für Gott, mitgekreuzigt mit Christus, Glauben statt Gerechtigkeit aus Gesetz. “The old self” ist paulinische Sprache in Römer 6,6; die konkrete Deutung als Mensch vor Gericht ist erklärende Anwendung, keine Formulierung dieses Verses. Das Leben im Fleisch bedeutet weiterhin das leibliche irdische Leben, nicht die fortwirkende sündige Natur als bestimmende Identität.
+- Sicherheit: Zusammenhang ausdrücklich.
+- Vorschlag EN: “Through the law Paul died to the law in order to live to God. Crucified with Christ, he now lives by faith in the Son who loved him, not by trying to establish righteousness through law.”
+- DE: „Durch das Gesetz starb Paulus dem Gesetz, um Gott zu leben. Mit Christus gekreuzigt, lebt er nun im Glauben an den Sohn, der ihn liebte, nicht im Versuch, Gerechtigkeit durch das Gesetz zu erlangen.“
+- Gewicht: wichtig.
+
+### Weitergehen, noch unvollkommen
+- Im Englischen: “Paul had much to forget. He had persecuted the church.”
+- Problem: Der unmittelbare Kontext Philipper 3,4–9 nennt frühere Vorzüge, Herkunft und gesetzliche Gerechtigkeit, die er um Christi willen als Verlust ansieht. 3,10–14 blickt nach vorn zur Auferstehung und Berufung. Die frühere Verfolgung gehört dazu (V. 6), aber das Vergessen meint nicht primär Schuldverarbeitung. 1. Korinther 15,9–10 und 1. Timotheus 1,13–16 zeigen, dass er die Verfolgung erinnert und als Zeugnis der Gnade gebraucht. Philipper 1,6 steht im Kontext der Gemeinschaft im Evangelium (V. 5); die göttliche Vollendung ist mit Verantwortung verbunden (2,12–13).
+- Sicherheit: Hauptkontext klar; Anwendung auf vergangene Sünde plausibel.
+- Vorschlag EN: “Paul leaves behind the former advantages in which he could have trusted, and presses toward Christ. His past persecution likewise did not determine his future, though he never denied it (1 Corinthians 15:9–10).”
+- DE: „Paulus lässt die früheren Vorzüge hinter sich, auf die er hätte vertrauen können, und strebt Christus entgegen. Auch seine frühere Verfolgung bestimmte seine Zukunft nicht, obwohl er sie nie leugnete (1. Korinther 15,9–10).“
+- Gewicht: wichtig.
+
+### Hier führt der Text weiter – Sich selbst vergeben
+- Im Englischen: “We never read of anyone forgiving themselves ... whenever our heart condemns us, God is greater than our heart”.
+- Problem: Die beiden Sichten sind fair angelegt. Der biblische normative Sprachgebrauch: Gott vergibt Sünde (Markus 2,7–10; Psalm 51; Römer 4,6–8), Menschen vergeben einander als ihnen Vergebenen (Epheser 4,32). Die heutige Wendung kann metaphorisch das Ende selbstbestrafenden Verhaltens meinen, nicht eine zweite Rechtfertigung. Die Schrift gebietet keine eigenständige Vergebung an sich selbst. Deshalb überzeugt die Position in der Vorlage, wenn sie empfindungsschwache oder kranke Menschen nicht als Auflehnung beurteilt.
+- 1. Johannes 3,18–24: Die Liebe in Tat und Wahrheit ist der unmittelbare Zusammenhang; V. 19 spricht vom Überzeugen/Beruhigen des Herzens vor Gott. Deutung 1: Gott kennt alles, auch die echte Liebe und den Glauben, welche ein verunsichertes Gewissen verkennt; seine Kenntnis tröstet. Deutung 2: Wenn schon das Herz verurteilt, ist der allwissende Gott ein grösserer Richter; V. 21 setzt das nicht verurteilende Herz der Freimütigkeit gegenüber. Diese warnende Lesart nimmt den Ernst des Zusammenhangs mit dem Gehorsam auf. Trost passt am besten zum Ziel von V. 19 und zu 2,1–2, aber nicht als pauschale Beruhigung unabhängig von tätiger Liebe und Glauben (3,23). Der Satz “He knows everything, including the worst, and still he forgives” ist eine Evangeliumsanwendung, nicht die ausdrückliche Aussage von V. 20.
+- Sicherheit: Gebot der Liebe und Gottvertrauen ausdrücklich; Trostlesart wahrscheinlich, warnende Lesart möglich.
+- Vorschlag EN: “The context is active love: believers can bring a condemning heart before the God who knows them more fully than they know themselves. Some understand this as a warning as well as comfort. Our forgiveness ultimately rests in Christ (1 John 2:1–2), not in an inner verdict.”
+- DE: „Im Zusammenhang geht es um tätige Liebe: Glaubende dürfen ein verurteilendes Herz vor den Gott bringen, der sie besser kennt als sie sich selbst. Manche verstehen diesen Satz neben dem Trost auch als Warnung. Unsere Vergebung gründet letztlich in Christus (1. Johannes 2,1–2), nicht in einem inneren Urteil.“
+- Gewicht: wichtig.
+
+### Ein Gott wie dieser
+- Im Englischen: “forgiveness cost him everything ... What God has drowned, we have no business fishing up again.”
+- Problem: Jesaja 43,22–25 verheisst Israel unverdiente Vergebung um Gottes willen. Nichtgedenken bedeutet, Sünden nicht mehr als Schuld geltend zu machen, nicht Verlust der Allwissenheit (Hebräer 10,17–18). Micha 7,18–20 preist Gottes Bundestreue zum Überrest, schliesst seine Gerechtigkeit und seinen Zorn nicht aus. “cost him everything” als Bild ist zu absolut; Gott verliert am Kreuz nicht seine Gottheit oder die Einheit der Dreieinigkeit. Der Vater gibt den Sohn, der Sohn gibt sich selbst im Geist (Römer 8,32; Galater 2,20; Hebräer 9,14). Gute Erinnerung an vergangene Schuld kann Dankbarkeit, Wiedergutmachung und Demut fördern.
+- Sicherheit: klar.
+- Vorschlag EN: “Forgiveness came at the immeasurable cost of Christ's self-offering. God does not hold forgiven guilt against his people; we need not keep trying to pay its penalty.”
+- DE: „Die Vergebung kam durch das unermesslich kostbare Selbstopfer Christi. Gott rechnet seinem Volk vergebene Schuld nicht mehr an. Wir müssen nicht weiter versuchen, ihre Strafe selbst zu bezahlen.“
+- Gewicht: wichtig.
+
+### Was hier fehlt
+- EN: “Feelings may not follow quickly, and for some sufferers they may remain difficult for a long time. The truth of the gospel does not depend on whether you have managed to feel forgiven. Avoid turning a prayer or verse into a test you must repeat until relief comes.”
+- DE: „Gefühle folgen möglicherweise nicht schnell, und für manche Leidende bleiben sie lange schwierig. Die Wahrheit des Evangeliums hängt nicht davon ab, ob du dich als vergeben empfinden kannst. Mache ein Gebet oder einen Bibelvers nicht zu einer Prüfung, die du wiederholen musst, bis Erleichterung kommt.“
+- EN: “You can remember a forgiven sin without trying to atone for it. Ask what wisdom, humility or repair this memory calls for now. Then take the concrete step, trusting Christ with the verdict.”
+- DE: „Du kannst dich an eine vergebene Sünde erinnern, ohne sie selbst sühnen zu wollen. Frage, welche Weisheit, Demut oder Wiedergutmachung diese Erinnerung heute verlangt. Dann tue den konkreten Schritt und vertraue Christus das Urteil an.“
+- Straffung: Teile 4 und 5 wiederholen die Gerichtsmetapher und die Antwortformel. Teil 5 gewinnt durch die klare Unterscheidung von vollendeter Annahme und weiterem Wachstum; ausführliche Grundlagen stehen bereits in Heilsgewissheit und Deine Identität in Christus.
