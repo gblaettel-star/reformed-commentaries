@@ -51,7 +51,8 @@ Every note should draw its reading from the text, give the strongest other view 
 **Positions.** `data/positions.json` (Positions at a Glance, with "The full case" sections) is the authority on every contested question.
 - Notes must agree with it. Only Garry changes a position: if a note seems to need one, ask him.
 - Keep only this one positions page.
-- The commentary is Reformed Baptist (1689 Confession). It openly differs from the 1689 in four places, and says so in the notes:
+- The commentary is Reformed Baptist (1689 Confession). It openly differs from the 1689 in five places, and says so in the notes:
+  - the covenant of Sinai, with its law (the Ten Commandments included), has given way as a whole to the new covenant; God's moral will has not changed and still binds us, as the law of Christ (1689 chapter 19; Garry, 2 January 2027). “Moral, civil and ceremonial” stays as a helpful summary that Scripture does not itself set out; nine of the ten are confirmed in substance in the New Testament;
   - the Sabbath is fulfilled in Christ, and the Lord's Day is a glad gift (1689 22.7–8);
   - the man of lawlessness is a final individual, not the Pope (1689 26.4);
   - immersion is “the norm”, not “necessary” (1689 29.4);
