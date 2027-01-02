@@ -8,7 +8,7 @@ Garry, 2 January 2027: in every brief the number one priority is clean, rigorous
 Die höchste Autorität ist allein die Bibel. Wir wollen jeden Text so verstehen, wie Gott ihn gemeint hat. Das hat Vorrang vor jedem Bekenntnis, jeder Tradition und jedem Lehrer, auch vor dem Bekenntnis von 1689, vor Westminster und vor unserer eigenen bisherigen Sicht. Prüfe darum jede Aussage der Studie, die sich auf die Bibel stützt, in dieser Reihenfolge:
 1. **Der Text selbst:** Was sagen die Worte im Griechischen oder Hebräischen, der Satzbau und der Gedankengang des Verfassers? Keine Bedeutung aus Wortteilen ableiten.
 2. **Der Zusammenhang:** Wem wird es gesagt, warum, und was steht davor und danach?
-3. **Die übrige Schrift:** Was sagen das Alte und das Neue Testament sonst dazu? Klare Stellen helfen bei schwierigen.
+3. **Die ganze Bibel, die sich selbst auslegt:** Das ist genauso wichtig wie die Arbeit am einzelnen Vers. Es geht nicht nur um Grammatik. Vergleiche Text mit Text: Was sagt derselbe Verfasser anderswo dazu (Paulus in Galater neben Paulus in Römer)? Wie denkt Paulus über diese Sache, wie denkt Jesus, was zeigt uns Gott darüber von 1. Mose bis Offenbarung? Klare Stellen helfen bei schwierigen, und kein Vers wird gegen das Ganze ausgelegt. Lass aber jeden Text zuerst selbst reden, und glätte echte Unterschiede nicht vorschnell.
 4. **Der Hintergrund:** Geschichte und Kultur, soweit sie gut belegt sind. Sie erhellen den Text, aber sie tragen nie allein eine Aussage.
 5. **Erst danach** der Vergleich mit Bekenntnissen und Auslegern.
 

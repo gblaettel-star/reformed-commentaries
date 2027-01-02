@@ -44,6 +44,7 @@ Every note should draw its reading from the text, give the strongest other view 
 **Scripture first (Garry, 2 January 2027).** What he wants above all is to understand the Bible in the way God intended it.
 - The highest authority is Scripture alone. No confession, tradition or teacher stands beside it, Westminster and the 1689 included.
 - In every note and study, first ask what the text most assuredly says: its words, its setting, the rest of the Old and New Testament, and then the background. Only then compare the confession.
+- This is not a wooden, purely grammatical reading of single verses (Garry, 2 January 2027). Compare text with text: what Paul says in Galatians with what he says in Romans, and so on. The aim is to see how Paul thinks, how Jesus thinks, how God himself thinks, from the whole Bible. Let each text speak for itself first, and don't smooth over real differences.
 - Reformed theology is his present understanding, not a limit. Challenge our own view as hard as the others. Never settle a question by "the Confession says so"; quote a confession as a witness, and give the Bible's reasons.
 - Where the text leads elsewhere, follow the text, say so openly in the note ("here we differ from the 1689…"), and record it in positions.json. Bring such a case to Garry first, with the reasons on both sides.
 - Every brief for ChatGPT opens with the same priority: use the section in `notes/de/CHATGPT-AUFTRAG.md`.
