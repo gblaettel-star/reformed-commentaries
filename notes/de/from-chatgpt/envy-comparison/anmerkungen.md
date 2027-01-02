@@ -125,7 +125,7 @@ Jakobus 1,14–15 schützt davor, den ersten ungewollten Zug mit der Geburt eine
 - Gewicht: wichtig.
 
 ### Wenn unser Wert von Vergleichen abhängt
-- Das Zitat aus C. S. Lewis, *Mere Christianity*, Buch III, Kap. 8 («The Great Sin») ist inhaltlich dem bekannten Text entsprechend, aber ich habe den genauen Wortlaut der Originalausgabe und der deutschen Ausgabe nicht unabhängig überprüft. Deshalb im Deutschen als freie Wiedergabe ohne Anführungszeichen formuliert; deutscher Titel *Pardon, ich bin Christ*. Vor Publikation die Ausgabe prüfen.
+- Das Zitat aus C. S. Lewis, *Mere Christianity*, Buch III, Kap. 8 («The Great Sin») ist im englischen Wortlaut bestätigt: Buch III, Kapitel 8, «The Great Sin» ([englischer Text](https://www.fadedpage.com/books/20150620/html.php)). Eine zugängliche deutsche Zusammenfassung ([S. 8](https://lepas.at/contents/pardon-ich-bin-christ.pdf)) gibt denselben Gedanken wieder, belegt aber den Wortlaut einer bestimmten autorisierten deutschen Buchausgabe nicht. Deshalb im Deutschen als freie Wiedergabe ohne Anführungszeichen formuliert; deutscher Titel *Pardon, ich bin Christ*.
 - Galater 6,4 steht in einem Aufruf zur sanften Wiederherstellung Gefallener, gegenseitigem Lastentragen und Selbstprüfung (6,1–5), nicht nur im Kontext eines guten Selbstwertgefühls. In 1. Korinther 4,7 richtet sich Paulus gegen das Aufgeblähtsein für einen Lehrer gegen einen anderen. Beide tragen die Anwendung; «nothing left to compete over» ist pointiert, nicht wörtliche Absage an jedes faire sportliche oder berufliche Wetteifern. Vgl. 1. Korinther 9,24–27.
 - **Sicherheit:** Selbstprüfung, Empfangensein und Verbot des Sich-Rühmens ausdrücklich; Leiterbild ist Anwendung.
 - Gewicht: kleiner Hinweis.
@@ -245,7 +245,7 @@ Jakobus 1,14–15 schützt davor, den ersten ungewollten Zug mit der Geburt eine
 - Gewicht: wichtig.
 
 ### Weitere Lektüre
-- Die Empfehlung von Melissa B. Krugers *The Envy of Eve* samt Abschnittsüberschrift wurde wie beauftragt aus dem deutschen Lesetext weggelassen. Eine deutsche Ausgabe habe ich nicht unabhängig bibliografisch bestätigen können. Im englischen Text kann die Empfehlung belassen werden.
+- Die Empfehlung von Melissa B. Krugers *The Envy of Eve* samt Abschnittsüberschrift wurde wie beauftragt aus dem deutschen Lesetext weggelassen. Die englische Ausgabe ist bibliografisch bestätigt ([The Gospel Coalition Bookstore](https://store.thegospelcoalition.org/product/9781845507756/the-envy-of-eve-paperback), ISBN 9781845507756); die Suche nach einer deutschen Ausgabe dieses konkreten Buches ergab keinen belastbaren Nachweis. Im englischen Text kann die Empfehlung belassen werden.
 - Gewicht: kleiner Hinweis.
 
 ### Was hier fehlt
