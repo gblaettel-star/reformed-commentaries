@@ -579,3 +579,145 @@ Beleg: Römer 4,11–12 und 2. Timotheus 3,14–15. Gewicht: wichtig.
 
 - EN: A child in Austria asks whether having a grandmother who believes makes him a Christian. His grandmother can tell him what Jesus has done for her. She can open the Bible and pray with him. She cannot trust Jesus in his place.
 - DE: Ein Kind in Österreich fragt, ob es Christ sei, weil seine Grossmutter glaubt. Sie kann ihm erzählen, was Jesus für sie getan hat. Sie kann mit ihm die Bibel aufschlagen und beten. An seiner Stelle kann sie Jesus nicht vertrauen.
+
+## Teil 4 · Die Bünde im Alten Testament
+
+### Teil 4, Eine Verheissung, verschiedene Aufgaben
+- Im Englischen steht: The covenant of grace does not arrive fully formed. It unfolds through a series of covenants, each enriching the original promise without replacing it, each a new chapter in the same story.
+- Problem: Die Formulierung kann wieder ein Wachstum des Bundes selbst nahelegen. Die baptistische Deutung in Teil 3 spricht von einer immer deutlicheren Offenbarung. Der Bund mit Noah und die Gesetzgebung am Sinai haben unterschiedliche Aufgaben. Dass das Spätere die Zusage nicht widerruft, bedeutet auch nicht, dass alle früheren Bundesordnungen weitergelten.
+- Beleg: [1689, 7,3](https://bekenntnis1689.de/chapters/der-bund-gottes/), Galater 3,15–19 und Hebräer 8,13. Das Gesetz kann die Verheissung nicht aufheben. Dennoch kann die Ordnung des ersten Bundes veralten.
+- Vorschlag EN: God made his promise of grace clearer as the story unfolded. Some covenants preserved the setting in which the promise would be fulfilled. Others showed more clearly who the promised Saviour would be.
+- Vorschlag DE: Im Lauf der Geschichte machte Gott seine Gnadenzusage immer deutlicher. Manche Bünde sicherten den Fortbestand der Welt, in der er seine Zusage erfüllen würde. Andere zeigten immer genauer, wer der verheissene Retter sein würde.
+- Gewicht: wichtig.
+
+### Teil 4, Was meint Jesus mit Erfüllen?
+- Im Englischen steht: Jesus said, “Do not think that I have come to abolish the Law or the Prophets; I have not come to abolish them but to fulfill them” (Matthew 5:17). To read the Old Testament through its covenants is to read it as a story whose ending is Christ.
+- Problem: Die christologische Leserichtung ist begründet. Matthäus 5,17 ist jedoch kein Beleg für die folgende Einteilung sämtlicher Gesetze. Jesus warnt gerade vor leichtfertiger Auflösung und entfaltet seine Forderung an die Jünger.
+- Beleg: Matthäus 5,17–20.21–48, 7,12 und Lukas 24,25–27.44–47. Die Auferstehung führt in die Verkündigung an die Völker. Der Abschluss der Geschichte ist nicht gleichbedeutend mit dem Ende ihrer Wirkung.
+- Vorschlag EN: Jesus brings the Law and the Prophets to their goal. Read on in his sermon and notice how seriously he takes anger, faithfulness and love for enemies.
+- Vorschlag DE: Jesus bringt das Gesetz und die Propheten ans Ziel. Lies in seiner Predigt weiter und achte darauf, wie ernst er Zorn, Treue und die Liebe zu den Feinden nimmt.
+- Gewicht: kleiner Hinweis.
+
+### Teil 4, Noah hört vom Bund schon vor der Flut
+- Im Englischen steht: After the flood, God promised, “While the earth remains, seedtime and harvest, cold and heat, summer and winter, day and night, shall not cease” (Genesis 8:22). He made a covenant not only with Noah and his family but with every living creature, and gave a natural sign: “I have set my bow in the cloud, and it shall be a sign of the covenant between me and the earth” (Genesis 9:13).
+- Problem: Die Reihenfolge nach der Flut stimmt. Der erste ausdrückliche Hinweis der Bibel auf einen Bund steht aber schon bei der Anweisung zum Bau der Arche. In 8,21 spricht Gott in seinem Herzen. Die ausdrückliche Anrede an Noah und seine Söhne folgt in Kapitel 9.
+- Beleg: 1. Mose 6,17–22, 8,20–22 und 9,8–17. Saat und Ernte stehen für den Fortbestand der Ordnung, keine Zusage eines guten Ertrags auf jedem Feld.
+- Vorschlag EN: Before the flood God told Noah that he would establish his covenant with him. After the flood he named Noah’s family and every living creature. The rainbow was the sign of his promise never again to destroy all flesh by a flood.
+- Vorschlag DE: Schon vor der Flut kündigte Gott Noah an, dass er seinen Bund mit ihm aufrichten würde. Nach der Flut nannte er auch Noahs Familie und alle Lebewesen. Der Regenbogen war das Zeichen seiner Zusage, nie wieder alles Leben auf der Erde durch eine Flut zu vernichten.
+- Gewicht: wichtig.
+
+### Teil 4, Wie weit reicht die Zusage?
+- Im Englischen steht: This covenant is unique. It is made with the whole creation. It is entirely unconditional. And its content is preservation, not salvation. God commits to sustaining the world so that his saving purposes can be worked out in it. It is the basis of what Reformed theology calls common grace: God’s good gifts to all people, which preserve human life and civilisation. Peter later uses the flood as a picture of final judgment (2 Peter 3:5–7), showing that the Noahic covenant points beyond itself.
+- Problem: ‹Entirely unconditional› trifft auf die Zusage gegen eine weitere alles vernichtende Flut zu. Menschen erhalten dennoch Aufträge zum Schutz des Lebens. Die Bewahrung der Erde und Noahs eigene Rettung in der Arche sind zu unterscheiden. Allgemeine Gnade ist eine hilfreiche Zusammenfassung mehrerer Texte. Petrus argumentiert mit Gottes wirksamem Wort und der Flut, ohne eine Auslegung des Regenbogens zu geben.
+- Beleg: 1. Mose 8,21–22 und 9,1–17, Matthäus 5,44–45 und Apostelgeschichte 14,16–17. 2. Petrus 3,3–13 widerspricht den Spöttern. Die Welt bleibt nicht einfach unverändert. Gott richtet und erneuert sie. Vgl. 1. Petrus 3,20–21 zur engeren Rettungsperspektive.
+- Vorschlag EN: God did not make his promise depend on a better human race. He still charged human beings to protect life. The rainbow does not promise that judgment will never come. Peter reminds us that the God who judged the world once will judge it again.
+- Vorschlag DE: Gott machte seine Zusage nicht davon abhängig, dass die Menschen besser würden. Er trug ihnen dennoch auf, das Leben zu schützen. Der Regenbogen bedeutet nicht, dass es nie mehr ein Gericht geben wird. Petrus erinnert uns daran, dass Gott die Welt schon einmal gerichtet hat und wieder richten wird.
+- Gewicht: wichtig.
+
+### Teil 4, Ur, Haran und der Götzendienst
+- Im Englischen steht: God called one man out of paganism in Ur and promised, “And I will make of you a great nation, and I will bless you and make your name great, so that you will be a blessing” (Genesis 12:2). “And in you all the families of the earth shall be blessed” (Genesis 12:3). From the very beginning, the particular served the universal.
+- Problem: Die Vorlage fügt mehrere Stellen zusammen. 1. Mose 12,2–3 nennt weder Ur noch Abrams persönliche Kultpraxis. Josua nennt die frühere Verehrung anderer Götter in der Familie. Stephanus ordnet die Erscheinung Gottes zeitlich vor Haran ein. Der Verheissungstext selbst erklärt ‹alle Geschlechter› als alle Familien und Völker.
+- Beleg: 1. Mose 11,27–12,5 und 15,7, Josua 24,2–3 und Apostelgeschichte 7,2–4. Galater 3,8.14 ist die Brücke zur Völkermission.
+- Vorschlag EN: Abram came from a family that had served other gods. God called him in Mesopotamia, and he left Haran for Canaan. From the outset the blessing promised to this one family was meant to reach all the families of the earth.
+- Vorschlag DE: Abram stammte aus einer Familie, die anderen Göttern gedient hatte. Gott rief ihn in Mesopotamien. Von Haran aus zog er nach Kanaan. Schon am Anfang sollte der Segen für diese eine Familie alle Familien der Erde erreichen.
+- Gewicht: kleiner Hinweis.
+
+### Teil 4, Was geschieht zwischen den Stücken?
+- Im Englischen steht: The covenant is entirely one-sided. In Genesis 15, Abram cut animals in two, as was the custom for sealing a covenant. Then, “When the sun had gone down and it was dark, behold, a smoking fire pot and a flaming torch passed between these pieces” (Genesis 15:17). God alone passed between them, binding himself by oath to keep the promise, whatever Abram’s failures. God’s faithfulness, not Abraham’s, is the covenant’s foundation.
+- Problem: Die Verheissung ist im Handeln Gottes verankert. ‹Entirely one-sided› auf den ganzen Abraham-Bund zu beziehen geht zu weit. Abram bereitet die Tiere vor, die Vögel zerteilt er nicht. Über Abram fällt ein tiefer Schlaf. Von einem Durchgang Abrams erzählt der Text nichts. Der Erzähler nennt Ofen und Flamme, dann den Bundesschluss. Die Deutung als Eid mit angedrohter Folge für den Fall eines Bruchs ist stark, aber kein ausgesprochener Schwur im Vers.
+- Beleg: 1. Mose 15,7–21 beantwortet Abrams Frage nach dem Land. Jeremia 34,8–22 deutet das Los der Menschen, die nach der Freilassung ihre Sklaven erneut unterwarfen, anhand des zerteilten Kalbes. Vgl. [Reformation Study Bible zu 15,17](https://www.biblegateway.com/resources/reformation-study-bible/Gen.15.17). Die Parallele erklärt die Feierlichkeit, beweist aber keinen ausdrücklich gesprochenen Selbstfluch Gottes. 1. Mose 17,1.9–14 verlangt Gehorsam und nennt Ausschluss. 22,15–18 nennt Eid und Gehorsam. Gott übernimmt hier nicht ausdrücklich die Sanktion für jeden künftigen Vertragsbruch Abrams.
+- Vorschlag EN: Abram prepared the pieces. Only the signs of God’s presence passed between them. Jeremiah 34 helps us see how solemn that act was. God pledged his own faithfulness. The same God called Abraham to walk before him and to obey.
+- Vorschlag DE: Abram bereitete die Stücke vor. Nur die Zeichen von Gottes Gegenwart gingen zwischen ihnen hindurch. Jeremia 34 hilft uns zu verstehen, wie ernst diese Handlung war. Gott verbürgte sich dafür, dass er Wort halten würde. Derselbe Gott rief Abraham dazu auf, vor ihm zu leben und ihm zu gehorchen.
+- Gewicht: wichtig.
+
+### Teil 4, Auf welche Abrahamtexte stützt sich Paulus?
+- Im Englischen steht: Paul builds on this in Romans 4 and Galatians 3: the Abrahamic covenant is the charter of justification by faith and of the mission to the Gentiles.
+- Problem: ‹Builds on this› kann nahelegen, Paulus deute in beiden Briefen den Durchgang zwischen den Stücken. Die sachliche Verbindung ist gegeben. Sein ausdrücklicher Schriftbeweis ist ein anderer.
+- Beleg: Römer 4,1–12.16–25 greift 1. Mose 15,6 auf. Galater 3,6–9.13–18 verbindet den Glauben Abrahams, die Völkerverheissung und Christus. Für die Sendung zu den Völkern vgl. Apostelgeschichte 3,25–26 und 13,46–48.
+- Vorschlag EN: Paul takes us back to Abram’s faith in God’s promise. He shows why people from every nation can be counted righteous by faith without first becoming Jews.
+- Vorschlag DE: Paulus führt uns zu Abrams Vertrauen auf Gottes Zusage zurück. Er zeigt, warum Gott Menschen aus jedem Volk durch den Glauben gerecht spricht, ohne dass sie zuerst Juden werden müssen.
+- Gewicht: kleiner Hinweis.
+
+### Teil 4, Welche Rettung ging welchem Gesetz voraus?
+- Im Englischen steht: The order of Exodus is decisive. The exodus comes before Sinai: redemption before law. God did not say, “Obey this and I will rescue you.” He rescued Israel, and then gave them his law as the pattern of life for a redeemed people. The Ten Commandments begin, “I am the LORD your God, who brought you out of the land of Egypt, out of the house of slavery” (Exodus 20:2). God as Redeemer comes before God as lawgiver.
+- Problem: Vor Sinai gab Gott schon Weisungen, etwa zum Passah und zum Manna. Der Auszug war die Befreiung des Volkes aus der Sklaverei. Er bedeutete nicht, dass jeder Israelit gerecht gesprochen war. Die erfundene Gegenrede ist im Entwurf mit einfachen Anführungszeichen als Beispiel gekennzeichnet.
+- Beleg: 2. Mose 12,1–28, 16,4–5.22–30 und 19,3–6. 20,2 ist die Selbstvorstellung des Retters vor den Geboten. 1. Korinther 10,1–12 und Hebräer 3,16–19 zeigen die Grenze der Analogie.
+- Vorschlag EN: Before God gave Israel the Ten Commandments at Sinai, he reminded them that he had already brought them out of slavery. They did not earn the exodus. Yet many who left Egypt later refused to trust him.
+- Vorschlag DE: Bevor Gott Israel am Sinai die Zehn Gebote gab, erinnerte er das Volk daran, dass er es schon aus der Sklaverei befreit hatte. Diese Befreiung hatte Israel nicht verdient. Dennoch weigerten sich später viele, die aus Ägypten ausgezogen waren, ihm zu vertrauen.
+- Gewicht: wichtig.
+
+### Teil 4, Ferguson und die eigene Sinai-Deutung
+- Im Englischen steht: Sinclair Ferguson’s <em>The Whole Christ</em> shows why this order matters. Legalism begins when we tear the law from its setting in grace and treat it as a way of gaining favour rather than responding to favour already given. The Mosaic covenant was given in grace to a redeemed people, but it was not itself the covenant of grace: it was a national covenant for Israel’s life in the land, serving the promise until Christ came. Believing Israelites were saved, as we are, by the promise that ran beneath it.
+- Problem: Das Buch ist für die Entstehung von Gesetzlichkeit einschlägig. Der Übergang lässt den Leser aber vermuten, Ferguson begründe auch die spezielle baptistische Einordnung des Sinai. Dafür habe ich keinen Nachweis. Die These ist als Schluss unserer Studie auszuweisen. Auch 1689 legt nicht alle Einzelheiten dieses Modells fest.
+- Beleg: [Crossway, Sinclair Ferguson, The Whole Christ](https://www.crossway.org/books/the-whole-christ-hcj/). Der deutsche Zusatz erklärt den Titel, eine deutsche Ausgabe dieses Werks konnte ich nicht sicher nachweisen. [Westminster 7,5–6](https://www.opc.org/documents/2025_Modern_English_Study_Version_of_The_Confession_of_Faith.pdf#page=7) und [1689, 7,3](https://bekenntnis1689.de/chapters/der-bund-gottes/) sowie [19,1–6](https://bekenntnis1689.de/chapters/das-gesetz-gottes/). Galater 3,17–22 trennt das spätere Gesetz von der bleibenden Verheissung. Hebräer 8,8–13 unterscheidet Sinai und neuen Bund. 5. Mose 4,5–8.13–14 bezieht die Ordnungen auf Israels Leben im Land.
+- Vorschlag EN: Ferguson helps us see how easily we turn obedience into a way of buying God’s favour. A further question is how Sinai relates to the covenant of grace. We understand Sinai as a covenant God graciously gave Israel for its life in the land. The promise to Abraham remained in force throughout.
+- Vorschlag DE: Ferguson hilft uns zu erkennen, wie leicht wir uns mit Gehorsam Gottes Gunst erkaufen wollen. Eine weitere Frage ist, wie der Sinai zum Bund der Gnade steht. Wir verstehen den Bund am Sinai als Gottes gnädige Ordnung für Israels Leben im Land. Die Verheissung an Abraham blieb die ganze Zeit in Kraft.
+- Gewicht: wichtig.
+
+### Teil 4, Leben im Land und die Zusage der Umkehr
+- Im Englischen steht: Yet it also had a sharper edge. As a covenant it ran on the rule that “if a person does them, he shall live by them” (Leviticus 18:5): its blessings and curses in Deuteronomy 28–30 turned on obedience, and Israel’s possession of the land depended on it.
+- Problem: Die Warnung vor dem Verlust des Landes stimmt. Das Leben in 3. Mose 18,5 wird im Zusammenhang der Heiligkeit Israels beschrieben. Die Verwendung durch Paulus geht über die Landesfrage hinaus. Auch endet 5. Mose 28–30 nicht beim Fluch.
+- Beleg: 3. Mose 18,1–5.24–30, 5. Mose 9,4–6 und 30,1–10.15–20. Israel verdiente den Einzug nicht. Treulosigkeit führte zur Vertreibung. Gott stellt Umkehr und ein beschnittenes Herz in Aussicht. Galater 3,10–14 und Römer 10,4–13 greifen die Texte in der Frage nach Gerechtigkeit auf. Galater 3,21 schliesst einen zweiten rettenden Weg durch das Gesetz aus.
+- Vorschlag EN: Israel did not earn the land. Yet persistent rebellion would cost the people their home. Even then God held out the hope of return and a changed heart. Paul shows why none of us can obtain righteousness by keeping the law.
+- Vorschlag DE: Israel hatte das Land nicht verdient. Doch anhaltender Ungehorsam würde das Volk seine Heimat kosten. Selbst dann stellte Gott ihm die Rückkehr und ein verändertes Herz in Aussicht. Paulus zeigt, warum keiner von uns durch das Halten des Gesetzes vor Gott gerecht werden kann.
+- Gewicht: wichtig.
+
+### Teil 4, Was tat der Zuchtmeister?
+- Im Englischen steht: Paul calls the law a “guardian until Christ came, in order that we might be justified by faith” (Galatians 3:24). It exposed sin, restrained it, and pointed forward to the one who would keep the law perfectly.
+- Problem: Ein heutiger Leser hört fast nur Strafe. Der antike Aufseher begleitete und beaufsichtigte ein unmündiges Kind. Der Gedanke der befristeten Aufsicht ist stärker als die Vorstellung eines Lehrers, der jeden Menschen einzeln zu Jesus führt. Die drei weiteren Funktionen sind nicht alle im zitierten Vers enthalten.
+- Beleg: [Sprachliche Anmerkung zu παιδαγωγός](https://www.biblegateway.com/passage/?search=Galatians+3%3A24&version=NET). Galater 3,19.22–29 und 4,1–7 handeln vom Wechsel der Stellung beim Kommen Christi. Römer 3,20 begründet die Erkenntnis der Sünde, 1. Timotheus 1,8–11 den Gebrauch gegenüber Gesetzlosen. Für den Gehorsam Christi vgl. Galater 4,4–5 und Römer 5,19. Römer 7,7–13 warnt vor der Annahme, das Gesetz selbst besiege die Sünde.
+- Vorschlag EN: In Paul’s world a guardian watched over a child until the time set by the father. Israel lived under the law’s supervision until Christ came. Those who belong to Christ now have the standing of sons and heirs.
+- Vorschlag DE: Zur Zeit des Paulus beaufsichtigte ein Betreuer ein Kind bis zu dem Zeitpunkt, den der Vater festgesetzt hatte. So stand Israel unter der Aufsicht des Gesetzes, bis Christus kam. Wer zu Christus gehört, hat jetzt die Stellung eines Sohnes und Erben.
+- Gewicht: wichtig.
+
+### Teil 4, Drei hilfreiche Fragen und die Ausnahme beim Sabbat
+- Im Englischen steht: Covenant theology helps us read the Old Testament law. The ceremonial law (sacrifices, priesthood, temple) is fulfilled in Christ and no longer binding as ceremony, but still instructs us about him. The moral law, summarised in the Ten Commandments, remains the pattern of life for the redeemed, not as a way of salvation. And Israel’s civil laws expired with Israel as a nation, though they still teach principles of justice.
+- Problem: Die Dreiteilung ist eine Auslegungshilfe. Mose hat die Gebote nicht in drei solche Listen eingeteilt. Einzelne Vorschriften berühren mehrere Bereiche. Die englische Aussage über das Ende Israels als Volk ist missverständlich. Gemeint ist die mosaische Staatsordnung. Das ist im Deutschen verdeutlicht. Der Sabbat ist im Auftrag ausdrücklich als in Christus erfüllt bezeichnet. An diesem Punkt weicht der Kommentar von der Sonntagslehre beider Bekenntnisse ab. Dies nicht unter einer pauschalen Zustimmung verbergen.
+- Beleg: [Westminster 19,2–5](https://opc.org/WCF-WIP.html) und [1689, 19,2–5](https://bekenntnis1689.de/chapters/das-gesetz-gottes/) sowie [22,7–8](https://bekenntnis1689.de/chapters/gottesdienst-und-sabbat/). Hebräer 7,11–19 und 10,1–14 zu Priestertum und Opfern. Römer 13,8–10 zur Liebe. 1. Korinther 9,8–10 wendet eine konkrete Vorschrift auf einen anderen Bereich an. Kolosser 2,16–17 und Hebräer 4,1–11 tragen die Erfüllungsperspektive. Wie das vierte Gebot heute gilt, bleibt unter Reformierten strittig.
+- Vorschlag EN: These categories help us ask what a command did in Israel, how Christ fulfils it and what faithful love requires today. The categories sometimes overlap. We believe the Sabbath finds its fulfilment in Christ. On this point we differ from Christians who understand Sunday as the Christian Sabbath.
+- Vorschlag DE: Diese Einteilung hilft uns zu fragen, wozu ein Gebot in Israel diente, wie Christus es erfüllt und was die Liebe heute verlangt. Manchmal überschneiden sich die Bereiche. Wir sind überzeugt, dass der Sabbat in Christus erfüllt ist. Hier unterscheiden wir uns von Christen, die den Sonntag als christlichen Sabbat verstehen.
+- Gewicht: wichtig.
+
+### Teil 4, Ein Haus, ein Sohn und die Züchtigung
+- Im Englischen steht: David wanted to build God a house, a temple. Through Nathan, God turned it round: “the LORD will make you a house” (2 Samuel 7:11). A dynasty. God would raise up David’s offspring, “and I will establish the throne of his kingdom forever” (2 Samuel 7:13). “And your house and your kingdom shall be made sure forever before me. Your throne shall be established forever” (2 Samuel 7:16).
+- Problem: Zwischen den Versen 13 und 16 fehlt die für den Leser schwierigste Aussage. Der Tempelbauer ist zunächst Salomo. Fehlbare Söhne Davids werden gezüchtigt. Das darf weder auf eine eigene Sünde Jesu übertragen noch aus dem Versprechen gestrichen werden. In Vers 16 liest die deutsche Vorlage ‹vor dir›, der englische Text ‹before me›. Das ist eine Textvariante. Der Entwurf folgt der vorgegebenen Bibeldatei.
+- Beleg: 2. Samuel 7,8–16, 1. Könige 8,17–20, Psalm 89,28–37 und [Textnotiz zu 2. Samuel 7,16](https://classic.net.bible.org/verse.php?book=2Sa&chapter=7&tab=commentaries&verse=16). Hebräer 1,5 bezieht die Sohnzusage auf Christus. Nach 4,15 war er ohne Sünde. Der vollständige deutsche Vers 13 macht den Tempelbau sichtbar.
+- Vorschlag EN: Solomon, David’s son, built the temple. God warned that he would discipline kings in David’s line when they sinned. Yet he would not abandon his promise. Jesus is the Son of David who never needed correction for sin of his own.
+- Vorschlag DE: Salomo, Davids Sohn, baute den Tempel. Gott kündigte an, die Könige aus Davids Haus zurechtzuweisen, wenn sie sündigten. Doch er würde seine Zusage nicht zurücknehmen. Jesus ist der Sohn Davids, den Gott nie wegen einer eigenen Sünde zurechtweisen musste.
+- Gewicht: wichtig.
+
+### Teil 4, Was sagt welche Verheissung über Davids Herrn?
+- Im Englischen steht: No merely human king could fulfil that. The prophets made clear that a coming son of David would reign for ever (Isaiah 9:6–7; Jeremiah 23:5–6; Ezekiel 34:23–24). David himself spoke of one who would be both his descendant and his Lord: “The LORD says to my Lord: ‘Sit at my right hand, until I make your enemies your footstool’” (Psalm 110:1). The New Testament opens by calling Jesus “the son of David” (Matthew 1:1), and the angel told Mary, “the Lord God will give to him the throne of his father David, and he will reign over the house of Jacob forever, and of his kingdom there will be no end” (Luke 1:32–33).
+- Problem: Eine dauernde Dynastie wäre für sich genommen noch kein Nachweis eines einzigen unsterblichen Königs. Die Propheten ergänzen einander. In Psalm 110,1 steht die Anrede als Herr. Die Abstammung steht nicht in diesem Vers. Die Frage, wie beides zusammengehört, stellt Jesus selbst.
+- Beleg: Jesaja 9,6–7 nennt die endlose Herrschaft. Jeremia 23,5–6 nennt Recht und Sicherheit, Hesekiel 34,23–24 den einen Hirten. Psalm 110,1.4 enthält den Platz zur Rechten und den Eid über den Priester. Matthäus 1,1 und 22,41–46 verbinden Sohn und Herr Davids. Lukas 1,32–33 nennt das Haus Jakobs und das Reich ohne Ende. Apostelgeschichte 2,29–36 liest Psalm 110 vom erhöhten Jesus her.
+- Vorschlag EN: Isaiah promises a reign without end. Jeremiah describes a righteous king and Ezekiel a shepherd. Jesus asks how David’s son can also be the Lord whom David addresses in Psalm 110. In the risen Jesus we meet the King who will never die again.
+- Vorschlag DE: Jesaja verheisst eine Herrschaft ohne Ende. Jeremia beschreibt einen gerechten König und Hesekiel einen Hirten. Jesus fragt, wie Davids Sohn zugleich der Herr sein kann, von dem David in Psalm 110 spricht. Im auferstandenen Jesus begegnet uns der König, der nie mehr sterben wird.
+- Gewicht: wichtig.
+
+### Teil 4, Mehr als Moral, aber auch wirklich Recht für die Schwachen
+- Im Englischen steht: The prophets could call Israel back to covenant faithfulness, pronounce covenant curses, and promise covenant renewal, because the covenants were the assumed setting of all their preaching. Without the covenants, the prophets become mere moralists. With them, they are heralds of a coming redemption.
+- Problem: ‹All their preaching› und ‹mere moralists› bilden einen zu scharfen Gegensatz. Propheten sprechen auch zu anderen Völkern. Ihr Ruf nach Recht ist ein wesentlicher Teil ihrer Botschaft. Ein Beispiel zeigt, was der Bund mit dem Alltag zu tun hat.
+- Beleg: Amos 1,3–2,3 und 2,6–12, Jeremia 34,8–22 und 31,31–34. Die Erinnerung an die eigene Befreiung macht das Unrecht der erneuten Versklavung besonders deutlich.
+- Vorschlag EN: Jeremiah reminded people who had enslaved their neighbours again that God had freed their ancestors from Egypt. The God who exposed that wrong also promised forgiveness and a changed heart.
+- Vorschlag DE: Jeremia erinnerte die Menschen, die ihre Nachbarn wieder versklavt hatten, an die Befreiung ihrer Vorfahren aus Ägypten. Der Gott, der dieses Unrecht aufdeckte, versprach auch Vergebung und ein verändertes Herz.
+- Gewicht: kleiner Hinweis.
+
+### Was hier fehlt
+
+**1. Schweiz · Wenn der Hagel die Ernte trifft**  
+Beleg: 1. Mose 8,22 und 9,11–17, Galater 6,2. Gewicht: wichtig.
+
+- EN: A Swiss farmer loses much of the harvest in a hailstorm. God’s promise to Noah has not failed. He promised that the seasons would continue. What practical burden could our congregation share with this family?
+- DE: Ein Schweizer Landwirt verliert durch Hagel einen grossen Teil seiner Ernte. Gottes Zusage an Noah gilt noch immer. Er hat versprochen, dass die Jahreszeiten einander weiter folgen. Welche Last könnte unsere Gemeinde dieser Familie abnehmen?
+
+**2. Deutschland · Eine Regel für den eigenen Balkon?**  
+Beleg: 5. Mose 22,8 und Matthäus 22,37–40. Gewicht: wichtig.
+
+- EN: A family in Germany reads that an Israelite had to put a parapet around a new roof. What danger was the command meant to prevent? Where could someone be hurt through our carelessness at home?
+- DE: Eine Familie in Deutschland liest, dass ein Israelit das Dach seines neuen Hauses mit einem Geländer sichern sollte. Vor welcher Gefahr sollte das Gebot schützen? Wo könnte bei uns zu Hause jemand durch unsere Unachtsamkeit zu Schaden kommen?
+
+**3. Österreich · Ein Versprechen, das ich breche**  
+Beleg: Jeremia 34,8–17 und Jakobus 5,4. Gewicht: wichtig.
+
+- EN: In Austria an employer sings about God’s faithfulness on Sunday but keeps putting off paying a worker. What would repentance look like on Monday? Jeremiah helps us see why worship and keeping our word to a neighbour belong together.
+- DE: In Österreich singt ein Arbeitgeber am Sonntag von Gottes Treue. Zugleich schiebt er die Lohnzahlung an einen Mitarbeiter immer wieder hinaus. Wie sähe Busse am Montag aus? Jeremia hilft uns zu verstehen, warum Gottesdienst und Verlässlichkeit gegenüber unserem Nächsten zusammengehören.
