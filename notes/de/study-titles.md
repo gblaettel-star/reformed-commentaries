@@ -43,8 +43,8 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | courage * | Mut |
 | fear-of-man * | Menschenfurcht |
 | christian-parenting | Christliche Erziehung |
-| busy-tired | Gehetzt, müde und rastlos |
-| perfectionism | Perfektionismus und Selbstverurteilung |
+| busy-tired * | Gehetzt, müde und rastlos |
+| perfectionism * | Perfektionismus und Selbstverurteilung |
 | grace-of-god * | Die Gnade Gottes |
 | death-to-life * | Vom Tod zum Leben |
 | theology-distinctives * | Die Lehren der Gnade |
