@@ -277,3 +277,53 @@
 ### Was hier fehlt
 - **EN:** The Christian who is ill does not need to pretend to be cheerful. God invites us to lament, and the church is called to bear one another’s burdens. Sometimes the most faithful words we can offer a suffering friend are simply a prayer and the promise to stay beside them.
 - **DE:** Ein kranker Christ braucht nicht so zu tun, als sei er fröhlich. Gott lädt uns zur Klage ein, und die Gemeinde ist gerufen, die Lasten der anderen mitzutragen. Manchmal sind die treuesten Worte gegenüber einem leidenden Freund ein schlichtes Gebet und die Zusage, bei ihm zu bleiben.
+
+## Teil 6 – Wenn das Noch-nicht zum Jetzt wird
+
+### Die Wiederkunft des Königs
+- Im Englischen steht: “Premillennialists expect a thousand-year reign of Christ on earth after his return. Postmillennialists expect the gospel to bring a long age of blessing before it.”
+- Problem: Die knappe Beschreibung ist richtig, sollte aber die stärksten Schriftgründe erwähnen. Prämillennialisten verstehen Offenbarung 19–20 als chronologische Folge und das «lebendig werden» in 20,4–5 in beiden Fällen als leibliche Auferstehung. Sie glauben nicht notwendigerweise an eine geheime Entrückung oder an einen erneuten Tempel (historischer Prämillennialismus). Postmillennialisten berufen sich besonders auf den weltweiten Auftrag und die umfassende Herrschaft des Messiaskönigs (Psalm 72; Matthäus 28,18–20) sowie Wachstumsgleichnisse; sie erwarten nicht zwingend eine sündlose Gesellschaft oder ununterbrochenen Fortschritt. Der Amillennialismus versteht Offenbarung 20 als Rückblick auf die gegenwärtige Herrschaft und 20,4–6 als nicht dieselbe leibliche Auferstehung wie diejenige am letzten Tag. Johannes 5,25 belegt eine bereits anbrechende Stunde geistlichen Lebens, V. 28–29 die Stunde der leiblichen Auferstehung und des Gerichts. «Stunde» allein ist kein Beweis für zeitliche Punktgenauigkeit; entscheidend ist das gemeinsame Hervorkommen aller mit zweierlei Ausgang. 1. Thessalonicher 4,16 stellt zudem «zuerst» den auferstandenen Christen die bei Christi Kommen noch lebenden Christen gegenüber (V. 17), nicht direkt den ungläubigen Toten.
+- Vorschlag EN: “Premillennialists appeal especially to the apparent sequence of Revelation 19–20 and the two occurrences of coming to life in 20:4–5. Postmillennialists appeal to the promises of the Messiah’s worldwide reign and the growing kingdom. We find the New Testament’s presentation of a common resurrection and judgment at Christ’s return (John 5:28–29) most compelling.”
+- Vorschlag DE: «Prämillennialisten berufen sich besonders auf die offenbar aufeinanderfolgenden Ereignisse in Offenbarung 19–20 und die beiden Aussagen über das Lebendigwerden in 20,4–5. Postmillennialisten berufen sich auf die Verheissungen der weltweiten Herrschaft des Messias und das Wachstum seines Reiches. Für uns ist die Darstellung einer gemeinsamen Auferstehung und des Gerichts bei Christi Wiederkunft im Neuen Testament besonders überzeugend (Johannes 5,28–29).»
+- Gewicht: wichtig.
+
+### Der Leib wird auferweckt
+- Im Englischen steht: “And in that instant the war within will be over.”
+- Problem: Für bei der Wiederkunft lebende Menschen richtig; bei verstorbenen Gläubigen ist der innere Kampf bereits beim Tod beendet (Hebräer 12,23; 1689, 31.1; siehe Teil 4). Das letzte Ziel ist die leibliche Auferstehung und die Überwindung des Todes, nicht ein weiterer Kampf im Zwischenzustand.
+- Vorschlag EN: “For those still living, the inward conflict ends then. Those who are already with Christ will receive their resurrection bodies too, and death itself will be swallowed up in victory.”
+- Vorschlag DE: «Für die Gläubigen, die dann noch leben, endet der innere Kampf an diesem Tag. Auch die, die bereits bei Christus sind, empfangen ihren Auferstehungsleib, und der Tod selbst wird im Sieg verschlungen.»
+- Gewicht: wichtig.
+
+### Alles wird neu
+- Im Englischen steht: “He says ‘making’, not ‘will make’. The work has already begun …”
+- Problem: Das griechische Präsens (kaina poiō panta) steht innerhalb einer Vision von Gottes neuer Schöpfung nach dem Gericht, unmittelbar vor «Es ist geschehen» (21,6). Die Zeitform allein beweist nicht, dass der Satz eine schon im gegenwärtigen Zeitalter laufende Tätigkeit bezeichnet. Die gute Grundthese sollte mit 2. Korinther 5,17; 1. Korinther 15,20–23; Römer 8,23 begründet werden. Auch das Präsens des Visionswortes als Grundlage der Reflexionsfrage sollte ersetzt werden.
+- Vorschlag EN: “John hears God's promise that he is making everything new. The work which the New Testament shows us beginning in the risen Christ and his people will reach its fullness on that day.”
+- Vorschlag DE: «Johannes hört Gottes Verheissung, dass er alles neu macht. Das Werk, dessen Anfang uns das Neue Testament im auferstandenen Christus und seinem Volk zeigt, wird an jenem Tag seine Vollendung erreichen.»
+- Gewicht: wichtig.
+
+- Im Englischen steht: “Every tear wiped away will have been paid for by his.”
+- Problem: Das poetische Bild ist nicht ganz präzise: Jesus trug unsere Sünde und ihre Strafe durch sein stellvertretendes Opfer, nicht durch die Tränen als solche. Hebräer 5,7 bezeugt seine Tränen im Leiden, 1. Petrus 2,24 sein Tragen der Sünden am Kreuz. Die Erlösung schliesst die Beseitigung des Leides ein.
+- Vorschlag EN: “Every tear he wipes away testifies to the salvation Christ purchased through his blood.”
+- Vorschlag DE: «Jede Träne, die er abwischt, zeugt von dem Heil, das Christus durch sein Blut erworben hat.»
+- Gewicht: wichtig.
+
+### Wie wir kämpfen
+- Im Englischen steht: “Fight sin as someone who has already won.”
+- Problem: Gefahr einer individuellen Siegesbehauptung bzw. eines Missverständnisses des unmittelbaren Kontextes Römer 8,13. Der Sieg gehört Christus; wir kämpfen im Vertrauen auf seinen Sieg und den Geist, nicht als wären wir bereits sündlos. Die Warnung im ersten Halbsatz («wenn ihr nach dem Fleische lebet, so werdet ihr sterben») verdient ebenfalls Raum.
+- Vorschlag EN: “Fight sin as someone who shares in Christ’s decisive victory. The battle is still serious, but you fight in his strength and as his child.”
+- Vorschlag DE: «Kämpfe gegen die Sünde als jemand, der an Christi entscheidendem Sieg teilhat. Der Kampf ist noch immer ernst, doch du kämpfst in seiner Kraft und als sein Kind.»
+- Gewicht: wichtig.
+
+### Wie wir warten und hoffen
+- Im Englischen steht: “Every act of love, every prayer, every small obedience is building with materials that will last into the new creation.”
+- Problem: 1. Korinther 15,58 verheisst, dass Mühe im Herrn nicht vergeblich ist. Das Bild von Baumaterialien stammt aus 1. Korinther 3,10–15, wo es besonders um das Werk der Gemeindebauer auf dem Fundament Christus geht. Daraus lässt sich nicht ableiten, welche irdischen Werke materiell oder in welcher Form in der neuen Schöpfung fortbestehen. Die Hoffnung ist dennoch stark.
+- Vorschlag EN: “Nothing done faithfully in the Lord is wasted, even when we cannot yet see its fruit. The resurrection guarantees that our labour in the Lord is not in vain.”
+- Vorschlag DE: «Nichts, was wir treu im Herrn tun, ist umsonst, auch wenn wir seine Frucht noch nicht sehen. Die Auferstehung verbürgt, dass unsere Mühe im Herrn nicht vergeblich ist.»
+- Gewicht: kleiner Hinweis.
+
+### Länge und Wiederholungen
+- Der abschliessende Rückgriff auf Erstlingsfrucht, Anzahlung und Morgendämmerung verbindet die Teile schön. Keines der Bilder wirkt hier überflüssig. Die Reflexionsfrage zum Präsens von Offenbarung 21,5 sollte nach Überarbeitung der zugrunde liegenden Aussage angepasst werden: Was bedeutet Gottes Verheissung, alles neu zu machen, für deine heutige Hoffnung?
+
+### Was hier fehlt
+- **EN:** This great day is not only the fulfilment of Christian hope. It is also the day of judgment for those who reject Christ (John 5:29; Revelation 21:8). Now, while God’s invitation is still being proclaimed, come to Christ for mercy and life.
+- **DE:** Dieser grosse Tag ist nicht nur die Erfüllung der christlichen Hoffnung. Er ist auch der Tag des Gerichts für alle, die Christus ablehnen (Johannes 5,29; Offenbarung 21,8). Komm jetzt zu Christus, solange Gottes Einladung noch verkündigt wird, und suche bei ihm Erbarmen und Leben.
