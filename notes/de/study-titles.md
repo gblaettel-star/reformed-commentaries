@@ -77,7 +77,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | covenant-theology * | Bundestheologie |
 | identity-in-christ * | Deine Identität in Christus |
 | biblical-sexuality | Sexualität, wie Gott sie gedacht hat |
-| the-tongue * | Die Zunge |
+| the-tongue * | Die Macht unserer Worte |
 | reading-ot-well * | Das Alte Testament gut lesen |
 | hermeneutics * | Die Bibel richtig auslegen |
 | bible-book-by-book * | Die Bibel Buch für Buch |
