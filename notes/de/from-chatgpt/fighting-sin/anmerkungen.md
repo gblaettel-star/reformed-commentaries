@@ -222,3 +222,83 @@
    - Beleg: Römer 6,11–13; Philipper 2,12–13.
 
 **Umfang:** Der letzte Abschnitt wiederholt die leitende These sinnvoll, könnte aber zugunsten einer kurzen Erklärung von Israels Unglauben etwas gestrafft werden. Keine historischen Personenzitate in diesem Teil. Englische Bibelzitate wurden aus den entsprechenden deutschen Stellen übertragen.
+
+## Teil 3 – Wie Versuchung wirkt
+
+### Sie beginnt in uns – Reichweite von Jakobus 1,14–15
+- Im Englischen steht: "The fruit of sin is death, and its root is our own desire. The best time to resist is at the beginning, before desire conceives."
+- Problem: Jakobus weist die Verantwortung für sündige Begierden dem Menschen zu; er behauptet nicht, dass jede Versuchung erst in einer inneren bösen Begierde entstehe (Jesus wurde von aussen versucht). Der Text verwendet die Bilder von Köder und Geburt, nicht eine minutiöse Psychologie oder eine moralisch unschuldige Vorstufe böser Begierde. Auch darf der Hinweis auf eigene Verantwortung nie bedeuten, dass ein Mensch Schuld an der Versuchung, Nötigung oder dem Missbrauch durch einen anderen trägt.
+- Beleg: Jakobus 1,12–18; Markus 7,21–23; Matthäus 4,1–11; 1689, 6.5.
+- Vorschlag EN: James shows how our own sinful desires can entice us and develop into sinful actions. Resist as soon as you recognise the temptation. Other people can tempt or harm us, but we are responsible for our own responses, not for their wrongdoing against us.
+- Vorschlag DE: Jakobus zeigt, wie unsere eigenen sündigen Begierden uns locken und zu sündigen Taten führen können. Widerstehe, sobald du die Versuchung erkennst. Andere Menschen können uns versuchen oder schaden. Wir tragen Verantwortung für unsere eigene Antwort, nicht für das Unrecht, das sie uns antun.
+- Gewicht: wichtig.
+
+### Die erste Versuchung – der Verlauf
+- Im Englischen steht: "It doubts God’s word, distrusts God’s goodness and makes sin look attractive."
+- Befund: Gute Wiedergabe von 1. Mose 3,1–6. Die Schlange spricht in Vers 4 dem Todesurteil ausdrücklich entgegen. Vers 6 schildert Wahrnehmung, Essen und Weitergabe; er legt uns nicht jede innere Gefühlsregung offen. Der Vergleich darf als Anwendung stehen, nicht als Gesetz für jede Versuchung.
+- Vorschlag EN: In Eden we see a recurring pattern: God’s word is questioned, his goodness is doubted, and disobedience is made to look attractive.
+- Vorschlag DE: In Eden erkennen wir ein Muster, das immer wiederkehrt: Gottes Wort wird infrage gestellt, seine Güte bezweifelt und der Ungehorsam wirkt verlockend.
+- Gewicht: kleiner Hinweis.
+
+### Wie Jesus widerstand – genauer Kontrast
+- Im Englischen steht: "Jesus was led by the Spirit into the wilderness and tempted after forty days of fasting: to satisfy his hunger, to test God, and to gain the world by worshipping Satan." Und: "He did not argue with the devil or rely on his feelings." Weiter: "Jesus stood in a wilderness with none."
+- Problem: Hunger zu stillen ist für sich keine Sünde. Die Versuchung bestand darin, auf Satans Forderung hin als Sohn Gottes eigenmächtig für sich zu handeln, statt dem Vater zu vertrauen. Lukas 4,2 und Markus 1,13 erwähnen die Versuchung während der vierzig Tage; Matthäus berichtet danach die drei Versuchungen. Über Jesu innere Gefühle sagt der Text wenig; der Gegensatz zwischen Gefühlen und Schrift ist eine Anwendung. In der Wüste hatte Jesus nicht buchstäblich keinerlei Versorgung; die Engel dienten ihm nach der Versuchung. Der Vergleich Adam/Israel/Christus ist im Zusammenhang von Römer 5 und dem Gebrauch des fünften Buches Mose tragfähig. Christi Sieg ist zunächst sein rettendes Werk als der gehorsame Sohn, nicht bloss eine erlernbare Technik.
+- Beleg: Matthäus 4,1–11; Markus 1,13; Lukas 4,1–13; 5. Mose 8,2–3; Römer 5,18–19.
+- Vorschlag EN: Jesus was tempted in the wilderness during forty days of deprivation. In his hunger the tempter challenged him to use his power for himself rather than trust his Father. Jesus answered each recorded challenge from Scripture and obeyed his Father. His victory belongs to us through faith; his trust and obedience also show us how to resist.
+- Vorschlag DE: Jesus wurde in der Wüste während vierzig Tagen der Entbehrung versucht. In seinem Hunger sollte er auf die Forderung des Versuchers hin seine Macht für sich gebrauchen, statt seinem Vater zu vertrauen. Auf jede geschilderte Herausforderung antwortete Jesus aus der Schrift und gehorchte seinem Vater. Sein Sieg gehört uns durch Glauben. Sein Vertrauen und Gehorsam zeigen uns auch, wie wir widerstehen können.
+- Gewicht: wichtig.
+
+### Versuchung ist nicht Sünde – entscheidende lehrmässige und seelsorgerliche Präzisierung
+- Im Englischen steht: "Feeling the pull of temptation is not the same as sinning. The sin comes when we entertain, welcome and act on the desire. That is a great comfort to sensitive consciences."
+- Problem: Äussere Versuchung, eine ungewollte aufdringliche Vorstellung, der normale Wunsch nach Nahrung oder Sicherheit und die in uns wohnende sündige Begierde dürfen nicht gleichgesetzt werden. Der englische Satz kann so verstanden werden, als sei jede böse Neigung moralisch neutral, solange wir nicht zustimmen oder handeln. Das widerspricht der reformierten Lehre (1689, 6.5; die verbleibende Verderbnis und ihre Regungen sind Sünde) und den Worten Jesu über das Herz (Matthäus 5,28). Jakobus 1,14–15 beschreibt die Entwicklung der Sünde, setzt aber nicht voraus, dass die böse Begierde davor unschuldig ist. Jesus hatte echte Versuchungen und natürliche menschliche Bedürfnisse, aber keine sündige Neigung. Auf der anderen Seite wäre es ebenso falsch, jede ungewollte Vorstellung oder jeden Schrecken vor einem Gedanken als Beweis einer sündigen Neigung zu behandeln. Die Stärke des Schuldgefühls entscheidet nichts über die tatsächliche Schuld. Der empfindliche Leser braucht die Unterscheidung und Christi Fürsprache, nicht einen neuen Test, ob er innerlich schon zugestimmt habe.
+- Beleg: Hebräer 4,15–16; Jakobus 1,13–15; Matthäus 4,1–11; 5,27–28; Römer 7,17–25; 1. Johannes 2,1–2; Bekenntnis von 1689, 6.5 und 8.2.
+- Vorschlag EN: Being tempted is not in itself the same as sinning. Jesus faced real temptation without sin or sinful desire. We, however, still have sinful desires, and even their first stirrings need Christ’s forgiveness; yielding to them can lead to further sin. Not every unwanted thought, image or feeling is a sinful desire or an act of consent. Do not spend your strength trying to measure the precise moment of consent. Turn to Christ, your compassionate high priest, and ask him for help to resist and to repent wherever you recognise sin.
+- Vorschlag DE: Versucht zu werden ist an sich nicht dasselbe wie zu sündigen. Jesus wurde wirklich versucht, doch in ihm war weder Sünde noch sündige Begierde. In uns dagegen wohnen noch sündige Neigungen. Schon ihre Regungen brauchen Christi Vergebung, und wenn wir ihnen nachgeben, kann daraus weitere Sünde erwachsen. Nicht jeder ungewollte Gedanke, jedes Bild oder Gefühl ist eine sündige Begierde oder ein Zeichen dafür, dass du ihr zugestimmt hast. Verbrauche deine Kraft nicht mit der Frage, in welchem Augenblick du zugestimmt haben könntest. Wende dich an Christus, deinen mitfühlenden Hohen Priester, und bitte ihn um Hilfe, zu widerstehen und dort umzukehren, wo du Sünde erkennst.
+- Gewicht: sehr wichtig. Diesen Absatz würde ich vor der Veröffentlichung zwingend überarbeiten.
+
+### Gott zeigt einen Ausweg – 1. Korinther 10,12–13
+- Im Englischen steht: "None is irresistible. And God always provides a way out."
+- Problem: Gottes Treue ist der Grund der Zusage. Im unmittelbaren Kontext geht es um die Warnung vor Israels Sünden und insbesondere vor Götzendienst (10,14). Der Ausgang bedeutet nach dem letzten Halbsatz, dass der Gläubige die Versuchung ertragen kann, nicht zwangsläufig, dass sie sofort endet. Die Zusage darf weder zu einem Versprechen werden, dass Gott uns niemals mit Leid über unsere Kräfte hinaus konfrontiert (vgl. 2. Korinther 1,8), noch zu einem Schuldvorwurf gegen Menschen, die von anderen überwältigt oder genötigt werden. Versuchung und erlittene Gewalt sind nicht dasselbe.
+- Beleg: 1. Korinther 10,1–14; 2. Korinther 1,8–9.
+- Vorschlag EN: God is faithful: no temptation places us outside his help. He provides a way to endure it, sometimes by taking a concrete step away from the occasion of sin. This is not a promise that every form of suffering will be within our unaided strength or that temptation will cease immediately.
+- Vorschlag DE: Gott ist treu. Keine Versuchung führt uns ausserhalb seiner Hilfe. Er schenkt einen Weg, auf dem wir sie ertragen können, manchmal indem wir uns ganz konkret von einer Gelegenheit zur Sünde entfernen. Das ist keine Verheissung, dass wir jedes Leid aus eigener Kraft tragen können oder dass die Versuchung sofort aufhört.
+- Gewicht: wichtig.
+
+### Erkenne deine schwachen Momente – David
+- Im Englischen steht: "David fell when he stayed idle at home while his army was at war (2 Samuel 11:1)."
+- Problem: David blieb in Jerusalem, während Joab und das Heer kämpften. Der Text sagt nicht, dass er die ganze Zeit untätig war oder dass Untätigkeit die Ursache seines Falls war. Die erzählte Verantwortung des Königs und sein Machtmissbrauch verdienen Beachtung (siehe Teil 1).
+- Beleg: 2. Samuel 11,1–5; 12,7–9.
+- Vorschlag EN: David remained in Jerusalem while his army was at war, and there he abused his royal power (2 Samuel 11:1–5). We should not assume that we are safe from temptation in familiar surroundings.
+- Vorschlag DE: David blieb in Jerusalem, während sein Heer im Krieg war. Dort missbrauchte er seine königliche Macht (2. Samuel 11,1–5). Wir sollten nicht annehmen, dass wir in unserer vertrauten Umgebung vor Versuchung sicher sind.
+- Gewicht: wichtig.
+
+### Widerstehe und bete – Jakobus 4 und Kolosser 2
+- Im Englischen steht: "He cannot force a believer to sin. … He is a defeated enemy (Colossians 2:15)."
+- Problem: Die Herrschaft Christi und die Verantwortlichkeit des Menschen sind richtig betont. Jakobus 4,7 verbindet das Widerstehen ausdrücklich mit der Unterordnung unter Gott und 4,8–10 mit Umkehr und Demut. Kolosser 2,15 bezeugt Gottes Triumph über die Mächte in Christus, nicht deren völlige gegenwärtige Untätigkeit. Das ist im Abschnitt bereits richtig gesagt; die Verbindung mit Gottes Kraft könnte deutlicher werden.
+- Beleg: Jakobus 4,6–10; Kolosser 2,13–15; Epheser 6,10–18.
+- Vorschlag EN: The powers have been defeated through Christ’s cross, though the devil is still active. As we submit to God, we resist him in the strength the Lord supplies.
+- Vorschlag DE: Die Mächte sind durch Christi Kreuz besiegt, obwohl der Teufel noch am Werk ist. Indem wir uns Gott unterordnen, widerstehen wir ihm in der Kraft, die der Herr schenkt.
+- Gewicht: kleiner Hinweis.
+
+### Widerstehe und bete – die Jünger in Gethsemane
+- Im Englischen steht: "They slept, and fell."
+- Problem: Im erzählten Zusammenhang schliefen die Jünger und flohen später; Petrus verleugnete Jesus. Der Text legt nicht bei allen dieselbe Weise des Fallens oder eine einfache kausale Formel fest.
+- Beleg: Matthäus 26,40–46.56.69–75.
+- Vorschlag EN: The disciples slept instead of praying. Later they fled, and Peter denied his Lord.
+- Vorschlag DE: Die Jünger schliefen, statt zu beten. Später flohen sie, und Petrus verleugnete seinen Herrn.
+- Gewicht: kleiner Hinweis.
+
+### Was hier fehlt
+1. Die Hilfe des mitfühlenden Hohen Priesters gerade beim Überfall einer Versuchung.
+   - EN: When temptation takes you by surprise, you do not have to wait until you feel spiritually strong before turning to Jesus. He understands temptation and invites you to seek mercy and timely help. Run to him even if you cannot yet find words for your struggle.
+   - DE: Wenn dich eine Versuchung plötzlich trifft, musst du nicht warten, bis du dich geistlich stark fühlst, bevor du dich an Jesus wendest. Er kennt Versuchung und lädt dich ein, Barmherzigkeit und rechtzeitige Hilfe zu suchen. Flieh zu ihm, auch wenn du noch keine Worte für deinen Kampf findest.
+   - Beleg: Hebräer 2,18; 4,15–16.
+2. Eine klare Grenze für den Rat an Menschen mit Zwangsgedanken oder einem überempfindlichen Gewissen.
+   - EN: If unwanted thoughts lead you into endless checking, fear or repeated confession, do not try to resolve every uncertainty alone. Speak to a trustworthy pastor or biblical counsellor; persistent distress may also warrant a clinical assessment. Unwanted thoughts are not, by themselves, evidence that you intend to act on them.
+   - DE: Wenn ungewollte Gedanken dich in endlose Selbstprüfung, Angst oder wiederholtes Bekennen treiben, versuche nicht, jede Unsicherheit allein zu klären. Sprich mit einem vertrauenswürdigen Pastor oder biblischen Seelsorger. Bei anhaltender Belastung kann auch eine ärztliche Abklärung helfen. Ungewollte Gedanken sind für sich genommen kein Beweis dafür, dass du sie in die Tat umsetzen willst.
+3. Bei Joseph ausdrücklich entlasten, wer bedrängt wird.
+   - EN: Joseph was being pressured, and the wrongdoing of Potiphar’s wife was not his responsibility. If someone harasses or coerces you, their sin is not your fault. Seek safety and tell a trustworthy person; do not confuse being harmed with committing sin.
+   - DE: Joseph wurde bedrängt und trug keine Verantwortung für das Unrecht, das Potiphars Frau ihm antat. Wenn jemand dich belästigt oder unter Druck setzt, ist seine Sünde nicht deine Schuld. Suche Sicherheit und sprich mit einer vertrauenswürdigen Person. Verwechsle erlittenes Unrecht nicht mit eigener Sünde.
+   - Beleg: 1. Mose 39,7–20.
+
+**Umfang:** Die praktischen Beispiele sind hilfreich und nicht zu lang. Die drei Aussagen zur Widerstandskraft (keine Versuchung unwiderstehlich, Satan zwingt nicht, Ausweg) sollten klar in Gottes Treue und in Christus gründen. Im Abschnitt über das empfindliche Gewissen würde ich mehr Raum für Präzision einräumen. Keine Zitate ausserhalb der Schrift in Teil 3.
