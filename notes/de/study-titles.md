@@ -108,3 +108,5 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | already-not-yet * | Schon jetzt und noch nicht |
 | end-times * | Wenn Christus wiederkommt |
 | dispensational-distinctives * | Dispensationalismus verstehen |
+| attraction-conscience * | Schönheit sehen, mit reinem Gewissen leben |
+| anger * | Wenn der Zorn aufsteigt |
