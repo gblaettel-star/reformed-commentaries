@@ -381,3 +381,77 @@
 - Klare Grenzen und Schutz für Menschen, die geistliche Autorität missbraucht erlebt haben.
   - EN: Christ's authority is never a licence for church leaders to silence the vulnerable, conceal crimes or demand personal loyalty in place of faithfulness to his word. Where serious wrongdoing is alleged, it should be examined fairly, with protection for those at risk and appropriate involvement of civil authorities. The King's reputation is not defended by covering over sin.
   - DE: Christi Vollmacht gibt Gemeindeleitern niemals das Recht, Schutzbedürftige zum Schweigen zu bringen, Straftaten zu verbergen oder anstelle der Treue zu seinem Wort persönliche Gefolgschaft zu verlangen. Wird schweres Unrecht gemeldet, muss dies fair geprüft werden, unter Schutz der Gefährdeten und gegebenenfalls unter Einbezug der zuständigen Behörden. Das Ansehen des Königs wird nicht dadurch verteidigt, dass man Sünde verdeckt.
+
+## Teil 6 – Das Reich in seiner Vollendung
+
+### Kein Dasein ohne Leib
+- Im Englischen steht: The Bible’s final vision is not a disembodied heaven where souls float in eternal worship.
+- Problem: Der Kontrast zur endgültigen leiblichen Auferstehung ist sehr hilfreich. Es wäre aber schade, wenn der Zwischenzustand der verstorbenen Gläubigen bei Christus als unbiblisch wahrgenommen würde. Paulus erwartet unmittelbar nach dem Tod die Gemeinschaft mit Christus und zugleich die künftige Auferstehung des Leibes. Das eine steht nicht gegen das andere.
+- Beleg: Lukas 23,43; Philipper 1,21–23; 2. Korinther 5,1–8; 1. Korinther 15,42–57; Bekenntnis von 1689, Kap. 31.
+- Vorschlag EN: Believers who die are with Christ, but the Bible's final hope goes beyond this blessed intermediate state. When the Lord returns he will raise the dead, and his redeemed people will live bodily with him in the renewed creation.
+- Vorschlag DE: Die Gläubigen, die sterben, sind bei Christus. Doch die endgültige Hoffnung der Bibel reicht über diesen gesegneten Zwischenzustand hinaus. Wenn der Herr wiederkommt, wird er die Toten auferwecken, und sein erlöstes Volk wird leiblich bei ihm in der erneuerten Schöpfung leben.
+- Gewicht: wichtig
+
+### Von Grundlegung der Welt an bereitet
+- Im Englischen steht: It was prepared in the counsels of God before creation. ... And the King is recognised in the hungry, the thirsty, the stranger and the prisoner.
+- Problem: Matthäus 25,34 sagt wörtlich von Grundlegung der Welt an, nicht vor Grundlegung der Welt. Gottes ewiger Gnadenratschluss ist trotzdem biblisch begründet (Epheser 1,4). In Vers 40 ist ausserdem die Auslegung von ‹diesen meinen geringsten Brüdern› umstritten. Manche verstehen alle Bedürftigen, andere besonders Jesu Jünger, etwa die ausgesandten und verfolgten Boten. Matthäus 10,40–42 und 12,49–50 sprechen deutlich für einen besonderen Bezug auf die Jünger. Unabhängig von der Detailauslegung ist die Sorge um Bedürftige umfassend geboten. Das tätige Erbarmen ist ferner nicht die verdienstliche Grundlage des ewigen Lebens, sondern Frucht und sichtbarer Erweis des Glaubens; auch das Gericht über die Böcke gehört zur Stelle.
+- Beleg: Matthäus 25,31–46; 10,40–42; 12,49–50; Epheser 1,4; 2,8–10; Galater 6,10.
+- Vorschlag EN: This kingdom was prepared for God's people from the foundation of the world. In the parable the King identifies himself with the least of his brothers. Many understand this particularly of his disciples, especially the vulnerable messengers of the gospel; others understand it more broadly of all people in need. In either case those who receive his grace are called to show practical mercy, which testifies to the reality of their faith rather than earning their inheritance.
+- Vorschlag DE: Dieses Reich war Gottes Volk von Grundlegung der Welt an bereitet. Im Gleichnis verbindet sich der König mit den geringsten seiner Brüder. Viele verstehen darunter besonders seine Jünger, vor allem die verletzlichen Boten des Evangeliums. Andere beziehen es umfassender auf alle Menschen in Not. In jedem Fall sollen Menschen, die Gottes Gnade empfangen haben, praktische Barmherzigkeit üben. Sie bezeugt die Wirklichkeit ihres Glaubens, verdient aber nicht ihr Erbe.
+- Gewicht: wichtig
+
+### Gott alles in allem
+- Im Englischen steht: This is not the Son ceasing to be King, but the completion of his work as Mediator.
+- Problem: Die Formulierung ist gut und trinitätstheologisch bedeutsam. Gerade weil Vers 28 auch von der Unterordnung des Sohnes spricht, sollte ausdrücklich ergänzt werden, dass Paulus damit keine geringere Gottheit des Sohnes meint. Die Aussage betrifft die heilsgeschichtliche Aufgabe des menschgewordenen Sohnes als Mittler. In der Offenbarung teilen Gott und das Lamm den Thron. Eine weitere Präzisierung: ‹Every rival power ... has been put under his feet› beschreibt hier die Zukunft, nicht eine bereits abgeschlossene Beseitigung aller Feinde.
+- Beleg: 1. Korinther 15,20–28; Johannes 1,1–3; Philipper 2,6–11; Offenbarung 22,1–5; Bekenntnis von 1689, Kap. 2.3 und 8.
+- Vorschlag EN: When Christ has finally defeated every enemy, he will hand the kingdom to the Father as the incarnate Mediator whose redeeming mission is accomplished. This does not make the Son less divine than the Father or mean that his eternal kingship comes to an end. The throne of God and of the Lamb will stand for ever.
+- Vorschlag DE: Wenn Christus endgültig jeden Feind besiegt hat, wird er als menschgewordener Mittler, dessen Erlösungswerk vollendet ist, das Reich dem Vater übergeben. Das bedeutet weder, dass der Sohn weniger Gott wäre als der Vater, noch dass seine ewige Königsherrschaft endet. Der Thron Gottes und des Lammes wird ewig bestehen.
+- Gewicht: wichtig
+
+### Alles wird neu
+- Im Englischen steht: Not “all new things,” replacing creation with something else, but “all things new,” the renewal of what God made, loved and called very good.
+- Problem: Die Wortstellung von Offenbarung 21,5 (griechisch kaina poiō panta, alles neu machen) trägt keine strikte Gegenüberstellung allein. Kainos kann qualitative Neuheit bezeichnen, aber aus dem Adjektiv oder der Wortstellung lässt sich nicht abschliessend bestimmen, welche Kontinuität zwischen alter und neuer Schöpfung besteht. Die wichtigere Begründung der hier vertretenen Erneuerung ist Römer 8,19–23: Gerade die geknechtete Schöpfung wird befreit. Auch 2. Petrus 3 nennt einen tiefgreifenden Untergang bzw. das Gericht durch Feuer; die Elberfelder 1905 liest in Vers 10, dass die Erde und ihre Werke verbrannt werden. Die neueren kritischen Textausgaben weisen an dieser Stelle eine schwierige alternative Überlieferung auf. Die Erneuerung ist nicht bloss eine geringfügige Reparatur. Sie ist eine alles umfassende Umgestaltung durch Gottes Macht.
+- Beleg: Offenbarung 21,1–5; Römer 8,19–23; 2. Petrus 3,5–13; 1. Korinther 15,35–49.
+- Vorschlag EN: God promises to make all things new. We understand this not as abandoning his creation but as its radical purification and renewal: the creation that now groans will itself be set free from decay. That hope must also take seriously Peter's description of the coming judgement and the profound transformation of the existing world.
+- Vorschlag DE: Gott verspricht, alles neu zu machen. Wir verstehen dies nicht als Preisgabe seiner Schöpfung, sondern als ihre tiefgreifende Reinigung und Erneuerung. Gerade die Schöpfung, die jetzt seufzt, wird von der Vergänglichkeit befreit. Diese Hoffnung muss auch ernst nehmen, was Petrus über das kommende Gericht und die tiefgreifende Umgestaltung der jetzigen Welt sagt.
+- Gewicht: wichtig
+
+### Keine verschlüsselte Geschichte über die Weltpolitik
+- Im Englischen steht: the tree of life bearing fruit for the healing of the nations.
+- Problem: Offenbarung 22,2 nennt einerseits die Früchte in jedem Monat und andererseits ausdrücklich die Blätter zur Heilung der Völker. Das Bild wird ungenau wiedergegeben. Zudem spricht die Offenbarung zu sieben konkreten Gemeinden, die verschiedenen Formen von Druck, Verführung und Selbstzufriedenheit ausgesetzt waren. Die Aussage über ihre gesamte Leserschaft als eine Gemeinde unter Druck ist entsprechend zu präzisieren.
+- Beleg: Offenbarung 2–3; 22,1–5.
+- Vorschlag EN: The river of life flows from the throne, and the tree of life bears fruit, its leaves for the healing of the nations. Revelation addressed churches facing persecution and the temptations of idolatry, compromise and complacency.
+- Vorschlag DE: Der Strom des Lebens fliesst vom Thron aus, und der Baum des Lebens trägt Frucht. Seine Blätter dienen zur Heilung der Völker. Die Offenbarung richtete sich an Gemeinden, die unter Verfolgung litten oder von Götzendienst, Anpassung und Selbstzufriedenheit bedroht waren.
+- Gewicht: kleiner Hinweis
+
+### Gnade stellt die Schöpfung wieder her
+- Im Englischen steht: Anthony Hoekema’s The Bible and the Future shows that the new creation is not the destruction of the present creation but its renewal, with the same continuity as between Jesus’ body before and after his resurrection. ... Nothing good will be lost.
+- Problem: Hoekemas Werktitel und seine Sicht der Ekklesiologie und Eschatologie mit einer erneuerten Erde sind plausibel und gut belegt; das genaue Vergleichsargument wird am besten mit der konkreten Seitenangabe aus seinem Kapitel über die neue Erde belegt. Die Kontinuität zwischen Jesu begrabenem und auferstandenem Leib bietet ein gutes biblisches Bild, darf aber nicht bis in alle Einzelheiten auf die Schöpfung übertragen werden. ‹Nothing good will be lost› ist als Ausdruck der Hoffnung schön, ist jedoch keine ausdrückliche Verheissung, dass jedes gute irdische Werk, jede Kulturleistung oder jede uns kostbare gegenwärtige Sache in derselben Gestalt erhalten bleiben wird. In 1. Korinther 15,58 geht es besonders um die Mühe im Werk des Herrn; der Vers begründet nicht jede konkrete These über den Fortbestand von Arbeitsergebnissen.
+- Beleg: Römer 8,19–23; Lukas 24,36–43; 1. Korinther 15,35–58; Anthony A. Hoekema, The Bible and the Future (1979), Kap. 20, The New Earth; https://www.logos.com/product/45862/the-bible-and-the-future
+- Vorschlag EN: God will redeem the creation he made, and the resurrection of Jesus gives us grounds for believing in both continuity and glorious transformation. We do not know which of our present works or possessions will remain in the same form. But we do know that nothing done faithfully in the Lord is in vain.
+- Vorschlag DE: Gott wird die Schöpfung erlösen, die er geschaffen hat. Jesu Auferstehung gibt uns Grund, sowohl mit Kontinuität als auch mit einer herrlichen Umgestaltung zu rechnen. Wir wissen nicht, welche unserer gegenwärtigen Werke oder Besitztümer in derselben Gestalt erhalten bleiben werden. Aber wir wissen, dass nichts vergeblich ist, was wir in Treue zum Herrn tun.
+- Gewicht: wichtig
+
+### Gnade stellt die Schöpfung wieder her – Bavinck
+- Im Englischen steht: Herman Bavinck summed it up: grace restores nature.
+- Problem: Der Satz ist eine sachlich zutreffende Kurzfassung eines zentralen Gedankens Bavincks. Bavinck beschreibt Gnade als eine von Gott gewirkte Wiederherstellung und Erneuerung der durch die Sünde verdorbenen Schöpfung. Auch betont er ihre Vollendung in der Herrlichkeit. Ohne genaue Fundstelle sollte die Kurzform nicht als wörtlicher Bavinck-Ausspruch ausgegeben werden.
+- Beleg: Herman Bavinck, The Catholicity of Christianity and the Church (1888), englische Übersetzung in Calvin Theological Journal 27 (1992), https://bavinckinstitute.org/wp-content/uploads/2010/05/Bavinck_Catholicity_CTJ27.pdf ; Reformed Dogmatics, Bd. 3, §43, https://www.uecf.net/books/reformed-dogmatics-bavinck-vol-3/chapter9.html
+- Vorschlag EN: A central theme in Herman Bavinck's theology is that grace restores nature: God does not discard what he created but redeems it and brings it to glory.
+- Vorschlag DE: Ein zentraler Gedanke in Herman Bavincks Theologie lautet, dass die Gnade die Schöpfung wiederherstellt. Gott gibt nicht preis, was er geschaffen hat, sondern erlöst es und führt es zur Herrlichkeit.
+- Gewicht: kleiner Hinweis
+
+### Komm, Herr Jesus
+- Im Englischen steht: The last prayer in the Bible is the church’s oldest cry: “Come, Lord Jesus!” ... It has been prayed ... by believers in the catacombs.
+- Problem: Maranatha ist tatsächlich eine sehr frühe aramäische Formel, bezeugt in 1. Korinther 16,22 und Didache 10,6. Je nach Worttrennung kann sie als Bitte ‹Unser Herr, komm!› oder als Aussage ‹Unser Herr ist gekommen› verstanden werden. Offenbarung 22,20 stützt die Deutung als Gebet um Jesu Wiederkunft. ‹The oldest cry› ist nicht belegbar, ebenso wenig habe ich für die konkrete Erwähnung der Katakomben einen sicheren historischen Beleg für dieses Gebet gefunden. In der Offenbarung folgt ausserdem auf das Gebet noch ein Gnadensegenswunsch (Verse 20–21).
+- Beleg: 1. Korinther 16,22; Offenbarung 22,20–21; Didache 10,6; C. F. D. Moule, A reconsideration of the context of maranatha, in Essays in New Testament Interpretation, S. 222–226, https://doi.org/10.1017/CBO9780511897160.016
+- Vorschlag EN: Near the Bible's close we hear a prayer which echoes one of the earliest Christian acclamations. Paul preserves the Aramaic Maranatha, commonly understood as a plea for our Lord to come. Across the centuries suffering Christians have shared this longing for their risen King.
+- Vorschlag DE: Gegen Ende der Bibel hören wir ein Gebet, in dem einer der frühesten überlieferten Rufe der Christenheit anklingt. Paulus überliefert das aramäische Maranatha, das gewöhnlich als Bitte um das Kommen unseres Herrn verstanden wird. Durch die Jahrhunderte hindurch haben leidende Christen diese Sehnsucht nach ihrem auferstandenen König geteilt.
+- Gewicht: kleiner Hinweis
+
+### Was hier fehlt
+- Die herrliche Vollendung des Reiches ist mit der Auferstehung der Toten und dem letzten Gericht verbunden. Das ist keine Nebensache.
+  - EN: When Jesus returns, the dead will rise and all will stand before him. His redeemed people will receive eternal life in his renewed creation, while those who persist in rejecting him will face his righteous judgement. The invitation to enter his kingdom by repentance and faith is therefore urgent as well as gracious.
+  - DE: Wenn Jesus wiederkommt, werden die Toten auferstehen, und alle werden vor ihm stehen. Sein erlöstes Volk wird das ewige Leben in seiner erneuerten Schöpfung empfangen. Wer ihn weiterhin verwirft, wird vor seinem gerechten Gericht stehen. Die Einladung, durch Umkehr und Glauben in sein Reich zu kommen, ist deshalb ebenso dringlich wie gnädig.
+- Den Trost für Menschen mit schweren körperlichen Einschränkungen persönlich ausdrücken.
+  - EN: Perhaps a sick or ageing body now limits nearly everything you long to do. Your body is not a useless shell that God intends to throw away. Christ's bodily resurrection assures those who belong to him that their bodies too will be raised to a life no longer ruled by decay, pain or death.
+  - DE: Vielleicht schränkt ein kranker oder alternder Leib inzwischen fast alles ein, was du gerne tun würdest. Dein Leib ist keine nutzlose Hülle, die Gott wegwerfen möchte. Christi leibliche Auferstehung versichert allen, die zu ihm gehören, dass auch ihr Leib zu einem Leben auferweckt wird, über das Verfall, Schmerz und Tod nicht mehr herrschen.
