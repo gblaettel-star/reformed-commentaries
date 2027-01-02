@@ -443,3 +443,80 @@
    - DE: Wenn dir jemand seinen Kampf anvertraut, höre zuerst zu, bevor du Rat gibst. Frag, wie du helfen kannst, bete mit dem Menschen und frag später nach. Wenn das Bekenntnis Unrecht gegenüber anderen offenlegt, gehört es zur liebevollen Fürsorge, ihre Sicherheit an erste Stelle zu setzen.
 
 **Umfang:** Keine wesentliche Kürzung; der Schutz vor Missbrauch verdient den zusätzlichen Raum. Die Zitat-Auslassungen und französischen Binnenanführungszeichen in Hebräer 3,13 folgen der deutschen Formvorgabe; keine Wörter verändert. Der 1. Korinther 15,33 entnommene Ausdruck ‹Verkehr› bedeutet hier Umgang mit anderen. Keine historischen Personenzitate ausserhalb der Schrift.
+
+## Teil 6 – Wenn du fällst
+
+### Kehr rasch zurück – Fürsprecher und Sühnung
+- Im Englischen steht: "Jesus stands before the Father for us, and his sacrifice turns away God’s wrath. … The way back is always open."
+- Befund: Die Aussage ist im Zusammenhang von 1. Johannes 1,7–2,2 gut. Christus ist Fürsprecher und Sühnung; die zwei Aspekte sind beide wichtig. Für die reformierte Sicht ist es wichtig, die Fürsprache nicht als erneutes tägliches Sühnopfer zu verstehen. Das Opfer ist einmalig und vollendet; Christi gegenwärtige Fürsprache gründet darauf. Der ausgelassene Schlussteil von 2,2 hat eine eigene Auslegungsfrage (Umfang der Sühnung), die hier nicht behandelt wird; die Auslassung ist sachlich vertretbar, wenn klar ist, dass nur der für diesen Abschnitt relevante Ausschnitt zitiert wird.
+- Beleg: 1. Johannes 2,1–2; Römer 8,33–34; Hebräer 7,25–27; 10,10–14.
+- Vorschlag EN: Christ’s once-for-all sacrifice has dealt with our guilt. On that finished work he intercedes for us before the Father, so the believer who sins need not hide but can return in repentance and faith.
+- Vorschlag DE: Christi einmaliges Opfer hat unsere Schuld gesühnt. Auf der Grundlage dieses vollendeten Werkes tritt er beim Vater für uns ein. Darum muss der Gläubige, der sündigt, sich nicht verstecken, sondern darf in Busse und Glauben zurückkehren.
+- Gewicht: kleiner Hinweis.
+
+### Bekenne ehrlich – Psalm 51 und die Menschen, denen David Unrecht tat
+- Im Englischen steht: "Psalm 51, David’s prayer after his sin with Bathsheba, is the great model of repentance." Das Zitat schliesst die Worte "Against you, you only, have I sinned" ein.
+- Problem: David stand als König in einer Machtposition. 2. Samuel 11,4 sagt, dass er Bathseba holen liess und zu ihr einging, nicht, ob sie zustimmte. ‹Sin with Bathsheba› kann gemeinsame Schuld suggerieren. David tat Bathseba und Uria schwerstes Unrecht; die Worte gegen dich allein dürfen deshalb nicht so verstanden werden, als gäbe es keine Schuld gegenüber ihnen. Jede Sünde ist letztlich Auflehnung gegen Gott. Der Psalm bittet selbst um Befreiung von Blutschuld (51,14 nach der bereitgestellten Zählung). Nathans Anklage spricht sowohl vom Verachten Gottes als auch vom Töten Urias. Bekenntnis vor Gott ersetzt keine Verantwortung gegenüber Menschen.
+- Beleg: 2. Samuel 11,2–5.14–17; 12,7–13; Psalm 51,3–4.14; Matthäus 5,23–24.
+- Vorschlag EN: Psalm 51 records David’s repentance after he abused his royal power, took Bathsheba and caused Uriah’s death. His confession that he sinned against God expresses the ultimate gravity of his wrongdoing; it does not erase his grave guilt against the people he harmed. Genuine repentance acknowledges both.
+- Vorschlag DE: Psalm 51 hält Davids Busse fest, nachdem er seine königliche Macht missbraucht, Bathseba zu sich geholt und Urias Tod herbeigeführt hatte. Sein Bekenntnis, gegen Gott gesündigt zu haben, drückt aus, wie schwer sein Unrecht letztlich wiegt. Es hebt seine schwere Schuld gegenüber den Menschen, denen er geschadet hat, nicht auf. Wahre Busse bekennt beides.
+- Gewicht: sehr wichtig.
+
+### Vertraue auf Gottes Vergebung / Trauer, die zur Umkehr führt
+- Im Englischen steht: "Repentance does not end in shame but in renewed joy." Weiter: "Worldly grief is sorry about the consequences … Godly grief is sorry for offending God, and it turns back to him."
+- Problem: Das Ziel wiederhergestellter Freude ist biblisch, aber ihre Wahrnehmung kann auf sich warten lassen. In 2. Korinther 7 geht es um die Reaktion der Gemeinde auf den schmerzlichen Brief des Paulus; Vers 11 nennt konkrete Früchte. Die beiden Arten von Betrübnis unterscheiden sich in ihrer Richtung und Frucht, nicht schlicht darin, ob die Person auch um Folgen oder Ansehen besorgt ist. Reue über geschädigte Mitmenschen gehört gerade zur Umkehr. Ein sensibles Gewissen soll nicht prüfen müssen, ob es eine bestimmte Intensität reiner Trauer empfindet.
+- Beleg: Psalm 51,12; 2. Korinther 7,8–11; Lukas 19,8; Römer 8,1.
+- Vorschlag EN: Repentance turns us back to God, even when joy takes time to return. Godly grief does not ignore the damage done to others; it leads us to acknowledge the wrong and change direction. Trust Christ rather than measuring the purity or intensity of your sorrow.
+- Vorschlag DE: Busse führt uns zu Gott zurück, auch wenn es eine Weile dauert, bis die Freude wiederkehrt. Gott gemässe Betrübnis übergeht den Schaden bei anderen nicht. Sie führt uns dazu, das Unrecht anzuerkennen und umzukehren. Vertraue Christus, statt Reinheit und Stärke deiner Trauer zu messen.
+- Gewicht: wichtig.
+
+### Steh wieder auf – Sprüche und Micha
+- Im Englischen steht: "seven times suggests many falls, and God raises his people up each time." Und: "this is a fall caused by sin, and still the one who confesses looks to God to raise him."
+- Befund: Die Vorlage unterscheidet erfreulicherweise den Kontext von Sprüche 24,15–16 (Not, Bedrängnis, nicht primär moralische Fehltritte). Ein Spruch ist keine Garantie, dass sich jede Not schon in diesem Leben wunschgemäss auflöst. Micha 7,7–10 ist zudem eine prophetische, gemeinschaftliche Stimme des gedemütigten Gottesvolks angesichts Gericht und Hoffnung auf Gottes Rechtsschaffen, nicht ursprünglich ein privates Tagebuch. Die Anwendung auf persönliche Busse ist gut, sollte als Anwendung erkennbar sein.
+- Beleg: Sprüche 24,15–16; Micha 7,7–10.18–20.
+- Vorschlag EN: Proverbs describes the righteous rising again after calamity. Micah speaks for God’s chastened people, confessing sin and looking to God for vindication. Both passages encourage us, by application, not to lose hope when we fall, while not promising immediate relief from every consequence.
+- Vorschlag DE: Die Sprüche beschreiben, wie der Gerechte nach Bedrängnis wieder aufsteht. Micha spricht für Gottes gedemütigtes Volk, das seine Sünde bekennt und auf Gottes Rechtsschaffen hofft. Beide Texte machen uns Mut, nach einem Fall die Hoffnung nicht zu verlieren, ohne eine sofortige Befreiung von sämtlichen Folgen zu verheissen.
+- Gewicht: kleiner Hinweis.
+
+### Jesus betete für Petrus
+- Im Englischen steht: "After the resurrection he restored Peter publicly, and Peter’s fall became part of his ministry to others."
+- Problem: Johannes 21,15–19 erzählt die dreifache Frage und Beauftragung am See in Anwesenheit anderer Jünger, nicht eine öffentliche Amtswiedereinsetzung vor der ganzen Gemeinde. Lukas 22,32 verbindet klar Wiederherstellung mit Stärkung der Brüder; die konkrete Art, wie Petrus dies später aus seinem Versagen heraus tat, wird nicht detailliert erzählt. Auch ist die einzigartige apostolische Beauftragung des Petrus keine automatische Zusage, dass jeder gefallene Leiter wieder in sein Amt eingesetzt werden müsse, insbesondere nicht bei Missbrauch.
+- Beleg: Lukas 22,31–34; Johannes 21,15–19; 1. Petrus 5,1–3; 1. Timotheus 3,1–7.
+- Vorschlag EN: After the resurrection Jesus renewed Peter’s commission in the presence of other disciples. His earlier command to strengthen his brothers reminds us that restored believers can encourage others. This is not a promise of automatic reinstatement to church leadership.
+- Vorschlag DE: Nach seiner Auferstehung erneuerte Jesus in Gegenwart anderer Jünger den Auftrag an Petrus. Sein früherer Auftrag, die Brüder zu stärken, erinnert uns daran, dass wiederhergestellte Gläubige andere ermutigen können. Das ist keine Zusage einer automatischen Rückkehr in ein Leitungsamt.
+- Gewicht: wichtig.
+
+### Mach Schaden gut und lerne daraus – Wiederholung der Schutzgrenze
+- Im Englischen steht: "Where our sin has harmed others, repentance includes confessing to them and, where possible, making restitution."
+- Problem: Der wichtige Vorbehalt aus Teil 5 fehlt hier. Ein Täter könnte dieses Gebot isoliert lesen und meinen, er müsse die betroffene Person nun direkt aufsuchen. Wiedergutmachung soll den Geschädigten schützen und ihm dienen, nicht primär das Gewissen des Täters erleichtern. Bei schwerem Unrecht gehört zur Umkehr, die Polizei und zuständige Schutzstellen einzubeziehen und rechtliche sowie gemeindliche Folgen zu akzeptieren.
+- Beleg: Lukas 19,8; Römer 13,1–4; vgl. Teil 5.
+- Vorschlag EN: Repentance takes responsibility for harm and seeks restitution where possible and safe. In cases of abuse, do not approach the person harmed to confess or seek reconciliation; follow safeguarding and legal processes and respect their boundaries.
+- Vorschlag DE: Busse übernimmt Verantwortung für den verursachten Schaden und sucht, soweit möglich und sicher, Wiedergutmachung. Suche bei Missbrauch die betroffene Person nicht auf, um zu bekennen oder Versöhnung zu suchen. Halte dich an Schutzmassnahmen und rechtliche Verfahren und respektiere ihre Grenzen.
+- Gewicht: sehr wichtig.
+
+### Mach Schaden gut und lerne daraus – Rückfall und Sucht
+- Im Englischen steht: "A Christian who has been free from drinking for two years relapses after a bad week."
+- Problem: Das fiktive Beispiel ist tröstlich, aber ein Rückfall bei einer Alkoholsucht kann zusätzlich körperliche, psychische und soziale Faktoren aufweisen. Gebet, Bekenntnis und die Begleitung sind wertvoll, können jedoch eine fachliche Abklärung und geeignete Behandlung nicht ersetzen. Weder ein Rückfall noch seine Häufigkeit ist für sich ein Urteil über die Echtheit des Glaubens. Der Betroffene soll sich nicht mit gefährlichen oder überfordernden Vorsätzen alleinlassen; bei akuter Gefahr ist unmittelbare medizinische Hilfe nötig.
+- Vorschlag EN: He also seeks help from his pastor or biblical counsellor and arranges appropriate medical or addiction-care support. He does not treat professional help as a failure of faith. If there is an immediate medical danger, he seeks urgent care.
+- Vorschlag DE: Er sucht auch Hilfe bei seinem Pastor oder einem biblischen Seelsorger und lässt sich ärztlich oder durch eine Suchtfachstelle beraten. Fachliche Hilfe ist für ihn kein Zeichen mangelnden Glaubens. Bei unmittelbarer gesundheitlicher Gefahr sucht er sofort medizinische Hilfe.
+- Gewicht: wichtig.
+
+### Heilsgewissheit und Gottes Erziehung – Hebräer 12
+- Im Englischen steht: "God sometimes disciplines his children after a fall, through consequences or hardship. It is not punishment but training, a sign of his love."
+- Problem: Hebräer 12,3–13 ermutigt eine leidende Gemeinde, Bedrängnis als väterliche Erziehung zu ertragen. Der Abschnitt erlaubt nicht, aus einem bestimmten Leiden auf eine konkrete Sünde zu schliessen. Es kann bei der Zucht durchaus schmerzhafte korrigierende Folgen geben; was für den Gerechtfertigten ausgeschlossen ist, ist die verdammende richterliche Strafe. Bei erlittenem Unrecht darf der Text nicht verwendet werden, um den Leidenden eine Schuld zuzuschreiben oder sie zum Verbleib in einer gefährlichen Situation anzuhalten.
+- Beleg: Hebräer 12,3–13; Johannes 9,1–3; Hiob 1–2; Römer 8,1; 1689, 11.5 und 17.3.
+- Vorschlag EN: God lovingly trains his children, sometimes allowing painful consequences of sin. This is not condemning punishment, and not every hardship is a correction for a particular sin. Do not assume that suffering reveals hidden guilt; look to the Father’s care amid it.
+- Vorschlag DE: Gott erzieht seine Kinder in Liebe und lässt manchmal schmerzhafte Folgen von Sünde zu. Das ist keine verdammende Strafe, und nicht jede Not ist Zucht für eine bestimmte Sünde. Schliess aus deinem Leid nicht auf verborgene Schuld, sondern vertraue mitten darin der Fürsorge des Vaters.
+- Gewicht: wichtig.
+
+### Was hier fehlt
+1. Eine ausdrückliche Antwort an jemanden, der seit Jahren gegen dieselbe Sünde kämpft und an seiner Rettung zweifelt.
+   - EN: If you have battled the same sin for years, do not make peace with it, but do not conclude from its persistence alone that Christ has rejected you. The believer’s hope rests on his finished work and his continuing intercession. Bring the struggle into the light, seek trusted help, and take the next step of repentance today. The Lord who calls you to holiness is the Lord who supplies your strength.
+   - DE: Wenn du seit Jahren gegen dieselbe Sünde kämpfst, finde dich nicht mit ihr ab. Schliesse aber nicht allein daraus, dass Christus dich verworfen habe. Die Hoffnung des Gläubigen ruht auf seinem vollendeten Werk und seiner bleibenden Fürsprache. Bring den Kampf ans Licht, suche vertrauenswürdige Hilfe und tu heute den nächsten Schritt der Umkehr. Der Herr, der dich zur Heiligkeit ruft, schenkt dir auch die Kraft dazu.
+   - Beleg: Römer 8,13.33–39; Philipper 1,6; 1. Johannes 2,1–2; 1689, 17.3; 18.4.
+2. Zum Schluss beide gefährlichen Irrwege nochmals unterscheiden.
+   - EN: Grace is not permission to stay in sin, and repentance is not a way to pay for sin. Christ has already borne the price. Return to him, accept whatever responsibility you must bear, and go forward trusting his mercy.
+   - DE: Gnade ist keine Erlaubnis, in der Sünde zu bleiben. Und Busse ist kein Mittel, selbst für die Sünde zu bezahlen. Christus hat den Preis bereits getragen. Kehr zu ihm zurück, übernimm die Verantwortung, die du tragen musst, und geh im Vertrauen auf sein Erbarmen weiter.
+   - Beleg: Römer 6,1–2; 8,1; 1. Johannes 2,1–2.
+
+**Form und Umfang:** Der letzte Teil ist knapp genug und endet mit konkreten Fragen; die zusätzliche Antwort für Menschen mit hartnäckiger Sünde ist wichtiger als eine Kürzung. Die Zählung in Psalm 51 folgt den gelieferten Stellen und der online zugänglichen Elberfelder 1905 mit dieser Zählweise (https://bibelvers.no/de/elberfelder_1905/psalms/51); andere deutsche Ausgaben zählen die Überschrift separat, daher vor Publikation ggf. das verwendete Ausgabenformat prüfen. Keine historischen Personenzitate ausserhalb der Schrift. Die Anmerkungen zur Missbrauchsgrenze aus Teil 5 sind auch hier anzuwenden.
