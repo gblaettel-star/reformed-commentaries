@@ -41,3 +41,25 @@ Die umfassende exegetische Prüfung (samt englischen Änderungsvorschlägen für
 
 **EN:** The question is not only what the word “law” means, but what it means to be “under” that law. A person may listen to what the Scriptures teach without standing in the same covenant relationship as their first hearers. The following units will show why Paul can say both that we are not under the law and that we must take God’s commands seriously.
 **DE:** Die Frage lautet nicht nur, was das Wort Gesetz bedeutet, sondern auch, was es heisst, unter dem Gesetz zu stehen. Ein Mensch kann auf die Lehre der Schrift hören, ohne in derselben Bundesbeziehung zu stehen wie ihre ersten Hörer. In den nächsten Teilen werden wir sehen, warum Paulus sagen kann, dass wir nicht unter Gesetz sind und Gottes Gebote dennoch ernst nehmen sollen.
+
+## Teil 2 – Vor dem Sinai: Recht und Unrecht von Anfang an
+Die revidierte Fassung setzt die wichtigsten Einwände aus der Prüfung um (1. Mose 26,5, Römer 5,13–14, beide Deutungen von Römer 2,14–15 und Schöpfungsbegründung des Sabbats). Die Schlussfolgerung über die vor und ausserhalb Israels bezeugte sittliche Verantwortung ist gut begründet.
+### Übersetzungshinweis
+Römer 2,14–15 und Nehemia 9,14 sind an den Satzbau der Elberfelder angepasst. Die Worte «ihr Gewissen mitzeugt» sind dabei sinngemäss wiedergegeben; das Zitat über die Werke des Gesetzes bleibt genau. Josephs Worte «wider Gott sündigen» sind in der Frage zum Nachdenken als Sünde gegen Gott wiedergegeben.
+### Was hier fehlt
+**EN:** Conscience is a witness, not an infallible judge. It may accuse where God permits something, or excuse what God forbids. In bringing our conscience to Scripture we learn to distinguish his revealed will from our habits and fears (1 Corinthians 8:7–13; 4:4).
+**DE:** Das Gewissen ist ein Zeuge, aber kein unfehlbarer Richter. Es kann uns anklagen, wo Gott uns Freiheit lässt, oder entschuldigen, was Gott verbietet. An der Schrift lernen wir, Gottes offenbarten Willen von unseren Gewohnheiten und Ängsten zu unterscheiden (1. Korinther 8,7–13; 4,4).
+
+## Teil 3 – Sinai: Ein Bund mit einem geretteten Volk
+Die revidierte Fassung unterscheidet jetzt erfreulich deutlich zwischen nationaler Rettung und persönlichem Glauben, zwischen den Zehn Worten als Bundesurkunde und ihrem sittlichen Inhalt sowie zwischen Galater 5,3 und Jakobus 2,10–11.
+### Wo gehören die Zehn Gebote hin?
+- Im Englischen steht: God “wrote on the tablets the words of the covenant, the Ten Commandments” (Exodus 34:28).
+- Problem: Das handelnde Subjekt in 2. Mose 34,28 ist im unmittelbaren Zusammenhang nicht völlig eindeutig; Vers 27 richtet sich an Mose, Vers 28 beginnt mit seiner Anwesenheit bei Jehova. In 2. Mose 34,1 und 5. Mose 10,1–4 wird Gottes Schreiben ausdrücklich bezeugt. Die Hauptaussage ist klar, doch dieser einzelne Vers ist nicht der stärkste Beleg für den Handelnden.
+- Vorschlag EN: The tablets bore “the words of the covenant, the Ten Commandments” (Exodus 34:28).
+- Vorschlag DE: Auf den Tafeln standen die «Worte des Bundes, die zehn Worte» (2. Mose 34,28).
+- Gewicht: kleiner Hinweis.
+### Übersetzungshinweis
+Die Elberfelder nennt die Gebote in 5. Mose 4,13 ausdrücklich «die zehn Worte». Diesen Wortlaut habe ich beibehalten. Matthäus 23,23 unterscheidet «das Gericht und die Barmherzigkeit und den Glauben»; die deutsche Erklärung folgt diesem Wortlaut.
+### Was hier fehlt
+**EN:** God’s law was given to Israel in particular, but Israel was meant to display God’s wisdom among the nations (Deuteronomy 4:5–8). We should therefore neither remove the commands from their covenant setting nor assume that they had no teaching function for anyone outside it.
+**DE:** Gott gab sein Gesetz Israel im Besonderen, doch das Volk sollte seine Weisheit vor den anderen Völkern sichtbar machen (5. Mose 4,5–8). Wir sollten die Gebote deshalb weder aus ihrem Bundeszusammenhang lösen noch annehmen, dass sie Menschen ausserhalb Israels nichts zu lehren hatten.
