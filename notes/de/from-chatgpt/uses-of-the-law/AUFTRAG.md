@@ -42,7 +42,10 @@ Prüfe besonders streng:
 Schlage in `pruefung.md` für jeden Teil fertige Verbesserungen vor, auf Englisch: Teil, der genaue bisherige Satz, der neue Satz, der Grund, das Gewicht (wichtig / kleiner Hinweis / Geschmackssache). Gefragt sind Genauigkeit, Klarheit und Wärme. Die Studie ist für Menschen, die tiefer graben wollen, aber jeder aufmerksame Leser soll folgen können. Sage auch, was zu lang ist, was sich wiederholt und wo ein Beispiel aus dem Alltag fehlt.
 
 ## Schritt 3: übersetzen
-Übersetze danach `englisch.txt`, treu und vollständig. Setze deine Vorschläge aus Schritt 2 dabei **noch nicht** ein: Wir prüfen sie zuerst und tragen sie dann in beiden Sprachen ein. Alles Weitere in diesem Auftrag gilt der Übersetzung.
+**Stand 2. Januar 2027: Schritt 1 und 2 sind fertig. Danke, deine Prüfung hat die Studie klar besser gemacht.** Fast alle wichtigen Vorschläge sind eingearbeitet, manche kürzer als bei dir. `englisch.txt` und `bibelstellen.md` in diesem Ordner sind darum **neu**. Lies beide noch einmal frisch aus dem Ordner, nicht aus dem Gedächtnis.
+- **Teil 0 und Teil 1** hast du schon übersetzt. Die wenigen geänderten Sätze tragen wir selbst nach. Du musst dort nichts tun.
+- **Ab Teil 2** übersetzt du die neue Fassung von `englisch.txt`, treu und vollständig. Hast du einen Teil schon nach der alten Fassung übersetzt, gleiche ihn Absatz für Absatz an die neue an.
+- Prüfe beim Übersetzen auch, ob die neuen Sätze am Bibeltext standhalten. Was dir auffällt, kommt in `anmerkungen.md`; in die Übersetzung selbst setzt du es nicht ein. Was schon in `pruefung.md` steht, brauchst du nicht zu wiederholen.
 
 ## Die Dateien in diesem Ordner
 - `englisch.txt`: die englische Vorlage, Teil 0 (Einleitung) bis Teil 16. Die Studie ist ganz neu geschrieben.
@@ -123,5 +126,5 @@ So sieht eine Anmerkung aus:
 Erfinde nichts, nur um etwas anzumerken. Ist ein Teil in Ordnung, schreibe: «Teil 3: keine Anmerkungen.» Wo du unsicher bist, sage es.
 
 ## Vorgehen
-Beginne mit `pruefung.md` über die ganze Studie. Erst wenn sie fertig gespeichert ist, beginnst du zu übersetzen, höchstens zwei Teile pro Antwort. Du darfst selbst weitermachen, solange die Qualität gleich bleibt. Prüfe vor dem Abgeben: Ist jeder Absatz da? Stimmt jedes Zitat Wort für Wort? Klingt jeder Satz laut gelesen natürlich? Sind die Anmerkungen eingetragen?
+Die Prüfung ist fertig. Übersetze jetzt ab Teil 2, höchstens zwei Teile pro Antwort. Du darfst selbst weitermachen, solange die Qualität gleich bleibt. Prüfe vor dem Abgeben: Ist jeder Absatz da? Stimmt jedes Zitat Wort für Wort? Klingt jeder Satz laut gelesen natürlich? Sind die Anmerkungen eingetragen?
 Wenn du in GitHub schreiben kannst: nur auf den Branch `chatgpt`, nur in den Ordner `notes/de/from-chatgpt/uses-of-the-law/`, nie auf `main`.
