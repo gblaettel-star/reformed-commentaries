@@ -95,3 +95,54 @@
 ### Was hier fehlt
 - **EN:** In Revelation, reigning with Christ does not mean immunity from persecution. The souls John sees have suffered for their testimony, yet are alive with Christ. A grieving believer can take comfort that the Lord has not lost those who die trusting him.
 - **DE:** In der Offenbarung bedeutet das Regieren mit Christus nicht, von Verfolgung verschont zu bleiben. Die Menschen, deren Seelen Johannes sieht, haben um ihres Zeugnisses willen gelitten und leben doch bei Christus. Ein trauernder Gläubiger darf sich damit trösten, dass der Herr die Seinen nicht verloren hat, die im Vertrauen auf ihn sterben.
+
+## Teil 2 – Historischer Prämillennialismus
+
+### Die Sicht in Kürze
+- Im Englischen steht: “Justin Martyr, Irenaeus, Tertullian and Papias all held it … Israel has no separate programme.”
+- Problem: Die historischen Vorläufer sind gut bezeugt: Justin, *Dialog*, 80–81; Irenäus, *Gegen die Häresien*, V,32–36; Tertullian, *Gegen Marcion*, III,24; Papias bei Eusebius, *Kirchengeschichte*, III,39,12.13 (nur fragmentarisch erhalten und durch Eusebius berichtet). Sie waren keine Vertreter des modernen Systems in all seinen Einzelheiten. Ladd und Grudem sind moderne historische bzw. klassische Prämillennialisten (Grudem, *Systematic Theology*, Kap. 55). Ladd erwartete ausdrücklich eine künftige Rettung der ethnischen Israeliten und besondere heilsgeschichtliche Folgen für die Nationen: [“Israel and the Church”, Evangelical Quarterly 36/4 (1964), S. 206–213](https://gospelstudies.org.uk/biblicalstudies/pdf/eq/1964-4_206.pdf), besonders S. 211–213. Keine zwei Heilswege ist nicht dasselbe wie keine besondere Zukunft für Israel.
+- Vorschlag EN: “Historic premillennialism does not require two distinct peoples of God with separate destinies. Many historic premillennialists, including Ladd, expect a future large-scale salvation of ethnic Israel through faith in Christ.”
+- Vorschlag DE: «Der historische Prämillennialismus setzt nicht zwei getrennte Gottesvölker mit unterschiedlicher Bestimmung voraus. Viele historische Prämillennialisten, darunter Ladd, erwarten eine künftige Hinwendung vieler ethnischer Juden zu Christus im Glauben.»
+- Gewicht: wichtig.
+
+### Die Toten in Christus werden zuerst auferstehen
+- Im Englischen steht: “The premillennialist reads ‘first’ as meaning that this resurrection comes before another, the resurrection of the wicked, a thousand years later.”
+- Problem: Der unmittelbare Gegensatz in 1. Thessalonicher 4,15–17 ist eindeutig zwischen den verstorbenen und noch lebenden Christen. Auch ein sorgfältiger Prämillennialist kann das anerkennen und seine Überzeugung von zwei leiblichen Auferstehungen aus Offenbarung 20 begründen. Paulus behandelt hier überhaupt nicht den Zeitpunkt der Auferstehung der Gottlosen.
+- Vorschlag EN: “Some premillennialists take this passage in conjunction with Revelation 20 to describe the resurrection of believers before the resurrection of the wicked. On its own, ‘first’ in 1 Thessalonians 4 refers to the dead in Christ rising before the living are caught up.”
+- Vorschlag DE: «Manche Prämillennialisten verstehen diesen Abschnitt zusammen mit Offenbarung 20 als Beschreibung der Auferstehung der Gläubigen vor jener der Gottlosen. Für sich genommen bezieht sich ‹zuerst› in 1. Thessalonicher 4 darauf, dass die Toten in Christus auferstehen, bevor die Lebenden entrückt werden.»
+- Gewicht: wichtig.
+
+### Zwei Auferstehungen
+- Das Ladd-Argument ist korrekt und verdient dieses Gewicht. Die *Elberfelder 1905* lässt es jedoch weniger unmittelbar erkennen als die ESV: In V. 4 steht «sie lebten», in V. 5 «wurden nicht lebendig». Beide Male lautet das griechische Verb ezēsan. Das sollte ausdrücklich dazugesagt werden. Nicht unterschiedslos folgern, dass dasselbe Wort immer dieselbe Bedeutung haben muss; hier liegt die Stärke im unmittelbaren Zusammenhang und der Kontraststruktur.
+- Vorschlag EN: “The same Greek verb, ezēsan, occurs in both verses. Ladd argued that the immediate contrast favours the same kind of coming to life unless there is compelling contextual reason to distinguish them.”
+- Vorschlag DE: «In beiden Versen steht dasselbe griechische Verb, ezēsan. Ladd argumentierte, dass der unmittelbare Gegensatz für dieselbe Art des Lebendigwerdens spreche, sofern der Zusammenhang keinen zwingenden Grund für eine Unterscheidung gebe.»
+- Gewicht: wichtig.
+
+### Er muss herrschen, bis …
+- Im Englischen steht: “Premillennialists see an interval here … Paul goes on to say … pointing to the eternal state rather than a millennium.”
+- Problem: V. 28 beschreibt den endgültigen Zustand, auf den auch Prämillennialisten nach dem Millennium warten, und ist daher kein eigenes Argument gegen ihre Deutung. V. 23–24 (epeita, dann; eita, darauf) gibt die Reihenfolge, aber keine Dauer an. Die stärkere amillennialistische Antwort steht in V. 25–26 und 50–54: Christus herrscht bereits, und beim Empfang der Unvergänglichkeit und Unsterblichkeit wird der Sieg über den letzten Feind, den Tod, erfüllt. Prämillennialisten erwidern, dass der vollständige Todessieg erst nach der Auferstehung weiterer Toter erfolgt. Im Zusammenhang des Auferstehungskapitels ist der erste Einwand stark, aber nicht aus V. 28 allein zwingend.
+- Vorschlag EN: “Both views expect the final state of verse 28. The debate is whether Paul’s ‘then’ in verse 24 requires or merely permits an interval and whether the death-defeating resurrection of vv. 50–54 fits death continuing for another thousand years.”
+- Vorschlag DE: «Beide Sichtweisen erwarten den endgültigen Zustand aus V. 28. Umstritten ist, ob das ‹dann› in V. 24 einen Zwischenraum verlangt oder nur zulässt und ob zur den Tod besiegenden Auferstehung in V. 50–54 ein weiteres tausendjähriges Fortbestehen des Todes passt.»
+- Gewicht: wichtig.
+
+### Die Märtyrer erfahren Gottes Gerechtigkeit
+- Im Englischen steht: “Those who lost their heads to Rome’s executioners will reign with Christ.”
+- Problem: Offenbarung 20,4 schildert die um Jesu Zeugnisses willen Enthaupteten, benennt aber nicht die ausführenden Machthaber. Die römische Herrschaft ist ein sehr plausibler historischer Hintergrund; die Vision reicht zugleich über eine bestimmte historische Gruppe hinaus. Richard Bauckhams Argument ist sachlich stimmig (*The Theology of the Book of Revelation*, Abschnitt zum Millennium); er stellt die Umkehrung der Macht des Tieres durch die Herrschaft der Märtyrer in den Mittelpunkt.
+- Vorschlag EN: “Those who lost their lives for refusing the beast’s claim to rule will reign with Christ.”
+- Vorschlag DE: «Diejenigen, die ihr Leben verloren, weil sie den Herrschaftsanspruch des Tieres verweigerten, werden mit Christus regieren.»
+- Gewicht: kleiner Hinweis.
+
+### Der Unterschied zum Dispensationalismus / Was für viele an dieser Sicht überzeugend ist
+- Im Englischen steht: “There is no separate programme for ethnic Israel … There is no rebuilt temple … It was a simpler, more worshipful expectation than the later dispensational system.”
+- Problem: Nicht jeder historische Prämillennialist vertritt dieselbe Auffassung der Zukunft Israels oder des Tempels. Die vier Abgrenzungspunkte sind verbreitete Merkmale, nicht alles definierende Notwendigkeiten. «More worshipful» unterstellt Dispensationalisten geringere Anbetung; das ist unbelegt und widerspricht dem fairen Ton von Teil 3. Irenäus beschreibt das Millennium als Teil der Entfaltung der Erneuerung der geschaffenen Welt vor dem endgültigen Zustand, nicht zwingend als bereits vollständige Vollendung.
+- Vorschlag EN: “Typically, historic premillennialists reject a pre-tribulation rapture and do not require a separate national programme or restored sacrifices. The early hope was expressed in less elaborate chronological schemes than the later dispensational system.”
+- Vorschlag DE: «Historische Prämillennialisten lehnen gewöhnlich die Entrückung vor der Drangsal ab und setzen weder einen gesonderten nationalen Heilsplan noch wieder eingeführte Opfer voraus. Die frühe Hoffnung kam in weniger detaillierten zeitlichen Modellen zum Ausdruck als im späteren dispensationalistischen System.»
+- Gewicht: wichtig.
+- Ladds *The Blessed Hope* (1956) ist richtig zusammengefasst. *The Presence of the Future* (1974) behandelt vor allem die angebrochene und zukünftige Gottesherrschaft, nicht ausschliesslich die Verteidigung des Prämillennialismus.
+
+### Länge und Wiederholungen
+- Die Wiederholung von Offenbarung 20 ist notwendig. Der Unterschied zu Teil 3 wird verständlich; eine kurze schematische Übersicht (vier Modelle mit Wiederkunft und Millennium auf derselben Achse) könnte einem Anfänger helfen, die Reihenfolgen zu behalten. Nicht die Fruchtbarkeit der Hoffnung verschiedener Christen gegeneinander ausspielen.
+
+### Was hier fehlt
+- **EN:** A faithful reading of Revelation should not leave us merely debating the date of the martyrs’ vindication. It should remind us to follow the Lamb even when obedience is costly. The apparent victory of those who persecute the church will not be the final verdict.
+- **DE:** Eine treue Auslegung der Offenbarung sollte uns nicht einfach über den Zeitpunkt streiten lassen, an dem Gott den Märtyrern Recht verschafft. Sie erinnert uns daran, dem Lamm nachzufolgen, auch wenn der Gehorsam uns etwas kostet. Der scheinbare Sieg derer, die die Gemeinde verfolgen, wird nicht Gottes endgültiges Urteil sein.
