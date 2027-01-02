@@ -100,3 +100,68 @@
 - Sehnsucht und Leid:
   - EN: Loneliness and restlessness are not always the result of a particular sin you have committed. The whole creation bears the wounds of the fall. When you grieve or struggle, you may bring that pain to God without first having to explain it (Romans 8:22–26).
   - DE: Einsamkeit und innere Unruhe sind nicht immer die Folge einer bestimmten Sünde, die du begangen hast. Die ganze Schöpfung trägt die Wunden des Sündenfalls. Wenn du trauerst oder leidest, darfst du Gott deinen Schmerz bringen, ohne ihn zuerst erklären zu müssen (Römer 8,22–26).
+
+## Teil 2 – Ein Zelt in der Wüste
+### Gott will bei seinem Volk wohnen: Die Einrichtung
+- Im Englischen steht: The first was the Holy Place, with the lampstand, the table of bread and the altar of incense.
+- Problem: Die Beschreibung stimmt mit 2. Mose 30,6 und 40,26 überein. Ein aufmerksamer Leser von Hebräer 9,3–4 könnte jedoch meinen, der Räucheraltar habe im Allerheiligsten gestanden. Das griechische thymiaterion kann Räucheraltar oder Räuchergefäss bedeuten; auch ein dem Allerheiligsten zugeordneter, aber davor stehender Altar ist eine vertretene Erklärung. Wir sollten den Leser auf diese Spannung vorbereiten, ohne eine umstrittene Lösung als sicher auszugeben.
+- Beleg: 2. Mose 26,33–35; 30,1–10; 40,26–27; 3. Mose 16,12–13; Hebräer 9,3–4. Vgl. J. Paul Tanner, Hebrews 9:1–28 (https://paultanner.org/English%20Docs/Hebrews/Sess21.tea_Heb%209.1-28.pdf), für die Räuchergefäss-Lesart; Robert P. Gordon, Hebrews, S. 116 (https://www.sbl-site.org/wp-content/uploads/2025/01/Gordon_Hebrews.pdf), zur Zuordnung des Altars zum inneren Heiligtum.
+- Vorschlag EN: The altar of incense stood before the inner curtain (Exodus 30:6). Hebrews 9:4 closely associates a golden incense utensil with the Most Holy Place; the Greek may refer to the censer or to the altar connected with the inner sanctuary.
+- Vorschlag DE: Der Räucheraltar stand vor dem inneren Vorhang (2. Mose 30,6). Hebräer 9,4 verbindet ein goldenes Räuchergerät mit dem Allerheiligsten. Das griechische Wort kann das Räuchergefäss oder den dem inneren Heiligtum zugeordneten Räucheraltar meinen.
+- Gewicht: kleiner Hinweis
+### Gott will bei seinem Volk wohnen: Mischkan und Schechina
+- Im Englischen steht: The Hebrew word for tabernacle, mishkan, comes from the verb “to dwell”. Later Jewish teachers used a related word, Shekinah, for God’s dwelling presence, the glory that settled among his people.
+- Problem: Die Ableitung ist korrekt; Schechina ist kein biblisches Substantiv, sondern eine spätere jüdische Bezeichnung. Sie und die sichtbare Herrlichkeit in der Wolke sind jedoch nicht in jedem Zusammenhang gleichzusetzen.
+- Beleg: 2. Mose 25,8–9; 40,34–38. Die Wortfamilie schakan bezeichnet das Wohnen; Mischkan die Wohnung. Vgl. auch die spätere jüdische Verwendung in Mischna Avot 3,2.6.
+- Vorschlag EN: Later Jewish teachers coined the related term Shekinah for God's dwelling presence. Although the term itself is not biblical, the tabernacle narrative makes the reality of God's dwelling among his people unmistakable.
+- Vorschlag DE: Spätere jüdische Lehrer prägten das verwandte Wort Schechina für Gottes wohnende Gegenwart. Obwohl der Begriff selbst nicht in der Bibel steht, macht die Geschichte der Stiftshütte unmissverständlich deutlich, dass Gott mitten unter seinem Volk wohnte.
+- Gewicht: kleiner Hinweis
+### Das goldene Kalb und Moses Bitte: Was der Text erzählt
+- Im Englischen steht: They wanted a god they could see and handle and control.
+- Problem: Sichtbarkeit ist eine naheliegende Erklärung, Kontrolle eine Deutung, nicht die ausdrücklich genannte Motivation. Der Text erzählt ihre Ungeduld über Moses Ausbleiben und den Wunsch nach einem Gott, der ihnen vorausgeht. Aaron ruft sogar ein Fest für den Herrn aus. Die Vermischung vermeintlicher Verehrung des Herrn mit einem Götzen ist gerade die Warnung. Der englische Plural «gods» ist in der vorgegebenen Elberfelder mit dem Singular «einen Gott» wiederzugeben.
+- Beleg: 2. Mose 32,1–6.
+- Vorschlag EN: Impatient at Moses' absence, they demanded a visible god to go before them. Aaron even announced a feast to the LORD, as if God could be worshipped through an image of their own making.
+- Vorschlag DE: Ungeduldig über Moses Ausbleiben verlangten sie einen sichtbaren Gott, der ihnen vorausgehen sollte. Aaron kündigte sogar ein Fest für den Herrn an, als ob man Gott durch ein selbstgemachtes Bild verehren könnte.
+- Gewicht: wichtig
+### Das goldene Kalb und Moses Bitte: Die Reihenfolge
+- Im Englischen steht: Moses would not. He prayed, “If your presence will not go with me, do not bring us up from here” […] And God, in mercy, said yes: “My presence will go with you, and I will give you rest” (Exodus 33:14).
+- Problem: Vers 14 geht Moses Worten in Vers 15–16 voraus und antwortet zunächst auf seine Bitte in Vers 12–13. Mose bittet anschliessend darum, dass Gott mit dem ganzen Volk geht; auf diese Bitte antwortet Gott in Vers 17. Der Singular von Vers 14 und der Plural in Vers 15–16 unterstreichen seine Fürbitte für Israel. Auch das Gesetz unterscheidet Israel, vgl. 5. Mose 4,7–8; Gottes Gegenwart war nicht das einzige Unterscheidungsmerkmal, aber entscheidend.
+- Beleg: 2. Mose 33,12–17; 5. Mose 4,7–8.
+- Vorschlag EN: God assured Moses that his presence would go with him (Exodus 33:14). Moses pleaded that God would go with the whole people (verses 15–16). God granted that request too (verse 17). Without God's presence even the promised land would not be enough.
+- Vorschlag DE: Gott versicherte Mose, dass seine Gegenwart mit ihm gehen werde (2. Mose 33,14). Mose bat darum, dass Gott mit dem ganzen Volk mitziehe (Verse 15–16). Auch diese Bitte gewährte Gott (Vers 17). Ohne Gottes Gegenwart wäre selbst das verheissene Land nicht genug.
+- Gewicht: wichtig
+### Nahe bei Gott, aber nur durch Blut: Gottes Angesicht
+- Im Englischen steht: Moses asked to see God’s glory and was told, “you cannot see my face, for man shall not see me and live” (Exodus 33:20).
+- Problem: Kurz zuvor spricht Gott mit Mose «von Angesicht zu Angesicht» (Vers 11). Ein Leser könnte einen Widerspruch sehen. Vers 11 beschreibt die unmittelbare, vertraute Kommunikation; Vers 20 schliesst die unverhüllte Schau der göttlichen Herrlichkeit aus. Gott gewährt Mose dennoch eine begrenzte Offenbarung (Verse 21–23). Der Vorhang ist als kunstvoll gewebt beschrieben, nicht ausdrücklich als dick. «Only once a year» meint den jährlichen Versöhnungstag, nicht notwendig nur einen einzigen Eintritt an diesem Tag (3. Mose 16,12–16).
+- Beleg: 2. Mose 33,11.18–23; 26,31; 3. Mose 16,12–16.29–34; Hebräer 9,7.
+- Vorschlag EN: God spoke with Moses intimately, as one speaks with a friend (Exodus 33:11), yet Moses could not behold God's unveiled glory and live (verse 20). Even the high priest could enter the innermost sanctuary only on the annual Day of Atonement, and not without blood.
+- Vorschlag DE: Gott sprach mit Mose vertraut, wie man mit einem Freund spricht (2. Mose 33,11). Doch Mose konnte Gottes unverhüllte Herrlichkeit nicht sehen und dabei am Leben bleiben (Vers 20). Selbst der Hohepriester durfte nur am jährlichen Versöhnungstag ins Allerheiligste eintreten, und nicht ohne Blut.
+- Gewicht: wichtig
+### Nahe bei Gott, aber nur durch Blut: Die verschiedenen Opfer
+- Im Englischen steht: Every sacrifice at the altar said that the way to God is through a death in the place of the sinner.
+- Problem: Nicht jedes Opfer war ein stellvertretendes Todesopfer. Speisopfer waren unblutig, Friedensopfer konnten Dank, Gelübde und Gemeinschaft ausdrücken. Sogar beim Sündopfer war für Arme Mehl möglich (3. Mose 5,11–13). Der umfassende Zusammenhang von Blut und Sühne bleibt bestehen; Hebräer 9,22 sagt bewusst, dass fast alles mit Blut gereinigt wird. Die verschiedenen Opfer nicht auf einen einzigen Zweck zu reduzieren, macht die Bedeutung des Kreuzes reicher.
+- Beleg: 3. Mose 1–5; 7,11–18; 16; 17,11; Hebräer 9,22; 10,1–14.
+- Vorschlag EN: The sacrifices taught many things: thanksgiving, fellowship, consecration and atonement. Especially the sacrifices of atonement showed that sin cannot be overlooked and that access to God requires the cleansing he provides. They point us to Christ's death for sinners.
+- Vorschlag DE: Die Opfer lehrten vieles: Dank, Gemeinschaft, Hingabe und Sühne. Besonders die Sühneopfer zeigten, dass Sünde nicht einfach übergangen werden kann und der Zugang zu Gott die von ihm geschenkte Reinigung erfordert. Sie weisen auf Christi Tod für Sünder hin.
+- Gewicht: wichtig
+### Nahe bei Gott, aber nur durch Blut: Der noch nicht geöffnete Weg
+- Im Englischen steht: The way into the holy places is not yet opened as long as the first section is still standing […] The tabernacle was a copy of something greater (Hebrews 9:24).
+- Problem: Der erste Satz zitiert den Vers zutreffend. Die vordere Hütte steht im Zusammenhang für die Begrenztheit der alten Ordnung, nicht dafür, dass niemand vor Christus je im Glauben Zugang zu Gott hatte. Hebräer 9,24 benennt das grössere Gegenstück: den Himmel selbst und Christi priesterliches Erscheinen für uns. Das darf klarer werden, damit «makes the meeting safe» nicht wie eine rein subjektive Beruhigung klingt.
+- Beleg: Hebräer 9,6–14.24; 10,19–22; 11,6.39–40; Römer 4,1–8.
+- Vorschlag EN: The restrictions of the old sanctuary pictured the access that had not yet been fully disclosed. Christ has entered heaven itself to appear before God for us (Hebrews 9:24). Through his sacrifice we may come to God with confidence.
+- Vorschlag DE: Die Beschränkungen des alten Heiligtums veranschaulichten, dass der Zugang zu Gott noch nicht vollständig eröffnet war. Christus ist in den Himmel selbst eingegangen, um vor Gottes Angesicht für uns zu erscheinen (Hebräer 9,24). Durch sein Opfer dürfen wir mit Freimut zu Gott kommen.
+- Gewicht: wichtig
+### Ein Beispiel: Beruf und Gemeinde
+- Im Englischen steht: She stayed, and later found a role that let her keep her place among God’s people.
+- Problem: Die junge Frau wägt zu Recht geistliche Prioritäten gegen beruflichen Aufstieg ab. Doch Moses Bitte um die Bundesgegenwart Gottes ist kein direktes Gebot, eine Stelle abzulehnen. Nicht alle können über ihren Wohnort oder ihre Arbeitszeiten frei entscheiden, und ein treuer Entschluss garantiert keine passendere Stelle. Gottes Gegenwart ist nicht von der Verfügbarkeit einer Ortsgemeinde abhängig.
+- Beleg: 2. Mose 33,12–17; Hebräer 10,24–25; 1. Korinther 7,17–24.
+- Vorschlag EN: She asked her church leaders for counsel and considered how best to stay connected to God's people. In her case she decided not to move. Another believer might reach a different decision under different circumstances; the point is to seek God rather than weigh salary alone.
+- Vorschlag DE: Sie suchte Rat bei den Ältesten und überlegte, wie sie mit Gottes Volk verbunden bleiben konnte. In ihrem Fall entschied sie sich, nicht wegzuziehen. Ein anderer Gläubiger könnte unter anderen Umständen anders entscheiden. Entscheidend ist, Gott zu suchen, statt allein den Lohn abzuwägen.
+- Gewicht: wichtig
+### Was hier fehlt
+- Gebet und Gewissheit:
+  - EN: When you pray, you do not have to make yourself worthy of entering God's presence. You come through Christ, whose sacrifice and intercession are sufficient. Thank him for opening the way even on days when your prayers seem weak (Hebrews 4:14–16).
+  - DE: Wenn du betest, musst du dich nicht erst würdig machen, in Gottes Gegenwart zu treten. Du kommst durch Christus, dessen Opfer und Fürsprache genügen. Danke ihm, dass er den Weg geöffnet hat, auch an Tagen, an denen dir deine Gebete schwach erscheinen (Hebräer 4,14–16).
+- Gottes Gaben und die Gemeinschaft mit ihm:
+  - EN: If a good gift is taken away, God has not thereby taken himself away. It is right to grieve the loss of health, work or someone you love. Like Moses, you can ask that, whatever else the coming days bring, you may know and trust the God who goes with you.
+  - DE: Wenn dir eine gute Gabe genommen wird, bedeutet das nicht, dass Gott dir seine Gegenwart genommen hat. Du darfst um deine Gesundheit, deine Arbeit oder einen geliebten Menschen trauern. Wie Mose kannst du darum bitten, dass du, was die kommenden Tage auch bringen, den Gott kennen und ihm vertrauen darfst, der mit dir geht.
