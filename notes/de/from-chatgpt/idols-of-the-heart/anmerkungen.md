@@ -36,3 +36,70 @@
    - DE: Die Frage am Ende lädt zum Nachdenken ein. Sie ist kein Test, mit dem ein anderer dich als echten oder falschen Gläubigen beurteilen kann. Was jemand von aussen sieht, verrät nicht unbedingt alle Umstände deines Lebens oder deine tiefste Hoffnung. Bitte Gott, dir zu zeigen, wo du ihm freier vertrauen kannst.
 
 **Umfang:** Die Einleitung funktioniert sehr gut. Ich würde nicht kürzen, sondern gleich zu Beginn die Grenze zwischen Gaben und Götzen markieren. Keine historischen Zitate; in der Einleitung der Vorlage stehen keine ausdrücklichen Bibelzitate.
+
+## Teil 1 – Jeder betet etwas an
+
+### Der grosse Tausch – Römer 1,21–25
+- Im Englischen steht: "Paul describes the whole human race in Romans 1." Und: "Notice the word exchanged."
+- Problem: Römer 1 schildert die schuldhafte Abkehr der Menschheit vom offenbaren Schöpfer, mit besonderem Blick auf die Götzen verehrende Heidenwelt; in Römer 2–3 bezieht Paulus auch die Juden in das Urteil ein. Vers 21 spricht über Menschen, die sich Gott verweigern; er beschreibt nicht ohne Unterschied das jetzige Handeln jedes Menschen, einschliesslich der in Christus erneuerten Gläubigen. Der Wechsel/Tausch ist leitend (Verse 23,25,26). Die Elberfelder 1905 übersetzt in 1,25 mit ‹verwandelt›, weshalb die anschliessende deutsche Worterklärung entsprechend angepasst ist. Undankbarkeit steht am Anfang der Schilderung; das Bild vom Boden, in dem Götzen wachsen, ist eine gute Anwendung, keine monokausale Erklärung aller Formen der Sünde.
+- Beleg: Römer 1,16–32; 2,1–3,23; 6,17–18.
+- Vorschlag EN: Paul describes humanity in rebellion against the Creator, particularly the idolatrous Gentile world; his argument will bring Jews and Gentiles alike under the verdict of sin. Notice the repeated exchange: created things receive the honour due to God.
+- Vorschlag DE: Paulus beschreibt den Aufstand der Menschheit gegen ihren Schöpfer, besonders die götzenverehrende heidnische Welt. Im weiteren Verlauf stellt er Juden und Heiden gleichermassen unter das Urteil der Sünde. Achte auf den wiederkehrenden Tausch: Geschaffene Dinge erhalten die Ehre, die Gott gebührt.
+- Gewicht: wichtig.
+
+### Der grosse Tausch – Augustinus
+- Im Englischen steht: "You have made us for yourself, and our heart is restless until it rests in you."
+- Befund: Bestätigt. Augustinus, Confessiones/Bekenntnisse I,1. Die lateinische Fassung (fecisti nos ad te …) und die entsprechende deutsche Wiedergabe sind im Zentrum für Augustinus-Forschung der Universität Würzburg belegt: https://www.augustinus.de/einfuehrung/ausgewaehlte-texte-augustins/ ; vgl. Bibliothek der Kirchenväter, Bekenntnisse I,1: https://bkv.unifr.ch/en/works/cpl-251/versions/aug-conf-bkv/divisions/3 . Die deutsche Form im Text ist eine eigene nahe Übersetzung, kein wörtlich übernommener moderner Übersetzungstext. Das Gebet spricht zuvor auch davon, dass Gott selbst den Menschen zur Freude an seinem Lob bewegt.
+- Vorschlag EN: Augustine, Confessions 1.1, expresses this in his opening prayer.
+- Vorschlag DE: Augustinus bringt dies im Gebet zu Beginn seiner Bekenntnisse (1,1) zum Ausdruck.
+- Gewicht: kleiner Hinweis (Fundstelle ergänzen).
+
+### Götzen im Herzen – Hesekiel 14,3–5
+- Im Englischen steht: "They looked respectable. They carried no statues." Und: "God is not only angry at idolatry. He wants his people’s hearts back."
+- Problem: Die Ältesten kommen und setzen sich vor Hesekiel. Über ihr Aussehen und mitgeführte Gegenstände sagt der Text nichts. Gott offenbart ihren Götzendienst. Sein Ziel, Israel am Herzen zu fassen, schliesst das Gericht ein, durch das er zur Umkehr ruft (14,4–8), nicht nur sanfte Rückgewinnung. Das vor dem Angesicht Aufgestellte im Zusammenhang ist der Anstoss zur Schuld, nicht einfach ein psychologischer Filter; als Bild lässt sich die Anwendung verwenden, aber nicht als unmittelbare Worterklärung.
+- Beleg: Hesekiel 14,1–8.
+- Vorschlag EN: The elders came and sat before Ezekiel. God revealed what the outward scene did not disclose: they had raised up idols in their hearts. God calls them to repentance and warns of judgment; he means to lay hold of the hearts of his people.
+- Vorschlag DE: Die Ältesten kamen und setzten sich vor Hesekiel. Gott offenbarte, was von aussen nicht erkennbar war: Sie hatten Götzen in ihrem Herzen aufkommen lassen. Gott ruft zur Umkehr und warnt vor Gericht. Er will das Herz seines Volkes fassen.
+- Gewicht: wichtig.
+
+### Begehrlichkeit ist Götzendienst – Kolosser 3,5
+- Im Englischen steht: "Covetousness is wanting something so much that it begins to rule you."
+- Problem: Die Zuordnung des Relativsatzes ist richtig. Das griechische ἥτις (feminin Singular) bezieht sich am natürlichsten auf das unmittelbar vorhergehende τὴν πλεονεξίαν (Habsucht/Begehrlichkeit); Epheser 5,5 bestätigt den Bezug zum Habsüchtigen. Begehrlichkeit kann aber auch dann schon sündig sein, wenn sie noch nicht subjektiv als Herrschaft erlebt wird. Gemeint ist hier nicht jeder starke Wunsch oder jede gute Sehnsucht; es geht um fordernde, auf Mehr oder Besitz gerichtete Begierde.
+- Beleg: Kolosser 3,5–10; Epheser 5,3–5; Lukas 12,15.
+- Vorschlag EN: Covetousness is the grasping desire to have more or to possess what is not ours to demand. Paul calls this idolatry: it gives a created thing the place that belongs to God.
+- Vorschlag DE: Begehrlichkeit ist das gierige Verlangen nach immer mehr oder nach etwas, worauf wir keinen Anspruch haben. Paulus nennt sie Götzendienst: Sie gibt etwas Geschaffenem den Platz, der Gott gehört.
+- Gewicht: kleiner Hinweis.
+
+### Glauben und sich zugleich vor Götzen beugen – Calvin und Luther
+- Im Englischen steht: "John Calvin called the human heart a perpetual factory of idols: we do not need to be taught to make them. Martin Luther, explaining the first commandment, said in effect that whatever your heart clings to and relies on is really your god."
+- Befund: Beide Zuschreibungen sind dem Sinn nach bestätigt. Calvin sagt in der Institutio Christianae Religionis I,11,8 genauer von der menschlichen Geistesart (hominis ingenium), sie sei eine fortwährende Götzenwerkstatt. Der Zusammenhang ist das Erfinden falscher Vorstellungen von Gott und ihre Darstellung in Bildern. ‹Heart› ist eine zulässige anwendungsbezogene Paraphrase, aber nicht ein exaktes Zitat. Quelle: Meeter Center, Calvin University, Institutes, Buch I, Kap. XI, §8, https://calvin.edu/sites/default/files/migrated/centers-institutes-meeter-center-files-john-calvins-works-in-english-Institutes-20Vol.-1.pdf#page=168 . Luther, Grosser Katechismus (1529), Erstes Hauptstück, erstes Gebot, Fassung Konkordienbuch Dresden 1580, EKD: "Worauf du nun (sage ich) dein Herz hängst und verlässest, das ist eigentlich dein Gott." https://www.ekd.de/services/Grosser_Katechismus-Erste-Gebot-13480.htm . Luther spricht im Zusammenhang vom gänzlichen Vertrauen, nicht jeder persönlichen Zuneigung. 2. Könige 17,41 fasst die synkretistische Praxis der angesiedelten Völker zusammen, während V.34 das Fehlen wirklicher Gottesfurcht herausstellt.
+- Vorschlag EN: Calvin described the human mind as a perpetual workshop of idols (Institutes I.11.8). Luther, in his Large Catechism on the first commandment, explained that what the heart ultimately trusts is its god.
+- Vorschlag DE: Calvin bezeichnete den menschlichen Geist als eine unablässige Werkstatt für Götzen (Institutio I,11,8). Luther erklärte im Grossen Katechismus zum ersten Gebot, dass das, worauf das Herz letztlich vertraut, sein Gott ist.
+- Gewicht: kleiner Hinweis (Quellen und Nuance).
+
+### Ein Beispiel – Sorgen um Ersparnisse
+- Im Englischen steht: "He believes in God. But he has been resting on his savings."
+- Problem: Ersparnisse zu überprüfen oder wegen eines Einbruchs Schlaf zu verlieren kann bei existenzieller Bedrohung eine verständliche menschliche Reaktion sein. Dass der Mann seine Frau anfährt und selbst das letzte Vertrauen erkennt, ist im erfundenen Beispiel aussagekräftiger. Die Anzahl von Gebeten im Vergleich zu sorgenvollen Gedanken ist kein verlässlicher Test für Götzendienst; Ängste können unwillkürlich auftreten.
+- Beleg: Matthäus 6,25–34; Psalm 56,4; 1. Timotheus 5,8; 6,17.
+- Vorschlag EN: The loss is real, and planning for retirement is not wrong. But he begins to recognise that he has placed his ultimate security in money and is taking his fear out on his wife. He asks God to help him take responsible steps while trusting him.
+- Vorschlag DE: Der Verlust ist wirklich, und für das Alter vorzusorgen ist nicht falsch. Doch er beginnt zu erkennen, dass er seine letzte Sicherheit im Geld gesucht hat und seine Angst an seiner Frau auslässt. Er bittet Gott, ihm zu verantwortungsvollen Schritten zu helfen, während er auf ihn vertraut.
+- Gewicht: wichtig.
+
+### Zuerst spricht der Retter – 2. Mose 20,2–3
+- Befund: Das ist der theologisch stärkste Absatz. Die Befreiung geht dem Gebot voraus. Einordnung: Es ist die Befreiung Israels als Volk aus Ägypten; nicht jeder Israelit glaubte rettend. Die Anwendung auf die durch Christus Erlösten ist eine heilsgeschichtliche Analogie. Die Bildsprache der Rückkehr in die Knechtschaft ist treffend, solange sie nicht als Verlust der Rechtfertigung bei jedem Fehltritt verstanden wird.
+- Beleg: 2. Mose 20,2–3; 1. Korinther 10,1–12; Römer 6,12–14.
+- Vorschlag EN: The God who first rescued Israel then called them to exclusive worship. In Christ, the redeemed likewise obey the God who has saved them, not to earn their rescue.
+- Vorschlag DE: Der Gott, der Israel zuerst gerettet hatte, rief es dann dazu auf, ihn allein anzubeten. Ebenso gehorchen die in Christus Erlösten dem Gott, der sie gerettet hat, nicht um sich die Rettung zu verdienen.
+- Gewicht: kleiner Hinweis.
+
+### Was hier fehlt
+1. Vertrauen lernen, statt Gefühle zählen.
+   - EN: You may feel fear even as you sincerely trust God. The question is not whether fear ever visits you, but whether you can bring it to the Lord and seek his help for the next faithful step. His love is not measured by your present calm.
+   - DE: Du kannst Angst empfinden und dennoch aufrichtig auf Gott vertrauen. Die Frage ist nicht, ob du je Angst hast, sondern ob du sie zum Herrn bringen und ihn um Hilfe für den nächsten treuen Schritt bitten kannst. Seine Liebe bemisst sich nicht daran, wie ruhig du dich gerade fühlst.
+   - Beleg: Psalm 56,4; Markus 9,24.
+2. Der wahre Gott ist nicht ein weiterer Anspruch.
+   - EN: God is not asking you to swap one exhausting master for another. In Christ he has redeemed you by grace and calls you into the freedom of belonging to him. Bring him your misplaced trust rather than trying to make yourself worthy of him.
+   - DE: Gott fordert dich nicht auf, einen erschöpfenden Herrn gegen einen anderen einzutauschen. In Christus hat er dich aus Gnade erlöst und ruft dich in die Freiheit, ihm zu gehören. Bring ihm dein fehlgeleitetes Vertrauen, statt dich seiner würdig machen zu wollen.
+   - Beleg: Matthäus 11,28–30; Römer 6,22–23.
+
+**Umfang:** Die Wiederholung der universalen Anbetung aus Teil 0 ist kurz genug; die Definition dort sollte aber die Grenzen bereits klären. Augustinus, Calvin und Luther sind quellengeprüft. Für das englische exchanged folgt der deutsche Lesetext der gelieferten Elberfelder-Fassung verwandelt.
