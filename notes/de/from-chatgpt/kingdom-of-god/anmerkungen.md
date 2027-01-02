@@ -192,3 +192,68 @@
   - EN: Perhaps the kingdom looks very small where you live: a little congregation, one family praying, a Christian quietly serving an overlooked neighbour. Do not measure God's work merely by its present numbers or public influence. The King is able to fulfil his promises through beginnings which seem insignificant to us.
   - DE: Vielleicht sieht Gottes Reich dort, wo du lebst, sehr klein aus: eine kleine Gemeinde, eine betende Familie, ein Christ, der im Stillen einem übersehenen Nachbarn dient. Miss Gottes Wirken nicht allein an gegenwärtigen Zahlen oder öffentlichem Einfluss. Der König kann seine Verheissungen durch Anfänge erfüllen, die uns unbedeutend erscheinen.
 
+## Teil 3 – Schon jetzt und noch nicht
+
+### Schon jetzt
+- Im Englischen steht: That transfer happened at conversion. It needs no repeating and admits no reversal.
+- Problem: Die reformiert-baptistische Lehre von Gottes Bewahrung der wahren Gläubigen passt zum Zusammenhang. Die Vergangenheitsformen in Kolosser 1,13 zeigen allerdings zuerst Gottes bereits geschehenes Rettungshandeln. Die Unwiderruflichkeit folgt nicht allein aus der grammatischen Form. Zudem erinnert Paulus im selben Brief an das Bleiben im Glauben. Die Warnungen und Ermahnungen sind Mittel der Bewahrung, nicht ein Widerspruch zu ihrer Gewissheit.
+- Beleg: Kolosser 1,12–14.21–23; Johannes 10,27–29; Römer 8,29–39; Bekenntnis von 1689, Kap. 17.
+- Vorschlag EN: Paul speaks of a decisive transfer which God has already accomplished for those who belong to Christ. The Lord who brought them into his kingdom promises to keep them, and he calls them to persevere in faith.
+- Vorschlag DE: Paulus spricht von einem entscheidenden Wechsel, den Gott für alle, die Christus gehören, bereits vollzogen hat. Der Herr, der sie in sein Reich gebracht hat, verspricht sie zu bewahren und ruft sie dazu auf, im Glauben auszuharren.
+- Gewicht: wichtig
+
+### Noch nicht
+- Im Englischen steht: Every groan is a birth pang, not a death rattle.
+- Problem: Das Bild der Geburtswehen in Römer 8 ist aussergewöhnlich tröstlich. Die Aussage über jedes Seufzen könnte dennoch so ankommen, als sei das konkrete Leid jedes Menschen ein Mittel zu einer erkennbaren guten Entwicklung. Auch Christen sterben; die Geburtswehen der Schöpfung beschreiben deren Übergang zur verheissenen Befreiung, nicht eine Erklärung jedes einzelnen Leidens.
+- Beleg: Römer 8,18–25; 1. Korinther 15,26.54–57.
+- Vorschlag EN: Paul describes the groaning of creation as birth pangs because the whole creation awaits its promised liberation. This does not make every individual loss less painful or reveal its particular purpose. It assures us that death and decay will not have the final word.
+- Vorschlag DE: Paulus beschreibt das Seufzen der Schöpfung als Geburtswehen, weil die ganze Schöpfung auf ihre verheissene Befreiung wartet. Das macht nicht jeden einzelnen Verlust weniger schmerzlich und erklärt uns nicht den besonderen Sinn unseres Leids. Es versichert uns aber, dass Tod und Verfall nicht das letzte Wort haben werden.
+- Gewicht: wichtig
+
+### Zwischen dem entscheidenden Sieg und dem Ende des Krieges
+- Im Englischen steht: The Christian life is lived in the space between the decisive victory and the final peace, like the months between D-Day and VE Day in 1944–45.
+- Problem: Diese oft verwendete Analogie ist eng mit Oscar Cullmann verbunden. Er entwickelte das Bild einer entscheidenden Schlacht und des erst später offiziell beendeten Kriegs in Christ and Time (Christus und die Zeit). Seine Urheberschaft sollte genannt werden. Eine kriegsgeschichtliche Analogie bleibt begrenzt; nur Gottes Sieg ist wirklich schon vollkommen gewiss, und nicht jede einzelne militärische Entwicklung entspricht einem heilsgeschichtlichen Ereignis.
+- Beleg: Oscar Cullmann, Christ and Time, englische Ausgabe 1962, S. xix und 84–85 (Seitenangaben bestätigt durch Sekundärliteratur: https://ora.ox.ac.uk/objects/uuid%3A39126f79-9260-4e58-81ad-292d559e000e/files/m82b7ba17af1e4cc5c32cba8d32ababbe und https://researchers.westernsydney.edu.au/files/94863711/uws_7071.pdf , S. 45). Primärbelege für die theologische Aussage: 1. Korinther 15,20–28; Hebräer 2,8–9.
+- Vorschlag EN: Oscar Cullmann famously compared the Christian era to the interval between a decisive victory in a war and the war's final end. The illustration reminds us that the victory won by Christ is certain, even though the struggle has not yet ended.
+- Vorschlag DE: Oscar Cullmann verglich die christliche Zeit mit der Zeit zwischen einer entscheidenden Schlacht und dem endgültigen Ende eines Krieges. Dieses Bild erinnert uns daran, dass der von Christus errungene Sieg gewiss ist, auch wenn der Kampf noch nicht zu Ende ist.
+- Gewicht: kleiner Hinweis
+
+### Dieses Muster zieht sich durchs Neue Testament
+- Im Englischen steht: George Eldon Ladd called this “the presence of the future”: the age to come has arrived ahead of time in Christ, but has not yet displaced the present age.
+- Problem: Richtig. The Presence of the Future: The Eschatology of Biblical Realism ist nachweislich Ladds Buchtitel. Er gehört zugleich zu den bekannten Vertretern eines historischen Prämillennialismus. Seine Zuordnung ist ein gutes Beispiel dafür, dass die Lehre vom ‹schon jetzt und noch nicht› nicht ausschliesslich amillennialistisch ist.
+- Beleg: https://www.eerdmans.com/9780802815316/the-presence-of-the-future/ ; George Eldon Ladd, A Commentary on the Revelation of John (1972), zu Offenbarung 20.
+- Vorschlag EN: George Eldon Ladd explored this in his book The Presence of the Future: the promised age has already entered history in Christ, but awaits its final fulfilment. Christians with different understandings of the millennium can share this biblical insight.
+- Vorschlag DE: George Eldon Ladd entfaltete diesen Gedanken in seinem Buch The Presence of the Future: Das verheissene Zeitalter ist in Christus schon in die Geschichte gekommen, wartet aber noch auf seine endgültige Vollendung. Christen, die das Tausendjährige Reich unterschiedlich verstehen, können diese biblische Einsicht teilen.
+- Gewicht: kleiner Hinweis
+
+### Zwei Irrtümer
+- Im Englischen steht: The other says the kingdom is entirely future. The result is escapism, a spirituality that abandons the world and simply waits for rescue.
+- Problem: Die beiden extremen Positionen sind als Gefahren gut beschrieben, dürfen aber nicht mit den gesamten theologischen Richtungen gleichgesetzt werden. Historische Prämillennialisten (wie Ladd) und viele Dispensationalisten verstehen ihr gegenwärtiges Leben als treue Nachfolge und erwarten gleichzeitig ein zukünftiges messianisches Reich. Der Kommentar darf seine amillennialistische Position klar vertreten, wenn er diese anderen Positionen zuvor fair nennt.
+- Beleg: Johannes 5,24; Kolosser 1,13; Matthäus 25,31–46; Offenbarung 20,1–6.
+- Vorschlag EN: Historical premillennialists often affirm that Christ's saving kingdom has already begun, while expecting a particular earthly reign after his return and before the final judgement. More traditional dispensationalists emphasise the future fulfilment of God's national and territorial promises to Israel; progressive dispensationalists also affirm that Jesus' Davidic reign has already begun. We understand the thousand years of Revelation 20 as the present reign of Christ, followed at his return by the final resurrection, judgement and new creation. The shared calling to faithful Christian life now should not be obscured by this difference.
+- Vorschlag DE: Historische Prämillennialisten bejahen oft, dass Christi rettendes Reich bereits begonnen hat, erwarten aber nach seiner Wiederkunft und vor dem letzten Gericht eine besondere irdische Regierungszeit. Traditionellere Dispensationalisten betonen die künftige Erfüllung der nationalen und territorialen Verheissungen Gottes an Israel, während progressive Dispensationalisten auch bejahen, dass Jesu davidische Königsherrschaft bereits begonnen hat. Wir verstehen die tausend Jahre aus Offenbarung 20 als Christi gegenwärtige Herrschaft, auf die bei seiner Wiederkunft die endgültige Auferstehung, das Gericht und die neue Schöpfung folgen. Unsere gemeinsame Berufung zu treuer Christusnachfolge in der Gegenwart sollte durch diesen Unterschied nicht verdeckt werden.
+- Gewicht: wichtig
+
+### Das Reich der Gnade und das Reich der Herrlichkeit
+- Im Englischen steht: The Westminster Shorter Catechism reflects the same balance, teaching us to pray that the kingdom of grace may be advanced now, and that the kingdom of glory may be hastened.
+- Problem: Die sachliche Wiedergabe ist bestätigt (Frage 102). Die übrigen Teile der Antwort – Zerstörung von Satans Reich und die Bitte, dass wir und andere ins Reich gebracht und darin bewahrt werden – bereichern gerade die praktische Anwendung. Es handelt sich nicht um zwei voneinander getrennte Reiche, sondern um die beiden Gestalten bzw. Stadien derselben Königsherrschaft.
+- Beleg: Westminster Shorter Catechism, Frage 102: https://www.westminsterconfession.org/resources/confessional-standards/the-westminster-shorter-catechism/ ; Matthäus 6,10; Offenbarung 22,20.
+- Vorschlag EN: The Westminster Shorter Catechism, in Question 102, teaches us to pray for the defeat of Satan's kingdom, for ourselves and others to be brought into and kept in the kingdom of grace, and for the kingdom of glory to come soon. Present grace and future glory belong together in the one reign of God.
+- Vorschlag DE: Der Kürzere Westminster-Katechismus lehrt uns in Frage 102 zu beten, dass Satans Reich zerstört wird, dass wir und andere ins Reich der Gnade gebracht und darin bewahrt werden und dass das Reich der Herrlichkeit bald kommt. Gegenwärtige Gnade und künftige Herrlichkeit gehören in der einen Königsherrschaft Gottes zusammen.
+- Gewicht: kleiner Hinweis
+
+### Leiden zwischen den Zeitaltern
+- Im Englischen steht: The early church lived this tension sharply. They had seen the risen Lord; the kingdom had unmistakably broken in.
+- Problem: Die ersten Zeugen hatten den Auferstandenen gesehen (1. Korinther 15,5–8), nicht sämtliche Mitglieder der frühen Gemeinden. Die sieben Gemeinden in Offenbarung hatten unterschiedliche Herausforderungen, darunter Verfolgung und Bedrängnis, aber auch Kompromisse, Wohlstand und Selbstzufriedenheit. Die Stossrichtung ist dennoch sehr gut. Beim Leiden sollte auch hier die Hoffnung nicht den Eindruck erwecken, ein leidender Christ müsse sich immer siegreich fühlen.
+- Beleg: 1. Korinther 15,5–8; Offenbarung 2–3; 7,9–17; 21,1–4.
+- Vorschlag EN: The first witnesses had seen the risen Lord, and the early churches lived in the light of his victory. Yet believers endured persecution, imprisonment and death. Revelation strengthened suffering Christians and also called complacent or compromised churches to repentance in the light of the coming kingdom.
+- Vorschlag DE: Die ersten Zeugen hatten den auferstandenen Herrn gesehen, und die frühen Gemeinden lebten im Licht seines Sieges. Dennoch erlitten Christen Verfolgung, Gefangenschaft und Tod. Die Offenbarung stärkte leidende Christen und rief zugleich selbstzufriedene oder dem Bösen nachgebende Gemeinden angesichts des kommenden Reiches zur Umkehr.
+- Gewicht: kleiner Hinweis
+
+### Was hier fehlt
+- Das ‹schon jetzt und noch nicht› schützt vor zusätzlicher Schuld, wenn ein Mensch trotz Gebet krank bleibt.
+  - EN: If you pray for healing and remain ill, that does not prove that you have failed to believe. We may ask God confidently for help, and we may use the ordinary means of care he provides. Complete freedom from sickness and death belongs to the kingdom in its fullness, not to a promise of perfect health today.
+  - DE: Wenn du um Heilung betest und krank bleibst, beweist das nicht, dass du zu wenig geglaubt hast. Wir dürfen Gott vertrauensvoll um Hilfe bitten und die gewöhnlichen Hilfsmöglichkeiten nutzen, die er uns gibt. Die völlige Befreiung von Krankheit und Tod gehört zum Reich in seiner Vollendung, nicht zu einer Verheissung vollkommener Gesundheit in der Gegenwart.
+- Die bereits geschenkte Rechtfertigung und die noch ausstehende leibliche Erlösung unterscheiden.
+  - EN: Our hope does not rest on whether we can feel the future age in the present. God has declared those who trust Christ righteous, and his Spirit is the pledge of what is still to come. We await not a better verdict than the one Christ has won, but the resurrection and glory in which his saving work will be fully displayed.
+  - DE: Unsere Hoffnung hängt nicht davon ab, ob wir das kommende Zeitalter schon jetzt spüren können. Gott hat alle, die Christus vertrauen, gerecht gesprochen, und sein Geist ist das Unterpfand dessen, was noch kommt. Wir warten nicht auf ein besseres Urteil als das, welches Christus für uns erwirkt hat, sondern auf die Auferstehung und Herrlichkeit, in der sein rettendes Werk voll sichtbar sein wird.
