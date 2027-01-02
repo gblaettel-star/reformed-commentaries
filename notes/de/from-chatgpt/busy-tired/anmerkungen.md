@@ -159,3 +159,102 @@
 - EN: “Your body is not an opponent to your service to God. It is part of the person he made and will raise (1 Corinthians 15:42–44). Care for it gratefully without making physical comfort the aim of the Christian life.”
 - DE: „Dein Körper ist kein Gegner deines Dienstes für Gott. Er gehört zu dem Menschen, den Gott geschaffen hat und auferwecken wird (1. Korinther 15,42–44). Sorge dankbar für ihn, ohne körperliches Wohlbefinden zum Ziel des christlichen Lebens zu machen.“
 - Straffung: Das Bild vom Schlaf als Vertrauen ist stark; es sollte nicht in drei Varianten wiederholt werden. Erst klar begründen, dann ein kurzes Beispiel.
+
+## Teil 4 – Ein Retter ohne Hast
+
+### Nie gehetzt, nie untätig
+- Im Englischen: “about three years of public ministry ... Yet you never see him in a hurry” / “He was never driven”.
+- Problem: Mehrjährige Dienstzeit ist aus den Passahfesten im Johannesevangelium wahrscheinlich (Johannes 2,13; 6,4; 11,55), die exakte Dauer bleibt offen. Markus berichtet dichten Dienst, drängende Menschen und Unterbrechungen; “never” ist eine Charakterisierung, keine vollständig beweisbare innere Zustandsbeschreibung. Johannes 4,6 und Markus 4,38 bezeugen wirkliche Müdigkeit und Schlaf. Jesu Schlaf im Sturm dient im Erzählzusammenhang besonders der Offenbarung seiner Vollmacht, nicht vor allem einer Lektion in Regeneration. Markus 5,21–43 zeigt Jesu Zuwendung zur Frau und zum Jairus mitten in einer ernsten Lage; die Frau wird geheilt und ausdrücklich ihr Glaube genannt.
+- Sicherheit: erzählte Handlungen ausdrücklich; Motiv/absoluter Vergleich offen.
+- Vorschlag EN: “The Gospels show Jesus working intensely, yet not surrendering his mission to the pressure of the crowd. Even on the way to Jairus, he stopped and attended to the woman who had touched him.”
+- DE: „Die Evangelien zeigen Jesus, der mit grossem Einsatz arbeitet, aber seinen Auftrag nicht dem Druck der Menge unterordnet. Selbst auf dem Weg zu Jairus hielt er inne und wandte sich der Frau zu, die ihn berührt hatte.“
+- Gewicht: wichtig.
+
+### Er zog sich zurück
+- Im Englischen: “he had heard it again in the dark that morning. Prayer did not make him busier. It made him clear.”
+- Problem: Markus 1,35–38 berichtet Gebet und anschliessende Antwort, aber nicht dessen Inhalt oder neue Erkenntnis. Jesu Sendung zur Verkündigung steht ausdrücklich, sein Gebet ist aus Lukas 5,16 als Gewohnheit belegt. Markus 6,30–34: Jesus lädt zur Rast ein, die Menge kommt zuvor, er lehrt aus Erbarmen. Nicht behaupten, er habe die Apostel als erschöpft diagnostiziert oder dass Liebe stets jede Ruhepause übertrumpfen müsse.
+- Sicherheit: ausdrückliche Handlung und Sendung; Gebetsinhalt offen.
+- Vorschlag EN: “Mark does not tell us what Jesus prayed. But after praying, Jesus refused to let the crowd in Capernaum set the whole agenda: he went on to preach elsewhere, in keeping with his mission.”
+- DE: „Markus sagt uns nicht, was Jesus betete. Doch nach dem Gebet liess Jesus nicht zu, dass die Menschenmenge in Kapernaum seinen ganzen Auftrag bestimmte. Seiner Sendung entsprechend zog er weiter, um auch anderswo zu predigen.“
+- Gewicht: wichtig.
+
+### Eines ist nötig
+- Im Englischen: “And he pointed her to the one thing, himself. Martha was serving Jesus so busily that she was missing Jesus.”
+- Problem: Lukas 10,38–42: Maria hört zu Jesu Füssen sein Wort. Das gute Teil ist das Aufnehmen seines Wortes als Jüngerin. “Eines” hat eine Textvariante (“weniges ist nötig, oder eines”), weshalb manche den einfachen Empfang/geringere Mahlzeit als Anklang sehen. Der Schwerpunkt des Textes liegt auf Marias gutem Teil. Direkt davor ruft Jesus zu tätiger Nächstenliebe (10,25–37); Lk 22,27 beschreibt ihn selbst als Dienenden. Deshalb wertet Jesus den Dienst nicht ab, sondern korrigiert ablenkende Sorge und bewahrt Marias Möglichkeit zu hören.
+- Sicherheit: Hauptanliegen klar, genaue Nebenbedeutung von “eines” diskutiert.
+- Vorschlag EN: “Jesus did not despise Martha's hospitality. He addressed her worry and distraction, and defended Mary's good portion of hearing his word. Service and listening belong together, but service must not crowd out the Lord himself.”
+- DE: „Jesus verachtete Marthas Gastfreundschaft nicht. Er sprach sie auf ihre Sorge und Ablenkung an und verteidigte Marias gutes Teil, auf sein Wort zu hören. Dienst und Hören gehören zusammen, aber der Dienst darf den Herrn selbst nicht verdrängen.“
+- Gewicht: wichtig.
+
+### Das vollbrachte Werk
+- Im Englischen: “That is the measure of a faithful life ... the given work done.” / “The gospel says the proving has been done, by someone else.”
+- Problem: Johannes 17,4 im Gebet vor dem Kreuz bezeugt Vollendung der Sendung, möglicherweise proleptisch mit dem unmittelbar bevorstehenden Kreuz im Blick. 19,28–30 schliesst das Erfüllen der Schrift und den Tod Jesu ein. Hebräer 10,11–14 lehrt ausdrücklich das endgültige Opfer im Gegensatz zu wiederholten Opfern. Jesus ist nicht nur derjenige, der für uns unseren Wert beweist, sondern der uns von Schuld rettet und Gott versöhnt; unsere Annahme beruht auf seiner Gerechtigkeit, nicht Produktivität (Römer 5,1–11.19). Christi einzigartige Sendung ist Vorbild für Abhängigkeit vom Vater, nicht Massstab, an dem ein Mensch jede Aufgabe vor dem Tod abschliessen muss.
+- Sicherheit: Vollendung des Opfers ausdrücklich; Übertragung auf Lebensbilanz eingeschränkt.
+- Vorschlag EN: “Christ completed the saving work the Father gave him. Our acceptance rests on his righteousness and sacrifice, not on a flawless list of accomplishments. We can serve faithfully without imagining ourselves responsible for every need.”
+- DE: „Christus hat das rettende Werk vollbracht, das der Vater ihm gab. Unsere Annahme gründet in seiner Gerechtigkeit und seinem Opfer, nicht in einer makellosen Liste von Erfolgen. Wir dürfen treu dienen, ohne uns für jede Not verantwortlich zu halten.“
+- Gewicht: wichtig.
+
+### Hier führt der Text weiter – Komm zu mir
+- Im Englischen: “A yoke joined two oxen ... The yoke is easy because of who is in the other half of it.”
+- Problem: Matthäus 11,25–30 ist Ruf des Sohnes, der den Vater offenbart, zur Jüngerschaft. Das Joch ist SEIN Joch, das die Hörenden auf sich nehmen, nicht zwingend ein Doppeljoch, dessen andere Hälfte er trägt. Joch ist biblisch ein Bild von Herrschaft/Unterordnung, z. B. Jeremia 27 und Apostelgeschichte 15,10; Mt 23,4 kontrastiert die schweren Lasten der Schriftgelehrten, Mt 12,1–14 zeigt Autorität des Herrn auch am Sabbat. Lasten können religiöse Bedrängnis und tiefere menschliche Not einschliessen, doch die Einladung ist nicht zuerst gegen Termindruck gerichtet. Mildes Joch ist kein Joch ohne Kreuz (Mt 16,24).
+- Sicherheit: Jesu Joch und Ruf ausdrücklich; Doppeljoch-Interpretation unbelegt, andere Lasten möglich.
+- Vorschlag EN: “A yoke is an image of service and submission. Jesus calls us to take his yoke and learn from him, a gentle and humble Lord. His invitation is not to idleness but to rest in his gracious rule.”
+- DE: „Ein Joch ist ein Bild für Dienst und Unterordnung. Jesus ruft uns dazu, sein Joch auf uns zu nehmen und von ihm zu lernen, dem sanftmütigen und demütigen Herrn. Er lädt nicht zum Nichtstun ein, sondern zur Ruhe unter seiner gütigen Herrschaft.“
+- Gewicht: wichtig.
+
+### Hier führt der Text weiter – Ruhe im Vertrauen
+- Im Englischen: “God’s seventh-day rest ... is entered by faith in Christ, now in part and fully in glory ... The hardest work ... is to stop striving and trust.”
+- Prüfung: Hebräer 3,7–4,11 liest Psalm 95 mit dem Rückblick auf Wüstengeneration, Gottes Schöpfungsruhe (1. Mose 2,2) und unvollständige Landruhe unter Josua. Gegenwärtige Lesart: 4,3 steht im Präsens (“gehen ... ein”), 4,7 bietet heute den Ruf, 4,14–16 jetzt Zugang zum Gnadenthron, 10,19–22 bereits Zugang. Zukünftige Lesart: 4,1 eine noch bestehende Verheissung, V. 6.9 bleiben/aufbewahrt, V. 11 Aufforderung hineinzugehen; 3,14 verlangt Festhalten bis zum Ende. Das Präsens kann den Glaubenden als diejenigen charakterisieren, die eingehen, und muss nicht vollständige Gegenwärtigkeit bezeichnen. Die heilsgeschichtliche Spannung von schon jetzt/vollständig zukünftig passt am besten, sofern wir den Ernst der Warnung nicht auflösen. V. 10 ist umstritten: allgemeiner Eintritt des Glaubenden oder von Christus her gedeutete Vollendung; der Vergleich mit Gottes Werken bedeutet im Kontext nicht einfach das Ende jeder menschlichen Anstrengung. *Spoudasōmen* ist ernsthaftes Bemühen/Eifer; es verlangt nicht “stop striving”, sondern im Glauben nicht dem Ungehorsam Israels zu folgen.
+- Sicherheit: bleibende Verheissung und Warnung ausdrücklich; genaue zeitliche Gewichtung und V. 10 diskutiert.
+- Vorschlag EN: “Today we hear God's promise and by faith approach him through our great High Priest. The fullness of his rest still lies before us. Hebrews therefore calls us to diligent, persevering faith, not to anxious self-justification or to passivity.”
+- DE: „Heute hören wir Gottes Verheissung und nahen ihm durch den Glauben über unseren grossen Hohenpriester. Die Fülle seiner Ruhe liegt noch vor uns. Darum ruft der Hebräerbrief zu einem eifrigen, ausharrenden Glauben auf, nicht zu ängstlicher Selbstrechtfertigung oder Untätigkeit.“
+- Gewicht: wichtig.
+
+### Was hier fehlt
+- EN: “Jesus' invitation reaches the exhausted person who cannot end the present workload. Rest for the soul can coexist with tears, bodily tiredness and difficult obedience. Do not judge the reality of his promise by the ease of this particular week.”
+- DE: „Jesu Einladung gilt dem erschöpften Menschen, der seine gegenwärtige Arbeitslast nicht beenden kann. Ruhe für die Seele kann mit Tränen, körperlicher Müdigkeit und schwerem Gehorsam zusammenbestehen. Beurteile die Wirklichkeit seiner Verheissung nicht danach, wie leicht gerade diese Woche ist.“
+- EN: “If a need interrupts your planned rest, ask whether love really requires you to respond now and whether another person can help. Jesus is the Saviour; you are a servant. Sometimes love means going, and sometimes love means sharing the responsibility.”
+- DE: „Wenn eine Not deine geplante Ruhe unterbricht, frage, ob die Liebe wirklich verlangt, dass du jetzt reagierst, und ob ein anderer Mensch helfen kann. Jesus ist der Retter, du bist ein Diener. Manchmal bedeutet Liebe hinzugehen, manchmal aber, Verantwortung zu teilen.“
+- Straffung: Das Doppeljoch-Bild entfernen; stattdessen Matthäus 11 und 12 sorgfältig zusammen lesen. Die Aussage vom vollendeten Werk ist das Zentrum des Teils.
+
+## Teil 5 – Unter dem Ginsterstrauch
+
+### Nach dem Höhepunkt / Zuerst Schlaf und Brot
+- Im Englischen: “Elijah had just had the greatest day of his ministry” / “Then he was afraid” / “Burnout often comes ...” / “He did not rebuke him”.
+- Problem: Der Karmel ist ein besonders bedeutender Tag; ein Rangvergleich sämtlicher Tage ist nicht möglich. 1. Könige 19,3: masoretische Vokalisation *wayyarʾ* (“er sah”), alte Versionen/abweichende Vokalisation *wayyîrāʾ* (“er fürchtete sich”); die bereitgestellte Elberfelder 1905 hat “als er das sah” und wurde zitiert. Flucht und Todeswunsch sind ausdrücklich, konkrete Diagnose Burnout nicht. 19,5–8 zeigt Gottes leibliche Versorgung, 19,9–18 doppelte Frage, Selbstoffenbarung, Korrektur und neuen Auftrag. Er tadelt Elia nicht beim Ginsterstrauch; das darf nicht die Herausforderung am Horeb ausschliessen.
+- Sicherheit: Erzählung ausdrücklich, moderner Zusammenhang als Analogie möglich, Diagnose offen.
+- Vorschlag EN: “Elijah fled, wished to die and slept. We cannot diagnose him from the account, but God's first provision of food, water and rest is deeply instructive for people at the end of their strength.”
+- DE: „Elia floh, wünschte sich den Tod und schlief. Wir können anhand des Berichts keine Diagnose stellen, aber Gottes erste Versorgung mit Nahrung, Wasser und Ruhe ist für Menschen am Ende ihrer Kräfte sehr lehrreich.“
+- Gewicht: wichtig.
+
+### Ein wahreres Bild / Geteilte Lasten
+- Im Englischen: “Exhaustion had shrunk his world ... God’s cure was to show Elijah ...” / “Yet I will leave seven thousand”.
+- Problem: Elia klagt konkret über Israels Abfall und Morddrohung; wir kennen nicht die ganze innere Motivation, auch nicht, ob er sich für unverzichtbar hielt. Gott erneuert den prophetischen Auftrag (Hasael, Jehu, Elisa), kündigt Gericht an und bewahrt einen Überrest. 19,18: *wehišʾartî* kann zukunftsorientiert “werde übriglassen” gelesen werden; Elberfelder 1905 “habe ... übriggelassen” und Römer 11,4 verstehen die bewahrten Siebentausend als Gottes souveränen Überrest. Die Aussage dient Paulus zur Erklärung des Überrests nach Gnadenwahl (11,5), nicht primär als Therapie von Burnout. Elisa soll Nachfolger werden und dient Elia; das beinhaltet Ablösung, nicht nur Entlastung. 2. Mose 18,13–24 verbindet Aufgabenteilung mit gerechten qualifizierten Männern und Gottes Gebot (V. 23), Apostelgeschichte 6,1–6 mit gerechter Versorgung übersehener Witwen und Gebet/Wortdienst.
+- Sicherheit: Auftrag, Überrest, Dienst ausdrücklich; innere Diagnose und genaue temporale Nuance offen.
+- Vorschlag EN: “God corrected Elijah's picture of being alone, revealed his continuing purpose for Israel, and appointed a successor. Elijah's story reminds us that the Lord's work never depends on one servant alone.”
+- DE: „Gott korrigierte Elias Eindruck, allein übrig geblieben zu sein, offenbarte seinen weiteren Plan mit Israel und bestimmte einen Nachfolger. Elias Geschichte erinnert uns daran, dass das Werk des Herrn nie von einem einzigen Diener abhängt.“
+- Gewicht: wichtig.
+
+### Warnzeichen / Hilfe suchen
+- Im Englischen: “Burnout usually builds slowly” / “burnout and depression often overlap” / “Chest pains or a racing heart should be checked by a doctor straight away.”
+- Problem: WHO ICD-11 klassifiziert Burnout als arbeitsbezogenes Phänomen, nicht eigene medizinische Krankheit; drei Dimensionen erschöpfte Energie, Distanz/Zynismus und verminderte berufliche Wirksamkeit. Andere genannte Beschwerden können auf zahlreiche Zustände hinweisen; Verlust der Gebetsfreude ist kein klinisches Diagnosekriterium. Die allgemeine Verwendung für Pflege und ehrenamtliche Last ist als Umgangssprache zu kennzeichnen. Schwere oder persistierende Symptome erfordern fachliche Untersuchung. Bei plötzlich anhaltendem Brustschmerz, Druck, ausstrahlenden Schmerzen, Atemnot, Übelkeit, Schweiss oder Schwindel sofort Notruf, nicht nur Termin beim Arzt. Anämie und Schilddrüsenerkrankungen sind mögliche Differenzialdiagnosen, keine Schlussfolgerungen für Einzelpersonen. Der ausdrückliche Soforthinweis bei schweren Beschwerden wurde in die Übersetzung aufgenommen, ebenso der Krisenhinweis; ausländische Organisationen und Nummern sind entsprechend Auftrag weggelassen.
+- Beleg: WHO, Burn-out an occupational phenomenon, https://www.who.int/news-room/detail/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases ; NHS, Chest pain, https://www.nhs.uk/symptoms/chest-pain/ .
+- Sicherheit: klinische Einordnung belegt; individuelle Ursache offen.
+- Vorschlag EN: “Burnout is a term for chronic work-related exhaustion, distance and reduced effectiveness. Other serious symptoms can have a range of causes. Seek medical help promptly for severe exhaustion or persistent insomnia; call emergency services for sudden or persistent chest pain, especially with breathlessness, sweating, nausea or radiating pain. Pastoral support can accompany appropriate healthcare.”
+- DE: „Burnout bezeichnet chronische arbeitsbezogene Erschöpfung, innere Distanz und verminderte Leistungsfähigkeit. Andere schwere Beschwerden können viele Ursachen haben. Suche bei schwerer Erschöpfung oder anhaltender Schlaflosigkeit umgehend ärztliche Hilfe. Ruf bei plötzlich auftretenden oder anhaltenden Brustschmerzen, besonders zusammen mit Atemnot, Schweiss, Übelkeit oder ausstrahlenden Schmerzen, sofort den Notruf. Seelsorge kann die fachliche Behandlung begleiten.“
+- Gewicht: sehr wichtig.
+
+### Das geknickte Rohr
+- Im Englischen: “If you feel like a wick that has almost gone out, this is how Christ treats you.”
+- Problem: Matthäus 12,15–21 zitiert Jesaja 42,1–4, den sanften Knecht, der Gottes Recht zum Sieg bringt und Hoffnung der Nationen ist; er zieht sich vor feindlichen Menschen zurück und heilt. Die Bilder vom geknickten Rohr/glimmenden Docht markieren Sanftheit, nicht Garantie gegen fortbestehende Erkrankung.
+- Sicherheit: Sanftheit ausdrücklich, Anwendung auf Leidende stark.
+- Vorschlag EN: “The servant who brings justice to victory does not crush the weak along the way. His gentleness gives exhausted believers reason to come to him without shame.”
+- DE: „Der Knecht, der dem Recht zum Sieg verhilft, zerbricht die Schwachen auf seinem Weg nicht. Seine Sanftheit gibt erschöpften Glaubenden Grund, ohne Scham zu ihm zu kommen.“
+- Gewicht: kleiner Hinweis.
+
+### Was hier fehlt
+- EN: “Church leaders can review a worn-out member's load with them and remove real responsibilities, arrange cover, offer meals or transport, and protect time for recovery. Saying ‘you should rest’ is not sufficient if the person has no replacement.”
+- DE: „Gemeindeleiter können mit einem erschöpften Gemeindeglied dessen Aufgaben durchgehen und ihm wirkliche Verantwortung abnehmen, eine Vertretung organisieren, Mahlzeiten oder Fahrten anbieten und Zeit für Erholung schützen. Zu sagen: ‹Du solltest dich ausruhen›, genügt nicht, wenn niemand die Aufgaben übernimmt.“
+- EN: “Faithfulness in service does not guarantee freedom from intense tiredness (2 Corinthians 11:27–28). Nor does returning to the previous workload prove that recovery is complete. Some people may need a different role or longer-term help.”
+- DE: „Treue im Dienst garantiert nicht, dass wir vor grosser Müdigkeit bewahrt werden (2. Korinther 11,27–28). Auch die Rückkehr zur früheren Arbeitslast beweist nicht, dass die Erholung abgeschlossen ist. Manche Menschen brauchen vielleicht eine andere Aufgabe oder längerfristige Hilfe.“
+- Straffung: Elia-Geschichte ist stark; den mehrfachen Schluss “du bist nicht allein” einmal erklären und praktisch entfalten. Warnzeichen als mögliche Hinweise auf Belastung statt Selbstdiagnoseliste formulieren.
