@@ -107,3 +107,4 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | kingdom-of-god * | Das Reich Gottes |
 | already-not-yet * | Schon jetzt und noch nicht |
 | end-times * | Wenn Christus wiederkommt |
+| dispensational-distinctives * | Dispensationalismus verstehen |
