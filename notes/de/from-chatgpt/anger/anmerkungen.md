@@ -100,3 +100,36 @@
 - DE: Auch gerechter Zorn muss sich gerechter Mittel bedienen. Ein Christ, der über Ausbeutung empört ist, darf Schwache schützen, Unrecht melden und die Wahrheit sagen. Aber er darf deshalb weder Grausamkeit noch Lüge noch persönliche Rache rechtfertigen. Jesu Zorn war mit Trauer und Heilung verbunden.
 
 - Umfang: Dieses Kapitel ist eigenständig und nötig. Die ausführlichere Dogmatik über Gottes Gericht und das Kreuz gehört in Teil 5 bzw. ‹Gericht und Hölle›, nicht erneut hierher.
+
+## Teil 3 – Was hinter unserem Zorn steckt
+
+### ‹James asks a question›
+- Im Englischen steht: “Underneath almost every angry moment there is a sentence that begins, ‘But I wanted …’”
+- Problem: Jakobus 4,1–3 diagnostiziert konkret gemeinschaftlichen Streit, der aus kämpfenden Lüsten entspringt. Das griechische φονεύετε heisst tatsächlich ‹ihr tötet›; ob Jakobus wirklichen Mord, Gewalttätigkeit oder im Licht von Jesu Lehre mörderischen Hass meint, ist umstritten. Er sagt nicht, dass nahezu jeder Zorn aus gekränkten Wünschen entsteht. Wer schwere Ausbeutung, einen Angriff oder Missbrauch erlebt, hat nicht einfach einen Götzen, weil er sich Sicherheit wünscht. Der Ruf zur Herzprüfung darf Betroffene nicht beschuldigen.
+- EN: “James exposes a common source of quarrels: desires that take control of us. His words about killing make the consequences of unchecked conflict painfully serious. Not every angry reaction comes from frustrated selfishness; injustice and danger can rightly provoke anger. Ask what you wanted and whether that desire, even if good in itself, has become a demand that rules you.”
+- DE: Jakobus deckt eine häufige Ursache von Streit auf: Wünsche, die über uns zu herrschen beginnen. Seine Worte über das Töten zeigen, wie ernst die Folgen eines ungezügelten Konflikts sein können. Nicht jeder Zorn entspringt enttäuschter Selbstsucht. Unrecht und Gefahr können berechtigten Zorn auslösen. Frage dich, was du wolltest und ob dieser Wunsch, auch wenn er an sich gut ist, zu einem Anspruch geworden ist, der dich beherrscht.
+- Gewicht: wichtig.
+
+### ‹Good things made ultimate›
+- Problem: Das Bild des Götzen ist treffend (Kolosser 3,5; Epheser 5,5), aber nicht jede aufsteigende Empörung ist ein Götzenalarm. Die biblische Kategorie Götzendienst umfasst auch das Vergöttern von Schlechtem, nicht ausschliesslich von etwas Gutem. Der Wunsch nach Schutz, Würde und Gerechtigkeit darf nicht als Götze bezeichnet werden. Timothy Keller hat den Gedanken von guten Dingen, die zu letzten Dingen werden, häufig ausgeführt; in dieser Vorlage wird kein Name genannt. Keine zusätzliche Zuschreibung nötig.
+- EN: “Sometimes our anger is an alarm revealing that a good gift has become a ruling demand. A desire for safety, respect or justice, however, can be entirely legitimate; the question is whether we entrust our pursuit of it to God and use righteous means.”
+- DE: Manchmal ist unser Zorn ein Alarmsignal, dass eine gute Gabe zu einem Anspruch geworden ist, der über uns herrscht. Der Wunsch nach Sicherheit, Achtung oder Gerechtigkeit kann aber vollkommen berechtigt sein. Die Frage ist, ob wir Gott dabei vertrauen und gerechte Mittel gebrauchen.
+- Gewicht: wichtig.
+
+### ‹Some common roots›
+- Befund: Lukas 15,28–29 trägt das Anspruchsdenken, das der ältere Bruder durch seine Beschwerden zeigt. Im Kontext antwortet der Vater liebevoll (V. 31–32); das Vorbild für den Umgang mit unserem Zorn sollte ausdrücklich hervorgehoben werden. Esther 5,9–13 trägt Hamans Stolz. Der Text sagt, Haman bezwang sich, aber sein Groll blieb; ein wertvolles Beispiel, dass äussere Kontrolle allein keine Herzensänderung ist. ‹Angst trägt einen Panzer› ist eine mögliche Erklärung, keine allgemeingültige psychologische Diagnose.
+- EN: “The father goes out to the angry elder son and pleads with him; he neither endorses the son’s resentment nor refuses him love (Luke 15:28–32). Haman meanwhile restrains his outward anger (Esther 5:9), but his pride continues to rule him. Christ’s aim is deeper than outward restraint.”
+- DE: Der Vater geht zu dem zornigen älteren Sohn hinaus und redet ihm zu. Er billigt seinen Groll nicht und verweigert ihm doch nicht seine Liebe (Lukas 15,28–32). Haman beherrscht zwar seinen äusseren Zorn (Esther 5,9), aber sein Stolz herrscht weiter über ihn. Christus geht es um mehr als äussere Beherrschung.
+- Gewicht: kleiner Hinweis.
+
+### ‹Temperament explains, but does not excuse›
+- Problem: ‹They do not excuse it› ist als Aufforderung zur Verantwortung für schädigendes Tun richtig. Bei akuter Krankheit, Medikamentennebenwirkungen, Hirnverletzung, Demenz oder eingeschränkter Urteilsfähigkeit kann aber Verantwortlichkeit abgestuft sein. Die Betroffenen brauchen auch medizinische und gegebenenfalls psychotherapeutische Hilfe; eine körperliche Erklärung ist nicht blosse Ausrede. Im Beispiel des Geschäftsmanns wird ein plausibler Zusammenhang illustriert, aber nicht bewiesen; das Beispiel sollte als mögliche Entdeckung erscheinen.
+- EN: “Exhaustion, illness, stress and trauma can affect how strongly we react, and in some conditions even impair our ability to regulate behaviour. They deserve compassion and appropriate care, not dismissal. As far as we are able, we remain responsible for how we treat others and for seeking help when our reactions cause harm.”
+- DE: Erschöpfung, Krankheit, Stress und traumatische Erfahrungen können beeinflussen, wie stark wir reagieren. Bei manchen Erkrankungen ist sogar unsere Fähigkeit eingeschränkt, das eigene Verhalten zu steuern. Das verdient Mitgefühl und angemessene Hilfe und darf nicht beiseitegeschoben werden. Soweit wir dazu fähig sind, tragen wir Verantwortung dafür, wie wir andere behandeln und ob wir Hilfe suchen, wenn unsere Reaktionen Schaden anrichten.
+- Gewicht: wichtig.
+
+### Was hier fehlt
+- EN: “Once you recognise a ruling desire, ask what would express love in this situation. A parent longing for quiet might make a realistic plan for rest and still speak gently to the children. A person whose rights have been violated can seek wise help and justice without making revenge the centre of life.”
+- DE: Wenn du einen beherrschenden Wunsch erkannt hast, frage dich, wie Liebe in dieser Situation aussehen würde. Ein Elternteil, der sich Ruhe wünscht, kann eine realistische Pause planen und trotzdem freundlich mit den Kindern sprechen. Wem die eigenen Rechte genommen wurden, darf kluge Hilfe und Gerechtigkeit suchen, ohne Rache zum Mittelpunkt seines Lebens zu machen.
+
+- Umfang: Die Wurzeln sind praktisch und ergänzen das Thema der Schwesterstudie ‹Götzen des Herzens›. Mehr Theorie über Götzendienst wäre hier eine Doppelung; ein Verweis darauf genügt.
