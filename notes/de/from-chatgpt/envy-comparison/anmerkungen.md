@@ -134,3 +134,83 @@ Jakobus 1,14–15 schützt davor, den ersten ungewollten Zug mit der Geburt eine
 1. EN: “Do not conclude that a longing must be an idol because it hurts. Christ himself wept. Ask instead whether you can bring the longing to God, surrender it to his wisdom, and still love the neighbour who has what you lack.” DE: «Schliesse nicht aus dem Schmerz eines Wunsches, dass er ein Götze ist. Christus selbst weinte. Frage lieber, ob du deine Sehnsucht zu Gott bringen, sie seiner Weisheit anvertrauen und den Nächsten lieben kannst, der hat, was dir fehlt.»
 2. EN: “Notice the two sons in Luke 15: one is lost far from home, and the other stands outside the feast, resentful. The answer is not a higher rung for the elder son, but the father’s invitation to share his joy over a restored sinner.” DE: «Achte auf die beiden Söhne in Lukas 15: Der eine ist fern von zu Hause verloren, der andere steht verbittert draussen vor dem Fest. Die Antwort besteht nicht in einer höheren Sprosse für den älteren Sohn, sondern in der Einladung des Vaters, sich über einen wiedergefundenen Sünder zu freuen.»
 - Straffung: Kuchen und Leiter sind verschiedene, hilfreiche Bilder. Das Haman-Beispiel enger beim gekränkten Stolz belassen; den Übergang zur Götzen-Diagnose vorsichtiger und kürzer formulieren.
+
+## Teil 4 – Ein grosszügiger Vater
+
+### Alles, was mir gehört, gehört dir / Unsere Identität ist geschenkt
+- Im Englischen steht: “The elder brother had been envying a goat while the whole estate was his.”
+- Lukas 15,12.31: Der Vater hatte die Habe geteilt; V. 31 stellt das Zusammensein und die Güte des Vaters der Rechnung des Sohnes gegenüber. Der Sohn begehrt nicht unbedingt ein Böcklein des Bruders, vielmehr klagt er über seinen vermeintlich zu kleinen Lohn. Der verlorene Sohn ist wiedergefunden, und darüber gilt es sich zu freuen (V. 32).
+- Epheser 1,3–14 entfaltet die geistlichen Segnungen (Erwählung, Sohnschaft, Vergebung, Erbe, Versiegelung). 1. Korinther 3,21–23 entzieht dem Parteiengeist die Grundlage: Lehrer dienen der Gemeinde, sie gehört Christus. Römer 8,14–17.29 und Galater 4,4–7 verbinden die Sohnschaft mit dem Geist, dem Erbe und Leiden; Jesus richtet in Lukas 10,19–20 die Freude der Jünger auf ihre himmlische Zugehörigkeit statt ihre besondere Macht. Daraus folgt keine Garantie gleicher Gaben oder Anerkennung im Leben.
+- **Sicherheit:** Geistliche Segnungen, Sohnschaft und Zugehörigkeit ausdrücklich. Der ältere Bruder als Bild eines Gläubigen ist Anwendung; im Gleichnis sind zuerst die murrenden religiösen Hörer angesprochen (15,1–2).
+- Vorschlag EN: “The father reminds his elder son of their relationship and his share of the estate. Applied to believers, the gospel gives us something far deeper than equal earthly possessions: every spiritual blessing in Christ.” DE: «Der Vater erinnert den älteren Sohn an ihre Beziehung und seinen Anteil am Erbe. Auf Gläubige angewandt: Das Evangelium schenkt uns etwas viel Tieferes als gleichen irdischen Besitz, nämlich jede geistliche Segnung in Christus.»
+- Gewicht: wichtig.
+
+### Wir sind alle Arbeiter der elften Stunde
+- Im Englischen steht: “We are the ones hired at the eleventh hour, who did almost nothing and were paid in full.”
+- Problem: Matthäus 19,27–30 und 20,1–16 reden zu Jüngern, die alles verlassen haben und nach Lohn fragen. Alle Gruppen wurden vom Hausherrn gerufen. Die Pointe ist nicht, dass jeder Gläubige erst in der letzten Gruppe dargestellt ist; kein Arbeiter verpflichtet den Hausherrn, anderen weniger zu geben. Dass alle Rettung Gnade ist, lehrt Paulus klar (Römer 3,23–24; 4,4–5; 5,6–8; Epheser 2,8–10). Die Bibel kennt dennoch Lohn für Treue (1. Korinther 3,8.14); er ist nicht Verdienst der Rechtfertigung. Jesus lässt im Gleichnis die überraschende Güte und Umkehrung hervortreten.
+- **Sicherheit:** Rechtfertigung aus Gnade ausdrücklich in Paulus; Zuordnung aller Gläubigen zur letzten Gruppe ist Anwendung.
+- Vorschlag EN: “Think of ourselves as those late-hour workers who received more than they could claim. It is an illustration of the grace by which we are saved, not a complete explanation of every figure in the parable.” DE: «Sehen wir uns einmal als die Arbeiter der letzten Stunde, die mehr empfingen, als sie beanspruchen konnten. Dieses Bild veranschaulicht die Gnade, durch die wir gerettet werden, ohne jede Gestalt des Gleichnisses auszulegen.»
+- Gewicht: wichtig.
+
+### Christus, der nicht an sich riss
+- Im Englischen steht: “He who owned everything let go of it for us.”
+- Problem: *Harpagmos* (Philipper 2,6) ist unterschiedlich als Beute/Festhalten oder als etwas zum eigenen Vorteil Auszunutzendes erklärt worden. Das folgende *ekenōsen* wird durch die Partizipien der Annahme von Knechtsgestalt und des Menschwerdens erläutert (V. 7), nicht durch eine Aufgabe der Gottheit. Philipper 2,3–11 ruft zur Demut durch das Beispiel des präexistenten Sohnes, der sich bis zum Kreuz erniedrigt und erhöht wird. Johannes 1,1.14 und Kolosser 1,15–17; 2,9 lassen die wirkliche Menschwerdung und bleibende Gottheit gemeinsam stehen; Hebräer 2,14–18 betont die Teilnahme an Fleisch und Blut. Die Frucht des Geistes in Galater 5,22–23 widerspricht dem neidischen Ehrgeiz.
+- **Sicherheit:** Erniedrigung, Knechtsgestalt und Gehorsam ausdrücklich; bleibende Gottheit klar aus dem Gesamtzeugnis. Nuance von *harpagmos* umstritten.
+- Vorschlag EN: “The Son did not use his equality with God for selfish advantage. Without ceasing to be God, he took the form of a servant and humbled himself for us.” DE: «Der Sohn gebrauchte seine Gottgleichheit nicht zum eigenen Vorteil. Ohne aufzuhören, Gott zu sein, nahm er Knechtsgestalt an und erniedrigte sich um unseretwillen.»
+- Gewicht: wichtig.
+
+### Neid am Kreuz und Gebet Jesu
+- Im Englischen steht: “And envy put him on the cross.” / “The Saviour was killed by the very sin he came to forgive.” / “he prayed for those who crucified him.”
+- Markus 15,10 nennt den von Pilatus erkannten Neid der Hohenpriester (*phthonos*). V. 15 nennt Pilatus' Verlangen, der Menge zu gefallen. Johannes 11,47–53 berichtet die politische Befürchtung und den Entschluss des Hohen Rates. Apostelgeschichte 2,23 und 4,27–28 halten menschliche Schuld und Gottes Heilsratschluss zusammen; Johannes 10,17–18 Jesu freiwillige Hingabe. 1. Petrus 2,24 lehrt, dass er unsere Sünden trug; Neid ist eine davon. Lukas 23,34a (Vater, vergib ihnen …) ist in gewichtigen frühen Handschriften nicht enthalten, aber in anderen früh bezeugt; die Ursprünglichkeit bleibt umstritten. Seine Feindesliebe ist unabhängig davon durch Matthäus 5,44 und 1. Petrus 2,23 belegt.
+- **Sicherheit:** Neid der Hohenpriester ausdrücklich; als alleinige Ursache des Kreuzes falsch; Gebet als ursprünglicher Lukaswortlaut textkritisch offen.
+- Vorschlag EN: “Envy was one of the sins that brought Jesus to the cross; even so, he willingly gave himself for sinners, bearing our sins. He taught us to pray for those who persecute us, and did not retaliate when he suffered.” DE: «Neid war eine der Sünden, die Jesus ans Kreuz brachten. Dennoch gab er sich freiwillig für Sünder hin und trug unsere Sünden. Er lehrte uns, für unsere Verfolger zu beten, und vergalt das Böse nicht, als er selbst litt.»
+- Gewicht: wichtig.
+
+### Römer 8,32 und Gottes Güte
+- Im Englischen steht: “If God has given his Son, he will not withhold anything we truly need.”
+- Römer 8,28–39 verspricht das sichere Heil, Gleichgestaltung mit Christus und untrennbare Liebe, gerade in Trübsal, Hunger und Tod (V. 35–36). «Alles» steht in diesem Argument, nicht als Versprechen ununterbrochener körperlicher Versorgung. Paulus kann in Philipper 4,11–13 ausdrücklich Hunger leiden und in 2. Korinther 12,7–10 erleben, dass eine Bitte nicht erfüllt wird. Psalm 16,5–6 drückt das Vertrauen auf Gott als Erbe aus, im Vergleich zu denen, die anderen Göttern folgen; sein Ende wird in Apostelgeschichte 2,25–32 auf Christus und die Auferstehung bezogen. Jakobus 1,17 steht im Gegensatz zu der Behauptung, Gott verführe zur Sünde; nicht jede gute Gabe wird jedem in derselben Zeit gegeben.
+- **Sicherheit:** Sicheres Heil und Gottes Güte ausdrücklich; Begriff des ‹wirklich Brauchens› meint hier Gottes heilsames Ziel, nicht jedes notwendige irdische Gut.
+- Vorschlag EN: “If God gave his Son, he will withhold nothing necessary for his saving purpose for us. Hunger, loss and unanswered requests cannot separate us from his love.” DE: «Wenn Gott seinen Sohn gegeben hat, wird er uns nichts vorenthalten, was für sein Heilsziel mit uns nötig ist. Hunger, Verlust und unerfüllte Bitten können uns nicht von seiner Liebe trennen.»
+- Gewicht: wichtig.
+
+### Was hier fehlt
+1. EN: “You may still lack something precious when you die. The promise is not that every good earthly longing will be satisfied, but that nothing can take Christ from you. The inheritance that cannot perish is kept for you (1 Peter 1:3–5).” DE: «Vielleicht wirst du bis zu deinem Tod etwas Kostbares entbehren. Die Zusage lautet nicht, dass jeder gute irdische Wunsch erfüllt wird, sondern dass nichts dir Christus nehmen kann. Das unvergängliche Erbe wird für dich aufbewahrt (1. Petrus 1,3–5).»
+2. EN: “The Christ who humbled himself did not stop being God, nor call his own needs unimportant. He invites the weak to come to him. We can bring our longing and ask him both for mercy and for love towards others.” DE: «Christus, der sich erniedrigte, hörte nicht auf, Gott zu sein, und erklärte menschliche Not nicht für unwichtig. Er lädt die Schwachen zu sich ein. Wir dürfen mit unserer Sehnsucht zu ihm kommen und ihn sowohl um Barmherzigkeit als auch um Liebe zu anderen bitten.»
+- Straffung: Die Aussagen über geistliches Erbe, Identität und elfte Stunde kreisen um dieselbe empfangene Gnade; die Verbindung deutlicher machen, statt zu wiederholen.
+
+## Teil 5 – Viele Glieder, eine gemeinsame Freude
+
+### Der Fuss und die Hand
+- 1. Korinther 12,12–27 setzt die unterschiedlichen Wirkungen des Geistes und die Einheit in Christus voraus (V. 4–13). V. 15 zeigt das Gefühl, aufgrund einer anderen Funktion nicht dazuzugehören, nicht ausdrücklich Neid. V. 21 zeigt die entgegengesetzte Gefahr: die vermeintlich Starken verachten die Schwächeren. V. 22–25 fordert gerade ihnen grössere Ehre und Sorge zuzuwenden. Römer 12,3–8 und 1. Petrus 4,10–11 verbinden unterschiedliche Gaben mit demütigem Dienst und Gottes Ehre. Gott setzt die Glieder; daraus folgt nicht, dass jede menschliche Entscheidung über Dienste göttlich sanktioniert ist oder jede gegenwärtige Rolle unveränderlich bleiben muss (vgl. Apostelgeschichte 6,1–6; 1. Timotheus 3,1).
+- **Sicherheit:** Einheit in Verschiedenheit und notwendige schwächere Glieder ausdrücklich; ‹Neid's voice› ist eine Anwendung.
+- Vorschlag EN: “The foot doubts whether it belongs. Paul also warns the eye against despising the hand. The church must not only teach overlooked members to rejoice, but honour them and correct unfair treatment.” DE: «Der Fuss zweifelt daran, dass er dazugehört. Paulus warnt aber auch das Auge davor, die Hand zu verachten. Die Gemeinde soll Übergangenen nicht nur Mitfreude lehren, sondern sie ehren und ungerechte Behandlung korrigieren.»
+- Gewicht: wichtig.
+
+### Sich miteinander freuen
+- Im Englischen steht: “Outdo one another in showing honor.” / “Many people find the second half easier.”
+- Römer 12,10 *tē timē allēlous proēgoumenoi*: das Partizip kann das Vorangehen in der Ehrerbietung oder das Vorranggeben meinen; kein eigentlicher Wettbewerb um eine Leistung. V. 9–16 entfaltet ungeheuchelte Liebe, praktische Hilfe, Gastfreundschaft, Segen, Mitfreude und Mitleid. Galater 5,26 warnt vor eitler Ehre und gegenseitigem Herausfordern; Philipper 2,3–4 ruft zur Achtung anderer. Die Freude ist kein Test, bei dem ein Trauernder automatisch durchfällt, wenn die zweite Hälfte leichter fällt.
+- **Sicherheit:** Die Aufforderung zur vorausgehenden oder den anderen bevorzugenden Ehre klar; Vergleich der Schwierigkeit seelsorgliche Beobachtung.
+- Vorschlag EN: “Take the initiative in honouring one another. For some, rejoicing with another person is especially hard when their joy touches a deep grief.” DE: «Ergreift selbst die Initiative, einander zu ehren. Für manche ist die Mitfreude besonders schwer, wenn die Freude eines anderen eine tiefe Trauer berührt.»
+- Gewicht: wichtig.
+
+### Johannes der Täufer und Mose
+- Im Englischen steht: “The best man does not envy the groom. He has the best seat at the wedding.”
+- Johannes 3,22–30: Die Jünger des Täufers beklagen Jesu Taufen; Johannes anerkennt die himmlische Gabe, seine Sendung vor dem Christus und seine erfüllte Freude an der Stimme des Bräutigams. ‹Trauzeuge› ist eine vertraute Annäherung an *philos tou nymphiou* (Freund des Bräutigams), kein identischer historischer Amtsbegriff. Der beste Sitz ist ein modernes Bild, nicht vom Text gesagt. Johannes 1,29–34 macht das Zeugnis über Jesus zum Ziel der Sendung.
+- 4. Mose 11,24–30: Eldad und Medad gehören zu den Aufgeschriebenen, sind aber nicht zum Zelt hinausgegangen; Gottes Geist kommt auf sie. Mose wünscht das ganze Volk als Propheten; der Wunsch ist mit der Verheissung der Geistausgiessung (Joel 2,28–29; Apostelgeschichte 2,16–18) folgerichtig verbunden, ohne dass aus jedem Prophetenwunsch eine Aussage über identische Gaben aller Gläubigen folgt (1. Korinther 12,29).
+- **Sicherheit:** Freude über den Bräutigam und Moses Wunsch ausdrücklich; die Hochzeitsplatz-Aussage ist Bild.
+- Vorschlag EN: “The friend of the bridegroom rejoices at the bridegroom’s voice. His joy is found in the success of the one he was sent to serve.” DE: «Der Freund des Bräutigams freut sich über dessen Stimme. Seine Freude liegt in dem Erfolg dessen, dem er dienen sollte.»
+- Gewicht: kleiner Hinweis.
+
+### Paulus und Petrus
+- Im Englischen steht: “He cared more about Christ’s name than his own.”
+- Philipper 1,15–18: Die Prediger verkündigen Christus teils aus *phthonos* und Streit, um Paulus zu bedrängen. Paulus freut sich ausdrücklich darüber, dass Christus verkündigt wird; er heisst nicht das Motiv gut. Galater 1,6–9 zeigt die Grenze: ein anderes Evangelium verwirft er. 1. Korinther 3,5–9: Gott gibt Wachstum. 2. Korinther 11,2–4: Eifer für Christus ist gerade mit Sorge um die Wahrheit verbunden.
+- Johannes 21,15–23: Nach der Voraussage von Petrus' Tod fragt dieser nach dem geliebten Jünger. Neid ist kein ausdrücklich genanntes Motiv; Sorge, Neugier, Vergleich sind möglich. Jesu Antwort gilt dem je eigenen Ruf zur Nachfolge. V. 23 berichtigt den Fehlschluss, Johannes werde nicht sterben.
+- **Sicherheit:** Freude über die Christusverkündigung und Tadel der Ablenkung klar; konkrete innere Motive des Petrus bleiben offen.
+- Vorschlag EN: “Paul rejoiced in the true proclamation of Christ, not in the envy or conduct of the preachers. Peter's question similarly reminds us to attend to our own call, whatever another disciple’s path may be.” DE: «Paulus freute sich über die wahre Verkündigung Christi, nicht über den Neid oder das Verhalten der Prediger. Auch Petrus' Frage erinnert uns daran, auf unseren eigenen Ruf zu achten, wie immer der Weg eines anderen Jüngers aussieht.»
+- Gewicht: wichtig.
+
+### Was hier fehlt
+1. EN: “If you lead a church or a ministry, ask whose service has been overlooked. Paul tells the stronger members to give greater honour where it is lacking. Be quick to thank people by name, invite their contribution and correct favouritism.” DE: «Wenn du eine Gemeinde oder einen Dienst leitest, frage dich, wessen Arbeit übersehen wird. Paulus fordert die stärkeren Glieder auf, gerade denen mehr Ehre zu erweisen, denen sie fehlt. Danke Menschen persönlich, lade sie ein, sich einzubringen, und korrigiere Bevorzugung.»
+2. EN: “Rejoicing with a person is not endorsing everything they do. Paul could rejoice in Christ being preached while still naming the wrong motives. You too may honestly honour the good without calling what is wrong good.” DE: «Sich mit einem Menschen zu freuen, bedeutet nicht, alles gutzuheissen, was er tut. Paulus konnte sich über die Verkündigung Christi freuen und zugleich falsche Motive benennen. Auch du darfst das Gute ehrlich anerkennen, ohne das Falsche gutzuheissen.»
+- Straffung: Johannes-Bild vom besten Sitz streichen; Römer 12,10 präzise ohne Wettbewerbsmetapher erklären. Die drei kürzeren biblischen Beispiele können bestehen bleiben.
+
