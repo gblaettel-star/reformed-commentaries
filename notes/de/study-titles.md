@@ -112,3 +112,5 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | anger * | Wenn der Zorn aufsteigt |
 | humility-pride * | Demut und Stolz |
 | envy-comparison * | Neid und Vergleichen |
+| control-and-trust * | Kontrolle und Vertrauen |
+| responsibility-and-concern * | Was ich tragen soll |

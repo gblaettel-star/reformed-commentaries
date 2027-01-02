@@ -4477,6 +4477,64 @@
    "vbv": []
   }
  },
+ "control-and-trust": {
+  "0": {
+   "fields": {
+    "essay": "9097d040dbff",
+    "ref": "954624537485",
+    "title": "f1dffaad71a4"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "50827a5056e9",
+    "ref": "22d60c4223e8",
+    "title": "1c14ed792d7d"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "291d9c60e27a",
+    "ref": "16daf8549c22",
+    "title": "5e8312351066"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "fb1563574e2e",
+    "ref": "4bf5d4f68274",
+    "title": "1501c776431f"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "7def82e8bbc7",
+    "ref": "2e00a11533b5",
+    "title": "e4a18f58eafd"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "169e75cd630f",
+    "ref": "b7a048ef7fb4",
+    "title": "ec22bbbba07e"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "81382a379584",
+    "ref": "03b33afdbece",
+    "title": "e431afa676e2"
+   },
+   "vbv": []
+  }
+ },
  "covenant-theology": {
   "0": {
    "fields": {
@@ -12107,6 +12165,64 @@
     "essay": "7d686b823bc7",
     "ref": "a5fbb0447493",
     "title": "a7760ac1b90a"
+   },
+   "vbv": []
+  }
+ },
+ "responsibility-and-concern": {
+  "0": {
+   "fields": {
+    "essay": "325ac8354502",
+    "ref": "954624537485",
+    "title": "6aa935f305af"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "0ef5bd54be31",
+    "ref": "22d60c4223e8",
+    "title": "6ac50ce4b2e4"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "dd787d302ec1",
+    "ref": "16daf8549c22",
+    "title": "02c24dde8042"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "db2ba74f8800",
+    "ref": "4bf5d4f68274",
+    "title": "d84307ad63c1"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "245d544beda8",
+    "ref": "2e00a11533b5",
+    "title": "74d58d9f1cbc"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "34dedd191e94",
+    "ref": "b7a048ef7fb4",
+    "title": "eb93dceae080"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "d1e84e988adc",
+    "ref": "03b33afdbece",
+    "title": "19bfbb25bcdb"
    },
    "vbv": []
   }
