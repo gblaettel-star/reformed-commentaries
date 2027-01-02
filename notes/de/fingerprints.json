@@ -7828,6 +7828,72 @@
    ]
   }
  },
+ "judgment-and-hell": {
+  "0": {
+   "fields": {
+    "essay": "171393ae93c3",
+    "ref": "954624537485",
+    "title": "76ecaad81b4a"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "6741510463f6",
+    "ref": "22d60c4223e8",
+    "title": "f7e831689c32"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "7156f638735a",
+    "ref": "16daf8549c22",
+    "title": "0c71a89a121a"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "d492366f8abf",
+    "ref": "4bf5d4f68274",
+    "title": "bf46c7e2751d"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "7b9f3de4096b",
+    "ref": "2e00a11533b5",
+    "title": "3ffb4a08a049"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "7bcc295c1d90",
+    "ref": "b7a048ef7fb4",
+    "title": "58d17cdffc0e"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "cccf9a885372",
+    "ref": "03b33afdbece",
+    "title": "55a3170d5919"
+   },
+   "vbv": []
+  },
+  "7": {
+   "fields": {
+    "essay": "281b2c6b03a5",
+    "ref": "ea91f30f110c",
+    "title": "7fe442656c6e"
+   },
+   "vbv": []
+  }
+ },
  "justification": {
   "0": {
    "fields": {

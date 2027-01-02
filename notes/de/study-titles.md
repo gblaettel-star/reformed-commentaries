@@ -35,7 +35,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | deconstruction * | Wenn der Glaube ins Wanken gerät |
 | contemporary-false-teaching | Falsche Lehren heute |
 | faith-science | Glaube und Naturwissenschaft |
-| judgment-and-hell | Gericht und Hölle |
+| judgment-and-hell * | Gericht und Hölle |
 | positions | Die Standpunkte auf einen Blick |
 | apologetics | Gute Gründe für den Glauben |
 | union-with-christ * | Mit Christus vereint |
