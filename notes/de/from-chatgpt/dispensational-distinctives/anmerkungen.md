@@ -117,3 +117,39 @@ Die Studie soll nicht suggerieren, nur Dispensationalisten nähmen die Bibel wö
 - DE: Frage nicht allein, ob ein Bild wörtlich gemeint ist, sondern welche Wirklichkeit es vermitteln soll. Ein bildhaft beschriebener Thron kann einen wirklichen König bezeichnen, ein Tempelbild das wirkliche Wohnen Gottes bei seinem Volk. Bildhaft bedeutet nicht unwirklich.
 - EN: Read the entire passage and then examine how later Scripture uses it. This gives us a test for our interpretation beyond our own theological expectations.
 - DE: Lies den ganzen Abschnitt und prüfe danach, wie spätere Bibelstellen ihn aufnehmen. So können wir unsere Auslegung an mehr prüfen als an unseren eigenen theologischen Erwartungen.
+
+## Teil 2 – Die sieben Haushaltungen
+
+### Das Wort und die sieben Haushaltungen
+- Im Englischen steht: “The idea of dispensations … is not a nineteenth-century invention. The word itself appears in the New Testament.”
+- Problem: Die Beobachtung verschiedener Epochen ist alt, aber der Gebrauch von oikonomia beweist das klassische System nicht. Epheser 1,10 bezeichnet Gottes einigenden Plan; 3,2 Paulus' anvertrauten Dienst. Die sieben Haushaltungen sind eine theologische Systematisierung, deren Grenzen variieren. Die ‹Gnade› ist nicht erst seit Pfingsten wirksam. Die Behauptung “Each ends in human failure” entspricht einem verbreiteten dispensationalistischen Raster, nicht einer Aussage der Bibel über jede dieser Epochen.
+- EN: Scripture recognises changes in God's dealings with humanity and uses the language of administration. The familiar sevenfold scheme is a classical dispensational organisation of those changes rather than a seven-part division explicitly named in Scripture.
+- DE: Die Bibel kennt Veränderungen in Gottes Handeln mit den Menschen und spricht von Verwaltung. Das bekannte Siebenerschema ist eine klassische dispensationalistische Ordnung dieser Veränderungen, keine in der Bibel ausdrücklich genannte Siebenteilung.
+- Gewicht: wichtig.
+
+### Errettung
+- Im Englischen steht: “Charles Ryrie was explicit: in every age the basis of salvation is the death of Christ, the requirement is faith, and the object of faith is God.”
+- Problem: Der Inhalt stimmt; Ryrie spricht genauer vom Mittel (means), nicht von einer Leistung oder verdienstlichen Voraussetzung. Scofields alte Anmerkung zu Johannes 1,17 (1917) formuliert die Prüfung unter dem Gesetz missverständlich und stellt Gehorsam als Bedingung des Segens der Annahme Christi gegenüber. Nicht alle dispensationalistischen Autoren gebrauchen dieselben Formulierungen.
+- Beleg: Ryrie, Dispensationalism (1995), S. 121; Scofield Reference Bible (1917), Anm. zu Joh 1,17; Römer 4,1–8; Galater 3,10–18; DTS Doctrinal Statement, Art. V, https://www.dts.edu/why-dts/doctrinal-statement.
+- EN: Ryrie describes the basis of salvation in every age as Christ's death, the means as faith, and the object as God. Some early dispensational language was less clear, but mainstream contemporary dispensationalism affirms salvation by grace through faith in every age.
+- DE: Ryrie bezeichnet in jeder Zeit Christi Tod als Grundlage der Errettung, den Glauben als das Mittel und Gott als den, auf den sich der Glaube richtet. Manche frühe dispensationalistische Formulierungen waren weniger klar. Der heutige Dispensationalismus bekennt im Allgemeinen die Errettung aus Gnade durch Glauben in jeder Zeit.
+- Gewicht: wichtig.
+
+### Vergangene Zeiten, Sohnschaft
+- Im Englischen steht: “Things were administered differently in past ages. The same God and the same purpose, but a different mode, suited to a different moment.” Und: “And the blessing Paul names, adoption, is characteristic of this age. Israel was God’s son in a national sense: … Now individual believers receive … Each dispensation brings its own gifts, each one richer …”
+- Problem: Apostelgeschichte 14,16–17 und 17,30 stellen den Anspruch des Evangeliums angesichts der vergangenen Unwissenheit heraus; sie belegen keine sieben Epochen. Die Sohnschaft Israels ist eine korporative Aussage, aber Römer 9,4 anerkennt die Sohnschaft Israels, und alttestamentliche Gläubige vertrauten persönlich auf Gott (Psalm 103,13; Galater 3,6–9). Galater 4,4–7 betont die durch Jesu Erlösung verwirklichte Erbenstellung und den Geist, nicht die Abwesenheit persönlicher Gottesbeziehung vorher. ‹Fifteen hundred years› hängt von der Datierung des Exodus ab (frühe/spätere Datierung).
+- EN: Christ's incarnation followed many centuries of life under the Mosaic law. Paul contrasts the earlier condition of guardianship with the fullness of sonship brought by Christ and the gift of his Spirit; he does not deny that earlier believers knew God personally.
+- DE: Christi Menschwerdung folgte auf viele Jahrhunderte des Lebens unter dem mosaischen Gesetz. Paulus stellt der früheren Zeit unter Vormündern die durch Christus und seinen Geist geschenkte Fülle der Sohnschaft gegenüber. Er bestreitet damit nicht, dass frühere Gläubige Gott persönlich kannten.
+- Gewicht: wichtig.
+
+### Sprecher und Wiederholungen
+- “Each ends in human failure”; “The age of grace will end in the apostasy before the tribulation”; “The overarching purpose of all the dispensations is the glory of God. In each, he displays another facet …” – diese Sätze sind im Englischen nicht ausreichend als Systembeschreibung gekennzeichnet. Im Deutschen kenntlich gemacht. Die Aussage, dass Gott seine Heiligkeit im Gesetz und Gnade im Gemeindezeitalter zeigt, soll nicht ausschliessen, dass er beides in allen Zeiten offenbart.
+- Die Wiederholung der sieben Haushaltungen in Teil 0 und 2 ist pädagogisch vertretbar, aber in der Einleitung genügte eine knappe Aufzählung ohne Auslegung.
+
+### Wie wir es sehen
+- EN: We agree that revelation unfolds progressively and that God's historical covenants have distinct features. But we understand one covenant of grace, promised from the fall onwards and established in the new covenant through Christ, through which all the elect are saved (Genesis 3:15; Galatians 3:7–18; Hebrews 9:15; 1689 Confession 7.3). The law did not annul the earlier promise, and Christ is the promised offspring. Redemption in every age rests on his sacrifice, so the changes in God's administration do not require separate ultimate purposes for different peoples.
+- DE: Wir sind überzeugt, dass Gottes Offenbarung sich Schritt für Schritt entfaltet und die geschichtlichen Bünde besondere Merkmale haben. Doch wir verstehen den einen Bund der Gnade als seit dem Sündenfall verheissen und im neuen Bund durch Christus verwirklicht. Durch ihn werden alle Erwählten errettet (1. Mose 3,15; Galater 3,7–18; Hebräer 9,15; Bekenntnis von 1689, 7.3). Das Gesetz hob die frühere Verheissung nicht auf, und Christus ist der verheissene Nachkomme. Die Erlösung in jeder Zeit gründet auf seinem Opfer; Veränderungen in Gottes Handeln erfordern deshalb nicht verschiedene letzte Ziele für verschiedene Völker.
+
+### Was hier fehlt
+- EN: Grace is not the opposite of the Old Testament, and law is not the opposite of the New. God showed grace to Noah and Abraham, and the New Testament calls believers to obedience as the fruit of salvation, never its price.
+- DE: Gnade ist nicht das Gegenteil des Alten Testaments, und Gesetz ist nicht das Gegenteil des Neuen. Gott erwies Noah und Abraham Gnade, und das Neue Testament ruft die Gläubigen zum Gehorsam als Frucht der Errettung, niemals als ihren Preis.
