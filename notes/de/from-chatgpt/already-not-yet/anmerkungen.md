@@ -123,3 +123,52 @@
 ### Was hier fehlt
 - **EN:** Christ’s reign does not excuse indifference to suffering. While we wait for the harvest, we can pray, care for the afflicted and bear witness to the King wherever God has placed us. We can act without imagining that we ourselves will bring about the new creation.
 - **DE:** Christi Herrschaft entschuldigt keine Gleichgültigkeit gegenüber Leidenden. Während wir auf die Ernte warten, können wir beten, den Bedrängten beistehen und dort von unserem König zeugen, wo Gott uns hingestellt hat. Wir dürfen handeln, ohne zu meinen, wir könnten die neue Schöpfung selbst herbeiführen.
+
+## Teil 3 – Schon jetzt neu
+
+### Eine neue Schöpfung
+- Im Englischen steht: “If anyone is in Christ, he is a new creation.”
+- Problem: Der griechische Satz hat im zweiten Glied kein Subjekt und kein Verb (kainē ktisis). Die ESV fasst es individuell; die Elberfelder lässt den weiteren Horizont offen («da ist eine neue Schöpfung»). In 2. Korinther 5,14–21 ist die persönliche Versöhnung in Christus zentral, aber V. 19 hat auch einen weltweiten Horizont. Die Alternative widerspricht dem persönlichen Neuanfang nicht.
+- Vorschlag EN: “If anyone is in Christ, there is a new creation. They now belong to the new order of life God has brought into being in Christ.”
+- Vorschlag DE: «Wenn jemand in Christus ist, da ist eine neue Schöpfung. Dieser Mensch gehört nun zur neuen Lebenswirklichkeit, die Gott in Christus geschaffen hat.»
+- Gewicht: kleiner Hinweis.
+
+### Mit Christus auferweckt und bei ihm
+- Im Englischen steht: “Made alive, raised, seated: all past tense.”
+- Problem: sachlich richtig (Aorist-Indikative), sofern es um Gottes bereits geschehenes Handeln durch die Vereinigung mit Christus geht. Nicht die griechische Aoristform allein begründet die Endgültigkeit; diese folgt aus dem Zusammenhang und der Stellung Christi (Epheser 1,20–23; 2,6–7). Die leibliche Auferstehung bleibt zukünftig. Diese Unterscheidung ist besonders wertvoll.
+- Gewicht: kleiner Hinweis.
+
+### Schon jetzt gerechtgesprochen
+- Im Englischen steht: “The Jews expected God’s verdict on his people at the last judgment … The verdict of the last day has already been spoken over you … It will not be reversed when the books are opened.”
+- Problem: Jüdische Vorstellungen vom Gericht waren vielfältig; auch die Rechtfertigung Abrahams im gegenwärtigen Leben gehörte zur Schrift (1. Mose 15,6; Römer 4). Römer 8,1 verheisst Freiheit von Verdammnis, nicht Befreiung von jeder künftigen Rechenschaft. Die reformierte Position kann das noch ausstehende öffentliche Gericht nach den Werken (2. Korinther 5,10; Römer 2,6–11) ohne Widerspruch zur endgültigen Rechtfertigung allein aus Glauben bejahen. Werke sind Frucht und Zeugnis der Gnade, nicht deren verdienstliche Grundlage (Epheser 2,8–10; 1689, Kap. 11, 16 und 32).
+- Vorschlag EN: “No accusation will overturn God's justifying verdict over those who belong to Christ. We will still appear before Christ’s judgment seat, where our lives will be brought to light. Our standing rests on Christ alone, and our works will show the fruit of his grace.”
+- Vorschlag DE: «Keine Anklage wird Gottes rechtfertigendes Urteil über die Menschen in Christus umstossen. Auch wir werden vor Christi Richterstuhl erscheinen, wo unser Leben ans Licht gebracht wird. Allein Christus ist der Grund dafür, dass wir vor Gott bestehen. Unsere Werke werden die Frucht seiner Gnade sichtbar machen.»
+- Gewicht: wichtig.
+
+- Im Englischen steht: “Perfected, and being sanctified.”
+- Problem: In Hebräer 10,10.14 geht es primär um den durch Christi Opfer gewährten, bleibenden Zugang zu Gott (10,19–22), nicht moralische Vollkommenheit. Das Partizip «die geheiligt werden» (hagiazomenous) kann die geheiligte Gemeinschaft als solche bezeichnen; es beweist für sich allein keinen zeitlich fortschreitenden Prozess. Dieser ist anderweitig klar belegt (2. Korinther 3,18).
+- Vorschlag EN: “His one offering has given his people lasting access to God. This does not mean their growth in holiness is complete.”
+- Vorschlag DE: «Sein einziges Opfer hat seinem Volk bleibenden Zugang zu Gott eröffnet. Das heisst nicht, dass sein Wachstum in der Heiligung abgeschlossen ist.»
+- Gewicht: wichtig.
+
+### Schon jetzt ein Kind Gottes / Was sich verändert hat
+- Die ESV hat in 1. Johannes 3,1 “and so we are”, die gelieferte Elberfelder 1905 nicht. Die Übersetzung zitiert nur den vorhandenen Wortlaut; 3,2 bestätigt den Gedanken. Die textkritische Differenz könnte in einer Studiennotiz erklärt werden.
+- Im Englischen steht: “You are forgiven for every sin, past, present and future.”
+- Problem: Richtig im Sinn der einmaligen, endgültigen Rechtfertigung und vollkommenen Sühne, aber seelsorgerlich missverständlich ohne die fortdauernde Bitte um Vergebung (Matthäus 6,12; 1. Johannes 1,8–9). Das Bekenntnis von 1689, 11.5, unterscheidet die unwiderrufliche Rechtfertigung von Gottes väterlichem Missfallen und der Wiederherstellung erfahrener Gemeinschaft durch Busse. Das verhindert sowohl Selbstverdammung als auch Gleichgültigkeit.
+- Vorschlag EN: “Christ’s sacrifice is sufficient for every one of your sins, past, present and future, and your justification will not be revoked. When you sin, confess it to your Father and seek renewed fellowship with him.”
+- Vorschlag DE: «Christi Opfer genügt für jede deiner Sünden, vergangene, gegenwärtige und zukünftige, und deine Rechtfertigung wird nicht zurückgenommen. Wenn du sündigst, bekenne es deinem Vater und suche die erneuerte Gemeinschaft mit ihm.»
+- Gewicht: wichtig.
+
+### Der Geist wohnt in dir
+- Im Englischen steht: “The Spirit who raised Jesus’ body is already at work in yours …”
+- Problem: Römer 8,11 nennt den Vater als den, der Jesus auferweckt und unsere Leiber lebendig machen wird; der in uns wohnende Geist vermittelt bzw. verbürgt dies. Die Auferstehung ist natürlich ein Werk des dreieinigen Gottes. Der Satz könnte trotzdem präziser dem Vers entsprechen.
+- Vorschlag EN: “The Spirit of the God who raised Jesus dwells in you already, and his presence is the pledge of your bodily resurrection.”
+- Vorschlag DE: «Der Geist Gottes, der Jesus auferweckt hat, wohnt schon jetzt in dir. Seine Gegenwart ist das Unterpfand deiner leiblichen Auferstehung.»
+- Gewicht: kleiner Hinweis.
+
+### Länge und Wiederholungen
+- Die Wiederholung in «Was sich verändert hat» dient als hilfreiche Zusammenfassung. Das Alkoholbeispiel wurde bewusst in würdiger Sprache erzählt, ohne das Versagen zu beschönigen. «Ein neuer Mensch» ist mehr als eine neue Selbstbeschreibung.
+
+### Was hier fehlt
+- **EN:** The Father’s love is not a reward for your progress. Yet a loving Father also corrects his children when they wander (Hebrews 12:5–11). Correction is not the reversal of your adoption; it is part of his fatherly care.
+- **DE:** Die Liebe des Vaters ist keine Belohnung für deine Fortschritte. Doch ein liebender Vater erzieht seine Kinder auch, wenn sie vom Weg abkommen (Hebräer 12,5–11). Gottes Erziehung bedeutet nicht, dass er die Annahme als sein Kind zurücknimmt. Sie gehört zu seiner väterlichen Fürsorge.
