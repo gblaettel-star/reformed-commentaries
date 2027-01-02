@@ -97,3 +97,46 @@ Der bisherige Titel ist klar und auffindbar. Der Untertitel soll schon dem ängs
 - DE: Gott das Gericht anzuvertrauen bedeutet nicht, den Verlust eines Opfers geringzuschätzen. Die Trauer kann Jahre bleiben, und wir dürfen ihr keinen Zeitplan auferlegen. Wenn andere dir Unrecht angetan haben, kann dich ein vertrauter Pastor oder biblischer Seelsorger unterstützen, während du Schutz und Gerechtigkeit suchst.
 - EN: The Judge who calls all people to repent is the very one who gave his life for sinners. The delay of judgment is an invitation not to put off coming to Christ, but to come now.
 - DE: Der Richter, der alle Menschen zur Busse ruft, ist derselbe, der sein Leben für Sünder gegeben hat. Dass das Gericht noch aussteht, ist eine Einladung, die Hinwendung zu Christus nicht aufzuschieben, sondern jetzt zu ihm zu kommen.
+
+## Teil 3 – Was Jesus über die Hölle lehrte
+
+### Gehenna und Hinnomtal
+- Die Zahl 12/11 stimmt: Matthäus 5,22.29.30; 10,28; 18,9; 23,15.33 (sieben); Markus 9,43.45.47 (drei); Lukas 12,5 (eine); Jakobus 3,6 (eine). Das Tal liegt westlich/südlich der Altstadt. 2. Chronika 28,3 sagt ausdrücklich ‹verbrannte seine Söhne›; 33,6 sagt, Manasse liess sie durch das Feuer gehen (eine Praxis, die im breiteren Kontext mit Kinderopfern verbunden ist). 2. Könige 23,10 und Jeremia 7,30–33 stützen den Hintergrund. Der brennende Abfallplatz ist spät, besonders in einer Auslegung David Kimchis (um 1200), bezeugt. Für ein dauerhaft brennendes Abfallfeuer im 1. Jahrhundert fehlen gesicherte antike Belege. Vgl. Lloyd R. Bailey, Gehenna: The Topography of Hell, Biblical Archaeologist 49 (1986), 187–191; https://enc.whdl.org/sites/default/files/resource/academic/EN_Cole_Quest_Historical_Jesus_Use_Gehenna.pdf.
+- Problem: Gehenna von Hades und Scheol unterscheiden. Lukas 16 bezeichnet den Aufenthaltsort des reichen Mannes als Hades; Offenbarung 20,13–14 unterscheidet ihn vom Feuersee.
+- EN: Gehenna is Jesus' usual word for the place of final punishment. It should be distinguished from Hades (Greek) and Sheol (Hebrew), words used for the realm of the dead; Revelation 20:13–14 depicts Hades itself cast into the lake of fire, the second death.
+- DE: Gehenna ist Jesu gewöhnliches Wort für den Ort der endgültigen Strafe. Davon sind Hades (griechisch) und Scheol (hebräisch) zu unterscheiden, Wörter für das Totenreich. Offenbarung 20,13–14 zeigt, wie der Hades selbst in den Feuersee, den zweiten Tod, geworfen wird.
+- Gewicht: wichtig.
+
+### Feuer und Wurm / äusserste Finsternis
+- Im Englischen steht: “The worm speaks of corruption that eats away from within; many Christian writers have seen in it a picture of a conscience that will not stop gnawing.” Und: “Fire and darkness cannot both be literal at once, since fire gives light.”
+- Problem: Jesaja 66,24 spricht von Leichnamen, nicht von bewusst leidenden Menschen; die bedingte Unsterblichkeit nimmt diesen Befund ernst. Das unauslöschliche Feuer kann ein unaufhaltbares Gericht bezeichnen; der Wurm ist nicht ausdrücklich die Gewissensqual. Die Verknüpfung mit Matthäus 25,46 und Offenbarung 14,9–11 ist entscheidend für unsere Sicht. Dass Feuer und Finsternis nicht gleichzeitig buchstäblich möglich seien, ist eine schwache physikalische Folgerung; die Bilder in ihrer literarischen Gestalt sind das stärkere Argument. Zähneknirschen kann Zorn (Apostelgeschichte 7,54) oder Leid ausdrücken, ohne das Gefühl jedes Menschen festzulegen. Jesus gebraucht die drastische Sprache in Markus 9, um entschiedenen Umgang mit Sünde zu fordern, nicht Selbstverletzung.
+- EN: Isaiah's image depicts the unending disgrace of rebels whose bodies lie dead. Jesus uses it to warn of God's irrevocable judgment. The images of unquenchable fire and exclusion into darkness teach us the reality and severity of that judgment without inviting speculation about its physical details.
+- DE: Jesajas Bild zeigt die bleibende Schande der Aufrührer, deren Leichname daliegen. Jesus warnt damit vor Gottes unumkehrbarem Gericht. Die Bilder des unauslöschlichen Feuers und des Ausschlusses in die Finsternis zeigen die Wirklichkeit und den Ernst dieses Gerichts, ohne uns zu Spekulationen über seine körperlichen Einzelheiten einzuladen.
+- Gewicht: wichtig.
+
+### Ewig und vom Angesicht des Herrn
+- Im Englischen steht: “Hell was not built with human beings in mind. Those who go there go where they were never meant to be.”
+- Problem: Matthäus 25,41 nennt das Feuer für den Teufel und seine Engel, sagt nicht, dass Gott bei seinem ewigen Ratschluss Menschen nicht bedacht hatte. Das widerspricht der im Auftrag festgehaltenen Lehre. Der Nachdruck sollte auf der ernsten Warnung und Gottes ehrlichem Ruf zur Busse liegen.
+- EN: Jesus says the eternal fire was prepared for the devil and his angels, and warns that human beings who reject him share that judgment. Here is every reason to heed his merciful invitation now.
+- DE: Jesus sagt, dass das ewige Feuer für den Teufel und seine Engel bereitet wurde, und warnt, dass Menschen, die ihn ablehnen, an diesem Gericht teilhaben. Umso wichtiger ist es, jetzt seiner barmherzigen Einladung zu folgen.
+- Gewicht: wichtig.
+- Im Englischen steht: “The lost ‘will suffer the punishment of eternal destruction, away from the presence of the Lord …’ … It is that his kindness is withdrawn, and only his justice remains.”
+- Problem: Das griechische apo in 2. Thessalonicher 1,9 kann Trennung oder Herkunft bezeichnen (vgl. Jesaja 2,10.19.21 LXX; die Elberfelder lässt ‹vom Angesicht› stehen). Das Gericht ergeht von Christi Angesicht bei seiner Wiederkunft; ausgeschlossen ist die Gemeinschaft seines Segens. Offenbarung 14,10 beschreibt Gericht ausdrücklich vor dem Lamm. Gott verliert nie Eigenschaften; seine Barmherzigkeit, Gerechtigkeit und Liebe bleiben sein Wesen. Die Verlorenen erfahren seinen Zorn statt seiner rettenden Gunst, nicht Gottes metaphysische Abwesenheit.
+- EN: Paul speaks of eternal destruction from the presence of the Lord, a phrase which may express separation from his favourable presence or judgment proceeding from his glorious presence. The lost cannot escape God as Judge (Revelation 14:10), but they are shut out from the joyful fellowship of his kingdom.
+- DE: Paulus spricht von ewigem Verderben vom Angesicht des Herrn. Die Wendung kann Trennung von seiner gnädigen Gegenwart oder das von seiner herrlichen Gegenwart ausgehende Gericht bezeichnen. Die Verlorenen können Gott als Richter nicht entfliehen (Offenbarung 14,10), bleiben aber von der freudigen Gemeinschaft seines Reiches ausgeschlossen.
+- Gewicht: wichtig.
+
+### Was die Bilder nicht meinen
+- Im Englischen steht: “It is not a place where people long for God and are refused.”
+- Problem: Lukas 13,25–28 zeigt Menschen, die Eintritt erbitten und abgewiesen werden; Lukas 16,24 zeigt den Wunsch nach Linderung. Das beweist nicht eine erneuerte Liebe zu Gott, aber wir dürfen nicht behaupten, niemand suche Einlass. Die Bibel eröffnet keine Hoffnung auf Rettung nach dem Tod und warnt, die Einladung jetzt anzunehmen.
+- EN: Scripture does portray the condemned as desiring relief or admission after the door is shut (Luke 13:25–28; 16:24). It does not promise a further opportunity for repentance after judgment; Jesus calls us to come to him now.
+- DE: Die Bibel schildert Verurteilte, die sich nach Linderung sehnen oder nach dem Schliessen der Tür um Einlass bitten (Lukas 13,25–28; 16,24). Sie verheisst keine weitere Gelegenheit zur Busse nach dem Gericht. Jesus ruft uns auf, jetzt zu ihm zu kommen.
+- Gewicht: wichtig.
+- Einleitender Satz «forgave prostitutes»: Lukas 7,36–50 nennt die Frau eine Sünderin; ihr konkreter Beruf bleibt unbekannt. Jesus nahm Zöllner und Prostituierte auf (Matthäus 21,31–32), doch die erzählte Vergebung sollte nicht mit einem unbelegten Beruf der Frau verbunden werden.
+- EN: The one who welcomed children, touched lepers and forgave sinners spoke about final judgment with great clarity.
+- DE: Derjenige, der Kinder willkommen hiess, Aussätzige berührte und Sündern vergab, sprach mit grosser Klarheit vom endgültigen Gericht.
+- Gewicht: kleiner Hinweis.
+
+### Was hier fehlt
+- EN: When Jesus spoke to his friends in Luke 12:4–7, he warned them of judgment and immediately reminded them that the hairs of their heads were numbered and that they were precious to God. Read the warning and the reassurance together. The one who warns you invites you to trust him.
+- DE: Als Jesus in Lukas 12,4–7 zu seinen Freunden sprach, warnte er sie vor dem Gericht und erinnerte sie unmittelbar danach daran, dass die Haare ihres Hauptes gezählt sind und sie Gott kostbar sind. Lies die Warnung und die Zusicherung zusammen. Derjenige, der dich warnt, lädt dich ein, ihm zu vertrauen.
