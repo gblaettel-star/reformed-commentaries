@@ -105,3 +105,4 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | god-with-us * | Gott bei seinem Volk |
 | idols-of-the-heart * | Götzen des Herzens |
 | kingdom-of-god * | Das Reich Gottes |
+| already-not-yet * | Schon jetzt und noch nicht |
