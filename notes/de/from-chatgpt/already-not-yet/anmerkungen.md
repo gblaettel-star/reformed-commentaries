@@ -172,3 +172,51 @@
 ### Was hier fehlt
 - **EN:** The Father’s love is not a reward for your progress. Yet a loving Father also corrects his children when they wander (Hebrews 12:5–11). Correction is not the reversal of your adoption; it is part of his fatherly care.
 - **DE:** Die Liebe des Vaters ist keine Belohnung für deine Fortschritte. Doch ein liebender Vater erzieht seine Kinder auch, wenn sie vom Weg abkommen (Hebräer 12,5–11). Gottes Erziehung bedeutet nicht, dass er die Annahme als sein Kind zurücknimmt. Sie gehört zu seiner väterlichen Fürsorge.
+
+## Teil 4 – Noch nicht vollendet
+
+### Fleisch und Geist
+- Im Englischen steht: “Because the old age has not yet ended, in the world or in you.”
+- Problem: Der fortdauernde Kampf ist kein Beweis für eine geteilte Zugehörigkeit zu zwei Herren. Römer 8,9 schliesst für Christen das Herrschaftsverhältnis «im Fleisch» aus, obwohl das Fleisch an ihnen wirkt (Galater 5,17). Die Erklärung im folgenden Abschnitt ist gut; die Einleitung könnte diese Unterscheidung klarer machen.
+- Vorschlag EN: “You belong to the new age in Christ, but sin still clings to you while this old age continues.”
+- Vorschlag DE: «In Christus gehörst du zum neuen Zeitalter. Doch während das alte Zeitalter noch besteht, haftet dir die Sünde weiterhin an.»
+- Gewicht: kleiner Hinweis.
+
+### Wo Christen unterschiedlicher Meinung sind
+- Im Englischen steht: “Many able interpreters … read it as a person not yet converted … He delights in God’s law ‘in my inner being’, which an unregenerate person does not do.”
+- Problem: Die Nichtwiedergeborenen-Sicht verdient eine stärkere Darstellung. Römer 7,5–6 unterscheidet die frühere Existenz im Fleisch vom jetzigen Dienst im Neuen des Geistes. 7,14.23 beschreibt Verkauf unter die Sünde und Gefangenschaft, während 6,17–18; 8,2.9 Befreiung beschreiben. 8,3–4 führt die in Kapitel 7 nicht aus eigener Kraft erreichbare Lösung vor Augen. Die Gegenwartsform könnte rhetorische Vergegenwärtigung sein. Freude am Gesetz ist keine allein entscheidende Probe: Ein religiöser oder gesetzestreuer Nichtwiedergeborener kann Gottes Gesetz aufrichtig schätzen (Römer 2,17–23; 10,2). Die reformierte Deutung bleibt gut vertretbar, wenn V. 25 sowie die Spannung zwischen der neuen Stellung und verbleibender Sünde das Argument tragen. Vgl. 1689, 13.2–3.
+- Vorschlag EN: “Those who see this as life under the law point to the contrast in 7:5–6 between the former life in the flesh and the present life in the Spirit. They argue that captivity in 7:23 cannot describe the same standing as freedom in 8:2. We understand the delight in God’s law, the hatred of sin, the present tense and, particularly, the continuing distinction in 7:25 as together favouring a picture of Paul’s struggle as a believer.”
+- Vorschlag DE: «Wer hier das Leben unter dem Gesetz sieht, weist auf den Gegensatz zwischen dem früheren Leben im Fleisch und dem jetzigen Dienst im Geist hin (7,5–6). Die Gefangenschaft in 7,23 könne nicht dieselbe Stellung vor Gott beschreiben wie die Freiheit in 8,2. Wir verstehen die Freude an Gottes Gesetz, den Hass auf die Sünde, die Gegenwartsform und besonders die weiterbestehende Unterscheidung in 7,25 zusammengenommen als Hinweise auf den Kampf des gläubigen Paulus.»
+- Gewicht: wichtig.
+
+- Im Englischen steht: “with Augustine in his later writings, Luther, Calvin and most Reformed teachers”
+- Beleg: Augustinus vertritt die spätere Deutung in *Retractationes* I,23 (zu seiner frühen Auslegung des Römerbriefs); Luther, Römerbriefvorlesung zu Kapitel 7; Calvin, Römerbriefkommentar zu 7,14–25. Die Namen sind sachlich stimmig. «Most» ist eine unquantifizierte historische Einschätzung; «many Reformed teachers» wäre leichter belegbar.
+- Gewicht: kleiner Hinweis.
+
+### Werde, was du bist
+- Im Englischen steht: “Be clean, because in Christ you are clean.”
+- Problem: 1. Korinther 5,7 richtet sich an die Gemeinde als ganze (Plural). Kontext ist der konkrete Fall unbußfertiger sexueller Sünde und die Verantwortung der Gemeinde für die Entfernung des Sauerteigs (V. 1–5.13). Die individuelle Anwendung ist legitim, soll jedoch als solche kenntlich sein. Philipper 2,12–13 richtet sich ebenfalls an die Gemeinde, und die Folgesätze (V. 14–16) machen die gemeinschaftliche Dimension deutlich.
+- Vorschlag EN: “Paul calls the whole congregation to remove sin from its midst because in Christ it belongs to God as an unleavened people. The same pattern shapes each believer’s life.”
+- Vorschlag DE: «Paulus ruft die ganze Gemeinde dazu auf, die Sünde aus ihrer Mitte zu entfernen, weil sie in Christus Gottes ungesäuertes Volk ist. Dasselbe Muster prägt auch das Leben jedes einzelnen Gläubigen.»
+- Gewicht: wichtig.
+
+### Auf dem Weg zu dem Tag, an dem wir ihm gleich sein werden
+- Im Englischen steht: “The likeness to Christ that is begun in you now will be finished in an instant when you see him.”
+- Problem: 1. Johannes 3,2 verheisst die Ähnlichkeit bei seiner Erscheinung. Der Augenblick der leiblichen Verwandlung steht in 1. Korinther 15,51–52, nicht ausdrücklich hier. Die Heiligung der Seelen verstorbener Gläubiger ist nach 1689, 31.1, beim Tod vollendet; der Leib wartet auf Auferstehung. «Finished» kann ausserdem missverstanden werden, als sei jedes weitere Lernen oder die ganze ewige Freude an Gott beendet.
+- Vorschlag EN: “When Christ appears, his people will be like him, free of sin and raised in glory.”
+- Vorschlag DE: «Wenn Christus erscheint, wird sein Volk ihm gleich sein, frei von Sünde und in Herrlichkeit auferweckt.»
+- Gewicht: kleiner Hinweis.
+
+### Ein Beispiel
+- Im Englischen steht: “the struggle was evidence that the Spirit was at war in her.”
+- Problem: Konflikt allein ist kein zuverlässiges Kennzeichen der Wiedergeburt. Auch ein Nichtgläubiger kann Gewissenskonflikte und Reue empfinden. Hier sind der Hass auf die Bitterkeit, die Zuflucht zu Christus und die konkrete tätige Liebe entscheidend. Galater 5,19–24 verbindet die Warnung und die Frucht des Geistes.
+- Vorschlag EN: “Her friend reminded her that genuine sorrow over sin, returning to Christ and seeking to love her sister were encouraging signs of the Spirit’s work. The struggle was not a reason to excuse her bitterness, but to seek Christ’s help.”
+- Vorschlag DE: «Ihre Freundin erinnerte sie daran, dass echte Trauer über die Sünde, die erneute Zuflucht zu Christus und das Bemühen, ihre Schwester zu lieben, ermutigende Zeichen des Wirkens des Geistes sind. Der Kampf war kein Grund, die Bitterkeit zu entschuldigen, sondern Christi Hilfe zu suchen.»
+- Gewicht: wichtig.
+
+### Länge und Wiederholungen
+- Der Römer-7-Abschnitt ist zentral und verdient den Platz. Ein bis zwei Sätze aus der stärkeren Gegenargumentation wären wertvoller als weitere Wiederholungen der Grundthese. Die Erläuterung von Indikativ und Imperativ ist absichtlich ohne diese Fachbegriffe übersetzt.
+
+### Was hier fehlt
+- **EN:** Remaining sin does not make peace with sin acceptable. When you fall, confess the sin without excuses, ask Christ for help and take the next concrete step of obedience. A trusted brother or sister can pray with you and help you persevere.
+- **DE:** Dass Sünde in uns bleibt, erlaubt uns nicht, uns mit ihr abzufinden. Wenn du fällst, bekenne die Sünde ohne Ausreden, bitte Christus um Hilfe und tue den nächsten konkreten Schritt des Gehorsams. Ein vertrauter Bruder oder eine vertraute Schwester kann mit dir beten und dir helfen, auszuharren.
