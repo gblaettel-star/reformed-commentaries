@@ -13757,6 +13757,144 @@
    "vbv": []
   }
  },
+ "uses-of-the-law": {
+  "0": {
+   "fields": {
+    "essay": "4b36a42a601b",
+    "ref": "954624537485",
+    "title": "a70fff7389da"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "ec2f50c2bd10",
+    "ref": "22d60c4223e8",
+    "title": "cf4d767947f4"
+   },
+   "vbv": []
+  },
+  "10": {
+   "fields": {
+    "essay": "662b3a450184",
+    "ref": "a01e7bb8b638",
+    "title": "e44aca116588"
+   },
+   "vbv": []
+  },
+  "11": {
+   "fields": {
+    "essay": "7d30be1f1070",
+    "ref": "98aea004c7b1",
+    "title": "2fe4af7ff52d"
+   },
+   "vbv": []
+  },
+  "12": {
+   "fields": {
+    "essay": "143e4936a1b5",
+    "ref": "308cb7dbee0b",
+    "title": "f6397d595701"
+   },
+   "vbv": []
+  },
+  "13": {
+   "fields": {
+    "essay": "fd87a0928b9e",
+    "ref": "2d0be4e537c6",
+    "title": "721c3288722b"
+   },
+   "vbv": []
+  },
+  "14": {
+   "fields": {
+    "essay": "f913e0743024",
+    "ref": "7bf854b8587b",
+    "title": "fe3e006edabc"
+   },
+   "vbv": []
+  },
+  "15": {
+   "fields": {
+    "essay": "8e9143433948",
+    "ref": "70eafc1b8856",
+    "title": "3ffb4a08a049"
+   },
+   "vbv": []
+  },
+  "16": {
+   "fields": {
+    "essay": "9b7a8df6dc30",
+    "ref": "b58747f5b464",
+    "title": "960d1fa1d531"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "6356caf4130a",
+    "ref": "16daf8549c22",
+    "title": "36916ca448f7"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "c7b4893306ef",
+    "ref": "4bf5d4f68274",
+    "title": "f89de2d51f03"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "c78c77c4b707",
+    "ref": "2e00a11533b5",
+    "title": "1097dce72343"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "121a979013ec",
+    "ref": "b7a048ef7fb4",
+    "title": "f5c80b7b6eb1"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "1e1068139c34",
+    "ref": "03b33afdbece",
+    "title": "f2a0cab0ddc2"
+   },
+   "vbv": []
+  },
+  "7": {
+   "fields": {
+    "essay": "c50448949d8d",
+    "ref": "ea91f30f110c",
+    "title": "b2b84d2f11b7"
+   },
+   "vbv": []
+  },
+  "8": {
+   "fields": {
+    "essay": "d1b878616d39",
+    "ref": "80b12e8898b7",
+    "title": "da198920eec7"
+   },
+   "vbv": []
+  },
+  "9": {
+   "fields": {
+    "essay": "964e9dfcd655",
+    "ref": "a5fbb0447493",
+    "title": "326b4a931de4"
+   },
+   "vbv": []
+  }
+ },
  "what-is-man": {
   "0": {
    "fields": {
