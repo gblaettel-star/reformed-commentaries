@@ -269,3 +269,65 @@
 - Auch ein Christ, der mit der Annahme durch Gott ringt, gehört nicht weniger zu ihm.
   - EN: These are not tests you must pass before you can be certain that you belong to Christ. They are ways in which his grace can increasingly shape your life. If you fall back into old habits, return to him rather than trying to prove yourself by your progress.
   - DE: Das sind keine Prüfungen, die du bestehen musst, bevor du gewiss sein darfst, dass du zu Christus gehörst. Sie zeigen vielmehr, wie seine Gnade dein Leben immer mehr prägen kann. Fällst du in alte Gewohnheiten zurück, dann kehre zu ihm zurück, statt dich durch deinen Fortschritt beweisen zu wollen.
+
+## Teil 6 – Wenn eine Rolle wegfällt
+
+### Es darf wehtun
+- Im Englischen steht: God was not pleased with everything Job said, yet in the end he called him “my servant” (Job 42:7).
+- Problem: Hiob wird ausdrücklich von Gott wegen unverständiger Worte zurechtgewiesen (38,2; 40,2). In 42,7 aber wird er nicht bloss trotz seines Redens als Knecht bezeichnet. Gott tadelt die Freunde gerade dafür, dass sie nicht recht von ihm geredet haben wie Hiob. Die Erzählung widerlegt die einfache Gleichung der Freunde, Leiden müsse selbstverschuldet sein. Das ist für den Leser, der sich selbst nach einem Verlust beschuldigt, enorm wichtig.
+- Beleg: Hiob 1,8.20–22; 2,3.10; 38,1–3; 40,1–5; 42,1–9.
+- Vorschlag EN: God did correct Job, but he also reproved Job's friends for not speaking rightly about him as his servant Job had done. Job's suffering had not come because he had failed to believe or obey enough. His honest grief and struggle did not put an end to God's care for him.
+- Vorschlag DE: Gott wies Hiob zurecht, doch er tadelte auch Hiobs Freunde, weil sie nicht so recht von ihm geredet hatten wie sein Knecht Hiob. Hiobs Leid war nicht über ihn gekommen, weil er zu wenig geglaubt hätte oder zu wenig gehorsam gewesen wäre. Seine ehrliche Trauer und sein Ringen setzten Gottes Fürsorge für ihn nicht ausser Kraft.
+- Gewicht: wichtig
+
+### Niedergeworfen, aber nicht vernichtet
+- Im Englischen steht: If my job was my life, then with the job I lose my life. If Christ is my life, I can lose the job, and it will be bitter, and my life will still be there.
+- Problem: Die zentrale Unterscheidung der Studie ist richtig, aber diese Formulierung kann gerade in der angesprochenen Situation sehr verletzen. Ein entlassener Christ kann das Gefühl haben, sein ganzes Leben sei zerbrochen; daraus folgt nicht, dass sein Beruf an Gottes Stelle gestanden hat. 2. Korinther 4,8–9 beschreibt unmittelbar die Bedrängnis des apostolischen Dienstes; der tragende Grund ist die Auferstehungshoffnung und Gottes Kraft in der Schwachheit (Verse 7.10–14.16–18), nicht die ständige psychische Widerstandskraft des Gläubigen. Auch 6,10 steht in der Schilderung des leidvollen Dienstes. Freude ist dort keineswegs als immer spürbares Gefühl zu lesen.
+- Beleg: 2. Korinther 4,7–18; 6,3–10; Kolosser 3,3–4.
+- Vorschlag EN: Losing a job can feel as though your whole life has collapsed, even when you belong to Christ. You may not yet be able to see how life can go on, but God has not forsaken you. Paul could endure suffering because his hope rested not in his own strength but in God, who raises the dead. Daniel's work has been taken from him, but his life is still hidden with Christ in God.
+- Vorschlag DE: Eine Kündigung kann sich anfühlen, als sei dein ganzes Leben zusammengebrochen, auch wenn du zu Christus gehörst. Vielleicht siehst du noch nicht, wie das Leben weitergehen kann. Doch Gott hat dich nicht verlassen. Paulus konnte Leid ertragen, weil seine Hoffnung nicht auf seiner eigenen Kraft ruhte, sondern auf Gott, der die Toten auferweckt. Daniel hat seine Arbeit verloren, doch sein Leben ist weiterhin mit Christus in Gott verborgen.
+- Gewicht: wichtig
+
+### Noomi kam leer zurück
+- Im Englischen steht: Her loss had become her name. ... And the new name never stuck. To the very end the book calls her Naomi.
+- Problem: Noomi bittet die Frauen tatsächlich, sie Mara zu nennen, und die Erzählung behält den Namen Noomi bei. Die Beobachtung ist literarisch treffend, sollte aber nicht als Diagnose gelesen werden, sie habe ihre Beziehung zu Gott oder ihre Identität verloren. Sie deutet ihre bittere Geschichte ausdrücklich im Licht des Handelns des Herrn. Auch ersetzt Obeds Geburt nicht die gestorbenen Menschen. Das Buch bezeugt Gottes Fürsorge und ein noch grösseres heilsgeschichtliches Geschehen, nicht ein allgemeines Muster, nach dem Trauer in diesem Leben durch einen neuen Menschen ausgeglichen werde.
+- Beleg: Ruth 1,19–22; 2,20; 4,13–22; Matthäus 1,5–6.
+- Vorschlag EN: In those words Naomi gave voice to the bitterness of her loss. Yet the narrator continues to call her Naomi, and God continues to care for her. The child she later held was not a replacement for the husband and sons she had buried. In a way she could not yet know, God was at work through this family in his much greater story of salvation.
+- Vorschlag DE: In diesen Worten brachte Noomi die Bitterkeit ihres Verlusts zum Ausdruck. Doch der Erzähler nennt sie weiterhin Noomi, und Gott sorgt weiterhin für sie. Das Kind, das sie später in den Armen hielt, war kein Ersatz für ihren Mann und ihre begrabenen Söhne. Auf eine Weise, die sie damals noch nicht ahnen konnte, wirkte Gott durch diese Familie an seiner viel grösseren Heilsgeschichte.
+- Gewicht: wichtig
+
+### Was jetzt hilft
+- Im Englischen steht: Keep simple habits. Get up at the usual time, eat, go outside, read a psalm, and do something for someone else. ... Ask in time what God may have for you now.
+- Problem: Gewohnheiten und praktische Unterstützung sind hilfreich. Ein trauernder Mensch, der kaum die Kraft hat, aufzustehen, sollte sie aber nicht als Pflichtenliste lesen. Auch muss er sich nicht durch einen neuen Dienst oder eine neue Rolle beweisen. Psalm 42 kennt die bleibende innere Unruhe, auch nach dem Aufruf zur Hoffnung (Verse 5–11). Galater 6,2 steht im Zusammenhang gegenseitiger Lastentragung; die praktische Anwendung ist sehr gut.
+- Beleg: Psalm 42; Galater 6,1–5; NHS, Get help with grief after bereavement or loss: https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/
+- Vorschlag EN: If you can, keep a few small, gentle routines: a meal, a little time outdoors, perhaps a short prayer. On a difficult day it may be enough to let someone help you with those things. In time you may discover new ways to use your gifts, but there is no deadline, and you need not find a new role to establish your worth.
+- Vorschlag DE: Wenn du kannst, halte an ein paar kleinen, einfachen Gewohnheiten fest: einer Mahlzeit, etwas Zeit im Freien, vielleicht einem kurzen Gebet. An einem schweren Tag reicht es vielleicht, dir dabei helfen zu lassen. Mit der Zeit entdeckst du möglicherweise neue Wege, deine Gaben einzusetzen. Doch es gibt dafür keine Frist, und du brauchst keine neue Rolle, um deinen Wert zu beweisen.
+- Gewicht: wichtig
+
+### Was jetzt hilft – schwere Traurigkeit und Suizidgedanken
+- Im Englischen steht: Perhaps the sadness does not lift, or you can hardly sleep or eat for weeks. Then talk with your pastor or a biblical counsellor, and have a doctor check whether your body needs help too. If you are thinking of ending your life, call the emergency services or a crisis line, and tell someone you trust now.
+- Problem: Die klare Aufforderung, jetzt Hilfe zu holen, ist ausgezeichnet und muss unbedingt bleiben. Wer kaum essen oder schlafen kann, kaum noch für sich sorgen kann oder schwer unter psychischen Symptomen leidet, sollte aber nicht erst Wochen verstreichen lassen. Medizinische Hilfe geht über eine Untersuchung körperlicher Ursachen hinaus. Eine psychische Krise kann medizinische oder psychotherapeutische Behandlung erfordern. Pastoraler und medizinischer Beistand können gemeinsam erfolgen; bei akuter Gefahr darf ein seelsorgerliches Gespräch oder eine spätere ärztliche Abklärung den Notruf keinesfalls verzögern.
+- Beleg: Lukas 10,33–35 (konkrete Sorge für den Verletzten); Galater 6,2. Sachlich: NHS, Where to get urgent help for mental health, https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/ ; Help for suicidal thoughts, https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/
+- Vorschlag EN: If the sadness overwhelms you, or you are struggling to sleep, eat or care for yourself, speak with your pastor or a biblical counsellor and seek professional medical support. You do not need to wait until things become worse. If you are thinking of ending your life, tell someone you trust now and seek urgent professional help. If you might act on those thoughts or cannot keep yourself safe, call emergency services immediately and ask someone to stay with you. You are not a burden.
+- Vorschlag DE: Wenn dich die Traurigkeit überwältigt oder du kaum schlafen, essen oder für dich sorgen kannst, sprich mit deinem Pastor oder einem biblischen Seelsorger und suche auch ärztliche Hilfe. Du musst nicht warten, bis es dir noch schlechter geht. Wenn du daran denkst, dir das Leben zu nehmen, sag es jetzt einem Menschen, dem du vertraust, und suche umgehend professionelle Hilfe. Wenn du diesen Gedanken möglicherweise nachgeben könntest oder nicht sicher bist, ob du dich selbst schützen kannst, ruf sofort den Notruf und bitte jemanden, bei dir zu bleiben. Du bist keine Last.
+- Gewicht: wichtig
+
+### Für alle, die jemandem beistehen
+- Im Englischen steht: The church can be the place where he learns that he was never loved for his position.
+- Problem: Das ist ein wunderbares Ziel, aber es setzt voraus, dass die Gemeinde diese Liebe auch tatsächlich zeigt. Wer schon von Gemeindemitgliedern enttäuscht worden ist, sollte seine erneute Verwundung nicht als notwendige Erfahrung hinnehmen müssen. Die Aussage lässt sich als Auftrag an Christen noch klarer aussprechen.
+- Beleg: Römer 12,9–16; Jakobus 2,1–9; Galater 6,2.
+- Vorschlag EN: Let the church be a place where people can experience that they are loved, whether or not they still hold their former position. Do not wait until they are cheerful again before you include them.
+- Vorschlag DE: Lasst die Gemeinde ein Ort sein, an dem Menschen erfahren, dass sie geliebt werden, ob sie ihre frühere Stellung noch haben oder nicht. Wartet nicht damit, sie einzubeziehen, bis sie wieder fröhlich sind.
+- Gewicht: kleiner Hinweis
+
+### Was hier fehlt
+- Für Eltern, deren Kind gestorben ist, ist ‹Rolle weggefallen› unpassend, wenn es nahelegt, sie seien nicht mehr Eltern.
+  - EN: If you have lost a child, you do not have to describe that loss as the end of a role. You are still that child's mother or father, and you need not stop remembering or loving them. No other child or new task could ever replace the person you have lost. You may grieve before the Lord, who himself knows sorrow.
+  - DE: Wenn du ein Kind verloren hast, musst du diesen Verlust nicht als das Ende einer Rolle bezeichnen. Du bist weiterhin die Mutter oder der Vater dieses Kindes, und du musst nicht aufhören, dich an dein Kind zu erinnern und es zu lieben. Weder ein anderes Kind noch eine neue Aufgabe kann den Menschen ersetzen, den du verloren hast. Du darfst vor dem Herrn trauern, der selbst den Schmerz kennt.
+- Der Gemeinde eine konkrete Aufgabe geben, deren Beistand über ein einmaliges Gespräch hinausgeht.
+  - EN: Do not vanish from someone's life after the first few weeks. Ask whether you may return, listen without trying to fix everything, and offer specific practical help. Remember anniversaries and the smaller losses that continue long after the first shock.
+  - DE: Verschwinde nicht nach den ersten Wochen aus dem Leben eines Menschen, der einen Verlust erlitten hat. Frag, ob du wiederkommen darfst, hör zu, ohne alles lösen zu wollen, und biete konkrete Hilfe an. Denke auch an Jahrestage und an die kleineren Verluste, die noch lange nach dem ersten Schock wehtun können.
+- Die christliche Hoffnung ist auch leiblich und zukünftig, nicht bloss die unzerstörbare innere Identität.
+  - EN: Our final hope is not that we will recover the roles or strength we once had. Christ has risen, and all who belong to him will be raised with him. Even losses that can never be repaired in this age do not have the last word.
+  - DE: Unsere letzte Hoffnung besteht nicht darin, dass wir unsere einstigen Rollen oder Kräfte zurückerlangen. Christus ist auferstanden, und alle, die zu ihm gehören, werden mit ihm auferweckt werden. Selbst Verluste, die in dieser Zeit nicht mehr rückgängig gemacht werden können, haben nicht das letzte Wort.
+
