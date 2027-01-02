@@ -331,3 +331,54 @@
   - EN: Our final hope is not that we will recover the roles or strength we once had. Christ has risen, and all who belong to him will be raised with him. Even losses that can never be repaired in this age do not have the last word.
   - DE: Unsere letzte Hoffnung besteht nicht darin, dass wir unsere einstigen Rollen oder Kräfte zurückerlangen. Christus ist auferstanden, und alle, die zu ihm gehören, werden mit ihm auferweckt werden. Selbst Verluste, die in dieser Zeit nicht mehr rückgängig gemacht werden können, haben nicht das letzte Wort.
 
+## Teil 7 – Ein Name, der bleibt
+
+### Getragen bis zuletzt
+- Im Englischen steht: God has given his answer: “even to your old age I am he, ...”
+- Problem: Psalm 71,9 ist die Bitte um Beistand beim Nachlassen der Kraft. Jesaja 46,3–4 ist ursprünglich eine Zusage an das Haus Jakob und den Überrest Israels, im Gegensatz zu den Götzen, die getragen werden müssen. Die Anwendung auf alte Christen ist gut begründbar, wenn der ursprüngliche Bundeskontext respektiert und der Bezug zu Christus deutlich wird. Der Vers ist nicht die direkte Antwort auf Psalm 71.
+- Beleg: Jesaja 46,1–4; Psalm 71,5–9; Römer 8,31–39.
+- Vorschlag EN: Through Isaiah the same God promised to carry his people Israel even into their old age. Unlike lifeless idols which people had to carry, he carries his people. As those who belong to Christ, we too may trust him to hold us even when our own strength is gone.
+- Vorschlag DE: Durch Jesaja versprach derselbe Gott seinem Volk Israel, es bis ins hohe Alter zu tragen. Anders als leblose Götzen, die von Menschen getragen werden mussten, trägt er sein Volk. Auch wir, die wir Christus gehören, dürfen darauf vertrauen, dass er uns festhält, wenn unsere eigene Kraft nachlässt.
+- Gewicht: wichtig
+
+### Wenn ich vergesse, wer ich bin
+- Im Englischen steht: If identity were what I know about myself, she would have lost it. ... Our hold on Christ may become very weak. He holds us.
+- Problem: Das ist eine der tröstlichsten Aussagen der ganzen Studie. Demenz kann aber auch die Fähigkeit vermindern, bewusst Glaubensworte zu sprechen oder vertraute geistliche Übungen auszuführen. Es ist wichtig, dies nicht als schwächer werdenden Glauben zu diagnostizieren. 2. Timotheus 2,19 verbindet Gottes Kenntnis der Seinen mit dem Aufruf, vom Unrecht abzustehen; der hier tröstlich gebrauchte erste Halbsatz passt. Jesaja 49,16 richtet sich zunächst an Zion, dem Gott seine Treue zusagt. Die Anwendung auf einzelne Gläubige braucht die Brücke zur Treue Gottes in Christus.
+- Beleg: 2. Timotheus 2,16–21; Jesaja 49,14–16; Johannes 10,27–29; Römer 8,38–39.
+- Vorschlag EN: Dementia may even take away a person's ability to remember a Bible verse, sing a hymn or express faith in words. That is not the same thing as being forsaken by Christ. The God who did not forget Zion has promised to keep those who belong to his Son. Even when she cannot express what she believes, we may treat her as the beloved child of God she is.
+- Vorschlag DE: Eine Demenz kann einem Menschen sogar die Fähigkeit nehmen, sich an einen Bibelvers zu erinnern, ein Lied zu singen oder seinen Glauben in Worte zu fassen. Das ist nicht dasselbe, wie von Christus verlassen zu sein. Der Gott, der Zion nicht vergessen hat, hat versprochen, die zu bewahren, die zu seinem Sohn gehören. Auch wenn sie nicht mehr ausdrücken kann, was sie glaubt, dürfen wir ihr als dem geliebten Kind Gottes begegnen, das sie ist.
+- Gewicht: wichtig
+
+### Was niemand nehmen kann
+- Im Englischen steht: Dismissal, divorce papers, a diagnosis and retirement belong to creation too.
+- Problem: Die Anwendung ist richtig, doch Kündigung und Scheidungspapiere sind nicht Geschöpfe im gleichen Sinn wie die Mächte, die Paulus aufzählt. Der Gedankengang ist vielmehr: Wenn keine geschaffene Macht uns von der Liebe Gottes in Christus scheiden kann, dann können es auch solche Ereignisse nicht.
+- Beleg: Römer 8,31–39.
+- Vorschlag EN: If nothing in all creation can separate us from that love, then neither dismissal, divorce, a diagnosis nor retirement can do so.
+- Vorschlag DE: Wenn nichts in der ganzen Schöpfung uns von dieser Liebe trennen kann, dann kann es auch keine Kündigung, Scheidung, Diagnose oder Pensionierung.
+- Gewicht: kleiner Hinweis
+
+### Wir werden ihn sehen
+- Im Englischen steht: To those who hold on to him in trouble, the risen Christ promises “a new name … that no one knows except the one who receives it” (Revelation 2:17). ... In the end we receive one from the hand of the Lord who loves us.
+- Problem: Die Auslegung ist dank des ausdrücklichen Vorbehalts vorsichtig. Der erhöhte Christus spricht in Offenbarung 2,12–17 aber zu einer Gemeinde, die inmitten von Bedrängnis auch mit Verführung ringt. Er verheisst dem Überwinder verborgenes Manna und einen weissen Stein mit einem neuen Namen. Ob der Name den Empfänger oder in besonderer Weise Christus bezeichnet und wie der Stein zu deuten ist, ist umstritten. Die Verbindung mit Babel ist eine schöne biblisch-theologische Gegenüberstellung, nicht ein ausdrücklicher Verweis dieses Verses.
+- Beleg: Offenbarung 2,12–17; 3,12; 1. Mose 11,4; 12,2.
+- Vorschlag EN: The risen Christ promises to those who overcome a white stone with a new name known only to its recipient. We do not know everything the image means, but the gift comes from Christ himself. There is a striking contrast with Babel: humanity tried to make a name for itself, while here the Lord gives his people a gift that they could never make for themselves.
+- Vorschlag DE: Der auferstandene Christus verspricht den Überwindern einen weissen Stein mit einem neuen Namen, den nur der Empfänger kennt. Wir wissen nicht, was dieses Bild in jeder Hinsicht bedeutet, doch die Gabe kommt von Christus selbst. Es liegt darin ein auffallender Gegensatz zu Babel: Dort wollten sich die Menschen selbst einen Namen machen. Hier beschenkt der Herr die Seinen mit etwas, das sie sich niemals selbst verschaffen könnten.
+- Gewicht: kleiner Hinweis
+
+### Was hier fehlt
+- Der Wert aller Menschen, nicht allein derer, die wir als Gläubige erkennen, gerade bei Demenz und schwerer Behinderung.
+  - EN: Every person is made in God's image. A person who can no longer speak, remember or care for themselves has not become less human. Whether or not we know their spiritual condition, we owe them the same dignity and gentle care that we would want for ourselves.
+  - DE: Jeder Mensch ist nach Gottes Bild geschaffen. Wer nicht mehr sprechen, sich erinnern oder für sich sorgen kann, ist deshalb nicht weniger Mensch. Ob wir um seinen geistlichen Zustand wissen oder nicht: Wir schulden ihm dieselbe Achtung und fürsorgliche Zuwendung, die wir uns selbst wünschen würden.
+- Die Auferstehung des Leibes ausdrücklich nennen, damit das Ziel nicht als rein innerliche Identität verstanden wird.
+  - EN: The Lord who holds you now will one day raise you bodily. Your hope is not that your spirit will escape a useless body, but that Christ will redeem even your body. You will see him and live in his presence, without the decay and death that now make life so painful.
+  - DE: Der Herr, der dich jetzt festhält, wird dich eines Tages leiblich auferwecken. Deine Hoffnung besteht nicht darin, dass dein Geist einem unbrauchbaren Leib entkommt, sondern darin, dass Christus auch deinen Leib erlöst. Du wirst ihn sehen und in seiner Gegenwart leben, ohne den Verfall und den Tod, die das Leben jetzt so schmerzlich machen.
+
+## Gesamturteil zur Studie
+
+Die Studie hat einen aussergewöhnlich klaren Aufbau. Der Weg von der verbreiteten Erfahrung über die Diagnose zur Vereinigung mit Christus, zum Alltag und schliesslich zu Verlust, Alter und Ewigkeit ist verständlich und lebensnah. Besonders wertvoll ist, dass Trauer und Glaube nicht als Gegensätze behandelt werden. Teil 6 und 7 sind keine nebensächlichen Anwendungen, sondern führen den Grundgedanken zu Ende.
+
+Die wichtigste Überarbeitung wäre nicht eine zusätzliche psychologische Theorie, sondern eine konsequente Unterscheidung zwischen dem tatsächlichen Verlust, dem Gefühl des Verlusts und der objektiven Zugehörigkeit zu Christus. Ich würde ausserdem in Teil 0 und 4 etwas deutlicher machen, dass das Evangelium nicht Mittel zur Stabilisierung unseres Selbstwerts ist: Christus selbst, Versöhnung mit Gott und die kommende leibliche Auferstehung sind das Ziel. Unsere Würde als Geschöpfe Gottes und unsere besondere Annahme als Kinder Gottes durch Christus sollten ebenfalls unterschieden werden.
+
+Die Leitbilder (Liste, Gabe, Name, Rolle) tragen die Studie, aber gelegentlich wird ein Bild zu stark belastet. Eine Rolle wie die eines Elternteils ist nicht einfach eine Funktion; ein Verlust kann auch eine Beziehung betreffen, die nicht mit einer neuen Rolle ersetzt werden kann. Wo Sätze absolut klingen, etwa über Schlaflosigkeit, Verzweiflung oder die Fähigkeit, Fehler zuzugeben, ist vorsichtigeres Reden hilfreich. Die Wiederholungen des Grundgedankens sind überwiegend bewusst und pädagogisch sinnvoll; ich würde die Studie nicht wesentlich kürzen. Eher würde ich einige wiederholte Diagnosen gegen ein oder zwei zusätzliche konkrete Trostworte austauschen.
+
+Die Bibelzitate in den deutschen Teilen wurden auf Wortlaut, Auslassungen und formale Übereinstimmung mit bibelstellen.md geprüft. Inhaltliche Vorschläge stehen bewusst nur hier.
