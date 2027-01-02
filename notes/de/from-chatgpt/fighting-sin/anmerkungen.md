@@ -160,3 +160,65 @@
 **Umfang und Wiederholungen:** Der Abschnitt über den Kampf als Lebenszeichen, das Beispiel des jungen Christen, der abschliessende Selbsttest und die letzte Reflexionsfrage wiederholen dieselbe These. Ich würde die These einmal sorgfältig erklären, das Beispiel als Illustration behalten und den Selbsttest durch die praktische Frage nach Umkehr und Vertrauen ersetzen. Der für diese Studie entscheidende Abschnitt über Römer 7 darf dagegen etwas mehr Raum bekommen. Augustinus, Luther und Calvin sind quellengeprüft. Die weiteren im Gesamtauftrag genannten Autoren kommen in Teil 0 und 1 noch nicht vor.
 
 **Bibelzitate:** Alle Wortfolgen wurden mit `bibelstellen.md` abgeglichen. Bei Römer 7,15 wurde nur der Anfangsbuchstabe des zitierten Satzausschnitts nach dem Doppelpunkt gemäss AUFTRAG grossgeschrieben; keine Wörter wurden geändert.
+
+## Teil 2 – Der Sünde gestorben, für Gott lebendig
+
+### Wir sind mit Christus gestorben – der Anspruch der Sünde
+- Im Englischen steht: "The old self (the person we were in Adam, enslaved to sin) has been put to death, and sin’s claim on us has been cancelled."
+- Problem: Römer 6,6 erklärt den Bruch mit der Sklaverei unter der Sünde. Die Rede von ihrem aufgehobenen Anspruch kann jedoch mit der Wegnahme der Schuld bei der Rechtfertigung verwechselt werden. Vers 6 sagt nicht, dass die Sünde verschwunden oder jedes sündige Verlangen unwirksam sei. In Vers 12 folgt gerade deshalb das Gebot, sie nicht herrschen zu lassen. Die Taufe in 6,3–4 gehört zur Darstellung der Vereinigung mit Christus; der Abschnitt begründet nicht für sich allein eine bestimmte Theorie der Wirkungsweise des Sakraments.
+- Beleg: Römer 6,2–14; 8,1.13; 1689, 11.1 und 13.1–3.
+- Vorschlag EN: Our old self, the person we were in Adam under sin’s dominion, was crucified with Christ. Sin is still present, but we are no longer its slaves. Christ has broken its former rule over us.
+- Vorschlag DE: Unser alter Mensch, der wir in Adam unter der Herrschaft der Sünde waren, wurde mit Christus gekreuzigt. Die Sünde ist noch da, doch wir sind nicht mehr ihre Sklaven. Christus hat ihre frühere Herrschaft über uns gebrochen.
+- Gewicht: wichtig.
+
+### Richte deine Gedanken auf das, was droben ist
+- Im Englischen steht: "The way to fight earthly desires is to fill our minds with heavenly realities."
+- Problem: Gut, sofern dies nicht als hinreichende Methode verstanden wird. Kolosser 3,5–17 zeigt danach sehr konkrete Schritte: töten, ablegen und anziehen sowie Vergebung und Liebe in der Gemeinschaft. Irdisch meint hier nicht jede körperliche Freude oder Verantwortung in der Welt. Das neue Leben bewährt sich gerade im Alltag.
+- Beleg: Kolosser 3,1–17; 4,1; 1. Timotheus 4,3–5.
+- Vorschlag EN: Set your mind on Christ and your future with him, then let that hope shape concrete acts of putting off sin and putting on love in ordinary life.
+- Vorschlag DE: Richte deine Gedanken auf Christus und deine Zukunft bei ihm. Lass diese Hoffnung dann deinen Alltag prägen, indem du Sünde konkret ablegst und Liebe anziehst.
+- Gewicht: kleiner Hinweis.
+
+### Von Christi Liebe bewegt – nicht Angst?
+- Im Englischen steht: "The motive for holiness is not fear but gratitude to the one who died and rose for us."
+- Problem: Der Gegensatz ist zu absolut. Angst vor Verdammnis als Antrieb zum Erwerb der Annahme bei Gott ist etwas anderes als kindliche Gottesfurcht. Paulus nennt im selben Kapitel das Gefallen am Herrn, das Preisgericht und die Furcht des Herrn (5,9–11) und danach Christi Liebe (5,14–15). Auch Hoffnung auf den Lohn und Liebe zu Gott und dem Nächsten sind biblische Beweggründe. 2. Korinther 5,14–15 blickt zudem auf ein Leben für Christus, nicht nur auf ein Empfinden von Dankbarkeit.
+- Beleg: 2. Korinther 5,9–15; 7,1; 1. Petrus 1,17–21; 1. Johannes 4,18; Hebräer 11,6; 1689, 13.3.
+- Vorschlag EN: We do not pursue holiness out of fear that we must earn God’s acceptance. Christ’s love moves us to live for him in grateful obedience, reverent fear and hope.
+- Vorschlag DE: Wir streben nicht aus Angst nach Heiligkeit, als müssten wir uns Gottes Annahme verdienen. Christi Liebe bewegt uns, in dankbarem Gehorsam, in Gottesfurcht und mit Hoffnung für ihn zu leben.
+- Gewicht: wichtig.
+
+### Gottes Handeln kommt vor unseren Aufgaben – Evangelium und Gebote
+- Im Englischen steht: "The gospel without commands leaves us passive. Together they transform."
+- Problem: Das Evangelium selbst ist Gottes wirksame Kraft und begründet den neuen Gehorsam; man sollte nicht den Eindruck erwecken, es sei ohne ein zweites, selbständig wirksames Element unfähig, Menschen zu verändern. Berechtigt ist die Warnung vor einer Verkürzung der Evangeliumsverkündigung auf Zuspruch ohne den damit verbundenen Ruf zu Gehorsam. Dass Gebote auf Tatsachen gründen, ist ein tragendes neutestamentliches Muster, nicht schematisch die Reihenfolge jedes Textes.
+- Beleg: Römer 1,16; 6,11–14; Titus 2,11–14; Philipper 2,12–13.
+- Vorschlag EN: God’s grace does not leave us passive. The gospel gives us both the ground and the power for the obedience to which God calls us.
+- Vorschlag DE: Gottes Gnade lässt uns nicht untätig. Das Evangelium schenkt uns den Grund und die Kraft für den Gehorsam, zu dem Gott uns ruft.
+- Gewicht: kleiner Hinweis.
+
+### Gottes Handeln kommt vor unseren Aufgaben – zwei Seiten der Heiligung
+- Im Englischen steht: "The first guarantees the second."
+- Problem: Die Gewissheit wirklicher Heiligung gründet in Gottes bewahrender Gnade, nicht in einem Automatismus täglicher Fortschritte. Die definitive Heiligung und die fortschreitende gehören untrennbar zusammen. Auch ein längerer Rückschlag hebt die Zusage nicht auf.
+- Beleg: Hebräer 10,10.14; 1. Thessalonicher 5,23–24; Philipper 1,6; 1689, 13.3; 17.3.
+- Vorschlag EN: God does not abandon those he has set apart in Christ. Despite real setbacks, his Spirit will continue his renewing work in them.
+- Vorschlag DE: Gott lässt die Menschen, die er in Christus für sich ausgesondert hat, nicht im Stich. Trotz wirklicher Rückschläge wirkt sein Geist weiter an ihrer Erneuerung.
+- Gewicht: kleiner Hinweis.
+
+### Lernen, als freie Menschen zu leben – 4. Mose 14,4
+- Im Englischen steht: "Freedom takes time to sink in."
+- Problem: Die Anwendung ist möglich, doch 4. Mose 14 ist mehr als eine Erzählung von psychologisch noch unverarbeiteter Freiheit. Israel verweigert Gottes Zusage im Unglauben, begehrt gegen ihn auf; Hebräer 3,16–19 verwendet diese Geschichte als ernste Warnung. Nicht jeder aus Ägypten Befreite erweist sich als Glaubender.
+- Beleg: 4. Mose 14,1–12.20–35; Hebräer 3,16–19; 1. Korinther 10,1–12.
+- Vorschlag EN: Israel’s longing for Egypt exposed unbelief in God’s promise, not merely unfamiliarity with freedom. Let their warning lead us to trust Christ and learn to live in the freedom he has given us.
+- Vorschlag DE: Israels Sehnsucht nach Ägypten offenbarte Unglauben gegenüber Gottes Zusage, nicht bloss Ungewohntheit mit der Freiheit. Ihre Geschichte soll uns warnen und dazu führen, Christus zu vertrauen und in der Freiheit zu leben, die er uns geschenkt hat.
+- Gewicht: wichtig.
+
+### Was hier fehlt
+1. Wie der Leser Römer 6 bei einer erneuten Niederlage anwenden kann.
+   - EN: When you fail, do not conclude that Christ’s work has been undone. Confess your sin, receive his promise of forgiveness, and ask the Spirit for the next act of obedience. Your failure is serious, but it is not stronger than Christ.
+   - DE: Wenn du versagst, schliesse daraus nicht, dass Christi Werk rückgängig geworden sei. Bekenne deine Sünde, vertraue seiner Zusage der Vergebung und bitte den Geist um Kraft für den nächsten Schritt des Gehorsams. Dein Versagen ist ernst, aber es ist nicht stärker als Christus.
+   - Beleg: Römer 6,11–14; 1. Johannes 2,1–2.
+2. Nicht bloss eine neue Sicht auf sich selbst.
+   - EN: Reckoning yourself dead to sin is not a technique of positive thinking. It is trusting what God has accomplished in Christ. Ask the living Lord for help as you present yourself to him, even when your feelings lag behind.
+   - DE: Dich der Sünde für tot zu halten ist keine Methode des positiven Denkens. Es bedeutet, darauf zu vertrauen, was Gott in Christus getan hat. Bitte den lebendigen Herrn um Hilfe, während du dich ihm zur Verfügung stellst, auch wenn deine Gefühle noch nicht mithalten.
+   - Beleg: Römer 6,11–13; Philipper 2,12–13.
+
+**Umfang:** Der letzte Abschnitt wiederholt die leitende These sinnvoll, könnte aber zugunsten einer kurzen Erklärung von Israels Unglauben etwas gestrafft werden. Keine historischen Personenzitate in diesem Teil. Englische Bibelzitate wurden aus den entsprechenden deutschen Stellen übertragen.
