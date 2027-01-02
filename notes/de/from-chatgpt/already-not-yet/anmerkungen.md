@@ -77,3 +77,49 @@
 ### Was hier fehlt
 - **EN:** Jesus had already said that the kingdom had come upon his hearers when he drove out demons by the Spirit of God (Matthew 12:28). His ministry revealed the arrival of God’s reign; his resurrection decisively inaugurated the life of the coming age.
 - **DE:** Jesus hatte schon gesagt, dass Gottes Reich zu seinen Zuhörern gekommen sei, wenn er durch Gottes Geist Dämonen austrieb (Matthäus 12,28). In seinem Wirken wurde Gottes Herrschaft sichtbar. Durch seine Auferstehung brach das Leben des kommenden Zeitalters entscheidend an.
+
+## Teil 2 – Die Welt zwischen den Zeitaltern
+
+### Ein besiegter Feind, der noch immer umhergeht
+- Im Englischen steht: “Jesus said at the cross …”
+- Problem: Johannes 12,31 steht vor der Kreuzigung; Jesus spricht über die bevorstehende Erhöhung und den Tod (12,32–33), nicht vom Kreuz herab.
+- Vorschlag EN: “Speaking of his approaching death, Jesus said …”
+- Vorschlag DE: «Als Jesus von seinem bevorstehenden Tod sprach, sagte er …»
+- Gewicht: wichtig.
+
+- Im Englischen steht: “Paul says Christ ‘disarmed the rulers and authorities …’”
+- Problem: Kolosser 2,13–15 hat vermutlich Gott als handelndes Subjekt, der mit Christus lebendig macht, die Schuldschrift tilgt und die Mächte entwaffnet; manche Ausleger verstehen V. 15 von Christus selbst. Apekdyomai bedeutet ausziehen/entkleiden (vgl. Kolosser 3,9); im Kontext ist das Entwaffnen bzw. Entmachtung der besiegten Mächte ein gut begründetes Verständnis. «By triumphing over them in him» kann sich grammatisch auch auf das Kreuz beziehen; die Elberfelder hat «durch dasselbe». Der sichere Punkt: Gott triumphiert durch Christi Kreuz.
+- Vorschlag EN: “At the cross God stripped the rulers and authorities of their power and put them to open shame.”
+- Vorschlag DE: «Am Kreuz entmachtete Gott die Fürstentümer und Gewalten und stellte sie öffentlich zur Schau.»
+- Gewicht: kleiner Hinweis.
+
+- Im Englischen steht: “Satan has been beaten where it matters most: he can no longer hold God’s people under accusation … Revelation explains why the defeat has made him more frantic, not less … A wounded and cornered enemy is dangerous.”
+- Problem: Die erste Aussage ist mit Römer 8,33–34 und Offenbarung 12,10–11 stark begründet. Sie sollte aber zwischen weiterhin stattfindenden Anschuldigungen (auch im Gewissen) und einer wirksamen Anklage vor Gott unterscheiden. Offenbarung 12,12 spricht von Zorn und kurzer Zeit, nicht davon, dass Satan verwundet oder psychologisch verzweifelter geworden sei. Das letzte Bild ist eine Veranschaulichung, keine Einzelheit der Vision.
+- Vorschlag EN: “Satan may still accuse, but no accusation can overturn God’s verdict on those in Christ. Revelation says that the devil is enraged because he knows his time is short. A defeated enemy can still be dangerous.”
+- Vorschlag DE: «Satan mag uns noch anklagen, doch keine Anklage kann Gottes Urteil über die Menschen in Christus umstossen. Die Offenbarung sagt, dass er zornig ist, weil er weiss, dass ihm wenig Zeit bleibt. Auch ein besiegter Feind kann noch gefährlich sein.»
+- Gewicht: wichtig.
+
+### Ein gegenwärtiges, aber verborgenes Reich
+- Im Englischen steht: “God is not careless about evil. He is patient, and his patience gives time for the gospel to be preached.”
+- Problem: Gut als biblische Zusammenschau (Matthäus 24,14; 2. Petrus 3,9.15). Das Gleichnis selbst begründet die Geduld mit dem Schutz des Weizens vor voreiligem Ausreissen (13,29). Der Acker ist ausdrücklich die Welt, nicht einfach die sichtbare Gemeinde; daher keine Ausrede gegen Gemeindezucht (1. Korinther 5). Senfkorn und Sauerteig belegen Wachstum, aber nicht zwangsläufig einen durchgehend zunehmenden sichtbaren christlichen Einfluss in jeder Gesellschaft.
+- Vorschlag EN: “The master restrains his servants lest they uproot the wheat along with the weeds. God’s patience also leaves time for the gospel to be preached; it does not cancel the final judgment.”
+- Vorschlag DE: «Der Herr hält seine Knechte zurück, damit sie nicht neben dem Unkraut auch den Weizen ausreissen. Gottes Geduld lässt auch Zeit für die Verkündigung des Evangeliums. Sie hebt das letzte Gericht nicht auf.»
+- Gewicht: wichtig.
+
+### Die Schöpfung seufzt
+- Im Englischen steht: “Floods, cancers, earthquakes and decay are real evils, not God’s first design. But Paul calls them birth pains.”
+- Problem: Römer 8,20–23 beschreibt die Knechtschaft der Vergänglichkeit der gesamten Schöpfung und verheisst ihre Befreiung. Paulus listet nicht einzelne Naturphänomene auf. Selbst wenn man mit Römer 5,12 menschlichen Tod als Folge des Sündenfalls versteht, entscheidet der Text weder über tierischen Tod vor dem Fall noch über die ursprüngliche Existenz geologischer Vorgänge. Zudem ist eine Naturerscheinung nicht notwendigerweise in jedem Fall ein Übel. «Not God’s first design» könnte eine nicht festgelegte Schöpfungsposition unbemerkt voraussetzen. Die definitive Abwesenheit von Leid und Tod gehört zur Vollendung (Offenbarung 21,4).
+- Vorschlag EN: “Disease, destructive disasters and decay remind us that creation is subject to frustration. Paul likens its present groaning to birth pains: God promises that creation itself will be set free.”
+- Vorschlag DE: «Krankheiten, zerstörerische Naturkatastrophen und der Verfall erinnern uns daran, dass die Schöpfung der Nichtigkeit unterworfen ist. Paulus vergleicht ihr heutiges Seufzen mit Geburtswehen: Gott verheisst, dass die Schöpfung selbst befreit werden wird.»
+- Gewicht: wichtig.
+
+### Die Gemeinde: ein Vorgeschmack der kommenden Stadt
+- Die Unterscheidung ist hilfreich. Sie sollte nicht als Gleichsetzung von Reich und institutioneller Gemeinde missverstanden werden: Christus regiert auch ausserhalb ihrer sichtbaren Grenzen (Epheser 1,22). «Outpost»/«capital» wurde ohne militärische Konnotation als Vorgeschmack und kommende Stadt übersetzt.
+- Gewicht: kleiner Hinweis.
+
+### Länge und Wiederholungen
+- Die Zwei-Zeitalter-Parabeln und Christus als König überschneiden sich thematisch mit *Das Reich Gottes*. Hier tragen gerade die konkreten Feinde, die Schöpfung und die Gemeinde den eigenständigen Schwerpunkt. Die Reihenfolge ist überzeugend; kein grosser Kürzungsbedarf.
+
+### Was hier fehlt
+- **EN:** Christ’s reign does not excuse indifference to suffering. While we wait for the harvest, we can pray, care for the afflicted and bear witness to the King wherever God has placed us. We can act without imagining that we ourselves will bring about the new creation.
+- **DE:** Christi Herrschaft entschuldigt keine Gleichgültigkeit gegenüber Leidenden. Während wir auf die Ernte warten, können wir beten, den Bedrängten beistehen und dort von unserem König zeugen, wo Gott uns hingestellt hat. Wir dürfen handeln, ohne zu meinen, wir könnten die neue Schöpfung selbst herbeiführen.
