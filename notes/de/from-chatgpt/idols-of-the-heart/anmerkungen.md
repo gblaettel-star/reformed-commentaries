@@ -301,3 +301,62 @@
    - Beleg: Galater 6,2.5; Markus 1,35–38.
 
 **Umfang:** Der Teil ist deutlich länger als die anderen, aber seine wiederkehrende Form Gabe/Götze/erster Schritt trägt den Leser gut. Die Bigney-Einleitung mit fünf Gedanken könnte leicht gestrafft werden, weil die vorigen Teile einiges bereits erklärt haben. Die praktischen Abschnitte und Schutzsätze unbedingt behalten. Deutscher Buchtitel belegt; die drei Fragen sind in Bigneys eigenem Studienführer nachgewiesen.
+
+## Teil 5 – Was Götzen versprechen und was sie bewirken
+
+### Geborstene Zisternen – Jeremia 2,13 und Jesaja 55
+- Im Englischen steht: "A fountain is a spring that flows freely, fresh and endless. … even when it is finished its water is stale. … It costs a great deal and holds nothing."
+- Problem: Die Gegenüberstellung ist die Pointe des Bildes; aber nicht jede Quelle fliesst endlos und nicht jede Zisterne hat abgestandenes Wasser. Zisternen waren im trockenen Land sinnvolle Anlagen. Jeremia spricht gerade von geborstenen Zisternen, die kein Wasser halten, während das lebendige Wasser Gott bezeichnet. Die falschen Götzen können durchaus begrenzte irdische Freuden bieten; sie versagen in ihrem Anspruch, Gottes Leben zu geben. Jesaja 55,1–3 lädt zum unentgeltlichen Empfang von Gottes Gabe und Bund ein; nicht bloss zur Einsicht in Konsumententäuschung.
+- Beleg: Jeremia 2,4–13; Jesaja 55,1–3.
+- Vorschlag EN: A cistern can be useful, but a broken cistern cannot hold the water it promises. Jeremiah's point is that Israel abandoned the living Lord for false gods. Isaiah invites us to receive freely what we could never buy.
+- Vorschlag DE: Eine Zisterne kann nützlich sein, doch eine geborstene Zisterne kann das Wasser, das wir von ihr erhoffen, nicht halten. Jeremia zeigt, dass Israel den lebendigen Herrn gegen falsche Götter eingetauscht hatte. Jesaja lädt uns ein, unentgeltlich zu empfangen, was wir niemals kaufen könnten.
+- Gewicht: wichtig.
+
+### Du wirst dem ähnlich, was du anbetest – Psalm 115,8 und Jeremia 2,5
+- Im Englischen steht: "A person who worships money tends to become hard and cold, like metal. A person who worships approval becomes hollow, changing shape to fit every crowd. A person who worships control becomes rigid and fearful. A person who worships comfort becomes small."
+- Problem: Psalm 115,4–8 stellt das leblose, ohnmächtige Götzenbild dem wirksamen, lebendigen Gott gegenüber. Den Götzen ähnlich werden meint die Gefahr geistlicher Empfindungslosigkeit und Ohnmacht, nicht dass Metall physisch kalt ist und Geldverehrer genau diese Eigenschaft annehmen. Jeremia 2,5 beschreibt die Abkehr vom Herrn hin zur Nichtigkeit und deren entwürdigende Folge. Die vier Beispiele sind pastorale Analogien, nicht die Aussage der Verse und keine festen Charakterdiagnosen. Jemand mit Ängsten ist nicht zwangsläufig ein Kontrollanbeter, und Bequemlichkeit macht nicht einen Menschen als Person klein oder wertlos. Psalm 115,9–11 ruft zum Vertrauen auf den Herrn.
+- Beleg: Psalm 115,1–11; Jeremia 2,4–8; Römer 1,21–25.
+- Vorschlag EN: Like the lifeless idols of Psalm 115, those who trust idols risk becoming spiritually unresponsive and powerless. We can observe analogous patterns: devotion to wealth can reduce generosity, and a craving for approval can tempt us to compromise truth. These are illustrations, not diagnoses of anyone’s character. The psalm calls us instead to trust the living Lord.
+- Vorschlag DE: Wer auf Götzen vertraut, steht in der Gefahr, wie die leblosen Götzen des Psalms geistlich unempfindlich und ohnmächtig zu werden. Ähnliches beobachten wir im Alltag: Die Hingabe an Reichtum kann unsere Grosszügigkeit mindern, und das Verlangen nach Anerkennung kann uns dazu verleiten, die Wahrheit preiszugeben. Das sind Beispiele, keine Urteile über den Charakter eines Menschen. Der Psalm ruft uns stattdessen dazu auf, dem lebendigen Herrn zu vertrauen.
+- Gewicht: sehr wichtig.
+
+### Vom Diener zum Herrn – Galater 4 und Jesaja 46
+- Im Englischen steht: "The shopping, the drinking, the work, the screen, the need to be noticed: each asks for a little more each time, and gives a little less." Und: "When Babylon fell, its gods had to be loaded on to animals and carried away."
+- Problem: Abhängigkeit kann sich in steigender Beanspruchung zeigen; die regelmässige Abnahme des Gewinns ist jedoch ein Bild und trifft nicht immer zu. Galater 4,8–11 erinnert an einstige heidnische Knechtschaft und warnt davor, wieder in die Knechtschaft der Elemente zurückzukehren. Jesaja 46,1–4 schildert prophetisch die Erniedrigung der babylonischen Götter, die im Kontrast zum Gott Israels weder sich selbst noch andere retten können. Die Ladebilder sind Teil der prophetischen Schilderung; der Vers ist nicht als unabhängiger historischer Bericht über den tatsächlichen Abtransport bei Babels Fall zu behandeln.
+- Beleg: Galater 4,8–11; Jesaja 46,1–4.
+- Vorschlag EN: Isaiah pictures Babylon’s idols being carried as burdens by weary animals. In contrast, the living God bears his people from birth to old age. The idols themselves need rescuing, but God rescues his own.
+- Vorschlag DE: Jesaja beschreibt Babels Götzenbilder als Lasten, die müde Tiere tragen müssen. Im Gegensatz dazu trägt der lebendige Gott sein Volk von Geburt an bis ins hohe Alter. Die Götzen brauchen selbst Rettung, Gott aber rettet die Seinen.
+- Gewicht: kleiner Hinweis.
+
+### Die Lüge in der rechten Hand – Jesaja 44,20
+- Befund: Die Ironie folgt genau Jesaja 44,9–20. Die Anbetenden erkennen ihre Verblendung nicht, weil ihr Herz irregeführt ist. Wichtig ist auch der anschliessende positive Ruf an Israel (44,21–22): Gott hat seine Übertretungen getilgt und ruft es zur Rückkehr. Dieser Kontext ist für die Seelsorge tragend.
+- Vorschlag EN: Isaiah does not leave Israel with an exposed lie. The Lord reminds his people that he has blotted out their sins and calls them to return to him (Isaiah 44:21–22).
+- Vorschlag DE: Jesaja lässt Israel nicht mit der entlarvten Lüge zurück. Der Herr erinnert sein Volk daran, dass er seine Sünden getilgt hat, und ruft es zu sich zurück (Jesaja 44,21–22).
+- Gewicht: kleiner Hinweis.
+
+### Götzen können nicht vergeben – Timothy Keller und Jona
+- Im Englischen steht: "Timothy Keller often pointed out that if you live for your career and you fail, your career will not forgive you; it will punish you. If you live for your appearance, it will mock you as you age. Only Jesus is a Lord who, if you fail him, will forgive you."
+- Befund: Der Vergleich Karriere/Vergebung ist in Kellers Encounters with Jesus, Kapitel zur Samariterin, bestätigt (https://teach.eu.com/wp-content/uploads/import/ressources/Encounters-with-Jesus_-Unexpect-Timothy-Keller.pdf#page=48); ebenso in einem Text über seine City-Ministry-Theologie (https://hppres.org/wp-content/uploads/2022/10/keller_-__our_new_global_culture_ministry_in_cities.pdf#page=8). Die konkrete Metapher des spottenden Aussehens im Alter konnte ich nicht als solche bei Keller verifizieren; als eigene Anwendung klar kennzeichnen. Das Wort übersetzter Götzenvers ist in Jona 2,8 der bereitgestellten Elberfelder aus dem Hebräischen chesed wiedergegeben; die Deutung kann neben der Gnade, die man verlässt, auch die eigene Bundestreue angesichts der Götzen betreffen. Jona ist selbst ein ambivalenter Beter (Kap. 4). Die Zählung in anderen deutschen Ausgaben lautet Jona 2,9; die Übersetzung folgt dem gelieferten Verzeichnis.
+- Vorschlag EN: Keller pointed out that career success cannot forgive us when we fail. Nor can outward beauty give us enduring acceptance. Christ alone has dealt with our guilt and welcomes repentant sinners in grace.
+- Vorschlag DE: Timothy Keller hat oft darauf hingewiesen, dass beruflicher Erfolg uns nicht vergeben kann, wenn wir versagen. Auch äussere Schönheit kann uns keine bleibende Annahme schenken. Christus allein hat unsere Schuld gesühnt und nimmt umkehrende Sünder aus Gnade an.
+- Gewicht: wichtig.
+
+### Wenn der Fall eines Götzen Gnade ist – Dagon, Verluste und Depression
+- Im Englischen steht: "Sometimes God lets our idols fall." Und: "A loss, a failure or a disappointment knocks something off its throne, and we rush to set it up again."
+- Problem: In 1. Samuel 5 ist die zweimalige Erniedrigung Dagons eine öffentliche Demonstration der Herrschaft des Gottes Israels vor den Philistern, die die Lade erbeutet hatten. Die Anwendung ist möglich, doch der Pastor darf nicht aufgrund eines persönlichen Verlustes vermuten, Gott habe dem Leidenden einen Götzen weggenommen. Hiob warnt vor genau solchen kausalen Deutungen von Leid, und Johannes 9,1–3 verneint den direkten Schuldzusammenhang im Einzelfall. Das Bild darf für Menschen mit Depression nicht zur Schuldzuweisung werden. Der Abschnitt über medizinische Hilfe und sofortige Krisenhilfe ist sehr gut und unverzichtbar; bei akuter Selbstgefährdung hat unmittelbare Hilfe Vorrang vor jedem weiteren Gespräch über vermeintliche Götzen. Die länderspezifischen Telefonnummern wurden gemäss Auftrag durch den allgemein verständlichen Notfallrat ersetzt.
+- Beleg: 1. Samuel 5,1–5; Hiob 1–2; Johannes 9,1–3; Psalm 88.
+- Vorschlag EN: The fall of Dagon demonstrates the Lord’s authority over idols. A personal loss may sometimes expose misplaced trust, but we must not assume this is the reason God permitted any individual's suffering. If you are in deep darkness, you need support and care, not a verdict about your hidden motives.
+- Vorschlag DE: Der Fall Dagons zeigt die Herrschaft des Herrn über die Götzen. Ein persönlicher Verlust kann manchmal fehlgeleitetes Vertrauen aufdecken. Doch wir dürfen nicht annehmen, dass Gott darum das Leid eines bestimmten Menschen zugelassen hat. Wenn du in tiefer Dunkelheit bist, brauchst du Unterstützung und Fürsorge, kein Urteil über deine verborgenen Beweggründe.
+- Gewicht: sehr wichtig.
+
+### Was hier fehlt
+1. Gottes Gaben dürfen bleiben.
+   - EN: A created gift does not have to fail us in every way to be different from God. A good home can offer shelter, a faithful friend can comfort us, and fruitful work can bring joy. They cannot replace the Lord; we can receive their real goodness from his hand.
+   - DE: Eine geschaffene Gabe muss uns nicht in jeder Hinsicht enttäuschen, um sich von Gott zu unterscheiden. Ein gutes Zuhause kann uns Schutz geben, ein treuer Freund kann uns trösten und sinnvolle Arbeit Freude schenken. Sie können den Herrn nicht ersetzen, doch wir dürfen das Gute an ihnen aus seiner Hand annehmen.
+   - Beleg: 1. Timotheus 4,4–5; 6,17.
+2. Ein Wort an jemanden in Dunkelheit.
+   - EN: Feeling empty does not necessarily mean you have been worshipping the wrong thing. You may be grieving, ill or overwhelmed. Christ does not turn away the wounded; seek help and let others carry this burden with you. If your life is in danger, get emergency help now.
+   - DE: Wenn du dich leer fühlst, bedeutet das nicht unbedingt, dass du das Falsche angebetet hast. Vielleicht trauerst du, bist krank oder überfordert. Christus weist verwundete Menschen nicht ab. Suche Hilfe und lass andere diese Last mittragen. Wenn dein Leben in Gefahr ist, suche sofort Notfallhilfe.
+   - Beleg: Jesaja 42,3; Matthäus 11,28–30; Galater 6,2.
+
+**Umfang:** Der Teil erzählt die prophetischen Bilder eindrücklich und sollte diese Stärke behalten. Ich würde die Charakterbeschreibungen nach Psalm 115 und die unqualifizierte Schlussfolgerung aus einem Verlust kürzen bzw. ersetzen. Im Quelltext des letzten Abschnitts stehen britische, europäische und nordamerikanische Krisennummern; sie wurden auftragsgemäss durch den allgemeinen Notruf- und Krisenberatungsrat ersetzt, ohne den Rat selbst zu kürzen. Die Zuordnung des Karrierevergleichs zu Keller ist bestätigt, die spezielle Altersmetapher nicht unabhängig bestätigt.
