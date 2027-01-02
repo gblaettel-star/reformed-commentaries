@@ -125,3 +125,70 @@
 - Die gegenwärtige Herrschaft Gottes ist der Trost für Christen, die unter Unrecht leiden.
   - EN: You may live in a country or work in a place where very little of God's justice seems visible. That does not mean the King has lost his throne. His rule is not always apparent to us, but you can entrust yourself to him and serve him faithfully while you await his full vindication.
   - DE: Vielleicht lebst du in einem Land oder arbeitest an einem Ort, an dem von Gottes Gerechtigkeit wenig zu sehen ist. Das bedeutet nicht, dass der König seinen Thron verloren hat. Seine Herrschaft ist für uns nicht immer sichtbar. Doch du kannst dich ihm anvertrauen und ihm treu dienen, während du darauf wartest, dass er am Ende sein Recht durchsetzt.
+
+## Teil 2 – Der König ist gekommen
+
+### Die Zeit ist erfüllt
+- Im Englischen steht: When Jesus stepped out of the wilderness to preach, his first words were an announcement: the kingdom has come near. ... Everything the Old Testament longed for finds its fullness in that moment.
+- Problem: Markus 1,14 nennt die Gefangennahme des Täufers als zeitliche Markierung von Jesu Verkündigung in Galiläa; Markus berichtet nicht, dass Jesus unmittelbar aus der Wüste heraus zu predigen begann. Die Formulierung über die Erfüllung aller Hoffnungen ist angesichts der folgenden Abschnitte über das ‹noch nicht› zu stark. Das Perfekt ēngiken in Markus 1,15 bezeichnet die Nähe bzw. das Herangekommensein des Reiches; die volle Bedeutung erschliesst sich aus Jesu Person, Taten und dem weiteren Evangelium, nicht aus der Zeitform allein.
+- Beleg: Markus 1,12–15; Matthäus 4,12–17; 12,28; Lukas 4,16–21; 17,20–25.
+- Vorschlag EN: After John was arrested, Jesus came to Galilee proclaiming the gospel of God: the promised time had arrived and God's kingdom had drawn near. In the person and ministry of Jesus the Old Testament promises were beginning to reach their fulfilment.
+- Vorschlag DE: Nachdem Johannes gefangen genommen worden war, kam Jesus nach Galiläa und verkündete das Evangelium Gottes: Die verheissene Zeit war gekommen und Gottes Reich nahe herangekommen. In Jesu Person und Dienst begannen sich die Verheissungen des Alten Testaments zu erfüllen.
+- Gewicht: wichtig
+
+### Zeichen des Reiches
+- Im Englischen steht: His table fellowship with sinners and tax collectors was not merely countercultural; it was the kingdom banquet arriving ahead of time, open to those the religious establishment had written off.
+- Problem: Das Bild des vorweggenommenen Festmahls ist eine gute Verbindung zu Jesu Gleichnissen. Die pauschale Aussage über die religiösen Autoritäten geht aber über den Text hinaus: Einige Schriftgelehrte und Pharisäer beanstandeten Jesu Umgang mit Zöllnern und Sündern, nicht alle jüdischen religiösen Autoritäten hatten solche Menschen aufgegeben. Auch Jesu Ruf an Sünder zur Umkehr sollte unmittelbar dazugehören.
+- Beleg: Markus 2,13–17; Lukas 5,29–32; 14,15–24; 15,1–2.
+- Vorschlag EN: His meals with tax collectors and sinners offered a foretaste of the kingdom's banquet, showing his saving welcome to people whom some religious leaders looked down on. He came to call sinners to repentance, not to affirm them in their sin.
+- Vorschlag DE: Seine Mahlzeiten mit Zöllnern und Sündern gaben einen Vorgeschmack auf das Festmahl des Reiches. Sie zeigten, wie Jesus gerade die Menschen rettend annahm, auf die manche religiösen Leiter herabsahen. Er kam, um Sünder zur Umkehr zu rufen, nicht um sie in ihrer Sünde zu bestätigen.
+- Gewicht: wichtig
+
+### Die Gleichnisse vom Reich Gottes
+- Im Englischen steht: It is like a mustard seed, the smallest of seeds, which grows into a tree where birds nest. ... Its smallness is not weakness but strategy. It grows from within, invisibly, until it cannot be contained.
+- Problem: Das Senfkorn ist im Bild ein besonders kleines Saatkorn verglichen mit der späteren Grösse der Pflanze, nicht die botanisch kleinste Samenart der Erde. Das Gleichnis vom Sauerteig betont die durchdringende Wirkung, das Senfkorn den Gegensatz zwischen unscheinbarem Anfang und grossem Ergebnis. ‹Strategy› macht daraus leicht eine bewusst gewählte Missionsmethode. Die Gleichnisse verheissen vielmehr Gottes Wirken und die grosse Vollendung; im Senfkornbild ist das Wachstum nicht ausdrücklich unsichtbar. Das Motiv der Vögel in den Zweigen könnte an alttestamentliche Reichsbilder erinnern, ohne dass Jesus dies eigens erklärt.
+- Beleg: Matthäus 13,31–33; Hesekiel 17,22–24; Daniel 4,9–12.
+- Vorschlag EN: Jesus compares the kingdom to a tiny mustard seed which grows into a great plant, and to a little leaven which permeates the whole dough. God brings about something far greater than its apparently insignificant beginnings would lead us to expect. We should not mistake the kingdom's hidden and humble beginnings for failure.
+- Vorschlag DE: Jesus vergleicht das Reich mit einem winzigen Senfkorn, aus dem eine grosse Pflanze wächst, und mit ein wenig Sauerteig, der den ganzen Teig durchdringt. Gott wirkt etwas viel Grösseres, als wir angesichts des unscheinbaren Anfangs erwarten würden. Wir dürfen den verborgenen und niedrigen Anfang des Reiches nicht mit einem Scheitern verwechseln.
+- Gewicht: wichtig
+
+### Die Gleichnisse vom Reich Gottes – der Schatz
+- Im Englischen steht: The kingdom is worth everything, not as a burden, but as a joy so great that the sacrifice feels light.
+- Problem: Die Freude ist ausdrücklich im Schatzgleichnis genannt. Das Gleichnis von der Perle betont ebenfalls den einzigartigen Wert, nennt aber keine Gefühlslage. Jesus verheisst nicht, dass jedes wirkliche Opfer emotional leicht sein wird. Die Kosten der Nachfolge dürfen schwer sein und trotzdem vom Wert Christi übertroffen werden.
+- Beleg: Matthäus 13,44–46; 16,24–26; Philipper 3,7–11.
+- Vorschlag EN: The kingdom is worth more than everything else. The treasure brings such joy that its finder sells all he has; even when the cost of following Christ is painful, nothing can compare with what he gives.
+- Vorschlag DE: Das Reich ist kostbarer als alles andere. Der Schatz bereitet seinem Finder so grosse Freude, dass er alles verkauft, was er besitzt. Auch wenn die Nachfolge Christi schmerzhaft ist, kann nichts mit dem verglichen werden, was Christus uns schenkt.
+- Gewicht: kleiner Hinweis
+
+### Jesus, der König
+- Im Englischen steht: His cross bears the title “The King of the Jews,” meant as mockery but truer than Pilate knew. His resurrection is his enthronement. ... His ascension is not a disappearance but a coronation.
+- Problem: Die Kreuzesinschrift bezeichnet die politische Anklage und funktioniert in der Erzählung als königliche Ironie. Ob Pilatus mit ihr speziell Jesus verspotten wollte oder auch die jüdischen Behörden provozierte, wird nicht vollständig erklärt. Die Auferstehung und Himmelfahrt sind eng verbundene Ereignisse der Erhöhung Christi. Matthäus 28,18 nennt die bereits verliehene Vollmacht; Apostelgeschichte 2,32–36 verbindet Auferweckung, Erhöhung zur Rechten und messianische Herrschaft. Die beiden Ereignisse sollten nicht als zwei konkurrierende Thronbesteigungen erscheinen.
+- Beleg: Johannes 19,19–22; Markus 15,26; Matthäus 28,18; Apostelgeschichte 2,32–36; Epheser 1,20–23; Psalm 110,1.
+- Vorschlag EN: The inscription on his cross proclaimed him King of the Jews, with a truth deeper than his accusers or Pilate understood. God raised Jesus from the dead and exalted him to his right hand, where the Messiah now reigns with all authority.
+- Vorschlag DE: Die Inschrift an seinem Kreuz bezeichnete ihn als König der Juden. Darin lag eine tiefere Wahrheit, als seine Ankläger oder Pilatus verstanden. Gott hat Jesus von den Toten auferweckt und zu seiner Rechten erhöht. Dort regiert der Messias jetzt mit aller Vollmacht.
+- Gewicht: wichtig
+
+### Der König kam selbst
+- Im Englischen steht: At the cross, the powers of sin and death that had usurped his rule were decisively defeated. ... At the ascension, the victorious King took the throne that was always his.
+- Problem: Als ewiger Sohn hat Christus nie seine göttliche Herrschaft verloren. Als der menschgewordene Mittler empfängt er nach seiner Erniedrigung und seinem Gehorsam die verheissene Herrschaft über alles. Es ist richtig, den entscheidenden Sieg über Sünde, Satan und Tod mit Kreuz und Auferstehung zu verbinden. Aber der Tod als letzter Feind wird erst bei der Auferstehung der Toten vollständig beseitigt. Die Aussage braucht dieselbe begriffliche Unterscheidung wie Teil 1.
+- Beleg: Kolosser 2,13–15; Hebräer 2,14–15; 1. Korinther 15,20–28.54–57; Philipper 2,6–11.
+- Vorschlag EN: Through Christ's death and resurrection, the power of sin and death over his people has been broken. The eternal Son, who never ceased to share the Father's sovereign rule, was exalted as the crucified and risen Mediator to the promised messianic throne.
+- Vorschlag DE: Durch Christi Tod und Auferstehung ist die Macht der Sünde und des Todes über sein Volk gebrochen worden. Der ewige Sohn, der nie aufgehört hat, an der höchsten Herrschaft des Vaters Anteil zu haben, wurde als der gekreuzigte und auferstandene Mittler auf den verheissenen messianischen Thron erhöht.
+- Gewicht: wichtig
+
+### Anders, als sie es erwartet hatten
+- Im Englischen steht: The disciples expected a political king who would overthrow Rome. ... Only after the resurrection did they understand: this is how the King conquers, not by sword but by sacrifice, not by force but by love.
+- Problem: Die Evangelien zeigen Erwartungen irdischer Grösse und nationaler Befreiung. Die Jünger werden aber nicht durchgängig mit der ausdrücklichen Absicht beschrieben, Rom militärisch zu stürzen; selbst nach der Auferstehung fragen sie noch nach der Wiederherstellung des Reiches für Israel. Jesus öffnet jetzt Menschen durch seinen Opfertod und den Geist den Zugang zum Reich, nicht durch menschliche Waffengewalt. Seine endgültige Wiederkunft umfasst dennoch Gericht und die machtvolle Unterwerfung seiner Feinde. Liebe und gerechtes Gericht dürfen nicht als Gegensätze erscheinen.
+- Beleg: Markus 8,31–33; 10,35–45; Lukas 24,21.25–27; Apostelgeschichte 1,6–8; Offenbarung 19,11–16.
+- Vorschlag EN: The disciples struggled to understand a Messiah who would suffer and die rather than immediately restore Israel's fortunes. Even after the resurrection Jesus directed their attention to the Spirit's power for worldwide witness. He saves his people through his sacrificial death, not through their use of the sword; when he returns, he will also judge evil in righteousness.
+- Vorschlag DE: Den Jüngern fiel es schwer, einen Messias zu verstehen, der leiden und sterben würde, statt Israel sofort seine frühere Grösse zurückzugeben. Auch nach der Auferstehung lenkte Jesus ihren Blick auf die Kraft des Geistes für ihr weltweites Zeugnis. Er rettet sein Volk durch seinen Opfertod, nicht dadurch, dass seine Jünger zum Schwert greifen. Wenn er wiederkommt, wird er auch das Böse in Gerechtigkeit richten.
+- Gewicht: wichtig
+
+### Was hier fehlt
+- Die entscheidende Verbindung der Königsherrschaft mit dem Evangelium der Vergebung.
+  - EN: The coming of the King confronts us, but it is also wonderful news for sinners. At the cross the King bore the judgement that his rebellious subjects deserved, so that everyone who trusts him may be forgiven. We enter his kingdom by grace, not by giving him a sufficiently impressive record of obedience.
+  - DE: Das Kommen des Königs stellt uns vor eine Entscheidung. Zugleich ist es eine wunderbare Nachricht für Sünder. Am Kreuz trug der König das Gericht, das seine aufrührerischen Untertanen verdient hatten, damit jeder, der ihm vertraut, Vergebung empfängt. Wir kommen aus Gnade in sein Reich, nicht weil wir ihm genügend Gehorsam vorweisen können.
+- Ein Anwendungsbeispiel der kleinen Anfänge.
+  - EN: Perhaps the kingdom looks very small where you live: a little congregation, one family praying, a Christian quietly serving an overlooked neighbour. Do not measure God's work merely by its present numbers or public influence. The King is able to fulfil his promises through beginnings which seem insignificant to us.
+  - DE: Vielleicht sieht Gottes Reich dort, wo du lebst, sehr klein aus: eine kleine Gemeinde, eine betende Familie, ein Christ, der im Stillen einem übersehenen Nachbarn dient. Miss Gottes Wirken nicht allein an gegenwärtigen Zahlen oder öffentlichem Einfluss. Der König kann seine Verheissungen durch Anfänge erfüllen, die uns unbedeutend erscheinen.
+
