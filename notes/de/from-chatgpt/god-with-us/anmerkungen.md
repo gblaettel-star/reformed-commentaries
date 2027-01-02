@@ -165,3 +165,68 @@
 - Gottes Gaben und die Gemeinschaft mit ihm:
   - EN: If a good gift is taken away, God has not thereby taken himself away. It is right to grieve the loss of health, work or someone you love. Like Moses, you can ask that, whatever else the coming days bring, you may know and trust the God who goes with you.
   - DE: Wenn dir eine gute Gabe genommen wird, bedeutet das nicht, dass Gott dir seine Gegenwart genommen hat. Du darfst um deine Gesundheit, deine Arbeit oder einen geliebten Menschen trauern. Wie Mose kannst du darum bitten, dass du, was die kommenden Tage auch bringen, den Gott kennen und ihm vertrauen darfst, der mit dir geht.
+
+## Teil 3 – Der Tempel und die weichende Herrlichkeit
+### Salomos Tempel: Aufbau, Gegenwart und Vergebung
+- Im Englischen steht: At the dedication the glory came down as it had at Sinai. […] The temple was above all a place of mercy.
+- Problem: Die Wolke bei der Einweihung entspricht besonders 2. Mose 40,34–35, daneben der Wolke am Sinai. Die Gegenwart Gottes am Tempel und die Erhörung vom Himmel sind in Salomos Gebet sorgfältig unterschieden. Der Satz über die Barmherzigkeit ist gut, solange die Aspekte der Anbetung, Heiligkeit und des Gerichts nicht unterschlagen werden. Auch die Bitte für den Fremden (1. Könige 8,41–43) gehört in eine Studie über Gottes Wohnen bei seinem Volk.
+- Beleg: 2. Mose 19,9.16; 40,34–35; 1. Könige 6; 8,10–11.27–53; 9,3–9.
+- Vorschlag EN: As at the tabernacle's dedication, the glory of the LORD filled the sanctuary. Yet Solomon asked the God whom no building can contain to hear from heaven and forgive. The temple was a place of prayer and worship, where even a foreigner could call upon Israel's God.
+- Vorschlag DE: Wie bei der Einweihung der Stiftshütte erfüllte die Herrlichkeit des Herrn das Heiligtum. Doch Salomo bat den Gott, den kein Gebäude fassen kann, vom Himmel her zu hören und zu vergeben. Der Tempel war ein Ort des Gebets und der Anbetung, an dem auch ein Fremder den Gott Israels anrufen konnte.
+- Gewicht: kleiner Hinweis
+### Die Sehnsucht in den Psalmen
+- Im Englischen steht: The temple became the focus of Israel’s love.
+- Problem: Der Abschnitt erklärt selbst schön, dass es David um Gott und nicht bloss um ein Gebäude ging. Die einleitende Aussage kann daher präziser sein. Die Psalmen bezeugen zudem die Sehnsucht der Gläubigen, nicht pauschal ganz Israels, wie der darauffolgende Götzendienst zeigt.
+- Beleg: Psalm 27,4; 42,2; 84,1–2.10; Hesekiel 8.
+- Vorschlag EN: For faithful Israelites the sanctuary was a precious place of worship, because it was the place God had chosen to meet with his people.
+- Vorschlag DE: Für die gläubigen Israeliten war das Heiligtum ein kostbarer Ort der Anbetung, weil Gott ihn dazu erwählt hatte, seinem Volk zu begegnen.
+- Gewicht: kleiner Hinweis
+### Die Herrlichkeit weicht: Wie Gott Jerusalem verliess
+- Im Englischen steht: Slowly, reluctantly, as if looking back, God left.
+- Problem: Hesekiel beschreibt mehrere Stationen der Herrlichkeit (Schwelle, Osttor, Berg östlich der Stadt). Er gibt weder Geschwindigkeit noch eine innere Haltung noch einen zurückgewandten Blick an. Das Gericht folgt auf lange Geduld Gottes, aber diese darf nicht durch erfundene Beobachtungen im Visionstext begründet werden. Auch 1. Mose 3,24 nennt die Ostseite des Gartens als Standort der Cherubim, nicht ausdrücklich Adams Weg.
+- Beleg: Hesekiel 8,6; 9,3; 10,4.18–19; 11,22–23; 1. Mose 3,24; 2. Chronika 36,15–16.
+- Vorschlag EN: In stages the glory departed, moving eastward until it stood on the mountain outside the city. This solemn withdrawal recalls the guarded eastern side of Eden. It came after years of God's patient warnings, which the people rejected.
+- Vorschlag DE: In mehreren Etappen zog die Herrlichkeit nach Osten, bis sie auf dem Berg ausserhalb der Stadt stand. Dieser ernste Abschied erinnert an die bewachte Ostseite Edens. Ihm waren Jahre geduldiger Warnungen Gottes vorausgegangen, die das Volk zurückgewiesen hatte.
+- Gewicht: wichtig
+### Die Herrlichkeit weicht: Das Datum und die Verbannung
+- Im Englischen steht: In 586 BC the Babylonians […] and the people were taken away into exile.
+- Problem: 586 vor Christus ist eine verbreitete und gut vertretbare Datierung; 587 ist ebenfalls in der Forschung vertreten. Die Verbannung geschah zudem in mehreren Wellen, insbesondere 597 und 587/586. Nicht die gesamte Bevölkerung wurde deportiert.
+- Beleg: 2. Könige 24,10–17; 25,8–12; 2. Chronika 36,19–20. Vgl. Biblical Archaeology, Destruction of Jerusalem and the First Temple (https://biblical-archaeology.org/en/locations/destruction-of-jerusalem/).
+- Vorschlag EN: In 587/586 BC the Babylonians destroyed Jerusalem and its temple, and many of the remaining inhabitants were taken into exile.
+- Vorschlag DE: Im Jahr 587/586 vor Christus zerstörten die Babylonier Jerusalem und seinen Tempel. Viele der noch dort lebenden Menschen wurden in die Verbannung geführt.
+- Gewicht: kleiner Hinweis
+### Die verheissene Rückkehr: Ein Heiligtum in der Verbannung
+- Im Englischen steht: He promised, “I have been a sanctuary to them for a while in the countries where they have gone” (Ezekiel 11:16).
+- Problem: Die Stelle trägt den Trost ausgezeichnet. Zu beachten ist, dass Hesekiel 11,16 zunächst die bereits bestehende Gegenwart Gottes unter den Zerstreuten beschreibt. Das Hebräische me'at kann ein wenig, in geringem Mass oder für kurze Zeit meinen. Die gelieferte Elberfelder hat die Lesart «ein wenig». Die Verheissung der Sammlung folgt in Vers 17.
+- Beleg: Hesekiel 11,14–21.
+- Vorschlag EN: God declared that even in the countries to which he had scattered them, he had been a sanctuary to them (Ezekiel 11:16). He also promised to gather them again.
+- Vorschlag DE: Gott erklärte, dass er selbst in den Ländern, in die er sie zerstreut hatte, für sie ein Heiligtum gewesen war (Hesekiel 11,16). Auch versprach er, sie wieder zu sammeln.
+- Gewicht: kleiner Hinweis
+### Die verheissene Rückkehr: Esra und Haggai
+- Im Englischen steht: But it was a poor thing beside Solomon’s, and the old men who remembered the first house wept […] “The latter glory of this house shall be greater than the former” (Haggai 2:9).
+- Problem: Esra 3,12 erzählt das Weinen bei der Grundlegung, nicht eine Beurteilung des fertiggestellten Tempels. Haggai 2,3 stützt den Vergleich der sichtbaren Pracht. Die Verheissung in 2,6–9 spricht vom Erschüttern der Völker, vom Reichtum des Hauses, von Gottes Silber und Gold und vom Frieden. Eine Erfüllung in Christus ist eine sinnvolle gesamtbiblische Lesart, aber nicht die einzige unmittelbar aus Haggai 2,9 ableitbare Bedeutung. Der spätere Tempel wurde unter Herodes ausserordentlich erweitert und verschönert. Zudem sagt Gott dem damaligen Volk ausdrücklich seine Gegenwart zu (Haggai 1,13; 2,4–5), auch ohne erzählte Herrlichkeitswolke.
+- Beleg: Esra 3,10–13; Haggai 1,13; 2,3–9; Hebräer 12,26–28 (greift Haggai 2,6 auf); Johannes 2,19–21.
+- Vorschlag EN: At the laying of the foundations some who had seen Solomon's temple wept (Ezra 3:12). Haggai promised that the house would have greater glory and that God would give peace there (Haggai 2:6–9). Although no glory cloud is recorded, God assured his people that he was with them. Christians see a greater fulfilment of this hope in Christ himself.
+- Vorschlag DE: Bei der Grundlegung weinten manche, die Salomos Tempel gesehen hatten (Esra 3,12). Haggai versprach, dass das Haus grössere Herrlichkeit erfahren und Gott dort Frieden geben werde (Haggai 2,6–9). Obwohl keine Herrlichkeitswolke erwähnt wird, versicherte Gott seinem Volk, dass er bei ihm war. Christen sehen eine grössere Erfüllung dieser Hoffnung in Christus selbst.
+- Gewicht: wichtig
+### Die verheissene Rückkehr: Maleachi und Jesu Darstellung
+- Im Englischen steht: The answer would walk into that very temple as a baby in his mother’s arms.
+- Problem: Das Kind wurde in den Tempel gebracht; es ging noch nicht selbst hinein. Lukas sagt nicht, auf wessen Armen Jesus hineingetragen wurde, sondern berichtet ausdrücklich, wie Simeon ihn auf seine Arme nahm. Maleachi 3,1 kündigt den Boten und das Kommen des Herrn an; die folgenden Verse betreffen Reinigung und Gericht. Die Evangelien beziehen den Boten auf Johannes den Täufer, sodass die Darstellung des Säuglings nicht als einzige oder vollständige Erfüllung ausgegeben werden sollte.
+- Beleg: Maleachi 3,1–5; Lukas 2,22–35; 7,27; Markus 1,2–4; Matthäus 21,12–13.
+- Vorschlag EN: The child Jesus was brought into that renewed temple (Luke 2:22–32). Here, in the One who would later cleanse the temple, God's promised coming to his people took on a meaning greater than the splendour of any building.
+- Vorschlag DE: Das Kind Jesus wurde in diesen erneuerten Tempel gebracht (Lukas 2,22–32). In ihm, der den Tempel später reinigen würde, erfüllte sich Gottes verheissenes Kommen zu seinem Volk auf eine Weise, die die Pracht jedes Gebäudes überstieg.
+- Gewicht: wichtig
+### Wird es noch einmal einen Tempel geben? Die stärkste Gegensicht
+- Im Englischen steht: Many dispensationalists believe it describes a future temple to be built in Jerusalem, often with sacrifices offered as memorials of Christ’s death, because they read its detailed measurements as describing a real building.
+- Problem: Die Darstellung ist nicht falsch, aber zu knapp. Vertreter dieser Sicht berufen sich auch auf die Verheissungen an Israel (Hesekiel 37,24–28; 43,7), die Landverteilung und die von ihnen angenommene tausendjährige Herrschaft Christi vor dem endgültigen Zustand. Sie unterscheiden die letztgültige Erlösung durch Christi Opfer von einem möglichen rituellen oder erinnernden Opferdienst für noch sterbliche Menschen. Einige messen den Opfern eine zeremonielle Reinigungsfunktion zu, nicht bloss eine Gedenkfunktion. Ein redlicher Einwand gegen die reine Gedenkdeutung ist Hesekiel 45,15–20, wo ausdrücklich Sühne vorkommt. Offenbarung 21,22 beschreibt den endgültigen Zustand und schliesst für sich genommen keinen zeitlich davor liegenden Tempel aus. Die reformiert-baptistische Begründung gewinnt durch den gesamtbiblischen Zusammenhang, nicht durch einen einzelnen Vers.
+- Beleg: Hesekiel 37,24–28; 40–48, besonders 43,18–27 und 45,15–20; Hebräer 7,11–19; 8,13; 9,12.24–28; 10,11–18; Offenbarung 20–22. Beispiel für die differenzierte dispensationalistische Sicht: Thomas Ice, Why Sacrifices in the Millennium? (https://www.pre-trib.org/pretribfiles/pdfs/Ice-WhySacrificesInTheMillennium.pdf).
+- Vorschlag EN: Many dispensationalists expect a temple during a future millennial reign of Christ, taking seriously the measurements and promises to Israel. They maintain that any sacrifices would remember Christ's death or serve ceremonial purposes, rather than obtain eternal redemption. We are persuaded, however, that Hebrews presents the old sanctuary and repeated sacrifices as fulfilled and superseded by Christ's once-for-all priestly work. Ezekiel's vision finds its greater fulfilment in Christ and ultimately the new creation.
+- Vorschlag DE: Viele Dispensationalisten erwarten während einer zukünftigen tausendjährigen Herrschaft Christi einen Tempel und nehmen die Massangaben und Verheissungen an Israel wörtlich. Die Opfer würden an Christi Tod erinnern oder zeremonielle Zwecke erfüllen, nicht ewige Erlösung erwirken. Wir sind jedoch überzeugt, dass nach dem Hebräerbrief das alte Heiligtum und die wiederholten Opfer durch Christi einmaligen Priesterdienst erfüllt und abgelöst sind. Hesekiels Vision findet ihre grössere Erfüllung in Christus und schliesslich in der neuen Schöpfung.
+- Gewicht: wichtig
+### Was hier fehlt
+- Gottes Nähe und Gemeindebesuch bei Krankheit:
+  - EN: If someone can no longer join the congregation, this is not merely his or her problem. The church can bring fellowship into the home through visits, prayer, reading Scripture and practical care. God's presence with an isolated believer is no excuse for the rest of us to leave that person isolated.
+  - DE: Wenn jemand nicht mehr am Gottesdienst teilnehmen kann, ist das nicht nur sein Problem. Die Gemeinde kann Gemeinschaft durch Besuche, Gebet, Bibellesen und praktische Hilfe nach Hause bringen. Dass Gott bei einem einsamen Gläubigen ist, entschuldigt uns nicht dafür, ihn allein zu lassen.
+- Warnung für die Gemeinde:
+  - EN: It is possible to admire a church building, a tradition or sound teaching while harbouring unrepented sin. Ask God to show you anything you are defending that grieves him. The answer is not panic but honest repentance and renewed trust in Christ.
+  - DE: Man kann ein Kirchengebäude, eine Tradition oder die gesunde Lehre schätzen und gleichzeitig an Sünde festhalten, von der man nicht umkehren will. Bitte Gott, dir zu zeigen, ob du etwas verteidigst, das ihn betrübt. Die Antwort ist nicht Panik, sondern ehrliche Busse und neues Vertrauen auf Christus.
