@@ -220,3 +220,52 @@
   - EN: The greatest gift is not merely that you can stop worrying about your own worth. It is Christ himself. Paul longs to know him, to share even in his sufferings, and to be raised with him. To belong to him is better than anything we once depended on.
   - DE: Die grösste Gabe ist nicht einfach, dass du dich nicht mehr um deinen eigenen Wert sorgen musst. Die grösste Gabe ist Christus selbst. Paulus sehnt sich danach, ihn zu erkennen, sogar an seinen Leiden Anteil zu haben und mit ihm auferweckt zu werden. Zu ihm zu gehören ist kostbarer als alles, worauf wir uns früher gestützt haben.
 
+## Teil 5 – Dieselbe Arbeit, dieselben Kinder
+
+### Von einer anderen Grundlage aus leben
+- Im Englischen steht: He knew who he was, so he could do the work nobody else wanted to do.
+- Problem: Johannes hebt bewusst Jesu Herkunft vom Vater, Rückkehr zum Vater und seine Vollmacht hervor. Die Fusswaschung ist angesichts dieser Hoheit eine Tat seiner Liebe und stellt zugleich Reinigung und seinen Dienst vor dem Kreuz dar. Die Motive der anderen Anwesenden werden nicht berichtet. Eine Anwendung auf sichere Identität ist gut, darf aber Jesu einzigartige Sendung nicht auf eine psychologische Erklärung reduzieren.
+- Beleg: Johannes 13,1–17, besonders Verse 1, 3, 8 und 14–15.
+- Vorschlag EN: John places Jesus' astonishing act of service beside the truth of his divine origin and authority. The Lord himself stooped to wash his disciples' feet, and he calls his people to serve one another. Because we belong to him, we may follow his example without needing to guard our own importance.
+- Vorschlag DE: Johannes stellt Jesu erstaunlichen Dienst neben die Wahrheit seiner göttlichen Herkunft und Vollmacht. Der Herr selbst beugte sich nieder, um seinen Jüngern die Füsse zu waschen, und er ruft die Seinen dazu auf, einander zu dienen. Weil wir zu ihm gehören, dürfen wir seinem Beispiel folgen, ohne über unserem eigenen Ansehen wachen zu müssen.
+- Gewicht: wichtig
+
+### Bei der Arbeit
+- Im Englischen steht: So you can go home at six although the list is not finished. ... He first knows who he is by grace, and then he sets to work.
+- Problem: Das konkrete Beispiel ist lebensnah, aber es gilt nicht unterschiedslos für einen Menschen mit dringlicher Verantwortung. Noch wichtiger: Paulus spricht in 1. Korinther 15,8–10 über seine Berufung als Apostel, obwohl er die Gemeinde verfolgt hatte. Der entscheidende Zusatz ist, dass auch seine Mühe Gottes Gnade zuzuschreiben ist. Der Gnadengedanke würde durch den Zusammenhang des Verses stärker.
+- Beleg: 1. Korinther 15,8–11; Kolosser 3,22–24.
+- Vorschlag EN: You can go home when your day's responsibilities are fulfilled, even though there will still be work tomorrow. Paul had once persecuted the church, yet by grace he became an apostle, and even the fruit of his hard work was the result of God's grace at work in him.
+- Vorschlag DE: Du kannst heimgehen, wenn du deiner Verantwortung für heute nachgekommen bist, auch wenn morgen noch Arbeit wartet. Paulus hatte einst die Gemeinde verfolgt, wurde aber aus Gnade Apostel. Selbst die Frucht seiner grossen Mühe verdankte er Gottes Gnade, die in ihm wirkte.
+- Gewicht: kleiner Hinweis
+
+### Als Mutter oder Vater
+- Im Englischen steht: A mother who has to be perfect cannot say that. A mother who is forgiven can.
+- Problem: Das Bild trifft einen häufigen Zusammenhang, aber die absoluten Aussagen können Mütter zusätzlich belasten, denen eine Entschuldigung aufgrund tief verwurzelter Muster schwerfällt. Auch Nichtchristen können um Vergebung bitten. Die empfangene Gnade ermutigt uns, nicht unsere Schuld zu verbergen.
+- Beleg: Epheser 4,32; Kolosser 3,12–13.
+- Vorschlag EN: If you feel that you have to be perfect, it may be very hard to say those words. Remembering how much God has forgiven you can help you admit your wrong and ask your child to forgive you.
+- Vorschlag DE: Wenn du meinst, perfekt sein zu müssen, können dir diese Worte sehr schwerfallen. Die Erinnerung daran, wie viel Gott dir vergeben hat, kann dir helfen, dein Unrecht einzugestehen und dein Kind um Vergebung zu bitten.
+- Gewicht: kleiner Hinweis
+
+### In der Gemeinde
+- Im Englischen steht: John the Baptist watched his congregation shrink, because people were going to Jesus.
+- Problem: Johannes war nicht Pastor einer Ortsgemeinde. Das Bild ist für heutige Mitarbeiter passend, wenn es als Analogie verwendet wird. Johannes versteht seine besondere Aufgabe als Vorläufer des Messias, dessen Stimme er als Freund des Bräutigams hört; darüber freut er sich, nicht schlicht darüber, dass ein anderer eine Aufgabe erfolgreicher ausführt.
+- Beleg: Johannes 3,25–30.
+- Vorschlag EN: John the Baptist's disciples noticed that people were going to Jesus. John knew that he had been sent ahead of the Messiah, and that his own work was being fulfilled as people turned to Christ. This is a beautiful example for our own service: we want people to see Christ rather than ourselves.
+- Vorschlag DE: Die Jünger des Täufers bemerkten, dass die Menschen zu Jesus gingen. Johannes wusste, dass er dem Messias vorausgesandt worden war und dass sich sein eigener Auftrag erfüllte, wenn die Menschen sich Christus zuwandten. Darin liegt ein schönes Vorbild für unseren Dienst: Wir möchten, dass die Menschen Christus sehen, nicht uns.
+- Gewicht: wichtig
+
+### Lernen, aus dieser Gewissheit zu leben
+- Im Englischen steht: Keep a day of rest if you can.
+- Problem: Die Empfehlung ist vernünftig. Für die konfessionelle Übereinstimmung mit dem Bekenntnis von 1689 (22.7–8) wäre zu klären, ob ein beliebiger Ruhetag gemeint ist oder der Tag des Herrn. Das Bekenntnis sieht Letzteren als Gebot mit Raum für notwendige Werke und Barmherzigkeit, nicht als bloss freiwillige Übung. Hier wird aber kein ausführlicher Exkurs benötigt.
+- Beleg: Bekenntnis von 1689, Kap. 22.7–8; Markus 2,27–28.
+- Vorschlag EN: Make room for worship and rest on the Lord's Day. Even if duties of necessity and mercy interrupt your rest, remember that God's care does not depend on your achievements.
+- Vorschlag DE: Gib am Tag des Herrn dem Gottesdienst und der Ruhe Raum. Auch wenn notwendige Aufgaben oder Werke der Barmherzigkeit deine Ruhe unterbrechen, erinnere dich daran, dass Gottes Fürsorge nicht von deinen Leistungen abhängt.
+- Gewicht: kleiner Hinweis (konfessionelle Präzisierung, Entscheidung bei Garry)
+
+### Was hier fehlt
+- Gerade eine Ehe mit ernstem Unrecht unterscheidet sich grundlegend von den gewöhnlichen Enttäuschungen des Zusammenlebens.
+  - EN: There is a difference between ordinary disappointments in a marriage and abuse. Knowing that you belong to Christ does not require you to accept violence or coercion, remain in danger, or conceal wrongdoing. Seek safety and trusted help, including the appropriate authorities when necessary.
+  - DE: Es gibt einen Unterschied zwischen gewöhnlichen Enttäuschungen in der Ehe und Missbrauch. Zu Christus zu gehören verpflichtet dich nicht, Gewalt oder Zwang hinzunehmen, in Gefahr zu bleiben oder Unrecht zu verbergen. Suche Schutz und vertrauenswürdige Hilfe, wenn nötig auch bei den zuständigen Behörden.
+- Auch ein Christ, der mit der Annahme durch Gott ringt, gehört nicht weniger zu ihm.
+  - EN: These are not tests you must pass before you can be certain that you belong to Christ. They are ways in which his grace can increasingly shape your life. If you fall back into old habits, return to him rather than trying to prove yourself by your progress.
+  - DE: Das sind keine Prüfungen, die du bestehen musst, bevor du gewiss sein darfst, dass du zu Christus gehörst. Sie zeigen vielmehr, wie seine Gnade dein Leben immer mehr prägen kann. Fällst du in alte Gewohnheiten zurück, dann kehre zu ihm zurück, statt dich durch deinen Fortschritt beweisen zu wollen.
