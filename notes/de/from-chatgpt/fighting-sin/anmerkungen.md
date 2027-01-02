@@ -302,3 +302,73 @@
    - Beleg: 1. Mose 39,7–20.
 
 **Umfang:** Die praktischen Beispiele sind hilfreich und nicht zu lang. Die drei Aussagen zur Widerstandskraft (keine Versuchung unwiderstehlich, Satan zwingt nicht, Ausweg) sollten klar in Gottes Treue und in Christus gründen. Im Abschnitt über das empfindliche Gewissen würde ich mehr Raum für Präzision einräumen. Keine Zitate ausserhalb der Schrift in Teil 3.
+
+## Teil 4 – Die Sünde töten
+
+### Entschiedene Schritte – Matthäus 5,29 und drastische Sprache
+- Im Englischen steht: "Radical sin requires radical measures." Die Einleitung sagt zudem: "Sin is not a pet to be managed but an enemy to be killed."
+- Problem: Die Vorlage schliesst Selbstverletzung ausdrücklich aus, was ausgezeichnet und unverzichtbar ist. Der Merksatz könnte aber nach dieser Warnung wie eine Aufforderung zu immer einschneidenderen oder gar schädigenden Massnahmen wirken. Jesus verlangt kompromisslose Abkehr von der Sünde, nicht Verletzung des eigenen Körpers. Das Ziel der Massnahme ist Gehorsam und Schutz vor Sünde, nicht Selbstbestrafung. Kolosser 3,5 nennt ausdrücklich die sündigen Verhaltensweisen und Begierden, nicht die körperlichen Organe als solche.
+- Beleg: Matthäus 5,27–30; 15,19; Kolosser 2,20–23; 3,5.
+- Vorschlag EN: Take sin seriously enough to remove occasions for it decisively. Jesus is speaking about turning from sin, not harming or punishing your body. Seek help rather than injuring yourself or imposing harsh penalties on yourself.
+- Vorschlag DE: Nimm die Sünde so ernst, dass du Gelegenheiten dazu entschieden beseitigst. Jesus spricht von der Abkehr von Sünde, nicht davon, den eigenen Körper zu verletzen oder zu bestrafen. Suche Hilfe, statt dich selbst zu verletzen oder dir harte Strafen aufzuerlegen.
+- Gewicht: wichtig.
+
+### Durch den Geist – Werk Gottes und unser Tun
+- Im Englischen steht: "We cannot do it in our own strength, and the Spirit does not do it without us. … And the fight itself is evidence of adoption."
+- Problem: Römer 8 betont die handelnden Gläubigen, die durch den Geist die Sünde töten. Der Satz über den Geist klingt aber, als sei sein Werk von einer unabhängig hinzugefügten menschlichen Vorleistung abhängig. Gottes Wirken bewirkt auch unser Wollen. Die Leitung durch den Geist und der Geist der Sohnschaft sind Kennzeichen der Zugehörigkeit zu Christus (8,14–16), nicht die Intensität eines beliebigen moralischen Kampfes. Die Warnung in Vers 13 ist ernst und die Zusage tröstlich.
+- Beleg: Römer 8,9–17; Philipper 2,12–13; 1689, 13.1–3; 16.3.
+- Vorschlag EN: As the Spirit works in us, we truly act: we put the deeds of the body to death in his strength. The same Spirit who leads God’s children assures them of their adoption.
+- Vorschlag DE: Indem der Geist in uns wirkt, handeln wir wirklich: In seiner Kraft töten wir die sündigen Handlungen des Leibes. Derselbe Geist, der Gottes Kinder leitet, bezeugt ihnen, dass sie Gottes Kinder sind.
+- Gewicht: wichtig.
+
+### Ablegen und anziehen – Epheser 4,22–24 und Kolosser 3,9–10
+- Im Englischen steht: "Believers are taught “to put off your old self … and to put on the new self” (Ephesians 4:22, 24)."
+- Problem: Die griechischen Aorist-Infinitive in Epheser 4,22.24 nach der Wendung über die Unterweisung in Christus werden unterschiedlich erklärt (Inhalt der Unterweisung als Aufforderung oder als bereits geschehener Identitätswechsel). Die bereitgestellte Elberfelder 1905 übersetzt sie als vollzogene Tatsache, während die englische Vorlage die auffordernde Lesart wählt. Kolosser 3,9–10 begründet die konkrete Aufforderung mit dem vollzogenen Aus- und Anziehen. Im Zusammenhang Epheser 4,25–32 folgen aus dem Neuen konkrete Gebote. Die Übersetzung hält sich an den gelieferten Wortlaut; der englische Text sollte diese Nuance nicht verdecken.
+- Beleg: Epheser 4,20–32; Kolosser 3,5–14; Römer 6,6.
+- Vorschlag EN: In Christ believers have put off the old self and put on the new (Colossians 3:9–10). Ephesians 4:22–24 connects this decisive change with ongoing renewal and the concrete commands that follow (4:25–32).
+- Vorschlag DE: In Christus haben die Gläubigen den alten Menschen abgelegt und den neuen angezogen (Kolosser 3,9–10). Epheser 4,22–24 verbindet diesen grundlegenden Wechsel mit der fortdauernden Erneuerung und den anschliessenden konkreten Geboten (4,25–32).
+- Gewicht: wichtig.
+
+### Flieh / Schaff keine Gelegenheit – praktische Grenzen
+- Im Englischen steht: "Some sins should not be fought but fled." Und: "Remove what feeds it: the websites, the company, the habits, the hidden stash."
+- Problem: Flucht ist selbst eine Weise des Kampfes. Bei 2. Timotheus 2,22 folgt die positive Ausrichtung ausdrücklich zusammen mit denen, die den Herrn aus reinem Herzen anrufen. Nicht jeder Kontakt mit einem nichtgläubigen Menschen ist zu vermeiden (1. Korinther 5,9–10). Entschiedenheit bedeutet nicht, die Verantwortung für andere Menschen abzustreifen.
+- Beleg: 2. Timotheus 2,22; 1. Korinther 5,9–10; 6,18; Römer 13,14; Apostelgeschichte 19,18–20 (Bücher und Betrag stimmen).
+- Vorschlag EN: Sometimes the wisest way to fight is to flee the occasion for sin and pursue holiness with others. Remove what you knowingly use to feed the sin, without neglecting the people for whom God has given you responsibility.
+- Vorschlag DE: Manchmal kämpfen wir am weisesten, indem wir vor der Gelegenheit zur Sünde fliehen und gemeinsam mit anderen nach Heiligkeit streben. Entferne, was du bewusst zur Nahrung der Sünde gebrauchst, ohne die Menschen zu vernachlässigen, für die Gott dir Verantwortung gegeben hat.
+- Gewicht: kleiner Hinweis.
+
+### Die Gnadenmittel – keine Waffen?
+- Im Englischen steht: "A Christian who neglects them is fighting with no weapons."
+- Problem: Als eindringliches Bild verständlich, aber pauschal. Ein kranker, verfolgter oder isolierter Christ kann bestimmte Mittel zeitweilig nicht nutzen. Der Heilige Geist bleibt souverän und Christus hält die Seinen auch dann fest. Freiwilliges Vernachlässigen ist von fehlender Möglichkeit zu unterscheiden. Das Bekenntnis (14.1) nennt Wort, Taufe, Abendmahl, Gebet und andere verordnete Mittel.
+- Beleg: Apostelgeschichte 2,42; Hebräer 10,24–25; Epheser 6,10–18; 1689, 14.1.
+- Vorschlag EN: When we willingly neglect the means of grace we deprive ourselves of help God has given. If circumstances prevent you from using some of them, Christ has not deserted you; use what is available and seek the fellowship you need.
+- Vorschlag DE: Wenn wir die Gnadenmittel bewusst vernachlässigen, entziehen wir uns der Hilfe, die Gott uns gegeben hat. Wenn deine Umstände dich an manchen hindern, hat Christus dich nicht verlassen. Nutze, was dir möglich ist, und suche die Gemeinschaft, die du brauchst.
+- Gewicht: kleiner Hinweis.
+
+### Wie werden wir geheiligt? – Wesleyaner und Keswick in ihrer stärksten Form
+- Im Englischen steht: "Some teach that believers can reach sinless perfection in this life. Others teach a “higher life” of simple surrender (“let go and let God”), in which Christ lives the victorious life through you while you stop striving."
+- Problem: Falls mit der ersten Position Wesley gemeint ist, muss seine begriffliche Unterscheidung genannt werden. Er lehrte Vollkommenheit in der Liebe bzw. Freiheit von bewusster Übertretung; er bestritt absolute Fehlerlosigkeit, Freiheit von Versuchung und die Entbehrlichkeit Christi ausdrücklich. Die reformierte Einwendung richtet sich gegen die enger gefasste Definition der Sünde und die Annahme erreichbarer Freiheit von aller Sünde im so definierten Sinn. Klassische Keswick-Lehrer betonten Hingabe und Glauben, die gegenwärtige Überwindung der verbleibenden Neigung durch die Kraft Christi (nicht ihre Ausrottung). Sie kannten auch fortschreitende Heiligung, Wachsamkeit und Gehorsam. Der populäre Slogan kann quietistisch verstanden werden, ist aber keine ausreichende Beschreibung der besten Vertreter. Kritik: Die Erwartung eines durch Hingabe erreichten besonderen Siegeszustands kann die fortdauernde Spannung und die gewöhnliche geistgewirkte Anstrengung unterschätzen.
+- Quellen geprüft: John Wesley, A Plain Account of Christian Perfection, insbesondere Zusammenfassung von 1764 (https://www.ccel.org/ccel/wesley/perfection.ii.vi.html) und Abschnitt über die bleibende Notwendigkeit der Verdienste Christi (https://ccel.org/ccel/wesley/perfection/perfection.ii.iii.html). Evan H. Hopkins, The Law of Liberty in the Spiritual Life, Kap. 1 und 5 (https://gracenotebook.com/the-law-of-liberty-in-the-spiritual-life-chapter-1-sin/ ; https://gracenotebook.com/the-law-of-liberty-in-the-spiritual-life-chapter-5-sanctification/). Hopkins vertritt ausdrücklich Gegenwirkung statt Ausrottung und kennt Heiligung als Prozess. Keine wörtliche Zuschreibung des Slogans an eine bestimmte Person ohne Primärnachweis.
+- Vorschlag EN: Wesleyan Christians teach that perfect love and freedom from deliberate sin are possible in this life, though ignorance, mistakes and temptation remain and Christ is always needed. Classical Keswick teaching emphasises surrender and faith in Christ’s power to counteract indwelling sin, rather than its eradication; it also acknowledges growth and obedience. We agree that holiness depends entirely on grace, while differing over the extent of remaining sin and the nature of Spirit-enabled effort throughout the Christian life.
+- Vorschlag DE: Wesleyanische Christen lehren, vollkommene Liebe und Freiheit von bewusst begangener Sünde seien in diesem Leben möglich. Unwissenheit, Irrtümer und Versuchung blieben jedoch bestehen, und Christus werde weiterhin gebraucht. Die klassische Keswick-Lehre betont Hingabe und Glauben an Christi Kraft, die der verbleibenden Sünde entgegenwirke, ohne sie auszurotten. Auch Wachstum und Gehorsam haben dort ihren Platz. Wir stimmen darin überein, dass Heiligkeit ganz von der Gnade abhängt. Uneinig sind wir über das Ausmass der verbleibenden Sünde und darüber, wie wir in der Kraft des Geistes ein Leben lang kämpfen.
+- Gewicht: wichtig.
+
+### Wie werden wir geheiligt? – «actively cooperate» und Philipper 2,12–13
+- Im Englischen steht: "sanctification is God’s work in which we actively cooperate."
+- Problem: Mit dem folgenden "We work because God works" wird richtig erklärt, dass der Gläubige nicht passiv ist. Mitwirken kann aber im Sinne zweier unabhängiger Kräfte missverstanden werden. Das Wollen und Wirken selbst kommt aus Gottes Wirken. Philipper 2 steht zudem im Zusammenhang des Gehorsams der Gemeinde, ihrer Einheit und des Vorbilds Christi; die Seligkeit zu bewirken heisst nicht, die Rechtfertigung zu verdienen. Die abschliessende Dichotomie von Verhaltensänderung und Herzensänderung ist als Illustration brauchbar, aber keine psychologische Gesetzmässigkeit.
+- Beleg: Philipper 2,1–16; Römer 8,13; 1689, 13.1–3; 16.3.
+- Vorschlag EN: In sanctification God works in us by his Spirit so that we ourselves willingly and actively obey. We work because he works in us, not to earn our salvation.
+- Vorschlag DE: In der Heiligung wirkt Gott durch seinen Geist in uns, sodass wir selbst willig und tätig gehorchen. Wir handeln, weil Gott in uns wirkt, nicht um uns die Rettung zu verdienen.
+- Gewicht: wichtig.
+
+### Was hier fehlt
+1. Die Sünde töten bedeutet nicht, sich selbst zu hassen.
+   - EN: The enemy is sin, not the person Christ has redeemed. When you recognise sin, oppose it without cruelty toward yourself. Your body belongs to the Lord, and you are called to offer it to him, not to injure it.
+   - DE: Der Feind ist die Sünde, nicht der Mensch, den Christus erlöst hat. Wenn du Sünde erkennst, widerstehe ihr, ohne grausam gegen dich selbst zu sein. Dein Leib gehört dem Herrn. Du sollst ihn ihm zur Verfügung stellen, nicht ihn verletzen.
+   - Beleg: Römer 12,1; 1. Korinther 6,19–20; Kolosser 2,23.
+2. Ein kleiner Anfang.
+   - EN: Choose one practical change today rather than promising to reform your whole life overnight. Ask the Spirit for strength, and ask a trusted believer to pray with you. If you stumble, return to Christ and begin again.
+   - DE: Entscheide dich heute für eine konkrete Veränderung, statt zu versprechen, über Nacht dein ganzes Leben in Ordnung zu bringen. Bitte den Geist um Kraft und einen vertrauenswürdigen Gläubigen darum, mit dir zu beten. Wenn du strauchelst, kehr zu Christus zurück und beginne neu.
+   - Beleg: Galater 5,16.25; 6,2; Philipper 2,13.
+
+**Umfang:** Die praktische Struktur ist stark. Ich würde die vergleichende Darstellung statt eines weiteren Merksatzes ausbauen. Der Schriftwortlaut aus Epheser 4 wurde trotz der abweichenden englischen Form beibehalten. In Römer 13,14 und Philipper 2,12 ist der Anfangsbuchstabe des Ausschnitts nach Doppelpunkt angepasst.
