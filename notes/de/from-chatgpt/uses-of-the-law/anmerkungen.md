@@ -85,3 +85,19 @@ Markus 7,19 hat in der Elberfelder keinen eigenständigen Satz ‹Damit erklärt
 ### Was hier fehlt
 **EN:** Jesus does not ask us to choose between the authority of the Old Testament and his own authority. He demands that we hear him as the one to whom the Law and the Prophets point. This is why we learn from the apostles not to dismiss any Scripture, while recognising the real changes his coming has brought.
 **DE:** Jesus stellt uns nicht vor die Wahl zwischen der Autorität des Alten Testaments und seiner eigenen Vollmacht. Wir sollen auf ihn hören als den, auf den das Gesetz und die Propheten hinweisen. Darum lernen wir von den Aposteln, kein Schriftwort beiseitezuschieben und zugleich die Veränderungen anzuerkennen, die sein Kommen gebracht hat.
+
+## Teil 6 – Nicht mehr unter dem Erzieher
+Die neue Fassung nimmt den möglichen Hintergrund in 3. Mose 17–18 auf und unterscheidet ausdrücklich die heilsgeschichtliche Sohnschaft vom Erreichen einer selbst erworbenen Reife. Keine neuen grösseren exegetischen Einwände.
+### Übersetzungshinweis
+Die Elberfelder 1905 hat in Galater 3,24–25 «Zuchtmeister», in 4,2 «Vormündern und Verwaltern». Die Erklärung des paidagōgos und die Überschriften verwenden wie vereinbart das verständlichere Wort Erzieher; die Zitate bleiben unverändert. Galater 3,17 wird als grammatisch passender Auszug zitiert.
+### Was hier fehlt
+**EN:** The apostles did not leave the Gentile churches without direction: the decree was given as necessary instruction (Acts 15:28–29). Their freedom lay not in deciding for themselves what God wanted, but in belonging to Christ without having to become Jews first. Christian love can also voluntarily give up a right for the sake of another believer.
+**DE:** Die Apostel liessen die Gemeinden aus den Völkern nicht ohne Weisung, sondern gaben ihren Beschluss als notwendige Anleitung weiter (Apostelgeschichte 15,28–29). Ihre Freiheit bestand nicht darin, selbst zu bestimmen, was Gott wollte, sondern Christus zu gehören, ohne zuerst Juden werden zu müssen. Christliche Liebe kann auch freiwillig um eines anderen Gläubigen willen auf ein Recht verzichten.
+
+## Teil 7 – Vom Gesetz losgemacht
+Die überarbeitete Fassung bindet Römer 7–8 jetzt überzeugender an Gottes Handeln in Christus und vermeidet die Gegenüberstellung von ausschliesslich äusserlicher alttestamentlicher und innerlicher neutestamentlicher Frömmigkeit.
+### Übersetzungshinweise
+In Römer 7,7 lautet das Zitat «Lass dich nicht gelüsten»; das ist mit dem unrechten Begehren erklärt. In 2. Korinther 3,7.11 steht in der Elberfelder 1905 «hinweggetan werden sollte» statt des englischen «being brought to an end». Die deutsche Erklärung folgt dem Wortlaut und bewahrt die vorsichtige Deutung. Epheser 2,15 hat «hinweggetan» und Matthäus 5,17 «auflösen»; auch die Gegenüberstellung der griechischen Verben bleibt erhalten. Hebräer 8,13 sagt «den ersten alt gemacht», wie in der Einleitung.
+### Was hier fehlt
+**EN:** In Romans 7:4 it is the believers who have died through the body of Christ, not the law that has died. That matters because the law remains God’s good word, while the believer’s relationship to it has changed. The purpose is not merely release but fruit for God.
+**DE:** Nach Römer 7,4 sind es die Gläubigen, die durch den Leib Christi gestorben sind, nicht das Gesetz selbst. Das ist wichtig, weil das Gesetz Gottes gutes Wort bleibt, während sich die Beziehung des Gläubigen zu ihm geändert hat. Das Ziel ist nicht bloss Befreiung, sondern Frucht für Gott.
