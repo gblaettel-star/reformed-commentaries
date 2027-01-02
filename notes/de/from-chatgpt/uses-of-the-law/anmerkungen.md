@@ -133,3 +133,19 @@ Galater 3,24 zitiert «Zuchtmeister» und die Erklärung verwendet wie in Teil 6
 ### Was hier fehlt
 **EN:** There is a difference between confessing a concrete sin shown by Scripture and treating every anxious feeling as proof of guilt. We can ask a mature believer to help us bring our conscience to God’s word, and rest again in Christ’s sufficient work (1 John 3:19–20).
 **DE:** Es ist ein Unterschied, ob wir eine konkrete Sünde bekennen, die uns die Schrift zeigt, oder jedes ängstliche Gefühl als Beweis für Schuld deuten. Ein reifer Glaubensbruder oder eine reife Glaubensschwester kann uns helfen, unser Gewissen an Gottes Wort zu prüfen und wieder in Christi vollkommenem Werk zu ruhen (1. Johannes 3,19–20).
+
+## Teil 12 – Ein Schutzzaun
+Die Revision trennt die Hauptaussage des Paulus in 1. Timotheus 1,8–11 von der abschreckenden Wirkung und stellt Römer 13 als den direkteren Beleg für öffentliches Recht daneben. Sie nimmt auch Leidende ernst, die den Schutz eines guten Gesetzes nicht erfahren haben.
+### Übersetzungshinweise
+Die Elberfelder verwendet in Römer 13,4 die weibliche Form «Gottes Dienerin» (bezogen auf die Obrigkeit), daher die angepasste Überschrift. 1. Timotheus 1,8 sagt «gesetzmässig gebraucht», das bedeutet hier, das Gesetz seinem Zweck entsprechend zu verwenden. Markus 10,5 sagt, Mose habe das Gebot wegen ihrer Herzenshärtigkeit geschrieben; die Erklärung zur Scheidung folgt weiterhin der englischen Vorlage.
+### Was hier fehlt
+**EN:** Just government has a responsibility not only to restrain offenders but also to protect those who cannot protect themselves. That is a task entrusted by God, not an unlimited endorsement of everything a ruler does. Where a ruler demands disobedience to God, Scripture gives a different clear instruction (Acts 5:29).
+**DE:** Eine gerechte Regierung soll nicht nur Übeltäter zurückhalten, sondern auch Menschen schützen, die sich selbst nicht schützen können. Das ist eine von Gott anvertraute Aufgabe und keine uneingeschränkte Billigung dessen, was eine Obrigkeit tut. Wenn sie Ungehorsam gegenüber Gott verlangt, gibt die Schrift eine andere klare Weisung (Apostelgeschichte 5,29).
+
+## Teil 13 – Ein Wegweiser
+Die neue Fassung ist exegetisch und seelsorgerlich stimmig. Besonders hilfreich ist der Hinweis auf die Bitte um ein gehorsames Herz bereits in Psalm 119 und die Erklärung von 1. Johannes 5 aus seinem Zusammenhang. Das Bewerbungsbeispiel verspricht nun keinen einfachen emotionalen oder beruflichen Erfolg als Folge des Gehorsams.
+### Übersetzungshinweis
+Der veraltete Ausdruck «Honigseim» in Psalm 19,10 ist kurz erläutert; «zu jedem guten Werke völlig geschickt» in 2. Timotheus 3,17 meint zur Ausführung der guten Werke ausgerüstet. Matthäus 23,23 folgt wie in Teil 3 der Elberfelder mit «Gericht», «Barmherzigkeit» und «Glauben». Das Zitat aus 2. Korinther 3,3 spricht von «fleischernen Tafeln des Herzens» statt «menschlichen Herzen».
+### Was hier fehlt
+**EN:** Sometimes the next step is not a new biblical insight but doing the thing we already know to be right. We may ask the Spirit for the willingness and courage to apologise, speak the truth or give generously. We learnt the way from the word; we learn to walk it in dependence on Christ.
+**DE:** Manchmal liegt der nächste Schritt nicht in einer neuen Erkenntnis, sondern darin, das zu tun, wovon wir längst wissen, dass es richtig ist. Wir dürfen den Geist um die Bereitschaft und den Mut bitten, uns zu entschuldigen, die Wahrheit zu sagen oder grosszügig zu geben. Den Weg haben wir aus dem Wort gelernt, und nun lernen wir, ihn in Abhängigkeit von Christus zu gehen.
