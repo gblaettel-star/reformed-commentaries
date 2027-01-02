@@ -103,3 +103,4 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | creation-fall * | Schöpfung und Sündenfall |
 | what-is-man * | Was ist der Mensch? |
 | god-with-us | Gott bei seinem Volk |
+| idols-of-the-heart * | Götzen des Herzens |
