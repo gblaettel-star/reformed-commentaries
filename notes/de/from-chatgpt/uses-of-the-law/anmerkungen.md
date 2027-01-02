@@ -117,3 +117,19 @@ Kolosser 2,16–17 hat in der Elberfelder «Sabbathen» und «der Körper aber i
 ### Was hier fehlt
 **EN:** Whichever conviction we reach about a Christian Sabbath, Scripture expressly calls us to gather with other believers and encourage one another (Hebrews 10:24–25). Freedom over days must not become indifference to the Lord’s people. Nor should disagreement about a day become a reason to judge another believer’s standing before Christ.
 **DE:** Zu welcher Überzeugung wir auch in der Frage eines christlichen Sabbats gelangen, die Schrift ruft uns ausdrücklich dazu auf, mit anderen Gläubigen zusammenzukommen und einander zu ermutigen (Hebräer 10,24–25). Die Freiheit in der Frage der Tage darf nicht zur Gleichgültigkeit gegenüber dem Volk des Herrn werden. Und die unterschiedliche Sicht auf einen Tag sollte kein Anlass sein, über die Stellung eines anderen Gläubigen vor Christus zu urteilen.
+
+## Teil 10 – Wie lesen wir die alten Gesetze heute?
+Die neue Fassung begründet jetzt die praktische Methode und ihre Grenzen genauer. Die Unsicherheit bei der Bedeutung gemischter Stoffe und Tätowierungen sowie das echte Problem in 3. Mose 18,19 werden offen benannt.
+### Übersetzungshinweise
+3. Mose 19,28 verwendet «Ätzschrift», nicht Tätowierung; der erklärende Satz wurde entsprechend angepasst. Lukas 6,35 lautet «ohne etwas wieder zu hoffen», erklärt wird der Ausdruck im Satz. Die umstrittene Vorschrift in 3. Mose 18,19 steht in der Vorlage ohne wörtliches Zitat; die deutsche Fassung paraphrasiert sie. In bibelstellen.md sind Apostelgeschichte 18,19.24–27 versehentlich für diese Bezüge enthalten; weiter unten findet sich der richtige Text aus 3. Mose 18,19–27.
+### Was hier fehlt
+**EN:** For a difficult command, it can help to read the whole paragraph or chapter before applying it. Then compare the closest New Testament passage and ask what is clear, what is likely and what is still disputed. There is no shame in admitting that we do not know a particular reason God gave a law.
+**DE:** Bei einem schwierigen Gebot hilft es, den ganzen Abschnitt oder das Kapitel zu lesen, bevor wir es anwenden. Vergleiche dann die nächstliegende neutestamentliche Stelle und frage, was klar, was wahrscheinlich und was noch umstritten ist. Wir müssen uns nicht dafür schämen, wenn wir den besonderen Grund für ein Gesetz nicht kennen.
+
+## Teil 11 – Ein Spiegel
+Die neue Fassung behandelt Römer 3,19 im Zusammenhang der vorherigen Anklage der Völker, verzichtet auf eine zu genaue zeitliche Einordnung von Römer 7 und verbindet das Spiegelbild bei Jakobus mit tatsächlichem Gehorsam. Der hinzugefügte Römer 8,1 ist seelsorgerlich besonders wertvoll.
+### Übersetzungshinweis
+Galater 3,24 zitiert «Zuchtmeister» und die Erklärung verwendet wie in Teil 6 «Erzieher». Das Zitat aus Römer 7,7 folgt ebenfalls dem Wortlaut von Teil 7. Bunyans Buchtitel lautet im Deutschen herkömmlich «Die Pilgerreise»; die Szene und der Name der allegorischen Hauptfigur (Christ) sind entsprechend wiedergegeben.
+### Was hier fehlt
+**EN:** There is a difference between confessing a concrete sin shown by Scripture and treating every anxious feeling as proof of guilt. We can ask a mature believer to help us bring our conscience to God’s word, and rest again in Christ’s sufficient work (1 John 3:19–20).
+**DE:** Es ist ein Unterschied, ob wir eine konkrete Sünde bekennen, die uns die Schrift zeigt, oder jedes ängstliche Gefühl als Beweis für Schuld deuten. Ein reifer Glaubensbruder oder eine reife Glaubensschwester kann uns helfen, unser Gewissen an Gottes Wort zu prüfen und wieder in Christi vollkommenem Werk zu ruhen (1. Johannes 3,19–20).
