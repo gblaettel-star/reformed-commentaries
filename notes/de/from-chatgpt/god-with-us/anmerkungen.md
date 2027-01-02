@@ -230,3 +230,68 @@
 - Warnung für die Gemeinde:
   - EN: It is possible to admire a church building, a tradition or sound teaching while harbouring unrepented sin. Ask God to show you anything you are defending that grieves him. The answer is not panic but honest repentance and renewed trust in Christ.
   - DE: Man kann ein Kirchengebäude, eine Tradition oder die gesunde Lehre schätzen und gleichzeitig an Sünde festhalten, von der man nicht umkehren will. Bitte Gott, dir zu zeigen, ob du etwas verteidigst, das ihn betrübt. Die Antwort ist nicht Panik, sondern ehrliche Busse und neues Vertrauen auf Christus.
+
+## Teil 4 – Immanuel
+### Gott mit uns: Das Zeichen für Ahas
+- Im Englischen steht: Seven centuries before Christ, Isaiah gave a sign to a faithless king […] 
+- Problem: Der historische Zusammenhang verdient wenigstens einen Satz. Ahas fürchtete Rezin und Pekach, und das Zeichen wurde dem Haus David in einer konkreten politischen Bedrohung gegeben. Jesaja 7,15–17 benennt einen kurzen Zeithorizont. Ausleger unterscheiden sich darin, wie dieser zeitnahe Horizont mit der endgültigen jungfräulichen Geburt in Matthäus 1 zusammenhängt. Matthäus stellt Jesu Geburt durch den Heiligen Geist ausdrücklich als Erfüllung dar. Man sollte weder einen zeitgenössischen Bezug ausschliessen noch einen bestimmten damaligen Kandidaten als sicher identifizieren.
+- Beleg: Jesaja 7,1–17; 8,1–10; Matthäus 1,18–25.
+- Vorschlag EN: In the days of King Ahaz, when Judah was under threat, Isaiah gave the house of David a sign. Whatever its precise relation to the events of Isaiah's own day, Matthew identifies its fullest fulfilment in Jesus, conceived by the Holy Spirit and born of the virgin Mary.
+- Vorschlag DE: Zur Zeit des Königs Ahas, als Juda bedroht war, gab Jesaja dem Haus David ein Zeichen. Wie genau es mit den damaligen Ereignissen zusammenhängt, ist umstritten. Matthäus zeigt seine volle Erfüllung in Jesus, der durch den Heiligen Geist empfangen und von der Jungfrau Maria geboren wurde.
+- Gewicht: wichtig
+### Gott mit uns: Wer wurde Mensch, und wo?
+- Im Englischen steht: He became one of them. […] The promise “I will dwell in your midst” (Zechariah 2:10) is kept in a stable in Bethlehem.
+- Problem: Der Haupttext unterscheidet die Person des Sohnes und seine angenommene menschliche Natur korrekt. Die Einleitung sollte das ebenfalls klar sagen: Nicht der Vater oder der Heilige Geist wurden Mensch. Lukas erwähnt eine Krippe, aber keinen Stall; ein häuslicher Raum mit Futterkrippe ist ebenfalls denkbar. Sacharja 2 kündigt Gottes Wohnen bei Zion und den Anschluss vieler Völker an; die Stelle läuft christologisch auf das Kommen Gottes zu, sagt aber nicht unmittelbar Bethlehem voraus.
+- Beleg: Sacharja 2,10–13; Lukas 2,7.12.16; Johannes 1,14; Galater 4,4; Kolosser 2,9.
+- Vorschlag EN: In Jesus Christ, God the Son took our human nature and came to live among us. The promise of God's presence reaches a new and astonishing fulfilment in the child laid in a manger in Bethlehem.
+- Vorschlag DE: In Jesus Christus nahm der Sohn Gottes unsere menschliche Natur an und kam, um unter uns zu leben. Die Verheissung von Gottes Gegenwart findet eine neue, erstaunliche Erfüllung in dem Kind, das in Bethlehem in eine Krippe gelegt wurde.
+- Gewicht: wichtig
+### Das Wort wohnte unter uns: Sprachliche Parallelen
+- Im Englischen steht: The Greek verb translated “dwelt” means to pitch a tent. […] They echo the name God proclaimed to Moses, “abounding in steadfast love and faithfulness” (Exodus 34:6).
+- Problem: Die Verbindung von skēnoō mit skēnē (Zelt) ist gut begründet. Das Verb kann im allgemeinen Gebrauch auch einfach wohnen bedeuten; der Bezug zur Stiftshütte ergibt sich besonders aus dem Kontext der Herrlichkeit, des Vergleichs mit Mose und der Selbstoffenbarung Gottes. Johannes' charis kai alētheia erinnert an das hebräische chesed we'emet in 2. Mose 34,6. Die Septuaginta verwendet dort jedoch eleos statt charis und formuliert anders. Daher eine begründete Anspielung, kein wörtliches griechisches Zitat. Johannes 1,18 hat ausserdem eine textkritische Variante: Die Elberfelder 1905 hat «der eingeborene Sohn», die englische Vorlage übersetzt eine Lesart mit Gott. Beide Lesarten bringen im Kontext Jesu einzigartige Beziehung zum Vater zum Ausdruck; im Deutschen wurde die vorgegebene Bibelfassung verwendet.
+- Beleg: 2. Mose 33–34; Johannes 1,14–18; Offenbarung 21,3; 2. Korinther 4,6. Für 2. Mose 34,6 die hebräische und griechische Fassung vergleichen.
+- Vorschlag EN: John's verb for dwelling is related to the word for tent. In this context of glory, Moses and the revelation of God, it recalls the tabernacle. His description of Jesus as full of grace and truth also recalls God's self-revelation to Moses in Exodus 34:6.
+- Vorschlag DE: Das von Johannes verwendete Verb für Wohnen ist mit dem Wort für Zelt verwandt. Im Zusammenhang von Gottes Herrlichkeit, Mose und Gottes Selbstoffenbarung erinnert es an die Stiftshütte. Auch die Beschreibung Jesu als voller Gnade und Wahrheit erinnert an Gottes Selbstoffenbarung vor Mose in 2. Mose 34,6.
+- Gewicht: kleiner Hinweis
+### Das Wort wohnte unter uns: Haggais Herrlichkeit
+- Im Englischen steht: This is how the promise of Haggai came true. The latter glory of the house was greater than the former, not because the stones were finer, but because the Lord of the temple walked into it.
+- Problem: Vgl. Teil 3. Haggai 2,6–9 umfasst die Erschütterung der Völker, Reichtum, Herrlichkeit und Frieden. Dass Christus, der Herr des Tempels, in diesem Haus erschien, ist eine starke gesamtbiblische Erfüllungsdeutung; sie ist nicht als ausschliesslich unmittelbar aus Haggai 2,9 erwiesener Referent zu behandeln. Auch die spätere äussere Pracht des herodianischen Tempels sollte nicht sprachlich ausgeschlossen werden.
+- Beleg: Haggai 2,6–9; Johannes 1,14; 2,19–21; Hebräer 12,26–28.
+- Vorschlag EN: In Jesus we see a fulfilment of Haggai's hope far greater than the temple's outward splendour: the Lord himself came among his people.
+- Vorschlag DE: In Jesus erkennen wir eine Erfüllung der Hoffnung Haggais, die den äusseren Glanz des Tempels weit übertrifft: Der Herr selbst kam zu seinem Volk.
+- Gewicht: wichtig
+### Der wahre Tempel: Jesu Wort und sein Kontext
+- Im Englischen steht: He said, “something greater than the temple is here” (Matthew 12:6). […] This is why the New Testament has no interest in a holy site or a holy building.
+- Problem: Matthäus 12,6 steht in der Auseinandersetzung über den Sabbat und die Tempelpriester. Die Identifikation des Grösseren mit Jesus und seiner Vollmacht ist naheliegend; der Vergleich ist Teil seiner Begründung, warum die Jünger nicht schuldig sind. Johannes 2,19–21 ist ein viel direkterer Beleg für Jesus als Tempel. Die pauschale Behauptung, das Neue Testament habe kein Interesse an heiligen Orten, ist zu stark. Jerusalem und der Tempel behalten geschichtliche und heilsgeschichtliche Bedeutung. Johannes 4,21–24 lehrt vielmehr, dass wahre Anbetung nicht an einen bestimmten heiligen Ort gebunden ist.
+- Beleg: Matthäus 12,1–8; Johannes 2,13–22; 4,19–24; Lukas 24,52–53; Apostelgeschichte 2,46; 7,48–50; Epheser 2,18.
+- Vorschlag EN: In Jesus someone greater than the temple has come. The places where God acted in history still matter, but Christians do not need to travel to a particular sacred place to worship the Father. Through the Son, in the Spirit, they have access to him wherever they are.
+- Vorschlag DE: In Jesus ist einer gekommen, der grösser ist als der Tempel. Die Orte, an denen Gott in der Geschichte gehandelt hat, bleiben bedeutsam. Doch Christen müssen nicht an einen bestimmten heiligen Ort reisen, um den Vater anzubeten. Durch den Sohn haben sie im Geist überall Zugang zu ihm.
+- Gewicht: wichtig
+### Der zerrissene Vorhang: Welcher Vorhang?
+- Im Englischen steht: That curtain, woven with cherubim, had hung between sinners and God’s presence for centuries […] Now it was torn, and torn from the top, as by the hand of God.
+- Problem: Matthäus 27,51 nennt den Vorhang des Tempels, unterscheidet aber nicht ausdrücklich den äusseren vom inneren Vorhang. Die innere Deutung ist im Licht von Hebräer 9–10 sehr plausibel; sie ist nicht zwingend allein aus Matthäus beweisbar. Auch handelte es sich nicht um dasselbe über Jahrhunderte erhaltene Gewebe der Stiftshütte. Die Richtung von oben nach unten ist ausdrücklich erzählt; Gottes eigene Hand und der Zusammenhang mit den Cherubim sind Folgerungen. Die Bildsprache steht zudem im Zusammenhang von Erdbeben und Gericht (Matthäus 27,51–54). Hebräer 10,20 spricht vom neuen Weg durch den Vorhang, nämlich Christi Fleisch, nicht ausdrücklich von einem zerrissenen Leib.
+- Beleg: 2. Mose 26,31–33; Matthäus 27,50–54; Hebräer 9,3.7–12; 10,19–22.
+- Vorschlag EN: Matthew tells us that the temple curtain tore from top to bottom, but does not explicitly identify which curtain it was. Read in the light of Hebrews 9–10, this recalls the barrier to the Most Holy Place. Through Christ's offered body and blood, God has opened the way into his presence.
+- Vorschlag DE: Matthäus erzählt, dass der Tempelvorhang von oben bis unten zerriss, ohne ausdrücklich zu sagen, welcher Vorhang es war. Im Licht von Hebräer 9–10 erinnert dies an die Schranke vor dem Allerheiligsten. Durch den für uns geopferten Leib und das Blut Christi hat Gott den Weg in seine Gegenwart geöffnet.
+- Gewicht: wichtig
+### Der zerrissene Vorhang: Christi Verlassenheit und Tod
+- Im Englischen steht: His body was torn so that the veil could be torn. He was shut out […] He bore the flaming sword of God’s judgment […] The God whom no one could see without dying chose to die so that we could see him and live.
+- Problem: Das stellvertretende Strafleiden ist richtig. Doch der Vater hörte am Kreuz nie auf, seinen Sohn zu lieben. Die Verlassenheit ist wirkliches Erleiden des göttlichen Gerichts, nicht Auflösung der Dreieinigkeit oder Zerbrechen der ewigen Einheit der göttlichen Personen. Der Sohn Gottes starb nach seiner menschlichen Natur; die göttliche Natur ist unsterblich. Die Aussage, Gott habe sich entschieden zu sterben, ist ohne diese Unterscheidung missverständlich. Die Vorstellung vom Schwert ist eine typologische Anwendung, kein ausdrücklich genannter Zusammenhang; vgl. Teil 1. «His body was torn» ist ebenfalls Bildsprache, nicht die Wortwahl von Hebräer 10,20.
+- Beleg: Matthäus 27,46; Psalm 22,1.24; Johannes 10,17–18; 19,36; 2. Korinther 5,21; Hebräer 2,14; 10,10.19–22; 1. Petrus 3,18; 1. Timotheus 6,16. Vgl. Londoner Baptistenbekenntnis von 1689, 8.2 und 8.7.
+- Vorschlag EN: On the cross the beloved Son of God truly bore the judgment our sins deserved. His cry of abandonment expresses the horror of that judgment, not a rupture in the Trinity. The eternal Son died in the human nature he had taken, so that we might draw near to God and live.
+- Vorschlag DE: Am Kreuz trug der geliebte Sohn Gottes wirklich das Gericht, das unsere Sünden verdienten. Sein Schrei der Verlassenheit bringt den Schrecken dieses Gerichts zum Ausdruck, nicht einen Bruch innerhalb der Dreieinigkeit. Der ewige Sohn starb in der menschlichen Natur, die er angenommen hatte, damit wir zu Gott kommen und leben können.
+- Gewicht: wichtig
+### Wie wir heute zu Gott kommen
+- Im Englischen steht: The person who has trusted Christ is welcome in the Most Holy Place every day.
+- Problem: Der geistliche Zugang zu Gottes Gegenwart in Gebet und Anbetung ist in Hebräer 4,16 und 10,19–22 hervorragend begründet. Die Formulierung sollte jedoch deutlich machen, dass Gläubige nicht körperlich in einen irdischen Raum eintreten und noch nicht mit Augen im Himmel schauen. Gerade darin liegt die schon jetzt geschenkte Nähe in Christus.
+- Beleg: Hebräer 4,14–16; 9,24; 10,19–22; 1. Korinther 13,12.
+- Vorschlag EN: Every day the believer has access to God's own presence through Christ, even while still living on earth. We may pray with confidence because the great High Priest represents us before the Father.
+- Vorschlag DE: Jeden Tag hat der Gläubige durch Christus Zugang zu Gottes Gegenwart, schon jetzt, während er noch auf der Erde lebt. Wir dürfen voller Vertrauen beten, weil unser grosser Hoherpriester uns vor dem Vater vertritt.
+- Gewicht: kleiner Hinweis
+### Was hier fehlt
+- Freimut auch nach persönlichem Versagen:
+  - EN: When you have sinned, do not wait until you feel worthy before you pray. The way through Christ is precisely the way for repentant sinners. Tell the Father honestly what you have done, ask for forgiveness and help to turn from it, and rest in Christ's finished work.
+  - DE: Wenn du gesündigt hast, warte mit dem Gebet nicht, bis du dich wieder würdig fühlst. Der Weg durch Christus ist gerade der Weg für Sünder, die umkehren. Sage dem Vater ehrlich, was du getan hast, bitte um Vergebung und Hilfe zur Umkehr und ruhe in Christi vollbrachtem Werk.
+- Immanuel in der Not:
+  - EN: Immanuel does not mean that you will be spared every loss. The Son of God entered our suffering and knows what it is to be weak and to weep. You can bring him pain you cannot put into words, trusting the compassionate High Priest who understands our weaknesses (Hebrews 4:15–16).
+  - DE: Immanuel bedeutet nicht, dass dir jeder Verlust erspart bleibt. Der Sohn Gottes kam mitten in unser Leid und weiss, was es heisst, schwach zu sein und zu weinen. Du darfst ihm den Schmerz bringen, für den dir die Worte fehlen, und dem mitfühlenden Hohenpriester vertrauen, der unsere Schwachheiten kennt (Hebräer 4,15–16).
