@@ -191,3 +191,44 @@ Die Studie soll nicht suggerieren, nur Dispensationalisten nähmen die Bibel wö
 - DE: Der Schmerz des Paulus ist persönlich, keine politische Parole. Ein Christ kann damit beginnen, für jüdische Mitmenschen zu beten, judenfeindlichen Vorurteilen zu widersprechen, respektvoll zuzuhören und von demselben gnädigen Retter zu zeugen, der allen Menschen angeboten wird.
 - EN: Romans 11 itself warns against boasting. A theology that leads to contempt for Jews or Gentiles has missed Paul's pastoral purpose.
 - DE: Römer 11 warnt ausdrücklich vor Hochmut. Eine Theologie, die zur Verachtung von Juden oder Menschen aus den Nationen führt, hat das seelsorgerliche Anliegen des Paulus verfehlt.
+
+## Teil 4 – Die Entrückung vor der Drangsal
+
+### Die Sicht und ihre Frucht
+- Im Englischen steht: “No doctrine is more distinctively dispensational, and none shapes the daily spiritual life of those who hold it more powerfully, than the pre-tribulation rapture.” Und: “Christ will come suddenly for his church before a seven-year tribulation begins … The tribulation will then unfold … At its end, Christ will return visibly …”
+- Problem: Die Wirkung als Superlativ ist nicht belegbar; auch nicht alle progressiven Dispensationalisten vertreten diese Lehre in gleicher Form. Der ganze Absatz «The view» muss als ihre Auffassung gekennzeichnet bleiben.
+- EN: A particularly characteristic teaching of classical dispensationalism is the pre-tribulation rapture, which deeply shapes the daily hope of many who hold it. According to this view, Christ will gather his church before a future seven-year tribulation.
+- DE: Eine besonders kennzeichnende Lehre des klassischen Dispensationalismus ist die Entrückung vor der Drangsal. Sie prägt die tägliche Hoffnung vieler ihrer Vertreter tief. Nach dieser Sicht wird Christus seine Gemeinde vor einer künftigen siebenjährigen Drangsal sammeln.
+- Gewicht: wichtig.
+
+### Johannes 14 und 1. Thessalonicher 4–5
+- Problem: Johannes 14,2–3 verspricht das Beisammensein mit Jesus, unterscheidet aber keine zwei Ankünfte. 1. Thessalonicher 4,16–17 spricht von lautem Zuruf, Erzengel und Posaune: kein ausdrücklicher Hinweis auf Geheimhaltung. Der Begriff apantesis (Begegnung) kann den feierlichen Empfang eines Ankommenden bezeichnen (Matthäus 25,6; Apostelgeschichte 28,15), legt aber allein die anschliessende Richtung nicht fest. Paulus verbindet die Entrückung mit dem Tag des Herrn; die Befreiung vom Zorn meint nicht zwingend die Befreiung von jeder irdischen Drangsal (1. Thessalonicher 3,3–4; 5,9–10). Die Engelheere in Offenbarung 19,14 werden nicht ausdrücklich als zuvor entrückte Gemeinde bezeichnet.
+- EN: Pre-tribulationists distinguish the gathering in the air from Christ's visible return with the heavenly armies. Neither John 14 nor 1 Thessalonians 4 specifies a seven-year interval, however, and the latter depicts a publicly announced descent. The central assurance is that Christ will gather his people and they will be with him forever.
+- DE: Vertreter der Vorentrückung unterscheiden die Versammlung in der Luft von Christi sichtbarer Wiederkunft mit den himmlischen Heeren. Doch weder Johannes 14 noch 1. Thessalonicher 4 nennt einen Abstand von sieben Jahren, und der letztere Text beschreibt ein laut angekündigtes Herabkommen. Die zentrale Zusicherung ist, dass Christus sein Volk sammeln wird und es für immer bei ihm sein wird.
+- Gewicht: wichtig.
+- Noah blieb während der Flut auf der Erde bewahrt; Rahab blieb zunächst im zum Gericht bestimmten Jericho. Lot wurde örtlich herausgeführt. Alle drei Beispiele bezeugen Gottes Schutz, aber nicht dieselbe Art des Schutzes.
+- EN: Noah, Lot and Rahab illustrate God's ability to preserve his people, whether through judgment or by bringing them out of danger. Pre-tribulationists see a pattern of prior deliverance; the examples alone do not establish the timing of the church's gathering.
+- DE: Noah, Lot und Rahab zeigen, dass Gott sein Volk bewahren kann, mitten im Gericht oder indem er es aus der Gefahr herausführt. Vertreter der Vorentrückung sehen darin ein Muster vorheriger Rettung; die Beispiele allein bestimmen den Zeitpunkt der Sammlung der Gemeinde nicht.
+- Gewicht: wichtig.
+
+### Vor der Stunde bewahrt / Naherwartung
+- Im Englischen steht: “The Greek word for ‘from’ is debated; it can mean preservation through …”
+- Problem: Nicht ek allein bedeutet ‹hindurch›; die Konstruktion tēreō ek kann Bewahrung vor der Macht einer Gefahr auch ohne räumliches Entfernen bezeichnen (Johannes 17,15). Offenbarung 3,10 ist ein Versprechen an eine konkrete Gemeinde; die universale ‹Stunde› darf nicht ohne Argument unmittelbar mit Daniels sieben Jahren gleichgesetzt werden. Philipper 4,5 kann zeitliche oder persönliche Nähe bezeichnen. Naherwartung verlangt weder ein geheimes Kommen noch die Abwesenheit jeder vorausgehenden Entwicklung. 2. Thessalonicher 2,1–3 verbindet Ankunft und Sammlung und nennt den Abfall und den Gesetzlosen.
+- EN: The phrase 'keep from' is debated. John 17:15 shows that preservation from evil need not involve removal from the world; Revelation 3:10 adds the distinctive reference to an hour of testing. Neither expression settles the chronological question by itself.
+- DE: Der Ausdruck ‹bewahren vor› ist umstritten. Johannes 17,15 zeigt, dass Bewahrung vor dem Bösen nicht das Herausnehmen aus der Welt voraussetzt; Offenbarung 3,10 spricht zusätzlich von einer Stunde der Prüfung. Keine der beiden Wendungen entscheidet für sich allein die zeitliche Frage.
+- Gewicht: wichtig.
+
+### Geschichte
+- Darby war der entscheidende Systematiker der Vorentrückung (SAET, https://www.saet.ac.uk/Christianity/Millenarianism). Einzelne Vorläufer einer in zwei Phasen geteilten Wiederkunft sind belegt; ob Darby von anderen Autoren oder Margaret MacDonalds Äusserungen abhängig ist, bleibt historisch umstritten. Keine Legende als Tatsache darstellen. Vgl. Timothy C. F. Stunt, Influences in the Early Development of J. N. Darby (2004), S. 64; Gribben/Sweetnam, Left Behind and the Dispensational Tradition (https://www.sbl-site.org/wp-content/uploads/2025/01/LeftBehind_GribbenSweetnam_SPP.pdf).
+- EN: Darby systematised and popularised this view in the nineteenth century. Earlier proposals of a two-stage return existed, but its precise influences on Darby's thinking are debated.
+- DE: Darby systematisierte und verbreitete diese Sicht im 19. Jahrhundert. Frühere Vorstellungen einer zweistufigen Wiederkunft gab es bereits, doch welche Einflüsse Darbys Denken genau prägten, bleibt umstritten.
+- Gewicht: kleiner Hinweis.
+
+### Wie wir es sehen
+- EN: We believe Paul and Jesus describe one visible return, at which the dead are raised and the living believers gathered (Matthew 24:29–31; 1 Thessalonians 4:16–17). In 2 Thessalonians 1:6–10 believers receive relief at Christ's public revelation, and 2:1–3 links his coming and our gathering with the day of the Lord. We expect the church to endure trouble but to be spared God's condemning wrath. We share the longing for Christ and the call to live ready for his coming.
+- DE: Wir sind überzeugt, dass Paulus und Jesus eine einzige sichtbare Wiederkunft beschreiben, bei der die Toten auferstehen und die lebenden Gläubigen gesammelt werden (Matthäus 24,29–31; 1. Thessalonicher 4,16–17). In 2. Thessalonicher 1,6–10 empfangen die Gläubigen Ruhe bei Christi öffentlicher Offenbarung, und 2,1–3 verbindet seine Ankunft und unsere Versammlung mit dem Tag des Herrn. Wir rechnen damit, dass die Gemeinde Drangsal erfährt, aber vor Gottes verurteilendem Zorn bewahrt wird. Die Sehnsucht nach Christus und der Ruf zur Bereitschaft verbinden uns.
+
+### Was hier fehlt
+- EN: If you fear being left behind, look to Christ rather than to your ability to predict his timetable. His sheep hear his voice and no one can snatch them from his hand (John 10:27–29). If that fear repeatedly disturbs your assurance, speak with your pastor or a biblical counsellor; persistent anxiety can also warrant medical assessment.
+- DE: Wenn du Angst hast, zurückgelassen zu werden, richte deinen Blick auf Christus und nicht auf deine Fähigkeit, seinen Zeitplan zu verstehen. Seine Schafe hören seine Stimme, und niemand kann sie seiner Hand entreissen (Johannes 10,27–29). Wenn diese Angst deine Heilsgewissheit immer wieder erschüttert, sprich mit deinem Pastor oder einem biblischen Seelsorger. Bei anhaltender Angst kann auch eine ärztliche Abklärung sinnvoll sein.
+- Hinweis zur Doppelung: Die Chronologie wurde bereits in «Wenn Christus wiederkommt» behandelt; dieses Kapitel sollte sich auf die spezifischen Argumente der Vorentrückung und ihre seelsorgerliche Wirkung konzentrieren.
