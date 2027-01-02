@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<script src="display.js?v=5929"></script>
+<script src="display.js?v=5930"></script>
 <title>Soli Deo Gloria</title>
 <meta name="theme-color" content="#1d2937">
 <link rel="manifest" href="manifest.json">
@@ -107,7 +107,7 @@ summary:hover{background:#22487a}
 .essay .pos-entry{margin:0;padding:1.05rem 0 .35rem;border-top:1px solid var(--hair-soft,rgba(236,227,207,.085))}
 .essay .pos-entry:first-of-type{border-top:none}
 .essay h4.pos-title{letter-spacing:.01em;font-family:var(--display,Georgia),serif;font-weight:500;color:var(--gold,#c9a84c);font-size:1.22em;line-height:1.3;margin:0 0 .35rem;hyphens:none}
-.essay .pos-view{margin:0 0 .55rem}
+.essay .pos-view,.essay .pos-why{margin:0 0 .55rem}
 .essay .pos-others,.essay .pos-where{font-size:.92em;line-height:1.7;color:var(--muted,#8e9db0);margin:0 0 .45rem}
 .essay .pos-lbl{display:block;font-family:var(--display,Georgia),serif;font-style:normal;letter-spacing:.16em;text-transform:uppercase;font-size:.74em;color:var(--gold,#c9a84c);opacity:.85;margin:0 0 .05rem}
 .essay .pos-entry details.pos-case{margin:.1rem 0 .7rem}
@@ -848,8 +848,8 @@ body.reading header{display:none}
   <button class="vjump-top" onclick="jumpToTop()">&#8593; Top of chapter</button>
 </div>
 
-<script src="scripture-links.js?v=5929"></script>
-<script src="semantic.js?v=5929"></script>
+<script src="scripture-links.js?v=5930"></script>
+<script src="semantic.js?v=5930"></script>
 <script>
 const BOOKS = [
   // Old Testament
@@ -1381,6 +1381,7 @@ function buildShareText(btn) {
     var txt = function(el){ if (!el) return ''; var x = el.cloneNode(true); x.querySelectorAll('.copy-btn,.pos-lbl').forEach(function(b){ b.remove(); }); return htmlToText(x.innerHTML).trim(); };
     var pt = pe.querySelector('.pos-title'), body = pe.querySelector('.pos-case-body');
     lines.push('Where We Stand', '', txt(pt).toUpperCase(), '', txt(pe.querySelector('.pos-view')));
+    var py = txt(pe.querySelector('.pos-why')); if (py) lines.push('', 'Why: ' + py);
     var po = txt(pe.querySelector('.pos-others')), pw = txt(pe.querySelector('.pos-where'));
     if (po) lines.push('', 'Other views: ' + po);
     if (pw) lines.push('', 'Read more: ' + pw);

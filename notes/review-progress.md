@@ -146,3 +146,5 @@ Garry’s wish, for the whole commentary, New Testament first, English and Germa
 5. how it looks in real life;
 6. it does not protect us from grief or a sense of loss, for example when a job is lost; but the loss is not devastating, because the identity is in Christ and not in that role.
 English and German together; ChatGPT then reviews it as usual.
+
+**Done (2 Jan 2027): a short “Why” line in Positions at a Glance**, asked for by Garry. 184 of the 188 entries now give the reason with the key verses, between the view and the other views; the other four (six days, hell, Isaiah’s authorship, Job’s friends) already give it in the view itself. No position was changed. The page has no German version yet; when it is translated with the reference guides, the “Why” lines go with it. A new entry always gets such a line.
