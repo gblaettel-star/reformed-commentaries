@@ -101,3 +101,19 @@ In Römer 7,7 lautet das Zitat «Lass dich nicht gelüsten»; das ist mit dem un
 ### Was hier fehlt
 **EN:** In Romans 7:4 it is the believers who have died through the body of Christ, not the law that has died. That matters because the law remains God’s good word, while the believer’s relationship to it has changed. The purpose is not merely release but fruit for God.
 **DE:** Nach Römer 7,4 sind es die Gläubigen, die durch den Leib Christi gestorben sind, nicht das Gesetz selbst. Das ist wichtig, weil das Gesetz Gottes gutes Wort bleibt, während sich die Beziehung des Gläubigen zu ihm geändert hat. Das Ziel ist nicht bloss Befreiung, sondern Frucht für Gott.
+
+## Teil 8 – Unter dem Gesetz Christi
+Die neue Fassung unterscheidet die griechischen Wendungen und versteht die vier Überschriften zutreffend als Zusammenfassung des neutestamentlichen Zeugnisses, nicht als lexikalische Definition. Die Anlage ist stark.
+### Übersetzungshinweis
+In 1. Korinther 9,21 übersetzt die Elberfelder 1905 ennomos Christou mit «Christo gesetzmässig unterworfen». Der Titel bleibt gleichwohl «Unter dem Gesetz Christi»: Die Erläuterung zeigt ausdrücklich, dass hier ein anderer griechischer Ausdruck steht als hypo nomon in Vers 20. Epheser 2,8.10 und 1. Korinther 7,10 wurden mit den passenden genauen Versauszügen wiedergegeben.
+### Was hier fehlt
+**EN:** Paul’s freedom in 1 Corinthians 9 is not freedom to insist on personal rights. He uses it to become a servant to others for the sake of the gospel (9:19, 23). Obedience to Christ includes asking what might help our neighbour come to know him.
+**DE:** Die Freiheit des Paulus in 1. Korinther 9 besteht nicht darin, auf seinen eigenen Rechten zu bestehen. Um des Evangeliums willen macht er sich vielmehr zum Diener anderer (9,19.23). Zum Gehorsam gegenüber Christus gehört auch die Frage, was dem Nächsten helfen könnte, ihn kennenzulernen.
+
+## Teil 9 – Die Zehn Gebote im Einzelnen
+Die revidierte Fassung nennt den direkten Beleg des neunten Gebots und behandelt die Sabbatfrage mit der nötigen Abstufung. Die stärkere und die schwächere Schlussfolgerung sind sichtbar unterschieden.
+### Übersetzungshinweise
+Kolosser 2,16–17 hat in der Elberfelder «Sabbathen» und «der Körper aber ist Christi» (gemeint ist die Wirklichkeit, nicht der Schatten). In der Übersetzung bleibt der Wortlaut erhalten. Epheser 6,3 sagt in der Elberfelder «auf der Erde»; die Erklärung zur griechischen Doppeldeutigkeit Land/Erde bleibt. Hebräer 13,5 enthält das alte Wort «versäumen», im Kontext das Verlassen oder Im-Stich-Lassen. In der Zusammenfassung sind drei Rückbezüge auf neutestamentliche Aussagen paraphrasiert, weil die deutschen Satzformen keine gemeinsamen wörtlichen Kurzfragmente ergeben.
+### Was hier fehlt
+**EN:** Whichever conviction we reach about a Christian Sabbath, Scripture expressly calls us to gather with other believers and encourage one another (Hebrews 10:24–25). Freedom over days must not become indifference to the Lord’s people. Nor should disagreement about a day become a reason to judge another believer’s standing before Christ.
+**DE:** Zu welcher Überzeugung wir auch in der Frage eines christlichen Sabbats gelangen, die Schrift ruft uns ausdrücklich dazu auf, mit anderen Gläubigen zusammenzukommen und einander zu ermutigen (Hebräer 10,24–25). Die Freiheit in der Frage der Tage darf nicht zur Gleichgültigkeit gegenüber dem Volk des Herrn werden. Und die unterschiedliche Sicht auf einen Tag sollte kein Anlass sein, über die Stellung eines anderen Gläubigen vor Christus zu urteilen.
