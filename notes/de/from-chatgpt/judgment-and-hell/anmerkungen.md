@@ -58,3 +58,42 @@ Der bisherige Titel ist klar und auffindbar. Der Untertitel soll schon dem ängs
 - DE: Gott das letzte Gericht zu überlassen bedeutet nicht, Unrecht zu entschuldigen oder jetzt auf Gerechtigkeit zu verzichten. Wenn dir Unrecht angetan wurde, darfst du Schutz suchen und sagen, was geschehen ist. Du musst dich nicht rächen, um darauf zu bestehen, dass das Unrecht ernst genommen wird.
 - EN: The same truth that comforts the wronged invites every one of us to repentance. We do not have to wait until we have become better people before coming to Christ; we can come to him precisely because we need mercy.
 - DE: Dieselbe Wahrheit, die Menschen tröstet, denen Unrecht geschehen ist, ruft uns alle zur Busse. Wir müssen nicht warten, bis wir bessere Menschen geworden sind, bevor wir zu Christus kommen. Wir dürfen gerade deshalb zu ihm kommen, weil wir Barmherzigkeit brauchen.
+
+## Teil 2 – Der Richter der ganzen Erde
+
+### Abrahams Frage
+- Im Englischen steht: “Abraham did not fear that God’s justice would be too harsh. He was sure it would be right, and he built his prayer on it.”
+- Problem: 1. Mose 18,23–25 bezeugt Abrahams Vertrauen, aber auch seine dringende Frage, ob die Gerechten mit den Gesetzlosen weggerafft würden. Über seine inneren Gefühle wissen wir nicht mehr. Seine wiederholte Bitte, Gott möge nicht zürnen (V. 30.32), zeigt seine Demut.
+- EN: Abraham pleaded that the righteous should not be swept away with the wicked. He grounded that plea in God's own justice, asking whether the Judge of all the earth would not do what is right.
+- DE: Abraham flehte darum, dass die Gerechten nicht mit den Gottlosen weggerafft würden. Er gründete diese Bitte auf Gottes eigene Gerechtigkeit: Sollte der Richter der ganzen Erde nicht Recht üben?
+- Gewicht: wichtig.
+- Im Englischen steht: “God did not act on rumour.”
+- Problem: Die Erzählweise «hinabgehen und sehen» zeigt Gottes gerechtes Richten anschaulich. Sie bedeutet nicht, dass Gott wie ein menschlicher Richter auf Informationen angewiesen wäre oder vorher nur Gerüchte kannte (Psalm 139,1–4).
+- EN: In language we can understand, God portrays his judgment as proceeding with complete knowledge of the truth, not as an arbitrary act.
+- DE: Gott beschreibt sein Gericht in einer Sprache, die wir verstehen können. Er handelt in völliger Kenntnis der Wahrheit, nicht willkürlich.
+- Gewicht: wichtig.
+
+### Gottes Güte und sein Gericht
+- Jesaja 30,18 ist sehr gut gewählt: im Zusammenhang von Judas Vertrauen auf Ägypten und Gottes wartender Gnade zeigt er Gerechtigkeit wie Barmherzigkeit. Römer 13,1–4 stützt die staatliche Aufgabe der Strafverfolgung. Die Warnung bei Missbrauch ist richtig und bleibt ungekürzt. «Menschliche Gerichte tun ihr Bestes» könnte angesichts korrupten Unrechts vorsichtiger sein.
+- Im Englischen steht: “Nothing will be missed, exaggerated or twisted, and every person will know that the verdict is true.”
+- Problem: Die Vollkommenheit des Urteils folgt aus den Texten. Dass jeder Verurteilte das Urteil innerlich anerkennt, wird nicht ausdrücklich gesagt. Die Bekenntnisse aller Knie in Philipper 2,10–11 beweisen keine freudige Zustimmung.
+- EN: Nothing will be missed, exaggerated or twisted. No verdict of God's will be unjust, even if we cannot say how every person will react.
+- DE: Nichts wird übersehen, übertrieben oder verdreht. Kein Urteil Gottes wird ungerecht sein, auch wenn wir nicht wissen, wie jeder einzelne Mensch darauf reagieren wird.
+- Gewicht: wichtig.
+
+### Der eingesetzte Richter / Geduld
+- Im Englischen steht: “The one who will judge the world is a man …”
+- Problem: Richtig, aber gerade in dieser Studie sollte die Gottheit des menschgewordenen Richters ebenso ausgesprochen werden. Johannes 5,22–23 spricht vom Sohn, der wie der Vater zu ehren ist; 5,27 vom Menschensohn. Apostelgeschichte 17,31 bezeugt die Auferweckung als Gottes Beglaubigung.
+- EN: The appointed Judge is the eternal Son of God who truly became man. He knows our frailty and was himself unjustly condemned.
+- DE: Der eingesetzte Richter ist der ewige Sohn Gottes, der wahrhaft Mensch geworden ist. Er kennt unsere Schwachheit und wurde selbst zu Unrecht verurteilt.
+- Gewicht: wichtig.
+- 2. Petrus 3,9 sagt «gegen euch», an seine Geliebten gerichtet (3,8). Der Vers erklärt die scheinbare Verzögerung durch Gottes Langmut. Er beweist weder die Rettung aller noch den Widerspruch zu Gottes Erwählungsratschluss. Die Warnung aus Hebräer 9,27 steht im Vergleich zum einmaligen Opfer Christi (V. 28). Das ist ein wertvoller Übergang zur Rettung.
+- EN: God is patient toward his people, giving time for repentance. The one sacrifice of Christ assures those who await him that his return will bring salvation (Hebrews 9:27–28).
+- DE: Gott ist langmütig gegen sein Volk und schenkt Zeit zur Busse. Das einmalige Opfer Christi gibt denen, die ihn erwarten, die Gewissheit, dass seine Wiederkunft ihnen Rettung bringen wird (Hebräer 9,27–28).
+- Gewicht: kleiner Hinweis.
+
+### Was hier fehlt
+- EN: To entrust justice to God is not to speak lightly of a victim's loss. Grief may remain for years, and we should not impose a timetable for healing. If others have harmed you, a trusted pastor or biblical counsellor can support you while you seek safety and justice.
+- DE: Gott das Gericht anzuvertrauen bedeutet nicht, den Verlust eines Opfers geringzuschätzen. Die Trauer kann Jahre bleiben, und wir dürfen ihr keinen Zeitplan auferlegen. Wenn andere dir Unrecht angetan haben, kann dich ein vertrauter Pastor oder biblischer Seelsorger unterstützen, während du Schutz und Gerechtigkeit suchst.
+- EN: The Judge who calls all people to repent is the very one who gave his life for sinners. The delay of judgment is an invitation not to put off coming to Christ, but to come now.
+- DE: Der Richter, der alle Menschen zur Busse ruft, ist derselbe, der sein Leben für Sünder gegeben hat. Dass das Gericht noch aussteht, ist eine Einladung, die Hinwendung zu Christus nicht aufzuschieben, sondern jetzt zu ihm zu kommen.
