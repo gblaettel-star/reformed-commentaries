@@ -4427,6 +4427,56 @@
    "vbv": []
   }
  },
+ "contentment-anxiety": {
+  "0": {
+   "fields": {
+    "essay": "61d5d967a1f9",
+    "ref": "954624537485",
+    "title": "8dd97e0229ce"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "46a3f9e60590",
+    "ref": "22d60c4223e8",
+    "title": "4f9095ce8fb5"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "c734a9c8e01b",
+    "ref": "16daf8549c22",
+    "title": "92c60e0596a0"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "4934d9934640",
+    "ref": "4bf5d4f68274",
+    "title": "2839567ebaaa"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "41017212928b",
+    "ref": "2e00a11533b5",
+    "title": "02e4c4aef947"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "caa3240b6484",
+    "ref": "b7a048ef7fb4",
+    "title": "08bf28adb873"
+   },
+   "vbv": []
+  }
+ },
  "covenant-theology": {
   "0": {
    "fields": {
@@ -5091,6 +5141,64 @@
     "essay": "2014766b7d8f",
     "ref": "b7a048ef7fb4",
     "title": "fb008d10de4c"
+   },
+   "vbv": []
+  }
+ },
+ "envy-comparison": {
+  "0": {
+   "fields": {
+    "essay": "cbe46851c5fd",
+    "ref": "954624537485",
+    "title": "ff3a51388975"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "2d6652e4f66a",
+    "ref": "22d60c4223e8",
+    "title": "015919152c6a"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "b4ccc6b42325",
+    "ref": "16daf8549c22",
+    "title": "daaced17f501"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "6d03af359493",
+    "ref": "4bf5d4f68274",
+    "title": "16b22d4da606"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "faa6b057d6ab",
+    "ref": "2e00a11533b5",
+    "title": "c814e94724c1"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "2b6e280cd6a2",
+    "ref": "b7a048ef7fb4",
+    "title": "268793ba132e"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "fedfe3b02d1e",
+    "ref": "03b33afdbece",
+    "title": "e431afa676e2"
    },
    "vbv": []
   }

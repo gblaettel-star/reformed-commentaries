@@ -24,7 +24,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | faith-young-adults | Glaube für junge Erwachsene |
 | regret-past | Wenn die Vergangenheit dich nicht loslässt |
 | disappointment-waiting | Enttäuschung und Warten |
-| contentment-anxiety | Sorgen und Zufriedenheit |
+| contentment-anxiety * | Sorgen und Zufriedenheit |
 | technology-mind | Technik und christliches Denken |
 | fear-of-the-lord * | Die Furcht des Herrn |
 | shame | Scham |
@@ -111,3 +111,4 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | attraction-conscience * | Schönheit sehen, mit reinem Gewissen leben |
 | anger * | Wenn der Zorn aufsteigt |
 | humility-pride * | Demut und Stolz |
+| envy-comparison * | Neid und Vergleichen |
