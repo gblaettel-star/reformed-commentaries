@@ -445,3 +445,137 @@ Beleg: Hesekiel 18,14–20 und Epheser 4,25–32. Gewicht: wichtig. Bei diesem T
 
 - EN: In a church in Austria someone asks, “Am I guilty of what my father did to our family?” No. Paul’s teaching about Adam does not make you guilty of a parent’s cruelty. You can name the harm you suffered and ask a trusted pastor for help without taking the blame for it.
 - DE: In einer Gemeinde in Österreich fragt jemand: ‹Bin ich schuld an dem, was mein Vater unserer Familie angetan hat?› Nein. Was Paulus über Adam lehrt, macht dich nicht schuldig an der Grausamkeit deines Vaters. Du darfst das Unrecht benennen und einen Pastor deines Vertrauens um Hilfe bitten, ohne die Schuld dafür auf dich zu nehmen.
+
+## Teil 3 · Der Bund der Gnade
+
+### Teil 3, Der Augenblick des Falls und die erste Zusage
+- Im Englischen steht: The covenant of works was broken the moment Adam ate. Justice demanded death. And yet the story did not end there. In the same scene, God spoke the first promise of the gospel.
+- Problem: Das Erzählen ist gelungen. Der erste Satz übernimmt aber die Bezeichnung aus Teil 2. Die Unterscheidung zwischen Erzählung und Auslegung darf hier mit zwei Wörtern sichtbar bleiben.
+- Beleg: 1. Mose 2,16–17 und 3,6–19. Der Erzähler nennt Gebot, Übertretung, Urteil und Feindschaft. [1689, 20,1](https://bekenntnis1689.de/chapters/das-evangelium-und-das-ausmas-seiner-gnade/) deutet die Zusammenhänge ausdrücklich als Bruch des Bundes der Werke und Verheissung Christi.
+- Vorschlag EN: When Adam ate, he broke what we have called the covenant of works. He deserved death. Yet even as God pronounced judgment, he gave the first hint of good news.
+- Vorschlag DE: Als Adam von der Frucht ass, brach er den Bund, den wir den Bund der Werke genannt haben. Er verdiente den Tod. Doch schon als Gott das Urteil sprach, liess er die erste gute Nachricht hören.
+- Gewicht: kleiner Hinweis.
+
+### Teil 3, Ein Nachkomme oder viele?
+- Im Englischen steht: To the serpent, God said, “I will put enmity between you and the woman, and between your offspring and her offspring; he shall bruise your head, and you shall bruise his heel” (Genesis 3:15). This is often called the protoevangelium, the first gospel, and it is the beginning of the covenant of grace.
+- Problem: Das hebräische Wort für Nachkommenschaft steht in der Einzahl und kann eine ganze Linie oder einen Einzelnen bezeichnen. Das männliche Fürwort und die Einzahl des Verbs machen den Einzelbezug möglich. Sie entscheiden die Frage nicht allein. Die beiden Nachkommenschaften und ein repräsentativer Sieger schliessen einander nicht aus.
+- Beleg: 1. Mose 3,14–15 und 22,17–18. Vgl. [Sprachliche Anmerkungen zu 3,15](https://www.biblegateway.com/passage/?search=Genesis+3%3A9-19&version=NET) und [T. D. Alexander zu den Gründen für den Einzelbezug](https://www.gospelstudies.org.uk/biblicalstudies/pdf/tb/seed_alexander.pdf#page=1). Römer 16,20 bezieht die Gemeinde in Gottes Sieg ein. Offenbarung 12,5.9.17 verbindet Kind, Schlange und übrige Nachkommen. [1689, 7,3](https://bekenntnis1689.de/chapters/der-bund-gottes/) spricht vom ersten Offenbarwerden. Daher besser ‹first promise› als ein bereits förmlich aufgerichteter Bund.
+- Vorschlag EN: The word for offspring can embrace a whole family or point to one descendant. As the story unfolds, we see the conflict continuing through many generations and coming to a head in Christ. Here we hear the first promise of the covenant of grace.
+- Vorschlag DE: Mit Nachkommenschaft kann eine ganze Familie gemeint sein oder ein einzelner Nachkomme. Im Lauf der Geschichte sehen wir, wie der Kampf über Generationen weitergeht und sich in Christus entscheidet. Hier hören wir zum ersten Mal die Verheissung des Bundes der Gnade.
+- Gewicht: wichtig.
+
+### Teil 3, Dasselbe Verb an Kopf und Ferse
+- Im Englischen steht: It was spoken to the serpent, not to Adam or Eve, because it is a declaration of war. At the end of the conflict stands one figure. He will strike the serpent’s head, a fatal blow, while the serpent strikes his heel, a painful but not final wound. The cross and the resurrection are here in seed form.
+- Problem: Beide Male steht שׁוּף. Der Gegensatz liegt in den getroffenen Körperstellen. Die Wunde an der Ferse ist nicht durch ein schwächeres Verb als harmlos oder vorübergehend bezeichnet. Ein Schlangenbiss kann tödlich sein. Jesus starb wirklich. Die Auferstehung erklärt, weshalb der Tod ihn nicht festhalten konnte.
+- Beleg: [1. Mose 3,15 im vorgegebenen Wortlaut](bibelstellen.md), [hebräischer Text und Wortanalyse](https://adfonteslibrary.org/genesis-3). Der vorausgehende Fluch richtet sich gegen die Schlange. Der Text nennt den Grund für die Wahl des Adressaten nicht gesondert. Hebräer 2,14–15 und Apostelgeschichte 2,23–24 erklären den Sieg durch Tod und Auferstehung.
+- Vorschlag EN: God announces a battle. The same verb describes the blow to the head and the blow to the heel. Only later do we see what victory cost our Saviour. Jesus really died, and God raised him from the dead.
+- Vorschlag DE: Gott kündigt einen Kampf an. Für den Schlag gegen den Kopf und den gegen die Ferse steht dasselbe Wort. Erst später sehen wir, was der Sieg unseren Retter kostete. Jesus ist wirklich gestorben und Gott hat ihn von den Toten auferweckt.
+- Gewicht: wichtig.
+
+### Teil 3, Golgatha und das Ende der Schlange
+- Im Englischen steht: And the promise is entirely God’s. Adam and Eve contribute nothing. They stand in their shame and fig leaves while God speaks words that will take thousands of years to reach their fulfilment at Golgotha. Every later covenant unfolds this first promise, and the thread runs to the last pages of Revelation, where the serpent is finally defeated (Revelation 20:10).
+- Problem: Feigenblätter und Scham passen zur Szene. Die genaue Haltung der beiden während der Anrede erfahren wir nicht. ‹Thousands of years› setzt eine hier unnötige Datierung voraus. Der Bund mit Noah bewahrt die Welt, ohne schon in seinen eigenen Worten den Sieg eines Retters zu verheissen. Und die endgültige Beseitigung des Feindes ist von Golgatha zu unterscheiden.
+- Beleg: 1. Mose 3,7–15.21 und 9,8–17, Johannes 19,17–18 und Kolosser 2,14–15. Offenbarung 20,10 nennt den Teufel. Erst 20,2 und 12,9 machen den Rückbezug auf die Schlange ausdrücklich.
+- Vorschlag EN: God spoke while the guilty pair had nothing to offer him. The later covenants each have their place in the story that leads to the cross. Christ has won the victory. Revelation shows us how the story ends for the ancient serpent.
+- Vorschlag DE: Als Gott sprach, hatten die beiden Schuldigen ihm nichts anzubieten. Jeder spätere Bund hat seinen Platz in der Geschichte, die zum Kreuz führt. Christus hat den Sieg errungen. Die Offenbarung zeigt uns, wie die Geschichte für die alte Schlange endet.
+- Gewicht: wichtig.
+
+### Teil 3, Was tut der Mittler?
+- Im Englischen steht: The covenant of grace is God’s sovereign, gracious arrangement by which he promises to be the God of his people, to forgive their sins, to renew their hearts and to bring them to eternal life, not on the basis of their obedience, but by grace received through faith. Its mediator is Christ, the last Adam, whose obedience provides the righteousness the covenant requires.
+- Problem: Die Definition verbindet mehrere Verheissungen, ohne die Verbindung zu zeigen. ‹The righteousness the covenant requires› kann den Eindruck erwecken, es fehle zum Heil noch eine vom Leser zu erreichende Stufe des Gehorsams.
+- Beleg: Jeremia 31,31–34 zu Zugehörigkeit und Vergebung, Hesekiel 36,25–28 zu Herz und Geist, Hebräer 9,15 zum Mittler und Erbe, Römer 5,17–19 und 6,22–23 zu Gerechtigkeit, Frucht und ewigem Leben.
+- Vorschlag EN: Jesus stands for us before God. His obedience is the reason God declares us righteous. The new heart God gives us then begins to want what he wants.
+- Vorschlag DE: Jesus steht vor Gott für uns ein. Weil Jesus gehorcht hat, spricht Gott uns gerecht. Mit dem neuen Herzen, das Gott uns schenkt, beginnen wir zu wollen, was er will.
+- Gewicht: kleiner Hinweis.
+
+### Teil 3, Worauf weist das in Epheser 2,8 zurück?
+- Im Englischen steht: The covenant of grace is not unconditional in the sense that nothing is required. Faith is required. But faith is not a meritorious work that earns the blessings. It is the empty hand that receives what God freely gives. And even that faith is God’s gift: “For by grace you have been saved through faith. And this is not your own doing; it is the gift of God” (Ephesians 2:8). Paul’s “this” points to the whole of salvation by grace through faith, and faith is part of that gift. The covenant of grace gives what it requires.
+- Problem: Die Deutung auf den ganzen Rettungsvorgang ist überzeugend. Das sächliche τοῦτο steht neben den weiblichen Substantiven für Gnade und Glaube. Das spricht für einen Rückbezug auf den Gedanken insgesamt. Es ist kein grammatischer Einzelbeweis, dass gerade der Glaube die Gabe ist. Auch folgt aus dem Geschenkcharakter des Ganzen nicht rein logisch, dass jeder einzelne Bestandteil genau gleich bezeichnet wird.
+- Beleg: Epheser 2,1–10. Verse 4–5 nennen Gottes rettende Initiative, 9 schliesst Rühmen aus und 10 nennt gute Werke als Folge. Vgl. [Begründung der Gesamtsicht](https://wenstrom.org/downloads/written/exposition/eph2023/Exegesis_and_Exposition_of_Ephesians_2.8.pdf#page=72) und [abweichende Bewertung der Folgerung](https://www.chafer.edu/Is-Faith-a-Gift-from-God-Ephesians-2-8-Grammatical-Analysis-John-Hart). Philipper 1,29 spricht vom gewährten Glauben. [1689, 7,2](https://bekenntnis1689.de/chapters/der-bund-gottes/) nennt den Geist, der zum Glauben willig und fähig macht.
+- Vorschlag EN: Paul calls the whole rescue by grace through faith God’s gift. Our faith earns nothing. Elsewhere Paul says that even believing in Christ has been granted to us. The hand that receives the gift has nothing to boast about.
+- Vorschlag DE: Paulus nennt die ganze Rettung aus Gnade durch den Glauben Gottes Geschenk. Mit unserem Glauben verdienen wir nichts. An anderer Stelle schreibt Paulus, dass uns sogar geschenkt wurde, an Christus zu glauben. Die Hand, die empfängt, hat keinen Grund, sich zu rühmen.
+- Gewicht: wichtig.
+
+### Teil 3, Was wurde Abraham schon als Evangelium verkündigt?
+- Im Englischen steht: Paul makes an extraordinary claim: “And the Scripture, foreseeing that God would justify the Gentiles by faith, preached the gospel beforehand to Abraham” (Galatians 3:8). The covenant with Abraham was not a preliminary, inferior version of the gospel, but the gospel itself. Abraham “believed the LORD, and he counted it to him as righteousness” (Genesis 15:6). The principle is the same as New Testament justification. “So then, those who are of faith are blessed along with Abraham, the man of faith” (Galatians 3:9).
+- Problem: Im Zitat fehlt ausgerechnet der Inhalt der guten Nachricht. Galater 3,8 nennt den Segen für die Völker. Paulus setzt nicht jede Bestimmung des Abraham-Bundes mit dem Evangelium gleich. Abraham musste auch nicht bereits alle Einzelheiten des Todes und der Auferstehung Jesu kennen.
+- Beleg: 1. Mose 12,1–3 und 15,1–6. Galater 3,6–9 nimmt Abrahams Glauben und die Rechtfertigung der Völker zusammen. Verse 13–14 erklären, wie der Segen zu ihnen kommt. 1. Mose 17,9–14 gebietet die Beschneidung. Galater 5,2–6 warnt davor, diese den Völkern als Bedingung der Rechtfertigung aufzuerlegen.
+- Vorschlag EN: What good news did Abraham hear? God promised that the nations would be blessed through him. Abraham trusted God and was counted righteous. Christ bore the curse so that this blessing could reach people of every nation.
+- Vorschlag DE: Welche gute Nachricht hörte Abraham? Gott versprach, durch ihn die Völker zu segnen. Abraham glaubte Gott, und Gott rechnete ihm das zur Gerechtigkeit. Christus trug den Fluch, damit dieser Segen Menschen aus allen Völkern erreichen konnte.
+- Gewicht: wichtig.
+
+### Teil 3, Der fehlende Vers 16 und die 430 Jahre
+- Im Englischen steht: And the law, given 430 years later, “does not annul a covenant previously ratified by God” (Galatians 3:17). The heart of the Abrahamic covenant was never law, but faith receiving promise.
+- Problem: Paulus schreibt selbst 430 Jahre. Das ist keine unabhängig bestätigte genaue Zeit von der Szene in 1. Mose 15 bis zum Sinai. Der entscheidende Schritt vor Vers 17 fehlt. Paulus liest die Verheissung auf Christus hin. Das Sammelwort für Nachkommen beweist nicht schon durch seine Einzahl, dass nur ein Mensch gemeint sein kann.
+- Beleg: Galater 3,15–18.26–29. In Vers 16 ist Christus der eine Nachkomme, in Vers 29 zählen alle, die ihm gehören, zur Nachkommenschaft. [2. Mose 12,40, Anmerkung zur unterschiedlichen Textüberlieferung](https://www.biblegateway.com/passage/?search=Exodus+12%3A40%2CGalatians+3%3A17&tab=overview&version=NIV). Der masoretische Text nennt Ägypten, die samaritanische und eine griechische Überlieferung beziehen Kanaan ein. 1. Mose 15,13 nennt 400 Jahre in einer anderen Aussage. Keine glatte Harmonisierung behaupten. Das spätere Gebot hebt das frühere Versprechen nicht auf.
+- Vorschlag EN: Paul traces the promise to one descendant, Christ. All who belong to Christ share in the inheritance. The law, which Paul says came 430 years later, could not turn a promised inheritance into wages for obedience.
+- Vorschlag DE: Paulus verfolgt die Verheissung bis zu einem Nachkommen, Christus. Alle, die zu Christus gehören, haben Anteil am Erbe. Das Gesetz kam nach den Worten des Paulus 430 Jahre später. Es konnte ein versprochenes Erbe nicht nachträglich in Lohn für Gehorsam verwandeln.
+- Gewicht: wichtig.
+
+### Teil 3, Die Zusage an Abraham und das Ende der Geschichte
+- Im Englischen steht: “And I will establish my covenant between me and you and your offspring after you throughout their generations for an everlasting covenant, to be God to you and to your offspring after you” (Genesis 17:7). That formula echoes through every covenant, and reaches its fulfilment in the last pages of the Bible: “Behold, the dwelling place of God is with man. He will dwell with them, and they will be his people, and God himself will be with them as their God” (Revelation 21:3).
+- Problem: Nicht jeder Bundesbericht enthält die Formel. In 1. Mose 17,7 schliesst sie Abrahams Nachkommen ein, in Vers 8 folgt das Land. In Offenbarung 21 steht sie im Zusammenhang der neuen Schöpfung. Weder die Abstammung noch die spätere Ausweitung darf verschwinden.
+- Beleg: 1. Mose 9,8–17 und 17,7–14, 3. Mose 26,11–12, Jeremia 31,33 und Offenbarung 21,1–5. Das Bild der Hütte bedeutet, dass Gott selbst bei den Menschen wohnt.
+- Vorschlag EN: God promised to be the God of Abraham and his descendants. That promise returns at decisive moments in Israel’s story. At the end of the Bible we see God making his home among people in the renewed creation.
+- Vorschlag DE: Gott versprach Abraham, sein Gott und der Gott seiner Nachkommen zu sein. An entscheidenden Stellen in Israels Geschichte hören wir diese Zusage wieder. Am Ende der Bibel sehen wir, wie Gott in der erneuerten Schöpfung bei den Menschen wohnt.
+- Gewicht: wichtig.
+
+### Teil 3, Ist alles andere nur Entfaltung?
+- Im Englischen steht: The covenant of grace has one content from beginning to end: God giving himself to a people as their God. Everything else (land, law, sacrifice, temple, kingdom) unfolds that central gift.
+- Problem: Die Hauptaussage ist wertvoll. Das Wort ‹everything› überspielt die verschiedenen Aufgaben. Das Gesetz deckt auch Schuld auf. Ein Opfer erinnert an Sünde. Land ist wirklicher Lebensraum, der Tempel der Ort der Anbetung und das Königtum eine Verantwortung für Recht.
+- Beleg: 5. Mose 8,7–18, Römer 3,19–20, Hebräer 10,1–4, 1. Könige 8,27–30 und Psalm 72,1–4. Die Gaben gehören zusammen, ohne austauschbar zu sein.
+- Vorschlag EN: God gave Israel land to live in and a place to worship. His law exposed sin, the sacrifices reminded the people of their need for forgiveness, and the king was to defend the weak. Behind these different gifts stands God’s promise to live among his people.
+- Vorschlag DE: Gott gab Israel Land zum Leben und einen Ort, um ihn anzubeten. Sein Gesetz deckte Sünde auf. Die Opfer erinnerten das Volk daran, dass es Vergebung brauchte. Der König sollte die Schwachen schützen. Hinter diesen verschiedenen Gaben steht Gottes Zusage, bei seinem Volk zu wohnen.
+- Gewicht: wichtig.
+
+### Teil 3, Wer hört Jeremia zuerst?
+- Im Englischen steht: Jeremiah announced its fullest form: “For this is the covenant that I will make with the house of Israel after those days, declares the LORD: I will put my law within them, and I will write it on their hearts. And I will be their God, and they shall be my people” (Jeremiah 31:33). It promises full forgiveness too (Jeremiah 31:34). We will return to this in the chapter on the new covenant.
+- Problem: Vor dem Einzelvers fehlt der konkrete Adressat der erneuerten Zusage. Die Formulierung ‹fullest form› lässt offen, worin der Unterschied zum gebrochenen Bund besteht.
+- Beleg: Jeremia 31,27–37 spricht von Israel und Juda nach dem Gericht. Verse 32–34 nennen den gebrochenen Auszugsbund, das ins Herz geschriebene Gesetz und die Vergebung. Hebräer 8,6–13 nimmt diesen Gegensatz auf.
+- Vorschlag EN: Jeremiah spoke to Israel and Judah. Their ancestors had broken the covenant God made when he led them out of Egypt. Now God promised forgiveness and a law written on their hearts.
+- Vorschlag DE: Jeremia sprach zu Israel und Juda. Ihre Vorfahren hatten den Bund gebrochen, den Gott beim Auszug aus Ägypten mit ihnen geschlossen hatte. Nun versprach er ihnen Vergebung und ein Gesetz, das er ihnen ins Herz schreiben würde.
+- Gewicht: kleiner Hinweis.
+
+### Teil 3, Zwei Deutungen, keine blosse Wortwahl
+- Im Englischen steht: The Westminster Confession teaches that this covenant was “differently administered in the time of the law, and in the time of the gospel.” Under the law, it was administered by promises, prophecies, sacrifices, circumcision, the Passover lamb and other types. Under the gospel, by the preaching of the word and the sacraments of baptism and the Lord’s Supper. The difference is one of clarity and fullness, not of substance. Reformed Baptists, following the 1689 Confession, put it a little differently: the covenant of grace was revealed by promise through the Old Testament covenants and formally established in the new. Both agree that the saints of every age are saved by it.
+- Problem: Die Überschrift und die ersten vier Sätze sprechen mit Westminster. ‹A little differently› unterschätzt den sachlichen Unterschied. Auch Westminster kennt Vorbilder und Verheissungen. Strittig ist, ob die ältere Ordnung selbst eine Verwaltung desselben Bundes war. Das wirkt sich auf die Begründung der Taufe aus. Die Formulierung zur Aufrichtung im neuen Bund ist unsere Auslegung, kein wörtlicher Satz von 1689 und keine erschöpfende Beschreibung aller reformierten Baptisten.
+- Beleg: [Westminster 7,5–6](https://www.opc.org/documents/2025_Modern_English_Study_Version_of_The_Confession_of_Faith.pdf#page=7), [deutscher Wortlaut 7,5](https://erkwb.org/wp-content/uploads/2025/09/westminster_bekentnis_erkwb.pdf#page=18), [1689, 7,3](https://bekenntnis1689.de/chapters/der-bund-gottes/) und [8,6](https://bekenntnis1689.de/chapters/christus-der-mittler/). Westminster spricht von geistlich wirksamen Mitteln für die Erwählten. 1689 spricht von stufenweiser Offenbarung und der schon zuvor wirksamen Erlösung. Vgl. [Denault zur baptistischen Lesart](https://founders.org/articles/from-the-covenant-of-works-to-the-covenant-of-grace/). Galater 3,17 und Hebräer 8,9.13 lassen sich zusammen lesen, weil die unaufhebbare Zusage an Abraham und der überholte Auszugsbund zu unterscheiden sind. Überschrift für beide Sprachen entsprechend ändern.
+- Vorschlag EN: One salvation, two ways of understanding the covenants. Westminster sees the earlier ordinances as ways God administered the covenant of grace itself. We understand the earlier covenants to have made its promises known. Christ established the new covenant by his blood. Both views affirm that believers already received the benefits of his work before he came.
+- Vorschlag DE: Eine Rettung, zwei Sichtweisen auf die Bünde. Nach Westminster liess Gott sein Volk durch die früheren Ordnungen am Bund der Gnade selbst teilhaben. Wir verstehen die früheren Bünde als Wege, auf denen Gott die Verheissungen des Bundes der Gnade bekannt machte. Christus richtete mit seinem Blut den neuen Bund auf. Beide Seiten bekennen, dass Glaubende schon vor dem Kommen Christi die Früchte seines Werkes empfingen.
+- Gewicht: wichtig.
+
+### Teil 3, Wann wurde Abraham gerecht gesprochen?
+- Im Englischen steht: This is what holds the two Testaments together. Abraham, David and the New Testament believer are all saved by the same grace, through the same Christ, foreshadowed or revealed, by the same faith. Paul can call Abraham “the father of all who believe” (Romans 4:11). Old Testament saints were not second-class members of a preliminary religion. They were saved by the same blood, applied to them in anticipation, and to us in retrospect.
+- Problem: ‹Father of all who believe› gibt die gemeinsame Pointe der Verse 11 und 12 wieder. Vers 11 allein nennt die Unbeschnittenen. Der deutsche Lesetext bewahrt diese Einschränkung. Der Ausdruck über dasselbe Blut braucht den Beleg dafür, wie ein späterer Tod früheren Sündern zugutekam.
+- Beleg: Römer 4,1–12. Abraham glaubte vor der Beschneidung. David bezeugt in 6–8 die Vergebung. Vers 12 bezieht die Beschnittenen ein, die Abrahams Glaubensweg folgen. Römer 3,24–26 und Hebräer 9,15 verbinden Christi Tod mit früheren Sünden. Hebräer 11,13.39–40 zeigt die Grenze dessen, was die Glaubenden schon erlebten.
+- Vorschlag EN: Abraham was counted righteous before he was circumcised. That is why Paul calls him the father of uncircumcised believers and also of circumcised people who follow his faith. The death of Christ dealt with sins committed long before the cross, including those of believers like David.
+- Vorschlag DE: Gott sprach Abraham schon vor der Beschneidung gerecht. Darum nennt Paulus ihn den Vater der unbeschnittenen Gläubigen und auch der Beschnittenen, die seinem Glauben folgen. Christi Tod tilgte auch Sünden, die lange vor dem Kreuz begangen worden waren, etwa die Sünden Davids.
+- Gewicht: wichtig.
+
+### Teil 3, Von Israel zur sichtbaren Gemeinde
+- Im Englischen steht: Under the old administrations, belonging to the covenant people outwardly was not the same as belonging inwardly. “For not all who are descended from Israel belong to Israel” (Romans 9:6). Some were circumcised in body but not in heart. That distinction helps us understand the Bible’s covenant warnings and its accounts of apostasy. How it applies under the new covenant, where all its members are promised to “know the Lord,” is part of the baptism question we will meet in the final chapter.
+- Problem: Römer 9 verteidigt die Treue von Gottes Wort. Paulus erklärt die Verheissung an der Linie Isaaks. Die Unterscheidung von Abstammung und Verheissung ist nicht einfach eine Definition der unsichtbaren Kirche. ‹Old administrations› übernimmt nach dem Vergleich erneut Westminster. Die Frage nach Gemeindemitgliedschaft ist von der Frage zu unterscheiden, wessen Herz Gott erneuert hat.
+- Beleg: Römer 9,1–13, 2,28–29 und 11,1–5.17–24, 5. Mose 10,16 und 30,6, Jeremia 31,34 sowie Hebräer 3,12–14. Für die Wendung über das Erkennen Gottes ist Jeremia 31,34 im Entwurf ausdrücklich nachgewiesen. Die Warnungen richten sich an wirkliche Hörer. Sie setzen keine unfehlbare Einsicht der Gemeinde in die Herzen voraus.
+- Vorschlag EN: Paul asks whether God’s word has failed. He shows that physical descent alone never guaranteed the fulfilment of the promise to an individual. Jeremiah says that all in the new covenant will know God. How should a congregation act when it can hear a profession of faith but cannot see the heart?
+- Vorschlag DE: Paulus fragt, ob Gottes Wort hinfällig geworden ist. Er zeigt, dass die leibliche Abstammung allein dem Einzelnen die Erfüllung der Verheissung nie garantierte. Nach Jeremia werden alle im neuen Bund Gott kennen. Wie soll eine Gemeinde handeln, die ein Glaubensbekenntnis hören, aber niemandem ins Herz sehen kann?
+- Gewicht: wichtig.
+
+### Was hier fehlt
+
+**1. Schweiz · Wenn mir der Glaube zu klein vorkommt**  
+Beleg: Römer 4,4–5.20–25 und Epheser 2,8–10. Gewicht: wichtig.
+
+- EN: At a Bible study in Switzerland someone asks if their faith is strong enough. An empty hand may tremble and still receive a gift. When you pray tonight, tell God what you are afraid of and thank him for what Christ has done.
+- DE: In einem Schweizer Hauskreis fragt jemand, ob sein Glaube stark genug sei. Auch eine zitternde Hand kann ein Geschenk annehmen. Sag Gott heute Abend im Gebet, wovor du Angst hast, und danke ihm für das, was Christus getan hat.
+
+**2. Deutschland · Ein Platz am Tisch**  
+Beleg: Galater 2,11–16 und 3,26–29. Gewicht: wichtig.
+
+- EN: At a church lunch in Germany a newcomer who speaks little German sits alone. Paul challenged Peter when he withdrew from eating with Gentile believers. If we belong to one family through Christ, whom will we sit beside today?
+- DE: Beim Gemeindeessen in Deutschland sitzt ein neuer Besucher allein, der erst wenig Deutsch spricht. Paulus widersprach Petrus, als dieser nicht mehr mit den Gläubigen aus den Völkern essen wollte. Wenn Christus uns zu einer Familie gemacht hat, zu wem setzen wir uns heute?
+
+**3. Österreich · Was Eltern ihren Kindern weitergeben können**  
+Beleg: Römer 4,11–12 und 2. Timotheus 3,14–15. Gewicht: wichtig.
+
+- EN: A child in Austria asks whether having a grandmother who believes makes him a Christian. His grandmother can tell him what Jesus has done for her. She can open the Bible and pray with him. She cannot trust Jesus in his place.
+- DE: Ein Kind in Österreich fragt, ob es Christ sei, weil seine Grossmutter glaubt. Sie kann ihm erzählen, was Jesus für sie getan hat. Sie kann mit ihm die Bibel aufschlagen und beten. An seiner Stelle kann sie Jesus nicht vertrauen.
