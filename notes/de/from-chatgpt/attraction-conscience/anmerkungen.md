@@ -151,3 +151,43 @@
 - EN: “A glance is not sinful merely because it is the second one, and a first glance is not necessarily innocent merely because it is the first. Jesus directs our attention to the heart. Treat people with respect rather than trying to count the seconds for which you may look at them.”
 - DE: Ein Blick ist nicht schon deshalb sündig, weil es der zweite ist, und ein erster Blick ist nicht allein deshalb unschuldig, weil es der erste ist. Jesus lenkt unsere Aufmerksamkeit auf das Herz. Begegne Menschen mit Respekt, statt die Sekunden zu zählen, die du sie ansehen darfst.
 - Umfang: Die Vogelnest-Metapher ist einprägsam, aber die genaue Unterscheidung aus Jakobus und dem Bekenntnis sollte den grösseren Raum erhalten. Das Kapitel über den Ablauf der Versuchung in der Schwesterstudie nicht nochmals vollständig entfalten.
+
+## Teil 4 – Falsche Schuldgefühle und wahre Schuld
+
+### ‹The conscience can be wrong›
+- Problem: Die Speise an sich ist rein (Römer 14,14); trotzdem sündigt ein Gläubiger, wenn er wissentlich gegen seine Glaubensüberzeugung handelt (14,23). Paulus warnt zudem die Starken davor, den Schwachen zu einer solchen Handlung zu verleiten (1. Korinther 8,9–13). Er fordert keine unmittelbare Überwindung durch Handeln gegen das Gewissen. Bei Zwang darf aber auch nicht jede Befürchtung zur vermeintlichen moralischen Überzeugung erklärt werden.
+- EN: “Paul also warns that knowingly acting against one’s conscience is sin (Romans 14:23). We ought not force people past sincere convictions, but teach patiently from Scripture, distinguishing a moral conviction from a recurring fear that demands impossible certainty.”
+- DE: Paulus warnt auch davor, bewusst gegen das eigene Gewissen zu handeln (Römer 14,23). Wir sollen Menschen nicht zwingen, gegen ihre aufrichtige Überzeugung zu handeln. Wir lehren sie geduldig aus der Schrift und unterscheiden eine sittliche Überzeugung von einer wiederkehrenden Angst, die unerreichbare Gewissheit verlangt.
+- Gewicht: wichtig.
+
+### ‹God is greater than our heart›
+- Problem: 1. Johannes 3,19–20 wird entweder als Trost angesichts unseres anklagenden Herzens oder als ernste Erinnerung gelesen, dass Gott noch mehr weiss als unser Gewissen. Syntax und schwierige Konstruktion mit ὅτι lassen verschiedene Auffassungen zu. Der Zusammenhang von Liebe in Tat und Wahrheit (V. 18), Zuversicht (V. 21) und Glauben sowie Liebe (V. 23) begünstigt eine tröstende Lesart, ohne die prüfende Wahrheit zu beseitigen.
+- EN: “Some take John’s words primarily as a warning: God knows the sins even our conscience overlooks. Others read them as reassurance when our hearts condemn us. The surrounding emphasis on love and confidence before God favours the latter, without cancelling the former truth. God’s judgement, not our feelings, is final; his Son is our advocate (1 John 2:1).”
+- DE: Manche verstehen die Worte des Johannes vor allem als Warnung: Gott kennt auch die Sünden, die unser Gewissen übersieht. Andere lesen sie als Trost, wenn uns unser Herz verurteilt. Die Liebe und die Zuversicht vor Gott, von denen der Zusammenhang spricht, legen die zweite Sicht nahe, ohne dass die erste Wahrheit entfällt. Gottes Urteil hat das letzte Wort, nicht unser Gefühl. Sein Sohn ist unser Fürsprecher (1. Johannes 2,1).
+- Gewicht: wichtig.
+
+### ‹Two voices›
+- Im Englischen steht: “it lifts” und “it never lifts”.
+- Problem: Gefühl und tatsächliche Schuld sind gerade nicht zuverlässig gekoppelt. Echte Schuld kann lange belasten, selbst nach Vergebung; eine falsche Angst kann durch Beruhigung kurz weichen. Der Geist kann Menschen zunächst allgemein beunruhigen. Offenbarung 12,10 ist im Licht von Vers 11 zu lesen (Sieg durch das Blut des Lammes), nicht als Diagnose einzelner Gedanken. Keine Sündeninventur durch Gefühlsprüfung.
+- EN: “Real guilt and false guilt cannot always be distinguished by how they feel or how quickly the feeling fades. Test a moral claim by God’s word, confess what you actually know to be sin, and trust Christ’s promise even while distress remains. Revelation 12:11 places our hope in the Lamb’s blood, not in the strength of our assurance.”
+- DE: Wahre Schuld und falsche Schuldgefühle lassen sich nicht immer daran unterscheiden, wie sie sich anfühlen oder wie schnell das Gefühl nachlässt. Prüfe eine sittliche Behauptung an Gottes Wort. Bekenne, was du tatsächlich als Sünde erkennst, und vertraue Christi Verheissung auch dann, wenn die Bedrängnis bleibt. Offenbarung 12,11 gründet unsere Hoffnung im Blut des Lammes, nicht in der Stärke unserer Gewissheit.
+- Gewicht: wichtig.
+
+### ‹When the alarm will not stop›
+- Beleg: International OCD Foundation, [What is OCD & Scrupulosity?](https://iocdf.org/faith-ocd/what-is-ocd-scrupulosity/) und [For Faith Leaders](https://iocdf.org/faith-ocd/for-faith-leaders/). Die Quellen beschreiben zwanghaftes Bekennen, Rückversichern, gedankliches Prüfen und rituelles Beten. Bewährte Behandlung: kognitive Verhaltenstherapie mit Exposition und Reaktionsverhinderung (ERP), ggf. Medikamente.
+- Problem: Nicht jedes empfindliche Gewissen hat eine Zwangsstörung. Ein ungewollter Gedanke ist nicht gleich Wunsch, Zustimmung, Handlung oder Charakter. Ständiges inneres Bekämpfen kann selbst Teil der Zwangsschleife sein. Die Behauptung einer ausreichenden rein seelsorgerlichen Behandlung sollte nicht nahelegen, dass fachgerechte Psychotherapie entbehrlich wäre. Die Seelsorge soll sie begleiten, nicht ersetzen. ‹Körperliche Ursachen› ist enger als der klinisch angemessene multifaktorielle Befund; die genaue Ursache ist nicht bekannt.
+- EN: “Speak with your pastor or a biblical counsellor, and also arrange assessment by a qualified clinician with experience in OCD. Evidence-based treatment, notably cognitive behavioural therapy with exposure and response prevention (ERP), can help you let intrusive thoughts pass without checking, neutralising them or seeking repeated reassurance. Your pastor can support this work without becoming part of the reassurance ritual. Medication may also be appropriate on your clinician’s advice. Receiving professional care is no failure of faith.”
+- DE: Sprich mit deinem Pastor oder einem biblischen Seelsorger und lass dich auch durch eine qualifizierte Fachperson untersuchen, die Erfahrung mit Zwangsstörungen hat. Eine bewährte Behandlung, besonders die kognitive Verhaltenstherapie mit Exposition und Reaktionsverhinderung (ERP), kann dir helfen, aufdringliche Gedanken stehen zu lassen, ohne sie zu überprüfen, unschädlich machen zu wollen oder immer wieder Bestätigung zu suchen. Dein Pastor kann dich darin unterstützen, ohne selbst Teil des Rückversicherungsrituals zu werden. Je nach ärztlicher Empfehlung kommen auch Medikamente infrage. Fachliche Hilfe anzunehmen ist kein Versagen im Glauben.
+- Gewicht: wichtig. Die ausländischen Organisationen wurden wie beauftragt weggelassen; der Sicherheitssatz im Deutschen wurde unverändert in der vorgegebenen Form eingesetzt. Akute Selbstgefährdung verlangt unmittelbare Hilfe, nicht das Abwarten eines Seelsorgetermins.
+
+### ‹True guilt is good news too›
+- Problem: Schuld selbst ist keine gute Nachricht; Gottes Überführung und Vergebung sind es. Die Überschrift und das Ideal eines stets stillen oder deutlichen Gewissens können gerade hier falsche Erwartungen wecken.
+- EN: “The mercy of being convicted of sin” / “The aim is to be governed by God’s truth, even when our feelings are still unsettled.”
+- DE: Wenn Gott uns Sünde erkennen lässt / Das Ziel ist, uns von Gottes Wahrheit leiten zu lassen, auch wenn unsere Gefühle noch unruhig sind.
+- Gewicht: kleiner Hinweis.
+
+### Was hier fehlt
+- EN: “If your pastor has already answered the same question many times, a further answer may bring only short relief and then strengthen the need to ask again. Agree together, with professional guidance where appropriate, on how the pastor can support you without repeatedly deciding whether each thought was sin.”
+- DE: Wenn dein Pastor dieselbe Frage schon oft beantwortet hat, wird eine weitere Antwort dich vielleicht nur kurz erleichtern und dann den Drang verstärken, wieder zu fragen. Vereinbart gemeinsam, gegebenenfalls mit fachlicher Begleitung, wie er dich unterstützen kann, ohne immer wieder zu entscheiden, ob jeder einzelne Gedanke Sünde war.
+
+- Umfang: Bei der Überführung von Sünde und falscher Anklage genügt der kurze Grundsatz mit Verweis auf ‹Die Wahrheit über die Sünde› und ‹Perfektionismus und Selbstverurteilung›. Die spezifischen Hinweise auf Zwänge sollten hingegen unbedingt bleiben.
