@@ -3946,6 +3946,112 @@
    "vbv": []
   }
  },
+ "church-history-detail": {
+  "0": {
+   "fields": {
+    "essay": "8adbde2a97d5",
+    "ref": "954624537485",
+    "title": "852b8b950196"
+   },
+   "vbv": []
+  },
+  "1": {
+   "fields": {
+    "essay": "1c2bf35d5a66",
+    "ref": "22d60c4223e8",
+    "title": "3fa70f7c09b9"
+   },
+   "vbv": []
+  },
+  "10": {
+   "fields": {
+    "essay": "eede00cedce2",
+    "ref": "a01e7bb8b638",
+    "title": "a34be685a650"
+   },
+   "vbv": []
+  },
+  "11": {
+   "fields": {
+    "essay": "09ef2998ed21",
+    "ref": "98aea004c7b1",
+    "title": "ee2141d36387"
+   },
+   "vbv": []
+  },
+  "12": {
+   "fields": {
+    "essay": "375958bd6e07",
+    "ref": "308cb7dbee0b",
+    "title": "4c7a1f831caa"
+   },
+   "vbv": []
+  },
+  "2": {
+   "fields": {
+    "essay": "b03d797ffb55",
+    "ref": "16daf8549c22",
+    "title": "66e338b76697"
+   },
+   "vbv": []
+  },
+  "3": {
+   "fields": {
+    "essay": "cb8f38c6085c",
+    "ref": "4bf5d4f68274",
+    "title": "8f5eddb3ab6c"
+   },
+   "vbv": []
+  },
+  "4": {
+   "fields": {
+    "essay": "77394786930b",
+    "ref": "2e00a11533b5",
+    "title": "e7d1f11c8714"
+   },
+   "vbv": []
+  },
+  "5": {
+   "fields": {
+    "essay": "1b66724c0299",
+    "ref": "b7a048ef7fb4",
+    "title": "7f396858a77e"
+   },
+   "vbv": []
+  },
+  "6": {
+   "fields": {
+    "essay": "2adf8b12ec6c",
+    "ref": "03b33afdbece",
+    "title": "00d38600ae69"
+   },
+   "vbv": []
+  },
+  "7": {
+   "fields": {
+    "essay": "3a2fae9ea08c",
+    "ref": "ea91f30f110c",
+    "title": "338b3fb72f4c"
+   },
+   "vbv": []
+  },
+  "8": {
+   "fields": {
+    "essay": "92995e9b4f74",
+    "ref": "80b12e8898b7",
+    "title": "64fcb2d34a86"
+   },
+   "vbv": []
+  },
+  "9": {
+   "fields": {
+    "essay": "96b3fe01b243",
+    "ref": "a5fbb0447493",
+    "title": "c4cf22e74a4c"
+   },
+   "vbv": []
+  }
+ },
  "colossians": {
   "0": {
    "fields": {
