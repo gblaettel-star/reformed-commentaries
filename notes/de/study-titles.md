@@ -75,6 +75,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | church-history * | Kirchengeschichte |
 | church-history-detail * | Kirchengeschichte, ausführlich erzählt |
 | covenant-theology * | Bundestheologie |
+| identity-in-christ * | Deine Identität in Christus |
 | biblical-sexuality | Sexualität, wie Gott sie gedacht hat |
 | the-tongue | Die Zunge |
 | reading-ot-well * | Das Alte Testament gut lesen |
