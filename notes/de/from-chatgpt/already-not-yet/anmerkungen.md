@@ -220,3 +220,60 @@
 ### Was hier fehlt
 - **EN:** Remaining sin does not make peace with sin acceptable. When you fall, confess the sin without excuses, ask Christ for help and take the next concrete step of obedience. A trusted brother or sister can pray with you and help you persevere.
 - **DE:** Dass Sünde in uns bleibt, erlaubt uns nicht, uns mit ihr abzufinden. Wenn du fällst, bekenne die Sünde ohne Ausreden, bitte Christus um Hilfe und tue den nächsten konkreten Schritt des Gehorsams. Ein vertrauter Bruder oder eine vertraute Schwester kann mit dir beten und dir helfen, auszuharren.
+
+## Teil 5 – Leben zwischen den Zeitaltern
+
+### Realistische Erwartungen an unsere Veränderung
+- Im Englischen steht: “But the change is ‘from one degree … to another’, usually slow, often uneven, sometimes with setbacks.”
+- Problem: 2. Korinther 3,18 verheisst Verwandlung, nicht eine bestimmte Geschwindigkeit. «Von Herrlichkeit zu Herrlichkeit» wird auch als Wechsel von der Herrlichkeit des alten Bundes zur überragenden Herrlichkeit des neuen Bundes bzw. Anteil an der Herrlichkeit Christi verstanden. Der praktische Gedanke ist gut, aber nicht unmittelbar aus dieser Wortfolge beweisbar. Ein Christ muss bei Rückschlägen nicht verzweifeln, darf sie aber auch nicht normalisieren.
+- Vorschlag EN: “Paul promises real transformation without specifying how quickly it will happen. In our daily lives growth is often slow and includes setbacks, yet God calls us to press on.”
+- Vorschlag DE: «Paulus verheisst wirkliche Veränderung, ohne ihre Geschwindigkeit festzulegen. Im Alltag wachsen wir oft langsam und erleben Rückschläge, doch Gott ruft uns dazu auf, weiterzustreben.»
+- Gewicht: kleiner Hinweis.
+
+### Das Leiden und der innere Mensch
+- Im Englischen steht: “The outer self belongs to the old age … The inner self belongs to the new age.”
+- Problem: Treffende Illustration, sofern nicht Geist und Leib auf zwei entgegengesetzte Reiche verteilt werden. Der Leib gehört dem Herrn, ist Tempel des Geistes und wird auferweckt (1. Korinther 6,13–20). Paulus will nicht entkleidet, sondern überkleidet werden (2. Korinther 5,4). Der ‹äussere Mensch› bezeichnet das gegenwärtig vergängliche Dasein, nicht einen an sich minderwertigen Leib.
+- Vorschlag EN: “Our mortal existence still bears the marks of the old age, while God renews us inwardly. The body itself is not rejected: it too will be made new.”
+- Vorschlag DE: «Unser sterbliches Dasein trägt noch die Spuren des alten Zeitalters, während Gott uns innerlich erneuert. Unser Leib wird nicht verworfen. Auch er wird neu gemacht.»
+- Gewicht: kleiner Hinweis.
+
+### Heilung jetzt und Heilung am letzten Tag
+- Im Englischen steht: “As a sign of the age to come Jesus ‘healed all who were sick’ … But the New Testament nowhere promises that every illness will be healed in this life.”
+- Problem: Die stärkste Heilungsposition beruft sich nicht nur auf Gottes Macht, sondern auf den Zusammenhang von Sühne und leiblicher Heilung in Jesaja 53,4 und Matthäus 8,16–17 sowie die Zusage in Jakobus 5,14–16. Matthäus bezieht die prophetische Aussage ausdrücklich auf Jesu Heilungen vor dem Kreuz. Das berechtigt zum zuversichtlichen Gebet um leibliche Heilung, beweist aber nicht eine universelle Zusage sofortiger Heilung. Der Abschnitt in Jakobus ist auffallend verbindlich und soll nicht einfach abgeschwächt werden; er verbindet das Gebet der Ältesten mit Gottes Handeln, möglicher Vergebung und Bekenntnis. Zugleich ist das Gebet nach Gottes Willen zu verstehen (1. Johannes 5,14), und Philipper 2,27; 2. Timotheus 4,20 zeigen Krankheit unter treuen Dienern.
+- Vorschlag EN: “Christians who stress healing in the atonement rightly point out that Matthew 8:17 connects Jesus’ actual healings to Isaiah’s promise that the Servant would bear our sicknesses. Every Christian will indeed receive bodily wholeness through Christ. The question is not whether Christ has secured it, but whether Scripture guarantees its full enjoyment before the resurrection.”
+- Vorschlag DE: «Christen, die betonen, dass Heilung im Sühnetod eingeschlossen ist, weisen zu Recht darauf hin, dass Matthäus 8,17 Jesu wirkliche Heilungen mit Jesajas Verheissung verbindet, der Knecht werde unsere Krankheiten tragen. Jeder Christ wird durch Christus tatsächlich leibliche Unversehrtheit empfangen. Die Frage ist nicht, ob Christus sie erworben hat, sondern ob die Schrift ihre volle Verwirklichung bereits vor der Auferstehung zusichert.»
+- Gewicht: wichtig.
+
+- Im Englischen steht: “Paul pleaded three times for his own ‘thorn’ to be removed … So when healing does not come, it is not because the sick person lacked faith.”
+- Problem: Die Art von Paulus' Dorn bleibt unbekannt (2. Korinther 12,7). Daher nicht als diagnostizierte Krankheit ausgeben. Die Schlussfolgerung sollte nicht behaupten, dass fehlender Glaube ausnahmslos nie eine Rolle spiele (Markus 6,5–6). Entscheidend ist, dass fehlende Heilung keine Berechtigung gibt, dem Kranken fehlenden Glauben zuzuschreiben.
+- Vorschlag EN: “When healing does not come, we must not assume the sick person lacked faith. Even faithful servants may remain ill, and we do not know all of God’s reasons.”
+- Vorschlag DE: «Bleibt die Heilung aus, dürfen wir daraus nicht auf einen Mangel an Glauben beim Kranken schliessen. Auch treue Diener können krank bleiben, und wir kennen nicht alle Gründe Gottes.»
+- Gewicht: wichtig.
+
+### Wenn wir jetzt zu viel erwarten
+- Im Englischen steht: “Perfectionist teaching says a Christian can reach a state of no known sin in this life … Some forms of ‘victorious life’ teaching suggest that a second crisis of surrender lifts a Christian above ongoing struggle into steady rest.”
+- Problem: Die wesleyanische christliche Vollkommenheit zielt auf vollkommene Liebe und auf Freiheit von bewusstem, freiwilligem Sündigen, nicht absolute Fehlerlosigkeit oder Unversuchbarkeit. Wesley unterschied Sünde im eigentlichen Sinn (willentliche Übertretung eines bekannten Gesetzes) von unbeabsichtigten Verfehlungen; vgl. John Wesley, *A Plain Account of Christian Perfection*. Klassische Keswick-Lehre betont die Gegenwirkung des Geistes gegen verbleibende Sünde, nicht deren Ausrottung; manche Vertreter räumen ein tägliches Sich-Verlassen auf Christus ein. Vgl. Evan H. Hopkins, *The Law of Liberty in the Spiritual Life*. Die Kritik an einer Zwei-Stufen-Heiligung bzw. zu hohen Erwartungen bleibt berechtigt, soll aber die Unterschiede benennen.
+- Vorschlag EN: “Wesleyan perfectionism anticipates a state of perfect love that excludes deliberate sin, while allowing for weakness and mistakes. Some higher-life teaching stresses a decisive surrender followed by continual reliance on Christ. We value the call to wholehearted devotion while questioning any promise of sustained victory that understates the ongoing conflict of Galatians 5.”
+- Vorschlag DE: «Die wesleyanische Lehre von der Vollkommenheit erwartet einen Zustand vollkommener Liebe, der willentliche Sünde ausschliesst, Schwächen und Irrtümer aber nicht. Manche Lehren vom siegreichen Leben betonen eine entscheidende Hingabe und das anschliessende fortwährende Vertrauen auf Christus. Wir schätzen den Ruf zur ungeteilten Hingabe, fragen aber kritisch nach jeder Verheissung eines anhaltenden Sieges, die den fortdauernden Kampf in Galater 5 unterschätzt.»
+- Gewicht: wichtig.
+
+### Wenn wir zu wenig erwarten
+- Im Englischen steht: “When a struggle has become depression, anxiety or an addiction …” und “call emergency services or a crisis line, or speak to a trusted person today.”
+- Problem: Depressionen, Angststörungen und Suchterkrankungen sind nicht zwingend aus einem geistlichen Kampf hervorgegangen. Seelsorge und medizinisch-psychotherapeutische Versorgung ergänzen sich; bei deutlicher Beeinträchtigung sollte die medizinische Abklärung nicht davon abhängig sein, ob ein Seelsorger sie anregt. Bei akuter Gefahr muss medizinische Nothilfe sofort erfolgen; die betroffene Person sollte nicht allein bleiben. Der Rat zu sofortiger Hilfe wurde im Lesetext nicht gekürzt.
+- Vorschlag EN: “A pastor or biblical counsellor can walk with you, and a qualified health professional can assess possible depression, an anxiety disorder or addiction. Do not wait for a pastoral appointment if you are in immediate danger. If you think you might act on thoughts of suicide, call emergency services immediately and ask a trusted person to stay with you.”
+- Vorschlag DE: «Ein Pastor oder biblischer Seelsorger kann dich begleiten, und eine entsprechend qualifizierte medizinische Fachperson kann eine mögliche Depression, Angststörung oder Suchterkrankung abklären. Bei akuter Gefahr warte nicht auf einen seelsorgerlichen Termin. Wenn du fürchtest, dass du Gedanken an Suizid in die Tat umsetzen könntest, ruf sofort den Notfalldienst und bitte eine vertraute Person, bei dir zu bleiben.»
+- Gewicht: wichtig.
+
+### Heilsgewissheit trotz verbleibender Sünde
+- Im Englischen steht: “The fight itself is one of those signs.”
+- Problem: Siehe Teil 4. Die 1689, 18.4, erkennt zeitweise erschütterte bzw. verdunkelte Heilsgewissheit an. Ein Mensch, der wenig Frucht wahrnimmt, soll nicht zur endlosen Selbstprüfung getrieben werden. Zuerst die Einladung Christi und die Zusage an den Glaubenden (Johannes 6,37), dann gemeinsam mit anderen Christen das Leben betrachten und gegebenenfalls ärztliche Hilfe bei Depression oder Zwangsgedanken in Anspruch nehmen.
+- Vorschlag EN: “If you see little evidence of grace in yourself, do not wait for a better record before coming to Christ. He promises to receive those who come to him. Ask a mature Christian to help you recognise both areas of growth and areas that need repentance.”
+- Vorschlag DE: «Wenn du in dir wenige Zeichen der Gnade erkennst, warte nicht auf ein besseres Leben, bevor du zu Christus kommst. Er verheisst, dass er Menschen annimmt, die zu ihm kommen. Bitte einen reifen Christen, dir sowohl die Bereiche zu zeigen, in denen du gewachsen bist, als auch jene, in denen Busse nötig ist.»
+- Gewicht: wichtig.
+
+### Länge und Wiederholungen
+- Die Länge ist berechtigt. Der Absatz über Heilung und das Schmerzbeispiel ergänzen sich. Die Aussagen zu Heilsgewissheit überschneiden sich mit Teil 3 und 4, aber die praktische Antwort auf erschütterte Gewissheit rechtfertigt den Abschnitt.
+
+### Was hier fehlt
+- **EN:** The Christian who is ill does not need to pretend to be cheerful. God invites us to lament, and the church is called to bear one another’s burdens. Sometimes the most faithful words we can offer a suffering friend are simply a prayer and the promise to stay beside them.
+- **DE:** Ein kranker Christ braucht nicht so zu tun, als sei er fröhlich. Gott lädt uns zur Klage ein, und die Gemeinde ist gerufen, die Lasten der anderen mitzutragen. Manchmal sind die treuesten Worte gegenüber einem leidenden Freund ein schlichtes Gebet und die Zusage, bei ihm zu bleiben.
