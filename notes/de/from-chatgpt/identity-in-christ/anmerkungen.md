@@ -128,3 +128,36 @@
   - EN: If a parent made you feel that you had to earn love or never allowed you to feel safe, that was not a faithful picture of your heavenly Father. His grace is not something you must purchase by becoming impressive. You need not carry what happened to you alone; it is right to seek trustworthy help.
   - DE: Wenn ein Elternteil dir das Gefühl gab, du müsstest dir Liebe verdienen, oder du dich nie sicher fühlen durftest, war das kein getreues Bild deines himmlischen Vaters. Seine Gnade ist nichts, das du dir durch besondere Leistungen erkaufen musst. Du musst nicht allein tragen, was dir geschehen ist. Es ist gut, dir vertrauenswürdige Hilfe zu suchen.
 
+## Teil 3 – Was uns das kostet
+
+### Ich werde nie fertig
+- Im Englischen steht: The Preacher knew such a man: “Even in the night his heart does not rest” (Ecclesiastes 2:23).
+- Problem: Prediger 2,18–23 fragt nach dem bleibenden Gewinn der Mühe angesichts des Todes und der Ungewissheit, wem der Ertrag zufällt. Der Vers zeichnet nicht eindeutig einen Menschen, der wegen seines Berufs Selbstwert sucht. Die Anwendung passt dennoch, sofern der Zusammenhang zuerst benannt wird.
+- Beleg: Prediger 2,18–26.
+- Vorschlag EN: The Preacher describes the sorrow and restlessness of human toil when we cannot secure its lasting fruit. His words about a heart that finds no rest even at night also describe what work can become for us when too much depends on it.
+- Vorschlag DE: Der Prediger beschreibt den Kummer und die Ruhelosigkeit unserer Mühe, wenn ihr bleibender Ertrag nicht in unserer Hand liegt. Seine Worte über ein Herz, das selbst nachts keine Ruhe findet, beschreiben auch, was aus unserer Arbeit werden kann, wenn zu viel an ihr hängt.
+- Gewicht: kleiner Hinweis
+
+### Andere müssen mich tragen
+- Im Englischen steht: Her grief was real, and we should not judge her harshly. But no husband and no child can bear the weight of that sentence.
+- Problem: Der erste Satz ist vorbildlich barmherzig. Auch der Erzähler nennt Rahels Neid, und Jakobs Antwort verweist auf Gottes Macht über die Fruchtbarkeit. Rahel beschreibt ihre eigene tiefe Not; wir wissen nicht, ob und in welchem Sinn sie ihren Selbstwert an Kinder knüpfte. Das Beispiel darf nicht zur Diagnose der Menschen werden, die heute unter Kinderlosigkeit leiden.
+- Beleg: 1. Mose 30,1–2.22–24.
+- Vorschlag EN: Her anguish was real, and we should not judge her harshly. Genesis also tells us that she envied her sister; her pain had become a source of conflict. Her words are a reminder that neither a spouse nor a child can give us all the security and hope we need. The longing itself, however, is not wrong.
+- Vorschlag DE: Ihre Not war real, und wir sollten nicht hart über sie urteilen. Die Bibel sagt auch, dass sie ihre Schwester beneidete. Ihr Schmerz war zu einer Quelle des Streits geworden. Ihre Worte erinnern uns daran, dass weder ein Ehepartner noch ein Kind uns alle Sicherheit und Hoffnung geben kann, die wir brauchen. Die Sehnsucht an sich ist jedoch nicht falsch.
+- Gewicht: wichtig
+
+### Alles kann mir genommen werden
+- Im Englischen steht: He does not ask in order to shame us. He asks because he does not want to lose us.
+- Problem: Matthäus 16,24–27 ist die ernste Einladung zur Selbstverleugnung und Nachfolge im Licht des kommenden Gerichts. Der unmittelbare Trost in Matthäus 11,28 ist kostbar; aber Matthäus 16,26 ist mehr als eine therapeutische Warnung davor, sich in Rollen zu verlieren. ‹He does not want to lose us› kann unbeabsichtigt eine unsichere Bewahrung der Seinen anklingen lassen. Jesus stellt den ewigen Verlust der Seele dem Gewinn der ganzen Welt gegenüber.
+- Beleg: Matthäus 16,24–27; Johannes 10,27–29; Matthäus 11,28–30.
+- Vorschlag EN: With this urgent question Jesus calls us to follow him, even at great cost. No earthly gain can compensate for the loss he warns us against. The same Lord also invites the weary to come to him and receive rest.
+- Vorschlag DE: Mit dieser dringenden Frage ruft Jesus uns dazu auf, ihm zu folgen, auch wenn es uns viel kostet. Kein irdischer Gewinn kann den Verlust aufwiegen, vor dem er uns warnt. Derselbe Herr lädt auch die Müden ein, zu ihm zu kommen und Ruhe zu empfangen.
+- Gewicht: wichtig
+
+### Was hier fehlt
+- Nicht jede Überlastung, Angst vor Kritik oder Unfähigkeit, die Arbeit liegen zu lassen, hat diese Ursache. Menschen in Arbeitsverhältnissen mit realen Risiken und Patienten mit Depressionen dürfen nicht vorschnell geistlich diagnostiziert werden.
+  - EN: There may be other reasons for sleepless nights or fear of losing your work. Perhaps you have to provide for your family, are treated unjustly or are living with a serious illness. These burdens are real, and it is right both to bring them to God and to seek appropriate help. The question here is whether what you fear losing has also become the foundation of who you believe yourself to be.
+  - DE: Schlaflose Nächte und Angst vor dem Verlust der Arbeit können andere Gründe haben. Vielleicht musst du für deine Familie sorgen, wirst ungerecht behandelt oder lebst mit einer schweren Krankheit. Diese Lasten sind real. Du darfst sie vor Gott bringen und dir geeignete Hilfe suchen. Die Frage hier ist, ob das, dessen Verlust du fürchtest, zugleich zum Fundament deines Selbstverständnisses geworden ist.
+- Ein kleiner Ausblick auf Gnade könnte den vielen treffenden Diagnosen entgegenstehen, ohne Teil 4 vorwegzunehmen.
+  - EN: If you recognise yourself in these descriptions, do not conclude that your case is hopeless. Christ came for sinners, not for people who have already put their hearts in order. You can bring even your shame and fear to him.
+  - DE: Wenn du dich in diesen Beschreibungen wiedererkennst, schliesse daraus nicht, dass dein Fall hoffnungslos sei. Christus kam für Sünder, nicht für Menschen, die ihr Herz bereits in Ordnung gebracht haben. Du darfst auch deine Scham und deine Angst zu ihm bringen.
