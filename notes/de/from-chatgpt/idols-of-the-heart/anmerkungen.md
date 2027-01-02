@@ -103,3 +103,72 @@
    - Beleg: Matthäus 11,28–30; Römer 6,22–23.
 
 **Umfang:** Die Wiederholung der universalen Anbetung aus Teil 0 ist kurz genug; die Definition dort sollte aber die Grenzen bereits klären. Augustinus, Calvin und Luther sind quellengeprüft. Für das englische exchanged folgt der deutsche Lesetext der gelieferten Elberfelder-Fassung verwandelt.
+
+## Teil 2 – Wenn gute Dinge zum Wichtigsten werden
+
+### Was ein Götze ist – Keller und die deutsche Ausgabe
+- Im Englischen steht: "Timothy Keller’s book Counterfeit Gods is one of the clearest modern treatments of this subject." Es folgen die beiden Zuschreibungen, ein Götze sei etwas Wichtigeres als Gott und meist eine gute Sache, die zum Wichtigsten wird.
+- Befund: Beide Paraphrasen sind bestätigt (Counterfeit Gods, Dutton, 2009, Einleitung; ergänzend Kellers Predigt Removing Idols of the Heart, 22.10.1989). Die deutsche Ausgabe heisst *Es ist nicht alles Gott, was glänzt – Was im Leben wirklich trägt*, Übersetzung Beate Zobel, Brunnen, ISBN 978-3-7655-2086-0. Deshalb verwende ich im Lesetext diesen Titel. Quellen: https://gospelinlife.com/book/counterfeit-gods/ ; https://gospelinlife.com/sermon/removing-idols-of-the-heart/ ; https://www.jpc.de/jpcng/books/detail/-/art/timothy-keller-es-ist-nicht-alles-gott-was-glaenzt/hnum/8056613 ; Verlagsprospekt https://media.brunnen-verlag.de/Marketing/TVG_Prospekt_2024.pdf#page=23 .
+- Problem: Der Satz zur Absorption der Vorstellungskraft darf nicht bedeuten, dass eine engagierte Mutter, ein intensiv arbeitender Mensch oder ein auf einen Verlust fixierter Trauernder aufgrund der zeitlichen Aufmerksamkeit zwangsläufig einen Götzen habe. Gott ist die letzte Quelle von Wert und Rettung; menschliche Beziehungen geben wirklich Liebe und Unterstützung.
+- Vorschlag EN: Keller describes how something good can become ultimate in the heart, receiving the trust and allegiance that belong to God alone.
+- Vorschlag DE: Timothy Keller hat oft darauf hingewiesen, dass etwas Gutes im Herzen zum Wichtigsten werden und das Vertrauen und die Treue erhalten kann, die Gott allein gehören.
+- Gewicht: wichtig. Die wiederholte Namensnennung in zwei direkt aufeinanderfolgenden Absätzen kann zusammengezogen werden.
+
+### Jakob und der Morgen danach – was wissen wir über Jakob?
+- Im Englischen steht: "Genesis tells of a man who poured all his hopes into one person." Und: "But he seems to have looked to her for everything." Weiter: "Whatever we make ultimate will, in the end, disappoint us like that."
+- Problem: Die Vorlage ist im zweiten Satz vorsichtig, im ersten jedoch nicht. 1. Mose 29 bezeugt Jakobs starke Liebe zu Rahel, die sieben Jahre Dienst und Labans Betrug, nicht ausdrücklich den Inhalt aller seiner Hoffnungen. Seine Enttäuschung ist dabei zunächst eine verständliche Reaktion auf erlittenen Betrug. Lea darf nicht zur Verkörperung eines minderwertigen Lebens werden; auch sie ist eine von Gott gesehene Person. Keller verwendet den ‹Morgen danach› im zweiten Kapitel seines Buches als weitreichende seelsorgerliche Anwendung; diese Zuordnung ist bestätigt, aber sie ist nicht die ausdrückliche Aussage des Erzählers. Er bezieht sich dort auch auf Derek Kidner.
+- Beleg: 1. Mose 29,15–35; Keller, Counterfeit Gods, Kap. 2 (https://teach.eu.com/wp-content/uploads/import/ressources/Counterfeit-Gods-Timothy-Keller.pdf#page=56; Textstelle geprüft, keine wörtlichen Keller-Zitate übernommen).
+- Vorschlag EN: Jacob loved Rachel and was cruelly deceived by Laban. Scripture does not tell us that Rachel was his sole source of hope. His story nevertheless invites us to consider whether we are asking a loved one to provide what only God can give.
+- Vorschlag DE: Jakob liebte Rahel und wurde von Laban auf grausame Weise betrogen. Die Schrift sagt nicht, dass Rahel die einzige Quelle seiner Hoffnung war. Dennoch lädt seine Geschichte uns ein, darüber nachzudenken, ob wir von einem geliebten Menschen erwarten, was nur Gott geben kann.
+- Gewicht: wichtig.
+
+### Jakob und der Morgen danach – Lea
+- Im Englischen steht: "The woman who stopped looking to a husband for what only God could give became an ancestor of the Saviour."
+- Problem: Lea hofft bei Ruben und Levi ausdrücklich auf die Liebe bzw. Zuneigung ihres Mannes; bei Simeon blickt sie auf den Herrn, der ihren Zustand gehört hat. Bei Juda preist sie Gott ohne ausdrücklichen Bezug auf Jakob. Was der Text nicht sagt, ist, dass dies eine dauerhafte innere Wende war und Lea den Wunsch nach Jakobs Liebe aufgegeben hätte. In 1. Mose 30,15.20 ringt sie weiter um Zuwendung. Der Satz macht aus einem kostbaren Augenblick des Gotteslobs eine abschliessende psychologische Entwicklung. Die Linie von Juda zu Christus ist korrekt (Matthäus 1,2–3).
+- Beleg: 1. Mose 29,31–35; 30,14–20; Matthäus 1,2–3.
+- Vorschlag EN: When Judah was born, Leah praised the Lord without mentioning Jacob’s affection. Her later story shows that her longing for her husband’s love had not simply disappeared. God saw her in her pain and graciously made her an ancestor of the Saviour.
+- Vorschlag DE: Als Juda geboren wurde, pries Lea den Herrn, ohne von Jakobs Zuneigung zu sprechen. Ihre weitere Geschichte zeigt, dass ihre Sehnsucht nach der Liebe ihres Mannes nicht einfach verschwunden war. Gott sah sie in ihrem Schmerz und machte sie aus Gnade zu einer Vorfahrin des Retters.
+- Gewicht: sehr wichtig. Dieselbe Nuance sollte in *Deine Identität in Christus* gelten.
+
+### Abraham und Gottes Gabe
+- Im Englischen steht: "But it shows that God watches the gifts he gives, lest they take his place."
+- Problem: 1. Mose 22,1 nennt als Anlass ausdrücklich Gottes Prüfung Abrahams; Vers 12 nennt seine Gottesfurcht. Nirgends erzählt der Text, dass Isaak schon zum Götzen geworden sei oder Gott ihn deswegen beinahe weggenommen habe. Gerade Eltern, deren Kind gestorben ist, könnten diese Formulierung auf ihren Verlust beziehen. Die Geschichte ist eine einzigartige heilsgeschichtliche Prüfung, kein Muster für buchstäbliches Opfer oder Vermutungen über Gründe tragischer Verluste. Der Kontrast zu Gottes eigenem Sohn ist eine biblisch begründete typologische Anwendung (Römer 8,32).
+- Beleg: 1. Mose 22,1–18; Hebräer 11,17–19; Römer 8,32.
+- Vorschlag EN: God tested Abraham’s faith and reverence, asking him to entrust the promised son to him. The text does not say that Isaac had become an idol. It teaches us to trust the Giver with what we most love, not to interpret every loss as God removing an idol.
+- Vorschlag DE: Gott prüfte Abrahams Glauben und Gottesfurcht und forderte ihn auf, den verheissenen Sohn ihm anzuvertrauen. Der Text sagt nicht, dass Isaak ein Götze geworden war. Er lehrt uns, dem Geber auch das anzuvertrauen, was wir am meisten lieben, nicht jeden Verlust als Gottes Beseitigung eines Götzen zu deuten.
+- Gewicht: sehr wichtig.
+
+### Sichtbare und tiefer liegende Götzen – Herkunft der vier Kategorien
+- Im Englischen steht: "Keller, drawing on other Christian counsellors, often spoke of four of these deep idols: approval, control, comfort and power."
+- Befund: Kellers Vierergruppe und die Unterscheidung surface/deep sind bestätigt (Counterfeit Gods, Kap. 3, Abschnitt Grace and Deep Idols). In seiner Anmerkung 46 verweist er ausdrücklich auf Richard (Dick) Keyes, The Idol Factory, in No God but God: Breaking with the Idols of Our Age (Moody, 1992), S. 29ff. Dort spricht Keyes von nahen und fernen Götzen; Keller unterscheidet seine eigene motivationale Anwendung von Keyes' stärker auf Überzeugungssysteme bezogenem Begriff. In seinem Arbeitsblatt Identifying Your Idols verbindet Keller dies mit David Powlisons Idols of the Heart and Vanity Fair; sein Beitrag Puritan Resources for Biblical Counseling führt drei Beispiele (Macht, Anerkennung, Bequemlichkeit) auf Richard Baxter zurück. Ich kann nicht belegen, wer zuerst exakt diese Vierergruppe formulierte. Die gegenwärtige Zuschreibung an Keller unter Anerkennung seiner Vorgänger ist also vertretbar, aber nicht als Originalerfindung Kellers auszugeben.
+- Quellen: https://teach.eu.com/wp-content/uploads/import/ressources/Counterfeit-Gods-Timothy-Keller.pdf#page=80 (Anm. 46); https://storage.cloversites.com/chehalemvalleypresbyterianchurch/documents/Identifying%20Idols.pdf#page=1 ; https://ccef-digital-downloads.s3.amazonaws.com/misc-pdf/MR-CounselingChurch_FINAL.pdf#page=115 .
+- Vorschlag EN: Drawing on earlier Christian writers including Richard Keyes and David Powlison, Keller described four recurring motivational patterns of idolatry: approval, control, comfort and power. These are useful pastoral categories rather than an exhaustive biblical list.
+- Vorschlag DE: Timothy Keller hat in Anlehnung an frühere christliche Autoren wie Richard Keyes und David Powlison oft auf vier wiederkehrende Beweggründe beim Götzendienst hingewiesen: Anerkennung, Kontrolle, Bequemlichkeit und Macht. Es sind hilfreiche seelsorgerliche Kategorien, keine abschliessende biblische Liste.
+- Gewicht: wichtig.
+
+### Religiöse Götzen / Ein Beispiel
+- Im Englischen steht: "The Pharisees … had made their religion into a way of being their own saviours." Die Mutter im Beispiel empfindet das Scheitern ihres Sohnes als eigenes Scheitern.
+- Problem: Jesu Kritik an selbstgerechtem Vertrauen ist deutlich (Lukas 18); eine pauschale Aussage über alle Pharisäer ist historisch und exegetisch zu weit (Nikodemus; einige Pharisäer glaubten, Apostelgeschichte 15,5). Beim Beispiel der Mutter ist es ihr eigener erkannter Rechtfertigungsanspruch, nicht die Dauer ihrer Trauer, der die Aussage trägt.
+- Beleg: Lukas 18,9–14; Johannes 3,1–21; 19,39; Apostelgeschichte 15,5.
+- Vorschlag EN: Jesus warned those who trusted in their own righteousness, as the Pharisee in his parable did. Spiritual practices can become a way of seeking our own justification rather than trusting God’s grace.
+- Vorschlag DE: Jesus warnte die Menschen, die wie der Pharisäer in seinem Gleichnis auf ihre eigene Gerechtigkeit vertrauten. Geistliche Übungen können zu einem Weg werden, unsere eigene Rechtfertigung zu suchen, statt Gottes Gnade zu vertrauen.
+- Gewicht: kleiner Hinweis.
+
+### Nicht weniger lieben, sondern richtig lieben – Augustinus
+- Im Englischen steht: "Augustine spoke of rightly ordered loves: loving each thing according to its true worth, and God above all."
+- Befund: Inhalt bestätigt in De doctrina christiana (Über die christliche Lehre) I,27,28. Dort beschreibt Augustinus die Ordnung der Liebe und Gott als um seiner selbst willen zu liebenden Herrn. Quelle: https://www.ewtn.com/catholicism/library/on-christian-doctrine-books-iii-9092 (Kap. 27). Der Schlussgedanke ist besonders wertvoll.
+- Vorschlag EN: Augustine described the order of love (On Christian Doctrine I.27.28): loving God above all and other things in relation to him.
+- Vorschlag DE: Augustinus beschrieb die Ordnung der Liebe (Über die christliche Lehre I,27,28): Gott über alles zu lieben und alles andere in der Beziehung zu ihm.
+- Gewicht: kleiner Hinweis (Fundstelle).
+
+### Was hier fehlt
+1. Wenn du eine gute Gabe verloren hast.
+   - EN: If a loved one has died or something precious has been taken from you, your sorrow does not prove that you worshipped it. God himself gave you relationships and gifts worth loving, and Jesus wept at a tomb. He invites you to grieve with him, not to explain the tragedy by accusing yourself.
+   - DE: Wenn ein geliebter Mensch gestorben ist oder du etwas Kostbares verloren hast, beweist deine Trauer nicht, dass du es angebetet hast. Gott selbst hat dir Beziehungen und Gaben geschenkt, die du lieben darfst, und Jesus weinte an einem Grab. Er lädt dich ein, mit ihm zu trauern, statt dich anzuklagen, um das Schreckliche zu erklären.
+   - Beleg: Johannes 11,35; 1. Thessalonicher 4,13–18.
+2. Der konkrete Unterschied zwischen einem tiefen Bedürfnis und einem Götzen.
+   - EN: It is not sinful to need affection, safety, rest or a meaningful role. Bring those needs to the Lord and seek wise help. The danger begins when we demand that a created thing secure our ultimate worth or allow it to govern our obedience to God.
+   - DE: Es ist keine Sünde, Zuneigung, Sicherheit, Ruhe oder eine sinnvolle Aufgabe zu brauchen. Bring diese Bedürfnisse zum Herrn und suche weise Hilfe. Die Gefahr beginnt dort, wo wir von etwas Geschaffenem verlangen, dass es unseren letzten Wert sichert, oder ihm erlauben, über unseren Gehorsam gegenüber Gott zu bestimmen.
+   - Beleg: Matthäus 6,31–33; 1. Timotheus 6,17.
+
+**Umfang:** Die Definitionen mit wiederholter Keller-Nennung lassen sich zusammenführen. Die biblischen Erzählungen verdienen den Raum, aber die Anwendung muss als Anwendung benannt sein. Die vorhandene Identitätsstudie wurde hier nicht geändert.
