@@ -367,3 +367,85 @@
 - Ein konkreter Schritt gegen Einsamkeit:
   - EN: Think of someone from your congregation who has become less visible. Send a message, offer a visit or invite that person to share a meal, without making it an obligation. A church in which the Spirit dwells makes room for those who cannot easily make their own way into its fellowship.
   - DE: Denke an jemanden aus deiner Gemeinde, den du in letzter Zeit seltener gesehen hast. Schreibe eine Nachricht, biete einen Besuch an oder lade den Menschen zum Essen ein, ohne daraus eine Verpflichtung zu machen. Eine Gemeinde, in der der Geist wohnt, macht Platz für Menschen, denen der Weg in die Gemeinschaft schwerfällt.
+
+## Teil 6 – Die Stadt, in der Gott wohnt
+### Gottes Wohnung bei den Menschen: Die Wohnung Gottes
+- Im Englischen steht: The word translated “dwelling place” is the Greek word for a tent, the word used for the tabernacle. […] The promise God repeated at Sinai, “I … will be your God, and you shall be my people” (Leviticus 26:12), is spoken a final time, and now nothing will ever break it.
+- Problem: Die Beobachtung ist richtig: skēnē ist das Zelt und in der griechischen Bibel die Stiftshütte; skēnōsei in Offenbarung 21,3 hebt das Wohnen hervor. Der Bundessatz wird hier in einer Weise aufgegriffen, die den endgültigen Zustand beschreibt. Bei der Formulierung «the whole Bible has been waiting for» wäre ein etwas weniger ausschliesslicher Ton sinnvoll (vgl. Teil 0). Die alttestamentliche Verheissung ist hier nicht ausgelöscht, sondern findet ihre endgültige Erfüllung. Einige griechische Textzeugen von Offenbarung 21,3 haben die Pluralform «Völker», andere den Singular; die gelieferte Elberfelder hat «Volk». Beide passen im Kontext zu den Erlösten aus den Nationen.
+- Beleg: 2. Mose 25,8–9 (LXX); 3. Mose 26,11–12; Hesekiel 37,26–28; Johannes 1,14; Offenbarung 7,9; 21,1–4.24–26.
+- Vorschlag EN: John describes God's dwelling with his people in language that recalls the tabernacle. The covenant promise reaches its enduring fulfilment among the redeemed from all nations: nothing will again disrupt their fellowship with God.
+- Vorschlag DE: Johannes beschreibt Gottes Wohnen bei seinem Volk mit Worten, die an die Stiftshütte erinnern. Die Bundesverheissung findet bei den Erlösten aus allen Völkern ihre bleibende Erfüllung. Nichts wird ihre Gemeinschaft mit Gott wieder zerstören.
+- Gewicht: kleiner Hinweis
+### Kein Tempel, weil Gott da ist: Was die Stadt bedeutet
+- Im Englischen steht: It is a cube of gold, like the Most Holy Place in Solomon’s temple, only vast. The whole of the new creation has become the Most Holy Place.
+- Problem: Offenbarung 21,16 beschreibt gleiche Länge, Breite und Höhe der Stadt; zusammen mit Gold und Gottes Gegenwart ist der Bezug zum würfelförmigen Allerheiligsten in 1. Könige 6,20 sehr stark. Johannes sagt aber nicht ausdrücklich, die gesamte neue Schöpfung sei das Allerheiligste. Die Stadt ist zugleich die Braut des Lammes, also ein Bild der Erlösten. Die Schlussfolgerung sollte als Bilddeutung ausgewiesen werden. Die Stadt hat ausserdem tatsächlich keine Tempelanlage, weil Gott und das Lamm ihr Tempel sind, nicht weil Gottes Gegenwart eine räumliche Begrenzung erfahren hätte.
+- Beleg: 1. Könige 6,20; Offenbarung 21,1–3.9–10.16–23; 22,3–5.
+- Vorschlag EN: The golden city, whose length, breadth and height are equal, recalls the Most Holy Place of Solomon's temple. The vision pictures what the former sanctuary foreshadowed: all God's redeemed people dwelling in his unhindered presence in the new creation.
+- Vorschlag DE: Die goldene Stadt, deren Länge, Breite und Höhe gleich sind, erinnert an das Allerheiligste des Tempels Salomos. Die Vision zeigt, worauf das frühere Heiligtum hinwies: Das ganze erlöste Volk Gottes wohnt in der neuen Schöpfung in seiner ungehinderten Gegenwart.
+- Gewicht: wichtig
+### Kein Tempel, weil Gott da ist: Der zukünftige Tempel
+- Im Englischen steht: This is why this commentary does not look for a rebuilt temple in Jerusalem.
+- Problem: Der Zusammenhang zeigt ausgezeichnet, warum Gottes endgültiger Wohnort kein Tempelgebäude ist. Er genügt allein aber nicht, um einen von anderen Auslegern vor diesem endgültigen Zustand erwarteten Tempel auszuschliessen. An dieser Stelle reicht ein knapper Rückverweis auf die ausführlich begründete Position in Teil 3. Der Standpunkt bleibt unverändert.
+- Beleg: Hebräer 8,13; 9,11–14.24–28; 10,11–18; Offenbarung 20–21; vgl. Teil 3.
+- Vorschlag EN: This is the goal to which all God's former sanctuaries pointed. Together with Hebrews' teaching on Christ's final sacrifice, it explains why we do not expect a new temple in Jerusalem (see Unit 3).
+- Vorschlag DE: Das ist das Ziel, auf das alle früheren Heiligtümer Gottes hinwiesen. Zusammen mit der Lehre des Hebräerbriefs über Christi endgültiges Opfer erklärt es, weshalb wir keinen neuen Tempel in Jerusalem erwarten (siehe Teil 3).
+- Gewicht: wichtig
+### Mehr als ein wiederhergestelltes Eden: Für zwei Menschen?
+- Im Englischen steht: Eden was a garden for two; this is a city for a multitude from every nation.
+- Problem: Tatsächlich lebten zunächst zwei Menschen in Eden, aber Gott hatte ihnen aufgetragen, fruchtbar zu sein und die Erde zu füllen. Der Garten war also nicht auf Dauer nur für zwei Menschen bestimmt. Der Kontrast zwischen dem Beginn mit einem Menschenpaar und der Vollendung mit einer unzählbaren Schar ist trotzdem hervorragend.
+- Beleg: 1. Mose 1,26–28; 2,8.15–25; Offenbarung 7,9–10; 21,24–26.
+- Vorschlag EN: In Eden the human family began with one man and one woman; in the new Jerusalem God's redeemed family is a multitude from every nation.
+- Vorschlag DE: In Eden begann die Menschheitsfamilie mit einem Mann und einer Frau. Im neuen Jerusalem ist Gottes erlöste Familie eine grosse Schar aus allen Völkern.
+- Gewicht: wichtig
+### Mehr als ein wiederhergestelltes Eden: Vollständigkeit der Hoffnung
+- Im Englischen steht: No longer will there be anything accursed […] those who are there are kept for ever.
+- Problem: Die Aufhebung des Fluchs ist ausdrücklich bezeugt, ebenso dass nichts Unreines in die Stadt kommt. Dass die Erlösten für immer bewahrt sind, ergibt sich aus dem Gesamtkontext der ewigen Herrschaft und des ewigen Lebens. Genesis 3 und Offenbarung 22 werden überzeugend verbunden. Doch die Stelle in Offenbarung 21,27 enthält zugleich eine Beschränkung: Zugang haben diejenigen, deren Namen im Lebensbuch des Lammes stehen. Die Warnung vor dem zweiten Tod in 21,8 gehört zu derselben Vision.
+- Beleg: Offenbarung 2,7; 20,10.14–15; 21,7–8.27; 22,3–5.14–15.
+- Vorschlag EN: No curse will remain and no impurity will enter. The redeemed, whose names are in the Lamb's book of life, will serve God and reign for ever. The same vision warns that those who reject God will not enter that city (Revelation 21:8, 27).
+- Vorschlag DE: Kein Fluch wird bleiben, und nichts Unreines wird eingehen. Die Erlösten, deren Namen im Lebensbuch des Lammes stehen, werden Gott dienen und für immer herrschen. Dieselbe Vision warnt davor, dass die Menschen, die Gott ablehnen, nicht in diese Stadt eingehen werden (Offenbarung 21,8.27).
+- Gewicht: wichtig
+### Wir werden Gottes Angesicht sehen: Wenige Worte
+- Im Englischen steht: The crown of it all is four words: “They will see his face”.
+- Problem: Bereits im Englischen sind es fünf Wörter (They / will / see / his / face). Die Elberfelder hat sechs Wörter einschliesslich «und» und des Subjekts «sie»: «und sie werden sein Angesicht sehen» (ohne «und» fünf). Eine Zahl lenkt unnötig von der Aussage ab. Im Deutschen steht daher «in wenigen Worten».
+- Beleg: Offenbarung 22,4; Wortzählung.
+- Vorschlag EN: At the heart of it all is this promise: they will see his face.
+- Vorschlag DE: Der Höhepunkt liegt in dieser Verheissung: Gottes Diener werden sein Angesicht sehen.
+- Gewicht: kleiner Hinweis
+### Wir werden Gottes Angesicht sehen: Die unmittelbare Schau
+- Im Englischen steht: “We shall be like him, because we shall see him as he is” (1 John 3:2). […] Heaven is not chiefly a place of pleasant rest, though it is restful. It is being with God.
+- Problem: Der theologische Mittelpunkt ist überzeugend. Dabei bedeutet die Christusähnlichkeit in 1. Johannes 3,2 nicht, dass wir zur Gottheit werden, und die Schau Gottes nicht, dass Geschöpfe das unendliche Wesen Gottes erschöpfend begreifen. Zudem sollte die Rede vom Himmel in diesem Schlusskapitel nicht die neue Erde und die leibliche Auferstehung in den Hintergrund rücken. Der endgültige Zustand ist das Leben der Erlösten in der erneuerten Schöpfung, nicht nur die Ruhe der Seelen im Himmel.
+- Beleg: 1. Korinther 13,12; 15,42–49; Philipper 3,20–21; 1. Johannes 3,2–3; Offenbarung 21,1–4.
+- Vorschlag EN: Our final hope is not merely a pleasant rest after death. With resurrected bodies we will live in God's renewed creation, made like Christ in holiness and freed from sin, seeing him without ever ceasing to be his creatures.
+- Vorschlag DE: Unsere endgültige Hoffnung ist nicht bloss eine angenehme Ruhe nach dem Tod. Mit auferwecktem Leib werden wir in Gottes erneuerter Schöpfung leben, Christus in seiner Heiligkeit ähnlich und von der Sünde befreit. Wir werden ihn sehen und doch immer seine Geschöpfe bleiben.
+- Gewicht: kleiner Hinweis
+### Hoffnung für heute: Sogleich beim Herrn
+- Im Englischen steht: Those who die in Christ go at once to be “at home with the Lord” (2 Corinthians 5:8), awaiting the resurrection and the new creation.
+- Problem: Das entspricht dem festen Standpunkt und ist im Zusammenhang von 2. Korinther 5,6–8 gut begründet. Paulus beschreibt zugleich seine Sehnsucht, überkleidet zu werden, nicht leiblos zu sein (Verse 1–5). Philipper 1,23 ist ein weiterer sehr klarer Beleg für das Sein bei Christus nach dem Tod. Beide Gedanken sollten zusammenbleiben, damit der vorläufige und der endgültige Zustand nicht verwechselt werden.
+- Beleg: 2. Korinther 5,1–8; Philipper 1,21–23; 1. Thessalonicher 4,13–18; 1. Korinther 15,51–54.
+- Vorschlag EN: Those who die in Christ are immediately at home with the Lord (2 Corinthians 5:8; Philippians 1:23). Yet even this precious fellowship awaits its completion when Christ raises the dead and his people live with him in the renewed creation.
+- Vorschlag DE: Wer in Christus stirbt, ist sogleich beim Herrn zu Hause (2. Korinther 5,8; Philipper 1,23). Doch selbst diese kostbare Gemeinschaft wartet auf ihre Vollendung, wenn Christus die Toten auferweckt und sein Volk mit ihm in der erneuerten Schöpfung lebt.
+- Gewicht: kleiner Hinweis
+### Hoffnung für heute: Die offene Einladung
+- Im Englischen steht: And for the one who has not yet come to Christ, it means the door stands open. The curtain is torn. The Lamb who is the temple of the city still says, “Come.”
+- Problem: Der Schluss ist einladend, aber das Wort der Einladung in Offenbarung 22,17 wird ausdrücklich dem Geist und der Braut sowie dem Hörenden zugeschrieben; Christus ist der, der zuvor sein Kommen verheisst. Das Zitat «Come» sollte daher nicht ohne nähere Erklärung als direktes Wort des Lammes ausgegeben werden. Die Warnung aus Offenbarung 21,8 und 27 fehlt vollständig. Gerade eine tröstliche Schlussbetrachtung muss deutlich sagen, dass nicht alle Menschen unabhängig von ihrem Verhältnis zu Christus in der Stadt leben werden. Die Warnung soll zur Gnade einladen, nicht den Trauernden durch Spekulationen über das Schicksal eines geliebten Menschen zusätzlich belasten.
+- Beleg: Offenbarung 21,6–8.27; 22,12–17.20; Johannes 6,37. In der Übersetzung steht ‹Komm› als beschriebene Einladung mit einfachen Anführungszeichen; für eine genaue Bibelstellenangabe muss der englische Satz entsprechend geändert werden.
+- Vorschlag EN: The invitation of the gospel is open now. The Spirit and the bride call the thirsty to come and take the water of life freely (Revelation 22:17). Do not presume that everyone will enter the city regardless of whether they come to Christ; Revelation 21:8 warns of the second death. Come to Christ in repentance and faith, trusting his promise not to cast out those who come to him.
+- Vorschlag DE: Die Einladung des Evangeliums gilt heute. Der Geist und die Braut rufen die Durstigen auf, zu kommen und das Wasser des Lebens umsonst zu nehmen (Offenbarung 22,17). Gehe nicht davon aus, dass alle Menschen in die Stadt eingehen, auch wenn sie nicht zu Christus kommen. Offenbarung 21,8 warnt vor dem zweiten Tod. Komm in Busse und Glauben zu Christus und vertraue seiner Verheissung, dass er niemanden hinauswerfen wird, der zu ihm kommt.
+- Gewicht: wichtig
+### Ein Beispiel: Mit Sterbenden sprechen
+- Im Englischen steht: She would sometimes read it to them near the end. […] Then she said, “So I’m not going away. I’m going home.”
+- Problem: Ein eindrückliches erfundenes Beispiel; als solches in der Übersetzung formuliert. Es ist aber wichtig, mit einem Menschen am Lebensende zunächst abzuklären, ob er diese Begleitung wünscht. Auch ein gläubiger Sterbender darf Angst oder Trauer empfinden und muss keine so ruhige Antwort geben. Die Wahrheit der Verheissung ist nicht von der Reaktion abhängig.
+- Beleg: Johannes 11,33–36; Römer 12,15; 1. Thessalonicher 4,13–18.
+- Vorschlag EN: When a patient welcomed it, the nurse sometimes read the passage aloud. One woman drew great comfort from it. Even patients who could not find words of peace were just as precious; the promise rests on Christ, not on a dying person's composure.
+- Vorschlag DE: Wenn ein Patient es wünschte, las die Pflegefachfrau den Abschnitt manchmal vor. Eine Frau fand darin grossen Trost. Auch Patienten, die keine Worte des Friedens fanden, waren ebenso kostbar. Die Verheissung gründet auf Christus, nicht auf der Gefasstheit eines sterbenden Menschen.
+- Gewicht: wichtig
+### Was hier fehlt
+- Trost ohne Zeitdruck:
+  - EN: Perhaps you have lost the person with whom you expected to grow old. God does not ask you to treat that loss as a small thing, and he has not set a timetable for your tears. Revelation 21:4 does not tell you to stop crying now; it promises that one day God himself will wipe away every tear. Until then, let other Christians weep with you.
+  - DE: Vielleicht hast du den Menschen verloren, mit dem du alt werden wolltest. Gott verlangt nicht, dass du diesen Verlust als Kleinigkeit behandelst, und er hat deinen Tränen keine Frist gesetzt. Offenbarung 21,4 fordert dich nicht auf, jetzt mit Weinen aufzuhören. Die Stelle verspricht, dass Gott selbst eines Tages jede Träne abwischen wird. Lass bis dahin andere Christen mit dir weinen.
+- Die Hoffnung leben:
+  - EN: God's future gives meaning to the ordinary things you do today. Caring for a neighbour, sharing a meal with someone who is alone and continuing to worship even in weakness are not wasted acts. They anticipate the life of God's people together, a life that he will bring to completion.
+  - DE: Gottes Zukunft gibt den gewöhnlichen Dingen, die du heute tust, Bedeutung. Dich um einen Nachbarn zu kümmern, mit einem einsamen Menschen zu essen und auch in deiner Schwachheit Gott anzubeten, ist nicht vergeblich. Darin leuchtet etwas vom gemeinsamen Leben des Volkes Gottes auf, das er vollenden wird.
+- Eine Einladung mit Ernst und Gnade:
+  - EN: The way into God's city cannot be bought, earned or opened by our own goodness. Jesus himself is the way to the Father. If you have not yet entrusted yourself to him, come as you are in repentance and faith; he offers the water of life freely.
+  - DE: Den Weg in Gottes Stadt kann man weder kaufen noch verdienen noch durch eigene Güte öffnen. Jesus selbst ist der Weg zum Vater. Wenn du dich ihm noch nicht anvertraut hast, komm in Busse und Glauben, so wie du bist. Er bietet dir das Wasser des Lebens umsonst an.
