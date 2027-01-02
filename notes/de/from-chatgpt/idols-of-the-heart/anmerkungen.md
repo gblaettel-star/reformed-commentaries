@@ -240,3 +240,64 @@
    - Beleg: 1. Johannes 1,9–2,2; Philipper 2,12–13.
 
 **Umfang:** Ich würde eher die Zahl der Fragen bzw. ihre Wiederholung am Ende reduzieren, nicht die hilfreiche Warnung vor zwanghafter Selbstprüfung. Die Formulierung mit dem Grund zum Weiterleben sollte unbedingt ersetzt werden. Keller ist hinsichtlich der Fragen und des Gefühlsmodells quellengeprüft; bei M’Cheyne ist der Brief mit Fundstelle durch eine zuverlässige Wiedergabe belegt.
+
+## Teil 4 – Götzen im Alltag
+
+### Es beginnt unmerklich / Drei einfache Fragen – Brad Bigney
+- Im Englischen steht: "The American pastor and biblical counsellor Brad Bigney has written a helpful book about this, Gospel Treason." Weiter wird seine Definition, die Ehekrise, der allmähliche Evangeliumsverlust, die drei Fragen und das wiederholte Chaos im Leben dargestellt.
+- Befund: Die wesentlichen Zuschreibungen sind bestätigt. In Gospel Treason, Einleitung, schildert Bigney die Schwierigkeiten seiner Ehe und die Erkenntnis, wie das Verlangen nach Anerkennung in der Gemeinde sein Verhalten gegenüber seiner Frau prägte (S. 13 der Buchpaginierung). In Kap. 1, S. 24, definiert er den Götzen entsprechend der Paraphrase. Die drei Fragen finden sich in genau dieser Reihenfolge im Studienführer des Autors, S. 4, sowie wieder in Kap. 8, S. 13, wo wiederkehrendes Beziehungschaos behandelt wird. Die fünf Gedanken im Abschnitt sind eine redaktionelle Zusammenfassung, keine Zitate der jeweiligen Kapitelüberschriften. Nicht jeden der fünf Sätze habe ich wörtlich im Buch verifiziert; sie sind inhaltlich mit dem geprüften Auszug und Studienführer vereinbar. Die deutsche Ausgabe heisst *Der Verrat am Evangelium durch unsere verborgenen Götzen*, 3L, 2020, ISBN 978-3-944799-07-0.
+- Beleg: https://downloads.3lverlag.de/kategorien/1723-e-book-der-verrat-am-evangelium-durch-unsere-verborgenen-goetzen.html ; https://store.faithlafayette.org/content/Gospel_Treason_Excerpt.pdf#page=15 und #page=26 ; https://bradbigney.com/wp-content/uploads/2022/01/gospel-treason-study-guide.pdf#page=4 und #page=13 .
+- Problem: Die ersten beiden Fragen richten sich auf die Bereitschaft zur Sünde, was eine hilfreichere Grenze als die Stärke von Gefühlen ist. Die dritte braucht die Unterscheidung zwischen einem Trost, der Gottes Platz einnimmt, und dem Trost, den Gott durch Freunde, Schlaf, Bewegung oder Musik schenkt. Auch ist nicht jede wiederkehrende Schwierigkeit ein Hinweis auf eigene Götzen. Die Vorlage sagt das erfreulicherweise bereits am Ende des Abschnitts ausdrücklich.
+- Vorschlag EN: The third question concerns turning to a gift as a substitute for God, not receiving the comfort he gives through ordinary means. These questions are prompts for honest reflection, not a scorecard of salvation.
+- Vorschlag DE: Die dritte Frage betrifft den Fall, dass wir eine Gabe an die Stelle Gottes setzen, nicht den Trost, den Gott uns durch gewöhnliche Mittel schenkt. Diese Fragen regen zur ehrlichen Selbstprüfung an, messen aber nicht unsere Rettung.
+- Gewicht: wichtig.
+
+### Meine Arbeit / Mein Sport – Psalm 127,2 und 1. Timotheus 4,8
+- Problem: Psalm 127 warnt vor mühevoller Arbeit ohne Gottes Segen, nicht vor der Arbeit an sich. Die hebräische Wendung am Schluss von Vers 2 wird unterschiedlich verstanden (Gott gibt seinem Geliebten Schlaf bzw. gibt ihm im Schlaf); die bereitgestellte Elberfelder gibt im Schlaf wieder, also nicht exakt die Aussage der ESV. Der Text ist keine Verheissung, jeder Gläubige werde ohne Schlafprobleme leben. In 1. Timotheus 4,8 ist die körperliche Übung begrenzt nützlich im Vergleich zur Gottseligkeit; die Deutung reicht von körperlichem Training bis zu im Kontext diskutierten asketischen Übungen. In beiden Fällen sind körperliche Betätigung und Erholung kein Hindernis für Heiligung. Die Unterscheidung bei Menschen, die aus Not viel arbeiten müssen, und der Rat zur ärztlichen Abklärung bei zwanghaftem Sport oder gestörtem Essen sind gut.
+- Beleg: Psalm 127,1–2; 1. Timotheus 4,1–10.
+- Vorschlag EN: Our work depends on God’s blessing, and our bodies are his gifts. Spiritual devotion has a promise that bodily training cannot give, yet we may gratefully care for our bodies and take rest. If exercise or eating has become compulsive, seek trusted pastoral support and timely medical care.
+- Vorschlag DE: Unsere Arbeit ist von Gottes Segen abhängig, und unser Körper ist seine Gabe. Ein gottesfürchtiges Leben hat eine Verheissung, die körperliches Training nicht geben kann. Und doch dürfen wir dankbar für unseren Körper sorgen und ruhen. Wenn Essen oder Bewegung zum Zwang geworden sind, suche vertrauenswürdige seelsorgerliche Unterstützung und zeitnah ärztliche Hilfe.
+- Gewicht: wichtig.
+
+### Meine Ehe – Sicherheit bei Gewalt
+- Im Englischen steht: "If your husband or wife hits you, threatens you or controls you, it is not an idol to want to be safe. … Get to a safe place, tell someone you trust, and report it to the police as soon as you can do so safely."
+- Befund: Dieser Absatz ist sehr wertvoll und sollte keinesfalls abgeschwächt werden. 1. Mose 2,18 steht zunächst bei der Schaffung der Frau als Gegenüber für Adam und darf nicht so gelesen werden, als sei jedes unverheiratete Leben unvollständig (1. Korinther 7,7–8.32–35). Im Missbrauchsabschnitt könnte klarer gesagt werden: Der Täter trägt Verantwortung für seine Gewalt; die Aufforderungen zur Selbstprüfung und zum Gespräch mit dem Ehepartner gelten nicht unbesehen in einer Gewaltbeziehung. Sicherheit geht vor; bei unmittelbarer Gefahr Notruf. Ein vertrauenswürdiger Mensch ausserhalb des Kontrollbereichs, Polizei und professionelle Opferhilfe können helfen. Keine Konfrontation mit einem Täter empfehlen, wenn dadurch Gefahr entsteht.
+- Beleg: Psalm 82,3–4; Römer 13,1–4; Epheser 5,25–29; 1. Korinther 7,7–8.
+- Vorschlag EN: If your spouse is violent, threatening or controlling, your safety comes first. Their abuse is their responsibility, not evidence that you have made marriage an idol. Do not confront them or start a vulnerable conversation if it would put you in danger. Seek a safe place and trusted help, contact the police or a domestic abuse service, and call emergency services if you are in immediate danger.
+- Vorschlag DE: Wenn dein Ehepartner gewalttätig ist, dich bedroht oder kontrolliert, hat deine Sicherheit Vorrang. Für den Missbrauch trägt er die Verantwortung. Er ist kein Hinweis darauf, dass du aus der Ehe einen Götzen gemacht hast. Konfrontiere ihn nicht und suche kein verletzliches Gespräch, wenn dich das in Gefahr bringt. Suche einen sicheren Ort und vertrauenswürdige Hilfe, wende dich an die Polizei oder eine Opferberatungsstelle. Bei unmittelbarer Gefahr ruf den Notruf an.
+- Gewicht: sehr wichtig.
+
+### Meine Kinder – Matthäus 10,37
+- Im Englischen steht: "He does not mean that we should love our children less. We are to love him most, and then we love our children better too."
+- Problem: Als Erklärung, dass Jesus nicht zu liebloser Vernachlässigung der Kinder ruft, sehr gut. Allerdings spricht Matthäus 10,34–39 vom realen Konflikt der Loyalitäten, der Familien entzweien kann; die Vorrangstellung Jesu kann echte Verluste und Entscheidungen kosten. Die Anwendung darf nicht suggerieren, jede familiäre Beziehung werde durch rechten Glauben automatisch harmonischer.
+- Beleg: Matthäus 10,34–39; 15,3–6; Epheser 6,4.
+- Vorschlag EN: Jesus claims our highest allegiance, even when following him brings conflict within a family. This is not permission to neglect our children. Loving Christ first teaches us to love them faithfully rather than using them to secure our worth.
+- Vorschlag DE: Jesus beansprucht unsere höchste Treue, auch wenn die Nachfolge Konflikte in der Familie mit sich bringt. Das ist keine Erlaubnis, unsere Kinder zu vernachlässigen. Wenn wir Christus zuerst lieben, lernen wir, sie treu zu lieben, statt durch sie unseren eigenen Wert zu sichern.
+- Gewicht: wichtig.
+
+### Meine Bibelkenntnis – Johannes 5,39 und 1. Korinther 8,1
+- Im Englischen steht: "You search the Scriptures because you think that in them you have eternal life … yet you refuse to come to me."
+- Problem: Die griechische Verbform ἐραυνᾶτε ist sowohl als Indikativ (ihr erforscht) als auch als Imperativ (erforscht!) möglich. Der Zusammenhang des folgenden ihr wollt nicht zu mir kommen unterstützt die Feststellung, welche in der Vorlage und der gelieferten Elberfelder gewählt wurde. Jesus kritisiert nicht gründliches Forschen, sondern die Weigerung, aus dem Zeugnis der Schrift zu ihm zu kommen. 1. Korinther 8,1 richtet sich gegen eine Erkenntnis, die den Schwachen beim Streit um Götzenopfer schadet, nicht gegen Erkenntnis an sich.
+- Beleg: Johannes 5,31–47; 1. Korinther 8,1–13; Apostelgeschichte 17,11.
+- Vorschlag EN: Jesus’ hearers searched the Scriptures, yet refused to come to the one of whom they testify. Careful study is good; knowledge that remains proud and loveless misses its purpose.
+- Vorschlag DE: Jesu Zuhörer erforschten die Schriften und weigerten sich doch, zu dem zu kommen, von dem sie zeugen. Sorgfältiges Studium ist gut. Erkenntnis, die stolz und lieblos bleibt, verfehlt jedoch ihr Ziel.
+- Gewicht: kleiner Hinweis.
+
+### Mein Dienst – Lukas 10,20
+- Im Englischen steht: "The seventy-two disciples came back full of joy … Our service may end one day. Our names remain written there."
+- Befund: Die Aussage über die Freude an Gottes Rettung statt an der Macht des Dienstes ist ausgezeichnet. Lukas 10,1.17 hat die bekannte Textvariante siebzig/zweiundsiebzig. Die zugrunde gelegte Elberfelder 1905 dürfte siebzig lesen; die Vorlage folgt der ESV. Die mit Christus Verbundenen bleiben bewahrt, aber die Tatsache einer erfolgreichen geistlichen Tätigkeit allein beweist keine Rettung (Matthäus 7,22–23).
+- Beleg: Lukas 10,1.17–20; Matthäus 7,21–23; Johannes 10,28–29.
+- Vorschlag EN: The disciples returned rejoicing that their ministry had succeeded. Jesus directed their joy to God’s saving grace rather than to the results of their ministry.
+- Vorschlag DE: Die Jünger kehrten voller Freude über ihren gelungenen Dienst zurück. Jesus richtete ihre Freude auf Gottes rettende Gnade statt auf die Ergebnisse ihres Dienstes.
+- Gewicht: kleiner Hinweis. Bis zur redaktionellen Entscheidung bleibt die Zahl aus dem Englischen erhalten.
+
+### Was hier fehlt
+1. Die Fragen freiwillig und begrenzt anwenden.
+   - EN: Choose just one area, and reflect on it briefly with God. If you tend to question every motive, it may be better to discuss it with a trusted pastor or counsellor rather than repeat the questions alone. Your standing in Christ is not measured by your answers.
+   - DE: Wähle nur einen Bereich aus und denke kurz vor Gott darüber nach. Wenn du dazu neigst, jeden Beweggrund infrage zu stellen, besprich den Bereich lieber mit einem vertrauenswürdigen Pastor oder Seelsorger, statt die Fragen allein ständig zu wiederholen. Deine Stellung in Christus bemisst sich nicht an deinen Antworten.
+2. Wenn andere Menschen etwas von dir fordern.
+   - EN: You do not have to satisfy every demand made by another person, even a family member or fellow believer. A loving boundary may help you serve God and your neighbour faithfully. Seek wise support when you cannot tell the difference between a selfish refusal and a necessary limit.
+   - DE: Du musst nicht jede Forderung eines anderen erfüllen, auch nicht die eines Familienmitglieds oder Mitgläubigen. Eine liebevoll gesetzte Grenze kann dir helfen, Gott und dem Nächsten treu zu dienen. Suche weisen Rat, wenn du nicht unterscheiden kannst, ob du aus Selbstsucht ablehnst oder eine notwendige Grenze setzt.
+   - Beleg: Galater 6,2.5; Markus 1,35–38.
+
+**Umfang:** Der Teil ist deutlich länger als die anderen, aber seine wiederkehrende Form Gabe/Götze/erster Schritt trägt den Leser gut. Die Bigney-Einleitung mit fünf Gedanken könnte leicht gestrafft werden, weil die vorigen Teile einiges bereits erklärt haben. Die praktischen Abschnitte und Schutzsätze unbedingt behalten. Deutscher Buchtitel belegt; die drei Fragen sind in Bigneys eigenem Studienführer nachgewiesen.
