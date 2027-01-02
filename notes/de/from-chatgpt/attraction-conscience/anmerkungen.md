@@ -101,3 +101,53 @@
 - DE: Manche Menschen empfinden wenig oder keine Anziehung. Das ist kein geistlicher Mangel. Jeder Mensch trägt Gottes Bild, unabhängig davon, wie anziehend ihn andere finden.
 
 - Umfang: Das Hohelied und die Ehe nur so weit behandeln, wie es das positive Verhältnis zur Schönheit erfordert; Einzelheiten zur Sexualethik gehören in ‹Sexualität, wie Gott sie gedacht hat›.
+
+## Teil 3 – Was Jesus wirklich verbietet
+
+### ‹Looking with lustful intent›
+- Im Englischen steht: “The Greek phrase means looking in order to desire her, looking with a view to wanting her.”
+- Beleg: Matthäus 5,28: πρὸς τὸ ἐπιθυμῆσαι αὐτήν (pros to epithymēsai autēn). Die Konstruktion πρὸς τό + Infinitiv bezeichnet häufig Absicht, kann aber auch die Folge bzw. Ausrichtung einer Handlung ausdrücken. 2. Mose 20,17 LXX gebraucht ebenfalls ἐπιθυμέω. Das Verb kann an anderer Stelle auch einen guten Wunsch bezeichnen (Lukas 22,15).
+- Problem: Die Zwecklesart ist stark und entspricht Elberfelder 1905. Man sollte sie aber nicht als die einzig mögliche grammatische Lesart oder als Beweis, dass ein bewusst gefasster Plan Voraussetzung für jedes sündige Begehren sei, darstellen. Auch Jesu Zuhörerschaft war nicht nachweislich ausschliesslich männlich (Matthäus 5,1; 7,28).
+- EN: “The phrase is naturally read as looking with a view to desiring her, or looking so as to desire her. Jesus’ choice of verb recalls the commandment against coveting a neighbour’s wife. His concern is not merely the physical act of looking but the coveting heart that the look expresses or fosters.”
+- DE: Der Ausdruck lässt sich gut als Hinschauen, um sie zu begehren, oder als Hinschauen, das zur Begierde führt, verstehen. Jesu Wortwahl erinnert an das Gebot, die Frau des Nächsten nicht zu begehren. Ihm geht es nicht bloss um den äusseren Blick, sondern um das begehrende Herz, das sich darin zeigt oder dadurch genährt wird.
+- Gewicht: wichtig.
+
+### ‹The look that dwells›
+- Im Englischen steht: “The word is gaze.” / “He kept looking.”
+- Problem: Das hebräische Verb in Hiob 31,1 (Hitpolel von בין, sich etwas aufmerksam ansehen/betrachten) umfasst bewusste Aufmerksamkeit, nicht zwingend einen langen Blick. 2. Samuel 11,2–4 nennt kein Starren; es nennt Sehen, Erkundigen und Holenlassen. Das Machtgefälle zwischen König und Untertanin und Nathans ausschliessliche Anklage Davids sind wichtig. Bathsebas Einverständnis oder Mitschuld wird nicht berichtet.
+- EN: “Job covenanted not to look upon a young woman with the kind of attention that would violate his integrity. David’s story tells us that he saw Bathsheba, inquired about her, and sent for her although he knew she was married. It does not tell us how long he looked. David abused his royal power; Scripture holds him responsible for taking Uriah’s wife (2 Samuel 12:9).”
+- DE: Hiob schloss einen Bund, eine junge Frau nicht mit einem Blick zu betrachten, der seine Lauterkeit verletzen würde. Von David erfahren wir, dass er Bathseba sah, sich nach ihr erkundigte und sie holen liess, obwohl er wusste, dass sie verheiratet war. Die Schrift sagt nicht, wie lange er hinschaute. David missbrauchte seine königliche Macht. Die Schrift macht ihn dafür verantwortlich, dass er Urijas Frau nahm (2. Samuel 12,9).
+- Gewicht: wichtig. In der deutschen Übersetzung die wörtliche Elberfelder-Fassung bewahrt.
+
+### ‹Desire conceived›
+- Im Englischen steht: “Conception is the moment we welcome it, agree with it and let it grow.”
+- Problem: Jakobus nennt den Ursprung in der eigenen Lust; das Empfangen und Gebären ist ein Bild für deren Entwicklung zur Sünde und schliesslich zum Tod. Er definiert nicht den genauen psychologischen Moment der Zustimmung und erklärt damit nicht alle vorherigen Regungen für unschuldig.
+- EN: “James pictures our own desire luring us and, when it conceives, bringing forth sin. Welcoming and nourishing a forbidden desire makes this progression visible. We must not read the image as a declaration that every earlier movement of corrupt desire is innocent.”
+- DE: Jakobus zeichnet das Bild unserer eigenen Begierde, die uns lockt und, wenn sie empfangen hat, Sünde gebiert. Wenn wir eine verbotene Begierde willkommen heissen und nähren, wird diese Entwicklung sichtbar. Das Bild erklärt nicht jede frühere Regung der verdorbenen Begierde für unschuldig.
+- Gewicht: wichtig.
+
+### Luther zugeschriebenes Vogelwort
+- Befund: Die genaue Stelle bei Luther ist nicht verlässlich nachgewiesen. Die vorsichtige Zuschreibung ist besser als eine ungesicherte direkte Quellenangabe, aber entbehrlich.
+- EN: “An old saying puts it memorably: you cannot stop birds from flying over your head, but you can keep them from nesting there.”
+- DE: Ein altes Sprichwort drückt es einprägsam aus: Du kannst nicht verhindern, dass Vögel über deinen Kopf fliegen. Aber du kannst verhindern, dass sie dort ein Nest bauen.
+- Gewicht: kleiner Hinweis.
+
+### ‹A disputed question›
+- Beleg: Trient, 5. Sitzung, Dekret über die Erbsünde, Nr. 5; Katechismus der katholischen Kirche §§1264, 2515 ([Taufe](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_1/vii_the_grace_of_baptism.html), [Begehren](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_9/the_ninth_commandment.html)); Westminster 6,5; [Londoner Bekenntnis 1677/1689, 6,5](https://baptistconfession.org/lbcf1677/6.5); John Wesley, [Sermon 40, Christian Perfection](https://gcd.whdl.org/sites/default/files/resource/book/EN_John_Wesley_040_christian_perfection.htm?language=en).
+- Problem: Die katholische Darstellung ist im Kern richtig, sollte aber die fortbestehende Pflicht zum Widerstand aus Gnade und den Unterschied zwischen Sünde im eigentlichen Sinn und Neigung zur Sünde erwähnen. Wesley leugnet nicht, dass Christen weiterhin versucht werden; manche Heiligungstraditionen unterscheiden willentliche Übertretung, unwillkürliche Schwachheit und vollkommene Liebe. Vor allem muss die eigene Sicht ausdrücklich die ersten tatsächlichen sündigen Regungen benennen, nicht nur die verderbte Natur. Die anschliessende praktische Anwendung darf keine lückenlose Inventur aller flüchtigen Gedanken verlangen.
+- EN: “Roman Catholic teaching distinguishes the inclination remaining after baptism from sin properly so called; believers must resist that inclination by grace rather than consent to it. The Reformed confessions, including the Second London Baptist Confession (6.5), identify both remaining corruption and its first wrong motions as sin, pardoned and mortified through Christ. Some Wesleyan and holiness traditions hope for a deeper freedom from inward sin in this life while still recognising temptation and human frailty.”
+- DE: Die römisch-katholische Lehre unterscheidet die nach der Taufe verbleibende Neigung zur Sünde von der Sünde im eigentlichen Sinn. Die Gläubigen sollen dieser Neigung aus Gnade widerstehen, statt ihr zuzustimmen. Die reformierten Bekenntnisse, einschliesslich des Zweiten Londoner Bekenntnisses (6,5), bezeichnen sowohl die verbleibende Verderbnis als auch ihre ersten falschen Regungen als Sünde, die durch Christus vergeben und getötet wird. Manche wesleyanische und andere Heiligungstraditionen erhoffen sich schon in diesem Leben eine weitergehende Befreiung von innerer Sünde, rechnen aber weiterhin mit Versuchung und menschlicher Schwachheit.
+- EN (own view): “Recognising beauty and experiencing an unwelcome thought are not in themselves sinful desires. When a forbidden desire actually arises in our heart, even before deliberate consent, it is sin. Christ’s pardon covers it completely. Turn from what you know to be wrong, trust him, and resist the deliberate cultivation of desire that Jesus condemns. You need not investigate every uncertain impression to establish that you have confessed enough.”
+- DE (eigene Sicht): Schönheit wahrzunehmen und einen ungewollten Gedanken zu erleben ist an sich noch keine sündige Begierde. Wenn aber tatsächlich ein verbotener Wunsch aus unserem Herzen aufsteigt, ist auch das Sünde, selbst vor der bewussten Zustimmung. Christi Vergebung schliesst sie vollständig ein. Wende dich von dem ab, was du als Sünde erkennst, vertraue Christus und widerstehe dem bewussten Nähren der Begierde, das Jesus verurteilt. Du musst nicht jede ungewisse Empfindung untersuchen, um sicherzustellen, dass du genug bekannt hast.
+- Gewicht: wichtig.
+
+### ‹An example›
+- Problem: Ein zweiter Blick ist nicht notwendig begehrlich (z.B. zur Begrüssung). Das Ausmass des Leidens beweist nicht unmittelbar die Liebe zur Ehefrau; es kann auch zwanghafte Angst sein.
+- EN: “When you looked again, if you did, was it in order to cultivate a forbidden desire? What you describe sounds like noticing, not coveting. Your distress deserves care, but it is not a reliable verdict on your faithfulness.”
+- DE: Falls du noch einmal hingeschaut hast: Wolltest du damit eine verbotene Begierde nähren? Was du beschreibst, klingt nach einem Bemerken, nicht nach einem Begehren. Deine Not verdient Beachtung, aber sie ist kein verlässliches Urteil über deine Treue.
+- Gewicht: wichtig.
+
+### Was hier fehlt
+- EN: “A glance is not sinful merely because it is the second one, and a first glance is not necessarily innocent merely because it is the first. Jesus directs our attention to the heart. Treat people with respect rather than trying to count the seconds for which you may look at them.”
+- DE: Ein Blick ist nicht schon deshalb sündig, weil es der zweite ist, und ein erster Blick ist nicht allein deshalb unschuldig, weil es der erste ist. Jesus lenkt unsere Aufmerksamkeit auf das Herz. Begegne Menschen mit Respekt, statt die Sekunden zu zählen, die du sie ansehen darfst.
+- Umfang: Die Vogelnest-Metapher ist einprägsam, aber die genaue Unterscheidung aus Jakobus und dem Bekenntnis sollte den grösseren Raum erhalten. Das Kapitel über den Ablauf der Versuchung in der Schwesterstudie nicht nochmals vollständig entfalten.
