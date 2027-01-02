@@ -257,3 +257,62 @@
 - Die bereits geschenkte Rechtfertigung und die noch ausstehende leibliche Erlösung unterscheiden.
   - EN: Our hope does not rest on whether we can feel the future age in the present. God has declared those who trust Christ righteous, and his Spirit is the pledge of what is still to come. We await not a better verdict than the one Christ has won, but the resurrection and glory in which his saving work will be fully displayed.
   - DE: Unsere Hoffnung hängt nicht davon ab, ob wir das kommende Zeitalter schon jetzt spüren können. Gott hat alle, die Christus vertrauen, gerecht gesprochen, und sein Geist ist das Unterpfand dessen, was noch kommt. Wir warten nicht auf ein besseres Urteil als das, welches Christus für uns erwirkt hat, sondern auf die Auferstehung und Herrlichkeit, in der sein rettendes Werk voll sichtbar sein wird.
+
+## Teil 4 – Die Ethik des Reiches Gottes
+
+### Keine Leiter nach oben, sondern ein Bild des neuen Lebens
+- Im Englischen steht: In Matthew 5–7, Jesus is not teaching a new law by which people earn their way into the kingdom. He is describing the life that flows from those who have already received the kingdom as grace.
+- Problem: Die Zurückweisung eines verdienstlichen Zugangs zum Reich ist richtig. Jesus gibt aber wirkliche Gebote und spricht mit messianischer Autorität über die Erfüllung des Gesetzes. Andere Ausleger sprechen deshalb vom Gesetz des Messias oder der Ethik des neuen Bundes, ohne darin einen Weg der Werkgerechtigkeit zu sehen. Der Ernst seiner Warnungen darf durch die Feststellung, er beschreibe nur bereits Gerettete, nicht abgeschwächt werden.
+- Beleg: Matthäus 5,17–20; 7,21–27; 28,18–20; 1. Korinther 9,21; Galater 6,2.
+- Vorschlag EN: Jesus does not offer a new way of earning salvation by law-keeping. As the Messiah he fulfils the law and teaches authoritatively how the people of his kingdom must live. His commands expose our need of grace and describe the obedience that grows out of receiving his kingdom.
+- Vorschlag DE: Jesus eröffnet keinen neuen Weg, sich das Heil durch das Halten des Gesetzes zu verdienen. Als Messias erfüllt er das Gesetz und lehrt mit Vollmacht, wie die Menschen seines Reiches leben sollen. Seine Gebote zeigen uns, wie sehr wir Gnade brauchen, und beschreiben den Gehorsam, der daraus erwächst, dass wir sein Reich empfangen haben.
+- Gewicht: wichtig
+
+### Glückselig sind die Armen im Geist
+- Im Englischen steht: The word for poor means destitute, bankrupt, without resources. ... The self-sufficient and the morally impressive stand outside. The desperate and the broken receive it as a gift.
+- Problem: Das griechische Wort ptōchos bezeichnet oft einen sehr armen, bedürftigen Menschen, der auf Hilfe angewiesen ist; nicht jede Verwendung bedeutet absolute Mittellosigkeit und ‹bankrupt› ist eine Anwendung, keine feste lexikalische Bedeutung. Das zusätzliche ‹im Geist› beschreibt die Stellung vor Gott. Die Seligpreisung verheisst Gottes Reich nicht jedem Verzweifelten allein aufgrund seiner emotionalen Verfassung, und moralisches Leben schliesst niemanden an sich vom Reich aus. Falsches Vertrauen in die eigene Gerechtigkeit ist das Problem.
+- Beleg: Matthäus 5,3; Jesaja 57,15; 66,2; Lukas 18,9–14. Lexikalisch: Strong/Thayer, πτωχός, G4434, https://www.blueletterbible.org/lexicon/g4434/lxx/lxx/
+- Vorschlag EN: The word often describes a poor person who depends on the help of others. The poor in spirit know their own need before God and depend on his mercy, rather than trusting in their own righteousness. The kingdom is God's gracious gift to such people, not a reward for their achievements.
+- Vorschlag DE: Das Wort bezeichnet oft einen armen Menschen, der auf die Hilfe anderer angewiesen ist. Die Armen im Geist wissen um ihre Bedürftigkeit vor Gott und verlassen sich auf sein Erbarmen statt auf ihre eigene Gerechtigkeit. Ihnen schenkt Gott sein Reich aus Gnade, nicht als Lohn für ihre Leistungen.
+- Gewicht: wichtig
+
+### Eine tiefere Gerechtigkeit
+- Im Englischen steht: Pharisaic righteousness was external, performance-based and aimed at an audience: giving, praying and fasting to be seen (Matthew 6:1–18).
+- Problem: Jesus tadelt äusserliche Selbstdarstellung scharf. Matthäus 6,1–18 spricht von Heuchlern und nennt die Pharisäer nicht ausdrücklich. Pharisäer waren eine vielfältige jüdische Bewegung, deren Streben nach Heiligkeit und genauer Gesetzesobservanz nicht in jedem Einzelfall blosse Heuchelei war. Matthäus 5,20 fordert tatsächlich eine umfassendere gelebte Gerechtigkeit. Die Auslegung im Licht geschenkter Rechtfertigung ist reformiert gut begründbar, doch die geschenkte Stellung darf nicht an die Stelle des ausdrücklich geforderten Gehorsams treten.
+- Beleg: Matthäus 5,20–48; 6,1–18; 23,2–3.23–28; Lukas 18,9–14; Johannes 3,1–21; Römer 3,21–26.
+- Vorschlag EN: The Pharisees were renowned for their care in observing the law. Jesus condemns a righteousness which consists in outward performance while neglecting the heart and seeks the praise of people rather than God. He calls his disciples to genuine, lived righteousness, arising from hearts renewed by grace; this obedience is not the ground of their justification.
+- Vorschlag DE: Die Pharisäer waren dafür bekannt, dass sie sorgfältig auf das Einhalten des Gesetzes achteten. Jesus verurteilt eine Gerechtigkeit, die sich auf äussere Leistungen beschränkt, das Herz vernachlässigt und den Beifall der Menschen statt Gottes Anerkennung sucht. Er ruft seine Jünger zu einer echten, gelebten Gerechtigkeit, die aus einem durch die Gnade erneuerten Herzen wächst. Dieser Gehorsam ist nicht die Grundlage ihrer Rechtfertigung.
+- Gewicht: wichtig
+
+### Ihr habt gehört – ich aber sage euch
+- Im Englischen steht: Six times Jesus says, “You have heard that it was said… But I say to you.” ... He is revealing its true intent, which was always the heart.
+- Problem: Matthäus 5,21–48 enthält tatsächlich sechs sogenannte Antithesen, aber nicht alle beginnen identisch. In Vers 31 ist die Einleitung verkürzt. Die sechs Abschnitte handeln von Mord, Ehebruch, Scheidung, Eiden, Vergeltung und Feindesliebe. Jesus legt Gottes Gesetz nicht nur gegen falsche Traditionen aus, sondern erfüllt es als Messias und spricht selbst mit Vollmacht. Die zitierte Elberfelder 1905 hat bei 5,44 zudem einen längeren Wortlaut als die englische Vorlage aufgrund einer anderen Textgrundlage; ich habe den bereitgestellten Wortlaut übernommen.
+- Beleg: Matthäus 5,21–48, besonders Verse 21, 27, 31, 33, 38 und 43; 5,17; 7,28–29.
+- Vorschlag EN: In six successive examples Jesus contrasts what his hearers had been taught with his own authoritative teaching. He exposes the sin of the heart, corrects misunderstandings and shows the full demands of God's will in the light of the kingdom he brings.
+- Vorschlag DE: In sechs aufeinanderfolgenden Beispielen stellt Jesus dem, was seine Hörer gelernt hatten, seine eigene vollmächtige Lehre gegenüber. Er deckt die Sünde im Herzen auf, korrigiert Missverständnisse und zeigt im Licht des Reiches, das er bringt, den ganzen Anspruch von Gottes Willen.
+- Gewicht: kleiner Hinweis
+
+### Ihr habt gehört – ich aber sage euch – Christi Gehorsam
+- Im Englischen steht: Only Christ has fulfilled it, perfectly and in our place, and his obedience is counted as ours (Romans 5:19).
+- Problem: Der Vers ist tatsächlich ein sehr wichtiger Beleg der reformierten Rechtfertigungslehre. Paulus stellt Adams Ungehorsam und Christi Gehorsam als das Handeln der beiden repräsentativen Häupter gegenüber. Aus dem Vers folgt nicht isoliert, dass jedes einzelne Gebot der Bergpredigt als einzelne Leistung zugerechnet wird. Richtig ist die Zurechnung Christi ganzen Gehorsams einschliesslich seines stellvertretenden Todes (Bekenntnis von 1689, Kap. 11.1). Es ist hilfreich, daneben zu sagen, dass Christen durch den Geist wirklich zu einem gerechten Leben berufen sind.
+- Beleg: Römer 5,12–21; 2. Korinther 5,21; Philipper 3,9; 1. Johannes 1,8–2,2.
+- Vorschlag EN: Christ alone was perfectly obedient, and by his obedience, culminating in his sacrificial death, those who belong to him are counted righteous before God. His Spirit also enables us to begin obeying his commands. We are not justified by that obedience, but it is the fruit of his saving work in us.
+- Vorschlag DE: Christus allein war vollkommen gehorsam. Durch seinen Gehorsam, der in seinem Opfertod gipfelte, gelten alle, die zu ihm gehören, vor Gott als gerecht. Sein Geist befähigt auch uns, seinen Geboten zunehmend zu gehorchen. Wir werden nicht durch diesen Gehorsam gerecht gesprochen, doch er ist die Frucht seines rettenden Wirkens in uns.
+- Gewicht: wichtig
+
+### Das Gesetz als Wegweiser für das Leben im Reich
+- Im Englischen steht: What the Reformers called the “third use” of the law (the law as a guide for Christian living) flows from this. Calvin saw the law ... as a map of kingdom life.
+- Problem: Inhaltlich stimmt dies mit Calvin (Institutio II.7.12–13) und dem Bekenntnis von 1689 (19.5–7) überein. Es ist jedoch wichtig, speziell vom bleibenden Moralgesetz zu sprechen. Zeremonialgesetze sind erfüllt, die israelitischen Gerichtsgesetze als solche nicht für die Gemeinde verbindlich; christlicher Gehorsam steht unter der Gnade. John Stotts Werktitel und sein Anliegen einer sichtbaren christlichen Gegenkultur sind bestätigt; die genaue Formulierung im Englischen ist eine gute Zusammenfassung, kein direktes Zitat.
+- Beleg: Calvin, Institutio II.7.12–13; Bekenntnis von 1689, Kap. 19.3–7; John Stott, The Message of the Sermon on the Mount, https://ivpbooks.com/the-message-of-the-sermon-on-the-mount
+- Vorschlag EN: The Reformers taught that God's moral law guides the life of believers, while they are not under the ceremonial or national judicial laws of ancient Israel as a covenant. We obey God's commands as people saved by grace, not as people trying to be justified by keeping them.
+- Vorschlag DE: Die Reformatoren lehrten, dass Gottes Moralgesetz das Leben der Gläubigen leitet, während diese nicht unter den Zeremonialgesetzen und den nationalen Gerichtsgesetzen des alten Israel als Bundesordnung stehen. Wir gehorchen Gottes Geboten als Menschen, die aus Gnade gerettet worden sind, nicht als Menschen, die durch das Halten dieser Gebote gerecht gesprochen werden möchten.
+- Gewicht: kleiner Hinweis
+
+### Was hier fehlt
+- Die Bergpredigt darf angesichts ihrer schweren Forderungen nicht nur als Beschreibung eines schönen Lebens stehen bleiben. Sie ruft auch zu konkreter Umkehr.
+  - EN: When Jesus' teaching exposes anger, lust or hypocrisy in us, we need not hide behind a profession of faith. We can confess what is wrong, seek reconciliation and make practical changes with the Spirit's help. Grace does not make the King's commands optional; it gives us a new reason and power to obey him.
+  - DE: Wenn Jesu Lehre Zorn, Begierde oder Heuchelei in uns aufdeckt, müssen wir uns nicht hinter einem Glaubensbekenntnis verstecken. Wir dürfen bekennen, was falsch war, Versöhnung suchen und mit der Hilfe des Geistes konkrete Dinge verändern. Die Gnade macht die Gebote des Königs nicht unverbindlich. Sie gibt uns einen neuen Grund und die Kraft, ihm zu gehorchen.
+- Für Menschen, die unter einem Feind oder Missbrauch leiden, braucht die Anwendung von Feindesliebe eine Grenze.
+  - EN: Loving an enemy does not mean approving wrongdoing or allowing someone to continue harming you. You can pray for someone who has wronged you while seeking safety, setting appropriate boundaries and reporting serious wrongdoing. The King we follow loves righteousness as well as mercy.
+  - DE: Einen Feind zu lieben bedeutet nicht, sein Unrecht gutzuheissen oder zuzulassen, dass jemand dir weiterhin Schaden zufügt. Du kannst für einen Menschen beten, der dir Unrecht getan hat, und gleichzeitig Schutz suchen, angemessene Grenzen setzen und schweres Unrecht melden. Der König, dem wir folgen, liebt die Gerechtigkeit ebenso wie die Barmherzigkeit.
+
