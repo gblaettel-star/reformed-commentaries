@@ -41,13 +41,20 @@ The real folder is `~/Documents/commentaries/unified.nosync`, and `unified` is a
 Garry's aim: the best commentary there is, explaining every verse clearly and in a way that can be defended.
 Every note should draw its reading from the text, give the strongest other view fairly, and land clearly on what it holds and why.
 
+**Scripture first (Garry, 2 January 2027).** What he wants above all is to understand the Bible in the way God intended it.
+- The highest authority is Scripture alone. No confession, tradition or teacher stands beside it, Westminster and the 1689 included.
+- In every note and study, first ask what the text most assuredly says: its words, its setting, the rest of the Old and New Testament, and then the background. Only then compare the confession.
+- Reformed theology is his present understanding, not a limit. Challenge our own view as hard as the others. Never settle a question by "the Confession says so"; quote a confession as a witness, and give the Bible's reasons.
+- Where the text leads elsewhere, follow the text, say so openly in the note ("here we differ from the 1689…"), and record it in positions.json. Bring such a case to Garry first, with the reasons on both sides.
+
 **Positions.** `data/positions.json` (Positions at a Glance, with "The full case" sections) is the authority on every contested question.
 - Notes must agree with it. Only Garry changes a position: if a note seems to need one, ask him.
 - Keep only this one positions page.
-- The commentary is Reformed Baptist (1689 Confession). It openly differs from the 1689 in three places, and says so in the notes:
+- The commentary is Reformed Baptist (1689 Confession). It openly differs from the 1689 in four places, and says so in the notes:
   - the Sabbath is fulfilled in Christ, and the Lord's Day is a glad gift (1689 22.7–8);
   - the man of lawlessness is a final individual, not the Pope (1689 26.4);
-  - immersion is “the norm”, not “necessary” (1689 29.4).
+  - immersion is “the norm”, not “necessary” (1689 29.4);
+  - temptation is not sin, even when the pull comes from our own desire; sin is born when the heart welcomes it (James 1:14–15), so the "first motions" of 1689 6.5 are not called sin. The fallen nature itself is sin dwelling in us.
 - Decisions Garry has made (also in positions.json):
   - Those not chosen are "left to act in their sin to their just condemnation" (1689 3.3), not Westminster 3.7's wording.
   - Immersion is "the norm", not "necessary".

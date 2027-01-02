@@ -4,6 +4,8 @@ This is the one guide for writing and checking the notes, in English and German.
 
 ## The short version
 
+**Before everything: Scripture first** (Garry, 2 January 2027). Ask what God meant by this text: its words, its setting, the rest of Scripture, then the background. A confession is a witness, never the judge. If the text and our confession part, follow the text and say so openly (rule 75).
+
 **Writing a note**
 1. Begin with what the words mean and what they look like when lived. Limits, other views and manuscript questions come after, and stay short (rules 56, 58).
 2. Give the author’s own reason first, from his own sentence and setting. Our doctrine comes after it, marked as ours, with the passage that teaches it (17, 39, 41).
@@ -149,3 +151,4 @@ A trial on 24 notes, with a second reader on eight of them, showed that most wea
 72. **Is the correction made everywhere?** The same claim often stands in the sister letter, on the people and world pages, in a study and in the German. Search for it before publishing.
 73. **Have we become timid?** Don’t scatter “perhaps” over what Scripture says plainly, and don’t hedge the same point twice. One honest marker at the right word is enough. Suffering, sin, judgment and grace keep their full weight.
 74. **Has the reviewer been checked too?** ChatGPT finds real mistakes and also makes some (2 Timothy 4:5; the count of emperors in Revelation 17:10). Read the passage first, change only what needs it, keep our positions, and tell Garry what was declined and why. A long list of proposals is not a list of mistakes.
+75. **Does the text carry this, or only our confession?** (Garry, 2 January 2027.) On the disputed question of first wrong desires a study had been tightened to fit the 1689 (6.5), against our own position and further than James 1:14–15 goes. Read the verses first and ask what a careful reader would conclude without the confession. Then compare. Never write "the Confession says" where a Bible reason is needed. Always keep *being tempted* and *sinning* clearly apart: the pull, even from our own desire, is temptation; sin is born when the heart welcomes it, with or without a deed.
