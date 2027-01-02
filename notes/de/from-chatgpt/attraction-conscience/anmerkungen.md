@@ -56,3 +56,48 @@
 - DE: Wenn es dich immer mehr belastet, diese Unterschiede ständig von Neuem zu prüfen, versuche nicht, allein völlige Gewissheit zu erlangen. Teil 4 zeigt dir, wie du Hilfe suchen kannst, wenn das Fragen selbst zum Zwang wird.
 
 - Umfang: Der Alltag des Pendlers trägt den Teil gut. Die Wiederholung am Schluss von Teil 6 ist sinnvoll, sofern sie nicht zum Muster wiederholter Selbstbefragung wird.
+
+## Teil 2 – Schönheit ist Gottes Idee
+
+### ‹Very good›
+- Im Englischen steht: “He has made everything beautiful in its time” und “every lesser beauty is a signpost pointing there.”
+- Problem: Prediger 3,11 spricht in seinem unmittelbaren Kontext von Gottes Ordnung, der Angemessenheit der Zeiten und der Grenze menschlicher Erkenntnis, nicht eigens von menschlicher Attraktivität. Psalm 27,4 ist Davids Verlangen nach Gottes Gegenwart. Die Folgerung ist eine weiterführende Schöpfungstheologie, kein unmittelbarer Beweis aus beiden Versen.
+- EN: “The Preacher celebrates God’s wise ordering of the times (Ecclesiastes 3:11). The goodness of creation in Genesis 1 likewise gives us grounds for receiving created beauty as a gift. It can direct our gratitude to the Maker, whose presence David longed for (Psalm 27:4).”
+- DE: Der Prediger rühmt Gottes weise Ordnung der Zeiten (Prediger 3,11). Auch die Güte der Schöpfung nach 1. Mose 1 gibt uns Grund, Schönheit als Geschenk zu empfangen. Sie kann unsere Dankbarkeit auf den Schöpfer lenken, nach dessen Gegenwart David sich sehnte (Psalm 27,4).
+- Gewicht: kleiner Hinweis.
+
+### ‹Scripture says so plainly›
+- Im Englischen steht: “The Holy Spirit, who inspired Scripture, noticed that these people were attractive, and wanted us to notice too.”
+- Problem: Gott nimmt keine neue Information wahr; er ist allwissend. Passagen wie 1. Samuel 25,3, Esther 2,7, 1. Mose 39,6 und 2. Samuel 11,2 nennen Schönheit tatsächlich, aber sie hat jeweils eine erzählerische Funktion. Die Inspiration billigt die schlichte Beschreibung, nicht notwendig jede menschliche Regung bei der Betrachtung.
+- EN: “The Holy Spirit inspired writers who could describe human beauty openly and without shame. In these narratives such details serve the story; simply acknowledging beauty is not treated as sin.”
+- DE: Der Heilige Geist gab den Schreibern die Worte ein, mit denen sie menschliche Schönheit offen und ohne Scham beschrieben. In diesen Erzählungen haben solche Einzelheiten ihren Platz. Schönheit schlicht anzuerkennen, wird dabei nicht als Sünde dargestellt.
+- Gewicht: wichtig.
+
+### ‹The Song of Songs›
+- Im Englischen steht: “as a song of married love, while hearing in it the echo of Christ and his church that every marriage carries.”
+- Problem: Die primäre Lesart als Lied ehelicher Liebe ist nachvollziehbar und klar; der Bezug zu Christus und Gemeinde sollte ausdrücklich als kanonisch-theologische Anwendung im Licht von Epheser 5,25–32 kenntlich sein. Nicht jede konkrete Ehe spiegelt diese Liebe tatsächlich wider, obwohl die Ehe dazu bestimmt ist.
+- EN: “We read the Song first as a celebration of love between a man and a woman in the setting of marriage. In the light of Ephesians 5:25–32, we also see how God intends marriage to point beyond itself to Christ and his church.”
+- DE: Wir lesen das Hohelied zuerst als ein Lied auf die Liebe zwischen Mann und Frau im Rahmen der Ehe. Im Licht von Epheser 5,25–32 erkennen wir zugleich, wie Gott die Ehe dazu bestimmt hat, über sich hinaus auf Christus und seine Gemeinde hinzuweisen.
+- Gewicht: kleiner Hinweis.
+
+### ‹Tempted, yet without sin›
+- Im Englischen steht: “He had eyes, and he lived among men and women, many of them attractive.” und “the sin lies in welcoming the temptation and giving way.”
+- Problem: Das erste Bild ist unnötig spekulativ und lenkt die Aufmerksamkeit ungewollt auf Jesu mögliche sexuelle Wahrnehmungen. Hebräer 4,15 lehrt seine volle, sündlose Teilhabe an menschlicher Schwachheit und Versuchung; nicht, dass er jeden denkbaren konkreten Lockreiz oder dieselben inneren Regungen erlebt hätte. Der zweite Satz widerspricht dem vorausgehenden Vorbehalt und 1689, 6,5, wenn Zustimmung als einzige Schwelle zur Sünde gilt. Die reale Bedrängnis Jesu und die bei uns aus Verderbnis aufsteigenden Wünsche unterscheiden.
+- EN: “Jesus was fully human and lived among men and women. Hebrews tells us that he was truly tempted, yet without sin. He knew the suffering of temptation but had no sinful nature and no forbidden desire. We, by contrast, may experience both temptation from without and sinful desires arising within; neither need be obeyed. His sinlessness and compassion give us confidence to seek his help.”
+- DE: Jesus war ganz Mensch und lebte unter Männern und Frauen. Der Hebräerbrief sagt uns, dass er wirklich versucht wurde und doch ohne Sünde blieb. Er kannte das Leiden der Versuchung, aber hatte keine sündige Natur und keine verbotene Begierde. Wir dagegen erleben Versuchungen von aussen und auch sündige Regungen aus unserem Inneren. Wir müssen ihnen nicht nachgeben. Jesu Sündlosigkeit und sein Mitgefühl geben uns Mut, seine Hilfe zu suchen.
+- Gewicht: wichtig.
+
+### ‹Received with thanksgiving›
+- Problem: 1. Timotheus 4,1–5 weist asketische Verbote von Ehe und Speisen zurück. Der Grundsatz von der Güte des Geschaffenen lässt sich anwenden, aber die Person ist kein Gut, das wir wie Speise zur Befriedigung empfangen.
+- EN: “We may thank God for the goodness of his creation, while remembering that the beautiful person before us belongs to God and is not ours to consume.”
+- DE: Wir dürfen Gott für die Güte seiner Schöpfung danken und dabei bedenken, dass der schöne Mensch vor uns Gott gehört und nicht dazu da ist, unsere Wünsche zu erfüllen.
+- Gewicht: kleiner Hinweis.
+
+### Was hier fehlt
+- EN: “Joseph’s story supplies both truths in a single passage. Genesis openly records his good looks, but Joseph refuses an invitation to adultery, out of loyalty to God (Genesis 39:6–12). The beauty of another person never gives anyone a right to that person.”
+- DE: Josephs Geschichte führt beide Wahrheiten in einem Abschnitt zusammen. Die Bibel erwähnt offen sein gutes Aussehen. Aber Joseph lehnt die Einladung zum Ehebruch aus Treue zu Gott ab (1. Mose 39,6–12). Die Schönheit eines Menschen gibt niemandem ein Recht auf diesen Menschen.
+
+- EN: “Some people experience little or no attraction, and this is not a spiritual defect. Every person bears God’s image, regardless of how attractive they may seem to anyone else.”
+- DE: Manche Menschen empfinden wenig oder keine Anziehung. Das ist kein geistlicher Mangel. Jeder Mensch trägt Gottes Bild, unabhängig davon, wie anziehend ihn andere finden.
+
+- Umfang: Das Hohelied und die Ehe nur so weit behandeln, wie es das positive Verhältnis zur Schönheit erfordert; Einzelheiten zur Sexualethik gehören in ‹Sexualität, wie Gott sie gedacht hat›.
