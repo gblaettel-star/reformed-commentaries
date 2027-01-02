@@ -360,3 +360,88 @@
    - Beleg: Jesaja 42,3; Matthäus 11,28–30; Galater 6,2.
 
 **Umfang:** Der Teil erzählt die prophetischen Bilder eindrücklich und sollte diese Stärke behalten. Ich würde die Charakterbeschreibungen nach Psalm 115 und die unqualifizierte Schlussfolgerung aus einem Verlust kürzen bzw. ersetzen. Im Quelltext des letzten Abschnitts stehen britische, europäische und nordamerikanische Krisennummern; sie wurden auftragsgemäss durch den allgemeinen Notruf- und Krisenberatungsrat ersetzt, ohne den Rat selbst zu kürzen. Die Zuordnung des Karrierevergleichs zu Keller ist bestätigt, die spezielle Altersmetapher nicht unabhängig bestätigt.
+
+## Teil 6 – Die vertreibende Kraft einer grösseren Liebe
+
+### Das leere Haus – Matthäus 12,43–45
+- Im Englischen steht: "Jesus was speaking about his own generation, but the picture fits the human heart. A heart that is cleaned up but left empty will not stay empty. Moral effort alone can sweep the house. It cannot fill it."
+- Problem: Der letzte Satz des Gleichnisses legt den Bezug auf Jesu eigene Generation ausdrücklich fest. Es steht im Zusammenhang mit dem Zeichen Jonas, der Umkehr der Niniviten und dem Gericht über eine Generation, die den Messias ablehnt (12,38–42.45). Es ist keine allgemeine Lehre über psychologische Gewohnheiten, den Wiedereintritt von Dämonen bei Christen oder eine Anleitung zur Befreiungsseelsorge. Die Analogie passt, sofern der Gegensatz zwischen äusserer Veränderung und der Hinwendung zu Christus klar bleibt. Ein Leser, der sich vor Besessenheit fürchtet, sollte daraus nicht folgern, sein Rückfall beweise die Rückkehr von Dämonen.
+- Beleg: Matthäus 12,22–32.38–45; Kolosser 1,13; 1. Johannes 4,4.
+- Vorschlag EN: Jesus was warning the generation that rejected him: outward improvement was no substitute for receiving the Messiah. By application, our hearts need more than outward reform. They need Christ himself. This passage does not say that a believer who struggles again has been overtaken by demons.
+- Vorschlag DE: Jesus warnte die Generation, die ihn ablehnte: Äussere Besserung war kein Ersatz dafür, den Messias aufzunehmen. Auf uns angewandt heisst das, dass unsere Herzen mehr brauchen als äussere Veränderung. Sie brauchen Christus selbst. Der Abschnitt sagt nicht, dass ein Gläubiger, der erneut mit Sünde kämpft, von Dämonen überwältigt worden ist.
+- Gewicht: wichtig.
+
+### Chalmers und Keller – Quellenprüfung
+- Im Englischen steht: "The Scottish minister Thomas Chalmers (1780–1847) preached a famous sermon called The Expulsive Power of a New Affection. … Timothy Keller drew on Chalmers often. He pointed out that if you only uproot an idol and do not plant the love of Christ in its place, the idol will grow back."
+- Ergebnis: Chalmers, Lebensdaten und Amt bestätigt (Oxford Dictionary of National Biography, Eintrag Thomas Chalmers: https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579760300). Die Predigt ist über 1. Johannes 2,15 und beginnt mit dem Gegensatz zwischen dem Aufzeigen der Nichtigkeit der Welt und der Hinwendung der Zuneigung zu Gott. Volltext: https://www.unionpublishing.org/resource/the-expulsive-power-of-a-new-affection/ bzw. https://www.cslewisinstitute.org/resources/the-expulsive-power-of-a-new-affection/. Keller nimmt diesen Gedanken nachweislich auf; Counterfeit Gods (2009), Epilogue: Finding and Replacing Your Idols, https://teach.eu.com/wp-content/uploads/import/ressources/Counterfeit-Gods-Timothy-Keller.pdf#page=174. Es ist eine sinngemässe Zusammenfassung, kein wörtliches Keller-Zitat. Der vorgeschriebene deutsche Predigttitel ist eine Übersetzung; eine deutsche Buchausgabe unter genau diesem Titel konnte ich nicht bestätigen.
+- Problem: Chalmers argumentiert nicht für einen blossen Austausch beliebiger starker Gefühle. Entscheidend ist die vom Evangelium geweckte Liebe zu Gott. "A love is driven out only by a stronger love" ist eine zugespitzte Zusammenfassung, kein ausnahmsloses psychologisches Gesetz. Auch ein sehr mächtiges Gefühl, das einen früheren Götzen verdrängt, kann selbst ein Götze sein.
+- Vorschlag EN: Chalmers taught that the love of the world is displaced by a new affection for God awakened through the gospel. Keller applied that principle to replacing idols rather than merely removing them.
+- Vorschlag DE: Chalmers lehrte, dass die Liebe zur Welt durch eine neue, vom Evangelium geweckte Liebe zu Gott verdrängt wird. Keller wandte diesen Gedanken darauf an, dass wir Götzen nicht bloss entfernen, sondern ihren Platz Christus geben sollen.
+- Gewicht: kleiner Hinweis.
+
+### Die wahre Quelle – Johannes 4,13–14; 6,35; 7,37–39
+- Im Englischen steht: "Every idol is a counterfeit of something only Christ can truly give. … What the idol promised falsely, he gives truly, and for ever."
+- Problem: Die Bilder vom Wasser und Brot beziehen sich auf das ewige Leben im Glauben an Jesus; Johannes 7,39 erklärt das lebendige Wasser als den Heiligen Geist. Jesus verspricht hier nicht jede ersehnte Form menschlicher Anerkennung, Sicherheit, inneren Trostes oder das Ende aller Sehnsucht im gegenwärtigen Leben. Christus genügt uns zum Heil und ist treu, auch wenn unsere Umstände oder Gefühle sehr schmerzlich bleiben. Gute irdische Bedürfnisse sind nicht sämtlich nur verdeckte Wünsche nach Gott und haben ihren eigenen Platz. Psalm 73,26 schliesst gerade ein, dass Leib und Herz vergehen können.
+- Beleg: Johannes 4,13–14.23–24; 6,35–40; 7,37–39; Römer 8,23–25.35–39; 2. Korinther 1,8–9.
+- Vorschlag EN: Jesus gives what no idol can give: eternal life and the Spirit. His love and keeping are sure, even when earthly loss and unmet needs remain. He does not promise us that every thirst of this present life will immediately disappear.
+- Vorschlag DE: Jesus gibt uns, was kein Götze geben kann: ewiges Leben und den Geist. Seine Liebe und Bewahrung sind gewiss, auch wenn irdische Verluste und unerfüllte Bedürfnisse bleiben. Er verspricht uns nicht, dass jeder Durst dieses gegenwärtigen Lebens sofort verschwindet.
+- Gewicht: wichtig.
+
+### Das Wohlgefallen des Vaters
+- Im Englischen steht: "Do you long for approval? In Christ the Father’s delight rests on you."
+- Problem: Die Aussage ist als Annahme der gerechtfertigten und angenommenen Gotteskinder in Christus gut begründet. Sie darf aber nicht mit der einzigartigen Sohnschaft des ewigen Sohnes oder mit Gottes Wohlgefallen an all unseren Handlungen verwechselt werden. Gott erzieht seine Kinder in Liebe; ihr Stand vor ihm hängt weder von der Stärke ihrer empfundenen Liebe noch vom Erfolg des Kampfes ab. Diese Unterscheidung ist für beschämte Menschen ebenso wichtig wie für sorglose.
+- Beleg: Matthäus 3,17; Johannes 17,23; Epheser 1,3–7; Römer 8,1.15–17; Hebräer 12,5–11; Bekenntnis von 1689, Kap. 11–12.
+- Vorschlag EN: If you belong to Christ, you are accepted and loved by your Father because of his beloved Son, not because of your performance. He does not delight in every deed of his children, but even his fatherly correction is an expression of his love.
+- Vorschlag DE: Wenn du zu Christus gehörst, bist du um seines geliebten Sohnes willen von deinem Vater angenommen und geliebt, nicht wegen deiner Leistung. Er hat nicht an jeder Tat seiner Kinder Wohlgefallen, doch selbst seine väterliche Erziehung ist Ausdruck seiner Liebe.
+- Gewicht: sehr wichtig.
+
+### Christi Sieg in der Wüste – Matthäus 4,8–10
+- Im Englischen steht: "It was the greatest offer any idol has ever made. … Where Adam, Israel and every one of us have bowed, he stood. And he stood for us."
+- Problem: Satan ist hier der Versucher, der Jesus zur Anbetung seiner eigenen Person verführen will; er ist nicht einfach eine geschaffene Gabe, die zu wichtig wird. Sein Angebot darf nicht als rechtmässige Verfügungsgewalt über das Erbe des Sohnes missverstanden werden. Die Gegenüberstellung mit Israel und Adam ist theologisch gut begründet (Matthäus 4,1–11 und die Zitate aus 5. Mose; Römer 5,12–19), doch "the greatest offer" ist rhetorisch und nicht messbar. Jesus erhielt alle Vollmacht vom Vater, nicht vom Versucher.
+- Beleg: Matthäus 4,1–11; 28,18; 5. Mose 6,13.16; Römer 5,19; Hebräer 4,15.
+- Vorschlag EN: The tempter offered the kingdoms of the world in exchange for worship. Jesus refused to obtain what was promised to him by disobeying his Father. Where Adam and Israel fell, Jesus remained obedient, and he did so for us.
+- Vorschlag DE: Der Versucher bot Jesus die Reiche der Welt an und verlangte dafür Anbetung. Jesus weigerte sich, das Verheissene durch Ungehorsam gegen seinen Vater zu erlangen. Wo Adam und Israel fielen, blieb Jesus gehorsam, und er tat es für uns.
+- Gewicht: kleiner Hinweis.
+
+### Stellvertretendes Strafleiden – 2. Korinther 5,21
+- Im Englischen steht: "He was forsaken so that idolaters could be welcomed home."
+- Problem: Das stellvertretende Strafleiden ist wesentlich und die Pointe des Abschnitts ausgezeichnet. "Forsaken" ist jedoch durch den Kreuzesruf (Matthäus 27,46; Psalm 22,2), nicht allein durch 2. Korinther 5,21 belegt. Verlassenheit meint das wirkliche Tragen unseres Gerichts; sie bedeutet weder, dass der Vater den Sohn nicht mehr liebte, noch dass die Dreieinigkeit getrennt wurde. Zur Sünde gemacht bedeutet nicht, dass der sündlose Sohn selbst zum Sünder wurde. Der biblische Text hält seine Sündlosigkeit und seine Stellvertretung ausdrücklich zusammen.
+- Beleg: Matthäus 27,46; Psalm 22,2.25; Johannes 10,17–18; Hebräer 9,14; 1. Petrus 2,24; 2. Korinther 5,18–21; Bekenntnis von 1689, Kap. 2,3; 8,4–5.
+- Vorschlag EN: On the cross the sinless Son bore the judgment our sins deserved, crying out in real dereliction as our substitute. This did not divide the Trinity or end the Father's love for the Son. Through his finished work, idolaters who trust in him are welcomed home.
+- Vorschlag DE: Am Kreuz trug der sündlose Sohn das Gericht, das unsere Sünden verdient hatten, und schrie als unser Stellvertreter in wirklicher Verlassenheit zu Gott. Das trennte die Dreieinigkeit nicht und beendete auch nicht die Liebe des Vaters zum Sohn. Durch sein vollbrachtes Werk werden Menschen, die Götzen angebetet haben und nun auf ihn vertrauen, bei Gott aufgenommen.
+- Gewicht: sehr wichtig.
+
+### Anschauen oder widerspiegeln? – 2. Korinther 3,18
+- Im Englischen steht: "As we look at him, in his word, in worship, in prayer, the Spirit slowly makes us like him."
+- Problem: Die Deutung ist inhaltlich stimmig, aber das griechische Partizip katoptrizomenoi kann im Zusammenhang entweder das Anschauen der Herrlichkeit wie in einem Spiegel oder ihr Widerspiegeln meinen. Die Elberfelder 1905 und die Schlachter 2000 geben die erste Deutung wieder; die Lutherbibel 2017 rückt die Widerspiegelung in den Vordergrund. Die zweite Sicht kann auf Moses leuchtendes Angesicht und den Schleier verweisen; die erste auf das offene Angesicht und die Erkenntnis der Herrlichkeit in 4,6. In beiden Fällen bewirkt der Herr, der Geist, die Verwandlung. Der Blick auf Christus ist kein mechanisches Verfahren, mit dem wir die Erneuerung garantieren oder beschleunigen.
+- Beleg: 2. Mose 34,29–35; 2. Korinther 3,7–18; 4,4–6; 1. Johannes 3,2–3; die genannten deutschen Übersetzungen.
+- Vorschlag EN: Paul speaks of the Lord’s glory being beheld, or, as some understand the word, reflected, with unveiled faces. Either way, the transforming power is the Spirit’s. Through his Word and the means of grace he makes believers more like Christ.
+- Vorschlag DE: Paulus spricht davon, dass wir die Herrlichkeit des Herrn mit aufgedecktem Angesicht anschauen oder, nach einer anderen möglichen Deutung, widerspiegeln. In beiden Fällen geht die verwandelnde Kraft vom Geist aus. Durch sein Wort und die Gnadenmittel macht er die Gläubigen Christus ähnlicher.
+- Gewicht: wichtig.
+
+### Reinigung und Freude – Hesekiel 36 und Matthäus 13,44
+- Im Englischen steht: "Freedom from idols is not our achievement. It is the work of the Spirit, given to all who belong to Christ." und "He had found something worth more."
+- Ergebnis: Das ist das notwendige Gegengewicht zur Selbstprüfung und die Mitte der Studie. Hesekiel 36,22–32 stellt Gottes eigenen Namen und sein Gnadenhandeln voran; der Geist befähigt zum Gehorsam. Matthäus 13,44 beschreibt den unvergleichlichen Wert des Reiches. Es ist nicht käuflich; der Verkauf im Gleichnis ist Bild der Freude und Priorität, kein Preis der Rechtfertigung. Philipper 3,9 erklärt ausdrücklich die Gerechtigkeit aus Glauben. Ein kurzer Satz hierzu würde jede Werkgerechtigkeit ausschliessen.
+- Vorschlag EN: The man’s joy shows the surpassing worth of the kingdom, not a price we must pay to be justified. Christ has purchased our salvation; from that grace comes a new willingness to obey.
+- Vorschlag DE: Die Freude des Mannes zeigt den unvergleichlichen Wert des Reiches, nicht einen Preis, den wir für unsere Rechtfertigung zahlen müssen. Christus hat unser Heil erworben. Aus dieser Gnade erwächst die neue Bereitschaft zum Gehorsam.
+- Gewicht: wichtig.
+
+### Der Schluss von 1. Johannes – 5,20–21
+- Im Englischen steht: "John ends his first letter with a vision of Christ: ‘He is the true God and eternal life’."
+- Problem: Die ausdrücklich christologische Deutung von "Dieser" (houtos) ist gut begründbar: Jesus Christus ist der unmittelbar vorangehende Bezug, und ewiges Leben ist mit dem Sohn verbunden (1,1–2; 5,11–12). Andere Ausleger beziehen das Pronomen auf den Vater, den zuvor zweimal genannten Wahrhaftigen; das demonstrative Pronomen muss grammatisch nicht immer auf das nächste Substantiv zurückweisen. Die Gottheit Christi steht in beiden Fällen fest. Die Anwendung des Briefschlusses gewinnt an exegetischer Genauigkeit, wenn man zwischen dem unbestrittenen Ruf zum wahren Gott in seinem Sohn und dem diskutierten Pronomenbezug unterscheidet.
+- Beleg: 1. Johannes 1,1–3; 5,11–12.20–21; Johannes 1,1; 20,28.
+- Vorschlag EN: John ends with the knowledge of the true God in his Son Jesus Christ. We understand the words ‘the true God and eternal life’ to refer here to Christ, though some interpreters take them as referring to the Father. Then John calls his children to keep themselves from idols.
+- Vorschlag DE: Johannes schliesst mit der Erkenntnis des wahren Gottes in seinem Sohn Jesus Christus. Wir verstehen die Worte vom wahrhaftigen Gott und ewigen Leben hier als Aussage über Christus, auch wenn manche Ausleger sie auf den Vater beziehen. Dann ruft Johannes seine Kinder auf, sich vor den Götzen zu hüten.
+- Gewicht: wichtig.
+
+### Was hier fehlt
+1. Christus gehört dem Glaubenden auch an einem gefühlsarmen Tag.
+   - EN: Perhaps you do not feel a greater love for God today. Do not conclude that Christ has rejected you. Faith clings to his promise even when affection is weak; ask him for a renewed heart and take the next small step in obedience.
+   - DE: Vielleicht empfindest du heute keine grössere Liebe zu Gott. Schliesse daraus nicht, dass Christus dich abgelehnt hat. Der Glaube hält sich auch dann an seine Verheissung, wenn unsere Liebe schwach ist. Bitte ihn um ein erneuertes Herz und geh den nächsten kleinen Schritt des Gehorsams.
+   - Beleg: Markus 9,24; Johannes 6,37; 2. Timotheus 2,13; Philipper 2,12–13.
+2. Höhere Liebe und konkrete Grenzen gehören zusammen.
+   - EN: A new affection does not make wise safeguards unnecessary. Keep the budget or other practical boundaries, and ask a trustworthy believer to walk with you. These are not ways to purchase God's favour; they are ways to obey because he has already shown you mercy.
+   - DE: Eine neue Liebe macht vernünftige Schutzmassnahmen nicht überflüssig. Halte dich weiter an deinen Haushaltsplan oder andere sinnvolle Grenzen, und bitte jemanden aus deiner Gemeinde, dem du vertraust, dich zu begleiten. Damit erkaufst du dir Gottes Wohlgefallen nicht. Du gehorchst, weil er dir bereits Erbarmen erwiesen hat.
+   - Beleg: Matthäus 5,29–30; Römer 13,14; Galater 6,2.
+
+**Umfang:** Sehr guter Aufbau von Chalmers über die Person und das Werk Christi zur Verwandlung durch den Geist. Das Beispiel mit dem Haushaltsplan ist gerade deshalb wertvoll, weil es einen langsamen Prozess beschreibt; es sollte nicht gekürzt werden. Der wiederkehrende Gedanke der grösseren Liebe hat hier seinen eigentlichen Platz. Keller könnte einmal mit Namen statt mehrmals pro Studie genannt werden. Die Unterscheidungen bei 2. Korinther 5,21 und Johannes 4 sind wichtiger als eine Kürzung.
