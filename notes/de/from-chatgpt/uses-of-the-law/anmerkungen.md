@@ -63,3 +63,25 @@ Die Elberfelder nennt die Gebote in 5. Mose 4,13 ausdrücklich «die zehn Worte�
 ### Was hier fehlt
 **EN:** God’s law was given to Israel in particular, but Israel was meant to display God’s wisdom among the nations (Deuteronomy 4:5–8). We should therefore neither remove the commands from their covenant setting nor assume that they had no teaching function for anyone outside it.
 **DE:** Gott gab sein Gesetz Israel im Besonderen, doch das Volk sollte seine Weisheit vor den anderen Völkern sichtbar machen (5. Mose 4,5–8). Wir sollten die Gebote deshalb weder aus ihrem Bundeszusammenhang lösen noch annehmen, dass sie Menschen ausserhalb Israels nichts zu lehren hatten.
+
+## Teil 4 – Das Gesetz weist über sich hinaus
+Die neue Fassung behandelt Jesaja 56 fair und lässt die Form der Weisung in Jeremia 31 ausdrücklich offen. Der Hinweis auf Psalm 40,8 ist wichtig.
+### Übersetzungshinweise
+5. Mose 5,29 wurde in der Zwischenüberschrift verständlich paraphrasiert. Hosea 6,6 enthält in der Elberfelder «Frömmigkeit» und «Erkenntnis Gottes», weshalb das ganze passende Versstück zitiert wird. Jesaja 42,4 spricht ausdrücklich von der «Lehre» des Knechtes; die Erklärung bleibt an diesem Wortlaut. Psalm 40,8 wurde gemäss der bereitgestellten Verszählung übernommen.
+### Was hier fehlt
+**EN:** The promise is first spoken to the houses of Israel and Judah. Hebrews 8:6–13 will later show how the new covenant belongs to the ministry of Jesus. We should let the promise retain its original address while following Scripture’s own account of its fulfilment.
+**DE:** Die Verheissung ergeht zuerst an die Häuser Israel und Juda. Hebräer 8,6–13 wird später zeigen, wie der neue Bund zum Dienst Jesu gehört. Wir sollten die ursprünglichen Adressaten der Verheissung im Blick behalten und zugleich der Schrift darin folgen, wie sie ihre Erfüllung beschreibt.
+
+## Teil 5 – Jesus und das Gesetz
+Die beiden Bis-Sätze, die Kontinuität des Herzensgehorsams und die Autorität Jesu sind jetzt sorgfältiger erklärt. Die Kernargumentation trägt als gesamtbiblische Folgerung.
+### Übersetzungshinweise
+Markus 7,19 hat in der Elberfelder keinen eigenständigen Satz ‹Damit erklärte er alle Speisen für rein›. Die deutsche Fassung verwendet deshalb den bereitgestellten Wortlaut «alle Speisen gereinigt werden» und behält den Hinweis auf die griechische Deutung sowie auf Römer 14,14 bei. Matthäus 5,34.38–39 stehen in bibelstellen.md versehentlich auch unter 3. Mose 5 mit Platzhaltern; die richtigen Zitate stehen weiter unten unter Matthäus 5,33–39. Matthäus 22,39–40 enthält einen eingeschobenen Abschluss des inneren Zitats; die beiden Verse sind daher als zwei Zitate wiedergegeben.
+### Was wir bisher gesehen haben
+- Im Englischen steht: He brings it to its goal, establishes the new covenant, and gives his own commands to his people in every nation. This is stated in the text.
+- Problem: Der folgende Satz stuft die Auslegung von fulfil bereits ausdrücklich als begründetes Urteil ein. Das unmittelbar vorhergehende «This is stated in the text» kann allerdings den Eindruck erwecken, die Deutung von Erfüllung als Zielerreichung sei ebenso ausdrücklich wie der neue Bund in Lukas 22,20. Die Fassung ist wesentlich genauer als bisher, doch eine kleine sprachliche Präzisierung wäre hilfreich.
+- Vorschlag EN: His words about fulfilment, the new covenant and his command to teach the nations are explicit. How fulfilment brings the law to its goal is a judgment from these passages.
+- Vorschlag DE: Seine Worte über die Erfüllung, den neuen Bund und den Auftrag, die Völker zu lehren, sind ausdrücklich. Wie die Erfüllung das Gesetz an sein Ziel bringt, ergibt sich aus unserer Auslegung dieser Stellen.
+- Gewicht: kleiner Hinweis.
+### Was hier fehlt
+**EN:** Jesus does not ask us to choose between the authority of the Old Testament and his own authority. He demands that we hear him as the one to whom the Law and the Prophets point. This is why we learn from the apostles not to dismiss any Scripture, while recognising the real changes his coming has brought.
+**DE:** Jesus stellt uns nicht vor die Wahl zwischen der Autorität des Alten Testaments und seiner eigenen Vollmacht. Wir sollen auf ihn hören als den, auf den das Gesetz und die Propheten hinweisen. Darum lernen wir von den Aposteln, kein Schriftwort beiseitezuschieben und zugleich die Veränderungen anzuerkennen, die sein Kommen gebracht hat.
