@@ -46,6 +46,7 @@ Every note should draw its reading from the text, give the strongest other view 
 - In every note and study, first ask what the text most assuredly says: its words, its setting, the rest of the Old and New Testament, and then the background. Only then compare the confession.
 - Reformed theology is his present understanding, not a limit. Challenge our own view as hard as the others. Never settle a question by "the Confession says so"; quote a confession as a witness, and give the Bible's reasons.
 - Where the text leads elsewhere, follow the text, say so openly in the note ("here we differ from the 1689…"), and record it in positions.json. Bring such a case to Garry first, with the reasons on both sides.
+- Every brief for ChatGPT opens with the same priority: use the section in `notes/de/CHATGPT-AUFTRAG.md`.
 
 **Positions.** `data/positions.json` (Positions at a Glance, with "The full case" sections) is the authority on every contested question.
 - Notes must agree with it. Only Garry changes a position: if a note seems to need one, ask him.
