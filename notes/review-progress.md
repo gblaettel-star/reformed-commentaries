@@ -138,7 +138,7 @@ Garry’s wish, for the whole commentary, New Testament first, English and Germa
 
 **Search in German (1 Jan 2027).** `scripts/build_search_index.py` also builds `search/de/` from `data/de`, so every newly published German study or chapter is found at once. The German word lists (small words, synonyms, German–English) are in index.html (`SX_STOP_DE`, `SX_SYN_DE`, `SX_DE_EN`). Search by meaning stays English: two small multilingual models were tried on 20 questions and answered too many of them badly; worth trying again with a better model.
 
-**Done (2 Jan 2027): `identity-in-christ`, the study Garry asked for**, written in English and German together, on the Growing in Christ shelf. ChatGPT has not reviewed it yet; it goes to him with the next pair. A study of its own (none exists; the theme is only touched in biblical-ethics 4, christian-work 4, christian-parenting 4, lies-men 2, fear-of-man 3: link these to it, don't repeat them). His outline:
+**Done (2 Jan 2027): `identity-in-christ`, the study Garry asked for**, written in English and German together, on the Growing in Christ shelf. Reviewed by ChatGPT the same day, and its notes worked in. With ChatGPT now: `kingdom-of-god`, `god-with-us` (chat “Story”), `fighting-sin`, `idols-of-the-heart` (chat “Heart”). A study of its own (none exists; the theme is only touched in biblical-ethics 4, christian-work 4, christian-parenting 4, lies-men 2, fear-of-man 3: link these to it, don't repeat them). His outline:
 1. where people usually have their identity (job, fatherhood, motherhood, success, looks, gifts, ministry …);
 2. how this comes about;
 3. the pain points of having it there;
