@@ -372,3 +372,74 @@
    - Beleg: Galater 5,16.25; 6,2; Philipper 2,13.
 
 **Umfang:** Die praktische Struktur ist stark. Ich würde die vergleichende Darstellung statt eines weiteren Merksatzes ausbauen. Der Schriftwortlaut aus Epheser 4 wurde trotz der abweichenden englischen Form beibehalten. In Römer 13,14 und Philipper 2,12 ist der Anfangsbuchstabe des Ausschnitts nach Doppelpunkt angepasst.
+
+## Teil 5 – Gemeinsam kämpfen
+
+### Bekennt einander eure Sünden – Jakobus 5,16 im Kontext
+- Im Englischen steht: "Confession to God brings forgiveness. Confession to a trusted believer brings healing, accountability and prayer."
+- Problem: Jakobus 5,13–18 spricht vom Gebet bei Leid und Krankheit, vom Rufen der Ältesten und von der Vergebung, wenn der Kranke Sünden begangen hat. Das gegenseitige Bekenntnis und Gebet stehen daher mit körperlicher und geistlicher Heilung in Verbindung, ohne dass jede Krankheit Folge einer bestimmten Sünde wäre oder Bekenntnis die Heilung garantiere. Das Bekenntnis zu Menschen ist weder Ergänzung zur Sühnung Christi noch notwendige Bedingung dafür, dass Gott die Sünde vergibt. Die reformierte Aussage vom direkten Zugang zu Gott ist richtig; allein aus dem Wort einander folgt aber noch keine vollständige Widerlegung einer priesterlichen Beichtpraxis.
+- Beleg: Jakobus 5,13–18; Johannes 9,1–3; Hebräer 4,14–16; 1. Johannes 1,9; 2,1–2; 1689, 15.5–6.
+- Vorschlag EN: James connects mutual confession and prayer with God’s healing in a community caring for its suffering and sick members. He does not imply that every illness comes from a particular sin or promise healing as an automatic result. Confessing sins to a trustworthy believer can open the way to prayer, support and practical help; forgiveness rests on Christ.
+- Vorschlag DE: Jakobus verbindet das gegenseitige Bekennen und Beten mit Gottes Heilung in einer Gemeinde, die sich um Leidende und Kranke kümmert. Er sagt nicht, dass jede Krankheit aus einer bestimmten Sünde hervorgeht, oder dass Heilung automatisch folgt. Das Bekenntnis gegenüber einem vertrauenswürdigen Gläubigen kann den Weg zu Gebet, Unterstützung und praktischer Hilfe öffnen. Die Vergebung ruht auf Christus.
+- Gewicht: wichtig.
+
+### Bekennt einander eure Sünden – Schutz von Betroffenen
+- Im Englischen steht: "The exception is abuse: an abuser must not seek out the person they harmed to confess on their own terms. They confess to God, to the elders and, where there is a crime, to the police, and any contact is only on the victim’s terms."
+- Problem: Der Abschnitt ist bereits aussergewöhnlich wichtig und geht in die richtige Richtung. Aber "where there is a crime" kann dazu führen, dass Laien oder Gemeindeleiter selbst erst beweisen wollen, ob eine Straftat vorliegt. Bei Verdacht auf Missbrauch und konkreter Gefährdung soll Sicherheit vorangestellt werden; Gemeindeleiter sollen nicht anstelle von Behörden ermitteln. Die betroffene Person ist nicht verpflichtet, eine Entschuldigung anzuhören, zu vergeben, ein Gespräch zu führen oder wieder Kontakt aufzunehmen. Selbst ein von ihr gewünschter Kontakt muss sicher sein und Schutzmassnahmen respektieren. Gemeindezucht und Reue ersetzen keine strafrechtliche Verantwortung. Es sollte klar sein, dass die Meldung nicht allein dem Täter überlassen bleibt. (Keine landesspezifische Rechtsauskunft; je nach Land gelten besondere Meldepflichten und Vorgehensweisen.)
+- Beleg: Römer 13,1–4; Epheser 5,11; Psalm 82,3–4; Galater 6,1–2 (Schutz und Hilfe sind nicht mit Vertuschung vereinbar).
+- Vorschlag EN: In cases of abuse, the first priority is the safety of those harmed or at risk. The abuser must not approach them to confess, ask for forgiveness or seek reconciliation. Report suspected criminal abuse to the police or appropriate protective authorities; do not investigate or settle it privately in the church. Repentance includes accepting legal and safeguarding consequences. The person harmed owes the abuser no meeting or contact, and any agreed contact must also respect all safety measures.
+- Vorschlag DE: Bei Missbrauch hat die Sicherheit der Betroffenen und gefährdeten Menschen Vorrang. Wer Missbrauch begangen hat, darf sie nicht aufsuchen, um zu bekennen, um Vergebung zu bitten oder Versöhnung zu suchen. Melde den Verdacht auf strafbaren Missbrauch der Polizei oder den zuständigen Schutzbehörden. Versuche nicht, die Sache gemeindeintern zu untersuchen oder zu regeln. Zur Busse gehört, rechtliche Folgen und Schutzmassnahmen zu akzeptieren. Die betroffene Person schuldet dem Täter weder ein Gespräch noch Kontakt. Auch ein von ihr gewünschter Kontakt muss alle Schutzmassnahmen respektieren.
+- Gewicht: sehr wichtig.
+
+### Ermutigt einander täglich – Nathan und Sprüche 27
+- Im Englischen steht: "David had hidden his sin for months. One faithful friend with a hard word brought him to repentance."
+- Problem: Zwischen der Sünde und Nathans Auftreten liegen nach 2. Samuel 11,27–12,1 Urias Tod, die Hochzeit und die Geburt des Kindes; Monate sind somit gut begründet, auch wenn die genaue Dauer nicht genannt wird. Der Text nennt Nathan vor allem einen von Gott gesandten Propheten, nicht Davids Freund. Sprüche 27,5–6 lobt den treuen Tadel eines Liebenden, rechtfertigt aber keinen verletzenden oder kontrollierenden Umgang.
+- Beleg: 2. Samuel 11,27–12,13; Sprüche 27,5–6.
+- Vorschlag EN: David’s sin had remained hidden through the birth of Bathsheba’s child. God sent Nathan the prophet to confront him. Honest correction is a form of love when it is given truthfully and with humility.
+- Vorschlag DE: Davids Sünde war bis nach der Geburt von Bathsebas Kind verborgen geblieben. Gott sandte den Propheten Nathan, der ihn damit konfrontierte. Ehrliche Zurechtweisung ist ein Ausdruck von Liebe, wenn sie wahrhaftig und demütig geschieht.
+- Gewicht: kleiner Hinweis.
+
+### Helft einander mit Sanftmut wieder zurecht – Galater 6,1–5
+- Im Englischen steht: "Mutual help does not remove personal responsibility."
+- Befund: Gut. Vers 1 spricht jedoch vom sanftmütigen Wiederzurechtbringen, nicht primär vom freiwilligen Bekenntnis. Verse 4–5 richten die Aufmerksamkeit zudem auf die Prüfung des eigenen Werkes und die eigene Last anstelle eines Vergleichs mit anderen. Die beiden Aussagen über Lasten widersprechen sich nicht; der Absatz könnte dies klarer zeigen.
+- Beleg: Galater 6,1–5.
+- Vorschlag EN: Restore the person gently, watching yourself instead of comparing yourself with them. Carry burdens together, while each remains responsible before God for his own conduct.
+- Vorschlag DE: Hilf dem Menschen mit Sanftmut wieder zurecht, und achte dabei auf dich selbst, statt dich mit ihm zu vergleichen. Tragt die Lasten gemeinsam, während jeder vor Gott für sein eigenes Handeln verantwortlich bleibt.
+- Gewicht: kleiner Hinweis.
+
+### Zu zweit geht es besser – die beiden Belegstellen
+- Im Englischen steht: "Alone we are vulnerable; together we are strong." Und: "Those who want to grow in holiness should spend time with others who want the same."
+- Problem: Prediger 4,7–12 steht im Kontext der Einsamkeit, des einsamen Arbeitens und der Vorteile gegenseitiger Hilfe in alltäglicher Not; der Vers illustriert geistliche Gemeinschaft, handelt aber nicht unmittelbar davon. In 1. Korinther 15,33 warnt Paulus im Zusammenhang speziell vor der Leugnung der Auferstehung und ihrer ethischen Konsequenz (15,32–34). Die allgemeine Anwendung auf prägende Gemeinschaft ist berechtigt, darf aber nicht zur Abschottung von Nichtchristen führen.
+- Beleg: Prediger 4,7–12; 1. Korinther 15,12–34; 5,9–10.
+- Vorschlag EN: Ecclesiastes shows the practical strength of companionship, and Paul warns that those who deny the resurrection can corrupt conduct. Both remind us of the importance of companions who encourage faith and holiness.
+- Vorschlag DE: Der Prediger zeigt, wie wertvoll Gemeinschaft im Alltag ist, und Paulus warnt davor, dass Menschen, die die Auferstehung leugnen, unser Handeln verderben können. Beides erinnert uns daran, wie wichtig Menschen sind, die uns im Glauben und in der Heiligung stärken.
+- Gewicht: kleiner Hinweis.
+
+### Die örtliche Gemeinde – Gemeindezucht
+- Im Englischen steht: "In serious cases, church discipline is a last resort to call a believer back from persistent sin."
+- Problem: Die Gemeindezucht im weiteren Sinn umfasst bereits Unterweisung, Zurechtweisung und Seelsorge; im engeren Sinn kann sie in schweren Fällen bis zum Ausschluss reichen. Der schwerste Schritt ist nicht zwingend erst nach allen privaten Gesprächsstufen geboten (vgl. 1. Korinther 5); bei Missbrauch gelten besondere Schutzbedürfnisse. Eine Gemeinde darf Menschen, die Schaden melden, nicht unter Verweis auf Matthäus 18 verpflichten, zunächst allein mit dem Täter zu sprechen.
+- Beleg: Matthäus 18,15–20; 1. Korinther 5; 2. Korinther 2,6–8; 1689, 26.7.
+- Vorschlag EN: The church encourages and corrects its members. In serious cases formal discipline, including exclusion where necessary, seeks repentance and protects the church. Suspected abuse must not be handled by requiring the person harmed to confront the abuser privately.
+- Vorschlag DE: Die Gemeinde ermutigt und korrigiert ihre Glieder. In schweren Fällen ruft formelle Gemeindezucht bis hin zum nötigen Ausschluss zur Umkehr und schützt die Gemeinde. Bei Verdacht auf Missbrauch darf man die betroffene Person nicht dazu verpflichten, den Täter unter vier Augen zur Rede zu stellen.
+- Gewicht: wichtig.
+
+### Ehrliche Begleitung, die hilft – Schutz von Anvertrautem
+- Im Englischen steht: "Good accountability is honest, regular and full of grace. … It is not policing but brotherly love."
+- Problem: Das ist ausgezeichnet, aber eine klare Zusage über den Schutz anvertrauter Informationen fehlt. Wer sich öffnet, muss wissen, dass Persönliches nicht ohne Einverständnis weitergegeben wird, ausser wenn Gefahr, Gewalt oder Missbrauch Schutzmassnahmen erfordern. Begleitung braucht Einvernehmen, Grenzen und darf nicht in Kontrolle des Privatlebens oder erzwungene Bekenntnisse übergehen. Die Empfehlung einer Person gleichen Geschlechts ist eine hilfreiche Weisheitsregel, kein biblisches Gebot oder Ersatz für Vertrauenswürdigkeit.
+- Beleg: Sprüche 11,13; 25,9–10; Galater 6,1–2; 1. Petrus 5,2–3.
+- Vorschlag EN: Agree together on what you will ask and how confidences will be kept. Never promise absolute secrecy where someone is being abused or is in danger; explain the limits before a person shares. Mutual care respects boundaries and does not demand control over another person’s life.
+- Vorschlag DE: Vereinbart gemeinsam, welche Fragen ihr stellen wollt und wie ihr Anvertrautes schützt. Versprecht niemals absolute Verschwiegenheit, wenn jemand missbraucht wird oder in Gefahr ist. Erklärt diese Grenzen vor einem Bekenntnis. Gegenseitige Fürsorge respektiert Grenzen und beansprucht keine Kontrolle über das Leben des anderen.
+- Gewicht: wichtig.
+
+### Was hier fehlt
+1. Der erste kleine Schritt für Menschen, denen das Bekennen Angst macht.
+   - EN: You need not begin by telling everyone everything. Choose a trustworthy, mature believer and ask for a private conversation. You can start by saying that you are struggling and need prayer and help.
+   - DE: Du musst nicht damit beginnen, allen alles zu erzählen. Wähle einen vertrauenswürdigen, reifen Gläubigen und bitte um ein persönliches Gespräch. Du kannst zunächst sagen, dass du kämpfst und Gebet und Hilfe brauchst.
+2. Wenn das Vertrauen in einer Gemeinde schon verletzt wurde.
+   - EN: If someone has used your confession against you or violated your trust, it is understandable that you are afraid to share again. Seek a trustworthy pastor or biblical counsellor who is not part of the harmful situation. If you have suffered abuse, you may also seek protection and help outside that church; you need not return to an unsafe situation.
+   - DE: Wenn jemand dein Bekenntnis gegen dich verwendet oder dein Vertrauen verletzt hat, ist es verständlich, dass du Angst hast, dich erneut zu öffnen. Suche einen vertrauenswürdigen Pastor oder biblischen Seelsorger, der an der schädigenden Situation nicht beteiligt ist. Wenn du Missbrauch erlebt hast, darfst du auch ausserhalb dieser Gemeinde Schutz und Hilfe suchen. Du musst nicht in eine unsichere Situation zurückkehren.
+3. Verantwortung für die anderen statt Beschämung.
+   - EN: When someone trusts you with a struggle, listen before you offer advice. Ask how you can help, pray with them, and follow up. If the confession reveals harm to others, placing their safety first is part of loving care.
+   - DE: Wenn dir jemand seinen Kampf anvertraut, höre zuerst zu, bevor du Rat gibst. Frag, wie du helfen kannst, bete mit dem Menschen und frag später nach. Wenn das Bekenntnis Unrecht gegenüber anderen offenlegt, gehört es zur liebevollen Fürsorge, ihre Sicherheit an erste Stelle zu setzen.
+
+**Umfang:** Keine wesentliche Kürzung; der Schutz vor Missbrauch verdient den zusätzlichen Raum. Die Zitat-Auslassungen und französischen Binnenanführungszeichen in Hebräer 3,13 folgen der deutschen Formvorgabe; keine Wörter verändert. Der 1. Korinther 15,33 entnommene Ausdruck ‹Verkehr› bedeutet hier Umgang mit anderen. Keine historischen Personenzitate ausserhalb der Schrift.
