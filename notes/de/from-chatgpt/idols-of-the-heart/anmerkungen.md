@@ -172,3 +172,71 @@
    - Beleg: Matthäus 6,31–33; 1. Timotheus 6,17.
 
 **Umfang:** Die Definitionen mit wiederholter Keller-Nennung lassen sich zusammenführen. Die biblischen Erzählungen verdienen den Raum, aber die Anwendung muss als Anwendung benannt sein. Die vorhandene Identitätsstudie wurde hier nicht geändert.
+
+## Teil 3 – Die eigenen Götzen erkennen
+
+### Ein Herz, das uns täuscht – Jeremia 17,9 und das neue Herz
+- Im Englischen steht: "We are skilled at hiding our motives, even from ourselves."
+- Problem: Jeremia 17,5–10 beschreibt Juda im Zusammenhang von Vertrauen auf Menschen bzw. Gott; der Herr erforscht das Herz. Der Satz über die Selbsttäuschung ist wichtig, muss aber zusammen mit der Verheissung eines neuen Herzens in Hesekiel 36,26–27 und dem erneuerten Menschen in Christus gelesen werden. Der Gläubige ist nicht auf seinen trügerischen alten Zustand festgelegt und muss nicht jeden richtigen Beweggrund grundsätzlich verdächtigen.
+- Beleg: Jeremia 17,5–10; Hesekiel 36,26–27; Philipper 2,13; 1689, 13.1–2.
+- Vorschlag EN: Our hearts can still deceive us, but God gives his people new hearts and his Spirit. We can seek his light honestly without assuming that every good desire is secretly false.
+- Vorschlag DE: Unser Herz kann uns noch immer täuschen, doch Gott schenkt seinem Volk ein neues Herz und seinen Geist. Wir dürfen ehrlich sein Licht suchen, ohne hinter jedem guten Wunsch etwas Falsches zu vermuten.
+- Gewicht: wichtig.
+
+### Kellers Fragen – Quellenprüfung
+- Befund: Die Zuschreibung ist gut belegt. In Counterfeit Gods (deutsch *Es ist nicht alles Gott, was glänzt*), Epilog Finding and Replacing Your Idols, beschreibt Keller Gewohnheiten der Vorstellungskraft, Ausgaben, Reaktionen auf enttäuschte Hoffnungen und schwer beherrschbare Gefühle. Er bezieht David Powlison ein (Anm. 122), und bei der Frage nach der Vorstellungskraft verweist er auf William Temple. Kellers Kapitel zu Jona verbindet Bedrohung der Götzen mit Angst und Verhinderung bzw. Verlust mit Zorn und Verzweiflung. Das sind pastorale Beobachtungen, keine klinischen Diagnosekriterien. Quellen: https://teach.eu.com/wp-content/uploads/import/ressources/Counterfeit-Gods-Timothy-Keller.pdf#page=174 und #page=155; Kellers Arbeitsblatt Identifying Your Idols, https://storage.cloversites.com/chehalemvalleypresbyterianchurch/documents/Identifying%20Idols.pdf#page=1 .
+- Vorschlag EN: These questions draw in part on Keller’s pastoral discussion in the epilogue of Counterfeit Gods. They are invitations to reflect, not tests that diagnose the state of someone’s heart.
+- Vorschlag DE: Diese Fragen greifen teilweise Timothy Kellers seelsorgerliche Überlegungen im Schlussteil von *Es ist nicht alles Gott, was glänzt* auf. Sie laden zum Nachdenken ein. Sie sind keine Tests, die den Zustand eines Herzens diagnostizieren.
+- Gewicht: wichtig.
+
+### Wohin wandern deine Gedanken? / Wofür gibst du Geld und Zeit aus?
+- Im Englischen steht: "What we enjoy thinking about when nothing else demands our attention often shows what we treasure." Und: "Look at your bank statements and your calendar. They tell an honest story."
+- Problem: Matthäus 6,19–24 stellt den Gegensatz zwischen Schätzen auf der Erde und im Himmel dar; die Anwendung ist sinnvoll. Aber Berufspflichten, chronische Krankheit, finanzielle Not, Pflege und Kinderbetreuung bestimmen viel Zeit und Geld, ohne die tiefste Liebe abzubilden. Gedanken können sich unwillkürlich auf Bedrohungen und Sorgen richten. Kellers eigene Erklärung unterscheidet vereinzelte Tagträume von einem gewohnheitsmässigen Trostsuchen.
+- Beleg: Matthäus 6,19–34; Lukas 12,13–21; 2. Korinther 8,12; 1. Timotheus 5,8.
+- Vorschlag EN: Our freely chosen habits of thought and spending may reveal what we treasure. Consider them alongside your actual responsibilities and circumstances. Caring for your family, paying necessary bills or having unwanted thoughts does not by itself indicate idolatry.
+- Vorschlag DE: Frei gewählte Denk- und Ausgabegewohnheiten können zeigen, was uns kostbar ist. Betrachte sie zusammen mit deinen wirklichen Pflichten und Umständen. Für deine Familie zu sorgen, notwendige Rechnungen zu bezahlen oder ungewollte Gedanken zu haben, weist an sich noch nicht auf Götzendienst hin.
+- Gewicht: wichtig.
+
+### Welchen Verlust könntest du nicht ertragen? – die Frage an lebensmüde und trauernde Menschen
+- Im Englischen steht: "Finish the sentence, “If I lost ______, I would have no reason to go on.” Whatever fills that blank honestly may be functioning as your god."
+- Problem: Diese Frage kann Menschen in suizidaler Verzweiflung, nach einem Todesfall oder bei schwerem Trauma darin bestärken, ihre Lebensmüdigkeit als eigene Sünde zu interpretieren. Sie kann zudem die Vorstellung verfestigen, das Leben hänge von einer einzigen Sache ab. Ein Gefühl der Sinnlosigkeit unter schwerer Belastung ist kein Götzendiensttest. Ich würde den Satz vor Veröffentlichung ersetzen. Den Leser nicht zu einer ausführlichen inneren Prüfung bewegen, wenn ihm die Kraft zum Weiterleben fehlt. Bei solchen Gedanken braucht er sofort menschliche Unterstützung; im akuten Gefahrenfall unmittelbar Notruf und professionelle Krisenhilfe.
+- Beleg: 1. Könige 19,4–8; Psalm 88; Johannes 11,35; 2. Korinther 1,8–10.
+- Vorschlag EN: Is there anything you find yourself treating as the final foundation of your worth or as more important than obeying God? Loss can cause profound sorrow without indicating idolatry. If you are struggling to find a reason to live, please do not attempt to diagnose your heart by these questions. Reach out for help now; you need not carry this alone.
+- Vorschlag DE: Gibt es etwas, das du als letzte Grundlage deines Wertes behandelst oder das dir wichtiger geworden ist als der Gehorsam gegenüber Gott? Ein Verlust kann tiefe Trauer auslösen, ohne auf Götzendienst hinzuweisen. Wenn du kaum noch einen Grund zum Weiterleben findest, versuche nicht, mit diesen Fragen dein Herz zu beurteilen. Suche jetzt Hilfe. Du musst das nicht allein tragen.
+- Gewicht: sehr wichtig.
+
+### Welchen Verlust könntest du nicht ertragen? – der reiche Mann
+- Im Englischen steht: "He could keep the commandments. He could not let go of his wealth."
+- Problem: Der Mann behauptet in Markus 10,20, die genannten Gebote von Jugend an gehalten zu haben. Der Erzähler bestätigt keine vollkommene tatsächliche Gebotserfüllung. Jesu Forderung und das Weggehen offenbaren die Bindung an den Reichtum. Der weitere Kontext stellt Gottes rettende Möglichkeit gegenüber dem menschlich Unmöglichen heraus (10,26–27).
+- Beleg: Markus 10,17–27.
+- Vorschlag EN: He said that he had kept the commandments from his youth. Yet when Jesus lovingly called him to follow him at the cost of his riches, he went away sorrowful. What is impossible with men is possible with God (10:27).
+- Vorschlag DE: Er sagte, er habe die Gebote von Jugend an gehalten. Doch als Jesus ihn liebevoll aufforderte, ihm unter Verzicht auf seinen Reichtum nachzufolgen, ging er traurig fort. Was Menschen unmöglich ist, ist bei Gott möglich (10,27).
+- Gewicht: wichtig.
+
+### Was macht dich besonders ängstlich, zornig oder verzweifelt?
+- Im Englischen steht: "Our strongest emotions are often like smoke alarms." Die Qualifikation "Of course not every fear or anger comes from an idol" ist bereits gut.
+- Problem: Auch eine scheinbar kleine Bedrohung kann wegen früherer Gewalt, andauernder Belastung oder einer Erkrankung eine heftige unwillkürliche Reaktion auslösen. Angst und Zorn sind Hinweise auf Bedeutsamkeit, keine Beweise für Götzendienst. Gerechter Zorn über Unrecht und Sorge um Gefährdete haben ihren Platz. Der Ausdruck Verzweiflung sollte nicht in die Diagnose einer bestimmten Sünde umgewandelt werden.
+- Beleg: Markus 3,5; Epheser 4,26; Psalm 55; 2. Korinther 11,28.
+- Vorschlag EN: Strong emotions can invite us to consider what matters to us, including whether something has taken God’s place. They can also arise from suffering, injustice or illness. Do not infer idolatry simply from their intensity; ask God for wisdom and seek help when needed.
+- Vorschlag DE: Starke Gefühle können uns dazu anregen, zu bedenken, was uns wichtig ist und ob etwas Gottes Platz eingenommen hat. Sie können auch aus Leid, Unrecht oder Krankheit entstehen. Schliesse nicht allein aus ihrer Stärke auf Götzendienst. Bitte Gott um Weisheit und suche bei Bedarf Hilfe.
+- Gewicht: sehr wichtig.
+
+### Sich prüfen, ohne ins Grübeln zu geraten – M’Cheyne und Zwang
+- Im Englischen steht: "The Scottish minister Robert Murray M’Cheyne counselled taking ten looks at Christ for every look at yourself." Der anschliessende Absatz rät zur Seelsorge und ärztlichen Abklärung.
+- Befund: Die Zuschreibung ist zuverlässig belegt durch den in Andrew A. Bonar, Memoir and Remains of the Rev. Robert Murray M’Cheyne, S. 293, abgedruckten Brief; Tony Reinke gibt ihn mit Fundstelle und grösserem Zusammenhang wieder (https://www.desiringgod.org/articles/the-purifying-power-of-delight-in-christ). Die historische Druckseite selbst konnte ich nicht unabhängig einsehen; keine deutsche Ausgabe dieses konkreten Briefes verifiziert. Die Passage über Zwangsstörungen ist wertvoll und sollte unbedingt stehen bleiben.
+- Problem: Die Passage kommt erst nach vielen introspektiven Fragen. Ein empfindlicher Leser sollte ausdrücklich vorab die Erlaubnis erhalten, solche Fragen zu überspringen. Eine Zwangsstörung lässt sich nicht anhand dieser Studie diagnostizieren. Zeitnaher Kontakt mit einer kompetenten medizinischen/psychotherapeutischen Fachperson ist bei starken Symptomen sinnvoll; die vertraute Seelsorge kann dies begleiten. Regelmässiges erneutes Überprüfen oder Bekenntnis kann Teil des zwanghaften Kreislaufs sein. M’Cheynes zehn Blicke sind ein Bild, keine zu zählende Übung.
+- Vorschlag EN: If these questions trap you in compulsive self-examination, set them aside. M’Cheyne’s counsel points us towards Christ, not to another rule to count or perform. Speak with a trusted pastor or biblical counsellor and seek appropriate clinical assessment; a trained professional can help you address persistent compulsions. You do not have to resolve every doubt before resting in Christ.
+- Vorschlag DE: Wenn dich diese Fragen in zwanghafte Selbstprüfung hineinziehen, leg sie beiseite. M’Cheynes Rat richtet den Blick auf Christus, nicht auf eine weitere Regel, die du abzählen oder erfüllen musst. Sprich mit einem vertrauenswürdigen Pastor oder biblischen Seelsorger und lass dich fachlich abklären. Bei anhaltenden Zwängen kann dir eine dafür ausgebildete Fachperson helfen. Du musst nicht jeden Zweifel beseitigen, bevor du in Christus zur Ruhe kommen darfst.
+- Gewicht: sehr wichtig.
+
+### Was hier fehlt
+1. Ein Sicherheitsrahmen vor den Fragen.
+   - EN: These questions are an aid, not an examination you must complete. If you are bereaved, exhausted or prone to compulsive self-examination, you may skip them and simply read the promises of Christ. You are not made right with God by finding every hidden motive.
+   - DE: Diese Fragen sind eine Hilfe, keine Prüfung, die du vollständig abarbeiten musst. Wenn du trauerst, erschöpft bist oder zu zwanghafter Selbstprüfung neigst, darfst du sie überspringen und einfach Christi Zusagen lesen. Du wirst nicht dadurch vor Gott gerecht, dass du jeden verborgenen Beweggrund aufspürst.
+   - Beleg: Römer 5,1; 8,1; Epheser 2,8–9.
+2. Was tun mit einer gefundenen Sünde?
+   - EN: If you recognise misplaced trust, turn to Christ rather than continuing to dissect it. Confess what you actually recognise and ask him for one next act of faith and obedience. If your conduct harmed someone, take responsibility for that harm.
+   - DE: Wenn du fehlgeleitetes Vertrauen erkennst, wende dich Christus zu, statt es immer weiter zu zergliedern. Bekenne, was du tatsächlich erkannt hast, und bitte ihn um den nächsten Schritt des Glaubens und Gehorsams. Wenn du jemandem durch dein Handeln geschadet hast, übernimm Verantwortung dafür.
+   - Beleg: 1. Johannes 1,9–2,2; Philipper 2,12–13.
+
+**Umfang:** Ich würde eher die Zahl der Fragen bzw. ihre Wiederholung am Ende reduzieren, nicht die hilfreiche Warnung vor zwanghafter Selbstprüfung. Die Formulierung mit dem Grund zum Weiterleben sollte unbedingt ersetzt werden. Keller ist hinsichtlich der Fragen und des Gefühlsmodells quellengeprüft; bei M’Cheyne ist der Brief mit Fundstelle durch eine zuverlässige Wiedergabe belegt.
