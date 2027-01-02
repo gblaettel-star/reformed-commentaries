@@ -149,3 +149,25 @@ Der veraltete Ausdruck «Honigseim» in Psalm 19,10 ist kurz erläutert; «zu je
 ### Was hier fehlt
 **EN:** Sometimes the next step is not a new biblical insight but doing the thing we already know to be right. We may ask the Spirit for the willingness and courage to apologise, speak the truth or give generously. We learnt the way from the word; we learn to walk it in dependence on Christ.
 **DE:** Manchmal liegt der nächste Schritt nicht in einer neuen Erkenntnis, sondern darin, das zu tun, wovon wir längst wissen, dass es richtig ist. Wir dürfen den Geist um die Bereitschaft und den Mut bitten, uns zu entschuldigen, die Wahrheit zu sagen oder grosszügig zu geben. Den Weg haben wir aus dem Wort gelernt, und nun lernen wir, ihn in Abhängigkeit von Christus zu gehen.
+
+## Teil 14 – Gesetz und Evangelium
+Die neue Fassung begrenzt die Unterscheidung von Gesetz und Evangelium ausdrücklich auf die entscheidende Frage der Rechtfertigung, ohne den Ruf zur Busse und zum Gehorsam zu leugnen. Auch die Darstellung des Heidelberger Katechismus (Fragen 3–5 und 92–115) ist präzisiert.
+### Übersetzungshinweise
+Galater 2,16 und 2,20 werden mit den bereitgestellten Versauszügen wiedergegeben. Die Luther-Aussage bleibt wie im Englischen eine freie Wiedergabe und kein wörtliches Zitat. Der historische Begriff Marrow-Kontroverse ist beibehalten; die nachfolgenden Sätze erklären die Streitfrage. Wie in der Prüfung erwähnt, sollten für einen Quellenapparat die genaue Luther-Stelle und die präzise historische Darstellung der Kontroverse noch bibliografisch abgesichert werden.
+### Was hier fehlt
+**EN:** A forgiven child may still grieve the Father and need his correction (Hebrews 12:5–11). His acceptance in Christ, however, is not earned again by a successful week. The assurance of grace gives us the freedom to confess even serious failures and seek to put them right.
+**DE:** Auch ein Kind, dem vergeben ist, kann seinen Vater betrüben und seine Zurechtweisung brauchen (Hebräer 12,5–11). Seine Annahme in Christus muss es sich jedoch nicht nach einer erfolgreichen Woche neu verdienen. Die Gewissheit der Gnade gibt uns die Freiheit, selbst schweres Versagen zu bekennen und zu versuchen, das Unrecht wiedergutzumachen.
+
+## Teil 15 – Wo Christen verschiedener Meinung sind
+Dank der Revision werden die klassische Sicht, Theonomie, Theologie des Neuen Bundes und der Dispensationalismus differenzierter dargestellt. Auch die lutherische Lehre vom dritten Gebrauch des Gesetzes wird anerkannt. Die Gewissheitsabstufung in der Zusammenfassung ist überzeugend: Die Bundesworte und das Altwerden des ersten Bundes stehen ausdrücklich da; die Beziehung jeder einzelnen bleibenden Norm zur Bundesurkunde bleibt eine echte Auslegungsfrage. Die Sabbatfrage ist ausdrücklich als wahrscheinlicher Schluss bezeichnet.
+### Übersetzungshinweise
+Die vier Gewissheitsstufen bleiben sichtbar unterschieden. 2. Korinther 3,11 lautet in der Elberfelder «was hinweggetan werden sollte»; der Ausdruck wird ebenso wiedergegeben wie in Teil 7. Die Formulierung «Christo gesetzmässig unterworfen» wird in Teil 8 genauer erklärt; im Rückblick ist das vereinbarte «unter dem Gesetz Christi» beibehalten. Römer 14,4 hat «Hausknecht» und «aufrecht gehalten»; der zitierte Auszug folgt der Elberfelder.
+### Wo Christen verschiedener Meinung sind
+- Im Englischen steht: “You are not under law but under grace” (Romans 6:14) is for them what it says.
+- Problem: Diese Formulierung könnte ungewollt andeuten, die anderen Sichtweisen nähmen Gottes Wort hier nicht beim Wort. Der eigentliche Unterschied betrifft die Auslegung der Wendung «unter Gesetz» und ihrer Reichweite. Die neue Fassung zeichnet das dispensationalistische Anliegen ansonsten fair.
+- Vorschlag EN: They understand “not under law but under grace” (Romans 6:14) as a statement about the church’s place in the history of redemption.
+- Vorschlag DE: Sie verstehen die Worte «nicht unter Gesetz, sondern unter Gnade» (Römer 6,14) als Aussage über den Platz der Gemeinde in der Heilsgeschichte.
+- Gewicht: kleiner Hinweis.
+### Was hier fehlt
+**EN:** As you compare these views, ask both where they differ in practice and where they differ in their explanation of the same practice. A believer may agree with another about a command and still give a different biblical reason for it. Hearing the strongest reasons on the other side can help us distinguish the authority of Scripture from our own way of arranging its teaching.
+**DE:** Frage beim Vergleich dieser Sichtweisen sowohl nach den praktischen Unterschieden als auch nach den verschiedenen Begründungen derselben Praxis. Zwei Gläubige können in einem Gebot übereinstimmen und es dennoch biblisch unterschiedlich begründen. Die stärksten Gründe der anderen Seite zu hören, kann uns helfen, die Autorität der Schrift von unserer eigenen Ordnung ihrer Lehraussagen zu unterscheiden.
