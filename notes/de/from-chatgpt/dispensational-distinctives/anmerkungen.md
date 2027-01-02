@@ -153,3 +153,41 @@ Die Studie soll nicht suggerieren, nur Dispensationalisten nähmen die Bibel wö
 ### Was hier fehlt
 - EN: Grace is not the opposite of the Old Testament, and law is not the opposite of the New. God showed grace to Noah and Abraham, and the New Testament calls believers to obedience as the fruit of salvation, never its price.
 - DE: Gnade ist nicht das Gegenteil des Alten Testaments, und Gesetz ist nicht das Gegenteil des Neuen. Gott erwies Noah und Abraham Gnade, und das Neue Testament ruft die Gläubigen zum Gehorsam als Frucht der Errettung, niemals als ihren Preis.
+
+## Teil 3 – Israel und die Gemeinde
+
+### Zwei Völker / die Gemeinde
+- Im Englischen steht: “Israel has a specific national identity, land promise, covenant history and future”; “Both peoples are loved by God and redeemed by the same blood of Christ”; “The distinction is not one of value or favour, but of identity and calling”; “Neither people is diminished”; “Both are loved, both are redeemed by the blood of Christ, and both will share in the eternal state, with their identities honoured.”
+- Problem: In dieser Form klingen diese Aussagen wie unsere eigene Lehre. Zudem ist die Rede vom gesamten jüdischen Volk als erlöst missverständlich: Auch nach dem mainstream-dispensationalistischen Verständnis wird ein Mensch allein durch Glauben an Christus errettet, nicht aufgrund ethnischer Abstammung. Römer 9,6–8 und 11,17–24 unterscheiden Gläubige und Ungläubige. 1. Korinther 12,13 bezeugt die Einheit, datiert die Entstehung der Gemeinde aber nicht ausdrücklich auf Pfingsten (dafür Apostelgeschichte 2).
+- EN: Dispensationalists distinguish the national calling of Israel from the calling of the church, while affirming that both Jewish and Gentile believers are redeemed through Christ alone. They date the formation of the church as Christ's body to Pentecost (Acts 2).
+- DE: Dispensationalisten unterscheiden die nationale Berufung Israels von der Berufung der Gemeinde und bekennen zugleich, dass gläubige Juden und Gläubige aus den Nationen allein durch Christus erlöst werden. Die Entstehung der Gemeinde als Leib Christi setzen sie an Pfingsten an (Apostelgeschichte 2).
+- Gewicht: wichtig.
+
+### Das Geheimnis
+- Im Englischen steht: “If the church was disclosed in Paul’s generation in a way it was not to Moses or Isaiah, then, the dispensationalist reasons, the Old Testament prophecies addressed to Israel were about Israel, not the church.”
+- Problem: Fair als Argument, aber die entscheidende Frage ist das Wörtchen ‹wie› in Epheser 3,5: Die konkrete neue Offenbarung wird in Vers 6 erklärt: Gleichrangigkeit als Miterben, Miteinverleibte, Mitteilhaber. Die Teilnahme der Nationen war bereits verheissen (1. Mose 12,3; Jesaja 49,6; Galater 3,8). Epheser 2,11–22 beschreibt die vormals Fremden jetzt als Mitbürger und Teil desselben Tempels.
+- EN: Paul defines the newly revealed mystery as the equal participation of Gentiles in one body and one promise through the gospel. The inclusion of the nations was already promised, but its precise form in Christ was now disclosed; whether that entails two continuing peoples is the question at issue.
+- DE: Paulus erklärt das nun offenbarte Geheimnis als die gleichberechtigte Teilhabe der Menschen aus den Nationen an einem Leib und einer Verheissung durch das Evangelium. Ihre Aufnahme war schon verheissen, doch ihre genaue Gestalt in Christus wurde jetzt offenbart. Ob dies zwei fortbestehende Völker voraussetzt, ist gerade die strittige Frage.
+- Gewicht: wichtig.
+
+### Der Ölbaum / Jerusalem
+- Im Englischen steht: “Paul’s olive tree keeps the distinction while showing the connection.” Und: “It is the foundation of genuine love for Israel and earnest prayer for the Jewish people.”
+- Problem: Paulus unterscheidet die Zweige, jedoch innerhalb EINES Baumes. Die Unterscheidung rechtfertigt keinen eigenständigen Heilsbaum. Auch Nichtdispensationalisten können und sollen jüdische Menschen aufrichtig lieben. Psalm 122,6 ist ein Pilgerlied; es begründet nicht für sich eine bestimmte moderne politische Haltung oder einen zukünftigen irdischen Thron. Der Text warnt vor Hochmut gegenüber natürlichen Zweigen. Geographisch gehört Golgatha ausserhalb des damaligen Stadttores (Hebräer 13,12); ‹bei Jerusalem› genauer.
+- EN: Dispensationalists see the natural and wild branches as preserving Israel's distinct identity. All readers should notice that Paul describes only one olive tree and calls Gentile believers to humility and love for Jewish people. This duty does not depend on an eschatological system.
+- DE: Dispensationalisten erkennen in den natürlichen und wilden Zweigen Israels besondere Identität wieder. Alle Leser sollten beachten, dass Paulus nur einen Ölbaum beschreibt und die Gläubigen aus den Nationen zu Demut und Liebe für jüdische Menschen ruft. Diese Verantwortung hängt nicht von einer bestimmten Endzeitlehre ab.
+- Gewicht: wichtig.
+- Im Englischen steht: “Dispensational theology does not require any particular political stance, but it has produced a love for the Jewish people that the church at its worst has tragically lacked.”
+- Problem: Die Trennung von Theologie und Politik ist lobenswert. Einige dispensationalistische Traditionen leiten allerdings konkrete politische Schlüsse ab; diese sind nicht zwingend mit dem Bekenntnis verbunden. Liebe zum jüdischen Volk ist nicht Monopol einer theologischen Schule; sie soll sich unabhängig von politischen Überzeugungen ausdrücken. Der Text muss Judenhass ohne Einschränkung verwerfen.
+- EN: Dispensationalism does not itself settle every political question concerning the modern state of Israel. Whatever our theology or political assessment, antisemitism is incompatible with Christian love, and we are called to respect and love Jewish neighbours.
+- DE: Der Dispensationalismus entscheidet nicht jede politische Frage zum heutigen Staat Israel. Unabhängig von unserer Theologie oder politischen Beurteilung ist Judenhass mit christlicher Liebe unvereinbar. Wir sind aufgerufen, jüdischen Mitmenschen mit Respekt und Liebe zu begegnen.
+- Gewicht: wichtig.
+
+### Wie wir es sehen
+- EN: We are convinced that God's promises have not failed and that the church does not replace Israel. The promises reach their fulfilment in Israel's Messiah: those who belong to Christ are Abraham's heirs (Galatians 3:28–29), and believing Jews and Gentiles are reconciled in one new humanity (Ephesians 2:11–22). We understand Romans 11:23–26 as giving strong reason to hope for a future turning of many Jewish people to Christ, though faithful Reformed readers differ on its details. All who are saved are grafted into the same olive tree.
+- DE: Wir sind überzeugt, dass Gottes Verheissungen nicht hinfällig geworden sind und die Gemeinde Israel nicht ersetzt. Die Zusagen finden ihre Erfüllung in Israels Messias: Wer Christus gehört, ist Abrahams Erbe (Galater 3,28–29), und gläubige Juden und Menschen aus den Nationen sind in einem neuen Menschen versöhnt (Epheser 2,11–22). In Römer 11,23–26 sehen wir guten Grund zur Hoffnung auf eine künftige Hinwendung vieler jüdischer Menschen zu Christus, auch wenn reformierte Ausleger die Einzelheiten unterschiedlich verstehen. Alle, die errettet werden, werden in denselben Ölbaum eingepfropft.
+
+### Was hier fehlt
+- EN: Paul's anguish is personal, not a political slogan. A Christian can begin by praying for Jewish neighbours, confronting antisemitic prejudice, listening respectfully, and bearing witness to the same gracious Saviour offered to everyone.
+- DE: Der Schmerz des Paulus ist persönlich, keine politische Parole. Ein Christ kann damit beginnen, für jüdische Mitmenschen zu beten, judenfeindlichen Vorurteilen zu widersprechen, respektvoll zuzuhören und von demselben gnädigen Retter zu zeugen, der allen Menschen angeboten wird.
+- EN: Romans 11 itself warns against boasting. A theology that leads to contempt for Jews or Gentiles has missed Paul's pastoral purpose.
+- DE: Römer 11 warnt ausdrücklich vor Hochmut. Eine Theologie, die zur Verachtung von Juden oder Menschen aus den Nationen führt, hat das seelsorgerliche Anliegen des Paulus verfehlt.
