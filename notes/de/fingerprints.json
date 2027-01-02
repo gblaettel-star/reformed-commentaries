@@ -3933,7 +3933,7 @@
  "christian-liberty": {
   "0": {
    "fields": {
-    "essay": "33075891136e",
+    "essay": "093eb5cb4f0b",
     "ref": "954624537485",
     "title": "3341fad2384d"
    },
@@ -3973,7 +3973,7 @@
   },
   "5": {
    "fields": {
-    "essay": "725fe130d809",
+    "essay": "12b9d0698394",
     "ref": "b7a048ef7fb4",
     "title": "047fbe549070"
    },
@@ -5949,7 +5949,7 @@
  "good-works": {
   "0": {
    "fields": {
-    "essay": "599490756d79",
+    "essay": "8ba69564b05f",
     "ref": "954624537485",
     "title": "94e7905518f3"
    },
@@ -8013,7 +8013,7 @@
  "justification": {
   "0": {
    "fields": {
-    "essay": "9b619af3dcba",
+    "essay": "1b806cd72f71",
     "ref": "954624537485",
     "title": "4ef45ac8a8d1"
    },
@@ -8021,7 +8021,7 @@
   },
   "1": {
    "fields": {
-    "essay": "d019b506c97f",
+    "essay": "9741a5363043",
     "ref": "22d60c4223e8",
     "title": "8d5ca9c34137"
    },
@@ -11858,7 +11858,7 @@
   },
   "13": {
    "fields": {
-    "essay": "4429d2fff771",
+    "essay": "f248e2532998",
     "ref": "2d0be4e537c6",
     "title": "36ded0987acd"
    },
@@ -13287,7 +13287,7 @@
   },
   "1": {
    "fields": {
-    "essay": "adff2b305c4c",
+    "essay": "bf01c941416a",
     "ref": "22d60c4223e8",
     "title": "36ded0987acd"
    },
@@ -13653,64 +13653,6 @@
     "essay": "d17241bfaee0",
     "ref": "03b33afdbece",
     "title": "b4db03e605e2"
-   },
-   "vbv": []
-  }
- },
- "uses-of-the-law": {
-  "0": {
-   "fields": {
-    "essay": "50abc247c9c1",
-    "ref": "954624537485",
-    "title": "269deaae449c"
-   },
-   "vbv": []
-  },
-  "1": {
-   "fields": {
-    "essay": "30013dfb8598",
-    "ref": "22d60c4223e8",
-    "title": "619fe3ae85b2"
-   },
-   "vbv": []
-  },
-  "2": {
-   "fields": {
-    "essay": "5ede09300d18",
-    "ref": "16daf8549c22",
-    "title": "865a93483635"
-   },
-   "vbv": []
-  },
-  "3": {
-   "fields": {
-    "essay": "eec3af7d4d35",
-    "ref": "4bf5d4f68274",
-    "title": "d75864117395"
-   },
-   "vbv": []
-  },
-  "4": {
-   "fields": {
-    "essay": "c79c6eea674a",
-    "ref": "2e00a11533b5",
-    "title": "5678a47139b9"
-   },
-   "vbv": []
-  },
-  "5": {
-   "fields": {
-    "essay": "d8b08112d766",
-    "ref": "b7a048ef7fb4",
-    "title": "fe3e006edabc"
-   },
-   "vbv": []
-  },
-  "6": {
-   "fields": {
-    "essay": "1a59efd5a4b7",
-    "ref": "03b33afdbece",
-    "title": "960d1fa1d531"
    },
    "vbv": []
   }

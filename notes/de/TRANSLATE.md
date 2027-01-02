@@ -373,7 +373,7 @@ ChatGPT reviewed parts 2 and 4 (8/8 each) and translated part 5 on its own, unse
 - “Marked on a curve”: «Gott vergleiche uns miteinander».
 - «Wie prägt X die Art, wie …», «Was ändert sich, wenn …», not «Wie prägt X, wie …».
 - Known German originals: Heidelberger Katechismus 60 and 61; «Christi Blut und Gerechtigkeit, das ist mein Schmuck und Ehrenkleid»; «Wie bekomme ich einen gnädigen Gott?»; «gerecht und Sünder zugleich».
-- `uses-of-the-law` is called «Wozu Gott sein Gesetz gibt»: always look a title up in study-titles.md first.
+- `uses-of-the-law` is called «Gottes Gesetz und wir»: always look a title up in study-titles.md first.
 
 ### From «Mit Christus vereint» (31 Dec 2026)
 - “In him” carries the theology: translate it «in ihm», never «mit ihm» or «durch ihn», when the English says God gives us everything in his Son.

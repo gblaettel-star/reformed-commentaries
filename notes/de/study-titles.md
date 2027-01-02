@@ -13,7 +13,7 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | discipleship * | Jesus nachfolgen |
 | greatest-commandment * | Liebe – das grösste Gebot |
 | ten-commandments * | Die Zehn Gebote |
-| uses-of-the-law * | Wozu Gott sein Gesetz gibt |
+| uses-of-the-law | Gottes Gesetz und wir |
 | christian-liberty * | Christliche Freiheit und das Gewissen |
 | biblical-wisdom * | Biblische Weisheit |
 | gods-will * | Gottes Willen erkennen |
