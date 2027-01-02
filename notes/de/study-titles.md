@@ -40,8 +40,8 @@ One title per study, used wherever a German text names it: `<em data-study="id">
 | apologetics | Gute Gründe für den Glauben |
 | union-with-christ * | Mit Christus vereint |
 | missions-nations | Mission und die Völker |
-| courage | Mut |
-| fear-of-man | Menschenfurcht |
+| courage * | Mut |
+| fear-of-man * | Menschenfurcht |
 | christian-parenting | Christliche Erziehung |
 | busy-tired | Gehetzt, müde und rastlos |
 | perfectionism | Perfektionismus und Selbstverurteilung |
